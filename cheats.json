@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-08T13:25:59Z",
+  "generatedAt": "2026-10-08T13:30:19Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -13363,6 +13363,22 @@
       "blockCount": 8
     },
     {
+      "id": "chtdb-static-slps-01951-7ab94b8b",
+      "title": "Chocobo Racing - Genkai e no Road",
+      "serials": [
+        "SLPS-01951"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "All Crowns - Grand Prix, All Class, Unlock Sound Room Bgm",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01951.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01951.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 21
+    },
+    {
       "id": "chtdb-cheats-slps-02520-cht",
       "title": "Chocobo Stallion",
       "serials": [
@@ -13586,6 +13602,38 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 10
+    },
+    {
+      "id": "chtdb-static-slps-01368-a8e361b3",
+      "title": "Chou Mashin Eiyuuden Wataru - Another Step",
+      "serials": [
+        "SLPS-01368"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite HP character 1, Infinite MP character 1, Infinite HP character 2",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01368.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01368.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 17
+    },
+    {
+      "id": "chtdb-static-slps-02123-1b102fdb",
+      "title": "Chou Nazo-ou",
+      "serials": [
+        "SLPS-02123"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Perm Right Answers\\1, Select Perm Right Answers\\2, Select Perm Right Answers\\3",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-02123.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-02123.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 13
     },
     {
       "id": "chtdb-cheats-slps-00527-cht",
@@ -19949,6 +19997,22 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-static-slps-02797-401d2782",
+      "title": "Dioramos",
+      "serials": [
+        "SLPS-02797"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Infinite HP, Money in 999,999, All characters can be selected",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-02797.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-02797.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 18
+    },
+    {
       "id": "chtdb-cheats-slus-01552-cht",
       "title": "Dirt Jockey - Heavy Equipment Operator",
       "serials": [
@@ -20220,6 +20284,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 4
+    },
+    {
+      "id": "chtdb-static-sces-01518-c9f1a62a",
+      "title": "Disney Tarzan",
+      "serials": [
+        "SCES-01518"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Vite Infinite, Salute al massimo, Salute Infinita",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCES-01518.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCES-01518.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 8
     },
     {
       "id": "chtdb-cheats-sles-03259-cht",
@@ -35860,6 +35940,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-static-slps-01185-b8a67139",
+      "title": "Hissatsu Pachinko Station 2",
+      "serials": [
+        "SLPS-01185"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have 9999999 Cr in story mode, Select Jackpot Picture\\1, Select Jackpot Picture\\2",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01185.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01185.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 10
+    },
+    {
       "id": "chtdb-cheats-slps-01702-cht",
       "title": "Hissatsu Pachinko Station 3 - Genshijin ga Ippai",
       "serials": [
@@ -38227,6 +38323,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 23
+    },
+    {
+      "id": "chtdb-static-slps-01868-d3a836fc",
+      "title": "iS - Internal Section",
+      "serials": [
+        "SLPS-01868"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Life, Infinite Eraser, Full Auto",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01868.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01868.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 13
     },
     {
       "id": "chtdb-cheats-slps-01158-cht",
@@ -41739,6 +41851,22 @@
       "blockCount": 6
     },
     {
+      "id": "chtdb-static-slps-02424-60d84e29",
+      "title": "Klaymen Gun-Hockey",
+      "serials": [
+        "SLPS-02424"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 score = 99, Enemy score = 0",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-02424.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-02424.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-slps-01501-cht",
       "title": "Klaymen Klaymen 2 - Skullmonkey no Gyakushuu",
       "serials": [
@@ -44574,6 +44702,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
+    },
+    {
+      "id": "chtdb-static-slps-01307-a98794c2",
+      "title": "Lost Sword - Ushinawareta Seiken",
+      "serials": [
+        "SLPS-01307"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Stage\\2, Select Stage\\3, Select Stage\\4",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01307.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01307.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 13
     },
     {
       "id": "chtdb-cheats-sles-00057-cht",
@@ -53651,6 +53795,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 14
+    },
+    {
+      "id": "chtdb-static-sles-03362-6a462452",
+      "title": "NBA Hoopz",
+      "serials": [
+        "SLES-03362"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\100 Points, Select Home Team Score\\0 Points, Select Away Team Score\\100 Points",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-03362.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-03362.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-nba-in-the-zone-usa-europe-gameshark-cht",
@@ -71173,6 +71333,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-static-slps-02319-e87c17c2",
+      "title": "Shin Masou Kishin - Panzer Warfare",
+      "serials": [
+        "SLPS-02319"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Energy Main Character, Level 99 Main Character, Infinite Energy Character 2 (Girl)",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-02319.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-02319.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 14
+    },
+    {
       "id": "chtdb-cheats-slps-03170-cht",
       "title": "Shin Megami Tensei",
       "serials": [
@@ -87121,6 +87297,22 @@
       "blockCount": 5
     },
     {
+      "id": "chtdb-static-sles-02807-fada6deb",
+      "title": "UEFA Challenge",
+      "serials": [
+        "SLES-02807"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Away Team Score\\9 Goals, Select Away Team Score\\0 Goals, Select Home Team Score\\9 Goals",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-02807.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-02807.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-sles-01745-cht",
       "title": "UEFA Champions League - Saison 1998-99",
       "serials": [
@@ -87135,6 +87327,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
+    },
+    {
+      "id": "chtdb-static-sles-02577-0a9c1db4",
+      "title": "UEFA Champions League - Season 1999-2000",
+      "serials": [
+        "SLES-02577"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\9 Goals, Select Home Team Score\\0 Goals, Select Away Team Score\\9 Goals",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-02577.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-02577.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 6
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-uefa-euro-2000-europe-game-buster-cht",
@@ -88767,6 +88975,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
+    },
+    {
+      "id": "chtdb-static-sles-00761-06e0312a",
+      "title": "Viva Football",
+      "serials": [
+        "SLES-00761"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\9 Goals, Select Home Team Score\\0 Goals, Select Away Team Score\\9 Goals",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00761.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00761.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 8
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-viva-soccer-usa-gameshark-cht",

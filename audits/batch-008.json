@@ -1,0 +1,230 @@
+{
+  "batchId": "batch-008",
+  "verifiedAt": "2026-10-08T13:30:19Z",
+  "entries": [
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01951.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 1784,
+      "sha256": "C42B8083AAFBEFED044BBD91A4FD2592AB70204DD61E83C9B51D14C52C1C533E",
+      "serials": [
+        "SLPS-01951"
+      ],
+      "blockCount": 21,
+      "titleOverride": "Chocobo Racing - Genkai e no Road",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/C/SLPS-01951.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01951.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02797.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 1493,
+      "sha256": "E3EFDC3B506A845EF653E5BDECD722C02E2E829B921FABCFC8D0CC702032208F",
+      "serials": [
+        "SLPS-02797"
+      ],
+      "blockCount": 18,
+      "titleOverride": "Dioramos",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/D/SLPS-02797.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02797.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01368.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 1481,
+      "sha256": "ADF266D99DDA38C6A198497107675C286C6B68BF41783D893F2C366A5338D3C8",
+      "serials": [
+        "SLPS-01368"
+      ],
+      "blockCount": 17,
+      "titleOverride": "Chou Mashin Eiyuuden Wataru - Another Step",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/C/SLPS-01368.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01368.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02319.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 1309,
+      "sha256": "E6EA63CCCB64395F04F1DA7518FDCAC1562AD1EEB13F57037FDFAFDE4AB88AC0",
+      "serials": [
+        "SLPS-02319"
+      ],
+      "blockCount": 14,
+      "titleOverride": "Shin Masou Kishin - Panzer Warfare",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/S/SLPS-02319.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02319.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02123.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 1100,
+      "sha256": "47831AB13428F2E1ADD28F2FDBCBDB7CB4F1F9C898BCF90901ECF1D26FF5F85C",
+      "serials": [
+        "SLPS-02123"
+      ],
+      "blockCount": 13,
+      "titleOverride": "Chou Nazo-ou",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/C/SLPS-02123.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02123.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01868.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 993,
+      "sha256": "F9D00255E24E72E6FDAD13D94E69D9828679A1FCC2E740149B12ECD6B13B44DB",
+      "serials": [
+        "SLPS-01868"
+      ],
+      "blockCount": 13,
+      "titleOverride": "iS - Internal Section",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/I/SLPS-01868.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01868.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01307.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 993,
+      "sha256": "133D58BAF6E3875DAE1D963FA9732CE4CB4A29611CDE97CB5E18BEAA0204D832",
+      "serials": [
+        "SLPS-01307"
+      ],
+      "blockCount": 13,
+      "titleOverride": "Lost Sword - Ushinawareta Seiken",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/L/SLPS-01307.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01307.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01185.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 884,
+      "sha256": "F518188B311B4319E6A09C37AA2B901D773B8E1B648B049D855574187CE7BCBB",
+      "serials": [
+        "SLPS-01185"
+      ],
+      "blockCount": 10,
+      "titleOverride": "Hissatsu Pachinko Station 2",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/H/SLPS-01185.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01185.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-01518.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 874,
+      "sha256": "00EB7E01965337540F1357331B2DF09246B9082D3E7A00082012CC4CD31CBC05",
+      "serials": [
+        "SCES-01518"
+      ],
+      "blockCount": 8,
+      "titleOverride": "Disney Tarzan",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SCES-01518.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01518.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00761.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 732,
+      "sha256": "1CB6141788B05815D81A6E3167A8808D319E3DCC6ACE2B34203E4B78735C455C",
+      "serials": [
+        "SLES-00761"
+      ],
+      "blockCount": 8,
+      "titleOverride": "Viva Football",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/V/SLES-00761.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00761.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-02577.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 672,
+      "sha256": "49561BFA4884FBDF2134F19B95DC0B7A09048D76F3F7AEAD161E6A077ECB9ADB",
+      "serials": [
+        "SLES-02577"
+      ],
+      "blockCount": 6,
+      "titleOverride": "UEFA Champions League - Season 1999-2000",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/U/SLES-02577.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02577.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-03362.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 404,
+      "sha256": "375B37E08C1F55532DA7081C9F0FA468BE76BCB25FCB6496A877200A0EC720AB",
+      "serials": [
+        "SLES-03362"
+      ],
+      "blockCount": 4,
+      "titleOverride": "NBA Hoopz",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/N/SLES-03362.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03362.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-02807.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 401,
+      "sha256": "406663CDC193C579EF4299F2D62ECACC8FE192B586B6784E98AD0026D5E886D1",
+      "serials": [
+        "SLES-02807"
+      ],
+      "blockCount": 4,
+      "titleOverride": "UEFA Challenge",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/U/SLES-02807.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02807.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02424.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 198,
+      "sha256": "62DC669426DA40C1D1A14F847A20FE984344C6DFA6D71DCCA1FF74E07BBF6EA5",
+      "serials": [
+        "SLPS-02424"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Klaymen Gun-Hockey",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/K/SLPS-02424.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02424.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Each complete block independently matched against modern official code patterns, including unchanged static instructions and value choices represented by Option/OptionRange placeholders. Exact serial is in the source header and confirmed independently by PSXDataCenter. Current catalog has no pack targeting this serial; full pack and per-serial duplicate gates also apply."
+    }
+  ]
+}

@@ -1,0 +1,326 @@
+{
+  "batchId": "batch-009",
+  "verifiedAt": "2026-10-08T13:43:43Z",
+  "entries": [
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00100.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 203101,
+      "sha256": "AA42BED37A79CB13BF0841A2F878EC308CAE0384447B5637D084871A617E3AD0",
+      "serials": [
+        "SLUS-00100"
+      ],
+      "blockCount": 2255,
+      "titleOverride": "Blazing Dragons",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/B/SLUS-00100.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLUS-00100.cht",
+      "codeEvidenceNotes": "At 48cf570 the 2255 static selections became 41 Option sections with exactly 2255 values. All old values are preserved exactly. Current master retains those values. This is a format conversion, not a code correction. Selects specific puzzle inventory items across slots 1-41; slot addresses are separate targets and each block is a single 16-bit GameShark write."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCUS-94605.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 26373,
+      "sha256": "EF89BFFBB24BAC5BE93CC7E623CEC04F12DD9F60AF086A38E5F62BD3F5CE84A7",
+      "serials": [
+        "SCUS-94605"
+      ],
+      "blockCount": 264,
+      "titleOverride": "Discworld II - Mortality Bytes!",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/D/SCUS-94605.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SCUS-94605.cht",
+      "codeEvidenceNotes": "At 6595f75475cb389c683e4d9c8fc569a20690ef60 the 264 static selections became 2 Option sections with 264 option values. All 264 old values are preserved exactly. Current master retains those values. This is a format conversion, not a code correction. Item-selection codes for Rincewind's first and second inventory slots; the choices are explicitly titled and target the same game mechanic with distinct item values."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01011.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 19270,
+      "sha256": "1276D31E27078C0B89025703AC81FB38B6EA5D8281607FEDF5CEF73427D73FC5",
+      "serials": [
+        "SLUS-01011"
+      ],
+      "blockCount": 171,
+      "titleOverride": "Front Mission 3",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/F/SLUS-01011.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLUS-01011.cht",
+      "codeEvidenceNotes": "At 6595f75475cb389c683e4d9c8fc569a20690ef60, the static file expanded to 3641 sections/3844 raw lines/40080 option values. All 327 static lines remain represented (293 direct and 34 as Option values). At b45512a only labels changed in 304 option lists; no code values, section membership, or code metadata changed. No evidence of actual corrections to the original static codes. The title is a tactical RPG with pilots and customizable Wanzers; blocks explicitly name pilots/allies/enemies and battle skills, money, mission state, and unit attributes."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00861.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 1479,
+      "sha256": "8D2BD1296F744EDEEFEE5EDDE4AA4298AB155F21A3671A07C7E8E93D6283312D",
+      "serials": [
+        "SLUS-00861"
+      ],
+      "blockCount": 16,
+      "titleOverride": "NFL Blitz 2000",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/N/SLUS-00861.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLUS-00861.cht",
+      "codeEvidenceNotes": "16 entries for home/away scores across quarters, converted upstream into eight OptionRange 0:99 entries. One same-value code `801AC570 00000063` has an address/value collision with SLES-02992 Silent Bomber, an unrelated game; not a duplicate effect and should not disqualify. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01146.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 1480,
+      "sha256": "B0EA73F9DF85FFA612DDB7C62D7B62730990F0831E225F8BC8A7D71B302E54D0",
+      "serials": [
+        "SLUS-01146"
+      ],
+      "blockCount": 16,
+      "titleOverride": "NFL Blitz 2001",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/N/SLUS-01146.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLUS-01146.cht",
+      "codeEvidenceNotes": "16 entries for home/away scores across quarters, converted upstream into eight OptionRange 0:99 entries; no current exact-line overlap. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02348.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 537,
+      "sha256": "8E95AB23548E2E37118277EB50888B430F925A6D0E5BA979A0A11FA90B712282",
+      "serials": [
+        "SLPS-02348"
+      ],
+      "blockCount": 5,
+      "titleOverride": "20-seiki Striker Retsuden - The 20th Century's Real Strikers",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/0-9/SLPS-02348.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLPS-02348.cht",
+      "codeEvidenceNotes": "5 entries: four score values (converted upstream to OptionRange 0:9) plus a distinct 1-minute match code; no current exact-line overlap. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00190.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 389,
+      "sha256": "FC419120D2084F0B8D54C34C208B8863409DE00C8E2DDC16F164E22495D48537",
+      "serials": [
+        "SLES-00190"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Actua Soccer - Club Edition",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/A/SLES-00190.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLES-00190.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9; no internal address conflict. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-01645.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 350,
+      "sha256": "B534A2A5F126B6E1D47DA5AB5D294A6D6925C05125A023215AC199462381906C",
+      "serials": [
+        "SLES-01645"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Actua Soccer 3",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/A/SLES-01645.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLES-01645.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9; no current exact-line overlap. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCUS-94502.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 431,
+      "sha256": "22FBD4625537CAD8831F5D7C8CC19EDFF7C498AB985791EB4107D1804AE339F8",
+      "serials": [
+        "SCUS-94502"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Adidas Power Soccer",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/A/SCUS-94502.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SCUS-94502.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9. Identical code pack to SLES-00189, keep one region only. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00918.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 411,
+      "sha256": "808B4AE99243A96A2804A2715FF2BC36E2DDF2B79832B396DF344F7AC908A0C1",
+      "serials": [
+        "SLES-00918"
+      ],
+      "blockCount": 4,
+      "titleOverride": "FIFA - Rumbo al Mundial 98",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/F/SLES-00918.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLES-00918.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9. Apparent address/value overlap with Japanese FIFA World Cup 98 data is a different game/release (shared EA engine), not a same-game duplicate; retain as a new title pack. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01419.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 352,
+      "sha256": "31ECB5BB1F02543D11FE32C664338AA6F967E6F5EA6792FA6A058B5D8B05BA34",
+      "serials": [
+        "SLPS-01419"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Formation Soccer '98 - Ganbare Nippon in France",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/F/SLPS-01419.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLPS-01419.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9; no current exact-line overlap. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00108.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 371,
+      "sha256": "1FC79F5EFF6A94BE0300550805CCB71077AD964A89FC8B0E6529C06A596F1673",
+      "serials": [
+        "SLUS-00108"
+      ],
+      "blockCount": 4,
+      "titleOverride": "HardBall 5",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/H/SLUS-00108.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLUS-00108.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9; no current exact-line overlap. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00426.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 419,
+      "sha256": "839023F958C8C172A13DDDB8892812B85E164F6F64C830A72E0EE34C1B1F4C9F",
+      "serials": [
+        "SLPS-00426"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Magic Johnson to Kareem Abdul-Jabbar no Slam 'n Jam '96",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/S/SLPS-00426.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLPS-00426.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:99; code addresses are independently corroborated by PSX DataCenter ACTION REPLAY CODES. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00188.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 383,
+      "sha256": "93E616512078F341DE7AF95BD43A5FE5264B23D157E99D755DF92E7781720FA6",
+      "serials": [
+        "SLPS-00188"
+      ],
+      "blockCount": 4,
+      "titleOverride": "NBA Power Dunkers",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/N/SLPS-00188.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLPS-00188.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:100; no current exact-line overlap. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00079.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 407,
+      "sha256": "B943C3B47CFEB7E4FBE4BF9D89425699D5567EB4719BBA52CFFBF66A6852D85E",
+      "serials": [
+        "SLES-00079"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Onside Complete Soccer",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/O/SLES-00079.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLES-00079.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9. Identical code pack to SLPS-01062; keep one region only. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00201.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 330,
+      "sha256": "32E2663232D9E227CFA57DA8E162A2F9A300A7838A48C38A2D6B8E5AFDF7CCEB",
+      "serials": [
+        "SLES-00201"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Pitball",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/P/SLES-00201.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLES-00201.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9. Identical code pack to SLUS-00146; keep one region only. PSX DataCenter documents those exact addresses as GameShark score modifiers and attributes its listed codes to GLADIATOR. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-01203.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 353,
+      "sha256": "847957D88C1AA649DB5F48C77B9E659868594EDDC2327AE225D93565B6199413",
+      "serials": [
+        "SLES-01203"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Puma Street Soccer",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/P/SLES-01203.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLES-01203.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9; no current exact-line overlap. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00284.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 346,
+      "sha256": "58859CB94539F7AC53F8D35D3921A6CE5DB3EB771D767AA686F62D07B41FBEA1",
+      "serials": [
+        "SLES-00284"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Space Jam",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/S/SLES-00284.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLES-00284.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:99; no internal address conflict. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00127.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 369,
+      "sha256": "57E1F4EFF8C45A2D9850738D8464DF6118722731A6BF26027BB2C333431ED0A2",
+      "serials": [
+        "SLPS-00127"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Striker - World Cup Premiere Stage",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/S/SLPS-00127.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SLPS-00127.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9; no current exact-line overlap. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-01700.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 403,
+      "sha256": "7982494CF7F497CDE0C3435BB8031A03E1662CAAB4E89ECACC7F6A7799005ACB",
+      "serials": [
+        "SCES-01700"
+      ],
+      "blockCount": 4,
+      "titleOverride": "This Is Football",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/T/SCES-01700.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/cheats/SCES-01700.cht",
+      "codeEvidenceNotes": "4 score-value entries; modern upstream only consolidates into OptionRange 0:9 (including ASCII-looking 2D3? at address 80088EF0), no gameplay correction. Full unchanged static source; distinct target serial and complete pack passes current duplicate checks."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-08T13:30:19Z",
+  "generatedAt": "2026-10-08T13:43:43Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -316,6 +316,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
+    },
+    {
+      "id": "chtdb-static-slps-02348-82668c3e",
+      "title": "20-seiki Striker Retsuden - The 20th Century's Real Strikers",
+      "serials": [
+        "SLPS-02348"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\9, Select Home Team Score\\0, Select Away Team Score\\9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-02348.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-02348.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 5
     },
     {
       "id": "chtdb-cheats-scus-94508-cht",
@@ -1450,6 +1466,38 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-static-sles-00190-b6bd5b15",
+      "title": "Actua Soccer - Club Edition",
+      "serials": [
+        "SLES-00190"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\0, Select Home Team Score\\9, Select Away Team Score\\0",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00190.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00190.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-static-sles-01645-0def6e8e",
+      "title": "Actua Soccer 3",
+      "serials": [
+        "SLES-01645"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Select Score\\9, P1 Select Score\\0, P2 Select Score\\9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-01645.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-01645.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-sles-04108-cht",
       "title": "Adiboo & Paziral's Secret",
       "serials": [
@@ -1464,6 +1512,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
+    },
+    {
+      "id": "chtdb-static-scus-94502-f8b11408",
+      "title": "Adidas Power Soccer",
+      "serials": [
+        "SCUS-94502"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\9 Goals, Select Home Team Score\\0 Goals, Select Away Team Score\\9 Goals",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94502.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94502.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slps-03510-cht",
@@ -8758,6 +8822,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 22
+    },
+    {
+      "id": "chtdb-static-slus-00100-29dfe1e2",
+      "title": "Blazing Dragons",
+      "serials": [
+        "SLUS-00100"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select named puzzle inventory items in slots 1-41; enable one item choice per slot.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00100.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00100.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2255
     },
     {
       "id": "chtdb-cheats-sles-04067-cht",
@@ -20045,6 +20125,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-static-scus-94605-31d8f90a",
+      "title": "Discworld II - Mortality Bytes!",
+      "serials": [
+        "SCUS-94605"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Rincewind's first and second inventory items; enable one item choice per slot.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94605.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94605.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 264
+    },
+    {
       "id": "libretro-ps1-curated-sles-02064",
       "title": "Discworld Noir",
       "serials": [
@@ -26730,6 +26826,22 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-static-sles-00918-5f46a7b8",
+      "title": "FIFA - Rumbo al Mundial 98",
+      "serials": [
+        "SLES-00918"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Away Team Score\\0 Goals, Select Away Team Score\\9 Goals, Select Home Team Score\\0 Goals",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00918.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00918.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-fifa-2000-europe-game-buster-cht",
       "title": "FIFA 2000",
       "serials": [
@@ -28943,6 +29055,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-static-slps-01419-59b3bb49",
+      "title": "Formation Soccer '98 - Ganbare Nippon in France",
+      "serials": [
+        "SLPS-01419"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Score 9, P1 Score 0, P2 Score 9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01419.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-01419.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-formula-1-world-game-buster-cht",
       "title": "Formula 1",
       "serials": [
@@ -30001,6 +30129,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
+    },
+    {
+      "id": "chtdb-static-slus-01011-4556d0e3",
+      "title": "Front Mission 3",
+      "serials": [
+        "SLUS-01011"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Mission win shortcut, pilot and ally HP/AP, skills and money; includes individual-pilot and all-allies options.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-01011.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-01011.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 171
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-frontschweine-germany-game-buster-cht",
@@ -34793,6 +34937,22 @@
       "description": "Select Home Team Score\\0, Select Home Team Score\\50, Select Away Team Score\\0",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00651.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00651.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-static-slus-00108-d9f30596",
+      "title": "HardBall 5",
+      "serials": [
+        "SLUS-00108"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Select Score\\9, P1 Select Score\\0, P2 Select Score\\9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00108.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00108.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 4
@@ -45652,6 +45812,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-static-slps-00426-9c7e2d0c",
+      "title": "Magic Johnson to Kareem Abdul-Jabbar no Slam 'n Jam '96",
+      "serials": [
+        "SLPS-00426"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\99, Select Home Team Score\\0, Select Away Team Score\\99",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-00426.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-00426.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-scps-10135-cht",
       "title": "Magical Dice Kids",
       "serials": [
@@ -54242,6 +54418,22 @@
       "blockCount": 5
     },
     {
+      "id": "chtdb-static-slps-00188-7d35e2e3",
+      "title": "NBA Power Dunkers",
+      "serials": [
+        "SLPS-00188"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\100, Select Home Team Score\\0, Select Away Team Score\\100",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-00188.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-00188.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-nba-pro-98-europe-game-buster-cht",
       "title": "NBA Pro 98",
       "serials": [
@@ -55291,6 +55483,38 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 6
+    },
+    {
+      "id": "chtdb-static-slus-00861-bcda94a2",
+      "title": "NFL Blitz 2000",
+      "serials": [
+        "SLUS-00861"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Home Team Score 0\\1st Quarter, Home Team Score 0\\2nd Quarter, Home Team Score 0\\3rd Quarter",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00861.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00861.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 16
+    },
+    {
+      "id": "chtdb-static-slus-01146-469e4719",
+      "title": "NFL Blitz 2001",
+      "serials": [
+        "SLUS-01146"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Home Team Score 0\\1st Quarter, Home Team Score 0\\2nd Quarter, Home Team Score 0\\3rd Quarter",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-01146.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-01146.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 16
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-nfl-full-contact-usa-gameshark-cht",
@@ -58281,6 +58505,22 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-static-sles-00079-f748dfc3",
+      "title": "Onside Complete Soccer",
+      "serials": [
+        "SLES-00079"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 (Left Side) Select Score\\9, P1 (Left Side) Select Score\\0, P2 (Right Side) Select Score\\9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00079.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00079.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-slps-02814-cht",
       "title": "Ooedo Fuusui Ingaritsu - Hanabi 2",
       "serials": [
@@ -60686,6 +60926,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-static-sles-00201-330b1500",
+      "title": "Pitball",
+      "serials": [
+        "SLES-00201"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Team 1 Score 9, Team 1 Score 0, Team 2 Score 9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00201.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00201.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-sles-00837-cht",
       "title": "Pitfall 3D - Beyond the Jungle",
       "serials": [
@@ -63063,6 +63319,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-static-sles-01203-6b736ca5",
+      "title": "Puma Street Soccer",
+      "serials": [
+        "SLES-01203"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Select Score\\9, P1 Select Score\\0, P2 Select Score\\9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-01203.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-01203.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slps-02805-cht",
@@ -75852,6 +76124,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-static-sles-00284-ca39bb93",
+      "title": "Space Jam",
+      "serials": [
+        "SLES-00284"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Tune Squad Score 99, Tune Squad Score 0, Monstars Score 99",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00284.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLES-00284.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-static-slus-00243-d4839a03",
       "title": "Space Jam",
       "serials": [
@@ -79636,6 +79924,22 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-static-slps-00127-cebbe29c",
+      "title": "Striker - World Cup Premiere Stage",
+      "serials": [
+        "SLPS-00127"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Select Score\\9, P1 Select Score\\0, CPU Select Score\\9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-00127.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-00127.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-striker-96-usa-europe-gameshark-cht",
       "title": "Striker 96",
       "serials": [
@@ -83103,6 +83407,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-static-sces-01700-62091b40",
+      "title": "This Is Football",
+      "serials": [
+        "SCES-01700"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\9 Goals, Select Home Team Score\\0 Goals, Select Away Team Score\\9 Goals",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCES-01700.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCES-01700.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-sces-02269-cht",

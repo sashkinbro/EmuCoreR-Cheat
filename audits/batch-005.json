@@ -1,0 +1,401 @@
+{
+  "batchId": "batch-005",
+  "verifiedAt": "2026-10-08T13:03:08Z",
+  "entries": [
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-00746-a9446eb7.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 1098,
+      "sha256": "525CD22F7ABCE91C5703161BA843AAF216C60F0D25ACB4E9745CA0FB1826B52A",
+      "serials": [
+        "SLES-00746"
+      ],
+      "blockCount": 6,
+      "titleOverride": "Ian Livingstone's Deathtrap Dungeon",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/I/SLES-00746.html",
+      "sourcePath": "cht/Sony - PlayStation/Ian Livingstone's Deathtrap Dungeon (USA, Europe) (Game Buster).cht",
+      "sourceSizeBytes": 6334,
+      "sourceSha256": "13E6C9B6A3AE2AAEAD3726C4FA2E5B0B6740649514BA05DAD766721441DBB15D",
+      "retainedSourceBlockIndices": [
+        1,
+        2,
+        3,
+        49,
+        52,
+        55
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        50,
+        51,
+        53,
+        54,
+        56
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "84b1e39aa2ed16770d4266424bf44a7c50b5ce32",
+      "codeEvidenceUrl": "https://www.mogelpower.de/cheats/Deathtrap-Dungeon_GB-PSX-PAL_9129.html",
+      "codeEvidenceNotes": "Independent regional verification: source-authored published list explicitly identifies SLES00746 and all six retained blocks. PSXDataCenter confirms PAL serial and corroborates static source blocks. Adapted bytes derive solely from pinned CC-BY-SA libretro source; no code words changed. ROM-Version references concern original cheat-device firmware. Increase-effect alternatives differ functionally from previously cataloged infinite-effect codes; enable one alternative at a time."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-02605-ae907697.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 674,
+      "sha256": "A35086AE855928E8CFBEE93711F41BB97D5876BE21CDC2E05BD79F3A37C13FC0",
+      "serials": [
+        "SLES-02605"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Colin McRae Rally 2.0",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/C/SLES-02605.html",
+      "sourcePath": "cht/Sony - PlayStation/Colin McRae Rally 2.0 (USA, Europe) (Game Buster).cht",
+      "sourceSizeBytes": 566,
+      "sourceSha256": "1A7A2F0AA5254E708A1649E0A06DEE5A2EA6DC104984EB69D3D77D183FC5A13D",
+      "retainedSourceBlockIndices": [
+        0,
+        1,
+        4
+      ],
+      "excludedIncompleteSourceBlockIndices": [],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        2,
+        3
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "84b1e39aa2ed16770d4266424bf44a7c50b5ce32",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90621",
+      "codeEvidenceNotes": "Exact PAL-M5 SLES-02605 page corroborates all source blocks and code authors, including PAL2NTSC, Y-Fix and DriveThruWalls. Broad USA/Europe source filename is narrowed to proven PAL serial."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-10976.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 388,
+      "sha256": "62F327297ABF1287310D01A9ADA2B9204FBA99BF2E1CEB32039DC607702F74B2",
+      "serials": [
+        "SLES-10976"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Resident Evil 2",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-10976.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-10976.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-02532.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 475,
+      "sha256": "455EA6020D2DCFD95BDAEDB4CED3AD1F6B7E00951EF50A5294B420DFFD46C374",
+      "serials": [
+        "SLES-02532"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Resident Evil 3 - Nemesis",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02532.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02532.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-01258.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 190,
+      "sha256": "3A5270FF3B02CF042B5503537EAC66F3A100D76453A75668CAA9169EA500A1C6",
+      "serials": [
+        "SLES-01258"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Alundra",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-01258.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-01258.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-00344.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 242,
+      "sha256": "C9D8409D2D86DA76E813B57B22C0A4417A58C8AA2D76860629A57C2650BF5620",
+      "serials": [
+        "SCES-00344"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Crash Bandicoot",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SCES-00344.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SCES-00344.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCPS-10031.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 241,
+      "sha256": "01BF86432FB04E8A887428BB6F4FA33E6731B48F14C72CFB78AF2B04CBD37880",
+      "serials": [
+        "SCPS-10031"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Crash Bandicoot",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SCPS-10031.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SCPS-10031.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-02208.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 281,
+      "sha256": "CCAE5E35110EF7EF45D71D31861494D19456F8C62742C23F1905889AF875E72A",
+      "serials": [
+        "SLES-02208"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Dino Crisis",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02208.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02208.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-02210.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 280,
+      "sha256": "674364B91A97B6A951AA75778B7F0A5FF4A0386E129AF403A77577DB7C7825B5",
+      "serials": [
+        "SLES-02210"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Dino Crisis",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02210.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02210.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-02211.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 280,
+      "sha256": "80C3B3F6381F2BFE48129C5BAB0BA4D3B74268A28455004A4257C44D334742D5",
+      "serials": [
+        "SLES-02211"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Dino Crisis",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02211.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02211.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-03225.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 196,
+      "sha256": "356FD26F45A86E701173AFF4459A7686022379975705219577ACB182C126720C",
+      "serials": [
+        "SLES-03225"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Dino Crisis 2",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-03225.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-03225.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-03398.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 194,
+      "sha256": "26F5A42A8524A7859B301522F8F2760F1E47D939FB89FB417095422D55F0344D",
+      "serials": [
+        "SLES-03398"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Disney-Pixar Toy Story Racer",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-03398.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-03398.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLPS-02613.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 252,
+      "sha256": "2DDF5F791B5C35F594201882C1185FD51AD5C2CB6C042AD048454131C5DC2328",
+      "serials": [
+        "SLPS-02613"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Driver - Sennyuu! Car Chase Daisakusen",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLPS-02613.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLPS-02613.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLUS-00842.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 241,
+      "sha256": "C24AB52BEF66CAFF78E15F6562A6C67CE70D6C0CB7BFCFCE01E97187A91020AE",
+      "serials": [
+        "SLUS-00842"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Driver - You Are the Wheelman",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLUS-00842.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLUS-00842.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-02985.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 220,
+      "sha256": "007121EA2FECECBCC2B3AFF38F1F301BDA1697D3C1A1578DC34E1FC080CF5C85",
+      "serials": [
+        "SLES-02985"
+      ],
+      "blockCount": 1,
+      "titleOverride": "En Busca del Valle Encantado - El Retorno al Gran Valle",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02985.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02985.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-02974.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 177,
+      "sha256": "BF7A88252F86499246CBC2C0881ADAB14D9914372F2652BEB529D7583CDC9C13",
+      "serials": [
+        "SLES-02974"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Grinch, The",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02974.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02974.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-01090.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 229,
+      "sha256": "EF67BA76BDF68A96C97A89BBB3D8F8AAF2AC47E4AEFDFD0EE92C7095A644F08C",
+      "serials": [
+        "SLES-01090"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Skullmonkeys",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-01090.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-01090.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-00644.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 240,
+      "sha256": "B320810E5DDB36A54269723D0892EF442D3A9444F8C9C04EC1720A760EEB1642",
+      "serials": [
+        "SLES-00644"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Star Wars - Rebel Assault II - The Hidden Empire",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-00644.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-00644.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-01174.cht",
+      "source": "duckstation/chtdb",
+      "revision": "aa70de735d791639a210faa52ee974de61a10347",
+      "sizeBytes": 192,
+      "sha256": "DE8B75F56E45711D9CED85F5518B8C00A012248C7F62F55DC08432C9366930DD",
+      "serials": [
+        "SCES-01174"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Wild Arms",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SCES-01174.cht",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SCES-01174.cht",
+      "codeEvidenceNotes": "Source authors identify the exact target release and describe the patch. Whole raw source file retained, including conditional terminators and original metadata. Core compatibility: repository README identifies a DuckStation-compatible PS1 core; pinned duckstation/chtdb cheat-format.txt documents A7 and block conditionals."
+    }
+  ]
+}

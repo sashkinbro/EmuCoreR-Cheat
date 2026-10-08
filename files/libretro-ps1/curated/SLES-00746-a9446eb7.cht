@@ -1,0 +1,42 @@
+# Ian Livingstone's Deathtrap Dungeon (SLES-00746)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Ian%20Livingstone%27s%20Deathtrap%20Dungeon%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht
+# Authors: UL1, Nachbrenner, DiamondCutter, libretro-database contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D0011D32 AC24
+30011D32 0020
+D0028B2A AC24
+30028B2A 0020
+D009595E AC24
+3009595E 0020
+
+[Y-Fix Startmenu]
+D00137FC 0010
+800137FC 0000
+D002A5F4 0010
+8002A5F4 0000
+
+[Shift screen up/down (Press Select & Up/Down Pad 2) (ROM-Version 2.2 or higher required)]
+50000234 5FAE
+80097E80 0000
+D00C24BA FFEE
+11097EBC 0001
+D00C24BA FFBE
+10097EBC 0001
+
+[Spells increase (Note)]
+D00635D2 0062
+800635C4 0001
+
+[Potions and charms increase (Note)]
+D002DA2A 0062
+8002DA1C 0001
+
+[Ammo increases (Note)]
+D0063092 0043
+80063084 0001
+D007E404 0030
+8002E3F4 0001

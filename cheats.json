@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-08T12:50:37Z",
+  "generatedAt": "2026-10-08T13:03:08Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -2729,6 +2729,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-01135.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-patches-sles-01258-cht",
+      "title": "Alundra",
+      "serials": [
+        "SLES-01258"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-01258.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-01258.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
       "blockCount": 1
     },
     {
@@ -14197,6 +14213,24 @@
       "blockCount": 5
     },
     {
+      "id": "libretro-ps1-novel-sles-02605-ae907697",
+      "title": "Colin McRae Rally 2.0",
+      "serials": [
+        "SLES-02605"
+      ],
+      "authors": [
+        "UL1",
+        "bongsan",
+        "libretro-database contributors"
+      ],
+      "description": "PAL2NTSC, Y-Fix, DriveThruWalls (Press Select) ROM-Version 2.0 or higher required",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-02605-ae907697.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Colin%20McRae%20Rally%202.0%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 3
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-college-slam-usa-gameshark-cht",
       "title": "College Slam",
       "serials": [
@@ -15369,6 +15403,38 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 16
+    },
+    {
+      "id": "chtdb-patches-sces-00344-cht",
+      "title": "Crash Bandicoot",
+      "serials": [
+        "SCES-00344"
+      ],
+      "authors": [
+        "The Cutting Room Floor"
+      ],
+      "description": "Unused Level Stormy Ascent",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SCES-00344.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SCES-00344.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-patches-scps-10031-cht",
+      "title": "Crash Bandicoot",
+      "serials": [
+        "SCPS-10031"
+      ],
+      "authors": [
+        "The Cutting Room Floor"
+      ],
+      "description": "Unused Level Stormy Ascent",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SCPS-10031.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SCPS-10031.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
     },
     {
       "id": "chtdb-patches-scus-94900-cht",
@@ -19511,6 +19577,54 @@
       "blockCount": 47
     },
     {
+      "id": "chtdb-patches-sles-02208-cht",
+      "title": "Dino Crisis",
+      "serials": [
+        "SLES-02208"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02208.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02208.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-patches-sles-02210-cht",
+      "title": "Dino Crisis",
+      "serials": [
+        "SLES-02210"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02210.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02210.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-patches-sles-02211-cht",
+      "title": "Dino Crisis",
+      "serials": [
+        "SLES-02211"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02211.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02211.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-dino-crisis-world-gameshark-cht",
       "title": "Dino Crisis",
       "serials": [
@@ -19650,6 +19764,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-03224.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-patches-sles-03225-cht",
+      "title": "Dino Crisis 2",
+      "serials": [
+        "SLES-03225"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-03225.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-03225.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
       "blockCount": 1
     },
     {
@@ -21102,6 +21232,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 6
+    },
+    {
+      "id": "chtdb-patches-sles-03398-cht",
+      "title": "Disney-Pixar Toy Story Racer",
+      "serials": [
+        "SLES-03398"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-03398.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-03398.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sces-03538-cht",
@@ -22558,6 +22704,22 @@
       "blockCount": 9
     },
     {
+      "id": "chtdb-patches-slps-02613-cht",
+      "title": "Driver - Sennyuu! Car Chase Daisakusen",
+      "serials": [
+        "SLPS-02613"
+      ],
+      "authors": [
+        "jellysoap"
+      ],
+      "description": "Music fix",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLPS-02613.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLPS-02613.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slus-00842-cht",
       "title": "Driver - You Are the Wheelman",
       "serials": [
@@ -22588,6 +22750,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 33
+    },
+    {
+      "id": "chtdb-patches-slus-00842-cht",
+      "title": "Driver - You Are the Wheelman",
+      "serials": [
+        "SLUS-00842"
+      ],
+      "authors": [
+        "jellysoap"
+      ],
+      "description": "Music fix",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLUS-00842.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLUS-00842.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slus-01161-cht",
@@ -24213,6 +24391,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-patches-sles-02985-cht",
+      "title": "En Busca del Valle Encantado - El Retorno al Gran Valle",
+      "serials": [
+        "SLES-02985"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02985.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02985.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slps-01584-cht",
@@ -33053,6 +33247,22 @@
       "blockCount": 11
     },
     {
+      "id": "chtdb-patches-sles-02974-cht",
+      "title": "Grinch, The",
+      "serials": [
+        "SLES-02974"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02974.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02974.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-grinch-the-usa-europe-game-buster-cht",
       "title": "Grinch, The",
       "serials": [
@@ -36528,6 +36738,25 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 33
+    },
+    {
+      "id": "libretro-ps1-novel-sles-00746-a9446eb7",
+      "title": "Ian Livingstone's Deathtrap Dungeon",
+      "serials": [
+        "SLES-00746"
+      ],
+      "authors": [
+        "UL1",
+        "Nachbrenner",
+        "DiamondCutter",
+        "libretro-database contributors"
+      ],
+      "description": "PAL2NTSC, Y-Fix Startmenu, Shift screen up/down (Press Select & Up/Down Pad 2) (ROM-Version 2.2 or higher required)",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-00746-a9446eb7.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Ian%20Livingstone%27s%20Deathtrap%20Dungeon%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 6
     },
     {
       "id": "chtdb-cheats-slps-01027-cht",
@@ -65710,6 +65939,22 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-patches-sles-10976-cht",
+      "title": "Resident Evil 2",
+      "serials": [
+        "SLES-10976"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode, Skip Door Transition",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-10976.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-10976.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 2
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-resident-evil-2-europe-preview-gameshark-cht",
       "title": "Resident Evil 2",
       "serials": [
@@ -65883,6 +66128,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
+    },
+    {
+      "id": "chtdb-patches-sles-02532-cht",
+      "title": "Resident Evil 3 - Nemesis",
+      "serials": [
+        "SLES-02532"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode, Skip Door Transition",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02532.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-02532.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-resident-evil-3-nemesis-demo-usa-europe-gameshark-cht",
@@ -72274,6 +72535,22 @@
       "blockCount": 8
     },
     {
+      "id": "chtdb-patches-sles-01090-cht",
+      "title": "Skullmonkeys",
+      "serials": [
+        "SLES-01090"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-01090.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-01090.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-skullmonkeys-usa-europe-game-buster-cht",
       "title": "Skullmonkeys",
       "serials": [
@@ -77251,6 +77528,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 6
+    },
+    {
+      "id": "chtdb-patches-sles-00644-cht",
+      "title": "Star Wars - Rebel Assault II - The Hidden Empire",
+      "serials": [
+        "SLES-00644"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-00644.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SLES-00644.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-star-wars-rebel-assault-ii-the-hidden-empire-spanish-game-buster-cht",
@@ -89642,6 +89935,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 15
+    },
+    {
+      "id": "chtdb-patches-sces-01174-cht",
+      "title": "Wild Arms",
+      "serials": [
+        "SCES-01174"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/patches/SCES-01174.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/patches/SCES-01174.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; scripts MIT",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-scps-10089-cht",

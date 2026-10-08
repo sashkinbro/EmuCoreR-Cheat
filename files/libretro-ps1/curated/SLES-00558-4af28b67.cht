@@ -1,0 +1,60 @@
+# Descent II (SLES-00558)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Descent%20II%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: UL1, Nachbrenner, libretro-database contributors / original code authors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+300967C6 0020
+
+[Y-Screen adjust (Press Select & Left/Right Pad 2) ROM-Version 2.2 or higher required]
+300930A0 0000
+300930D0 0000
+D00EB028 FF7E
+110930D8 0001
+D00EB028 FFDE
+100930D8 0001
+
+[Infinite time to escape]
+800A9272 003B
+
+[All primary weapons]
+800E80D4 FFFF
+
+[All secondary weapons]
+800E80D8 FFFF
+
+[Infinite Concussion-Missiles]
+800E80F0 0063
+
+[Infinite Vulcan and Gauss-ammo]
+800E80DE 0063
+
+[Infinite Homing-Missiles]
+800E80F2 0063
+
+[Infinite Proximity-Bombs]
+800E80F4 0063
+
+[Infinite Short-Missiles]
+800E80F6 0063
+
+[Infinite Mega Missiles]
+800E80F8 0063
+
+[Infinite Flash Missiles]
+800E80FA 0063
+
+[Infinite Smart Bombs]
+800E80FE 0063
+
+[Infinite Mercury Missiles]
+800E8100 0063
+
+[Infinite Earthshakers]
+800E8102 0063
+
+[Start with HighScore]
+D00E8108 0000
+800E8108 FFFF

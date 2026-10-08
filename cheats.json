@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-08T12:45:04Z",
+  "generatedAt": "2026-10-08T12:50:37Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -1093,6 +1093,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 8
+    },
+    {
+      "id": "crashgg-chtdb-cheats-slps-02020-cht",
+      "title": "Ace Combat 3 - Electrosphere",
+      "serials": [
+        "SLPS-02020"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Invincibility against Buildings & Ground, Infinite Missiles, Rapid Missile Fire",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLPS-02020.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLPS-02020.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-ace-combat-3-electrosphere-world-game-buster-cht",
@@ -15741,6 +15758,23 @@
       "blockCount": 8
     },
     {
+      "id": "libretro-ps1-novel-sles-02793-59f44ab4",
+      "title": "Crisis Beat",
+      "serials": [
+        "SLES-02793"
+      ],
+      "authors": [
+        "UL1",
+        "libretro-database contributors / original code authors"
+      ],
+      "description": "PAL2NTSC, Y-Fix, Timer frozen",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-02793-59f44ab4.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Crisis%20Beat%20%28Europe%2C%20Japan%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 9
+    },
+    {
       "id": "chtdb-cheats-slps-01269-cht",
       "title": "Crisis City",
       "serials": [
@@ -18331,6 +18365,24 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 4
+    },
+    {
+      "id": "libretro-ps1-novel-sles-00558-4af28b67",
+      "title": "Descent II",
+      "serials": [
+        "SLES-00558"
+      ],
+      "authors": [
+        "UL1",
+        "Nachbrenner",
+        "libretro-database contributors / original code authors"
+      ],
+      "description": "PAL2NTSC, Y-Screen adjust (Press Select & Left/Right Pad 2) ROM-Version 2.2 or higher required, Infinite time to escape",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-00558-4af28b67.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Descent%20II%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 16
     },
     {
       "id": "chtdb-cheats-slus-00460-cht",
@@ -27565,6 +27617,23 @@
       "blockCount": 14
     },
     {
+      "id": "crashgg-chtdb-cheats-slus-00892-cht",
+      "title": "Final Fantasy VIII",
+      "serials": [
+        "SLUS-00892"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Save Anywhere, Teleport (Press L3 to store location, R3 to warp), Max Gil",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-00892.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-00892.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 113
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-final-fantasy-viii-demo-europe-gameshark-cht",
       "title": "Final Fantasy VIII",
       "serials": [
@@ -36028,6 +36097,23 @@
       "blockCount": 4
     },
     {
+      "id": "crashgg-chtdb-cheats-slus-01559-cht",
+      "title": "Hugo - The Evil Mirror",
+      "serials": [
+        "SLUS-01559"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Infinite Energy Trollerut, 100 Diamonds Trollerut, 100 Diamonds Trollerit",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-01559.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-01559.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 5
+    },
+    {
       "id": "chtdb-cheats-sles-02590-cht",
       "title": "Hugo - The Quest for the Sunstones",
       "serials": [
@@ -37616,6 +37702,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 5
+    },
+    {
+      "id": "crashgg-chtdb-cheats-slus-00775-cht",
+      "title": "Irritating Stick",
+      "serials": [
+        "SLUS-00775"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Infinite Lives, Infinite Time",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-00775.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-00775.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-irritating-stick-usa-gameshark-cht",
@@ -47788,6 +47891,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 63
+    },
+    {
+      "id": "crashgg-chtdb-cheats-sles-01734-cht",
+      "title": "Metal Gear Solid",
+      "serials": [
+        "SLES-01734"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Infinite Vida, Maxima vida, Infinite Ammo SOCOM",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLES-01734.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLES-01734.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 41
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-metal-gear-solid-demo-europe-japan-game-buster-cht",
@@ -58684,6 +58804,23 @@
       "blockCount": 8
     },
     {
+      "id": "crashgg-chtdb-cheats-slus-01042-cht",
+      "title": "Parasite Eve II",
+      "serials": [
+        "SLUS-01042"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Infinite + Max HP, Infinite + Max MP, Max BP",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-01042.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-01042.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 38
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-parasite-eve-ii-italy-game-buster-cht",
       "title": "Parasite Eve II",
       "serials": [
@@ -66093,6 +66230,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 6
+    },
+    {
+      "id": "crashgg-chtdb-cheats-slps-00150-cht",
+      "title": "Ridge Racer Revolution",
+      "serials": [
+        "SLPS-00150"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Have All Cars, Miniature Cars, During the race other cars stop",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLPS-00150.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLPS-00150.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-ridge-racer-revolution-world-game-buster-cht",
@@ -87166,6 +87320,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 6
+    },
+    {
+      "id": "crashgg-chtdb-cheats-slus-00940-cht",
+      "title": "Vandal Hearts II",
+      "serials": [
+        "SLUS-00940"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Infinite Money, Enemies Can Only Move Once, Infinite HP",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-00940.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-00940.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 22
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-vandal-hearts-ii-usa-europe-gameshark-cht",

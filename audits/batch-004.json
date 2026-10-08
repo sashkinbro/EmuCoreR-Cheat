@@ -1,0 +1,207 @@
+{
+  "batchId": "batch-004",
+  "verifiedAt": "2026-10-08T12:50:37Z",
+  "entries": [
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00892.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 13235,
+      "sha256": "747DB45E9FFD262DD68BAD3F00901C8DFC9E570A97A2C87F1B3C51744B508BDB",
+      "serials": [
+        "SLUS-00892"
+      ],
+      "blockCount": 113,
+      "titleOverride": "Final Fantasy VIII",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/F/SLUS-00892.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-01734.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 3144,
+      "sha256": "0AFF6EB5A13A627109FF630B589077DAB3EB3BFCBB8CB3AAF32373D15B62F88B",
+      "serials": [
+        "SLES-01734"
+      ],
+      "blockCount": 41,
+      "titleOverride": "Metal Gear Solid",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/M/SLES-01734.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01042.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 4143,
+      "sha256": "2F5A7123A1F3604011B8FD1B11C6F55A8CC7E2C6E88253F8A35CE07BC5306163",
+      "serials": [
+        "SLUS-01042"
+      ],
+      "blockCount": 38,
+      "titleOverride": "Parasite Eve II",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/P/SLUS-01042.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00940.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 2004,
+      "sha256": "69B3A8A844D1BDCEF513E7B24B927A8672347D4C3BE53D6FFD6C9B1FA6CA5512",
+      "serials": [
+        "SLUS-00940"
+      ],
+      "blockCount": 22,
+      "titleOverride": "Vandal Hearts II",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/V/SLUS-00940.html"
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-00558-4af28b67.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 1281,
+      "sha256": "E63DAE7403D26D6E1A99645767F6BF242A6FC2348C29A4372D9262B9B4B66CE1",
+      "serials": [
+        "SLES-00558"
+      ],
+      "blockCount": 16,
+      "titleOverride": "Descent II",
+      "serialEvidenceUrl": "https://gamehacking.org/game/90764",
+      "sourcePath": "cht/Sony - PlayStation/Descent II (Europe) (Game Buster).cht",
+      "sourceSizeBytes": 2210,
+      "sourceSha256": "D491ED9D1D890918E9EE902BAB75DAFBA9EE2604B55918FC6241685DD785BE86",
+      "retainedSourceBlockIndices": [
+        0,
+        1,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        21
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        19
+      ],
+      "excludedExistingSourceBlockIndices": [
+        2,
+        3,
+        4,
+        20
+      ],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [
+        15
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "bf51c2f7b38d3d443c17334013b75f9c186c004e"
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-02793-59f44ab4.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 975,
+      "sha256": "E58EC3D0DFD5AA5A61656E46A383C816DE7A2749755B8FEF5DED6ADC15B1FEA9",
+      "serials": [
+        "SLES-02793"
+      ],
+      "blockCount": 9,
+      "titleOverride": "Crisis Beat",
+      "serialEvidenceUrl": "https://gamehacking.org/game/90673",
+      "sourcePath": "cht/Sony - PlayStation/Crisis Beat (Europe, Japan) (Game Buster).cht",
+      "sourceSizeBytes": 1195,
+      "sourceSha256": "F4FF35D9A4DE966E69BA840E7F2E14EF84138621272A14FFE2FB05D9AFFBC988",
+      "retainedSourceBlockIndices": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0,
+        1
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "bf51c2f7b38d3d443c17334013b75f9c186c004e"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01559.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 498,
+      "sha256": "98039D4A7EEAF44915B14B150FE88A23EC6C0BDEDF5576E55EA72810AFB21008",
+      "serials": [
+        "SLUS-01559"
+      ],
+      "blockCount": 5,
+      "titleOverride": "Hugo - The Evil Mirror",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/H/SLUS-01559.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02020.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 1785,
+      "sha256": "9984425BA880D1B9BC8D859D2172F63A40D7E7E3009EC6C2AACF10A7AF0A627E",
+      "serials": [
+        "SLPS-02020"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Ace Combat 3 - Electrosphere",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/A/SLPS-02020.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00150.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 345,
+      "sha256": "F3CAD9FBE32205607A3883780B542560C45FCAC116E40EA5729C88C7E57622BD",
+      "serials": [
+        "SLPS-00150"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Ridge Racer Revolution",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/R/SLPS-00150.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00775.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 224,
+      "sha256": "B312B028459680437FB83CB3E6AE955477E37CA8BBFA74E53D20EE83FF59335D",
+      "serials": [
+        "SLUS-00775"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Irritating Stick",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/I/SLUS-00775.html"
+    }
+  ]
+}

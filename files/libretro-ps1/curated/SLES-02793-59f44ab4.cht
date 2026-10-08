@@ -1,0 +1,46 @@
+# Crisis Beat (SLES-02793)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Crisis%20Beat%20%28Europe%2C%20Japan%29%20%28Game%20Buster%29.cht
+# Authors: UL1, libretro-database contributors / original code authors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+80050EAC 0000
+
+[Y-Fix]
+800377CC 0000
+
+[Timer frozen]
+D006676A 2442
+8006676C 0000
+
+[Infinite health]
+D0078772 0043
+80078774 0000
+
+[Infinite lives (See Note)]
+D00716E4 FFFF
+800716EA 0000
+
+[Lives increase (See Note)]
+D00716E6 2442
+800716E4 FFFF
+
+[SuddenDeath all enemies]
+D00852A6 0043
+800852A4 0000
+D00852A6 0043
+800852A6 3402
+
+[HighScore P1]
+D0058920 0000
+80058920 49C0
+D0058920 49C0
+30058922 0023
+
+[HighScore P2]
+D0058924 0000
+80058924 49C0
+D0058924 49C0
+30058926 0023

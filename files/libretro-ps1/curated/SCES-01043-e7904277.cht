@@ -1,0 +1,12 @@
+# Cardinal Syn (SCES-01043)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Cardinal%20Syn%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, DiamondCutter, elend
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Hit Death P1 + P2]
+801946BC 0000
+
+[Camera Zoom (Greater - near, Lower digits - far away)]
+8001D270 F000

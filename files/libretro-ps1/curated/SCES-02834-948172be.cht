@@ -1,0 +1,14 @@
+# Crash Bash (SCES-02834)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Crash%20Bash%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, UL1
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Other players don't win trophies]
+E005C4BD 0001
+3005C4BD 0000
+E005C4BE 0001
+3005C4BE 0000
+E005C4BF 0001
+3005C4BF 0000

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-08T13:15:10Z",
+  "generatedAt": "2026-10-08T13:25:59Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -1808,6 +1808,22 @@
       "blockCount": 6
     },
     {
+      "id": "chtdb-static-slus-01467-b091c912",
+      "title": "Air Hockey",
+      "serials": [
+        "SLUS-01467"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Player score = 99, Opponent score = 0",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-01467.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-01467.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-slps-00269-cht",
       "title": "Air Management '96",
       "serials": [
@@ -2959,6 +2975,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 12
+    },
+    {
+      "id": "chtdb-static-slus-01488-a2ce0535",
+      "title": "American Pool",
+      "serials": [
+        "SLUS-01488"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Select 8-Ball, 9-Ball + Matches\\Max Points, P1 Select 8-Ball, 9-Ball + Matches\\No Points, P2 Select 8-Ball, 9-Ball + Matches\\Max Points",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-01488.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-01488.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 10
     },
     {
       "id": "chtdb-cheats-slps-01108-cht",
@@ -12238,6 +12270,24 @@
       "blockCount": 2
     },
     {
+      "id": "libretro-ps1-novel-sces-01043-e7904277",
+      "title": "Cardinal Syn",
+      "serials": [
+        "SCES-01043"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "DiamondCutter",
+        "elend"
+      ],
+      "description": "1 Hit Death P1 + P2, Camera Zoom (Greater - near, Lower digits - far away)",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCES-01043-e7904277.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Cardinal%20Syn%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-sles-01960-cht",
       "title": "Carmageddon",
       "serials": [
@@ -15063,6 +15113,23 @@
       "blockCount": 7
     },
     {
+      "id": "libretro-novel-sces-00992-cool-boarders-2-camera-modes",
+      "title": "Cool Boarders 2",
+      "serials": [
+        "SCES-00992"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "Nachbrenner"
+      ],
+      "description": "Micromachines cam selectable (Press Select & R1 Pad 2) (ROM-Version 2.0 or higher required), Default cam selectable (Press Select & R2 Pad 2) (ROM-Version 2.0 or higher required)",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCES-00992-a6426edb.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Cool%20Boarders%202%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 2
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-cool-boarders-2-usa-europe-gameshark-cht",
       "title": "Cool Boarders 2",
       "serials": [
@@ -15659,6 +15726,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 12
+    },
+    {
+      "id": "libretro-novel-sces-02834-crash-bash-other-players-no-trophies",
+      "title": "Crash Bash",
+      "serials": [
+        "SCES-02834"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "UL1"
+      ],
+      "description": "Other players don't win trophies",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCES-02834-948172be.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Crash%20Bash%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-crash-bash-usa-europe-gameshark-cht",
@@ -26775,6 +26859,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-static-slus-00269-87dd5737",
+      "title": "FIFA Soccer 97",
+      "serials": [
+        "SLUS-00269"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Time, Select Away Team Score\\9, Select Away Team Score\\0",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00269.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00269.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 8
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-fifa-world-cup-98-france-98-soushuuhen-japan-game-buster-cht",
       "title": "FIFA World Cup 98 - France 98 Soushuuhen",
       "serials": [],
@@ -32006,6 +32106,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-static-slus-00295-52b6821b",
+      "title": "Goal Storm '97",
+      "serials": [
+        "SLUS-00295"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Select Score\\9, P1 Select Score\\0, P2 Select Score\\9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00295.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00295.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-slps-01542-cht",
       "title": "Goiken Muyou II",
       "serials": [
@@ -34584,6 +34700,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-static-slus-00651-fac7f246",
+      "title": "HardBall '99",
+      "serials": [
+        "SLUS-00651"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\0, Select Home Team Score\\50, Select Away Team Score\\0",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00651.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00651.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-sles-00261-cht",
@@ -43794,6 +43926,22 @@
       "blockCount": 18
     },
     {
+      "id": "chtdb-static-sces-01430-499e1b70",
+      "title": "LiberoGrande",
+      "serials": [
+        "SCES-01430"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Goals Home Team 9, Goals Home Team 0, Goal Away Team 9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCES-01430.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCES-01430.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 6
+    },
+    {
       "id": "chtdb-cheats-sces-03254-cht",
       "title": "Liberogrande International",
       "serials": [
@@ -45204,6 +45352,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 9
+    },
+    {
+      "id": "chtdb-static-slus-01584-98c2c460",
+      "title": "Madden NFL 2005",
+      "serials": [
+        "SLUS-01584"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\0, Select Home Team Score\\10, Select Away Team Score\\0",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-01584.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-01584.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-madden-nfl-97-usa-europe-gameshark-cht",
@@ -53822,6 +53986,22 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-static-slus-00267-57f02c70",
+      "title": "NBA Live 97",
+      "serials": [
+        "SLUS-00267"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\100, Select Home Team Score\\0, Select Away Team Score\\100",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00267.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00267.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-nba-live-98-world-gameshark-cht",
       "title": "NBA Live 98",
       "serials": [
@@ -54271,6 +54451,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 15
+    },
+    {
+      "id": "chtdb-static-scus-94172-582de6d3",
+      "title": "NCAA GameBreaker 98",
+      "serials": [
+        "SCUS-94172"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\100, Select Home Team Score\\0, Select Away Team Score\\100",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94172.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94172.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-ncaa-gamebreaker-99-usa-gameshark-cht",
@@ -55018,6 +55214,22 @@
       "blockCount": 24
     },
     {
+      "id": "chtdb-static-scus-94665-010ed40a",
+      "title": "NFL GameDay 2003",
+      "serials": [
+        "SCUS-94665"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\100, Select Home Team Score\\0, Select Away Team Score\\100",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94665.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94665.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-nfl-gameday-2004-usa-gameshark-cht",
       "title": "NFL GameDay 2004",
       "serials": [
@@ -55063,6 +55275,22 @@
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/NFL%20GameDay%2098%20%28USA%29%20%28GameShark%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-static-scus-94234-abafac6b",
+      "title": "NFL GameDay 99",
+      "serials": [
+        "SCUS-94234"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\0, Select Home Team Score\\99, Select Away Team Score\\0",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94234.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94234.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 4
     },
     {
@@ -55379,6 +55607,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-static-scus-94550-235aedc3",
+      "title": "NHL Face Off '97",
+      "serials": [
+        "SCUS-94550"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Home Team Score\\0, Select Away Team Score\\0, Select Home Team Score\\99",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94550.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCUS-94550.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-nhl-faceoff-2000-usa-europe-game-buster-cht",
@@ -57543,6 +57787,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 33
+    },
+    {
+      "id": "chtdb-static-slus-00156-f698e265",
+      "title": "Olympic Soccer",
+      "serials": [
+        "SLUS-00156"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Team 1 Score\\9, Select Team 1 Score\\0, Select Team 2 Score\\0",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00156.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00156.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slus-00148-cht",
@@ -75416,6 +75676,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-static-slus-00243-d4839a03",
+      "title": "Space Jam",
+      "serials": [
+        "SLUS-00243"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Tune Squad Score 99, Tune Squad Score 0, Monstars Score 99",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00243.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00243.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-sles-04126-cht",
       "title": "Space Rider",
       "serials": [
@@ -76852,6 +77128,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 9
+    },
+    {
+      "id": "chtdb-static-slps-00162-4f8e6e50",
+      "title": "Stahlfeder - Tekkou Hikuudan",
+      "serials": [
+        "SLPS-00162"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Energy, Infinite Bombs, Gun Power = 5",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-00162.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLPS-00162.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 10
     },
     {
       "id": "chtdb-cheats-slps-00850-cht",
@@ -85420,6 +85712,22 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-static-sces-01079-78a7780e",
+      "title": "Total NBA 98",
+      "serials": [
+        "SCES-01079"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Points 100, P1 Points 0, P2 Points 100",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCES-01079.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SCES-01079.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-slps-00592-cht",
       "title": "Touge Max - Saisoku Drift Master",
       "serials": [
@@ -88590,6 +88898,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-static-slus-00199-59a0dfe4",
+      "title": "VR Soccer '96",
+      "serials": [
+        "SLUS-00199"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Select Score\\9, P1 Select Score\\0, P1 Select Goal Score\\9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00199.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/14963cdd1459ca25fcde005b350cd00bad2fdb9d/cheats/SLUS-00199.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 8
     },
     {
       "id": "chtdb-cheats-sles-00931-cht",

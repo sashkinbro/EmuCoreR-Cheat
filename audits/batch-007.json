@@ -1,0 +1,415 @@
+{
+  "batchId": "batch-007",
+  "verifiedAt": "2026-10-08T13:25:59Z",
+  "entries": [
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01488.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 1186,
+      "sha256": "4AD4D4C656D6F26F79791E0AA36ADC48EEAE3D5A1F7574F20298EEE73EA20597",
+      "serials": [
+        "SLUS-01488"
+      ],
+      "blockCount": 10,
+      "titleOverride": "American Pool",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/A/SLUS-01488.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01488.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00162.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 830,
+      "sha256": "16174CE793162253F8239CC4AFA7D8A471FA5DF8525D85EA3C75E32B57B8CB83",
+      "serials": [
+        "SLPS-00162"
+      ],
+      "blockCount": 10,
+      "titleOverride": "Stahlfeder - Tekkou Hikuudan",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/S/SLPS-00162.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00162.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00269.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 771,
+      "sha256": "C715623C48C5E2313DDC62061DB8754708B8FA2CB28F4A9117417E0242BD6B82",
+      "serials": [
+        "SLUS-00269"
+      ],
+      "blockCount": 8,
+      "titleOverride": "FIFA Soccer 97",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/F/SLUS-00269.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00269.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00199.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 703,
+      "sha256": "AE95D936DEB916693DF4DBB662DDC8143B30C9E4435A9163D8584E4D5B109298",
+      "serials": [
+        "SLUS-00199"
+      ],
+      "blockCount": 8,
+      "titleOverride": "VR Soccer '96",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/V/SLUS-00199.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00199.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-01430.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 528,
+      "sha256": "7D042FF1A85D5243AA4319547FED3D6827A7AFE0F8CD66E563889EAD785798C8",
+      "serials": [
+        "SCES-01430"
+      ],
+      "blockCount": 6,
+      "titleOverride": "LiberoGrande",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/L/SCES-01430.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01430.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00295.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 384,
+      "sha256": "3239111CFA896FE6015E25CF15EB0EC71D9661BE8E5DEFBDB6434695D19F9A76",
+      "serials": [
+        "SLUS-00295"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Goal Storm '97",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/G/SLUS-00295.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00295.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00651.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 403,
+      "sha256": "538C3D0788D25C03EB53E09003B4CDF02347C4B43293FB9F909FDF6FCB3C9010",
+      "serials": [
+        "SLUS-00651"
+      ],
+      "blockCount": 4,
+      "titleOverride": "HardBall '99",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/H/SLUS-00651.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00651.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01584.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 413,
+      "sha256": "A2D07AC85AB33D56B6408EB61B12CFD23C293D000C91FE49CDD638E9ED42CB6F",
+      "serials": [
+        "SLUS-01584"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Madden NFL 2005",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/M/SLUS-01584.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01584.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00267.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 411,
+      "sha256": "2394A42D9F84F0BD09C40393986043B35E1015DEFFF46DA2B388E65BF1FAA805",
+      "serials": [
+        "SLUS-00267"
+      ],
+      "blockCount": 4,
+      "titleOverride": "NBA Live 97",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/N/SLUS-00267.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00267.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCUS-94172.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 439,
+      "sha256": "93079281E0FDB65607AD62803952913341338409B62039D22D70316B6D76610D",
+      "serials": [
+        "SCUS-94172"
+      ],
+      "blockCount": 4,
+      "titleOverride": "NCAA GameBreaker 98",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/N/SCUS-94172.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94172.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCUS-94665.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 436,
+      "sha256": "F9E84C56AAF52D954C51C1EB60DD669E59675C190AA120226C33AAA3CF6C9F2A",
+      "serials": [
+        "SCUS-94665"
+      ],
+      "blockCount": 4,
+      "titleOverride": "NFL GameDay 2003",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/N/SCUS-94665.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94665.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCUS-94234.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 469,
+      "sha256": "22AB46A3B63973DC11DD77370CDF0CF865C2064F83043F7F88E32B9D8B8D757F",
+      "serials": [
+        "SCUS-94234"
+      ],
+      "blockCount": 4,
+      "titleOverride": "NFL GameDay 99",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/N/SCUS-94234.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94234.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCUS-94550.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 434,
+      "sha256": "166E26876C4BA2D11842A5EA98376C48F45F3DB0C83EC567DD06CC4ED0357F9F",
+      "serials": [
+        "SCUS-94550"
+      ],
+      "blockCount": 4,
+      "titleOverride": "NHL Face Off '97",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/N/SCUS-94550.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94550.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00156.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 400,
+      "sha256": "D7067872DEC2D7BC9C7547C8198C737D2C1BA99091687190CC95A25015FB43A6",
+      "serials": [
+        "SLUS-00156"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Olympic Soccer",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/O/SLUS-00156.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00156.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00243.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 385,
+      "sha256": "57AB63190F69CC37B6147411F04618DB27D70D2A297B2886E46385D9B41511BD",
+      "serials": [
+        "SLUS-00243"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Space Jam",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/S/SLUS-00243.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00243.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-01079.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 327,
+      "sha256": "E293CCF0701BE23E7C78A2DD31F5E43A5F16B5C9A4A5F9033C340084162CF58E",
+      "serials": [
+        "SCES-01079"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Total NBA 98",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/T/SCES-01079.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01079.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01467.cht",
+      "source": "duckstation/chtdb",
+      "revision": "14963cdd1459ca25fcde005b350cd00bad2fdb9d",
+      "sizeBytes": 236,
+      "sha256": "A491E506B82CA057EE7FAF5BF5C27E683AE8F2F422B7318509CA92CB336FFF8F",
+      "serials": [
+        "SLUS-01467"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Air Hockey",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/A/SLUS-01467.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01467.cht",
+      "codeEvidenceNotes": "Whole unchanged static file from the official initial CHTDB commit. Independently matched each complete block against modern official code patterns: explicit score/ship choices became Option/OptionRange placeholders in upstream commit 48cf570; addresses and static effects remain represented. Exact serial is in the source header and independently confirmed by PSXDataCenter. No existing catalog pack targets this serial; global and per-serial normalized duplicate gates also passed."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SCES-01043-e7904277.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 595,
+      "sha256": "D3EE0D2546CF4F808683E6CF578DD7D2E9A74AAAF9F4B1A745C04749EF6D5F88",
+      "serials": [
+        "SCES-01043"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Cardinal Syn",
+      "serialEvidenceUrl": "https://gamehacking.org/game/90554",
+      "sourcePath": "cht/Sony - PlayStation/Cardinal Syn (USA, Europe) (Game Buster).cht",
+      "sourceSizeBytes": 2474,
+      "sourceSha256": "04769BC9F8540BD17E0561477BFBDBF586A618D023BBB7A3ABE18E641AEE00BA",
+      "retainedSourceBlockIndices": [
+        1,
+        20
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        5,
+        6,
+        22,
+        23
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        0,
+        2,
+        3,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        21
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "35619685961d80eaf023a8e314e8c319d976319a",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90554",
+      "codeEvidenceNotes": "Exact PAL SCES-01043 page reproduces 801946BC 0000 (one-hit death for both players, DiamondCutter) and 8001D270 F000 (camera zoom, elend). Existing packs have P1 infinite health, P2 automatically loses, round/unlock and widescreen codes; these two effects are distinct.",
+      "reviewExclusionNotes": "Retain only complete blocks1 and20. Omit all starting-life percentage alternatives, health/unlock/round effects, PAL adjustment, unknown camera behavior and placeholder blocks."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SCES-00992-a6426edb.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 726,
+      "sha256": "48D122C8EE40B2A35E967C76BAC95EEDD257A674144889AF454F3D77C9E00279",
+      "serials": [
+        "SCES-00992"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Cool Boarders 2",
+      "serialEvidenceUrl": "https://gamehacking.org/game/90659",
+      "sourcePath": "cht/Sony - PlayStation/Cool Boarders 2 (USA, Europe) (Game Buster).cht",
+      "sourceSizeBytes": 1093,
+      "sourceSha256": "19CBE7FFBBFAE90D1319D6F674D695C84543EEFC349BBFC57270BEA4E5C3A143",
+      "retainedSourceBlockIndices": [
+        7,
+        8
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "35619685961d80eaf023a8e314e8c319d976319a",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90659",
+      "codeEvidenceNotes": "GameHacking PAL-E page identifies SCES-00992 and directly reproduces both source blocks, with author Nachbrenner: Micromachines cam selectable (`D0058EBC F7FE; 30060554 0002`) and Default cam selectable (`D0058EBC FDFE; 30060554 0001`). The existing SCES-00992 CHTDB block titles/codes cover extra tracks, boards, extra characters, mirror mode, competition timer/placement/ladybirds and freestyle timer/trick points/ladybirds; none set or switch camera mode. Existing source index 7/8 only. Source indices 3-6 (extra tracks/boards/characters/mirror mode) repeat existing effects; index 2 is screen shift/adjustment, index 1 PAL2NTSC, index 0 is helper/compatibility; omit those. The USA filename component is not used to map codes to USA serial SLUS-94358.",
+      "reviewExclusionNotes": "GameHacking PAL-E page identifies SCES-00992 and directly reproduces both source blocks, with author Nachbrenner: Micromachines cam selectable (`D0058EBC F7FE; 30060554 0002`) and Default cam selectable (`D0058EBC FDFE; 30060554 0001`). The existing SCES-00992 CHTDB block titles/codes cover extra tracks, boards, extra characters, mirror mode, competition timer/placement/ladybirds and freestyle timer/trick points/ladybirds; none set or switch camera mode. Existing source index 7/8 only. Source indices 3-6 (extra tracks/boards/characters/mirror mode) repeat existing effects; index 2 is screen shift/adjustment, index 1 PAL2NTSC, index 0 is helper/compatibility; omit those. The USA filename component is not used to map codes to USA serial SLUS-94358."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SCES-02834-948172be.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 586,
+      "sha256": "C149143FF6EE52FD26E194BB79F7C57FF9E4746641942D08388C48A1C4DB0650",
+      "serials": [
+        "SCES-02834"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Crash Bash",
+      "serialEvidenceUrl": "https://gamehacking.org/game/90667",
+      "sourcePath": "cht/Sony - PlayStation/Crash Bash (USA, Europe) (Game Buster).cht",
+      "sourceSizeBytes": 877,
+      "sourceSha256": "5EFE762A0FCC55816DB5B4AC59A8D38FF3729B1E93B5939EC735C84CC579501B",
+      "retainedSourceBlockIndices": [
+        5
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0,
+        1
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "35619685961d80eaf023a8e314e8c319d976319a",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90667",
+      "codeEvidenceNotes": "GameHacking.org identifies this exact entry as Crash Bash PAL-M5, serial SCES-02834, and attributes the exact six raw lines of “Other players don’t win trophies” to UL1. Source block 5 has the same three E005 conditional writes and three 3005 byte writes, in matching order. The existing SCES-02834 CHTDB blocks cover 999 Pogo Painter points, infinite health in events, infinite health, infinite points, warp-room unlocks, and one-trophy win; none prevent other players from winning trophies. The USA CHTDB version has different tournament/battle controls and no same effect. The upstream libretro GameShark entry contains only enable-code and notes blocks. Exclude source blocks 0 and 1 PAL/Y rendering fixes and other repeated blocks (P1 one-trophy condition and time modifiers) because those effects are already in CHTDB; only map to SCES-02834, not the USA serial. GH labels these codes XplorerPro and FX; raw source is E005/3005. E0 is a standard PS1 GameShark 8-bit equal conditional code type (Kodewerx PlayStation code-type reference); the raw source code is supported by the standard code engine. Parent should still do the global semantic-effect check before acceptance.",
+      "reviewExclusionNotes": "GameHacking.org identifies this exact entry as Crash Bash PAL-M5, serial SCES-02834, and attributes the exact six raw lines of “Other players don’t win trophies” to UL1. Source block 5 has the same three E005 conditional writes and three 3005 byte writes, in matching order. The existing SCES-02834 CHTDB blocks cover 999 Pogo Painter points, infinite health in events, infinite health, infinite points, warp-room unlocks, and one-trophy win; none prevent other players from winning trophies. The USA CHTDB version has different tournament/battle controls and no same effect. The upstream libretro GameShark entry contains only enable-code and notes blocks. Exclude source blocks 0 and 1 PAL/Y rendering fixes and other repeated blocks (P1 one-trophy condition and time modifiers) because those effects are already in CHTDB; only map to SCES-02834, not the USA serial. GH labels these codes XplorerPro and FX; raw source is E005/3005. E0 is a standard PS1 GameShark 8-bit equal conditional code type (Kodewerx PlayStation code-type reference); the raw source code is supported by the standard code engine. Parent should still do the global semantic-effect check before acceptance."
+    }
+  ]
+}

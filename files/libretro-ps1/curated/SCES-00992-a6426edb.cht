@@ -1,0 +1,14 @@
+# Cool Boarders 2 (SCES-00992)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Cool%20Boarders%202%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, Nachbrenner
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Micromachines cam selectable (Press Select & R1 Pad 2) (ROM-Version 2.0 or higher required)]
+D0058EBC F7FE
+30060554 0002
+
+[Default cam selectable (Press Select & R2 Pad 2) (ROM-Version 2.0 or higher required)]
+D0058EBC FDFE
+30060554 0001

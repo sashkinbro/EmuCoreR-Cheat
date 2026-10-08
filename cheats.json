@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-08T13:03:08Z",
+  "generatedAt": "2026-10-08T13:15:10Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -1156,6 +1156,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 10
+    },
+    {
+      "id": "peterdelta-ps1-sces-02066",
+      "title": "Ace Combat 3 - Electrosphere",
+      "serials": [
+        "SCES-02066"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "Runs NTSC video mode.",
+      "downloadUrl": "https://raw.githubusercontent.com/PeterDelta/PCSX2/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SCES-02066.cht",
+      "sourceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SCES-02066.cht",
+      "sourceName": "PeterDelta PlayStation 1 patches",
+      "license": "Unspecified (source-linked only; do not mirror)",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slus-01470-cht",
@@ -15760,6 +15776,23 @@
       "blockCount": 6
     },
     {
+      "id": "libretro-novel-scps-10003-crime-crackers-max-experience",
+      "title": "Crime Crackers",
+      "serials": [
+        "SCPS-10003"
+      ],
+      "authors": [
+        "akiba@tt.rim.or.jp",
+        "libretro-database contributors"
+      ],
+      "description": "Max Experience",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCPS-10003-4f6cd6b4.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Crime%20Crackers%20%28Japan%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-scps-10037-cht",
       "title": "Crime Crackers 2",
       "serials": [
@@ -18926,6 +18959,23 @@
       "blockCount": 26
     },
     {
+      "id": "libretro-novel-sles-00848-devils-deception",
+      "title": "Devil's Deception",
+      "serials": [
+        "SLES-00848"
+      ],
+      "authors": [
+        "Gilles Boucharlat",
+        "libretro-database contributors"
+      ],
+      "description": "All Prisoners",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-00848-f8c80643.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Devil%27s%20Deception%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-sles-03627-cht",
       "title": "Dexter's Laboratory - Mandark's Lab",
       "serials": [
@@ -19100,6 +19150,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
+    },
+    {
+      "id": "peterdelta-ps1-sles-00445",
+      "title": "Die Hard Trilogy",
+      "serials": [
+        "SLES-00445"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "Runs NTSC video mode in Die Hard. Select All borders (Aspect Uncorrected)",
+      "downloadUrl": "https://raw.githubusercontent.com/PeterDelta/PCSX2/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-00445.cht",
+      "sourceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-00445.cht",
+      "sourceName": "PeterDelta PlayStation 1 patches",
+      "license": "Unspecified (source-linked only; do not mirror)",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sles-02746-cht",
@@ -20301,6 +20367,23 @@
       "blockCount": 14
     },
     {
+      "id": "libretro-novel-sles-02892-disneys-dinosaurier",
+      "title": "Disney's Dinosaurier",
+      "serials": [
+        "SLES-02892"
+      ],
+      "authors": [
+        "UL1",
+        "libretro-database contributors"
+      ],
+      "description": "PAL2NTSC, Y-Fix, Früchte nehmen nicht ab (Note 1)",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-02892-849fef9d.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Disney%27s%20Dinosaurier%20%28Germany%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 10
+    },
+    {
       "id": "chtdb-cheats-slus-01242-cht",
       "title": "Disney's Donald Duck - Goin' Quackers",
       "serials": [
@@ -20878,6 +20961,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "peterdelta-ps1-sces-01523",
+      "title": "Disney-Pixar Bichos - Una Aventura en Miniatura",
+      "serials": [
+        "SCES-01523"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "Runs NTSC video mode. Select All borders (Aspect Uncorrected)",
+      "downloadUrl": "https://raw.githubusercontent.com/PeterDelta/PCSX2/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SCES-01523.cht",
+      "sourceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SCES-01523.cht",
+      "sourceName": "PeterDelta PlayStation 1 patches",
+      "license": "Unspecified (source-linked only; do not mirror)",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sles-03315-cht",
@@ -37201,6 +37300,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 39
+    },
+    {
+      "id": "peterdelta-ps1-sles-02933",
+      "title": "Incredible Crisis",
+      "serials": [
+        "SLES-02933"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "Unlocks internal FPS. Runs NTSC video mode.",
+      "downloadUrl": "https://raw.githubusercontent.com/PeterDelta/PCSX2/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-02933.cht",
+      "sourceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-02933.cht",
+      "sourceName": "PeterDelta PlayStation 1 patches",
+      "license": "Unspecified (source-linked only; do not mirror)",
+      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slus-00150-cht",
@@ -65288,6 +65403,23 @@
       "blockCount": 30
     },
     {
+      "id": "libretro-ps1-reboot-slus-00274-flight",
+      "title": "ReBoot",
+      "serials": [
+        "SLUS-00274"
+      ],
+      "authors": [
+        "Libretro database contributors",
+        "GameRevolution reader contributors credited collectively: Taz, Yokozuna, OOdipstick, Cory Lenz, Darren Davis, BJpitbull, Jessica McKensey, Hung Ngo; per-code author unavailable"
+      ],
+      "description": "Ability To Fly",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00274-bf38b1fc.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/ReBoot%20%28USA%29%20%28GameShark%29",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slps-01343-cht",
       "title": "Rebus",
       "serials": [
@@ -65725,6 +65857,38 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 10
+    },
+    {
+      "id": "peterdelta-ps1-sles-00969",
+      "title": "Resident Evil - Director's Cut",
+      "serials": [
+        "SLES-00969"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "Runs NTSC video mode.",
+      "downloadUrl": "https://raw.githubusercontent.com/PeterDelta/PCSX2/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-00969.cht",
+      "sourceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-00969.cht",
+      "sourceName": "PeterDelta PlayStation 1 patches",
+      "license": "Unspecified (source-linked only; do not mirror)",
+      "blockCount": 1
+    },
+    {
+      "id": "peterdelta-ps1-sles-00970",
+      "title": "Resident Evil - Director's Cut",
+      "serials": [
+        "SLES-00970"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "Runs NTSC video mode.",
+      "downloadUrl": "https://raw.githubusercontent.com/PeterDelta/PCSX2/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-00970.cht",
+      "sourceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-00970.cht",
+      "sourceName": "PeterDelta PlayStation 1 patches",
+      "license": "Unspecified (source-linked only; do not mirror)",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slus-00747-cht",

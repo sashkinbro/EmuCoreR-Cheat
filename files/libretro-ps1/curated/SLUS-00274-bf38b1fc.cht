@@ -1,0 +1,9 @@
+# ReBoot (SLUS-00274)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/ReBoot%20%28USA%29%20%28GameShark%29
+# Authors: Libretro database contributors, GameRevolution reader contributors credited collectively: Taz, Yokozuna, OOdipstick, Cory Lenz, Darren Davis, BJpitbull, Jessica McKensey, Hung Ngo; per-code author unavailable
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ability To Fly]
+30045ED0 0010

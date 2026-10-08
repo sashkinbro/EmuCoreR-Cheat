@@ -1,0 +1,45 @@
+# Disney's Dinosaurier (SLES-02892)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Disney%27s%20Dinosaurier%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: UL1, libretro-database contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D00569C4 0008
+300569C2 0040
+
+[Y-Fix]
+8004F00C 0000
+
+[Früchte nehmen nicht ab (Note 1)]
+D0039CE0 FFFF
+80039CE4 0000
+
+[Früchte nehmen zu (Note 1)]
+D0039CE0 FFFF
+80039CE0 0001
+
+[Beeren nehmen nicht ab (Note 1)]
+D0039FCC FFFF
+80039FD0 0000
+
+[Beeren nehmen zu (Note 1)]
+D0039FCC FFFF
+80039FCC 0001
+
+[Steine nehmen nicht ab (Note 1)]
+D011766C FFFF
+80117670 0000
+
+[Steine nehmen zu (Note 1)]
+D011766C FFFF
+8011766C 0001
+
+[Blitze nehmen nicht ab (Note 1)]
+D01161BC FFFF
+801161C0 0000
+
+[Blitze nehmen zu (Note 1)]
+D01161BC FFFF
+801161BC 0001

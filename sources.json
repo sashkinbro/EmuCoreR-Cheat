@@ -28,6 +28,13 @@
       "author": "DuckStation CHTDB contributors and the original code authors; maintained in the crashGG fork",
       "url": "https://github.com/crashGG/ps1.chtdb",
       "notes": "Fork of duckstation/chtdb. Cheat data copyright remains with its original authors; only processing scripts are MIT. Not mirrored: reviewed files use immutable pinned upstream raw URLs with content hashes recorded in audits."
+    },
+    {
+      "id": "peterdelta-ps1",
+      "name": "PeterDelta PlayStation 1 patches",
+      "author": "PeterDelta and the original code authors credited in each file",
+      "url": "https://github.com/PeterDelta/PCSX2/tree/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1",
+      "notes": "PlayStation 1 raw GameShark patches in the .Playstation PS1 directory. No explicit redistribution license was found for these files. Not mirrored: reviewed files use immutable pinned upstream raw URLs; authorship, exact serials, byte sizes and SHA-256 hashes are preserved in audits."
     }
   ]
 }

@@ -1,0 +1,290 @@
+{
+  "batchId": "batch-006",
+  "verifiedAt": "2026-10-08T13:15:10Z",
+  "entries": [
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-02892-849fef9d.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 1027,
+      "sha256": "9BD82A7AF3270ECD804A82B9DF02C94AF4596D829290D3A4C36360D54A1C3B92",
+      "serials": [
+        "SLES-02892"
+      ],
+      "blockCount": 10,
+      "titleOverride": "Disney's Dinosaurier",
+      "serialEvidenceUrl": "https://gamehacking.org/game/90852",
+      "sourcePath": "cht/Sony - PlayStation/Disney's Dinosaurier (Germany) (Game Buster).cht",
+      "sourceSizeBytes": 1173,
+      "sourceSha256": "29B12955DEB9D4601540582FD10315432A0732D976DB1731C84D5440F1189344",
+      "retainedSourceBlockIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "8c4c5b4dd5c128fbb34ec9967cf8b825198c4d0e",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90852",
+      "codeEvidenceNotes": "The exact PAL-G page identifies SLES-02892 and credits UL1; it lists the source-identical PAL2NTSC, Y-Fix, and all eight resource increase/decrease blocks. Retain raw D0/80 codes only; source also shows alternate encrypted `$...` Xplorer forms, which are absent from this blob. Omit RCJC placeholder block 0. Note 1 applies to the resource codes and should be preserved."
+    },
+    {
+      "kind": "external",
+      "path": ".Playstation PS1/SLES-02933.cht",
+      "source": "PeterDelta/PCSX2",
+      "revision": "89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb",
+      "sizeBytes": 306,
+      "sha256": "3B551EE83CC8D9B495E1E23C3327785BDD8A5536F349965434A280CC70568EE6",
+      "serials": [
+        "SLES-02933"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Incredible Crisis",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/I/SLES-02933.html",
+      "codeEvidenceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-02933.cht",
+      "codeEvidenceNotes": "Original code author publishes this exact PS1 release serial and patch. Pinned raw bytes remain external and unmodified; DuckStation extended opcodes supported by the catalog core. Original rendering recommendations and normal-map limitation retained in catalog description where applicable."
+    },
+    {
+      "kind": "external",
+      "path": ".Playstation PS1/SCES-02066.cht",
+      "source": "PeterDelta/PCSX2",
+      "revision": "89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb",
+      "sizeBytes": 266,
+      "sha256": "D6A5AC1A127CD204017830A084DE4E74C2CD1B1544277E4D2255E9C8EE2B2343",
+      "serials": [
+        "SCES-02066"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Ace Combat 3 - Electrosphere",
+      "serialEvidenceUrl": "https://www.psxdatacenter.com/games/P/A/SCES-02066.html",
+      "codeEvidenceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SCES-02066.cht",
+      "codeEvidenceNotes": "Original code author publishes this exact PS1 release serial and patch. Pinned raw bytes remain external and unmodified; DuckStation extended opcodes supported by the catalog core. Original rendering recommendations and normal-map limitation retained in catalog description where applicable."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SCPS-10003-4f6cd6b4.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 511,
+      "sha256": "41185E785112289C990EA5A875FE52673F4B6903620DF8824E627496D58E99B5",
+      "serials": [
+        "SCPS-10003"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Crime Crackers",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/C/SCPS-10003.html",
+      "sourcePath": "cht/Sony - PlayStation/Crime Crackers (Japan) (Game Buster).cht",
+      "sourceSizeBytes": 444,
+      "sourceSha256": "913EF2D6241C45282E1E0F92C37D6619CB25731FE66D65612842984E5159A4B8",
+      "retainedSourceBlockIndices": [
+        4
+      ],
+      "excludedIncompleteSourceBlockIndices": [],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "8c4c5b4dd5c128fbb34ec9967cf8b825198c4d0e",
+      "codeEvidenceUrl": "https://almarsguides.com/retro/walkthroughs/ps1/games/crimecrackers/codebreaker/",
+      "codeEvidenceNotes": "Exact NTSC-J code corroborated against Almar, exact SCPS-10003 release verified against PSXDataCenter. Retain only Max Experience; omit four health/ammo/gold effects already covered by old packs."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-00848-f8c80643.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 644,
+      "sha256": "95300542C7F6FE1DEE1EA505EECB7FD148B8BE3F7F82D5E66E27DEB67304A440",
+      "serials": [
+        "SLES-00848"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Devil's Deception",
+      "serialEvidenceUrl": "https://gamehacking.org/game/90774",
+      "sourcePath": "cht/Sony - PlayStation/Devil's Deception (Europe) (Game Buster).cht",
+      "sourceSizeBytes": 2343,
+      "sourceSha256": "045315D238B01CEC51D8BFC11B543D171A3BC2B9499CD790F6BEC07D26C071BA",
+      "retainedSourceBlockIndices": [
+        22
+      ],
+      "excludedIncompleteSourceBlockIndices": [],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "8c4c5b4dd5c128fbb34ec9967cf8b825198c4d0e",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90774",
+      "codeEvidenceNotes": "GameHacking.org page title identifies PAL-Unk and shows SLES-00848 in its header; lines 6-18 attribute the exact 10-code All Prisoners block to [email protected]. Filename is Europe-only. Exclude the page table anomaly (region text says USA) and do not map to other serials. The GameHacking author contact resolves to Gilles Boucharlat."
+    },
+    {
+      "kind": "external",
+      "path": ".Playstation PS1/SLES-00445.cht",
+      "source": "PeterDelta/PCSX2",
+      "revision": "89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb",
+      "sizeBytes": 344,
+      "sha256": "8B45E057421CA7683ADEA59ED5C9C4ACBFFA5D287EA98B12253E96449A1DE0ED",
+      "serials": [
+        "SLES-00445"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Die Hard Trilogy",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SLES-00445.html",
+      "codeEvidenceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-00445.cht",
+      "codeEvidenceNotes": "Original code author publishes this exact PS1 release serial and patch. Pinned raw bytes remain external and unmodified; DuckStation extended opcodes supported by the catalog core. Original rendering recommendations and normal-map limitation retained in catalog description where applicable."
+    },
+    {
+      "kind": "external",
+      "path": ".Playstation PS1/SCES-01523.cht",
+      "source": "PeterDelta/PCSX2",
+      "revision": "89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb",
+      "sizeBytes": 304,
+      "sha256": "53BB1B0616231D858553F22042ADE5C10B1C70051AF4507878605F1E9555B67B",
+      "serials": [
+        "SCES-01523"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Disney-Pixar Bichos - Una Aventura en Miniatura",
+      "serialEvidenceUrl": "https://www.psxdatacenter.com/games/P/D/SCES-01523.html",
+      "codeEvidenceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SCES-01523.cht",
+      "codeEvidenceNotes": "Original code author publishes this exact PS1 release serial and patch. Pinned raw bytes remain external and unmodified; DuckStation extended opcodes supported by the catalog core. Original rendering recommendations and normal-map limitation retained in catalog description where applicable."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLUS-00274-bf38b1fc.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 641,
+      "sha256": "9385787FCCAE4135D93878B172569BE7BF6A82D49DD0BA23CFA165E15C2EEE87",
+      "serials": [
+        "SLUS-00274"
+      ],
+      "blockCount": 1,
+      "titleOverride": "ReBoot",
+      "serialEvidenceUrl": "https://www.psxdatacenter.com/games/U/R/SLUS-00274.html",
+      "sourcePath": "cht/Sony - PlayStation/ReBoot (USA) (GameShark)",
+      "sourceSizeBytes": 3325,
+      "sourceSha256": "DE58958E0F8667589AF86A480A568FC4451404EF2618E39E395165F2BE332C22",
+      "retainedSourceBlockIndices": [
+        0
+      ],
+      "excludedIncompleteSourceBlockIndices": [],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "8c4c5b4dd5c128fbb34ec9967cf8b825198c4d0e",
+      "codeEvidenceUrl": "https://www.gamerevolution.com/guides/31511-reboot-ps-cheats",
+      "codeEvidenceNotes": "GameRevolution identifies GameShark code 30045ED0 0010 as Fly; the same page labels 30045ED0 0001 as Play as Dot and 30045ED0 0002 as Play as Enzo. Current SLUS-00274 catalog has only the latter two values, so this is a distinct effect. Extensionless CC-BY-SA source is rendered into a normal .cht mirror; app format and schema remain unchanged.",
+      "reviewExclusionNotes": "Source block index 2, Family First (lv.1-3) - Infinite Health, is excluded because catalog already contains that effect for SLUS-00274 and GameRevolution also lists the same two writes under Infinite Health."
+    },
+    {
+      "kind": "external",
+      "path": ".Playstation PS1/SLES-00969.cht",
+      "source": "PeterDelta/PCSX2",
+      "revision": "89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb",
+      "sizeBytes": 178,
+      "sha256": "FFC3F1D93CDF6DB2166468627D7121685BCF2F94FF6B8538DE03F90F72345CAB",
+      "serials": [
+        "SLES-00969"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Resident Evil - Director's Cut",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/R/SLES-00969.html",
+      "codeEvidenceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-00969.cht",
+      "codeEvidenceNotes": "Original code author publishes this exact PS1 release serial and patch. Pinned raw bytes remain external and unmodified; DuckStation extended opcodes supported by the catalog core. Original rendering recommendations and normal-map limitation retained in catalog description where applicable."
+    },
+    {
+      "kind": "external",
+      "path": ".Playstation PS1/SLES-00970.cht",
+      "source": "PeterDelta/PCSX2",
+      "revision": "89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb",
+      "sizeBytes": 178,
+      "sha256": "A99F51C2EFA4F37057FE4B4B50AF7F55CE88E87855EEB7E725D71D51E11F22BF",
+      "serials": [
+        "SLES-00970"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Resident Evil - Director's Cut",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/R/SLES-00970.html",
+      "codeEvidenceUrl": "https://github.com/PeterDelta/PCSX2/blob/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1/SLES-00970.cht",
+      "codeEvidenceNotes": "Original code author publishes this exact PS1 release serial and patch. Pinned raw bytes remain external and unmodified; DuckStation extended opcodes supported by the catalog core. Original rendering recommendations and normal-map limitation retained in catalog description where applicable."
+    }
+  ]
+}

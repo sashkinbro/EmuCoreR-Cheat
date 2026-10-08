@@ -1,0 +1,18 @@
+# Devil's Deception (SLES-00848)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Devil%27s%20Deception%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: Gilles Boucharlat, libretro-database contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Prisoners]
+8009C084 0973
+8009C088 0973
+8009C08C 1111
+8009C090 0668
+8009C092 1096
+8009C094 0973
+8009C096 3100
+8009C098 0600
+8009C09A 0905
+8009C09C 0006

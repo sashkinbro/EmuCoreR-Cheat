@@ -1,0 +1,10 @@
+# Crime Killer (SLES-00954)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Crime%20Killer%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, DiamondCutter
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[No victims]
+8005692C 0000
+8005692E 0000

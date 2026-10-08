@@ -35,6 +35,20 @@
       "author": "PeterDelta and the original code authors credited in each file",
       "url": "https://github.com/PeterDelta/PCSX2/tree/89c178aa742b3bd6b1f22f3d6bc2c31c27aa3bcb/.Playstation%20PS1",
       "notes": "PlayStation 1 raw GameShark patches in the .Playstation PS1 directory. No explicit redistribution license was found for these files. Not mirrored: reviewed files use immutable pinned upstream raw URLs; authorship, exact serials, byte sizes and SHA-256 hashes are preserved in audits."
+    },
+    {
+      "id": "fandom-ps1",
+      "name": "GameShark and IceCrown community wikis",
+      "author": "The original code authors and credited wiki revision contributors",
+      "url": "https://gameshark.fandom.com/wiki/GameShark_Wiki",
+      "notes": "CC-BY-SA-3.0. Complete reviewed code blocks adapted under files/fandom-ps1/curated/ with attribution and original article revision links. Exact original revision source snapshots and source-attribution.json are preserved on codex/wiki-source-snapshots at cfe8e02990b8362abc635fc2d48f3aca9ff0e070; audits record each original source hash, revision contributor, and retained block indices."
+    },
+    {
+      "id": "scottadkin-syphon-filter",
+      "name": "ScottAdkin Syphon Filter NTSC Cheats",
+      "author": "ScottAdkin",
+      "url": "https://github.com/scottadkin/Syphon-Filter-NTSC-Cheats",
+      "notes": "No explicit redistribution license was found. Not mirrored: the reviewed complete file is linked through its immutable pinned upstream raw URL; source size, SHA-256, exact serial, and block count are recorded in the audit."
     }
   ]
 }

@@ -1,0 +1,75 @@
+# Earthworm Jim 2 (SLES-00343)
+# Source: https://icecrownserver.fandom.com/wiki/Earthworm_Jim_2_(PlayStation)?oldid=7905
+# Original wiki revision: 7905
+# Authors: Raffine2014 (wiki revision contributor), Wiki contributors (see linked article history)
+# License: CC-BY-SA-3.0; https://creativecommons.org/licenses/by-sa/3.0/
+# Adaptation: extract only reviewed complete code blocks; omit existing effects.
+# Code addresses, values and line order are unchanged.
+
+[Debug menu - Anything But Tangerines]
+D00B08D0 0008
+300B08D0 0006
+
+[Debug menu - Granny Chair]
+D00558A4 0008
+300558A4 0006
+
+[Debug menu - Puppy Love Part 1]
+D005D3B0 0008
+3005D3B0 0006
+
+[Debug menu - Puppy Love Part 2]
+D005D25C 0008
+3005D25C 0006
+
+[Debug menu - Puppy Love Part 3]
+D005D2B4 0008
+3005D2B4 0006
+
+[Debug menu - The Flyin' King]
+D00AEB1C 0008
+300AEB1C 0006
+
+[Debug menu - Udderly Abducted]
+D008A518 0008
+3008A518 0006
+
+[Debug menu - Inflated Head]
+D0077BB8 0008
+30077BB8 0006
+
+[Debug menu - Hammer Head]
+D005630C 0008
+3005630C 0006
+
+[Debug menu - Villi People]
+D009B154 0008
+3009B154 0006
+
+[Debug menu - Lorenzo's Soil]
+D00881C4 0008
+300881C4 0006
+
+[Debug menu - Level Ate]
+D0087E60 0008
+30087E60 0006
+
+[Debug menu - Flamin' Yawn]
+D0055F5C 0008
+30055F5C 0006
+
+[Debug menu - Totally Forked]
+D006B6A4 0008
+3006B6A4 0006
+
+[Debug menu - ISO 9000]
+D008761C 0008
+3008761C 0006
+
+[Debug menu - Door Chase]
+D0059134 0008
+30059134 0006
+
+[Debug menu - See Jim Run, Run Jim Run]
+D008B79C 0008
+3008B79C 0006

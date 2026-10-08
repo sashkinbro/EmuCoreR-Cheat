@@ -1,0 +1,10 @@
+# Super Hero Sakusen (SLPS-01776)
+# Source: https://gameshark.fandom.com/wiki/Codes:Super_Hero_Operations?oldid=4016
+# Original wiki revision: 4016
+# Authors: Sijfer (wiki revision contributor), Wiki contributors (see linked article history)
+# License: CC-BY-SA-3.0; https://creativecommons.org/licenses/by-sa/3.0/
+# Adaptation: extract only reviewed complete code blocks; omit existing effects.
+# Code addresses, values and line order are unchanged.
+
+[Max HP at 999]
+801BD152 03E7

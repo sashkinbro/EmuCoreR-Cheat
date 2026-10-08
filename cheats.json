@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-08T13:43:43Z",
+  "generatedAt": "2026-10-08T14:19:00Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -12779,6 +12779,22 @@
       "blockCount": 5
     },
     {
+      "id": "libretro-ps1-novel-sles-02942-045b899a",
+      "title": "Castrol Honda VTR",
+      "serials": [
+        "SLES-02942"
+      ],
+      "authors": [
+        "libretro-database contributors"
+      ],
+      "description": "Optional PAL-to-NTSC display patch and Y-position fix for SLES-02942.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-02942-045b899a.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Castrol%20Honda%20VTR%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 2
+    },
+    {
       "id": "libretro-ps1-curated-sles-02825",
       "title": "Catan - Die erste Insel",
       "serials": [
@@ -16037,6 +16053,23 @@
       "blockCount": 40
     },
     {
+      "id": "libretro-ps1-novel-sles-00954-db5f1945",
+      "title": "Crime Killer",
+      "serials": [
+        "SLES-00954"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "DiamondCutter"
+      ],
+      "description": "No victims",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-00954-db5f1945.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Crime%20Killer%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-sles-02793-cht",
       "title": "Crisis Beat",
       "serials": [
@@ -18678,6 +18711,22 @@
       "blockCount": 4
     },
     {
+      "id": "libretro-novel-sles-00558-homing-missiles",
+      "title": "Descent II",
+      "serials": [
+        "SLES-00558"
+      ],
+      "authors": [
+        "libretro-database contributors; original Game Buster code author not identified in file"
+      ],
+      "description": "Infinite Homing-Missiles",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-00558-a30839e9.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Descent%20II%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-novel-sles-00558-4af28b67",
       "title": "Descent II",
       "serials": [
@@ -20676,6 +20725,23 @@
       "blockCount": 28
     },
     {
+      "id": "libretro-ps1-novel-sles-03095-eac49213",
+      "title": "Disney's Donald Duck - Quack Attack",
+      "serials": [
+        "SLES-03095"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "UL1"
+      ],
+      "description": "Optional PAL-to-NTSC display patch and Y-position fix for SLES-03095.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-03095-eac49213.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Disney%27s%20Donald%20Duck%20-%20Quack%20Attack%20%28Europe%2C%20Scandinavia%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-sles-03272-cht",
       "title": "Disney's El Rey Leon - Las Aventuras del Poderoso Simba",
       "serials": [
@@ -22173,6 +22239,23 @@
       "blockCount": 27
     },
     {
+      "id": "libretro-ps1-novel-sles-00132-004c4f46",
+      "title": "Doom",
+      "serials": [
+        "SLES-00132"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "DiamondCutter"
+      ],
+      "description": "Optional PAL-to-NTSC display patch for SLES-00132.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-00132-004c4f46.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Doom%20%28World%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slps-00628-cht",
       "title": "Doraemon 2 - SOS! Otogi no Kuni",
       "serials": [
@@ -22381,6 +22464,23 @@
       "blockCount": 22
     },
     {
+      "id": "libretro-ps1-novel-sles-02759-e4f9aaa6",
+      "title": "Dracula - Resurrection",
+      "serials": [
+        "SLES-02759"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "Nachbrenner"
+      ],
+      "description": "Optional PAL-to-NTSC display patch for SLES-02759.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-02759-e4f9aaa6.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Dracula%20-%20Resurrection%20%28Germany%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slus-01284-cht",
       "title": "Dracula - The Resurrection",
       "serials": [
@@ -22459,6 +22559,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 14
+    },
+    {
+      "id": "libretro-ps1-novel-sles-03735-a1d02749",
+      "title": "Dragon Ball - Final Bout",
+      "serials": [
+        "SLES-03735"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "UL1"
+      ],
+      "description": "Optional PAL-to-NTSC display patch and Y-position fix for SLES-03735.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-03735-a1d02749.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Dragon%20Ball%20-%20Final%20Bout%20%28Europe%2C%20Japan%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slus-00493-cht",
@@ -22800,6 +22917,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 39
+    },
+    {
+      "id": "libretro-ps1-novel-sces-01705-22e3aa04",
+      "title": "Dragon Valor",
+      "serials": [
+        "SCES-01705"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "UL1"
+      ],
+      "description": "Optional PAL-to-NTSC display patch and Y-position fix for SCES-01705.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCES-01705-22e3aa04.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Dragon%20Valor%20%28World%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slus-01206-cht",
@@ -24125,6 +24259,23 @@
       "blockCount": 7
     },
     {
+      "id": "icecrown-fandom-earthworm-jim-2-sles-00343-level-select",
+      "title": "Earthworm Jim 2",
+      "serials": [
+        "SLES-00343"
+      ],
+      "authors": [
+        "Raffine2014 (wiki revision contributor)",
+        "Wiki contributors (see linked article history)"
+      ],
+      "description": "Enable the debug menu in each named level; pause and press Circle eight times to open it. Includes level and sound tests.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/fandom-ps1/curated/SLES-00343-1848f410.cht",
+      "sourceUrl": "https://icecrownserver.fandom.com/wiki/Earthworm_Jim_2_(PlayStation)?oldid=7905",
+      "sourceName": "Ice Crown Server Wiki (Fandom)",
+      "license": "CC-BY-SA-3.0",
+      "blockCount": 17
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-earthworm-jim-2-europe-game-buster-cht",
       "title": "Earthworm Jim 2",
       "serials": [
@@ -24846,6 +24997,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-static-slps-01465-ca80774c",
+      "title": "Epica Stella",
+      "serials": [
+        "SLPS-01465"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Funds, scenario selection, battle shortcuts and character statistics; choose individual-character or all-position options as needed.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/6595f75475cb389c683e4d9c8fc569a20690ef60/cheats/SLPS-01465.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/6595f75475cb389c683e4d9c8fc569a20690ef60/cheats/SLPS-01465.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 58
     },
     {
       "id": "chtdb-cheats-sces-00393-cht",
@@ -39889,6 +40056,22 @@
       "blockCount": 17
     },
     {
+      "id": "chtdb-static-slus-00894-b76e0cf3",
+      "title": "Juggernaut",
+      "serials": [
+        "SLUS-00894"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select inventory items for slots 1-4; enable one item choice per slot. Two original item labels remain unidentified.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/6595f75475cb389c683e4d9c8fc569a20690ef60/cheats/SLUS-00894.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/6595f75475cb389c683e4d9c8fc569a20690ef60/cheats/SLUS-00894.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 256
+    },
+    {
       "id": "chtdb-cheats-scus-94103-cht",
       "title": "Jumping Flash!",
       "serials": [
@@ -46213,6 +46396,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-static-slus-00526-f1f47cf2",
+      "title": "March Madness '98",
+      "serials": [
+        "SLUS-00526"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Away Team Score\\100, Select Away Team Score\\0, Select Home Team Score\\100",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/6595f75475cb389c683e4d9c8fc569a20690ef60/cheats/SLUS-00526.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/6595f75475cb389c683e4d9c8fc569a20690ef60/cheats/SLUS-00526.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 5
+    },
+    {
       "id": "chtdb-cheats-slps-00856-cht",
       "title": "Marie no Atelier - Salburg no Renkinjutsushi",
       "serials": [
@@ -50049,6 +50248,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 11
+    },
+    {
+      "id": "chtdb-static-scus-94692-7fe636ce",
+      "title": "MLB 2005",
+      "serials": [
+        "SCUS-94692"
+      ],
+      "authors": [
+        "GLADIATOR",
+        "DuckStation CHTDB contributors"
+      ],
+      "description": "Select Home Team Score\\0, Select Home Team Score\\99, Select Away Team Score\\0",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/6595f75475cb389c683e4d9c8fc569a20690ef60/cheats/SCUS-94692.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/6595f75475cb389c683e4d9c8fc569a20690ef60/cheats/SCUS-94692.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-mlb-98-usa-gameshark-cht",
@@ -74788,6 +75004,24 @@
       "blockCount": 16
     },
     {
+      "id": "icecrown-fandom-smurfs-ps1-level-select-slus-01008",
+      "title": "Smurfs, The",
+      "serials": [
+        "SLUS-01008"
+      ],
+      "authors": [
+        "Mezmorize (original code author)",
+        "Raffine2014 (wiki revision contributor)",
+        "Wiki contributors (see linked article history)"
+      ],
+      "description": "Enable the special menu: start a new game on Piece of Cake, skip the FMV, then press L2 or R2.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/fandom-ps1/curated/SLUS-01008-e3f4aacd.cht",
+      "sourceUrl": "https://icecrownserver.fandom.com/wiki/The_Smurfs_(PlayStation)?oldid=6310",
+      "sourceName": "Ice Crown Server Wiki (Fandom)",
+      "license": "CC-BY-SA-3.0",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-smurfs-the-usa-europe-gameshark-cht",
       "title": "Smurfs, The",
       "serials": [
@@ -80464,6 +80698,23 @@
       "blockCount": 7
     },
     {
+      "id": "gamesharkwiki-super-hero-sakusen-slps-01776",
+      "title": "Super Hero Sakusen",
+      "serials": [
+        "SLPS-01776"
+      ],
+      "authors": [
+        "Sijfer (wiki revision contributor)",
+        "Wiki contributors (see linked article history)"
+      ],
+      "description": "Max HP at 999",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/fandom-ps1/curated/SLPS-01776-c66b6864.cht",
+      "sourceUrl": "https://gameshark.fandom.com/wiki/Codes:Super_Hero_Operations?oldid=4016",
+      "sourceName": "GameShark Wiki (Fandom)",
+      "license": "CC-BY-SA-3.0",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slps-03020-cht",
       "title": "Super Hero Sakusen - Diedal no Yabou",
       "serials": [
@@ -80802,6 +81053,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 9
+    },
+    {
+      "id": "gamesharkwiki-super-tokusatsu-taisen-2001-slps-02863",
+      "title": "Super Tokusatsu Taisen 2001",
+      "serials": [
+        "SLPS-02863"
+      ],
+      "authors": [
+        "Sijfer (wiki revision contributor)",
+        "Wiki contributors (see linked article history)"
+      ],
+      "description": "Materials 9999999, Infinite behavior, Henshin at any time",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/fandom-ps1/curated/SLPS-02863-fe446dbf.cht",
+      "sourceUrl": "https://gameshark.fandom.com/wiki/Codes:Super_Tokusatsu_Taisen_2001?oldid=4021",
+      "sourceName": "GameShark Wiki (Fandom)",
+      "license": "CC-BY-SA-3.0",
+      "blockCount": 7
     },
     {
       "id": "chtdb-cheats-scus-94453-cht",
@@ -81269,6 +81537,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 24
+    },
+    {
+      "id": "scottadkin-syphon-filter-freedom-memorial-girdeux",
+      "title": "Syphon Filter",
+      "serials": [
+        "SCUS-94240"
+      ],
+      "authors": [
+        "Scott Adkin"
+      ],
+      "description": "Freedom Memorial: Girdeux fires his flamethrower sooner, increasing the boss challenge.",
+      "downloadUrl": "https://raw.githubusercontent.com/scottadkin/Syphon-Filter-NTSC-Cheats/dfa6f169392aa3b448410336f5e1913f216cdc98/Missions/Freedom%20Memorial/SCUS-94240.cht",
+      "sourceUrl": "https://github.com/scottadkin/Syphon-Filter-NTSC-Cheats/blob/dfa6f169392aa3b448410336f5e1913f216cdc98/Missions/Freedom%20Memorial/SCUS-94240.cht",
+      "sourceName": "Scott Adkin Syphon Filter cheats",
+      "license": "Copyright the original author; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sces-02285-cht",
@@ -82768,6 +83052,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 26
+    },
+    {
+      "id": "chtdb-cheats-scus-94600-cht",
+      "title": "Terry Pratchett's Discworld",
+      "serials": [
+        "SCUS-94600"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original cheat-code authors"
+      ],
+      "description": "Select Rincewind's first and second inventory items; enable one item choice per slot.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/dbec3f970aeba5dc2d3b31cc75899fba1c0b4498/cheats/SCUS-94600.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/dbec3f970aeba5dc2d3b31cc75899fba1c0b4498/cheats/SCUS-94600.cht",
+      "sourceName": "DuckStation Community Cheat Database (historical static version)",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 266
     },
     {
       "id": "chtdb-cheats-sles-00948-cht",
@@ -88708,6 +89008,22 @@
       "blockCount": 7
     },
     {
+      "id": "chtdb-cheats-slus-01070-cht",
+      "title": "Vanguard Bandits",
+      "serials": [
+        "SLUS-01070"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Health (In-Battle), Infinite AP (In-Battle), All Attacks Cost 0 FP (In-Battle)",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/dbec3f970aeba5dc2d3b31cc75899fba1c0b4498/cheats/SLUS-01070.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/dbec3f970aeba5dc2d3b31cc75899fba1c0b4498/cheats/SLUS-01070.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 26
+    },
+    {
       "id": "chtdb-cheats-sles-02534-cht",
       "title": "Vanishing Point",
       "serials": [
@@ -89717,6 +90033,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 45
+    },
+    {
+      "id": "libretro-ps1-novel-sces-03025-a0574e7f",
+      "title": "Walt Disneys Das Dschungelbuch - Groove Party",
+      "serials": [
+        "SCES-03025"
+      ],
+      "authors": [
+        "libretro-database contributors"
+      ],
+      "description": "Optional PAL-to-NTSC display patch and Y-position fix for SCES-03025.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCES-03025-a0574e7f.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Walt%20Disneys%20Das%20Dschungelbuch%20-%20Groove%20Party%20%28Germany%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slps-02322-cht",

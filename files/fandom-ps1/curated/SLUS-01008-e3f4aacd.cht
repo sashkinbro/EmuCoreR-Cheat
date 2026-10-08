@@ -1,0 +1,13 @@
+# Smurfs, The (SLUS-01008)
+# Source: https://icecrownserver.fandom.com/wiki/The_Smurfs_(PlayStation)?oldid=6310
+# Original wiki revision: 6310
+# Authors: Mezmorize (original code author), Raffine2014 (wiki revision contributor), Wiki contributors (see linked article history)
+# License: CC-BY-SA-3.0; https://creativecommons.org/licenses/by-sa/3.0/
+# Adaptation: extract only reviewed complete code blocks; omit existing effects.
+# Code addresses, values and line order are unchanged.
+
+[Press L2 or R2 to show special menu]
+D009CC5C 0001
+3000E274 0007
+D009CC5C 0002
+3000E274 0008

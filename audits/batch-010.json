@@ -1,0 +1,636 @@
+{
+  "batchId": "batch-010",
+  "verifiedAt": "2026-10-08T14:19:00Z",
+  "entries": [
+    {
+      "kind": "external",
+      "path": "cheats/SCUS-94600.cht",
+      "source": "duckstation/chtdb",
+      "revision": "dbec3f970aeba5dc2d3b31cc75899fba1c0b4498",
+      "sizeBytes": 25477,
+      "sha256": "B438EF359ACF3B95E1A7E93A4AC4486421DB1F9E886A044B42D27D309FCA9668",
+      "serials": [
+        "SCUS-94600"
+      ],
+      "blockCount": 266,
+      "titleOverride": "Terry Pratchett's Discworld",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/D/SCUS-94600.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94600.cht",
+      "codeEvidenceNotes": "Whole unchanged official historical source. Independently checked exact serial, SHA-256, modern instruction patterns and allowed selector values. No previous pack targets this serial; global whole-pack and per-serial duplicate checks apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00894.cht",
+      "source": "duckstation/chtdb",
+      "revision": "6595f75475cb389c683e4d9c8fc569a20690ef60",
+      "sizeBytes": 23199,
+      "sha256": "9AD7248F47593BDEE289868E3E03D5B4E6AE5FFAF3FC4AFF82F759F71F57FD53",
+      "serials": [
+        "SLUS-00894"
+      ],
+      "blockCount": 256,
+      "titleOverride": "Juggernaut",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/J/SLUS-00894.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00894.cht",
+      "codeEvidenceNotes": "Whole unchanged official historical source. Independently checked exact serial, SHA-256, modern instruction patterns and allowed selector values. No previous pack targets this serial; global whole-pack and per-serial duplicate checks apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01465.cht",
+      "source": "duckstation/chtdb",
+      "revision": "6595f75475cb389c683e4d9c8fc569a20690ef60",
+      "sizeBytes": 5175,
+      "sha256": "155B1A6947FE880639E718C49545CD24AAD593D10B8152486CE57F17D75EC56D",
+      "serials": [
+        "SLPS-01465"
+      ],
+      "blockCount": 58,
+      "titleOverride": "Epica Stella",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/E/SLPS-01465.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01465.cht",
+      "codeEvidenceNotes": "Whole unchanged official historical source. Independently checked exact serial, SHA-256, modern instruction patterns and allowed selector values. No previous pack targets this serial; global whole-pack and per-serial duplicate checks apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01070.cht",
+      "source": "duckstation/chtdb",
+      "revision": "dbec3f970aeba5dc2d3b31cc75899fba1c0b4498",
+      "sizeBytes": 2839,
+      "sha256": "A5DB9FE798B953D4F83DF4FDA6DD0E85346C0F2F6C2EBF108F653DFA48C1DDB1",
+      "serials": [
+        "SLUS-01070"
+      ],
+      "blockCount": 26,
+      "titleOverride": "Vanguard Bandits",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/V/SLUS-01070.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/dbec3f970aeba5dc2d3b31cc75899fba1c0b4498/cheats/SLUS-01070.cht",
+      "codeEvidenceNotes": "Pinned source file header identifies SLUS-01070A. PSX Data Center identifies the retail Vanguard Bandits disc as SLUS-01070 and separately lists bonus disc SLUS-90083; use retail serial SLUS-01070. File contains 26 complete selectable raw GameShark code sections. Strict review found no placeholders, Options, manual activation, or unsupported Override/Enable8MBRAM/DisableWidescreen settings. Source text size 2,839 bytes; SHA-256 A5DB9FE798B953D4F83DF4FDA6DD0E85346C0F2F6C2EBF108F653DFA48C1DDB1. The only exact line shared with Epica Stella SLPS-01465 is 50000C38 00000000 as a serial-repeater header; write targets differ by region."
+    },
+    {
+      "kind": "generated",
+      "path": "files/fandom-ps1/curated/SLES-00343-1848f410.cht",
+      "source": "sashkinbro/EmuCoreR-Cheat",
+      "revision": "cfe8e02990b8362abc635fc2d48f3aca9ff0e070",
+      "sizeBytes": 1469,
+      "sha256": "6A8A17034C099E6483527F67ADDA893D5487FB4E5EE200D070C01DFEA490617F",
+      "serials": [
+        "SLES-00343"
+      ],
+      "blockCount": 17,
+      "titleOverride": "Earthworm Jim 2",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/E/SLES-00343.html",
+      "sourcePath": "earthworm-jim-2-rev7905.wikitext.txt",
+      "sourceSizeBytes": 3801,
+      "sourceSha256": "C5D63C511925AB4D20F99ADA74E8DA4E5DBC535CB69AB0509A3FA7D6CABCF6E0",
+      "retainedSourceBlockIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "excludedReviewSourceBlockIndices": [],
+      "license": "CC-BY-SA-3.0",
+      "originalWikiSourceUrl": "https://icecrownserver.fandom.com/wiki/Earthworm_Jim_2_(PlayStation)?oldid=7905",
+      "originalWikiRevision": 7905,
+      "originalWikiRawUrl": "https://icecrownserver.fandom.com/wiki/Earthworm_Jim_2_(PlayStation)?action=raw&oldid=7905",
+      "originalWikiRevisionContributor": "Raffine2014",
+      "transformation": "Extract only the independently reviewed complete table or preformatted raw code blocks from the preserved original wiki revision. Preserve every retained address/value word and order. Omit complete blocks that repeat an existing effect. Render titled sections and add attribution, license and adaptation comments. Earthworm Jim 2 labels identify the level where each code enables the debug menu, not a direct level selection.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "originalWikiLayout": "pre-labeled",
+      "codeEvidenceNotes": "The article states this PlayStation release was released in Europe and not North America. PSXDataCenter identifies the PAL release as SLES-00343, and GameHacking identifies the PAL-E game with the same serial. Therefore the code list is mapped only to SLES-00343. The 17 complete two-line blocks are per-level activators for the debug menu / Start on Level option, not independent direct stage warps. The source page explains the Circle x8 debug-menu access sequence and says Start on Level is a Level Select; each source block targets a distinct level. No exact two-line code pair is present in the current SLES-00343 catalog packs."
+    },
+    {
+      "kind": "generated",
+      "path": "files/fandom-ps1/curated/SLPS-02863-fe446dbf.cht",
+      "source": "sashkinbro/EmuCoreR-Cheat",
+      "revision": "cfe8e02990b8362abc635fc2d48f3aca9ff0e070",
+      "sizeBytes": 822,
+      "sha256": "630C78E0A5FC25E5F355B26E9B8D0EC7BBD9AFE1F31A7551BE5B05D2D4723562",
+      "serials": [
+        "SLPS-02863"
+      ],
+      "blockCount": 7,
+      "titleOverride": "Super Tokusatsu Taisen 2001",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/S/SLPS-02863.html",
+      "sourcePath": "super-tokusatsu-rev4021.wikitext.txt",
+      "sourceSizeBytes": 1724,
+      "sourceSha256": "E3B1CBC31FAAC69E3808471FA29F9CA0A2FD8E1B4BA26E20F2E759AB79BFF3A7",
+      "retainedSourceBlockIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8
+      ],
+      "excludedReviewSourceBlockIndices": [
+        0,
+        7,
+        9,
+        10,
+        11
+      ],
+      "license": "CC-BY-SA-3.0",
+      "originalWikiSourceUrl": "https://gameshark.fandom.com/wiki/Codes:Super_Tokusatsu_Taisen_2001?oldid=4021",
+      "originalWikiRevision": 4021,
+      "originalWikiRawUrl": "https://gameshark.fandom.com/wiki/Codes:Super_Tokusatsu_Taisen_2001?action=raw&oldid=4021",
+      "originalWikiRevisionContributor": "Sijfer",
+      "transformation": "Extract only the independently reviewed complete table or preformatted raw code blocks from the preserved original wiki revision. Preserve every retained address/value word and order. Omit complete blocks that repeat an existing effect. Render titled sections and add attribution, license and adaptation comments. Earthworm Jim 2 labels identify the level where each code enables the debug menu, not a direct level selection.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "originalWikiLayout": "table",
+      "codeEvidenceNotes": "The source page labels this title Japan-only. GameHacking lists NTSC-J serial SLPS-02863. No codes are extrapolated across regional versions. Current catalog has one existing same-serial pack. Current complete blocks cover HP, funds, damage, items, and unlocks. Each retained block controls a distinct effect. No retained raw code line occurs in current global signatures."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00526.cht",
+      "source": "duckstation/chtdb",
+      "revision": "6595f75475cb389c683e4d9c8fc569a20690ef60",
+      "sizeBytes": 511,
+      "sha256": "8C63E1B80D638751768D7C1B218CE190B4062A46218E2C4CC65E32DE0519713A",
+      "serials": [
+        "SLUS-00526"
+      ],
+      "blockCount": 5,
+      "titleOverride": "March Madness '98",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/N/SLUS-00526.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00526.cht",
+      "codeEvidenceNotes": "Whole unchanged official historical source. Independently checked exact serial, SHA-256, modern instruction patterns and allowed selector values. No previous pack targets this serial; global whole-pack and per-serial duplicate checks apply."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCUS-94692.cht",
+      "source": "duckstation/chtdb",
+      "revision": "6595f75475cb389c683e4d9c8fc569a20690ef60",
+      "sizeBytes": 424,
+      "sha256": "6EC3A403B0FE97309821E0F515F216626EE1FAF6D2C784495AF6139AE2676579",
+      "serials": [
+        "SCUS-94692"
+      ],
+      "blockCount": 4,
+      "titleOverride": "MLB 2005",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/M/SCUS-94692.html",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94692.cht",
+      "codeEvidenceNotes": "Whole unchanged official historical source. Independently checked exact serial, SHA-256, modern instruction patterns and allowed selector values. No previous pack targets this serial; global whole-pack and per-serial duplicate checks apply. PSXDataCenter independently lists all four score codes and credits GLADIATOR. DuckStation cheat safe halfword writes explicitly support odd addresses."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-02942-045b899a.cht",
+      "source": "libretro/libretro-database",
+      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
+      "sizeBytes": 545,
+      "sha256": "BAD2BDE8F260F03AE12EDAE4DBFA5F0248E087A9B87C17A37DB9E11E824761EF",
+      "serials": [
+        "SLES-02942"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Castrol Honda VTR",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/C/SLES-02942.html",
+      "sourcePath": "cht/Sony - PlayStation/Castrol Honda VTR (Europe) (Game Buster).cht",
+      "sourceSizeBytes": 725,
+      "sourceSha256": "483ED1C0E05598DFD95012AF6696F8D48D28712FA861BBE92BF75D4D72A10FC3",
+      "retainedSourceBlockIndices": [
+        2,
+        3
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0,
+        1,
+        4
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        5,
+        6
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments. Join the explicitly reviewed 4+4 hexadecimal address halves into an 8-digit address; retain the following 4-digit value and source code order.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "sourceCodeLayout": "address-halves",
+      "codeEvidenceUrl": "https://gamehacking.org/system/psx/all/29",
+      "codeEvidenceNotes": "The source filename is Europe-only; PSXDataCenter identifies Castrol Honda World Superbike Team VTR as PAL serial SLES-02942, and GameHacking.org lists SLES-02942 as the PAL code entry. Retain only complete blocks 2 (PAL2NTSC) and 3 (Y-Fix). Do not assign the pack to the Japanese re-release or another game.",
+      "reviewExclusionNotes": "Preserve these selected complete source blocks unchanged and omit all other blocks. This metadata is research-only; primary must recheck per-serial and global semantic novelty before integration."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-03095-eac49213.cht",
+      "source": "libretro/libretro-database",
+      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
+      "sizeBytes": 723,
+      "sha256": "AD904972EDB72F3E77540404D0DF53AA01C12AF964D586C404E907632F2C7B1E",
+      "serials": [
+        "SLES-03095"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Disney's Donald Duck - Quack Attack",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SLES-03095.html",
+      "sourcePath": "cht/Sony - PlayStation/Disney's Donald Duck - Quack Attack (Europe, Scandinavia) (Game Buster).cht",
+      "sourceSizeBytes": 396,
+      "sourceSha256": "137096EBD8F6F1C7EAA62D1AB0CCB7C90FB0F2B22886A862492479C0267E93FE",
+      "retainedSourceBlockIndices": [
+        1,
+        2
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments. Join the explicitly reviewed 4+4 hexadecimal address halves into an 8-digit address; retain the following 4-digit value and source code order.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "sourceCodeLayout": "address-halves",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90923",
+      "codeEvidenceNotes": "GameHacking.org identifies PAL-M4 SLES-03095 and reproduces the six PAL2NTSC writes in source block 1 and six Y-Fix writes in source block 2, credited to UL1. PSXDataCenter confirms SLES-03095 is the English/French/German/Italian PAL edition. Assign only SLES-03095; do not extrapolate the codes to the separate Scandinavia serial.",
+      "reviewExclusionNotes": "Preserve these selected complete source blocks unchanged and omit all other blocks. This metadata is research-only; primary must recheck per-serial and global semantic novelty before integration."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-03735-a1d02749.cht",
+      "source": "libretro/libretro-database",
+      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
+      "sizeBytes": 579,
+      "sha256": "4E2CC83917BE9D74BDD73E6887E5E5996549298D930A9CB6E653C7D5219C2D7F",
+      "serials": [
+        "SLES-03735"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Dragon Ball - Final Bout",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SLES-03735.html",
+      "sourcePath": "cht/Sony - PlayStation/Dragon Ball - Final Bout (Europe, Japan) (Game Buster).cht",
+      "sourceSizeBytes": 358,
+      "sourceSha256": "2FD5F3767450B9834314EC8C12A153A71CF638ED164FABCF384B4B0FD5A71117",
+      "retainedSourceBlockIndices": [
+        2,
+        3
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0,
+        1
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments. Join the explicitly reviewed 4+4 hexadecimal address halves into an 8-digit address; retain the following 4-digit value and source code order.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "sourceCodeLayout": "address-halves",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90958",
+      "codeEvidenceNotes": "GameHacking.org identifies the PAL code entry as SLES-03735 and reproduces both UL1 display blocks: PAL2NTSC source block 2 and Y-Fix source block 3. PSXDataCenter confirms the PAL-English title and serial. Despite the mixed Europe/Japan filename, assign only the directly corroborated PAL serial SLES-03735.",
+      "reviewExclusionNotes": "Preserve these selected complete source blocks unchanged and omit all other blocks. This metadata is research-only; primary must recheck per-serial and global semantic novelty before integration."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SCES-01705-22e3aa04.cht",
+      "source": "libretro/libretro-database",
+      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
+      "sizeBytes": 509,
+      "sha256": "11E7AAF28FCC1FEC13761578D12A69AEA3A0E51AA501B3D034A982BF227FDE87",
+      "serials": [
+        "SCES-01705"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Dragon Valor",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SCES-01705.html",
+      "sourcePath": "cht/Sony - PlayStation/Dragon Valor (World) (Game Buster).cht",
+      "sourceSizeBytes": 618,
+      "sourceSha256": "8570F584927BBC38BAB61781B8E86B69994CB2D817B9297CC9227E698659B6C2",
+      "retainedSourceBlockIndices": [
+        0,
+        1
+      ],
+      "excludedIncompleteSourceBlockIndices": [],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments. Join the explicitly reviewed 4+4 hexadecimal address halves into an 8-digit address; retain the following 4-digit value and source code order.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "sourceCodeLayout": "address-halves",
+      "codeEvidenceUrl": "https://gamehacking.org/?format=gs&game=90947&hacker=all",
+      "codeEvidenceNotes": "Map only to PAL-E Disc 1 SCES-01705. GameHacking.org lists the exact PAL-E serial and UL1 PAL2NTSC/Y-Fix codes corresponding to complete source blocks 0 and 1; PSXDataCenter confirms SCES-01705 is the English first disc. Do not assign to the other language, USA, Japanese, or Disc 2 serials. Gameplay blocks 3 and 6 are not included in this display-only candidate.",
+      "reviewExclusionNotes": "Preserve these selected complete source blocks unchanged and omit all other blocks. This metadata is research-only; primary must recheck per-serial and global semantic novelty before integration."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SCES-03025-a0574e7f.cht",
+      "source": "libretro/libretro-database",
+      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
+      "sizeBytes": 638,
+      "sha256": "4EFDC9D75F32DBF45CAFA06C50402D4CA5EB14C2CFC496A5BBC19843F677C9A4",
+      "serials": [
+        "SCES-03025"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Walt Disneys Das Dschungelbuch - Groove Party",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/W/SCES-03025.html",
+      "sourcePath": "cht/Sony - PlayStation/Walt Disneys Das Dschungelbuch - Groove Party (Germany) (Game Buster).cht",
+      "sourceSizeBytes": 492,
+      "sourceSha256": "A9DEA9BDE2BEFC3644104544FFE85C6BF622832CE8CB120DBF48E95FC245A642",
+      "retainedSourceBlockIndices": [
+        2,
+        3
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0,
+        1
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        4
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments. Join the explicitly reviewed 4+4 hexadecimal address halves into an 8-digit address; retain the following 4-digit value and source code order.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "sourceCodeLayout": "address-halves",
+      "codeEvidenceUrl": "https://gamehacking.org/system/psx/all/47",
+      "codeEvidenceNotes": "The source filename is Germany-only; GameHacking.org lists the matching German PAL title as SCES-03025, and PSXDataCenter independently identifies SCES-03025 as the German-language PAL edition. Retain complete blocks 2 (PAL2NTSC) and 3 (Y-Fix). Do not map to other-language Jungle Book Groove Party releases.",
+      "reviewExclusionNotes": "Preserve these selected complete source blocks unchanged and omit all other blocks. This metadata is research-only; primary must recheck per-serial and global semantic novelty before integration."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-00954-db5f1945.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 522,
+      "sha256": "76519E943039DEF2BC196008C98BCD1AEDE73CD2B4911BAAC3B9A0E52E80A8FF",
+      "serials": [
+        "SLES-00954"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Crime Killer",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/C/SLES-00954.html",
+      "sourcePath": "cht/Sony - PlayStation/Crime Killer (USA, Europe) (Game Buster).cht",
+      "sourceSizeBytes": 212,
+      "sourceSha256": "DE38EEE9DD77C3A0B852DE30D4DE0FEDA88346613F3267DF15FE2C81E2F6577D",
+      "retainedSourceBlockIndices": [
+        0
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        1
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90672",
+      "codeEvidenceNotes": "GameHacking.org identifies Crime Killer as PAL-M5, SLES-00954 and lists the exact “No victims” writes 8005 692C 0000 and 8005 692E 0000 under DiamondCutter. These are the same two 16-bit writes as the source block (8005692C 00000000; 8005692E 00000000), corroborating this PAL mapping and effect. PSXDataCenter independently confirms the PAL title/serial. Current catalog exact-serial blocks contain neither address; whole-catalog scan found no existing block using either address. Do not map to SLUS-00576: GH evidence is PAL-only.",
+      "reviewExclusionNotes": "Retain only complete source block 0. The same source block must not be assigned to the USA serial because no exact-region code evidence was found. GameHacking lists other codes in XplorerPro/FX format; this retained block is a raw supported direct-write pair, not a placeholder or encrypted code."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-00558-a30839e9.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 551,
+      "sha256": "46E95E23F27FBA7413D13AE44506C001B464109E8CC1B3678A3DC688EB542025",
+      "serials": [
+        "SLES-00558"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Descent II",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SLES-00558.html",
+      "sourcePath": "cht/Sony - PlayStation/Descent II (Europe) (Game Buster).cht",
+      "sourceSizeBytes": 2210,
+      "sourceSha256": "D491ED9D1D890918E9EE902BAB75DAFBA9EE2604B55918FC6241685DD785BE86",
+      "retainedSourceBlockIndices": [
+        15
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        19
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16,
+        17,
+        18,
+        20,
+        21
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "derivationKey": "additional-source-block-15",
+      "codeEvidenceNotes": "One complete supported static block, novel for the exact target serial. Source filename explicitly identifies Europe. PSXDataCenter confirms Descent 2, PAL region, and disc serial SLES-00558. The block is a conventional 16-bit write and does not require external code-device version metadata or button options. Other blocks in the source were display fixes, incomplete wildcards, or did not pass novelty review."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-00132-004c4f46.cht",
+      "source": "libretro/libretro-database",
+      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
+      "sizeBytes": 478,
+      "sha256": "EFC472E189A3F34D243728145BB0F532822506E32BB2FABA79F346616C42595C",
+      "serials": [
+        "SLES-00132"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Doom",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SLES-00132.html",
+      "sourcePath": "cht/Sony - PlayStation/Doom (World) (Game Buster).cht",
+      "sourceSizeBytes": 2587,
+      "sourceSha256": "3432C84F60DE8F6DE871DE9CD92C7CEEE73CA381B385C61C9197699BC488D776",
+      "retainedSourceBlockIndices": [
+        25
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0,
+        26
+      ],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments. Join the explicitly reviewed 4+4 hexadecimal address halves into an 8-digit address; retain the following 4-digit value and source code order.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "sourceCodeLayout": "address-halves",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90926",
+      "codeEvidenceNotes": "The World-named source is mapped only to PAL-E SLES-00132: the GameHacking.org page explicitly lists that serial and DiamondCutter’s PAL2NTSC code 8004 A836 3C00, matching complete source block 25 exactly. PSXDataCenter confirms the PAL title/serial. Do not assign to the USA or Japan versions.",
+      "reviewExclusionNotes": "Preserve these selected complete source blocks unchanged and omit all other blocks. This metadata is research-only; primary must recheck per-serial and global semantic novelty before integration."
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-02759-e4f9aaa6.cht",
+      "source": "libretro/libretro-database",
+      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
+      "sizeBytes": 518,
+      "sha256": "8FBC991F575A08F47D64D007A3315C4B058913DE2010852C3008C62B85E684A4",
+      "serials": [
+        "SLES-02759"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Dracula - Resurrection",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SLES-02759.html",
+      "sourcePath": "cht/Sony - PlayStation/Dracula - Resurrection (Germany) (Game Buster).cht",
+      "sourceSizeBytes": 182,
+      "sourceSha256": "196A7FC32F03C90DBF5EF0A9A9320A3ABA8F0724D35B75E02789C04292F322C4",
+      "retainedSourceBlockIndices": [
+        0
+      ],
+      "excludedIncompleteSourceBlockIndices": [],
+      "excludedExistingSourceBlockIndices": [],
+      "excludedDuplicateSourceBlockIndices": [],
+      "excludedAmbiguousLabelSourceBlockIndices": [],
+      "excludedReviewSourceBlockIndices": [
+        1
+      ],
+      "license": "CC-BY-SA-4.0",
+      "transformation": "Keep whole source cheatN blocks only when every address/value pair is complete and valid and the block passes independent regional and semantic review. Omit a complete block when its normalized code set is already contained in catalog codes for any exact target serial or is at least 95 percent Jaccard-equivalent to a previous block. Omit repeated block sets and later blocks reusing an ambiguous display label. Preserve code address/value text and order. Render [Title] sections, collapse label whitespace, repair reversible UTF-8-as-Latin1 label encoding, and add source/author/license/adaptation comments. Join the explicitly reviewed 4+4 hexadecimal address halves into an 8-digit address; retain the following 4-digit value and source code order.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "sourceCodeLayout": "address-halves",
+      "codeEvidenceUrl": "https://gamehacking.org/game/90934",
+      "codeEvidenceNotes": "The Germany-only source targets the PAL-G first disc. GameHacking.org identifies SLES-02759 and lists Nachbrenner’s PAL2NTSC code 3002 FE7A 0020, exactly matching complete source block 0. PSXDataCenter confirms the German PAL title and disc serial. The source stopwatch block is outside this display-only candidate.",
+      "reviewExclusionNotes": "Preserve these selected complete source blocks unchanged and omit all other blocks. This metadata is research-only; primary must recheck per-serial and global semantic novelty before integration."
+    },
+    {
+      "kind": "generated",
+      "path": "files/fandom-ps1/curated/SLUS-01008-e3f4aacd.cht",
+      "source": "sashkinbro/EmuCoreR-Cheat",
+      "revision": "cfe8e02990b8362abc635fc2d48f3aca9ff0e070",
+      "sizeBytes": 580,
+      "sha256": "73BAC7C3EA3AC1A8DE4B34021A8F7222224B22E11720E03AB5EA7591700ADD57",
+      "serials": [
+        "SLUS-01008"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Smurfs, The",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/T/SLUS-01008.html",
+      "sourcePath": "smurfs-rev6310.wikitext.txt",
+      "sourceSizeBytes": 2748,
+      "sourceSha256": "DF5DB5717A5C4CC81F7198774152299080AAE085E059B21E5A8ABF1F2289E64F",
+      "retainedSourceBlockIndices": [
+        0
+      ],
+      "excludedReviewSourceBlockIndices": [],
+      "license": "CC-BY-SA-3.0",
+      "originalWikiSourceUrl": "https://icecrownserver.fandom.com/wiki/The_Smurfs_(PlayStation)?oldid=6310",
+      "originalWikiRevision": 6310,
+      "originalWikiRawUrl": "https://icecrownserver.fandom.com/wiki/The_Smurfs_(PlayStation)?action=raw&oldid=6310",
+      "originalWikiRevisionContributor": "Raffine2014",
+      "transformation": "Extract only the independently reviewed complete table or preformatted raw code blocks from the preserved original wiki revision. Preserve every retained address/value word and order. Omit complete blocks that repeat an existing effect. Render titled sections and add attribution, license and adaptation comments. Earthworm Jim 2 labels identify the level where each code enables the debug menu, not a direct level selection.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "originalWikiLayout": "pre-single",
+      "codeEvidenceNotes": "GameHacking.org labels this exact four-line sequence “Press L2 or R2 to show special menu” and lists it under The Smurfs (NTSC-U), serial SLUS-01008, crediting Mezmorize. PSXDataCenter confirms title/serial/region. PAL serial SLES-01749 is not included. Current catalog contains two same-serial packs but no code line or block for this level-select/menu effect; exact signature search found no match."
+    },
+    {
+      "kind": "generated",
+      "path": "files/fandom-ps1/curated/SLPS-01776-c66b6864.cht",
+      "source": "sashkinbro/EmuCoreR-Cheat",
+      "revision": "cfe8e02990b8362abc635fc2d48f3aca9ff0e070",
+      "sizeBytes": 482,
+      "sha256": "527BD9103F1151311FCDDF03FF2C77288F85F87330DBE84B3053375241CC574F",
+      "serials": [
+        "SLPS-01776"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Super Hero Sakusen",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/S/SLPS-01776.html",
+      "sourcePath": "super-hero-rev4016.wikitext.txt",
+      "sourceSizeBytes": 702,
+      "sourceSha256": "8C15E9D0E4BA6BC8070215D2F17A55D7F2496CCD719C4F80C3055DAF24C7CB4A",
+      "retainedSourceBlockIndices": [
+        1
+      ],
+      "excludedReviewSourceBlockIndices": [
+        0
+      ],
+      "license": "CC-BY-SA-3.0",
+      "originalWikiSourceUrl": "https://gameshark.fandom.com/wiki/Codes:Super_Hero_Operations?oldid=4016",
+      "originalWikiRevision": 4016,
+      "originalWikiRawUrl": "https://gameshark.fandom.com/wiki/Codes:Super_Hero_Operations?action=raw&oldid=4016",
+      "originalWikiRevisionContributor": "Sijfer",
+      "transformation": "Extract only the independently reviewed complete table or preformatted raw code blocks from the preserved original wiki revision. Preserve every retained address/value word and order. Omit complete blocks that repeat an existing effect. Render titled sections and add attribution, license and adaptation comments. Earthworm Jim 2 labels identify the level where each code enables the debug menu, not a direct level selection.",
+      "deduplicatedAgainstCatalogCommit": "a8b16cfb0afc3db9a0eeb0331656d68cebdaa5c3",
+      "originalWikiLayout": "table",
+      "codeEvidenceNotes": "The source describes the game as Japanese. PSXDataCenter and GameHacking identify the Japan release as SLPS-01776. No regional extrapolation. Current catalog contains same-serial codes, including infinite-HP code at 801BD150 with a different value. That source block is excluded as a value variant. The retained 801BD152 Max HP code is a distinct address/effect absent from the current same-serial pack and global signatures."
+    },
+    {
+      "kind": "external",
+      "path": "Missions/Freedom Memorial/SCUS-94240.cht",
+      "source": "scottadkin/Syphon-Filter-NTSC-Cheats",
+      "revision": "dfa6f169392aa3b448410336f5e1913f216cdc98",
+      "sizeBytes": 277,
+      "sha256": "B8663BFAB13CBAE639A7B2BE4B58A4C8A89F7F42936BF946E6F8DBF7E79E2EC9",
+      "serials": [
+        "SCUS-94240"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Syphon Filter",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/S/SCUS-94240.html",
+      "codeEvidenceUrl": "https://github.com/scottadkin/Syphon-Filter-NTSC-Cheats/blob/dfa6f169392aa3b448410336f5e1913f216cdc98/Missions/Freedom%20Memorial/SCUS-94240.cht",
+      "codeEvidenceNotes": "The complete file is one titled block with two parseable raw codes, no tests/placeholders/options, and no F4 operands. The E0 byte-compare condition gates the next line; the 90 code is a 32-bit constant write. DuckStation's official code-format reference documents both forms. The exact codes are absent from current catalog signatures; target serial is explicit in path and confirmed by PSXDataCenter as NTSC-U. Source description says it makes Girdeux shoot his flamethrower sooner, but no independent runtime test was found. This writes the same timestamp field used by the repository's broader Instant Max Danger pack with a different value and a narrower mission condition, so parent should decide whether the specific boss behavior is materially distinct rather than a value variant."
+    }
+  ]
+}

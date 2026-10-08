@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-08T12:39:20Z",
+  "generatedAt": "2026-10-08T12:45:04Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -982,6 +982,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 24
+    },
+    {
+      "id": "chtdb-patches-slus-00404-cht",
+      "title": "Ace Combat 2",
+      "serials": [
+        "SLUS-00404"
+      ],
+      "authors": [
+        "Steelmax"
+      ],
+      "description": "Persistent Camera",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLUS-00404.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLUS-00404.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-ace-combat-2-germany-game-buster-cht",
@@ -2681,6 +2697,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 56
+    },
+    {
+      "id": "chtdb-patches-sles-01135-cht",
+      "title": "Alundra",
+      "serials": [
+        "SLES-01135"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-01135.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-01135.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-alundra-usa-gameshark-cht",
@@ -6665,6 +6697,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-patches-sles-00525-cht",
+      "title": "Batman Forever - The Arcade Game",
+      "serials": [
+        "SLES-00525"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00525.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00525.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-batman-forever-the-arcade-game-world-gameshark-cht",
@@ -11517,6 +11565,22 @@
       "blockCount": 9
     },
     {
+      "id": "chtdb-patches-sces-03366-cht",
+      "title": "C-12 - Final Resistance",
+      "serials": [
+        "SCES-03366"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-03366.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-03366.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-c-12-final-resistance-demo-usa-europe-game-buster-cht",
       "title": "C-12 - Final Resistance",
       "serials": [
@@ -14212,6 +14276,22 @@
       "blockCount": 15
     },
     {
+      "id": "chtdb-patches-sles-00864-cht",
+      "title": "Colony Wars",
+      "serials": [
+        "SLES-00864"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00864.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00864.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-colony-wars-world-gameshark-cht",
       "title": "Colony Wars",
       "serials": [
@@ -15274,6 +15354,22 @@
       "blockCount": 16
     },
     {
+      "id": "chtdb-patches-scus-94900-cht",
+      "title": "Crash Bandicoot",
+      "serials": [
+        "SCUS-94900"
+      ],
+      "authors": [
+        "The Cutting Room Floor"
+      ],
+      "description": "Unused Level Stormy Ascent",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SCUS-94900.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCUS-94900.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-crash-bandicoot-world-gameshark-cht",
       "title": "Crash Bandicoot",
       "serials": [
@@ -15788,6 +15884,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 16
+    },
+    {
+      "id": "chtdb-patches-sles-00593-cht",
+      "title": "Croc - Legend of the Gobbos",
+      "serials": [
+        "SLES-00593"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00593.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00593.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-croc-legend-of-the-gobbos-usa-europe-gameshark-cht",
@@ -22340,6 +22452,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 12
+    },
+    {
+      "id": "chtdb-patches-sles-01816-cht",
+      "title": "Driver",
+      "serials": [
+        "SLES-01816"
+      ],
+      "authors": [
+        "jellysoap"
+      ],
+      "description": "Music fix",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-01816.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-01816.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-driver-playable-gameshark-cht",
@@ -46486,6 +46614,22 @@
       "blockCount": 20
     },
     {
+      "id": "chtdb-patches-sces-01495-cht",
+      "title": "MediEvil",
+      "serials": [
+        "SCES-01495"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-01495.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-01495.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-medievil-usa-europe-game-buster-cht",
       "title": "MediEvil",
       "serials": [
@@ -46574,6 +46718,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 4
+    },
+    {
+      "id": "chtdb-patches-sces-02545-cht",
+      "title": "MediEvil 2",
+      "serials": [
+        "SCES-02545"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-02545.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-02545.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-medievil-2-europe-game-buster-cht",
@@ -52671,6 +52831,22 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-patches-slus-01068-cht",
+      "title": "NASCAR Rumble",
+      "serials": [
+        "SLUS-01068"
+      ],
+      "authors": [
+        "Steelmax"
+      ],
+      "description": "Universal Widescreen, High Detail LOD, Higher Draw Distance",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLUS-01068.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLUS-01068.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 4
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-nascar-rumble-usa-gameshark-cht",
       "title": "NASCAR Rumble",
       "serials": [
@@ -52930,6 +53106,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 6
+    },
+    {
+      "id": "chtdb-patches-slus-00002-cht",
+      "title": "NBA Jam - Tournament Edition",
+      "serials": [
+        "SLUS-00002"
+      ],
+      "authors": [
+        "cor094"
+      ],
+      "description": "Skip Legal Screens, Skip Acclaim/Iguana, Fix Attribute Colors",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLUS-00002.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLUS-00002.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-nba-jam-tournament-edition-usa-europe-game-buster-cht",
@@ -56459,6 +56651,22 @@
       "blockCount": 7
     },
     {
+      "id": "chtdb-patches-sles-01505-cht",
+      "title": "Oddworld - Abe's Exoddus",
+      "serials": [
+        "SLES-01505"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-01505.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-01505.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-oddworld-abe-s-exoddus-usa-europe-game-buster-cht",
       "title": "Oddworld - Abe's Exoddus",
       "serials": [
@@ -56571,6 +56779,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 6
+    },
+    {
+      "id": "chtdb-patches-sles-00841-cht",
+      "title": "Oddworld - Abe's Oddysee",
+      "serials": [
+        "SLES-00841"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00841.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00841.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-oddworld-abe-s-oddysee-usa-europe-game-buster-cht",
@@ -65331,6 +65555,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-patches-sles-00976-cht",
+      "title": "Resident Evil 2",
+      "serials": [
+        "SLES-00976"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode, Skip Door Transition",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00976.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00976.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-resident-evil-2-europe-preview-gameshark-cht",
@@ -76695,6 +76935,22 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-patches-sles-02611-cht",
+      "title": "Star Wars - Episodio I - Jedi Power Battles",
+      "serials": [
+        "SLES-02611"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-02611.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-02611.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-sles-02038-cht",
       "title": "Star Wars - Episodio I - La Amenaza Fantasma",
       "serials": [
@@ -80759,6 +81015,22 @@
       "blockCount": 40
     },
     {
+      "id": "chtdb-patches-sces-01237-cht",
+      "title": "Tekken 3",
+      "serials": [
+        "SCES-01237"
+      ],
+      "authors": [
+        "Stenzek"
+      ],
+      "description": "PAL-To-NTSC",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-01237.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-01237.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-tekken-3-world-gameshark-cht",
       "title": "Tekken 3",
       "serials": [
@@ -82432,6 +82704,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
+    },
+    {
+      "id": "chtdb-patches-sces-00657-cht",
+      "title": "Time Crisis",
+      "serials": [
+        "SCES-00657"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-00657.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-00657.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-time-crisis-world-gameshark-cht",

@@ -1,0 +1,258 @@
+{
+  "batchId": "batch-003",
+  "verifiedAt": "2026-10-08T12:45:04Z",
+  "entries": [
+    {
+      "kind": "external",
+      "path": "patches/SLUS-01068.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 968,
+      "sha256": "54C09EDFE04BE3D5BD3EC941979AE9BF47EA1DA57A02DA51858FD4597C17A266",
+      "serials": [
+        "SLUS-01068"
+      ],
+      "blockCount": 4,
+      "titleOverride": "NASCAR Rumble",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLUS-01068.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLUS-00002.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 811,
+      "sha256": "A5CB850D629C1C3BA525098C46C7E691800CB35E1766F5972E389AC9D719810F",
+      "serials": [
+        "SLUS-00002"
+      ],
+      "blockCount": 3,
+      "titleOverride": "NBA Jam - Tournament Edition",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLUS-00002.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-00976.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 388,
+      "sha256": "1D62AA629277F35AE4DFB8FBD0BAF5AB0C31D95819D6BD8672DAF19FE62CDBB7",
+      "serials": [
+        "SLES-00976"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Resident Evil 2",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00976.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLUS-00404.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 662,
+      "sha256": "6AB37B8BAC51EEE543502302264D9CDAA1BA3CBC7EA5AE101B10FE9000EB5920",
+      "serials": [
+        "SLUS-00404"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Ace Combat 2",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLUS-00404.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-01135.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 191,
+      "sha256": "5E5D80FD1EE8DF2682A91DA6AA605180B71C5800E542EE0E1B959390F31D70F8",
+      "serials": [
+        "SLES-01135"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Alundra",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-01135.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-00525.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 216,
+      "sha256": "93AFC284B2D75085166AEA3B0FB2C4B70741D3ECFE767978C94920F32A55A72D",
+      "serials": [
+        "SLES-00525"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Batman Forever - The Arcade Game",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00525.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-03366.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 225,
+      "sha256": "9F7B421A4717719E8C80F5419520C77669654433721D9952D6CC0FE1868E84CD",
+      "serials": [
+        "SCES-03366"
+      ],
+      "blockCount": 1,
+      "titleOverride": "C-12 - Final Resistance",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-03366.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-00864.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 279,
+      "sha256": "737B8E165AF34656A6805194ED4449076BEB98C6B6E7B0CC1B1755D6BC84C3D6",
+      "serials": [
+        "SLES-00864"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Colony Wars",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00864.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCUS-94900.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 233,
+      "sha256": "C593C48FE3C30048383372B5502F73F5DFA01A4E4DB061D98A4ED2ABEDBC7BD0",
+      "serials": [
+        "SCUS-94900"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Crash Bandicoot",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCUS-94900.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-00593.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 211,
+      "sha256": "A92EFD822AED864C28058A9AB736054334F31F504E65E8086DB674FCB79340F9",
+      "serials": [
+        "SLES-00593"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Croc - Legend of the Gobbos",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00593.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-01816.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 221,
+      "sha256": "D845E95CC6FD9A7B4A002D5EE60570147D6E4DDCA04C6D39FF526C88785F5552",
+      "serials": [
+        "SLES-01816"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Driver",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-01816.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-01495.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 267,
+      "sha256": "C1B974CC518307893B9118058A7AB21B263D23C5A87C9CC55FD208EDB32EC5CA",
+      "serials": [
+        "SCES-01495"
+      ],
+      "blockCount": 1,
+      "titleOverride": "MediEvil",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-01495.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-02545.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 270,
+      "sha256": "13D4A69DAD7CFBA9D26182130F2E278CD93DC8C25DE90536D85D79B60C2E3DB9",
+      "serials": [
+        "SCES-02545"
+      ],
+      "blockCount": 1,
+      "titleOverride": "MediEvil 2",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-02545.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-01505.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 216,
+      "sha256": "32E57CFD4FDDDBF0098DD6B0F9F5E384B37C8F2BB865CC62F7B2CFB656754B60",
+      "serials": [
+        "SLES-01505"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Oddworld - Abe's Exoddus",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-01505.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-00841.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 207,
+      "sha256": "61A9E2D1A746594C23175C781401CC4CDC2CD606832B6F626099D3A535101626",
+      "serials": [
+        "SLES-00841"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Oddworld - Abe's Oddysee",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-00841.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-02611.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 226,
+      "sha256": "2DCE21BBC33D4A7BA127EA498A761B375D8047C3EFF148AA8550985156F80D69",
+      "serials": [
+        "SLES-02611"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Star Wars - Episodio I - Jedi Power Battles",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-02611.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-01237.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 311,
+      "sha256": "F6B856C97E1A3C36ECFF97249D6B16BAD3F0F741170BF21C6FD8C95F1C3E032B",
+      "serials": [
+        "SCES-01237"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Tekken 3",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-01237.cht"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-00657.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 195,
+      "sha256": "95C04DAEC520745DD83DC50F4241427029E889C766647FB236A11FA7C3E89C62",
+      "serials": [
+        "SCES-00657"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Time Crisis",
+      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-00657.cht"
+    }
+  ]
+}

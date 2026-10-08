@@ -1,0 +1,32 @@
+# Disneys Tiggers Honigjagd (SLES-03257)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Disneys%20Tiggers%20Honigjagd%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete static blocks; omit entire incomplete blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2TNSC]
+D009F15C 0008
+3009F15A 0040
+
+[Y-Fix]
+D0096FB4 0010
+80096FB4 0000
+
+[Unbesiegbar]
+D007224C 0044
+3007224C 0000
+
+[Unendlich Mut]
+D007E7A2 AC23
+8007E7A0 0000
+
+[Habe alle Bilder]
+800C76D4 0707
+800C76D6 0707
+800C76D8 0707
+
+[Habe 999 Honigtöpfe (Drücke L1 & L2)]
+D00B338A FAFF
+800C76F8 03E7
+

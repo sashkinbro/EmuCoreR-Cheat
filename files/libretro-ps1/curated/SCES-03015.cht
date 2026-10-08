@@ -1,0 +1,37 @@
+# Disneys Ein Koenigreich fuer ein Lama (SCES-03015)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Disneys%20Ein%20Koenigreich%20fuer%20ein%20Lama%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete static blocks; omit entire incomplete blocks.
+# Code addresses, values and line order are unchanged.
+
+[ModChip Check Type B]
+8004D25C 34B8
+8004D6E6 1000
+
+[PAL2NTSC]
+30053F1E 0040
+
+[Y-Fix]
+800503EC 0000
+
+[Max. Kraftanzeige]
+80070F24 2000
+80070F26 000A
+
+[Moonjump (Drücke L3)]
+D0071192 FFFD
+80072C90 0100
+D0071192 FFFD
+80072C92 0100
+
+[Unendlich Gesundheit]
+80076370 5000
+
+[Unendlich Trauben]
+800764F4 F000
+
+[Alle Level freigeschaltet]
+D0076518 0101
+80076518 0808
+

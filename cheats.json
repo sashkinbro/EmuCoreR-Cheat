@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-09-13T16:21:20Z",
+  "generatedAt": "2026-10-08T12:39:20Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -10214,6 +10214,23 @@
       "blockCount": 5
     },
     {
+      "id": "crashgg-chtdb-cheats-sles-00759-cht",
+      "title": "Brian Lara Cricket",
+      "serials": [
+        "SLES-00759"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "99 Runs, 1st Bat, 99 Runs, 2nd Bat",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLES-00759.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLES-00759.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-slps-01107-cht",
       "title": "Brigandine - Gensou Tairiku Senki",
       "serials": [
@@ -12519,6 +12536,39 @@
       "blockCount": 5
     },
     {
+      "id": "libretro-ps1-curated-sles-02825",
+      "title": "Catan - Die erste Insel",
+      "serials": [
+        "SLES-02825"
+      ],
+      "authors": [
+        "UL1",
+        "libretro-database contributors"
+      ],
+      "description": "PAL2NTSC, Y-Fix",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-02825.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Catan%20-%20Die%20erste%20Insel%20%28Germany%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 2
+    },
+    {
+      "id": "libretro-ps1-curated-sles-01216",
+      "title": "CBZ - CyBall Zone",
+      "serials": [
+        "SLES-01216"
+      ],
+      "authors": [
+        "libretro-database contributors"
+      ],
+      "description": "P1 unendlich Lasergewehre, P1 unendlich Blendgranaten, P1 unendlich Titaniumsägen",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-01216.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/CBZ%20-%20CyBall%20Zone%20%28Germany%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 6
+    },
+    {
       "id": "chtdb-cheats-slps-01081-cht",
       "title": "Cellophanes",
       "serials": [
@@ -12810,6 +12860,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 48
+    },
+    {
+      "id": "chtdb-patches-sces-12816-cht",
+      "title": "Chase the Express - El Expreso de la Muerte",
+      "serials": [
+        "SCES-12816"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-12816.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-12816.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sles-00053-cht",
@@ -13148,6 +13214,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 9
+    },
+    {
+      "id": "crashgg-chtdb-cheats-slus-00814-cht",
+      "title": "Chocobo's Dungeon 2",
+      "serials": [
+        "SLUS-00814"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Infinite Money, Infinite HP Partner, Infinite HP Choco",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-00814.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-00814.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 5
     },
     {
       "id": "chtdb-cheats-slps-00242-cht",
@@ -19007,6 +19090,23 @@
       "blockCount": 52
     },
     {
+      "id": "crashgg-chtdb-cheats-slus-01193-cht",
+      "title": "Digimon World 2",
+      "serials": [
+        "SLUS-01193"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "1st Digimon\\Max HP, 1st Digimon\\Infinite HP, 1st Digimon\\Max MP",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-01193.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-01193.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 84
+    },
+    {
       "id": "chtdb-cheats-sles-03936-cht",
       "title": "Digimon World 2003",
       "serials": [
@@ -19357,6 +19457,38 @@
       "blockCount": 15
     },
     {
+      "id": "chtdb-patches-sles-03222-cht",
+      "title": "Dino Crisis 2",
+      "serials": [
+        "SLES-03222"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-03222.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-03222.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-patches-sles-03224-cht",
+      "title": "Dino Crisis 2",
+      "serials": [
+        "SLES-03224"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-03224.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SLES-03224.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-sles-03989-cht",
       "title": "Dinomaster Party",
       "serials": [
@@ -19402,6 +19534,23 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02428.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
+      "id": "libretro-ps1-curated-sles-02064",
+      "title": "Discworld Noir",
+      "serials": [
+        "SLES-02064"
+      ],
+      "authors": [
+        "DiamondCutter",
+        "libretro-database contributors"
+      ],
+      "description": "PAL2NTSC",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-02064.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Discworld%20Noir%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
       "blockCount": 1
     },
     {
@@ -20823,6 +20972,22 @@
       "blockCount": 10
     },
     {
+      "id": "libretro-ps1-curated-sces-03015",
+      "title": "Disneys Ein Koenigreich fuer ein Lama",
+      "serials": [
+        "SCES-03015"
+      ],
+      "authors": [
+        "libretro-database contributors"
+      ],
+      "description": "ModChip Check Type B, PAL2NTSC, Y-Fix",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCES-03015.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Disneys%20Ein%20Koenigreich%20fuer%20ein%20Lama%20%28Germany%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 8
+    },
+    {
       "id": "chtdb-cheats-sces-00893-cht",
       "title": "Disneys Hercules Action-Spiel",
       "serials": [
@@ -20885,6 +21050,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 12
+    },
+    {
+      "id": "libretro-ps1-curated-sles-03257",
+      "title": "Disneys Tiggers Honigjagd",
+      "serials": [
+        "SLES-03257"
+      ],
+      "authors": [
+        "libretro-database contributors"
+      ],
+      "description": "PAL2TNSC, Y-Fix, Unbesiegbar",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-03257.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Disneys%20Tiggers%20Honigjagd%20%28Germany%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 6
     },
     {
       "id": "chtdb-cheats-sles-00535-cht",
@@ -31625,6 +31806,40 @@
       "blockCount": 1
     },
     {
+      "id": "crashgg-chtdb-cheats-sces-00984-cht",
+      "title": "Gran Turismo",
+      "serials": [
+        "SCES-00984"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Quick Arcade-Mode Codes\\Highspeed Ring A, Quick Arcade-Mode Codes\\Highspeed Ring B, Quick Arcade-Mode Codes\\Highspeed Ring c",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SCES-00984.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SCES-00984.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 36
+    },
+    {
+      "id": "crashgg-chtdb-cheats-scps-10045-cht",
+      "title": "Gran Turismo",
+      "serials": [
+        "SCPS-10045"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Gran Turismo mode/Infinite Money, Gran Turismo mode/Have B License, Gran Turismo mode/Have A License",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SCPS-10045.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SCPS-10045.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 6
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-gran-turismo-usa-gameshark-cht",
       "title": "Gran Turismo",
       "serials": [
@@ -39476,6 +39691,23 @@
       "blockCount": 3
     },
     {
+      "id": "crashgg-chtdb-cheats-slus-00631-cht",
+      "title": "Kartia - The Word of Fate",
+      "serials": [
+        "SLUS-00631"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Have All Letter Text, Infinite HP 1st Character, Infinite HP 2nd Character",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-00631.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLUS-00631.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 6
+    },
+    {
       "id": "chtdb-cheats-slps-01629-cht",
       "title": "Kasei Monogatari",
       "serials": [
@@ -46801,6 +47033,23 @@
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-91029.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-91029.cht",
       "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 13
+    },
+    {
+      "id": "crashgg-chtdb-cheats-slps-00500-cht",
+      "title": "Megami Ibunroku - Persona - Be Your True Mind",
+      "serials": [
+        "SLPS-00500"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Infinite & Max HP Hero, Infinite & Max HP associates 1th, Infinite & Max HP associates second",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLPS-00500.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLPS-00500.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
       "license": "See upstream source terms",
       "blockCount": 13
     },
@@ -86119,6 +86368,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 13
+    },
+    {
+      "id": "crashgg-chtdb-cheats-slps-02807-cht",
+      "title": "Urawaza Mahjong - Korette Tenwatte Yatsukai",
+      "serials": [
+        "SLPS-02807"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors",
+        "crashGG"
+      ],
+      "description": "Have 99999 points, Opponent 1 has 0 points, Opponent 2 has 0 points",
+      "downloadUrl": "https://raw.githubusercontent.com/crashGG/ps1.chtdb/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLPS-02807.cht",
+      "sourceUrl": "https://github.com/crashGG/ps1.chtdb/blob/a25a878aac35b3c4c4c9aab43ec266b900259b44/cheats/SLPS-02807.cht",
+      "sourceName": "DuckStation CHTDB (crashGG fork)",
+      "license": "See upstream source terms",
+      "blockCount": 5
     },
     {
       "id": "chtdb-cheats-sles-02071-cht",

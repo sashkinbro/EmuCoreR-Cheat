@@ -1,0 +1,19 @@
+# Catan - Die erste Insel (SLES-02825)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/Catan%20-%20Die%20erste%20Insel%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: UL1, libretro-database contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete static blocks; omit entire incomplete blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D001202C 0008
+80012028 0000
+D001202E 03E0
+8001202A 2402
+
+[Y-Fix]
+D0014214 0010
+80014214 0000
+D00143C0 0010
+800143C2 2400
+

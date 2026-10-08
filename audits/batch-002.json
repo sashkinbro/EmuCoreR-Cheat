@@ -1,0 +1,307 @@
+{
+  "batchId": "batch-002",
+  "verifiedAt": "2026-10-08T12:39:20Z",
+  "entries": [
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00759.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 483,
+      "sha256": "89BB294988F2669AC5C7D9728F9244FA04DDEC5BAD7110B70549D511AF903F03",
+      "serials": [
+        "SLES-00759"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Brian Lara Cricket",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/B/SLES-00759.html"
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-02825.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 610,
+      "sha256": "CC6FCAC8911A55162042B05A7DCC8377C83163B6950C0A9AE39516BD795BA244",
+      "serials": [
+        "SLES-02825"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Catan - Die erste Insel",
+      "license": "CC-BY-SA-4.0",
+      "sourcePath": "cht/Sony - PlayStation/Catan - Die erste Insel (Germany) (Game Buster).cht",
+      "sourceSizeBytes": 408,
+      "sourceSha256": "9D8E4CEDF45996B4D9487CD0A4BFBD0ACBC932C2B88C5208785C1C34B43DAEFD",
+      "retainedSourceBlockIndices": [
+        2,
+        3
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0,
+        1
+      ],
+      "transformation": "Keep each original cheatN block only when its full plus-separated code contains complete pairs of 8 hex address and 1-8 hex value. Preserve address/value text and code order. Render complete blocks as [Title] and raw lines; collapse label whitespace and repair reversible UTF-8-as-Latin1 label encoding. Add source, author, license and adaptation comments.",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/C/SLES-02825.html"
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-01216.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 722,
+      "sha256": "C3B7D896EA52D5592E3D958A86E6189447424F67CC74BFD56255856A5419F6C2",
+      "serials": [
+        "SLES-01216"
+      ],
+      "blockCount": 6,
+      "titleOverride": "CBZ - CyBall Zone",
+      "license": "CC-BY-SA-4.0",
+      "sourcePath": "cht/Sony - PlayStation/CBZ - CyBall Zone (Germany) (Game Buster).cht",
+      "sourceSizeBytes": 1160,
+      "sourceSha256": "176FCDF5D1C485086383ED928D2C3E32C7458A280CDFB7A837016536E547AFFF",
+      "retainedSourceBlockIndices": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0,
+        1,
+        5,
+        9,
+        10,
+        11
+      ],
+      "transformation": "Keep each original cheatN block only when its full plus-separated code contains complete pairs of 8 hex address and 1-8 hex value. Preserve address/value text and code order. Render complete blocks as [Title] and raw lines; collapse label whitespace and repair reversible UTF-8-as-Latin1 label encoding. Add source, author, license and adaptation comments.",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/C/SLES-01216.html"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-12816.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 271,
+      "sha256": "CD8C679F279756981781E13AB1F0BC3C530ADCA1D0C60E10F862F00EA891301A",
+      "serials": [
+        "SCES-12816"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Chase the Express - El Expreso de la Muerte",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/C/SCES-02816.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00814.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 510,
+      "sha256": "F8B7A268D9D949081BAE5B6C0A8BFC47A1A008C8059EEF564D605E6BDAFF2C9A",
+      "serials": [
+        "SLUS-00814"
+      ],
+      "blockCount": 5,
+      "titleOverride": "Chocobo's Dungeon 2",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/C/SLUS-00814.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01193.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 6969,
+      "sha256": "AF6DFBF3EBBCA1971B2A6BAC1376937EC5F41C7CA27BD1F56D6C5412BEC77A74",
+      "serials": [
+        "SLUS-01193"
+      ],
+      "blockCount": 84,
+      "titleOverride": "Digimon World 2",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/D/SLUS-01193.html"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-03222.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 197,
+      "sha256": "817A538E7710A701027B9E9FC4476530DB181FAA6472AC3C4B4B2796B589772E",
+      "serials": [
+        "SLES-03222"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Dino Crisis 2",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SLES-03222.html"
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-03224.cht",
+      "source": "duckstation/chtdb",
+      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
+      "sizeBytes": 196,
+      "sha256": "F22473C3198BA9E481E4B406BB714CF6892A896E64C11752E186CDB0CFC18EE9",
+      "serials": [
+        "SLES-03224"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Dino Crisis 2",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SLES-03224.html"
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-02064.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 488,
+      "sha256": "257F2B7A3F85ED76E7189C62468D31A68F7CB5FD8EE600C82E5C59117B4B1A75",
+      "serials": [
+        "SLES-02064"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Discworld Noir",
+      "license": "CC-BY-SA-4.0",
+      "sourcePath": "cht/Sony - PlayStation/Discworld Noir (Europe) (Game Buster).cht",
+      "sourceSizeBytes": 92,
+      "sourceSha256": "00C755EC4A33E3BEE2E111A4E715A426CE3B940765804CA4198CF29F1A4FA2F5",
+      "retainedSourceBlockIndices": [
+        0
+      ],
+      "excludedIncompleteSourceBlockIndices": [],
+      "transformation": "Keep each original cheatN block only when its full plus-separated code contains complete pairs of 8 hex address and 1-8 hex value. Preserve address/value text and code order. Render complete blocks as [Title] and raw lines; collapse label whitespace and repair reversible UTF-8-as-Latin1 label encoding. Add source, author, license and adaptation comments.",
+      "serialEvidenceUrl": "https://gamehacking.org/game/90809"
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SCES-03015.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 863,
+      "sha256": "B50E1B17925E255730366396F535A32206D52485AE2CB79775A2736A860DF38B",
+      "serials": [
+        "SCES-03015"
+      ],
+      "blockCount": 8,
+      "titleOverride": "Disneys Ein Koenigreich fuer ein Lama",
+      "license": "CC-BY-SA-4.0",
+      "sourcePath": "cht/Sony - PlayStation/Disneys Ein Koenigreich fuer ein Lama (Germany) (Game Buster).cht",
+      "sourceSizeBytes": 875,
+      "sourceSha256": "AC4D7F356DA97E9C65BD93F7C206A9040DDE4E2224AAA6F21AFC46475A6A186B",
+      "retainedSourceBlockIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0
+      ],
+      "transformation": "Keep each original cheatN block only when its full plus-separated code contains complete pairs of 8 hex address and 1-8 hex value. Preserve address/value text and code order. Render complete blocks as [Title] and raw lines; collapse label whitespace and repair reversible UTF-8-as-Latin1 label encoding. Add source, author, license and adaptation comments.",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SCES-03015.html"
+    },
+    {
+      "kind": "generated",
+      "path": "files/libretro-ps1/curated/SLES-03257.cht",
+      "source": "libretro/libretro-database",
+      "revision": "fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90",
+      "sizeBytes": 769,
+      "sha256": "9BD4B11794709FACBF353910DE837E3E80B4A4362B7852C5B6D29F6B7679EFA9",
+      "serials": [
+        "SLES-03257"
+      ],
+      "blockCount": 6,
+      "titleOverride": "Disneys Tiggers Honigjagd",
+      "license": "CC-BY-SA-4.0",
+      "sourcePath": "cht/Sony - PlayStation/Disneys Tiggers Honigjagd (Germany) (Game Buster).cht",
+      "sourceSizeBytes": 707,
+      "sourceSha256": "51D294351A1256091EA302620149D31C2D5B1B1C4EB63B8C6CF29722759260D7",
+      "retainedSourceBlockIndices": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "excludedIncompleteSourceBlockIndices": [
+        0
+      ],
+      "transformation": "Keep each original cheatN block only when its full plus-separated code contains complete pairs of 8 hex address and 1-8 hex value. Preserve address/value text and code order. Render complete blocks as [Title] and raw lines; collapse label whitespace and repair reversible UTF-8-as-Latin1 label encoding. Add source, author, license and adaptation comments.",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/D/SLES-03257.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-00984.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 4099,
+      "sha256": "E76C1A6BA2F573ABCAC6D35402D8509BB0F7D52DE5481F8CE2311FF8FE99658C",
+      "serials": [
+        "SCES-00984"
+      ],
+      "blockCount": 36,
+      "titleOverride": "Gran Turismo",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/P/G/SCES-00984.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCPS-10045.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 758,
+      "sha256": "AABDFE7644F6387E9DE3DFD41CC5D996ECD8F2C1006665AF9BC871EB89E00AE8",
+      "serials": [
+        "SCPS-10045"
+      ],
+      "blockCount": 6,
+      "titleOverride": "Gran Turismo",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/G/SCPS-10045.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00631.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 657,
+      "sha256": "83283259CE660EA7E9ADE5821D30B49A622A7E571BA074E9EE48537F2FE03442",
+      "serials": [
+        "SLUS-00631"
+      ],
+      "blockCount": 6,
+      "titleOverride": "Kartia - The Word of Fate",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/U/K/SLUS-00631.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00500.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 1381,
+      "sha256": "C1BAFC23C7CF065AA082D8D95C922A945F0B5D3B28E7897FE70DB2DE6E3DA444",
+      "serials": [
+        "SLPS-00500"
+      ],
+      "blockCount": 13,
+      "titleOverride": "Megami Ibunroku - Persona - Be Your True Mind",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/M/SLPS-00500.html"
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02807.cht",
+      "source": "crashGG/ps1.chtdb",
+      "revision": "a25a878aac35b3c4c4c9aab43ec266b900259b44",
+      "sizeBytes": 1644,
+      "sha256": "1A371C41DAD7F5807C49E6D6D958A45958F85C811A3C48F001B15477B1B2D956",
+      "serials": [
+        "SLPS-02807"
+      ],
+      "blockCount": 5,
+      "titleOverride": "Urawaza Mahjong - Korette Tenwatte Yatsukai",
+      "serialEvidenceUrl": "https://psxdatacenter.com/games/J/U/SLPS-02807.html"
+    }
+  ]
+}

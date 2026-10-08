@@ -1,0 +1,25 @@
+# CBZ - CyBall Zone (SLES-01216)
+# Source: https://github.com/libretro/libretro-database/blob/fbeefcb46c2e1b20a7e2945f34a694a41b2d6f90/cht/Sony%20-%20PlayStation/CBZ%20-%20CyBall%20Zone%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete static blocks; omit entire incomplete blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 unendlich Lasergewehre]
+800B01C0 000F
+
+[P1 unendlich Blendgranaten]
+800B01C4 000F
+
+[P1 unendlich Titaniumsägen]
+800B01C8 000F
+
+[P2 unendlich Lasergewehre]
+800B01CC 000F
+
+[P2 unendlich Blendgranaten]
+800B01D0 000F
+
+[P2 unendlich Titaniumsägen]
+800B01D4 000F
+

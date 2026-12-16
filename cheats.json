@@ -254,6 +254,22 @@
       "blockCount": 18
     },
     {
+      "id": "chtdb-cheats-sles-03137-cht",
+      "title": "007: El Mundo Nunca es Suficiente (Spain) (2 Games (2 juegos))",
+      "serials": [
+        "SLES-03137"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Energy (.Don't use until the game start or it will broke the game), Infinite Ammo PPK, Infinite Ammo K99",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03137.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03137.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 8
+    },
+    {
       "id": "chtdb-cheats-slps-01706-cht",
       "title": "1 on 1",
       "serials": [
@@ -559,6 +575,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 30
+    },
+    {
+      "id": "chtdb-cheats-scus-94365-cht",
+      "title": "3Xtreme (Demo)",
+      "serials": [
+        "SCUS-94365"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Max Scare, Infinite Health (Mike)",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94365.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94365.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 5
     },
     {
       "id": "chtdb-cheats-sles-01937-cht",
@@ -3417,6 +3449,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-cheats-sces-02029-cht",
+      "title": "Ape Escape",
+      "serials": [
+        "SCES-02029"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Unangreifbar, Unendlich Kekse, Unendlich Leben",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-02029.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-02029.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 10
+    },
+    {
       "id": "chtdb-cheats-scus-94423-cht",
       "title": "Ape Escape",
       "serials": [
@@ -3737,6 +3785,54 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-slus-01224-cht",
+      "title": "Arc the Lad Collection - Arc the Lad",
+      "serials": [
+        "SLUS-01224"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Arc The Lad 1 Infinite HP Tosh, Arc The Lad 1 Infinite HP Rai-Jin, Arc The Lad 1 Infinite HP Poco",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01224.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01224.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 19
+    },
+    {
+      "id": "chtdb-cheats-slus-01252-cht",
+      "title": "Arc the Lad Collection - Arc the Lad II",
+      "serials": [
+        "SLUS-01252"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Arc Max HP, Arc Infinite HP, Arc Max MP",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01252.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01252.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 28
+    },
+    {
+      "id": "chtdb-cheats-slus-01253-cht",
+      "title": "Arc the Lad Collection - Arc the Lad III",
+      "serials": [
+        "SLUS-01253"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have 99999 money, Alec Infinite HP, Alec Max HP",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01253.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01253.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 41
     },
     {
       "id": "chtdb-cheats-slus-01256-cht",
@@ -6291,6 +6387,22 @@
       "blockCount": 67
     },
     {
+      "id": "chtdb-cheats-slus-01037-cht",
+      "title": "Baldur's Gate (Prototype)",
+      "serials": [
+        "SLUS-01037"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Abilities points, Infinite Proficiency slots, Infinite Gold",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01037.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01037.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-slus-01249-cht",
       "title": "Ball Breakers",
       "serials": [
@@ -6598,6 +6710,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 8
+    },
+    {
+      "id": "chtdb-cheats-slpm-86341-cht",
+      "title": "Baroque - Yuganda Mousou",
+      "serials": [
+        "SLPM-86341"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite + Max HP, Infinite + Max VT, Level 99",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPM-86341.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPM-86341.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 13
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-bases-loaded-96-double-header-usa-gameshark-cht",
@@ -10410,7 +10538,7 @@
       "id": "libretro-ps1-cht-sony-playstation-breath-of-fire-iv-usa-gameshark-cht",
       "title": "Breath of Fire IV",
       "serials": [
-        "NITE-65535"
+        "SLUS-01324"
       ],
       "authors": [
         "libretro-database contributors"
@@ -11467,6 +11595,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
+    },
+    {
+      "id": "chtdb-cheats-slp-86219-cht",
+      "title": "Bust A Move 2: Dance Tengoku Mix",
+      "serials": [
+        "SLPM-86219"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Widescreen 16-9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86219.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86219.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sces-01313-cht",
@@ -13039,6 +13183,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 24
+    },
+    {
+      "id": "chtdb-cheats-slp-86363-cht",
+      "title": "Chaos Break",
+      "serials": [
+        "SLPM-86363"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86363.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86363.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 5
     },
     {
       "id": "chtdb-cheats-slps-00168-cht",
@@ -14948,6 +15108,22 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-cheats-sles-01345-cht",
+      "title": "Command & Conquer: Alarmstufe Rot: Gegenschlag",
+      "serials": [
+        "SLES-01345"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Schnell Bauen, Alles Kostenlos, ÜBerall Bauen KöNnen .SELECT drð£«¥n",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01345.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01345.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 19
+    },
+    {
       "id": "chtdb-cheats-slps-00817-cht",
       "title": "Community Pom",
       "serials": [
@@ -15374,7 +15550,7 @@
       "id": "libretro-ps1-cht-sony-playstation-cool-boarders-3-world-gameshark-cht",
       "title": "Cool Boarders 3",
       "serials": [
-        "HAVE-50000"
+        "SCUS-94251"
       ],
       "authors": [
         "libretro-database contributors"
@@ -16740,6 +16916,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-sles-04123-cht",
+      "title": "CT Special Forces: Back to Hell aka Elite Squad",
+      "serials": [
+        "SLES-04123"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Button Command, Infinite Lives, Infinite Lives (Sniper Mode Stages)",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04123.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04123.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 9
     },
     {
       "id": "chtdb-cheats-scus-94426-cht",
@@ -18401,6 +18593,22 @@
       "blockCount": 25
     },
     {
+      "id": "chtdb-cheats-slus-00009-cht",
+      "title": "Defcon 5 - Peace Has a Price",
+      "serials": [
+        "SLUS-00009"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Energy In Turret 1, Infinite Energy In Turret 2, Infinite Energy In Turret 3",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00009.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00009.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 6
+    },
+    {
       "id": "chtdb-cheats-slps-00853-cht",
       "title": "Defeat Lightning",
       "serials": [
@@ -18764,7 +18972,7 @@
       "id": "libretro-ps1-cht-sony-playstation-descent-maximum-usa-gameshark-cht",
       "title": "Descent Maximum",
       "serials": [
-        "ORTH-99999"
+        "SLUS-00460"
       ],
       "authors": [
         "libretro-database contributors"
@@ -19170,6 +19378,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-sces-01312-cht",
+      "title": "Devil Dice",
+      "serials": [
+        "SCES-01312"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Steps in puzzle mode, P1 Infinite Energy - War Mode, Have Gallery Picture 1",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01312.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01312.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 17
     },
     {
       "id": "chtdb-cheats-slus-00672-cht",
@@ -20110,6 +20334,20 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-cheats-slp-80573-cht",
+      "title": "Dino Crisis 2 (Demo)",
+      "serials": [],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Disable Trial/Demo Timer ASM, Have Key Items?, Room Modifier ASM (010D is poison plant room)",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-80573.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-80573.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
       "id": "chtdb-cheats-sles-03989-cht",
       "title": "Dinomaster Party",
       "serials": [
@@ -20239,6 +20477,86 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-cheats-sces-03541-cht",
+      "title": "Disney Atlantis: El Imperio Perdido",
+      "serials": [
+        "SCES-03541"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Vidas Infinitas, Energia Infinita, Oxigeno Infinito",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03541.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03541.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 6
+    },
+    {
+      "id": "chtdb-cheats-sces-03715-cht",
+      "title": "Disney Aventuras de Peter Pan en el País de Nunca Jamás",
+      "serials": [
+        "SCES-03715"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Energy, Infinite Feathers, Infinite Pixie Dust",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03715.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03715.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 7
+    },
+    {
+      "id": "chtdb-cheats-sles-02894-cht",
+      "title": "Disney Dinosaurio",
+      "serials": [
+        "SLES-02894"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Energy Flia, Infinite Energy Zini, Infinite Energy Aladar (Don't use this cheat until you can control Aladar or the game won't continue)",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02894.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02894.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-cheats-sces-03018-cht",
+      "title": "Disney El Emperador y sus Locuras",
+      "serials": [
+        "SCES-03018"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Infinite Run, Infinite Health",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03018.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03018.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-cheats-sces-03941-cht",
+      "title": "Disney El planeta del tesoro",
+      "serials": [
+        "SCES-03941"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "Energia Infinita, Infinitos Diodos, 999 Monedas",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03941.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03941.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 7
+    },
+    {
       "id": "chtdb-cheats-sles-03271-cht",
       "title": "Disney Il Re Leone - La Grande Avventura di Simba",
       "serials": [
@@ -20333,6 +20651,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 4
+    },
+    {
+      "id": "chtdb-cheats-sces-03874-cht",
+      "title": "Disney Lilo & Stitch: Grossi Guai alle Hawaii",
+      "serials": [
+        "SCES-03874"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Always have 4 out of 4 figurines, No damage (God mode), Stitch can roll without taking coffee cups",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03874.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03874.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 6
     },
     {
       "id": "chtdb-cheats-sles-03099-cht",
@@ -20461,6 +20795,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-sles-03258-cht",
+      "title": "Disney Tigro e la Caccia al Miele",
+      "serials": [
+        "SLES-03258"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "One honey pot == 999 honey pots, All levels unlocked, Always have 3 Ro's figures per level",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03258.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03258.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 7
     },
     {
       "id": "chtdb-cheats-slus-01574-cht",
@@ -21675,6 +22025,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-cheats-sces-03760-cht",
+      "title": "Disney/Pixar Monsters, Inc.: Skræmmeøen",
+      "serials": [
+        "SCES-03760"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Movie theater Fully Open, All Medals",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03760.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03760.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-sces-03538-cht",
       "title": "Disneys Atlantis - Das Geheimnis der verlorenen Stadt",
       "serials": [
@@ -22253,6 +22619,22 @@
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Doom%20%28World%29%20%28Game%20Buster%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-cheats-slps-00233-cht",
+      "title": "Doraemon - Nobita to Fukkatsu no Hoshi",
+      "serials": [
+        "SLPS-00233"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Energy",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00233.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00233.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
       "blockCount": 1
     },
     {
@@ -32513,6 +32895,22 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-cheats-slpm-86997-cht",
+      "title": "Goemon - Shin Sedai Shuumei",
+      "serials": [
+        "SLPM-86997"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite HP, Infinite Time, Money Max",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPM-86997.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPM-86997.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 15
+    },
+    {
       "id": "chtdb-cheats-slps-01542-cht",
       "title": "Goiken Muyou II",
       "serials": [
@@ -32753,6 +33151,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
+    },
+    {
+      "id": "chtdb-cheats-slp-86042-cht",
+      "title": "Gradius Gaiden",
+      "serials": [
+        "SLPM-86042"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Invincibility against Sprites",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86042.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86042.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 2
     },
     {
       "id": "cookieplmonster-ps1-ps1-gran-turismo-60-fps-ntsc-u-1-0-cht",
@@ -38949,6 +39363,70 @@
       "blockCount": 5
     },
     {
+      "id": "chtdb-cheats-slp-86538-cht",
+      "title": "J.League Jikkyou Winning Eleven 2000",
+      "serials": [
+        "SLPM-86538"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86538.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86538.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-slp-86668-cht",
+      "title": "J.League Jikkyou Winning Eleven 2000 2nd",
+      "serials": [
+        "SLPM-86668"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86668.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86668.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-slp-86835-cht",
+      "title": "J.League Jikkyou Winning Eleven 2001",
+      "serials": [
+        "SLPM-86835"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86835.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86835.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-slp-86055-cht",
+      "title": "J.League Jikkyou Winning Eleven 3",
+      "serials": [
+        "SLPM-86055"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86055.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86055.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
       "id": "chtdb-cheats-sces-01444-cht",
       "title": "Jackie Chan Stuntmaster",
       "serials": [
@@ -39439,6 +39917,38 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 5
+    },
+    {
+      "id": "chtdb-cheats-sles-04125-cht",
+      "title": "Jet Ace",
+      "serials": [
+        "SLES-04125"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Infinite Missiles, Infinite Fuel",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04125.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04125.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-slp-86323-cht",
+      "title": "Jet de Go! Let's Go by Airliner",
+      "serials": [
+        "SLPM-86323"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86323.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86323.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
     },
     {
       "id": "chtdb-cheats-scus-94309-cht",
@@ -40481,6 +40991,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 28
+    },
+    {
+      "id": "chtdb-cheats-slp-86763-cht",
+      "title": "K-1 World Grand Prix 2001: Kaimakuban",
+      "serials": [
+        "SLPM-86763"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86763.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86763.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
     },
     {
       "id": "chtdb-cheats-slps-01413-cht",
@@ -42927,6 +43453,22 @@
       "blockCount": 11
     },
     {
+      "id": "chtdb-cheats-slps-02385-cht",
+      "title": "Kouklotheatro - Yuukyuu no Hitomi",
+      "serials": [
+        "SLPS-02385"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Health Luke Maximum HP, Infinite MP Luke, Luke LV 99",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02385.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02385.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 17
+    },
+    {
       "id": "chtdb-cheats-slps-00431-cht",
       "title": "Koutetsu Reiiki - Steeldom",
       "serials": [
@@ -44513,6 +45055,22 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-cheats-slp-86015-cht",
+      "title": "Lightning Legend: Daigo no Daibouken",
+      "serials": [
+        "SLPM-86015"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86015.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86015.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
       "id": "chtdb-cheats-scps-10039-cht",
       "title": "Linda^3 Again",
       "serials": [
@@ -45995,6 +46553,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-cheats-nymc-02020-cht",
+      "title": "Magic Castle",
+      "serials": [
+        "NYMC-02020"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "English Cheats\\Knight Infinite HP, English Cheats\\Knight Infinite SP, English Cheats\\Wizard Infinite HP",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/NYMC-02020.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/NYMC-02020.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 30
+    },
+    {
       "id": "chtdb-static-slps-00426-9c7e2d0c",
       "title": "Magic Johnson to Kareem Abdul-Jabbar no Slam 'n Jam '96",
       "serials": [
@@ -46444,6 +47018,22 @@
       "blockCount": 9
     },
     {
+      "id": "chtdb-cheats-slps-02058-cht",
+      "title": "Marionette Company",
+      "serials": [
+        "SLPS-02058"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Money (60000), KIZUNA 999, Engineering LV 100",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02058.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02058.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-slps-02743-cht",
       "title": "Marionette Company 2 Chu!",
       "serials": [
@@ -46661,7 +47251,7 @@
       "id": "libretro-ps1-cht-sony-playstation-marvel-super-heroes-world-gameshark-cht",
       "title": "Marvel Super Heroes",
       "serials": [
-        "IERV-30092"
+        "SLUS-00257"
       ],
       "authors": [
         "libretro-database contributors"
@@ -57773,22 +58363,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-nymc-02020-cht",
-      "title": "NYMC-02020",
-      "serials": [
-        "NYMC-02020"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "English Cheats\\Knight Infinite HP, English Cheats\\Knight Infinite SP, English Cheats\\Wizard Infinite HP",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/NYMC-02020.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/NYMC-02020.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 30
-    },
-    {
       "id": "chtdb-cheats-sles-01391-cht",
       "title": "O.D.T.",
       "serials": [
@@ -60621,6 +61195,22 @@
       "blockCount": 33
     },
     {
+      "id": "chtdb-cheats-slps-01923-cht",
+      "title": "Persona 2: Tsumi: Innocent Sin (Demo)",
+      "serials": [
+        "SLPS-01923"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Money, Infinite Magnetic, Max Magnetic After Battle",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01923.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01923.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 13
+    },
+    {
       "id": "chtdb-cheats-sces-00981-cht",
       "title": "Pet in TV",
       "serials": [
@@ -61028,6 +61618,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-cheats-sles-04014-cht",
+      "title": "Pinobee",
+      "serials": [
+        "SLES-04014"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Health",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04014.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04014.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slus-01494-cht",
@@ -63454,6 +64060,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 10
+    },
+    {
+      "id": "chtdb-cheats-slp-86273-cht",
+      "title": "Psychic Force 2",
+      "serials": [
+        "SLPM-86273"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86273.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86273.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-psychic-force-2-europe-japan-game-buster-cht",
@@ -67122,6 +67744,22 @@
       "blockCount": 28
     },
     {
+      "id": "chtdb-cheats-sled-02541-cht",
+      "title": "Resident Evil 3 (Demo)",
+      "serials": [
+        "SLED-02541"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Disable Demo Timer, Auto Dodge Zombies (Hold L3)",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLED-02541.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLED-02541.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-sles-02529-cht",
       "title": "Resident Evil 3 - Nemesis",
       "serials": [
@@ -67200,6 +67838,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
+    },
+    {
+      "id": "chtdb-cheats-slus-00923-cht",
+      "title": "Resident Evil 3 - Nemesis",
+      "serials": [
+        "SLUS-00923"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Health, Condition Fine, Save Anywhere Press L1+Triangle",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00923.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00923.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 77
     },
     {
       "id": "chtdb-patches-sles-02532-cht",
@@ -67818,6 +68472,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 24
+    },
+    {
+      "id": "chtdb-cheats-sles-00707-cht",
+      "title": "Risk",
+      "serials": [
+        "SLES-00707"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have 255 Men (Press Triangle), 100 Men",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00707.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00707.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-risk-europe-game-buster-cht",
@@ -70254,6 +70924,22 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-cheats-slps-00474-cht",
+      "title": "Sangokushi Returns",
+      "serials": [
+        "SLPS-00474"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have 99900 Money",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00474.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00474.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slps-01176-cht",
       "title": "Sankyo Fever - Jikki Simulation Vol. 2",
       "serials": [
@@ -70478,150 +71164,6 @@
       "blockCount": 12
     },
     {
-      "id": "chtdb-cheats-sces-01312-cht",
-      "title": "SCES-01312",
-      "serials": [
-        "SCES-01312"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Steps in puzzle mode, P1 Infinite Energy - War Mode, Have Gallery Picture 1",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01312.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01312.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 17
-    },
-    {
-      "id": "chtdb-cheats-sces-02029-cht",
-      "title": "SCES-02029",
-      "serials": [
-        "SCES-02029"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unangreifbar, Unendlich Kekse, Unendlich Leben",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-02029.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-02029.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 10
-    },
-    {
-      "id": "chtdb-cheats-sces-03018-cht",
-      "title": "SCES-03018",
-      "serials": [
-        "SCES-03018"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Infinite Run, Infinite Health",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03018.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03018.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-sces-03541-cht",
-      "title": "SCES-03541",
-      "serials": [
-        "SCES-03541"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Vidas Infinitas, Energia Infinita, Oxigeno Infinito",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03541.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03541.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
-      "id": "chtdb-cheats-sces-03701-cht",
-      "title": "SCES-03701",
-      "serials": [
-        "SCES-03701"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Armor, Infinite Pistola, Infinite Ammo Rifle Sniper",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03701.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03701.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-sces-03715-cht",
-      "title": "SCES-03715",
-      "serials": [
-        "SCES-03715"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy, Infinite Feathers, Infinite Pixie Dust",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03715.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03715.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
-    },
-    {
-      "id": "chtdb-cheats-sces-03760-cht",
-      "title": "SCES-03760",
-      "serials": [
-        "SCES-03760"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Movie theater Fully Open, All Medals",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03760.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03760.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-sces-03874-cht",
-      "title": "SCES-03874",
-      "serials": [
-        "SCES-03874"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Always have 4 out of 4 figurines, No damage (God mode), Stitch can roll without taking coffee cups",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03874.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03874.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
-      "id": "chtdb-cheats-sces-03941-cht",
-      "title": "SCES-03941",
-      "serials": [
-        "SCES-03941"
-      ],
-      "authors": [
-        "PeterDelta"
-      ],
-      "description": "Energia Infinita, Infinitos Diodos, 999 Monedas",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03941.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03941.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
-    },
-    {
       "id": "chtdb-cheats-slus-01396-cht",
       "title": "Scooby-Doo and the Cyber Chase",
       "serials": [
@@ -70703,22 +71245,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-scus-94365-cht",
-      "title": "SCUS-94365",
-      "serials": [
-        "SCUS-94365"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Max Scare, Infinite Health (Mike)",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94365.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94365.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
     },
     {
       "id": "chtdb-cheats-slps-01560-cht",
@@ -70831,6 +71357,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
+    },
+    {
+      "id": "chtdb-cheats-slp-86230-cht",
+      "title": "Segare Ijiri",
+      "serials": [
+        "SLPM-86230"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86230.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86230.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
     },
     {
       "id": "chtdb-cheats-slps-02323-cht",
@@ -71933,6 +72475,22 @@
       "blockCount": 7
     },
     {
+      "id": "chtdb-cheats-slps-01756-cht",
+      "title": "Shin Sedai Robot Senki - Brave Saga",
+      "serials": [
+        "SLPS-01756"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite + Max HP main character, Infinite + Max HP 2nd character, Infinite + Max HP 3rd character",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01756.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01756.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 10
+    },
+    {
       "id": "chtdb-cheats-slps-01485-cht",
       "title": "Shin Seiki Evangelion - Eva to Yukai na Nakamatachi",
       "serials": [
@@ -72579,6 +73137,22 @@
       "blockCount": 19
     },
     {
+      "id": "chtdb-cheats-slp-86192-cht",
+      "title": "Silent Hill",
+      "serials": [
+        "SLPM-86192"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Fog Distance\\1999, Select Fog Distance\\1444, Select Fog Colour Influence\\0A00",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86192.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86192.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 9
+    },
+    {
       "id": "chtdb-cheats-slus-00707-cht",
       "title": "Silent Hill",
       "serials": [
@@ -72673,6 +73247,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-slus-00728-cht",
+      "title": "Silhouette Mirage",
+      "serials": [
+        "SLUS-00728"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Credits, Infinite Health Stage 1-1, Infinite Health Stage 1-2",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00728.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00728.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 48
     },
     {
       "id": "chtdb-cheats-slps-01449-cht",
@@ -72818,6 +73408,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
+    },
+    {
+      "id": "chtdb-cheats-slp-87022-cht",
+      "title": "Simple 1500 Jitsuyou Series Vol. 14: Kurashi no Manner: Kankon Sousai-hen",
+      "serials": [
+        "SLPM-87022"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-87022.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-87022.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
     },
     {
       "id": "chtdb-cheats-slpm-87049-cht",
@@ -73151,6 +73757,22 @@
       "description": "99999 points will be a successful one trick",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-03037.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-03037.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-cheats-slp-86702-cht",
+      "title": "Simple 1500 Series Vol. 52: The Pro Wrestling 2",
+      "serials": [
+        "SLPM-86702"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Widescreen 16-9 (In-Game)",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86702.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86702.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
@@ -73507,6 +74129,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 13
+    },
+    {
+      "id": "chtdb-cheats-sles-04152-cht",
+      "title": "Sitting Ducks",
+      "serials": [
+        "SLES-04152"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have 60 coins, Infinite Time",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04152.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04152.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-sles-00341-cht",
@@ -73904,230 +74542,6 @@
       "blockCount": 61
     },
     {
-      "id": "chtdb-cheats-sled-02541-cht",
-      "title": "SLED-02541",
-      "serials": [
-        "SLED-02541"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Disable Demo Timer, Auto Dodge Zombies (Hold L3)",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLED-02541.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLED-02541.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-sles-00707-cht",
-      "title": "SLES-00707",
-      "serials": [
-        "SLES-00707"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Have 255 Men (Press Triangle), 100 Men",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00707.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00707.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-sles-01345-cht",
-      "title": "SLES-01345",
-      "serials": [
-        "SLES-01345"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Schnell Bauen, Alles Kostenlos, ÜBerall Bauen KöNnen .SELECT drð£«¥n",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01345.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01345.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 19
-    },
-    {
-      "id": "chtdb-cheats-sles-02556-cht",
-      "title": "SLES-02556",
-      "serials": [
-        "SLES-02556"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, Max Score, Tricks Worth Modifier",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02556.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02556.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-sles-02890-cht",
-      "title": "SLES-02890",
-      "serials": [
-        "SLES-02890"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Galería\\Visualizador de Personajes, Galería\\Personaje Joel Jewett, Galería\\Visualizador de video",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02890.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02890.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 11
-    },
-    {
-      "id": "chtdb-cheats-sles-02894-cht",
-      "title": "SLES-02894",
-      "serials": [
-        "SLES-02894"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy Flia, Infinite Energy Zini, Infinite Energy Aladar (Don't use this cheat until you can control Aladar or the game won't continue)",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02894.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02894.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-sles-03137-cht",
-      "title": "SLES-03137",
-      "serials": [
-        "SLES-03137"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy (.Don't use until the game start or it will broke the game), Infinite Ammo PPK, Infinite Ammo K99",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03137.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03137.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 8
-    },
-    {
-      "id": "chtdb-cheats-sles-03258-cht",
-      "title": "SLES-03258",
-      "serials": [
-        "SLES-03258"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "One honey pot == 999 honey pots, All levels unlocked, Always have 3 Ro's figures per level",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03258.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03258.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
-    },
-    {
-      "id": "chtdb-cheats-sles-03646-cht",
-      "title": "SLES-03646",
-      "serials": [
-        "SLES-03646"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "All skates all players (saveable), All levels (incl. hidden one), Unlock FMV",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03646.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03646.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
-      "id": "chtdb-cheats-sles-04014-cht",
-      "title": "SLES-04014",
-      "serials": [
-        "SLES-04014"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04014.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04014.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-sles-04046-cht",
-      "title": "SLES-04046",
-      "serials": [
-        "SLES-04046"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04046.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04046.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-sles-04123-cht",
-      "title": "SLES-04123",
-      "serials": [
-        "SLES-04123"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Button Command, Infinite Lives, Infinite Lives (Sniper Mode Stages)",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04123.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04123.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 9
-    },
-    {
-      "id": "chtdb-cheats-sles-04125-cht",
-      "title": "SLES-04125",
-      "serials": [
-        "SLES-04125"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Infinite Missiles, Infinite Fuel",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04125.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04125.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-sles-04152-cht",
-      "title": "SLES-04152",
-      "serials": [
-        "SLES-04152"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Have 60 coins, Infinite Time",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04152.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04152.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
       "id": "chtdb-cheats-slps-00504-cht",
       "title": "Slime Shiyou!",
       "serials": [
@@ -74190,604 +74604,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 6
-    },
-    {
-      "id": "chtdb-cheats-slp-80149-cht",
-      "title": "SLP-80149",
-      "serials": [
-        "SLPM-80149"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-80149.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-80149.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-80573-cht",
-      "title": "SLP-80573",
-      "serials": [
-        "EBCA-00001"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Disable Trial/Demo Timer ASM, Have Key Items?, Room Modifier ASM (010D is poison plant room)",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-80573.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-80573.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86015-cht",
-      "title": "SLP-86015",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86015.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86015.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86041-cht",
-      "title": "SLP-86041",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86041.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86041.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86042-cht",
-      "title": "SLP-86042",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Invincibility against Sprites",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86042.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86042.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-slp-86055-cht",
-      "title": "SLP-86055",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86055.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86055.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86086-cht",
-      "title": "SLP-86086",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86086.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86086.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86162-cht",
-      "title": "SLP-86162",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86162.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86162.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86192-cht",
-      "title": "SLP-86192",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Fog Distance\\1999, Select Fog Distance\\1444, Select Fog Colour Influence\\0A00",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86192.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86192.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 9
-    },
-    {
-      "id": "chtdb-cheats-slp-86219-cht",
-      "title": "SLP-86219",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Widescreen 16-9",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86219.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86219.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-slp-86230-cht",
-      "title": "SLP-86230",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86230.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86230.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86273-cht",
-      "title": "SLP-86273",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86273.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86273.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86291-cht",
-      "title": "SLP-86291",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86291.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86291.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86323-cht",
-      "title": "SLP-86323",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86323.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86323.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86363-cht",
-      "title": "SLP-86363",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86363.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86363.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
-    },
-    {
-      "id": "chtdb-cheats-slp-86538-cht",
-      "title": "SLP-86538",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86538.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86538.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86600-cht",
-      "title": "SLP-86600",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86600.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86600.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86668-cht",
-      "title": "SLP-86668",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86668.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86668.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86702-cht",
-      "title": "SLP-86702",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Widescreen 16-9 (In-Game)",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86702.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86702.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-slp-86763-cht",
-      "title": "SLP-86763",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86763.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86763.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-86835-cht",
-      "title": "SLP-86835",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86835.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86835.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-87022-cht",
-      "title": "SLP-87022",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-87022.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-87022.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slp-87056-cht",
-      "title": "SLP-87056",
-      "serials": [],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Widescreen 16-9",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-87056.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-87056.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-slpm-86341-cht",
-      "title": "SLPM-86341",
-      "serials": [
-        "SLPM-86341"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite + Max HP, Infinite + Max VT, Level 99",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPM-86341.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPM-86341.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 13
-    },
-    {
-      "id": "chtdb-cheats-slpm-86997-cht",
-      "title": "SLPM-86997",
-      "serials": [
-        "SLPM-86997"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite HP, Infinite Time, Money Max",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPM-86997.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPM-86997.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 15
-    },
-    {
-      "id": "chtdb-cheats-slps-00233-cht",
-      "title": "SLPS-00233",
-      "serials": [
-        "SLPS-00233"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00233.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00233.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-slps-00474-cht",
-      "title": "SLPS-00474",
-      "serials": [
-        "SLPS-00474"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Have 99900 Money",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00474.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00474.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-slps-01756-cht",
-      "title": "SLPS-01756",
-      "serials": [
-        "SLPS-01756"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite + Max HP main character, Infinite + Max HP 2nd character, Infinite + Max HP 3rd character",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01756.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01756.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 10
-    },
-    {
-      "id": "chtdb-cheats-slps-01923-cht",
-      "title": "SLPS-01923",
-      "serials": [
-        "SLPS-01923"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Money, Infinite Magnetic, Max Magnetic After Battle",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01923.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01923.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 13
-    },
-    {
-      "id": "chtdb-cheats-slps-02024-cht",
-      "title": "SLPS-02024",
-      "serials": [
-        "SLPS-02024"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Money, Health status of first person, Energy first person",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02024.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02024.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
-      "id": "chtdb-cheats-slps-02058-cht",
-      "title": "SLPS-02058",
-      "serials": [
-        "SLPS-02058"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Money (60000), KIZUNA 999, Engineering LV 100",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02058.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02058.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-slps-02385-cht",
-      "title": "SLPS-02385",
-      "serials": [
-        "SLPS-02385"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health Luke Maximum HP, Infinite MP Luke, Luke LV 99",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02385.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02385.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 17
-    },
-    {
-      "id": "chtdb-cheats-slus-00009-cht",
-      "title": "SLUS-00009",
-      "serials": [
-        "SLUS-00009"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy In Turret 1, Infinite Energy In Turret 2, Infinite Energy In Turret 3",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00009.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00009.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
-      "id": "chtdb-cheats-slus-00727-cht",
-      "title": "SLUS-00727",
-      "serials": [
-        "SLUS-00727"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Have All Weapons, Have Max Weapon Level",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00727.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00727.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
-    },
-    {
-      "id": "chtdb-cheats-slus-00728-cht",
-      "title": "SLUS-00728",
-      "serials": [
-        "SLUS-00728"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Credits, Infinite Health Stage 1-1, Infinite Health Stage 1-2",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00728.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00728.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 48
-    },
-    {
-      "id": "chtdb-cheats-slus-00923-cht",
-      "title": "SLUS-00923",
-      "serials": [
-        "SLUS-00923"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Condition Fine, Save Anywhere Press L1+Triangle",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00923.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00923.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 77
-    },
-    {
-      "id": "chtdb-cheats-slus-01037-cht",
-      "title": "SLUS-01037",
-      "serials": [
-        "SLUS-01037"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Abilities points, Infinite Proficiency slots, Infinite Gold",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01037.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01037.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-slus-01224-cht",
-      "title": "SLUS-01224",
-      "serials": [
-        "SLUS-01224"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Arc The Lad 1 Infinite HP Tosh, Arc The Lad 1 Infinite HP Rai-Jin, Arc The Lad 1 Infinite HP Poco",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01224.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01224.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 19
-    },
-    {
-      "id": "chtdb-cheats-slus-01252-cht",
-      "title": "SLUS-01252",
-      "serials": [
-        "SLUS-01252"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Arc Max HP, Arc Infinite HP, Arc Max MP",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01252.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01252.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 28
-    },
-    {
-      "id": "chtdb-cheats-slus-01253-cht",
-      "title": "SLUS-01253",
-      "serials": [
-        "SLUS-01253"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Have 99999 money, Alec Infinite HP, Alec Max HP",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01253.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01253.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 41
     },
     {
       "id": "chtdb-cheats-sles-01580-cht",
@@ -77133,6 +76949,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
+    },
+    {
+      "id": "chtdb-cheats-sles-02890-cht",
+      "title": "Spider-Man",
+      "serials": [
+        "SLES-02890"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Galería\\Visualizador de Personajes, Galería\\Personaje Joel Jewett, Galería\\Visualizador de video",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02890.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02890.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 11
     },
     {
       "id": "chtdb-cheats-slpm-86739-cht",
@@ -79621,6 +79453,22 @@
       "blockCount": 14
     },
     {
+      "id": "chtdb-cheats-slp-86041-cht",
+      "title": "Street Fighter EX Plus Alpha",
+      "serials": [
+        "SLPM-86041"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86041.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86041.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
       "id": "chtdb-cheats-slus-00548-cht",
       "title": "Street Fighter EX Plus Alpha",
       "serials": [
@@ -79673,6 +79521,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 46
+    },
+    {
+      "id": "chtdb-cheats-slp-80149-cht",
+      "title": "Street Fighter EX Plus Alpha (Promo)",
+      "serials": [
+        "SLPM-80149"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-80149.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-80149.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
     },
     {
       "id": "chtdb-cheats-sles-02598-cht",
@@ -80108,6 +79972,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 13
+    },
+    {
+      "id": "chtdb-cheats-sles-04046-cht",
+      "title": "Strike Force Hydra",
+      "serials": [
+        "SLES-04046"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Infinite Energy",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04046.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04046.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slus-00139-cht",
@@ -81738,6 +81618,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 29
+    },
+    {
+      "id": "chtdb-cheats-sces-03701-cht",
+      "title": "Syphon Filter 3: Sentencia Final",
+      "serials": [
+        "SCES-03701"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Armor, Infinite Pistola, Infinite Ammo Rifle Sniper",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03701.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-03701.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slps-01350-cht",
@@ -83854,6 +83750,22 @@
       "blockCount": 7
     },
     {
+      "id": "chtdb-cheats-sles-02556-cht",
+      "title": "Thrasher: Skate and Destroy",
+      "serials": [
+        "SLES-02556"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Time, Max Score, Tricks Worth Modifier",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02556.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02556.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-slus-01019-cht",
       "title": "Threads of Fate",
       "serials": [
@@ -83948,6 +83860,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 11
+    },
+    {
+      "id": "chtdb-cheats-slus-00727-cht",
+      "title": "Thunder Force V - Perfect System",
+      "serials": [
+        "SLUS-00727"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Have All Weapons, Have Max Weapon Level",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00727.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00727.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 5
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-thunder-force-v-perfect-system-usa-japan-gameshark-cht",
@@ -86230,6 +86158,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-cheats-sles-03646-cht",
+      "title": "Tony Hawk's Pro Skater 3",
+      "serials": [
+        "SLES-03646"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "All skates all players (saveable), All levels (incl. hidden one), Unlock FMV",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03646.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03646.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 6
     },
     {
       "id": "chtdb-cheats-sles-03647-cht",
@@ -92357,6 +92301,86 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-cheats-slp-86600-cht",
+      "title": "World Soccer Jikkyou Winning Eleven 2000: U-23 Medal e no Chousen",
+      "serials": [
+        "SLPM-86600"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86600.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86600.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-slp-86162-cht",
+      "title": "World Soccer Jikkyou Winning Eleven 3: Final Ver.",
+      "serials": [
+        "SLPM-86162"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86162.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86162.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-slp-86086-cht",
+      "title": "World Soccer Jikkyou Winning Eleven 3: World Cup France '98",
+      "serials": [
+        "SLPM-86086"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86086.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86086.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-slp-86291-cht",
+      "title": "World Soccer Jikkyou Winning Eleven 4",
+      "serials": [
+        "SLPM-86291"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Widescreen Aspect Ratio\\16-9, Select Widescreen Aspect Ratio\\20-9, Select Widescreen Aspect Ratio\\Eye Infinity",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86291.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-86291.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 3
+    },
+    {
+      "id": "chtdb-cheats-slp-87056-cht",
+      "title": "World Soccer Winning Eleven 2002",
+      "serials": [
+        "SLPM-87056"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Widescreen 16-9",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-87056.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLP-87056.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slps-01335-cht",
       "title": "World Stadium 2",
       "serials": [
@@ -94304,6 +94328,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 8
+    },
+    {
+      "id": "chtdb-cheats-slps-02024-cht",
+      "title": "Yuugen Kaisha Chikyuu Boueitai - Guard of Earth Organization",
+      "serials": [
+        "SLPS-02024"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Money, Health status of first person, Energy first person",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02024.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02024.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "See upstream source terms",
+      "blockCount": 6
     },
     {
       "id": "chtdb-cheats-slps-00955-cht",

@@ -2865,7 +2865,7 @@
       "sizeBytes": 509,
       "sha256": "1DECE1D58EEC508D7AF034FE7937D99B99BB267FF0AC2E5D6609644E7C1A8174",
       "serials": [
-        "NITE-65535"
+        "SLUS-01324"
       ],
       "blockCount": 5
     },
@@ -4082,7 +4082,7 @@
       "sizeBytes": 1210,
       "sha256": "4FBA7F8ADF4E4ECD2BA527E2356F1447D6A98902A2D721801CA79025EDC22592",
       "serials": [
-        "HAVE-50000"
+        "SCUS-94251"
       ],
       "blockCount": 10
     },
@@ -4729,7 +4729,7 @@
       "sizeBytes": 3203,
       "sha256": "1FAB492B018CEC70CB0C0AC5085B6F071DD6EE295D4887A6F55D286C8489A6B0",
       "serials": [
-        "ORTH-99999"
+        "SLUS-00460"
       ],
       "blockCount": 28
     },
@@ -11301,7 +11301,7 @@
       "sizeBytes": 5459,
       "sha256": "E5DA94A2C64C99ADAA819B570AD4BF647071F25C1E30B3C6D88ADFC4C22E4771",
       "serials": [
-        "IERV-30092"
+        "SLUS-00257"
       ],
       "blockCount": 38
     },
@@ -41322,9 +41322,7 @@
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
       "sizeBytes": 362,
       "sha256": "24150A5CF869BE3BFBE7DB6E02A5871B244DC5F55618BD51927216C1720B929B",
-      "serials": [
-        "EBCA-00001"
-      ],
+      "serials": [],
       "blockCount": 3
     },
     {

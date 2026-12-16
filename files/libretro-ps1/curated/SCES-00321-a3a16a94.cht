@@ -1,0 +1,279 @@
+# Wild Arms (SCES-00321)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wild%20Arms%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Werkzeugmodifizierer - Kugeln nehmen zu]
+D009C3FC FFFF
+8009C3FC 0001
+
+[Werkzeugmodifizierer - UE Kugeln]
+D009C400 0378
+8009C402 2400
+
+[Cecilia - Infinite HP]
+800DE010 270F
+
+[Cecilia - Infinite MP]
+800DE014 270F
+
+[Cecilia - Max HP]
+800DE012 270F
+
+[Cecilia - Max MP]
+800DE016 270F
+
+[Cecilia - Max RES & PRY]
+800DE01E 03E7
+
+[Cecilia - Max SOR & MGR]
+800DE01C 03E7
+
+[Cecilia - Max STR & ATP]
+800DE018 03E7
+
+[Cecilia - Max VIT & DFP]
+800DE01A 03E7
+
+[Full Force Meter - All]
+8007F6B0 0064
+8007F6B2 2442
+
+[Full Force Meter - Cecilia]
+8016632C 0064
+
+[Full Force Meter - Jack]
+80166154 0064
+
+[Full Force Meter - Rudy]
+80165F7C 0064
+
+[Gun 1st position - Infinite bullets]
+300DE308 000F
+
+[Gun 1st position - Max ammo]
+300DE307 0007
+
+[Gun 1st position - Max ATP]
+300DE305 0007
+
+[Gun 1st position - Max HIT]
+300DE306 0007
+
+[Gun 2nd position - Infinite bullets]
+300DE30E 000F
+
+[Gun 2nd position - Max ammo]
+300DE30D 0007
+
+[Gun 2nd position - Max ATP]
+300DE30B 0007
+
+[Gun 2nd position - Max HIT]
+300DE30C 0007
+
+[Gun 3rd position - Infinite bullets]
+300DE314 000F
+
+[Gun 3rd position - Max ammo]
+300DE313 0007
+
+[Gun 3rd position - Max ATP]
+300DE311 0007
+
+[Gun 3rd position - Max HIT]
+300DE312 0007
+
+[Gun 4th position - Infinite bullets]
+300DE31A 000F
+
+[Gun 4th position - Max ammo]
+300DE319 0007
+
+[Gun 4th position - Max ATP]
+300DE317 0007
+
+[Gun 4th position - Max HIT]
+300DE318 0007
+
+[Gun 5th position - Infinite bullets]
+300DE320 000F
+
+[Gun 5th position - Max ammo]
+300DE31F 0007
+
+[Gun 5th position - Max ATP]
+300DE31D 0007
+
+[Gun 5th position - Max HIT]
+300DE31E 0007
+
+[Gun 6th position - Infinite bullets]
+300DE326 000F
+
+[Gun 6th position - Max ammo]
+300DE325 0007
+
+[Gun 6th position - Max ATP]
+300DE323 0007
+
+[Gun 6th position - Max HIT]
+300DE324 0007
+
+[Gun 7th position - Infinite bullets]
+300DE32C 000F
+
+[Gun 7th position - Max ammo]
+300DE32B 0007
+
+[Gun 7th position - Max ATP]
+300DE329 0007
+
+[Gun 7th position - Max HIT]
+300DE32A 0007
+
+[Gun 8th position - Infinite bullets]
+300DE332 000F
+
+[Gun 8th position - Max ammo]
+300DE331 0007
+
+[Gun 8th position - Max ATP]
+300DE32F 0007
+
+[Gun 8th position - Max HIT]
+300DE330 0007
+
+[In-Battle - Infinite MP all characters]
+D009CBDC 0050
+8009CBDE 2400
+D006ED3C 0014
+8006ED3E 2400
+D0047160 0084
+80047162 2400
+
+[Infinite HP - Cecilia]
+D116623C BE02
+8016623C 270F
+
+[Infinite HP - Jack]
+D1166064 048E
+80166064 270F
+
+[Infinite HP - Rudy]
+D1165E8C 5A53
+80165E8C 270F
+
+[Jack - Infinite HP]
+800DDFDC 270F
+
+[Jack - Infinite MP]
+800DDFE0 270F
+
+[Jack - Max HP]
+800DDFDE 270F
+
+[Jack - Max MP]
+800DDFE2 270F
+
+[Jack - Max RES & PRY]
+800DDFEA 03E7
+
+[Jack - Max SOR & MGR]
+800DDFE8 03E7
+
+[Jack - Max STR & ATP]
+800DDFE4 03E7
+
+[Jack - Max VIT & DFP]
+800DDFE6 03E7
+
+[00:00 Time]
+800DDF90 0000
+800DDF92 0000
+
+[All party members level 99 after 1 battle]
+8004598C 0063
+8004598E 2482
+
+[Always In Water]
+8010F66C 0012
+
+[Always Leave Footprints]
+800D29B4 0052
+
+[Autoskip Dialogues]
+D011DAF8 0003
+E111DBA4 0000
+800DDDC2 FFFF
+
+[Hitting Walls Makes You Fly Away]
+8010F860 0033
+D30DE080 0000
+D20DE080 EDDD
+3010F85C 0002
+
+[Map select debug menu]
+80056D9C 0001
+80056D9E 26B5
+
+[Max / infinite gella]
+800DE394 0098
+800DE396 967F
+
+[No Bounce Back When Hitting Walls]
+E010F85C 0001
+3010F85C 0002
+
+[No random battles]
+D0064678 002B
+8006467A 1000
+
+[Turn While Running]
+E010F840 0001
+8010F840 FF00
+
+[Unlimited Bombs In Each Screen]
+800D29B8 0000
+
+[Walk Faster (Credits To luc-ita For PAL-I Version)]
+300D298F 0004
+
+[Walk Much Faster (Credits To luc-ita For PAL-I Version)]
+300D298F 0008
+
+[WalkThroughWalls]
+D0034A2C BCE5
+80034A34 D2A2
+D0034A2C BCE5
+80034A36 0800
+D0034A90 0027
+80034A92 1000
+D00440CC FF7F
+800440CE 2400
+
+[Rudy - Infinite HP]
+800DDFA8 270F
+
+[Rudy - Infinite MP]
+800DDFAC 270F
+
+[Rudy - Max HP]
+800DDFAA 270F
+
+[Rudy - Max MP]
+800DDFAE 270F
+
+[Rudy - Max RES & PRY]
+800DDFB6 03E7
+
+[Rudy - Max SOR & MGR]
+800DDFB4 03E7
+
+[Rudy - Max STR & ATP]
+800DDFB0 03E7
+
+[Rudy - VIT & DEF]
+800DDFB2 03E7

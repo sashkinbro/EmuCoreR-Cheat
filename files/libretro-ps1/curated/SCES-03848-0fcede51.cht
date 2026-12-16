@@ -1,0 +1,36 @@
+# Stuart Little 2 (SCES-03848)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Stuart%20Little%202%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Attract ammo anywhere]
+80076E6E 2400
+80076E82 2400
+
+[Debug infos]
+300EAF8C 0001
+
+[Each ammo, cube and gold fish give you max quantity of it]
+80079536 2400
+80078456 2400
+800796AE 2403
+800796AC 0006
+
+[Invulnerable]
+8007BA86 1000
+
+[Jump in midair]
+800403B4 0000
+
+[Play locked levels]
+800DB29E 2400
+
+[Skip initial logos and all videos]
+800507FA 1000
+8007399A 2400
+
+[View ending]
+D00C9EE6 FCFE
+300B72F8 0008

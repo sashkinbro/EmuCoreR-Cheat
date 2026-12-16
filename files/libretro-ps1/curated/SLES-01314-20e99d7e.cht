@@ -1,0 +1,49 @@
+# G. Darius (SLES-01314)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/G.%20Darius%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D0076750 0010
+80076750 0000
+D00A44FC 0001
+800A44FC 0000
+
+[Infinite Credits]
+800ABF60 0009
+
+[Infinite Lives (P1)]
+800BA8BE 0009
+
+[Infinite Lives (P2)]
+800BAFCA 0009
+
+[Invincible (P1)]
+800BA8C2 00E2
+
+[Invincible (P2)]
+800BAFCE 00E2
+
+[Max Score (P1)]
+800BA8B8 E0FF
+800BA8BA 05F5
+
+[Max Score (P2)]
+800BAFC4 E0FF
+800BAFC6 05F5
+
+[Max Weapons (P1)]
+800BADF8 0502
+800BAE28 0202
+800BAE48 0402
+
+[Max Weapons (P2)]
+800BB504 0502
+800BB534 0202
+800BB554 0402
+
+[Unlock All Movies]
+800D5F38 001F

@@ -1,0 +1,1022 @@
+# WCW-nWo Thunder (SLES-01663)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WCW-nWo%20Thunder%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Time out of ring P1]
+801FB8DC 0000
+
+[Infinite Time out of ring P1+P2]
+8009411E 3C00
+
+[Infinite Time out of ring P2]
+801FBE64 0000
+
+[P1 Infinite Call-Ins]
+E006B754 0002
+801FC2A0 0001
+E006B755 0001
+801FC2A0 0000
+
+[P2 Infinite Call-Ins]
+E006B756 0002
+801FC828 0001
+E006B757 0001
+801FC828 0000
+
+[Players don't recover health]
+800937F8 0000
+
+[Belt Owner Modifiers - Hit Anywhere (Both Players)]
+80094836 2400
+8009492E 2400
+
+[Belt Owner Modifiers - P1 Infinite Call-Ins]
+D006B644 0002
+801FC0D0 0001
+D006B644 0100
+801FC0D0 0000
+
+[Belt Owner Modifiers - P2 Infinite Call-Ins]
+D006B646 0002
+801FC658 0001
+D006B646 0100
+801FC658 0000
+
+[Character - 5 o'clock Tony]
+30079FC7 0001
+
+[Character - A.C. Jazz]
+30079FBD 0001
+
+[Character - Adam]
+30079FE7 0001
+
+[Character - Arge and Varge]
+30079FE0 0001
+
+[Character - Arn Anderson]
+30079FA4 0001
+
+[Character - Astronaut]
+30079FDE 0001
+
+[Character - Barbarian]
+30079F9B 0001
+
+[Character - Benji]
+30079FCD 0001
+
+[Character - Bessie]
+30079FE5 0001
+
+[Character - Bobby]
+30079FF0 0001
+
+[Character - Bobby Heenan]
+30079FA5 0001
+
+[Character - Chae]
+30079FBE 0001
+
+[Character - Chavo Guerrero Jr.]
+30079F9F 0001
+
+[Character - Chicken Boy]
+30079FCB 0001
+
+[Character - Chrome Dome]
+30079FD9 0001
+
+[Character - Claude Rains]
+30079FDF 0001
+
+[Character - Cobra]
+30079FC4 0001
+
+[Character - Cowboy]
+30079FE2 0001
+
+[Character - Crush Depth]
+30079FEC 0001
+
+[Character - Dave Hoffman]
+30079FD3 0001
+
+[Character - Devastating Dorizas]
+30079FD0 0001
+
+[Character - Dillinger]
+30079FC0 0001
+
+[Character - Disco Inferno]
+30079F99 0001
+
+[Character - Donn Nauert]
+30079FD6 0001
+
+[Character - Dudeman]
+30079FC9 0001
+
+[Character - Dynamite Johnny]
+30079FCC 0001
+
+[Character - Eddy Guerrero]
+30079F91 0001
+
+[Character - Enos]
+30079FAD 0001
+
+[Character - Eric Bischoff]
+30079FA1 0001
+
+[Character - Ernest Miller]
+30079F9A 0001
+
+[Character - Fit Finley]
+30079F9D 0001
+
+[Character - Flapper]
+30079FEB 0001
+
+[Character - Fyre]
+30079FBC 0001
+
+[Character - Glacier]
+30079FB4 0001
+
+[Character - Goochie]
+30079FCF 0001
+
+[Character - Guerrilla]
+30079FE6 0001
+
+[Character - Hammer]
+30079F92 0001
+
+[Character - Hoof Hearted]
+30079FE4 0001
+
+[Character - Horace Hogan]
+30079F95 0001
+
+[Character - Indian]
+30079FE1 0001
+
+[Character - Iron Mike Tenay]
+30079FB8 0001
+
+[Character - Jamie The Learned]
+30079FC2 0001
+
+[Character - Jimmy Hart]
+30079FAB 0001
+
+[Character - John]
+30079FCA 0001
+
+[Character - John Ardell]
+30079FD8 0001
+
+[Character - Johnny Grunge]
+30079FB2 0001
+
+[Character - Juventud Guerrera]
+30079FAF 0001
+
+[Character - Jym Killy]
+30079FD7 0001
+
+[Character - Kaz Hayashi]
+30079FAA 0001
+
+[Character - Kimberly]
+30079FA6 0001
+
+[Character - La Parka]
+30079FA0 0001
+
+[Character - Larry Zbysko]
+30079FA7 0001
+
+[Character - Lee Marshall]
+30079FBF 0001
+
+[Character - Leland Max]
+30079FD4 0001
+
+[Character - Lodi]
+30079F97 0001
+
+[Character - M.C. Myoue]
+30079FD2 0001
+
+[Character - Mantis]
+30079FE8 0001
+
+[Character - Mean Gene]
+30079FA2 0001
+
+[Character - Meng]
+30079F9C 0001
+
+[Character - Miss Elizabeth]
+30079FA3 0001
+
+[Character - Mongo]
+30079FA9 0001
+
+[Character - Prince Iaukea]
+30079FB5 0001
+
+[Character - Psychosis]
+30079FAE 0001
+
+[Character - Reanimator]
+30079FC5 0001
+
+[Character - Reese]
+30079F9E 0001
+
+[Character - Rey Mysterio Jr.]
+30079F96 0001
+
+[Character - Ric Flair]
+30079FB1 0001
+
+[Character - Rick Fuller]
+30079FB0 0001
+
+[Character - Rick Rude]
+30079FAC 0001
+
+[Character - Robot]
+30079FDC 0001
+
+[Character - Rocco Rock]
+30079FB3 0001
+
+[Character - Sailor]
+30079FE9 0001
+
+[Character - Sanders]
+30079FD5 0001
+
+[Character - Sargeant]
+30079FE3 0001
+
+[Character - Scotty Riggs]
+30079F94 0001
+
+[Character - Short Circuit]
+30079FDB 0001
+
+[Character - Sick Boy]
+30079F98 0001
+
+[Character - Sleep Dep Ed]
+30079FC6 0001
+
+[Character - Snuff]
+30079FEE 0001
+
+[Character - Sonny Oono]
+30079FA8 0001
+
+[Character - Spice]
+30079FB9 0001
+
+[Character - Squire]
+30079FEF 0001
+
+[Character - Star Fish]
+30079FED 0001
+
+[Character - Stevie Ray]
+30079F93 0001
+
+[Character - StingRay]
+30079FC3 0001
+
+[Character - Tiffany Pane]
+30079FDD 0001
+
+[Character - Tony Schiavone]
+30079FB7 0001
+
+[Character - Tygress]
+30079FBB 0001
+
+[Character - Uncle Monkey]
+30079FC8 0001
+
+[Character - Veal]
+30079FD1 0001
+
+[Character - Vincent]
+30079FB6 0001
+
+[Character - Whisper]
+30079FBA 0001
+
+[Character - WireFrame]
+30079FDA 0001
+
+[Character - Wrestling Matt]
+30079FCE 0001
+
+[Character - Zoomie]
+30079FC1 0001
+
+[Character - Zuit Suit]
+30079FEA 0001
+
+[Enable Character - 5 o'clock Tony]
+3007A0D7 0001
+
+[Enable Character - A.C. Jazz]
+3007A0CD 0001
+
+[Enable Character - Adam]
+3007A0F7 0001
+
+[Enable Character - Arge and Varge]
+3007A0F0 0001
+
+[Enable Character - Arn Anderson]
+3007A0B4 0001
+
+[Enable Character - Astronaut]
+3007A0EE 0001
+
+[Enable Character - Barbarian]
+3007A0AB 0001
+
+[Enable Character - Benji]
+3007A0DD 0001
+
+[Enable Character - Bessie]
+3007A0F5 0001
+
+[Enable Character - Bobby]
+3007A100 0001
+
+[Enable Character - Bobby Heenan]
+3007A0B5 0001
+
+[Enable Character - Chae]
+3007A0CE 0001
+
+[Enable Character - Chavo Guerrero Jr.]
+3007A0AF 0001
+
+[Enable Character - Chicken Boy]
+3007A0DB 0001
+
+[Enable Character - Chrome Dome]
+3007A0E9 0001
+
+[Enable Character - Claude Rains]
+3007A0EF 0001
+
+[Enable Character - Cobra]
+3007A0D4 0001
+
+[Enable Character - Cowboy]
+3007A0F2 0001
+
+[Enable Character - Crush Depth]
+3007A0FC 0001
+
+[Enable Character - Dave Hoffman]
+3007A0E3 0001
+
+[Enable Character - Devastating Dorizas]
+3007A0E0 0001
+
+[Enable Character - Dillinger]
+3007A0D0 0001
+
+[Enable Character - Disco Inferno]
+3007A0A9 0001
+
+[Enable Character - Donn Nauert]
+3007A0E6 0001
+
+[Enable Character - Dudeman]
+3007A0D9 0001
+
+[Enable Character - Dynamite Johnny]
+3007A0DC 0001
+
+[Enable Character - Enos]
+3007A0BD 0001
+
+[Enable Character - Eric Bischoff]
+3007A0B1 0001
+
+[Enable Character - Ernest Miller]
+3007A0AA 0001
+
+[Enable Character - Fit Finley]
+3007A0AD 0001
+
+[Enable Character - Flapper]
+3007A0FB 0001
+
+[Enable Character - Fyre]
+3007A0CC 0001
+
+[Enable Character - Glacier]
+3007A0C4 0001
+
+[Enable Character - Goochie]
+3007A0DF 0001
+
+[Enable Character - Guerrilla]
+3007A0F6 0001
+
+[Enable Character - Hammer]
+3007A0A2 0001
+
+[Enable Character - Hoof Hearted]
+3007A0F4 0001
+
+[Enable Character - Horace Hogan]
+3007A0A5 0001
+
+[Enable Character - Indian]
+3007A0F1 0001
+
+[Enable Character - Iron Mike Tenay]
+3007A0C8 0001
+
+[Enable Character - Jamie The Learned]
+3007A0D2 0001
+
+[Enable Character - Jimmy Hart]
+3007A0BB 0001
+
+[Enable Character - John]
+3007A0DA 0001
+
+[Enable Character - John Ardell]
+3007A0E8 0001
+
+[Enable Character - Johnny Grunge]
+3007A0C2 0001
+
+[Enable Character - Juventud Guerrera]
+3007A0BF 0001
+
+[Enable Character - Jym Killy]
+3007A0E7 0001
+
+[Enable Character - Kaz Hayashi]
+3007A0BA 0001
+
+[Enable Character - Kimberly]
+3007A0B6 0001
+
+[Enable Character - La Parka]
+3007A0B0 0001
+
+[Enable Character - Larry Zbysko]
+3007A0B7 0001
+
+[Enable Character - Lee Marshall]
+3007A0CF 0001
+
+[Enable Character - Leland Max]
+3007A0E4 0001
+
+[Enable Character - Lodi]
+3007A0A7 0001
+
+[Enable Character - M.C. Myoue]
+3007A0E2 0001
+
+[Enable Character - Mantis]
+3007A0F8 0001
+
+[Enable Character - Mean Gene]
+3007A0B2 0001
+
+[Enable Character - Meng]
+3007A0AC 0001
+
+[Enable Character - Miss Elizabeth]
+3007A0B3 0001
+
+[Enable Character - Mongo]
+3007A0B9 0001
+
+[Enable Character - Prince Iaukea]
+3007A0C5 0001
+
+[Enable Character - Psychosis]
+3007A0BE 0001
+
+[Enable Character - Reanimator]
+3007A0D5 0001
+
+[Enable Character - Reese]
+3007A0AE 0001
+
+[Enable Character - Rey Mysterio Jr.]
+3007A0A6 0001
+
+[Enable Character - Ric Flair]
+3007A0C1 0001
+
+[Enable Character - Rick Fuller]
+3007A0C0 0001
+
+[Enable Character - Rick Rude]
+3007A0BC 0001
+
+[Enable Character - Robot]
+3007A0EC 0001
+
+[Enable Character - Rocco Rock]
+3007A0C3 0001
+
+[Enable Character - Sailor]
+3007A0F9 0001
+
+[Enable Character - Sanders]
+3007A0E5 0001
+
+[Enable Character - Sargeant]
+3007A0F3 0001
+
+[Enable Character - Scotty Riggs]
+3007A0A4 0001
+
+[Enable Character - Short Circuit]
+3007A0EB 0001
+
+[Enable Character - Sick Boy]
+3007A0A8 0001
+
+[Enable Character - Sleep Dep Ed]
+3007A0D6 0001
+
+[Enable Character - Snuff]
+3007A0FE 0001
+
+[Enable Character - Sonny Oono]
+3007A0B8 0001
+
+[Enable Character - Spice]
+3007A0C9 0001
+
+[Enable Character - Squire]
+3007A0FF 0001
+
+[Enable Character - Star Fish]
+3007A0FD 0001
+
+[Enable Character - Stevie Ray]
+3007A0A3 0001
+
+[Enable Character - StingRay]
+3007A0D3 0001
+
+[Enable Character - Tiffany Pane]
+3007A0ED 0001
+
+[Enable Character - Tony Schiavone]
+3007A0C7 0001
+
+[Enable Character - Tygress]
+3007A0CB 0001
+
+[Enable Character - Uncle Monkey]
+3007A0D8 0001
+
+[Enable Character - Veal]
+3007A0E1 0001
+
+[Enable Character - Vincent]
+3007A0C6 0001
+
+[Enable Character - Whisper]
+3007A0CA 0001
+
+[Enable Character - WireFrame]
+3007A0EA 0001
+
+[Enable Character - Wrestling Matt]
+3007A0DE 0001
+
+[Enable Character - Zoomie]
+3007A0D1 0001
+
+[Enable Character - Zuit Suit]
+3007A0FA 0001
+
+[Enable Might Meter - Alex Wright]
+8007A1FC 6307
+
+[Enable Might Meter - Alex Wright (Alt)]
+8007A0EC 4757
+
+[Enable Might Meter - Anvil]
+8007A1EC 6307
+
+[Enable Might Meter - Anvil (Alt)]
+8007A0DC 4D4E
+
+[Enable Might Meter - Arn Anderson]
+8007A24C 6307
+
+[Enable Might Meter - Arn Anderson (Alt)]
+8007A13C 5332
+
+[Enable Might Meter - Barbarian]
+8007A228 6307
+
+[Enable Might Meter - Barbarian (Alt)]
+8007A118 5B59
+
+[Enable Might Meter - Big Poppa Pump]
+8007A1B8 6307
+
+[Enable Might Meter - Big Poppa Pump (Alt)]
+8007A0A8 554F
+
+[Enable Might Meter - Billy Kidman]
+8007A1D8 6307
+
+[Enable Might Meter - Billy Kidman (Alt)]
+8007A0C8 495F
+
+[Enable Might Meter - Bobby Heenan]
+8007A250 6307
+
+[Enable Might Meter - Bobby Heenan (Alt)]
+8007A140 354E
+
+[Enable Might Meter - Booker T]
+8007A1C8 6307
+
+[Enable Might Meter - Booker T (Alt)]
+8007A0B8 5145
+
+[Enable Might Meter - Bret Hart]
+8007A184 6307
+
+[Enable Might Meter - Bret Hart (Alt)]
+8007A074 4B50
+
+[Enable Might Meter - Brian Adams]
+8007A1C0 6307
+
+[Enable Might Meter - Brian Adams (Alt)]
+8007A0B0 4F50
+
+[Enable Might Meter - Buff Bagwell]
+8007A1F4 6307
+
+[Enable Might Meter - Buff Bagwell (Alt)]
+8007A0E4 4D41
+
+[Enable Might Meter - Bulldog]
+8007A1C4 6307
+
+[Enable Might Meter - Bulldog (Alt)]
+8007A0B4 4D4C
+
+[Enable Might Meter - Chavo Guerrero Jr.]
+8007A238 6307
+
+[Enable Might Meter - Chavo Guerrero Jr. (Alt)]
+8007A128 4952
+
+[Enable Might Meter - Chris Benoit]
+8007A1E0 6307
+
+[Enable Might Meter - Chris Benoit (Alt)]
+8007A0D0 5749
+
+[Enable Might Meter - Curt Hennig]
+8007A1AC 6307
+
+[Enable Might Meter - Curt Hennig (Alt)]
+8007A09C 4B4C
+
+[Enable Might Meter - Dean Malenko]
+8007A1CC 6307
+
+[Enable Might Meter - Dean Malenko (Alt)]
+8007A0BC 5159
+
+[Enable Might Meter - Diamond Dallas Page]
+8007A194 6307
+
+[Enable Might Meter - Diamond Dallas Page (Alt)]
+8007A084 5741
+
+[Enable Might Meter - Disciple]
+8007A1DC 6307
+
+[Enable Might Meter - Disciple (Alt)]
+8007A0CC 4B4D
+
+[Enable Might Meter - Disco Inferno]
+8007A220 6307
+
+[Enable Might Meter - Disco Inferno (Alt)]
+8007A110 4D4C
+
+[Enable Might Meter - Eddy Guerrero]
+8007A200 6307
+
+[Enable Might Meter - Eddy Guerrero (Alt)]
+8007A0F0 4B4A
+
+[Enable Might Meter - Enos]
+8007A270 6307
+
+[Enable Might Meter - Enos (Alt)]
+8007A160 474D
+
+[Enable Might Meter - Eric Bischoff]
+8007A240 6307
+
+[Enable Might Meter - Eric Bischoff (Alt)]
+8007A130 3749
+
+[Enable Might Meter - Ernest Miller]
+8007A224 6307
+
+[Enable Might Meter - Ernest Miller (Alt)]
+8007A114 4B4D
+
+[Enable Might Meter - Fit Finley]
+8007A230 6307
+
+[Enable Might Meter - Fit Finley (Alt)]
+8007A120 4D54
+
+[Enable Might Meter - Giant]
+8007A190 6307
+
+[Enable Might Meter - Giant (Alt)]
+8007A080 5741
+
+[Enable Might Meter - Goldberg]
+8007A1A0 6307
+
+[Enable Might Meter - Hammer]
+8007A204 6307
+
+[Enable Might Meter - Hammer (Alt)]
+8007A0F4 4D4D
+
+[Enable Might Meter - Hollywood Hulk Hogan (Alt)]
+8007A070 4707
+
+[Enable Might Meter - Horace Hogan]
+8007A210 6307
+
+[Enable Might Meter - Horace Hogan (Alt)]
+8007A100 4B49
+
+[Enable Might Meter - Jericho]
+8007A1BC 6307
+
+[Enable Might Meter - Jericho (Alt)]
+8007A0AC 4B4E
+
+[Enable Might Meter - Jimmy Hart]
+8007A268 6307
+
+[Enable Might Meter - Jimmy Hart (Alt)]
+8007A158 3D54
+
+[Enable Might Meter - Juventud Guerrera]
+8007A278 6307
+
+[Enable Might Meter - Juventud Guerrera (Alt)]
+8007A168 434C
+
+[Enable Might Meter - Kanyon]
+8007A1F8 6307
+
+[Enable Might Meter - Kanyon (Alt)]
+8007A0E8 4D4A
+
+[Enable Might Meter - Kaz Hayashi]
+8007A264 6307
+
+[Enable Might Meter - Kaz Hayashi (Alt)]
+8007A154 4749
+
+[Enable Might Meter - Kevin Nash]
+8007A1A4 6307
+
+[Enable Might Meter - Kevin Nash (Alt)]
+8007A094 555F
+
+[Enable Might Meter - Kimberly]
+8007A254 6307
+
+[Enable Might Meter - Kimberly (Alt)]
+8007A144 3537
+
+[Enable Might Meter - Konnan]
+8007A1E8 6307
+
+[Enable Might Meter - Konnan (Alt)]
+8007A0D8 4D50
+
+[Enable Might Meter - La Parka]
+8007A23C 6307
+
+[Enable Might Meter - La Parka (Alt)]
+8007A12C 474D
+
+[Enable Might Meter - Larry Zbysko]
+8007A258 6307
+
+[Enable Might Meter - Larry Zbysko (Alt)]
+8007A148 4946
+
+[Enable Might Meter - Lex Luger]
+8007A18C 6307
+
+[Enable Might Meter - Lex Luger (Alt)]
+8007A07C 4F50
+
+[Enable Might Meter - Lodi]
+8007A218 6307
+
+[Enable Might Meter - Lodi (Alt)]
+8007A108 3D53
+
+[Enable Might Meter - Macho Man Randy Savage]
+8007A1B0 6307
+
+[Enable Might Meter - Macho Man Randy Savage (Alt)]
+8007A0A0 4F4C
+
+[Enable Might Meter - Mean Gene]
+8007A244 6307
+
+[Enable Might Meter - Mean Gene (Alt)]
+8007A134 335A
+
+[Enable Might Meter - Meng]
+8007A22C 6307
+
+[Enable Might Meter - Meng (Alt)]
+8007A11C 6353
+
+[Enable Might Meter - Miss Elizabeth]
+8007A248 6307
+
+[Enable Might Meter - Miss Elizabeth (Alt)]
+8007A138 3337
+
+[Enable Might Meter - Mongo]
+8007A260 6307
+
+[Enable Might Meter - Mongo (Alt)]
+8007A150 4D59
+
+[Enable Might Meter - Psychosis]
+8007A274 6307
+
+[Enable Might Meter - Psychosis (Alt)]
+8007A164 4B46
+
+[Enable Might Meter - Raven]
+8007A198 6307
+
+[Enable Might Meter - Raven (Alt)]
+8007A088 5B46
+
+[Enable Might Meter - Reese]
+8007A234 6307
+
+[Enable Might Meter - Reese (Alt)]
+8007A124 4B41
+
+[Enable Might Meter - Rey Mysterio Jr.]
+8007A214 6307
+
+[Enable Might Meter - Rey Mysterio Jr. (Alt)]
+8007A104 3F4C
+
+[Enable Might Meter - Rick Fuller]
+8007A27C 6307
+
+[Enable Might Meter - Rick Fuller (Alt)]
+8007A16C 494B
+
+[Enable Might Meter - Rick Rude]
+8007A26C 6307
+
+[Enable Might Meter - Rick Rude (Alt)]
+8007A15C 4B37
+
+[Enable Might Meter - Rick Steiner]
+8007A1B4 6307
+
+[Enable Might Meter - Rick Steiner (Alt)]
+8007A0A4 554D
+
+[Enable Might Meter - Rowdy Roddy Piper]
+8007A1F0 6307
+
+[Enable Might Meter - Rowdy Roddy Piper (Alt)]
+8007A0E0 594A
+
+[Enable Might Meter - Saturn]
+8007A19C 6307
+
+[Enable Might Meter - Saturn (Alt)]
+8007A08C 4F46
+
+[Enable Might Meter - Scott Hall]
+8007A1A8 6307
+
+[Enable Might Meter - Scott Hall (Alt)]
+8007A098 5155
+
+[Enable Might Meter - Scott Norton]
+8007A1E4 6307
+
+[Enable Might Meter - Scott Norton (Alt)]
+8007A0D4 5955
+
+[Enable Might Meter - Scotty Riggs]
+8007A20C 6307
+
+[Enable Might Meter - Scotty Riggs (Alt)]
+8007A0FC 494D
+
+[Enable Might Meter - Sick Boy]
+8007A21C 6307
+
+[Enable Might Meter - Sick Boy (Alt)]
+8007A10C 4B3C
+
+[Enable Might Meter - Sonny Oono]
+8007A25C 6307
+
+[Enable Might Meter - Sonny Oono (Alt)]
+8007A14C 3D4F
+
+[Enable Might Meter - Stevie Ray]
+8007A208 6307
+
+[Enable Might Meter - Stevie Ray (Alt)]
+8007A0F8 4F4A
+
+[Enable Might Meter - Sting]
+8007A188 6307
+
+[Enable Might Meter - Sting (Alt)]
+8007A078 4750
+
+[Enable Might Meter - Ultimo Dragon]
+8007A1D4 6307
+
+[Enable Might Meter - Ultimo Dragon (Alt)]
+8007A0C4 4B55
+
+[Enable Might Meter - Wrath]
+8007A1D0 6307
+
+[Enable Might Meter - Wrath (Alt)]
+8007A0C0 5350
+
+[Page 1 - Enable Might Meters All Wrestlers]
+50007F02 0000
+8007A070 5741
+
+[Page 1 - Infinite Health P1]
+801FB6B4 03E8
+
+[Page 1 - Infinite Health P2]
+801FBC3C 03E8
+
+[Page 1 - Infinite Time Out of Ring Both]
+80093F2E 2400
+
+[Page 1 - Infinite Time Out of Ring P1]
+801FB70C 0000
+
+[Page 1 - Infinite Time Out of Ring P2]
+801FBC94 0000
+
+[Page 1 - P1 Loses Power]
+801FB6B4 0000
+
+[Page 1 - P2 Loses Power]
+801FBC3C 0000

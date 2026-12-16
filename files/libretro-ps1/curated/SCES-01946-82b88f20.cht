@@ -1,0 +1,55 @@
+# Legend of Legaia (SCES-01946)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Legend%20of%20Legaia%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+D01EFB0E 1440
+801EFB0E 2400
+
+[Buy even without gold]
+D01E19BA 1040
+801E19BA 1000
+80031B4E 2400
+D01DC3C6 1040
+801DC3C6 1000
+D01DC94E 1440
+801DC94E 2400
+
+[Kill an enemy to get maximum EXP]
+8005014E 2400
+
+[Kill an enemy to get maximum gold]
+8004FF0E 2400
+
+[Move faster]
+D01D1556 2442
+801D1554 0008
+D01D15C6 2442
+801D15C4 FFF8
+D01D1496 2442
+801D1494 0008
+D01D14F6 2442
+801D14F4 FFF8
+
+[No random battles]
+D01DB01A 0062
+801DB01A 2403
+D01DB018 1823
+801DB018 02FB
+
+[NoDamage in battle]
+8004835E 2400
+80048392 2400
+800483BA 2400
+80048466 2400
+D01E83AE 2402
+801E83AC 0000
+
+[Save anywhere]
+D01D0F32 AC80
+801D0F32 2400
+D01D7D52 1040
+801D7D52 2400

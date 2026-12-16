@@ -1,0 +1,22 @@
+# Sheep (SLES-02218)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Sheep%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Golden Sheep - Club Nation (Press L1 & L2)]
+D00C2F22 FAFF
+300BED64 0001
+
+[Have Golden Sheep - Jurassic Park (Press R1)]
+D00C2F22 FDFF
+300B8A44 0001
+
+[Have Golden Sheep - Polygon Farm (Press L1)]
+D00C2F22 FBFF
+300B84B0 0001
+
+[Have Golden Sheep - Village Fete (Press L2)]
+D00C2F22 FEFF
+300BA60C 0001

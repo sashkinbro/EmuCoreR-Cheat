@@ -1,0 +1,12 @@
+# Final Fantasy Anthology - European Edition - Final Fantasy IV (SCES-03840)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20Anthology%20-%20European%20Edition%20-%20Final%20Fantasy%20IV%20%28Europe%2C%20Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[No random battles]
+800FCDAE 2400
+
+[Save anywhere]
+300D1A02 0001

@@ -1,0 +1,120 @@
+# Toshinden 4 (SLES-02493)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Toshinden%204%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+3018CB4A 0040
+
+[Shift screen up/down (Press Select & Up/Down Pad 2) (ROM-Version 2.2 or higher required)]
+5000021C 0000
+80185EE0 0000
+D01D69DC FFEE
+11185F04 0001
+D01D69DC FFBE
+10185F04 0001
+
+[Infinite vitality gauge P1 & P2]
+D011144C 00D6
+3011144C 0000
+
+[(M) PAL To NTSC]
+C1000000 0000
+D0185F04 0010
+80185F04 0000
+D01ADA5C 0001
+801ADA5C 0000
+
+[Infinite HP (P2)]
+801D688E 0000
+
+[Max Overdrive Gauge (P2)]
+801D6870 012C
+
+[Infinite Match Time]
+801A4514 0063
+
+[Hit Anywhere Both Players]
+80129B7A 2400
+
+[Battle time codes - Default (Press Select) (ROM-Version 2.0 or higher required)]
+D01D69BA FFFE
+80124E64 4514
+D01D69BA FFFE
+30124E68 001E
+
+[Battle time codes - Infinite time (Press L1 & L2 & Left) (ROM-Version 2.0 or higher required)]
+D01D69BA FA7F
+80124E64 0000
+
+[Battle time codes - Speed up timer (Press R1 & R2 & Right) (ROM-Version 2.0 or higher required)]
+D01D69BA F5DF
+80124E64 4514
+D01D69BA F5DF
+30124E68 0001
+
+[Hypermode background - Off (Press Select & L2 Pad 2) (ROM-Version 2.0 or higher required)]
+D01D69DC FEFE
+30126C70 0001
+
+[Hypermode background - On (Press Select & L1 Pad 2) (ROM-Version 2.0 or higher required)]
+D01D69DC FBFE
+30126C70 0004
+
+[Hypermode water - Off (Press Select & R2 Pad 2) (ROM-Version 2.0 or higher required)]
+D01D69DC FDFE
+30126CC4 0001
+
+[Hypermode water - On (Press Select & R1 Pad 2) (ROM-Version 2.0 or higher required)]
+D01D69DC F7FE
+30126CC4 007F
+
+[P1 - 25% vitality gauge]
+D01D66CE 0000
+801D66CE 1D4C
+
+[P1 - 50% vitality gauge]
+D01D66CE 0000
+801D66CE 1388
+
+[P1 - 75% vitality gauge]
+D01D66CE 0000
+801D66CE 09C4
+
+[P1 - Infinite vitality gauge]
+D11D66CE 0000
+801D66CE 0000
+
+[P1 - Overdrive gauge equals zero]
+D11D66B0 0000
+801D66B0 0000
+
+[P1 - SuddenDeath]
+D01D66CE 0000
+801D66CE 270F
+
+[P2 - 25% vitality gauge]
+D01D688E 0000
+801D688E 1D4C
+
+[P2 - 50% vitality gauge]
+D01D688E 0000
+801D688E 1388
+
+[P2 - 75% vitality gauge]
+D01D688E 0000
+801D688E 09C4
+
+[P2 - Infinite vitality gauge]
+D11D688E 0000
+801D688E 0000
+
+[P2 - Overdrive gauge equals zero]
+D11D6870 0000
+801D6870 0000
+
+[P2 - SuddenDeath]
+D01D688E 0000
+801D688E 270F

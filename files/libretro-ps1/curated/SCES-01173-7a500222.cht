@@ -1,0 +1,119 @@
+# Wild Arms (SCES-01173)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wild%20Arms%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[00:00 Time]
+800DE368 0000
+800DE36A 0000
+
+[Always Bright In Dark Dungeons]
+8010CCB8 0000
+D00DE36E 0025
+801593E4 0000
+D00DE36E 002F
+8015D184 0000
+D00DE36E 0046
+8015CD44 0000
+
+[Always In Water]
+8010FA44 0012
+
+[Always Leave Footprints]
+800D2D8C 0052
+
+[Autoskip Dialogues]
+D00DE198 0007
+E111DF7C 0000
+800DE19A FFFF
+
+[Buy even without Gella]
+800A8C16 2400
+800A8D96 1000
+80050D4A 1000
+
+[Enable 'Map' Option Under Config]
+3005EEF8 0001
+
+[Have All Items (Infinite)]
+5000FF01 0001
+300DE4DC 0000
+5000FF01 0000
+300DE5DC 00FF
+
+[Hitting Walls Makes You Fly Away]
+8010FC38 0033
+D30DE458 0000
+D20DE458 EDDD
+3010FC34 0002
+
+[Infinite Gella]
+800DE76C FFFF
+800DE76E 7FFF
+
+[Instantly Catch Gem In Heaven Corridor]
+C00DE36E 003E
+80113934 07FC
+801139D4 08FC
+80113A74 09FC
+
+[Killing an enemy to get maximum EXP]
+80045B7E 2400
+
+[Killing an enemy to get maximum Gella]
+8007404E 2400
+
+[No Bounce Back When Hitting Walls]
+E010FC34 0001
+3010FC34 0002
+
+[No random battles]
+800648E6 2400
+800648EE 2400
+
+[No status effects while walking]
+80045CA2 2400
+
+[NoDamage+1HitKill in Battle]
+80085032 2400
+8007FDE2 1000
+800734B6 2400
+
+[Turn While Running]
+E010FC18 0001
+8010FC18 FF00
+
+[Unlimited Bombs In Each Screen]
+800D2D90 0000
+
+[Walk faster]
+300D2D67 0004
+
+[Walk much faster]
+300D2D67 0008
+
+[Custom Challenges - No Exp & Gella From Battles]
+801D01AA 0000
+
+[Custom Challenges - No Gella From Battles]
+8016403C 0000
+
+[In-Battle - 1 Hit Kill (Disintegration Effect)]
+80084AC6 2400
+
+[In-Battle - Dummy Doll Always Active]
+80081F1E 2400
+
+[In-Battle - Force Meter Always Full - Cecilia]
+D10D3006 FFFF
+8016632C 0064
+
+[In-Battle - Force Meter Always Full - Jack]
+D10D3006 FFFF
+80166154 0064
+
+[In-Battle - Force Meter Always Full - Rudy]
+D10D3006 FFFF
+80165F7C 0064

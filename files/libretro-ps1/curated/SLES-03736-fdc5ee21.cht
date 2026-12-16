@@ -1,0 +1,32 @@
+# Dragon Ball Z - Ultimate Battle 22 (SLES-03736)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dragon%20Ball%20Z%20-%20Ultimate%20Battle%2022%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC (In battle) (Press L1 & L2 & R1 & R2)]
+D0007572 F0FF
+3007E4BE 0040
+D0007572 F0FF
+300AA382 0040
+D0007572 F0FF
+301FA282 0040
+
+[Y-Fix (In battle) (Press L1 & L2 & R1 & R2)]
+D0007572 F0FF
+80066998 0000
+
+[Invincible]
+800A6D54 0190
+800BB2F8 0190
+
+[Full Energy]
+800A80F4 0200
+800BB2FA 0200
+
+[Infinite Hp Player 1]
+800AA118 0190
+
+[Infinite Power]
+800AA11A 0200

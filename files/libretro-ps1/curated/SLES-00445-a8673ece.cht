@@ -1,0 +1,195 @@
+# Die Hard Trilogy (SLES-00445)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Die%20Hard%20Trilogy%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Die Hard - Faster Grenade Throwing]
+8005DAF2 3C00
+
+[Die Hard - Height Above Ground Modifier]
+D00A6BE4 0008
+801CEA56 13B4
+D00A6BE4 1008
+801CEA56 13B4
+D00A6BE4 0100
+801CEA56 43B4
+D00A6BE4 0048
+801CEA56 CC28
+
+[Die Hard - Hit-And-Fly-Mode Off (Press L2 & R2)]
+D00A6BD0 0003
+801C5788 0000
+
+[Die Hard - Hit-And-Fly-Mode On (Press L1 & R1)]
+D00A6BD0 000C
+801C5788 0001
+
+[Die Hard - Hold Select to Levitate (ROM-Version 2.2 or higher required)]
+E00A6BE5 0001
+801CEA82 0081
+
+[Die Hard - Infinite Bullets]
+801CEB4A 000F
+801CE9E2 000F
+
+[Die Hard - Infinite Energy]
+801CEB46 000C
+801CE9DE 000C
+
+[Die Hard - Infinite Flash Bang Grenades]
+801CEB4E 000F
+801CE9E6 000F
+
+[Die Hard - Infinite Grenades]
+801CEB50 000F
+801CE9E8 000F
+
+[Die Hard - Infinite Lives]
+801D5930 0009
+
+[Die Hard - Infinite Smoke Grenades]
+801CEB4C 000F
+801CE9E4 000F
+
+[Die Hard - Infinite Time Set 1]
+D01CFB36 028C
+801CFB36 0300
+D01CFC9E 028C
+801CFC9E 0300
+D01D00D6 028C
+801D00D6 0300
+D01CFE06 028C
+801CFE06 0300
+D01D023E 028C
+801D023E 0300
+D01D0946 028C
+801D0946 0300
+D01CFF6E 028C
+801CFF6E 0300
+
+[Die Hard - Infinite Time Set 2]
+D01D03A6 028C
+801D03A6 0300
+
+[Die Hard - Invincible]
+801CEBA6 0051
+
+[Die Hard - Rapid Fire (Pistol)]
+8005C93E 3C00
+
+[Die Hard - Reverse Mode]
+801C5792 0001
+
+[Die Hard - The Saint-Mode Off (Press R1 & R2)]
+D00A6BD0 000A
+801C5794 0000
+
+[Die Hard - The Saint-Mode On (Press L1 & L2)]
+D00A6BD0 0005
+801C5794 0001
+
+[Die Hard - Walk thru walls]
+8005C1EA 1000
+
+[Die Hard - Weightwatchers-Mode Off (Press L2 & R1)]
+D00A6BD0 0009
+801C5786 0000
+
+[Die Hard - WeightWatchers-Mode On (Press L1 & R2)]
+D00A6BD0 0006
+801C5786 0001
+
+[Die Harder - All Innocents Saved]
+800B96F8 0000
+
+[Die Harder - Dwarfs & Giants-Mode Off (Press Select & R2)]
+D00B9660 0102
+800112BC 0000
+
+[Die Harder - Dwarfs & Giants-Mode On (Press Select & L2)]
+D00B9660 0101
+800112BC 0001
+
+[Die Harder - Infinite Ammo]
+801FA0F6 000E
+
+[Die Harder - Infinite Grenades]
+800B9758 000F
+
+[Die Harder - Infinite Lives]
+D00B95B0 0004
+800B95B0 0005
+
+[Die Harder - Infinite Rockets]
+800B95C0 000F
+
+[Die Harder - Map-Editor On (Press Select Select & Start)]
+D00B9660 0900
+800112B0 0001
+
+[Die Harder - Skeleton-Mode Off (Press Select & R1)]
+D00B9660 0108
+800112BE 0000
+
+[Die Harder - Skeleton-Mode On (Press Select & L1)]
+D00B9660 0104
+800112BE 0001
+
+[Die Harder - Stop Timer (Press L1 & L2)]
+D00B9660 0005
+801D41A0 0ABE
+
+[Die Hard With A Vengeance - All Bomb cars dies faster]
+D01D1E70 0004
+801D1E70 0000
+D01D2A70 0004
+801D2A70 0000
+D01D3270 0004
+801D3270 0000
+D01D3670 0004
+801D3670 0000
+D01D3A70 0004
+801D3A70 0000
+
+[Die Hard With A Vengeance - Debug Mode]
+D00B81CC 0100
+800B78FE 0001
+D00B81CC 0003
+800B78FE 0000
+
+[Die Hard With A Vengeance - Full Safety Margin]
+801D9598 0000
+
+[Die Hard With A Vengeance - Goliath-Mode Off (Press R1)]
+D01D3E26 0008
+800112DA 0000
+
+[Die Hard With A Vengeance - Goliath-Mode On (Press L1)]
+D01D3E26 0004
+800112DA 0001
+
+[Die Hard With A Vengeance - Infinite Lives]
+800B8154 0009
+
+[Die Hard With A Vengeance - Infinite Time]
+801D86FC 61E0
+801D87FC 61E0
+801D88FC 61E0
+801D89FC 61E0
+801D8AFC 61E0
+801D8BFC 61E0
+
+[Die Hard With A Vengeance - Infinite Time (All Levels)]
+800511FC 3C00
+
+[Die Hard With A Vengeance - Infinite Turbos]
+800B83B4 0009
+
+[Die Hard With A Vengeance - No Damage At 100 %]
+800B85C4 0000
+
+[Die Hard With A Vengeance - Press Circle for Jump Boost]
+8002B9C8 3C00
+8002B9CA 3C00

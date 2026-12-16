@@ -1,0 +1,38 @@
+# Test Drive 5 (SLES-01165)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Test%20Drive%205%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Drive through other cars]
+D002F65E 0C00
+8002F65E 2400
+D002F692 0C00
+8002F692 2400
+D002F6D6 0C00
+8002F6D6 2400
+
+[Drive through walls]
+D002C2F2 0500
+8002C2F2 1000
+D002C67E 1440
+8002C67E 1000
+D002C88A 1460
+8002C88A 1000
+
+[Opponents don't move]
+D00285F2 0C00
+800285F2 2400
+
+[Skip initial warning]
+D00C0C82 0C03
+800C0C82 2400
+
+[Skip intro video]
+D00C144E 0C03
+800C144E 2400
+
+[Skip logos]
+D00C0E3A 0C03
+800C0E3A 2400

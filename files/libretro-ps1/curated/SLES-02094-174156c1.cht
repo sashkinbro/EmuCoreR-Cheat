@@ -1,0 +1,30 @@
+# Ronin Blade (SLES-02094)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ronin%20Blade%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[German - PAL2NTSC]
+8006B866 3C00
+
+[German - y-Bildschirm justieren mit R2+Hoch/R2+Runter (GameBuster 2.2 oder höher nötig)]
+D00BB200 1002
+2006C93C 0001
+D00BB200 4002
+2106C93C 0001
+
+[English - Change y-Screen with R2+Up/R2+Down (Action Replay 2.2 or higher required)]
+D00BB166 1002
+2006C938 0001
+D00BB166 4002
+2106C938 0001
+
+[English - PAL2NTSC]
+8006B862 3C00
+
+[French - Change y-Screen with R2+Up/R2+Down (Action Replay 2.2 or higher required)]
+D00BB112 1002
+2006C93C 0001
+D00BB112 4002
+2106C93C 0001

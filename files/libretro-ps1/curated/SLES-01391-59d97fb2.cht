@@ -1,0 +1,15 @@
+# O.D.T. (SLES-01391)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/O.D.T.%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All spirit]
+800A9F2C FF6F
+800A9F2E 0003
+
+[Max spirit powerup]
+800A9F30 3CFF
+800A9F32 FFFF
+800A9F34 00FF

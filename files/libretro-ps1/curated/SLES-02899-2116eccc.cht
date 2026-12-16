@@ -1,0 +1,462 @@
+# Koudelka (SLES-02899)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Koudelka%20%28Germany%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[99 - Edward - BEW]
+301CF9DF 0063
+
+[99 - Edward - GES]
+301CF9DE 0063
+
+[99 - Edward - GLÜ]
+301CF9E3 0063
+
+[99 - Edward - INT]
+301CF9E0 0063
+
+[99 - Edward - KON]
+301CF9DD 0063
+
+[99 - Edward - RES]
+301CF9E1 0063
+
+[99 - Edward - STÄ]
+301CF9DC 0063
+
+[99 - Edward - WEI]
+301CF9E2 0063
+
+[99 - James - BEW]
+301CDFDF 0063
+
+[99 - James - GES]
+301CDFDE 0063
+
+[99 - James - GLÜ]
+301CDFE3 0063
+
+[99 - James - INT]
+301CDFE0 0063
+
+[99 - James - KON]
+301CDFDD 0063
+
+[99 - James - RES]
+301CDFE1 0063
+
+[99 - James - STÄ]
+301CDFDC 0063
+
+[99 - James - WEI]
+301CDFE2 0063
+
+[99 - Koudelka - BEW]
+301D13DF 0063
+
+[99 - Koudelka - GES]
+301D13DE 0063
+
+[99 - Koudelka - GLÜ]
+301D13E3 0063
+
+[99 - Koudelka - INT]
+301D13E0 0063
+
+[99 - Koudelka - KON]
+301D13DD 0063
+
+[99 - Koudelka - RES]
+301D13E1 0063
+
+[99 - Koudelka - STÄ]
+301D13DC 0063
+
+[99 - Koudelka - WEI]
+301D13E2 0063
+
+[Kein MP-Verbrauch]
+D008ACD4 FFFF
+8008ACE8 0000
+D008ACD4 FFFF
+8008ACEA 0000
+
+[PAL2NTSC]
+800B4764 0000
+
+[Y-Fix]
+80096F90 0000
+
+[Zeit 0:00:00]
+8010948C 0000
+8010948E 0000
+
+[Zeit angehalten]
+80062564 0000
+80062566 0000
+
+[Durch Wände und Gegenstände gehen - An (Drücke L1 & R2)]
+D00B7182 F9FF
+800C0C6E 2414
+D00C0C6E 2414
+800C0C6C 0000
+
+[Durch Wände und Gegenstände gehen - Aus (Drücke L2 & R1)]
+D00B7182 F6FF
+800C0C6E 8FB4
+D00C0C6E 8FB4
+300C0C6C 0020
+
+[Edward - Level 99]
+301CFA27 0063
+
+[Edward - Max. GP]
+801CF9C2 270F
+
+[Edward - Max. MP]
+801CF9D2 270F
+
+[Erhöhe - Edward - BEW]
+801CFB2E 03E7
+
+[Erhöhe - Edward - GES]
+801CFB30 03E7
+
+[Erhöhe - Edward - GLÜ]
+801CFB38 03E7
+
+[Erhöhe - Edward - INT]
+801CFB36 03E7
+
+[Erhöhe - Edward - KON]
+801CFB2C 03E7
+
+[Erhöhe - Edward - Platz 1]
+801CFB28 03E7
+
+[Erhöhe - Edward - Platz 2]
+801CFB3A 03E7
+
+[Erhöhe - Edward - Platz 3]
+801CFB3C 03E7
+
+[Erhöhe - Edward - Platz 4]
+801CFB3E 03E7
+
+[Erhöhe - Edward - Platz 5]
+801CFB40 03E7
+
+[Erhöhe - Edward - Platz 6]
+801CFB42 03E7
+
+[Erhöhe - Edward - Platz 7]
+801CFB44 03E7
+
+[Erhöhe - Edward - RES]
+801CFB32 03E7
+
+[Erhöhe - Edward - STÄ]
+801CFB2A 03E7
+
+[Erhöhe - Edward - WEI]
+801CFB34 03E7
+
+[Erhöhe - James - BEW]
+801CE12E 03E7
+
+[Erhöhe - James - GES]
+801CE130 03E7
+
+[Erhöhe - James - GLÜ]
+801CE138 03E7
+
+[Erhöhe - James - INT]
+801CE136 03E7
+
+[Erhöhe - James - KON]
+801CE12C 03E7
+
+[Erhöhe - James - Platz 1]
+801CE128 03E7
+
+[Erhöhe - James - RES]
+801CE132 03E7
+
+[Erhöhe - James - STÄ]
+801CE12A 03E7
+
+[Erhöhe - James - WEI]
+801CE134 03E7
+
+[Erhöhe - Koudelka - BEW]
+801D152E 03E7
+
+[Erhöhe - Koudelka - GES]
+801D1530 03E7
+
+[Erhöhe - Koudelka - GLÜ]
+801D1538 03E7
+
+[Erhöhe - Koudelka - INT]
+801D1536 03E7
+
+[Erhöhe - Koudelka - KON]
+801D152C 03E7
+
+[Erhöhe - Koudelka - Platz 1]
+801D1528 03E7
+
+[Erhöhe - Koudelka - Platz 2]
+801D153A 03E7
+
+[Erhöhe - Koudelka - Platz 3]
+801D153C 03E7
+
+[Erhöhe - Koudelka - Platz 4]
+801D153E 03E7
+
+[Erhöhe - Koudelka - Platz 5]
+801D1540 03E7
+
+[Erhöhe - Koudelka - Platz 6]
+801D1542 03E7
+
+[Erhöhe - Koudelka - Platz 7]
+801D1544 03E7
+
+[Erhöhe - Koudelka - RES]
+801D1532 03E7
+
+[Erhöhe - Koudelka - STÄ]
+801D152A 03E7
+
+[Erhöhe - Koudelka - WEI]
+801D1534 03E7
+
+[James - Level 99]
+301CE027 0063
+
+[James - Max. GP]
+801CDFC2 270F
+
+[James - Max. MP]
+801CDFD2 270F
+
+[Keine Zufallskämpfe - An (Drücke L1 & R1)]
+D00B7182 F3FF
+800730D2 2A00
+
+[Keine Zufallskämpfe - Aus (Drücke L2 & R2)]
+D00B7182 FCFF
+800730D2 2442
+
+[Koudelka - Level 99]
+301D1427 0063
+
+[Koudelka - Max. GP]
+801D13C2 270F
+
+[Koudelka - Max. MP]
+801D13D2 270F
+
+[Maximal - Status]
+50000802 0000
+801D13D4 6363
+
+[Maximal - Edward - BEW]
+301CF9D7 0063
+
+[Maximal - Edward - EXP Level]
+801CFAFC E0FF
+801CFAFE 05F5
+
+[Maximal - Edward - GES]
+301CF9D6 0063
+
+[Maximal - Edward - GLÜ]
+301CF9DB 0063
+
+[Maximal - Edward - INT]
+301CF9D8 0063
+
+[Maximal - Edward - KON]
+301CF9D5 0063
+
+[Maximal - Edward - Max. Status]
+50000802 0000
+801CF9D4 0063
+
+[Maximal - Edward - RES]
+301CF9D9 0063
+
+[Maximal - Edward - STÄ]
+301CF9D4 0063
+
+[Maximal - Edward - WEI]
+301CF9DA 0063
+
+[Maximal - James - BEW]
+301CDFD7 0063
+
+[Maximal - James - EXP Level]
+801CE0FC E0FF
+801CE0FE 05F5
+
+[Maximal - James - GES]
+301CDFD6 0063
+
+[Maximal - James - GLÜ]
+301CDFDB 0063
+
+[Maximal - James - INT]
+301CDFD8 0063
+
+[Maximal - James - KON]
+301CDFD5 0063
+
+[Maximal - James - Max. Status]
+50000802 0000
+801CDFD4 6363
+
+[Maximal - James - RES]
+301CDFD9 0063
+
+[Maximal - James - STÄ]
+301CDFD4 0063
+
+[Maximal - James - WEI]
+301CDFDA 0063
+
+[Maximal - Koudelka - BEW]
+301D13D7 0063
+
+[Maximal - Koudelka - EXP Level]
+801D14FC E0FF
+801D14FE 05F5
+
+[Maximal - Koudelka - GES]
+301D13D6 0063
+
+[Maximal - Koudelka - GLÜ]
+301D13DB 0063
+
+[Maximal - Koudelka - INT]
+301D13D8 0063
+
+[Maximal - Koudelka - KON]
+301D13D5 0063
+
+[Maximal - Koudelka - RES]
+301D13D9 0063
+
+[Maximal - Koudelka - STÄ]
+301D13D4 0063
+
+[Maximal - Koudelka - WEI]
+301D13DA 0063
+
+[Maximal : Exp - Messer Level]
+801CE114 03E7
+
+[Maximal : Exp - Edward - Armbrust]
+801CFB1E 03E7
+
+[Maximal : Exp - Edward - Axt]
+801CFB1A 03E7
+
+[Maximal : Exp - Edward - Faust]
+801CFB10 03E7
+
+[Maximal : Exp - Edward - Gewehr]
+801CFB20 03E7
+
+[Maximal : Exp - Edward - Knüppel]
+801CFB12 03E7
+
+[Maximal : Exp - Edward - Messer]
+801CFB14 03E7
+
+[Maximal : Exp - Edward - SA-Revolver]
+801CFB22 03E7
+
+[Maximal : Exp - Edward - Speer]
+801CFB1C 03E7
+
+[Maximal : Exp - Edward - Säbel]
+801CFB16 03E7
+
+[Maximal : Exp - Edward - Zweischneidiges Schwert]
+801CFB18 03E7
+
+[Maximal : Exp - James - Armbrust]
+801CE11E 03E7
+
+[Maximal : Exp - James - Axt]
+801CE11A 03E7
+
+[Maximal : Exp - James - Faust]
+801CE110 03E7
+
+[Maximal : Exp - James - Gewehr]
+801CE120 03E7
+
+[Maximal : Exp - James - Knüppel]
+801CE112 03E7
+
+[Maximal : Exp - James - SA-Revolver]
+801CE122 03E7
+
+[Maximal : Exp - James - Speer]
+801CE11C 03E7
+
+[Maximal : Exp - James - Säbel]
+801CE116 03E7
+
+[Maximal : Exp - James - Zweischneidiges Schwert]
+801CE118 03E7
+
+[Maximal : Exp - Koudelka - Armbrust]
+801D151E 03E7
+
+[Maximal : Exp - Koudelka - Axt]
+801D151A 03E7
+
+[Maximal : Exp - Koudelka - Faust]
+801D1510 03E7
+
+[Maximal : Exp - Koudelka - Gewehr]
+801D1520 03E7
+
+[Maximal : Exp - Koudelka - Knüppel]
+801D1512 03E7
+
+[Maximal : Exp - Koudelka - Messer]
+801D1514 03E7
+
+[Maximal : Exp - Koudelka - SA-Revolver]
+801D1522 03E7
+
+[Maximal : Exp - Koudelka - Speer]
+801D151C 03E7
+
+[Maximal : Exp - Koudelka - Säbel]
+801D1516 03E7
+
+[Maximal : Exp - Koudelka - Zweischneidiges Schwert]
+801D1518 03E7
+
+[SA-Revolver - Max Munition]
+301D961D 0006
+
+[SA-Revolver - Unendlich Munition]
+301D960C 0005
+
+[SuddenDeath - An (Drücke L1 & L2)]
+D00B7182 FAFF
+800870AE A480
+
+[SuddenDeath - Aus (Drücke R1 & R2)]
+D00B7182 F5FF
+800870AE 8482

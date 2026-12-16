@@ -1,0 +1,35 @@
+# Disney-Pixar Monstruos, S.A. - Isla de los Sustos (SCES-03767)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney-Pixar%20Monstruos%2C%20S.A.%20-%20Isla%20de%20los%20Sustos%20%28Spain%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Medals]
+800100C8 6363
+800100CA 6363
+800100CC 6363
+800100CE 6363
+800100D0 6363
+300100D2 0063
+300100C7 0063
+800100D4 FFFF
+800100D6 FFFF
+800100D8 FFFF
+800100DA FFFF
+800100DC FFFF
+800100DE FFFF
+
+[All Stages]
+800100EE FFFF
+800100F0 FFFF
+800100F8 FFFF
+800100FA FFFF
+800100FC FFFF
+800100F6 FFFF
+800100F4 FFFF
+300100F3 00FF
+
+[Movie theater Fully Open]
+80010118 FFFF
+8001011A FFFF

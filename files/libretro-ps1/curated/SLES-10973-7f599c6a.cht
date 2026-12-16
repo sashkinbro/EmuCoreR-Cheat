@@ -1,0 +1,45 @@
+# Resident Evil 2 (SLES-10973)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Resident%20Evil%202%20%28France%29%20%28Disc%202%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Bow Gun (L2 + Triangle)]
+D00C50E4 0011
+800CB7D8 FF0C
+
+[Have Colt S.A.A. (L2 + X)]
+D00C50E4 0041
+800CB7D8 FF0D
+
+[Have Gatling Gun (R2 + Square)]
+D00C50E4 0082
+800CB7D8 FF12
+
+[Have Grenade Launcher (ACID) (L1 + Square)]
+D00C50E4 0084
+800CB7D8 FF0B
+
+[Have Grenade Launcher (FIRE)(L1 + X)]
+D00C50E4 0044
+800CB7D8 FF0A
+
+[Have Grenade Launcher (L1 + Triangle)]
+D00C50E4 0014
+800CB7D8 FF09
+
+[Have Rocket Launcher (R2 + X)]
+D00C50E4 0042
+800CB7D8 FF11
+
+[Have Spark Shot (L2 + Square)]
+D00C50E4 0081
+800CB7D8 FF0E
+
+[Have Submachine Gun (R2 + Triangle)]
+D00C50E4 0012
+800CB7D8 FF0F
+
+[Infinite Health]
+800C6AEA 00FF

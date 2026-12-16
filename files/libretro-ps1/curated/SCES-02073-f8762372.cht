@@ -1,0 +1,176 @@
+# Tiny Tank (SCES-02073)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tiny%20Tank%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Habe 24 Positron-Gehirne (Drücke L1 & L2 6 R1 & R2)]
+D007EA0A F0FF
+30072CDC 0006
+
+[PAL2NTSC]
+8006CC6C 0000
+
+[Unendlich Energie]
+800A4CE8 0000
+
+[Unendlich Nano-Metall]
+800A4C14 0000
+
+[Y-Fix]
+80059ABC 0000
+
+[Y-Fix 2]
+80059C68 0000
+80059C6A 0000
+
+[??? - Missionsanwahl]
+D0072E7E 0000
+30072E7E 000E
+
+[??? - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 000E
+D007EA0A AFFF
+801533CA 7000
+
+[Atmosphärenreduzierungszentrum - Missionsanwahl]
+D0072E7E 0000
+30072E7E 0008
+
+[Atmosphärenreduzierungszentrum - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 0008
+D007EA0A AFFF
+800DE48C 7000
+
+[Das Schienenkatapult - Missionsanwahl]
+D0072E7E 0000
+30072E7E 000D
+
+[Das Schienenkatapult - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 000D
+D007EA0A AFFF
+800FD93C 7000
+
+[Dead River Canyon - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 0000
+D007EA0A AFFF
+800E9A44 7000
+
+[Der gefrorene See - Missionsanwahl]
+D0072E7E 0000
+30072E7E 000B
+
+[Der gefrorene See - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 000B
+D007EA0A AFFF
+800F1320 7000
+
+[Der Nanometallberg - Missionsanwahl]
+D0072E7E 0000
+30072E7E 0006
+
+[Der Nanometallberg - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 0006
+D007EA0A AFFF
+8017BAD4 7000
+
+[Flugplatz Mortar Villa - Missionsanwahl]
+D0072E7E 0000
+30072E7E 0001
+
+[Flugplatz Mortar Villa - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 0001
+D007EA0A AFFF
+800E895C 7000
+
+[Labyrinth - Missionsanwahl]
+D0072E7E 0000
+30072E7E 000F
+
+[Labyrinth - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 000F
+D007EA0A AFFF
+800E522C 7000
+
+[Magnetosynchrotrontransporter - Missionsanwahl]
+D0072E7E 0000
+30072E7E 0009
+
+[Magnetosynchrotrontransporter - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 0009
+D007EA0A AFFF
+800DE3AC 7000
+
+[Mount Mutank - Missionsanwahl]
+D0072E7E 0000
+30072E7E 000C
+
+[Mount Mutank - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 000C
+D007EA0A AFFF
+800F0F1C 7000
+
+[Mutank Rutsche - Missionsanwahl]
+D0072E7E 0000
+30072E7E 0010
+
+[Mutank Rutsche - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 0010
+D007EA0A AFFF
+800EAC1C 7000
+
+[Nanometallisches Härtungs- und Kühlzentrum - Missionsanwahl]
+D0072E7E 0000
+30072E7E 0005
+
+[Nanometallisches Härtungs- und Kühlzentrum - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 0005
+D007EA0A AFFF
+8015C9A4 7000
+
+[Nanorohmetallmine - Missionsanwahl]
+D0072E7E 0000
+30072E7E 0003
+
+[Nanorohmetallmine - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 0003
+D007EA0A AFFF
+800E5ABC 7000
+
+[Stahlerde-Ebenen (2 Spieler) - Moon Jump Spieler 1 (Drücke Dreieck & Kreuz)]
+D0072E7E 0007
+D007EA0A AFFF
+8013DB18 7000
+
+[Stahlerde-Ebenen (2 Spieler) - Moon Jump Spieler 2 (Drücke Dreieck & Kreuz)]
+D0072E7E 000A
+D007EA2C AFFF
+8013DC28 7000
+
+[Unterirdisches Recyclingwerk für Nanometall I. - Missionsanwahl]
+D0072E7E 0000
+30072E7E 0002
+
+[Unterirdisches Recyclingwerk für Nanometall I. - Moon Jump]
+D0072E7E 0002
+D007EA0A AFFF
+8010AD2C 7000
+
+[Unterirdisches Recyclingwerk für Nanometall II. - Missionsanwahl]
+D0072E7E 0000
+30072E7E 000A
+
+[Unterirdisches Recyclingwerk für Nanometall II. - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 000A
+D007EA0A AFFF
+801197FC 7000
+
+[Wüstenrobozug - Missionsanwahl]
+D0072E7E 0000
+30072E7E 0004
+
+[Wüstenrobozug - Moon Jump (Drücke Dreieck & Kreuz)]
+D0072E7E 0004
+D007EA0A AFFF
+800E31DC 7000

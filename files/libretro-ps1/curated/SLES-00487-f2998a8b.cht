@@ -1,0 +1,58 @@
+# Final Doom (SLES-00487)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Doom%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ammo Increases - BFG9000]
+D002100C FFD8
+8002100C 0028
+
+[Ammo Increases - ChainGun]
+D0021860 FFFF
+80021860 0001
+
+[Ammo Increases - Double barreled ShotGun]
+D0021620 FFFE
+80021620 0002
+
+[Ammo Increases - Pistol]
+D00212D4 FFFF
+800212D4 0001
+
+[Ammo Increases - PlasmaRifle]
+D002107C FFFF
+8002107C 0001
+
+[Ammo Increases - RocketLauncher]
+D0020FA8 FFFF
+80020FA8 0001
+
+[Ammo Increases - ShotGun]
+D0021468 FFFF
+80021468 0001
+
+[HyperMode - Off (Press Select & Right Pad 2) (ROM-Version 2.2 Or Higher Required)]
+D0099156 FFDE
+3004C768 0001
+
+[HyperMode - On (Press Select & Left Pad 2) (ROM-Version 2.2 Or Higher Required)]
+D0099156 FF7E
+3004C768 0002
+
+[Paralyzed Enemies - Off (Press L2 Pad 2) (ROM-Version 2.2 Or Higher Required)]
+D0099156 FEFF
+80029A62 0040
+
+[Paralyzed Enemies - On (Press L1 Pad 2) (ROM-Version 2.2 Or Higher Required)]
+D0099156 FBFF
+80029A62 3400
+
+[Transparent Walls - Off (Press R2 Pad 2) (ROM-Version 2.2 Or Higher Required)]
+D0099156 FDFF
+800AB4AC 0000
+
+[Transparent Walls - On (Press R1 Pad 2) (ROM-Version 2.2 Or Higher Required)]
+D0099156 F7FF
+800AB4AC 0080

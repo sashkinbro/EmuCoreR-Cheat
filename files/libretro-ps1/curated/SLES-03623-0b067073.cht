@@ -1,0 +1,24 @@
+# Spider-Man 2 - Enter - Electro (SLES-03623)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Spider-Man%202%20-%20Enter%20-%20Electro%20%28Europe%2C%20Australia%29%20%28Rev%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Disable HUD]
+800C21D4 0000
+
+[Display FPS]
+800C21E8 0001
+
+[Enable skip to restart]
+800C21DC 0001
+
+[Take objects anywhere]
+8004D236 2400
+800219FA 1000
+80021992 1000
+
+[What if...? contest enabled]
+800C21B8 0001

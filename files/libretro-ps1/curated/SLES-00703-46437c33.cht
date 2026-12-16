@@ -1,0 +1,30 @@
+# Duke Nukem (SLES-00703)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Duke%20Nukem%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+80094FC6 3C00
+
+[Y-Fix]
+8008FE78 0000
+
+[Flying without Jetpack (ROM-Version 2.2 or higher required)]
+E00B3A94 000F
+800EC9D4 0100
+E00B3A95 0040
+800EC9D4 0000
+
+[Falling without damage]
+300EC9DC 0001
+
+[No clipping mode]
+800B53C6 0101
+
+[Action debug counter]
+800B542A 0001
+
+[Infinite kills]
+800B54A4 0001

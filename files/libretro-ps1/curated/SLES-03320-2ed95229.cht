@@ -1,0 +1,112 @@
+# Flintstones, Die - Bedrock Bowling (SLES-03320)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Flintstones%2C%20Die%20-%20Bedrock%20Bowling%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 - Beginne mit hoher Punktzahl]
+D007B8A8 0000
+8007B8A8 8760
+D007B8AA 0000
+3007B8AA 0003
+
+[P2 - Alle Dodo Vögel getroffen (ROM-Version 2.2 oder höher benötigt)]
+E307B913 0000
+3007B913 0003
+
+[P2 - Alle Juwelen gesammelt (ROM-Version 2.2 oder höher benötigt)]
+D307B914 0000
+3007B914 0064
+D109ADF4 0064
+3009ADF4 0064
+
+[P2 - Alle Pins getroffen (ROM-Version 2.2 oder höher benötigt)]
+D307B912 0000
+3007B912 000A
+
+[P2 - Beginne mit hoher Punktzahl]
+D007B8F8 0000
+8007B8F8 8760
+D007B8FA 0000
+3007B8FA 0003
+
+[P2 - Bonus = 50.000 (ROM-Version 2.2 oder höher benötigt)]
+D307B8F0 0000
+8007B8F0 C350
+
+[P2 - Unendlich Versuche]
+D007B910 0000
+3007B910 0001
+
+[P3 - Alle Dodo Vögel getroffen (ROM-Version 2.2 oder höher benötigt)]
+E307B963 0000
+3007B963 0003
+
+[P3 - Alle Juwelen gesammelt (ROM-Version 2.2 oder höher benötigt)]
+D307B964 0000
+3007B964 0064
+D109ADF4 0064
+3009ADF4 0064
+
+[P3 - Alle Pins getroffen (ROM-Version 2.2 oder höher benötigt)]
+D307B962 0000
+3007B962 000A
+
+[P3 - Beginne mit hoher Punktzahl]
+D007B948 0000
+8007B948 8760
+D007B94A 0000
+3007B94A 0003
+
+[P3 - Bonus = 50.000 (ROM-Version 2.2 oder höher benötigt)]
+D307B940 0000
+8007B940 C350
+
+[P3 - Unendlich Versuche]
+D007B960 0000
+3007B960 0001
+
+[P4 - Alle Dodo Vögel getroffen (ROM-Version 2.2 oder höher benötigt)]
+E307B9B3 0000
+3007B9B3 0003
+
+[P4 - Alle Juwelen gesammelt (ROM-Version 2.2 oder höher benötigt)]
+D307B9B4 0000
+3007B9B4 0064
+D109ADF4 0064
+3009ADF4 0064
+
+[P4 - Alle Pins getroffen (ROM-Version 2.2 oder höher benötigt)]
+D307B9B2 0000
+3007B9B2 000A
+
+[P4 - Beginne mit hoher Punktzahl]
+D007B998 0000
+8007B998 C350
+D007B99A 0000
+8007B99A 0003
+
+[P4 - Bonus = 50.000 (ROM-Version 2.2 oder höher benötigt)]
+D307B990 0000
+8007B990 C350
+
+[P4 - Unendlich Versuche]
+D007B9B0 0000
+3007B9B0 0001
+
+[Stoppuhr angehalten - P1 / P3 (Drücke Select)]
+D00A73A2 FFFE
+80055F12 0000
+
+[Stoppuhr angehalten - P2 / P4 (Drücke Select)]
+D00A73C4 FFFE
+80055F12 0000
+
+[Stoppuhr läuft weiter - P1 / P3 (Drücke Select)]
+D00A73A2 FFFE
+80055F12 A082
+
+[Stoppuhr läuft weiter - P2 / P4 (Drücke Select)]
+D00A73C4 FFFE
+80055F12 A082

@@ -1,0 +1,39 @@
+# Steel Reign (SCES-01023)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Steel%20Reign%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Armour (Copperhead Tank)]
+800B7A60 00FA
+800B7A62 00FA
+800B7A64 00FA
+800B7A66 00FA
+
+[Infinite Armour (Diamondback Tank)]
+800B7A60 0064
+800B7A62 0064
+800B7A64 0064
+800B7A66 0032
+
+[Infinite Armour (Sidewinder Tank)]
+800B7A60 003C
+800B7A62 003C
+800B7A64 003C
+800B7A66 003C
+
+[Infinite Canon Shells]
+800B7C14 0063
+
+[Infinite Guided Missiles]
+800B7BBA 0063
+
+[Infinite Mark 1 Laser]
+800B7B60 00FF
+
+[Infinite Mark 2 Laser]
+800B7B72 00FF
+
+[Infinite Phoenix Missiles]
+800B7BCC 0063

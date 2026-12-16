@@ -1,0 +1,56 @@
+# Disney Il Re Leone - La Grande Avventura di Simba (SLES-03271)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%20Il%20Re%20Leone%20-%20La%20Grande%20Avventura%20di%20Simba%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 fruit == 999 fruits]
+800212C8 03E7
+800212CA 3442
+
+[Always have 100 coins]
+80021300 0064
+80021302 3402
+80021320 0064
+80021322 3402
+8002A5B4 0064
+8002A5B6 3402
+
+[Every coin/letter/fruit gives 1 life]
+800212CE 2400
+8002137E 2400
+80021386 2400
+800213F2 2400
+
+[Get all items anywhere]
+8001757A 2400
+80021276 2400
+
+[Infinite jumps (Continuously press X button)]
+8001BF22 0042
+
+[No loss of lives when die]
+8001A8A6 1000
+
+[Debug menu - Unlock only 'Trucchi' in the options menu']
+D00A99C2 FBFF
+80073ED0 8000
+30073ED4 0000
+D00A99C2 FFFF
+80073ED0 0080
+
+[No intro - Skip all game videos]
+8003EC9E 2400
+
+[No intro - Skip intro logo Activision]
+3009566C 0000
+
+[No intro - Skip intro logo Disney]
+3009569C 0000
+
+[No intro - Skip intro logo Paradox]
+30095684 0000
+
+[No intro - Skip intro video]
+300956CC 0000

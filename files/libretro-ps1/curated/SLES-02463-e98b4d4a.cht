@@ -1,0 +1,777 @@
+# Tenchu 2 - Birth of the Stealth Assassins (SLES-02463)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tenchu%202%20-%20Birth%20of%20the%20Stealth%20Assassins%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Angriff auf das Ninja-Dorf - Überraschte Opfer : 255]
+300100AD 00FF
+
+[Angriff auf das Ninja-Dorf - Max. Punkte]
+800100AE 5A54
+
+[Angriff auf das Ninja-Dorf - Rang : Grossmeister]
+300100AC 0006
+
+[Angriff auf das Ninja-Dorf - Zeit 00:00:0 / nächste Mission freigeschaltet]
+800100B0 EA5F
+
+[Anschlag auf das Ninja-Dorf - Überraschte Opfer : 255]
+3001014D 00FF
+
+[Anschlag auf das Ninja-Dorf - Max. Punkte]
+8001014E 5A54
+
+[Anschlag auf das Ninja-Dorf - Rang : Grossmeister]
+3001014C 0006
+
+[Anschlag auf das Ninja-Dorf - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010150 EA5F
+
+[Auf Tatsumarus Spur - Überraschte Opfer : 255]
+3001010D 00FF
+
+[Auf Tatsumarus Spur - Überraschte Opfer : 255 (Alt)]
+300100B5 00FF
+
+[Auf Tatsumarus Spur - Max. Punkte]
+8001010E 5A54
+
+[Auf Tatsumarus Spur - Max. Punkte (Alt)]
+800100B6 5A54
+
+[Auf Tatsumarus Spur - Rang : Grossmeister]
+3001010C 0006
+
+[Auf Tatsumarus Spur - Rang : Grossmeister (Alt)]
+300100B4 0006
+
+[Auf Tatsumarus Spur - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010110 EA5F
+
+[Auf Tatsumarus Spur - Zeit 00:00:0 / nächste Mission freigeschaltet (Alt)]
+800100B8 EA5F
+
+[Berg der Dämonen - Überraschte Opfer : 255]
+30010095 00FF
+
+[Berg der Dämonen - Max. Punkte]
+80010096 5A54
+
+[Berg der Dämonen - Rang : Grossmeister]
+30010094 0006
+
+[Berg der Dämonen - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010098 EA5F
+
+[Das Quarantäne-Dorf - Überraschte Opfer : 255]
+300100FD 00FF
+
+[Das Quarantäne-Dorf - Max. Punkte]
+800100FE 5A54
+
+[Das Quarantäne-Dorf - Rang : Grossmeister]
+300100FC 0006
+
+[Das Quarantäne-Dorf - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010100 EA5F
+
+[Der Feuerdämon - Überraschte Opfer : 255]
+3001011D 00FF
+
+[Der Feuerdämon - Max. Punkte]
+8001011E 5A54
+
+[Der Feuerdämon - Rang : Grossmeister]
+3001011C 0006
+
+[Der Feuerdämon - Zeit 00:00:0]
+80010120 EA5F
+
+[Der geheime Hafen - Überraschte Opfer : 255]
+3001009D 00FF
+
+[Der geheime Hafen - Max. Punkte]
+8001009E 5A54
+
+[Der geheime Hafen - Rang : Grossmeister]
+3001009C 0006
+
+[Der geheime Hafen - Zeit 00:00:0 / nächste Mission freigeschaltet]
+800100A0 EA5F
+
+[Der Kirschbaumhügel - Überraschte Opfer : 255]
+30010105 00FF
+
+[Der Kirschbaumhügel - Max. Punkte]
+80010106 5A54
+
+[Der Kirschbaumhügel - Rang : Grossmeister]
+30010104 0006
+
+[Der Kirschbaumhügel - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010108 EA5F
+
+[Der letzte Morgen - Überraschte Opfer : 255]
+30010155 00FF
+
+[Der letzte Morgen - Max. Punkte]
+80010156 5A54
+
+[Der letzte Morgen - Rang : Grossmeister]
+30010154 0006
+
+[Der letzte Morgen - Zeit 00:00:0]
+80010158 EA5F
+
+[Der Tempel der Träume - Überraschte Opfer : 255]
+300100A5 00FF
+
+[Der Tempel der Träume - Max. Punkte]
+800100A6 5A54
+
+[Der Tempel der Träume - Rang : Grossmeister]
+300100A4 0006
+
+[Der Tempel der Träume - Zeit 00:00:0 / nächste Mission freigeschaltet]
+800100A8 EA5F
+
+[Der Trainingskurs - Überraschte Opfer : 255]
+300100CD 00FF
+
+[Der Trainingskurs - Überraschte Opfer : 255 (Alt)]
+30010075 00FF
+
+[Der Trainingskurs - Rang : Grossmeister]
+300100CC 0006
+
+[Der Trainingskurs - Rang : Grossmeister (Alt)]
+30010074 0006
+
+[Die Berg-Banditen - Überraschte Opfer : 255]
+300100D5 00FF
+
+[Die Berg-Banditen - Max. Punkte]
+800100D6 5A54
+
+[Die Berg-Banditen - Rang : Grossmeister]
+300100D4 0006
+
+[Die Berg-Banditen - Zeit 00:00:0 / nächste Mission freigeschaltet]
+800100D8 EA5F
+
+[Die Diebesbande - Überraschte Opfer : 255]
+3001007D 00FF
+
+[Die Diebesbande - Max. Punkte]
+8001007E 5A54
+
+[Die Diebesbande - Rang : Grossmeister]
+3001007C 0006
+
+[Die Diebesbande - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010080 EA5F
+
+[Die Insel Kubon - Überraschte Opfer : 255]
+300100ED 00FF
+
+[Die Insel Kubon - Max. Punkte]
+800100EE 5A54
+
+[Die Insel Kubon - Rang : Grossmeister]
+300100EC 0006
+
+[Die Insel Kubon - Zeit 00:00:0 / nächste Mission freigeschaltet]
+800100F0 EA5F
+
+[Die Inselfestung - Überraschte Opfer : 255]
+300100F5 00FF
+
+[Die Inselfestung - Max. Punkte]
+800100F6 5A54
+
+[Die Inselfestung - Rang : Grossmeister]
+300100F4 0006
+
+[Die Inselfestung - Zeit 00:00:0 / nächste Mission freigeschaltet]
+800100F8 EA5F
+
+[Die Kansen-Kaverne - Überraschte Opfer : 255]
+30010115 00FF
+
+[Die Kansen-Kaverne - Überraschte Opfer : 255 (Alt)]
+300100BD 00FF
+
+[Die Kansen-Kaverne - Max. Punkte]
+80010116 5A54
+
+[Die Kansen-Kaverne - Max. Punkte (Alt)]
+800100BE 5A54
+
+[Die Kansen-Kaverne - Rang : Grossmeister]
+30010114 0006
+
+[Die Kansen-Kaverne - Rang : Grossmeister (Alt)]
+300100BC 0006
+
+[Die Kansen-Kaverne - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010118 EA5F
+
+[Die Kansen-Kaverne - Zeit 00:00:0 / nächste Mission freigeschaltet (Alt)]
+800100C0 EA5F
+
+[Die Rettung der Prinzessin - Überraschte Opfer : 255]
+300100E5 00FF
+
+[Die Rettung der Prinzessin - Max. Punkte]
+800100E6 5A54
+
+[Die Rettung der Prinzessin - Rang : Grossmeister]
+300100E4 0006
+
+[Die Rettung der Prinzessin - Zeit 00:00:0 / nächste Mission freigeschaltet]
+800100E8 EA5F
+
+[Die Seeschlacht - Überraschte Opfer : 255]
+300100C5 00FF
+
+[Die Seeschlacht - Max. Punkte]
+800100C6 5A54
+
+[Die Seeschlacht - Rang : Grossmeister]
+300100C4 0006
+
+[Die Seeschlacht - Zeit 00:00:0]
+800100C8 EA5F
+
+[Intro überspringen]
+D0016078 5847
+8001607A 2400
+D0016090 5847
+80016092 2400
+
+[PAL2NTSC]
+D006996A 8C42
+3006996A 0040
+D011586A 8C42
+3011586A 0040
+D019972E 8C42
+3019972E 0040
+D001B5AE 8C42
+3001B5AE 0040
+D0063C06 8C42
+30063C06 0040
+
+[SuddenDeath (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 7FFF
+80020F94 0000
+D0090DA8 7FFF
+80020F96 3402
+D1090DA8 7FFF
+80020F94 1023
+D1090DA8 7FFF
+80020F96 0051
+
+[Y-Fix]
+D006B224 0010
+8006B224 0000
+D0117124 0010
+80117124 0000
+D019AFE8 0010
+8019AFE8 0000
+D001CE68 0010
+8001CE68 0000
+D00654C0 0010
+800654C0 0000
+
+[Durch Wände & in der Luft gehen - An (Drücke L3) (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 FFFD
+8001D116 3400
+
+[Durch Wände & in der Luft gehen - Aus (Drücke R3) (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 FFFB
+8001D116 0C00
+
+[Ein Schatten - Überraschte Opfer : 255]
+30010125 00FF
+
+[Ein Schatten - Rang : Grossmeister]
+30010124 0006
+
+[Fürst Todas Ende - Überraschte Opfer : 255]
+3001012D 00FF
+
+[Fürst Todas Ende - Max. Punkte]
+8001012E 5A54
+
+[Fürst Todas Ende - Rang : Grossmeister]
+3001012C 0006
+
+[Fürst Todas Ende - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010130 EA5F
+
+[Fürst Todas Feldlager - Überraschte Opfer : 255]
+3001008D 00FF
+
+[Fürst Todas Feldlager - Max. Punkte]
+8001008E 5A54
+
+[Fürst Todas Feldlager - Rang : Grossmeister]
+3001008C 0006
+
+[Fürst Todas Feldlager - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010090 EA5F
+
+[Habe - Blasrohr]
+3001003E 006F
+
+[Habe - Blasrohr (Alt)]
+30010020 006F
+
+[Habe - Blendstaub]
+30010044 006F
+
+[Habe - Blendstaub (Alt)]
+30010026 006F
+
+[Habe - Bunter Reis]
+30010042 006F
+
+[Habe - Bunter Reis (Alt)]
+30010024 006F
+
+[Habe - Caltrops]
+3001003B 006F
+
+[Habe - Caltrops (Alt)]
+3001001D 006F
+
+[Habe - Drachenatem]
+30010046 006F
+
+[Habe - Drachenatem (Alt)]
+30010029 006F
+
+[Habe - Explosivpfeil]
+3001003F 006F
+
+[Habe - Explosivpfeil (Alt)]
+30010021 006F
+
+[Habe - Gegengift]
+30010038 006F
+
+[Habe - Gegengift (Alt)]
+3001001A 006F
+
+[Habe - Giftreis]
+30010041 006F
+
+[Habe - Giftreis (Alt)]
+30010023 006F
+
+[Habe - Granate]
+3001003C 006F
+
+[Habe - Granate (Alt)]
+3001001E 006F
+
+[Habe - Heiltrank]
+30010037 006F
+
+[Habe - Luftflasche]
+30010039 006F
+
+[Habe - Luftflasche (Alt)]
+3001001B 006F
+
+[Habe - Mine]
+3001003D 006F
+
+[Habe - Mine (Alt)]
+3001001F 006F
+
+[Habe - Ninja-Rüstung]
+30010048 006F
+
+[Habe - Ninja-Rüstung (Alt)]
+3001002B 006F
+
+[Habe - Ninja-Tarnkappe]
+30010043 006F
+
+[Habe - Ninja-Tarnkappe (Alt)]
+30010025 006F
+
+[Habe - Ninja-Wiedergeburt]
+30010049 006F
+
+[Habe - Ninja-Wiedergeburt (Alt)]
+3001002C 006F
+
+[Habe - Rauchbombe]
+30010040 006F
+
+[Habe - Rauchbombe (Alt)]
+30010022 006F
+
+[Habe - Schlafgas]
+30010047 006F
+
+[Habe - Schlafgas (Alt)]
+3001002A 006F
+
+[Habe - Tarnblätter]
+30010045 006F
+
+[Habe - Tarnblätter (Alt)]
+30010028 006F
+
+[Habe - Wurfmesser]
+3001003A 006F
+
+[Habe - Wurfmesser (Alt)]
+3001001C 006F
+
+[Hypermodus Spiel - An (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 FBFE
+80068CA8 0000
+
+[Hypermodus Spiel - Aus (Drücke Select & L2) (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 FEFE
+80068CA8 0005
+
+[Im Spiel - Gegenstände nehmen zu]
+D0054384 FFFF
+80054384 0001
+
+[Im Spiel - Habe alle Gegenstände (ROM-Version 2.2 oder höher benötigt)]
+D013F012 0064
+3013F159 006F
+50000A02 0000
+8013F15A 6F6F
+
+[Im Spiel - Unendlich 1.Gegenstand]
+D013F012 0064
+3013F159 006F
+
+[Im Spiel - Unendlich 10.Gegenstand]
+D013F012 0064
+3013F162 006F
+
+[Im Spiel - Unendlich 11.Gegenstand]
+D013F012 0064
+3013F163 006F
+
+[Im Spiel - Unendlich 12.Gegenstand]
+D013F012 0064
+3013F164 006F
+
+[Im Spiel - Unendlich 13.Gegenstand]
+D013F012 0064
+3013F165 006F
+
+[Im Spiel - Unendlich 14.Gegenstand]
+D013F012 0064
+3013F166 006F
+
+[Im Spiel - Unendlich 15.Gegenstand]
+D013F012 0064
+3013F167 006F
+
+[Im Spiel - Unendlich 16.Gegenstand]
+D013F012 0064
+3013F168 006F
+
+[Im Spiel - Unendlich 17.Gegenstand]
+D013F012 0064
+3013F169 006F
+
+[Im Spiel - Unendlich 18.Gegenstand]
+D013F012 0064
+3013F16A 006F
+
+[Im Spiel - Unendlich 19.Gegenstand]
+D013F012 0064
+3013F16B 006F
+
+[Im Spiel - Unendlich 2.Gegenstand]
+D013F012 0064
+3013F15A 006F
+
+[Im Spiel - Unendlich 20.Gegenstand]
+D013F012 0064
+3013F16C 006F
+
+[Im Spiel - Unendlich 3.Gegenstand]
+D013F012 0064
+3013F15B 006F
+
+[Im Spiel - Unendlich 4.Gegenstand]
+D013F012 0064
+3013F15C 006F
+
+[Im Spiel - Unendlich 5.Gegenstand]
+D013F012 0064
+3013F15D 006F
+
+[Im Spiel - Unendlich 6.Gegenstand]
+D013F012 0064
+3013F15E 006F
+
+[Im Spiel - Unendlich 7.Gegenstand]
+D013F012 0064
+3013F15F 006F
+
+[Im Spiel - Unendlich 8.Gegenstand]
+D013F012 0064
+3013F160 006F
+
+[Im Spiel - Unendlich 9.Gegenstand]
+D013F012 0064
+3013F161 006F
+
+[Im Spiel - Unendlich alle Gegenstände]
+D0054384 FFFF
+80054388 0000
+D0054384 FFFF
+8005438A 0000
+
+[Lady Kei in Gefahr - Überraschte Opfer : 255]
+300100DD 00FF
+
+[Lady Kei in Gefahr - Max. Punkte]
+800100DE 5A54
+
+[Lady Kei in Gefahr - Rang : Grossmeister]
+300100DC 0006
+
+[Lady Kei in Gefahr - Zeit 00:00:0 / nächste Mission freigeschaltet]
+800100E0 EA5F
+
+[Level freigeschaltet - An Land gespuelt]
+30010489 0001
+
+[Level freigeschaltet - Das Lager der Dämonen]
+30010483 0001
+
+[Level freigeschaltet - Der schwebende Tempel]
+30010484 0001
+
+[Level freigeschaltet - Der stille Wald]
+30010487 0001
+
+[Level freigeschaltet - Die Tiefen der Verzweiflung]
+30010488 0001
+
+[Level freigeschaltet - Eine Nacht ohne Mondlicht]
+30010486 0001
+
+[Level freigeschaltet - Eine neue Art des Bösen]
+3001048A 0001
+
+[Level freigeschaltet - Emanzipation]
+30010481 0001
+
+[Level freigeschaltet - Im Schlupfwinkel des Feindes]
+30010482 0001
+
+[Level freigeschaltet - Tenchu GmbH]
+3001048B 0001
+
+[Level freigeschaltet - Wenn der Wind weht]
+30010485 0001
+
+[Mangel an Arbeitskräften - Überraschte Opfer : 255]
+30010135 00FF
+
+[Mangel an Arbeitskräften - Max. Punkte]
+80010136 5A54
+
+[Mangel an Arbeitskräften - Rang : Grossmeister]
+30010134 0006
+
+[Mangel an Arbeitskräften - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010138 EA5F
+
+[Max. Gegenstände - Alle Gegenstände (ROM-Version 2.2 oder höher benötigt)]
+D013F010 0140
+50000504 0000
+801FFDBE 006F
+
+[Max. Gegenstände - Gegenstände nehmen zu]
+D00CE944 FFFF
+800CE944 0001
+
+[Max. Gegenstände - Inventarplatz 2]
+D013F010 0140
+301FFDBE 006F
+
+[Max. Gegenstände - Inventarplatz 3]
+D013F010 0140
+301FFDC2 006F
+
+[Max. Gegenstände - Inventarplatz 4]
+D013F010 0140
+301FFDC6 006F
+
+[Max. Gegenstände - Inventarplatz 5]
+D013F010 0140
+301FFDCA 006F
+
+[Max. Gegenstände - Inventarplatz 6]
+D013F010 0140
+301FFDCE 006F
+
+[Max. Gegenstände - Unendlich alle Gegenstände]
+D00CE944 FFFF
+800CE948 0000
+D00CE944 FFFF
+800CE94A 0000
+
+[Max. Gegenstände - Unendlich verbleibende Gegenstände]
+D01FFE40 000B
+301FFE40 000C
+
+[Missions-Editor - Diverse - Gegenstände nehmen zu]
+D00411B8 FFFF
+800411B8 0001
+
+[Missions-Editor - Diverse - SuddenDeath (ROM-Version 2.2 oder höher benötigt)]
+D008E4C8 7FFF
+800218A4 0000
+D008E4C8 7FFF
+800218A6 3402
+D108E4C8 7FFF
+80020F94 1023
+D108E4C8 7FFF
+800218A6 0051
+
+[Missions-Editor - Diverse - Unendlich Zeit]
+D0017EB8 0001
+80017EB8 0000
+D0017EB8 0001
+80017EBA 0000
+
+[Ohne Gnade - Überraschte Opfer : 255]
+30010145 00FF
+
+[Ohne Gnade - Max. Punkte]
+80010146 5A54
+
+[Ohne Gnade - Rang : Grossmeister]
+30010144 0006
+
+[Ohne Gnade - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010148 EA5F
+
+[Sprungkraftmodifizierer - Achtfache Sprungkraft (Drücke Select & R1 & Dreieck) (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 E7FE
+8002788E 1062
+D0090DA8 E7FE
+80027894 0080
+
+[Sprungkraftmodifizierer - Doppelte Sprungkraft (Drücke Select & R1) (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 F7FE
+8002788E 1062
+D0090DA8 F7FE
+80027894 0020
+
+[Sprungkraftmodifizierer - Normale Sprungkraft (Drücke Select & R2) (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 FDFE
+8002788E 1462
+D0090DA8 FDFE
+80027894 001E
+
+[Sprungkraftmodifizierer - Vierfache Sprungkraft (Drücke Select & R1 & Kreis) (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 D7FE
+8002788E 1062
+D0090DA8 D7FE
+80027894 0040
+
+[Super Ninja - An (Drücke Select & Links) (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 FF7E
+3001D0C6 0060
+
+[Super Ninja - Aus (Drücke Select & Rechts) (ROM-Version 2.2 oder höher benötigt)]
+D0090DA8 FFDE
+3001D0C6 0062
+
+[Tatsumaru - Habe Inventar - Blasrohr]
+3001005C 006F
+
+[Tatsumaru - Habe Inventar - Blendstaub]
+30010062 006F
+
+[Tatsumaru - Habe Inventar - Bunter Reis]
+30010060 006F
+
+[Tatsumaru - Habe Inventar - Caltrops]
+30010059 006F
+
+[Tatsumaru - Habe Inventar - Drachenatem]
+30010064 006F
+
+[Tatsumaru - Habe Inventar - Explosivpfeil]
+3001005D 006F
+
+[Tatsumaru - Habe Inventar - Gegengift]
+30010056 006F
+
+[Tatsumaru - Habe Inventar - Giftreis]
+3001005F 006F
+
+[Tatsumaru - Habe Inventar - Granate]
+3001005A 006F
+
+[Tatsumaru - Habe Inventar - Luftflasche]
+30010057 006F
+
+[Tatsumaru - Habe Inventar - Mine]
+3001005B 006F
+
+[Tatsumaru - Habe Inventar - Ninja-Rüstung]
+30010066 006F
+
+[Tatsumaru - Habe Inventar - Ninja-Tarnkappe]
+30010061 006F
+
+[Tatsumaru - Habe Inventar - Ninja-Wiedergeburt]
+30010067 006F
+
+[Tatsumaru - Habe Inventar - Rauchbombe]
+3001005E 006F
+
+[Tatsumaru - Habe Inventar - Schlafgas]
+30010065 006F
+
+[Tatsumaru - Habe Inventar - Tarnblätter]
+30010063 006F
+
+[Tatsumaru - Habe Inventar - Wurfmesser]
+30010058 006F
+
+[Verrat in der Festung Gohda - Überraschte Opfer : 255]
+30010085 00FF
+
+[Verrat in der Festung Gohda - Max. Punkte]
+80010086 5A54
+
+[Verrat in der Festung Gohda - Rang : Grossmeister]
+30010084 0006
+
+[Verrat in der Festung Gohda - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010088 EA5F
+
+[Wache im geheimen Hafen - Überraschte Opfer : 255]
+3001013D 00FF
+
+[Wache im geheimen Hafen - Max. Punkte]
+8001013E 5A54
+
+[Wache im geheimen Hafen - Rang : Grossmeister]
+3001013C 0006
+
+[Wache im geheimen Hafen - Zeit 00:00:0 / nächste Mission freigeschaltet]
+80010140 EA5F

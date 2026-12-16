@@ -1,0 +1,26 @@
+# Formula 1 98 (SLES-01421)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Formula%201%2098%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Drive Through Walls - Off (Press Select & R2)]
+D0023BB2 FDFE
+8009C55A 0C02
+
+[Drive Through Walls - On (Press Select & R1)]
+D0023BB2 F7FE
+8009C55A 3400
+
+[Dumb Opponents - Off (Press Select & L2)]
+D0023BB2 FEFE
+800381E2 0C02
+
+[Dumb Opponents - On (Press Select & L1)]
+D0023BB2 FBFE
+800381E2 3400
+
+[Lap Timer Always Low Time]
+D301F010 0030
+8001F010 002F

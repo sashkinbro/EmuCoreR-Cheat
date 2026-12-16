@@ -1,0 +1,307 @@
+# Medal of Honor (SLES-02471)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Medal%20of%20Honor%20%28France%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+8016F620 0000
+
+[Y-Fix]
+801535D4 0000
+
+[Y-Fix 2]
+80153780 0000
+80153782 0000
+
+['Castle Von Trapped' - P1 Moon Jump]
+D0090484 0010
+8015982E FFF6
+
+['Castle Von Trapped' - P2 Moon Jump]
+D0090488 0010
+80154D3E FFF6
+
+['Follow Your Nose' - P1 Moon Jump]
+D0090484 0010
+80126FBE FFF6
+
+['Follow Your Nose' - P2 Moon Jump]
+D0090488 0010
+801224CE FFF6
+
+['Trouble Shooting' - P1 Moon Jump]
+D0090484 0010
+8013BDAE FFF6
+
+['Trouble Shooting' - P2 Moon Jump]
+D0090488 0010
+801372BE FFF6
+
+[Infinite Health - Level 1 - Part 1]
+800EE956 0080
+
+[Infinite Health - Level 1 - Part 2]
+800F7F76 0080
+
+[Infinite Health - Level 1 - Part 3]
+800E6366 0080
+
+[Infinite Health - Level 1 - Part 4]
+800E2CC6 0080
+
+[Infinite Health - Level 1 - Part 5]
+800E6916 0080
+
+[Infinite Health - Level 1 - Part 6]
+800F3CB6 0080
+
+[Infinite Health - Level 1 - Part 7]
+800EF9D6 0080
+
+[Infinite Health - Level 2 - Part 1]
+800E3936 0080
+
+[Infinite Health - Level 2 - Part 2]
+800E07E6 0080
+
+[Infinite Health - Level 2 - Part 3]
+800E7DA6 0080
+
+[Infinite Health - Level 2 - Part 4]
+800E4736 0080
+
+[Infinite Health - Level 2 - Part 5]
+800EF4E6 0080
+
+[Infinite Health - Level 2 - Part 6]
+800E8196 0080
+
+[Infinite Health - Level 2 - Part 7]
+800EC666 0080
+
+[Infinite Health - Level 3 - Part 1]
+800E3086 0080
+
+[Infinite Health - Level 3 - Part 2]
+800E4B16 0080
+
+[Infinite Health - Level 3 - Part 3]
+800EC0B6 0080
+
+[Infinite Health - Level 3 - Part 4]
+800E6676 0080
+
+[Infinite Health - Level 3 - Part 5]
+800E9366 0080
+
+[Infinite Health - Level 3 - Part 6]
+800EB236 0080
+
+[Infinite Health - Level 3 - Part 7]
+800EAC86 0080
+
+[Infinite Health - Level 4 - Part 1]
+800EF116 0080
+
+[Infinite Health - Level 4 - Part 2]
+800EEF26 0080
+
+[Infinite Health - Level 4 - Part 3]
+800EB446 0080
+
+[Infinite Health - P1]
+80124AA6 0020
+
+[Infinite Health - P1 (Alt)]
+8014D936 0020
+
+[Infinite Health - P1 (Alt 2)]
+8012E126 0020
+
+[Infinite Health - P1 (Alt 3)]
+8013BC86 0020
+
+[Infinite Health - P1 (Alt 4)]
+80159706 0020
+
+[Infinite Health - P2]
+8011FFB6 0020
+
+[Infinite Health - P2 (Alt)]
+80148E46 0020
+
+[Infinite Health - P2 (Alt 2)]
+80129636 0020
+
+[Infinite Health - P2 (Alt 3)]
+80137196 0020
+
+[Infinite Health - P2 (Alt 4)]
+80154C16 0020
+
+[Mission 3 - Have ID (Level 1)]
+800E6290 0380
+
+[Moon Jump - Level 1 - Part 1]
+D0094200 0010
+800EEA7E FFEE
+
+[Moon Jump - Level 1 - Part 2]
+D0094200 0010
+800F809E FFEE
+
+[Moon Jump - Level 1 - Part 3]
+D0094200 0010
+800E648E FFEE
+
+[Moon Jump - Level 1 - Part 4]
+D0094200 0010
+800E2DEE FFEE
+
+[Moon Jump - Level 1 - Part 5]
+D0094200 0010
+800E6A3E FFEE
+
+[Moon Jump - Level 1 - Part 6]
+D0094200 0010
+800F3DDE FFEE
+
+[Moon Jump - Level 1 - Part 7]
+D0094200 0010
+800EFAFE FFEE
+
+[Moon Jump - Level 2 - Part 1]
+D0094200 0010
+800E3A5E FFEE
+
+[Moon Jump - Level 2 - Part 2]
+D0094200 0010
+800E090E FFEE
+
+[Moon Jump - Level 2 - Part 3]
+D0094200 0010
+800E7ECE FFEE
+
+[Moon Jump - Level 2 - Part 4]
+D0094200 0010
+800E485E FFEE
+
+[Moon Jump - Level 2 - Part 5]
+D0094200 0010
+800EF60E FFEE
+
+[Moon Jump - Level 2 - Part 6]
+D0094200 0010
+800E82BE FFEE
+
+[Moon Jump - Level 2 - Part 7]
+D0094200 0010
+800EC78E FFEE
+
+[Moon Jump - Level 3 - Part 1]
+D0094200 0010
+800E31AE FFEE
+
+[Moon Jump - Level 3 - Part 2]
+D0094200 0010
+800E4C3E FFEE
+
+[Moon Jump - Level 3 - Part 3]
+D0094200 0010
+800EC1DE FFEE
+
+[Moon Jump - Level 3 - Part 4]
+D0094200 0010
+800E679E FFEE
+
+[Moon Jump - Level 3 - Part 5]
+D0094200 0010
+800E948E FFEE
+
+[Moon Jump - Level 3 - Part 6]
+D0094200 0010
+800EB35E FFEE
+
+[Moon Jump - Level 3 - Part 7]
+D0094200 0010
+800FADAE FFEE
+
+[Moon Jump - Level 4 - Part 1]
+D0094200 0010
+800EF23E FFEE
+
+[Moon Jump - Level 4 - Part 2]
+D0094200 0010
+800EF04E FFEE
+
+[Moon Jump - Level 4 - Part 3]
+D0094200 0010
+800EB56E FFEE
+
+[Moon Jump - P1 (ROM-Version 2.2 or higher required)]
+E0090484 0010
+80126FBE FFF6
+
+[Moon Jump - P1 (ROM-Version 2.2 or higher required) (Alt)]
+E0090484 0010
+8014DA5E FFF4
+
+[Moon Jump - P1 (ROM-Version 2.2 or higher required) (Alt 2)]
+E0090484 0010
+8012E24E FFF6
+
+[Moon Jump - P1 (ROM-Version 2.2 or higher required) (Alt 3)]
+E0090484 0010
+8013BDAE FFF6
+
+[Moon Jump - P1 (ROM-Version 2.2 or higher required) (Alt 4)]
+E0090484 0010
+8015982E FFF6
+
+[Moon Jump - P2 (ROM-Version 2.2 or higher required)]
+E0090488 0010
+801224CE FFF6
+
+[Moon Jump - P2 (ROM-Version 2.2 or higher required) (Alt)]
+E0090488 0010
+80148F6E FFF4
+
+[Moon Jump - P2 (ROM-Version 2.2 or higher required) (Alt 2)]
+E0090488 0010
+8012975E FFF6
+
+[Moon Jump - P2 (ROM-Version 2.2 or higher required) (Alt 3)]
+E0090488 0010
+801372BE FFF6
+
+[Moon Jump - P2 (ROM-Version 2.2 or higher required) (Alt 4)]
+E0090488 0010
+80154D3E FFF6
+
+[Multi Player - All multiplayer characters]
+800387DC FFFF
+800387DE FFFF
+
+[Multi Player - Ammo increases]
+8007ADD0 0001
+
+[Multi Player - Infinite ammo (Both players, all guns, all levels)]
+8007ADD6 3C00
+
+[Multi Player - Rapid fire (Both players, all levels)]
+8007AE86 3C00
+
+[Single Player - Ammo increases]
+8007E210 0001
+
+[Single Player - Have all medals]
+80038834 FFFF
+
+[Single Player - Infinite ammo]
+8007E216 3C00
+80046362 3C00
+
+[Single Player - Rapid fire]
+8007E2FE 3C00

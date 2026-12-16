@@ -1,0 +1,54 @@
+# Capcom vs. SNK - Millennium Fight 2000 Pro (SLES-03889)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Capcom%20vs.%20SNK%20-%20Millennium%20Fight%202000%20Pro%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[EX Fighters Player 1 - Character 1]
+3006E958 0001
+
+[EX Fighters Player 1 - Character 2]
+3006E959 0001
+
+[EX Fighters Player 1 - Character 3]
+3006E95A 0001
+
+[EX Fighters Player 1 - Character 4]
+3006E95B 0001
+
+[EX Fighters Player 2 - Character 1]
+3006F918 0001
+
+[EX Fighters Player 2 - Character 2]
+3006F919 0001
+
+[EX Fighters Player 2 - Character 3]
+3006F91A 0001
+
+[EX Fighters Player 2 - Character 4]
+3006F91B 0001
+
+[Max Level Ratio Player 1 - Character 1]
+3006E95C 0003
+
+[Max Level Ratio Player 1 - Character 2]
+3006E95D 0003
+
+[Max Level Ratio Player 1 - Character 3]
+3006E95E 0003
+
+[Max Level Ratio Player 1 - Character 4]
+3006E95F 0003
+
+[Max Level Ratio Player 2 - Character 1]
+3006F91C 0003
+
+[Max Level Ratio Player 2 - Character 2]
+3006F91D 0003
+
+[Max Level Ratio Player 2 - Character 3]
+3006F91E 0003
+
+[Max Level Ratio Player 2 - Character 4]
+3006F91F 0003

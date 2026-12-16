@@ -1,0 +1,66 @@
+# Blaze & Blade - Eternal Quest (SLES-01274)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Blaze%20%26%20Blade%20-%20Eternal%20Quest%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character 1 - Infinite MP]
+800F014E 270F
+
+[Character 1 - Infinite TP]
+800F014C 270F
+
+[Character 1 - Max Level]
+300F0144 0063
+
+[Character 1 - Max MP]
+800F014A 270F
+
+[Character 1 - Max TP]
+800F0148 270F
+
+[Character 2 - Infinite MP]
+800F214E 270F
+
+[Character 2 - Infinite TP]
+800F214C 270F
+
+[Character 2 - Max Level]
+300F2144 0063
+
+[Character 2 - Max MP]
+800F214A 270F
+
+[Character 2 - Max TP]
+800F2148 270F
+
+[Character 3 - Infinite MP]
+800F414E 270F
+
+[Character 3 - Infinite TP]
+800F414C 270F
+
+[Character 3 - Max Level]
+300F4144 0063
+
+[Character 3 - Max MP]
+800F414A 270F
+
+[Character 3 - Max TP]
+800F4148 270F
+
+[Character 4 - Infinite MP]
+800F614E 270F
+
+[Character 4 - Infinite TP]
+800F614C 270F
+
+[Character 4 - Max Level]
+300F6144 0063
+
+[Character 4 - Max MP]
+800F614A 270F
+
+[Character 4 - Max TP]
+800F6148 270F

@@ -1,0 +1,19 @@
+# Jade Cocoon - La Leyenda de Tamamayu (SLES-02205)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jade%20Cocoon%20-%20La%20Leyenda%20de%20Tamamayu%20%28Spain%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have 999999 money]
+8008B8D4 423F
+8008B8D6 000F
+
+[Levant - Attack, defense, magic attack, magic defense and speed all 99]
+8008C0A4 6363
+8008C0A6 6363
+3008C0A8 0063
+
+[Levant - Maximum health (999)]
+8008C080 03E7
+8008C082 03E7

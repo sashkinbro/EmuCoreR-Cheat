@@ -1,0 +1,308 @@
+# MTV Sports - Skateboarding featuring Andy Macdonald (SLES-03133)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MTV%20Sports%20-%20Skateboarding%20featuring%20Andy%20Macdonald%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Get items anywhere]
+8006CE2A 2400
+
+[MoonJump/Infinite jumps]
+E009AAFC 0010
+800A072C 0000
+E009AAFC 0010
+800A072E 0022
+
+[Stop the timer]
+D00A8B52 FFFE
+800477CA 1000
+D00A8B52 FFEE
+800477CA 1440
+
+[Super jumps]
+8002F978 0066
+
+[Aesthetics - Lettermen's]
+3008D2DE 0001
+
+[Aesthetics - Logo Text]
+3008D2DC 0001
+
+[Aesthetics - Racing Team]
+3008D2DD 0001
+
+[Alien Workshop - Control Panel]
+3008D2DF 0001
+
+[Alien Workshop - Monkeytine]
+3008D2E0 0001
+
+[Alien Workshop - Revelation 7]
+3008D2E1 0001
+
+[Alien Workshop - Sectrachrome]
+3008D2E2 0001
+
+[Arcade - Lotto 3]
+3008D2E3 0001
+
+[Arcade - Quantum Price Point]
+3008D2E5 0001
+
+[Arcade - Quantumini]
+3008D2E4 0001
+
+[Arcade - Team]
+3008D2EA 0001
+
+[Chapman - Duck]
+3008D2E8 0001
+
+[Chapman - Logo]
+3008D2E7 0001
+
+[Chapman - Oak Leaf]
+3008D2E9 0001
+
+[Characters - Bones]
+3008D32B 0001
+
+[Characters - Chucky Mulgrave]
+3008D32C 0001
+
+[Characters - Jimmy Sweetlove]
+3008D32A 0001
+
+[Characters - Mad Mike Hooligan]
+3008D32F 0001
+
+[Characters - Old Man Tom]
+3008D32D 0001
+
+[Characters - Ted E Bear]
+3008D32E 0001
+
+[Consolidated - 4 Cubes]
+3008D2EC 0001
+
+[Consolidated - Cube]
+3008D2ED 0001
+
+[Consolidated - Love, Life and Laughter]
+3008D2EB 0001
+
+[Dark Black]
+3008D2EE 0001
+
+[Locations - Brookside]
+3008D2C1 000A
+
+[Locations - Central Park]
+3008D2C3 000A
+
+[Locations - Crazy George's]
+3008D2C5 000A
+
+[Locations - Cunning Stunts]
+3008D2BE 000A
+
+[Locations - Devil's Ridge]
+3008D2BC 000A
+
+[Locations - Disused Train Station]
+3008D2D4 000A
+
+[Locations - Docklands]
+3008D2CD 000A
+
+[Locations - Exhibition Park]
+3008D2C6 000A
+
+[Locations - Flyover]
+3008D2C0 000A
+
+[Locations - Hades]
+3008D2D5 000A
+
+[Locations - Hoffman's Park]
+3008D2BF 000A
+
+[Locations - Ince Power Station]
+3008D2D0 000A
+
+[Locations - Liddlesville]
+3008D2CB 000A
+
+[Locations - Lunar Escape]
+3008D2D2 000A
+
+[Locations - McAlmont High School]
+3008D2C7 000A
+
+[Locations - MTV Stadium]
+3008D2CA 000A
+
+[Locations - Owen's Castle]
+3008D2CC 000A
+
+[Locations - Palm Beach]
+3008D2C8 000A
+
+[Locations - Pinegrove Indoor]
+3008D2BD 000A
+
+[Locations - Pinegrove Park]
+3008D2D3 000A
+
+[Locations - Pinegrove Vert]
+3008D2BA 000A
+
+[Locations - Rocker's Vert]
+3008D2C2 000A
+
+[Locations - San Francisco]
+3008D2D1 000A
+
+[Locations - Sea Life Park]
+3008D2CF 000A
+
+[Locations - Shopping Mall]
+3008D2CE 000A
+
+[Locations - Silverside]
+3008D2BB 000A
+
+[Locations - Smithside]
+3008D2C4 000A
+
+[MTV]
+3008D2F0 0001
+
+[Neighborhood - Icon]
+3008D2F1 0001
+
+[Neighborhood - Neighboard]
+3008D2EF 0001
+
+[Outfits - Adio]
+3008D316 0001
+
+[Outfits - Adio II]
+3008D318 0001
+
+[Outfits - Alien Workshop]
+3008D308 0001
+
+[Outfits - Blue Star]
+3008D30D 0001
+
+[Outfits - Bulletproof]
+3008D319 0001
+
+[Outfits - cakai]
+3008D30C 0001
+
+[Outfits - chocolate II]
+3008D317 0001
+
+[Outfits - DC Shoe Co USA]
+3008D302 0001
+
+[Outfits - Devil]
+3008D307 0001
+
+[Outfits - Dragon]
+3008D304 0001
+
+[Outfits - dub Brand]
+3008D305 0001
+
+[Outfits - Elwood]
+3008D303 0001
+
+[Outfits - Fourstar]
+3008D309 0001
+
+[Outfits - GS]
+3008D30A 0001
+
+[Outfits - Gullwing]
+3008D310 0001
+
+[Outfits - Gullwing II]
+3008D31B 0001
+
+[Outfits - Hurley]
+3008D313 0001
+
+[Outfits - nirve]
+3008D30B 0001
+
+[Outfits - planetearth]
+3008D306 0001
+
+[Outfits - Pro TPC]
+3008D315 0001
+
+[Outfits - Red Dragon]
+3008D314 0001
+
+[Outfits - Split]
+3008D30E 0001
+
+[Outfits - Stüssy]
+3008D312 0001
+
+[Outfits - THQ]
+3008D311 0001
+
+[Outfits - XYZ Clothing]
+3008D30F 0001
+
+[Pornstar - All American]
+3008D2F3 0001
+
+[Pornstar - Athletic]
+3008D2F2 0001
+
+[Pornstar - Sixteen Snake 2000]
+3008D2F5 0001
+
+[Pornstar - Skater]
+3008D2F4 0001
+
+[Pornstar - Skull 2000]
+3008D2F6 0001
+
+[Sixteen - Startup]
+3008D2E6 0001
+
+[THQ]
+3008D2F7 0001
+
+[Timer Stopped - Off (Press R3)]
+D00A8B52 FFFB
+800477DC 0110
+
+[Timer Stopped - On (Press L3)]
+D00A8B52 FFFD
+800477DC 0000
+
+[World Industries - Battle Wood]
+3008D2FD 0001
+
+[World Industries - Flamebo]
+3008D2FA 0001
+
+[World Industries - Flamebo II]
+3008D2FC 0001
+
+[World Industries - Flameboy]
+3008D2F8 0001
+
+[World Industries - Ninja Star Slick]
+3008D2FB 0001
+
+[World Industries - Superfly]
+3008D2F9 0001

@@ -1,0 +1,154 @@
+# Urban Chaos (SLES-02355)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Urban%20Chaos%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alle Level anwählbar]
+D0106238 8011
+80106238 0001
+D0106238 8011
+8010623A 3405
+D0106238 8011
+8010623C 0000
+D0106238 8011
+8010623E 0000
+
+[Kein Schaden am Auto]
+8007DCFC 0000
+8007DCFE 0000
+
+[Musik aus]
+300F7D28 0000
+
+[PAL2NTSC]
+8008634C 0000
+
+[Tote Feinde lösen sich nicht auf]
+80068BEE 1000
+
+[Turbo Darci (Halte R1 & Oben)]
+D00E8A12 F7EF
+30026916 0040
+D10E8A12 F7EF
+30026916 0043
+
+[Y-Fix]
+800ACE00 0000
+
+[Y-Fix 2]
+800ACFAC 0000
+800ACFAE 0000
+
+[Überlebe - Angriffe]
+800237F8 0000
+
+[Überlebe - Feuer]
+800596B2 1000
+
+[Durch Coladosen gehen - An (Drücke L1 & L2)]
+D00E8A12 FAFF
+8001E9BE 3400
+
+[Durch Coladosen gehen - Aus (Drücke L1 & R2)]
+D00E8A12 F9FF
+8001E9BE 0C00
+
+[Durch diverse Gegenstände gehen - An (Drücke L1 & L2)]
+D00E8A12 FAFF
+8001E4E6 3400
+
+[Durch diverse Gegenstände gehen - Aus (Drücke L1 & R2)]
+D00E8A12 F9FF
+8001E4E6 0C00
+
+[Durch fahrende Autos gehen - An (Drücke L1 & L2)]
+D00E8A12 FAFF
+8007F11E 1000
+
+[Durch fahrende Autos gehen - Aus (Drücke L1 & R2)]
+D00E8A12 F9FF
+8007F11E 1440
+
+[Durch Leute & parkende Autos gehen - An (Drücke L1 & L2)]
+D00E8A12 FAFF
+8001E4AE 3400
+
+[Durch Leute & parkende Autos gehen - Aus (Drücke L1 & R2)]
+D00E8A12 F9FF
+8001E4AE 0C00
+
+[Durch Mülltonnen gehen - An (Drücke L1 & L2)]
+D00E8A12 FAFF
+8001E9DE 3400
+
+[Durch Mülltonnen gehen - Aus (Drücke L1 & R2)]
+D00E8A12 F9FF
+8001E9DE 0C00
+
+[Durch Wände fahren - An (Drücke R1 & L2)]
+D00E8A12 F6FF
+8007EE0A 3400
+
+[Durch Wände fahren - Aus (Drücke R1 & R2)]
+D00E8A12 F5FF
+8007EE0A 0C01
+
+[Durch Wände gehen - An (Drücke R1 & L2)]
+D00E8A12 F6FF
+8001E896 3400
+
+[Durch Wände gehen - Aus (Drücke R1 & R2)]
+D00E8A12 F5FF
+8001E896 0C00
+
+[Durch Zäune gehen - An (Drücke L1 & L2)]
+D00E8A12 FAFF
+8001C526 3400
+
+[Durch Zäune gehen - Aus (Drücke L1 & R2)]
+D00E8A12 F9FF
+8001C526 0C01
+
+[Eigenschaften Maximierer - Ausdauer]
+80075B48 0063
+80075B4A 3402
+
+[Eigenschaften Maximierer - Konstitution]
+80075C84 0063
+80075C86 3402
+
+[Eigenschaften Maximierer - Reflexe]
+80075C1C 0063
+80075C1E 3402
+
+[Eigenschaften Maximierer - Stärke]
+80075BB0 0063
+80075BB2 3402
+
+[Hypermodus Hintergrund - An (Drücke Select & L2)]
+D00E8A12 FEFE
+30035AD4 0002
+
+[Hypermodus Hintergrund - Aus (Drücke Select & R2)]
+D00E8A12 FDFE
+30035AD4 0001
+
+[Stoppuhr - An (Drücke Select & Unten)]
+D00E8A12 FFBE
+8002C682 1440
+8002C684 1440
+
+[Stoppuhr - Aus (Drücke Select & Oben)]
+D00E8A12 FFEE
+8002C682 1000
+8002C684 1000
+
+[Sudden Death - Aus (Drücke L2 & R2)]
+D00E8A12 FCFF
+80023842 A462
+
+[Unendlich - Schrotflinten- & AK47-Munition]
+8005AE54 0000
+8005AE56 0000

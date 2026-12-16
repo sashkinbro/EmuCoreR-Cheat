@@ -1,0 +1,18 @@
+# FIFA 2001 (SLES-03140)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/FIFA%202001%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Away Team - Has 0 goals]
+80037EE0 0000
+
+[Away Team - Has 50 goals]
+80037EE0 0032
+
+[Home Team - Has 0 goals]
+80037EDC 0000
+
+[Home Team - Has 50 goals]
+80037EDC 0032

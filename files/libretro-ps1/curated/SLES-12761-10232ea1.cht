@@ -1,0 +1,78 @@
+# Dracula - La Risurrezione (SLES-12761)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dracula%20-%20La%20Risurrezione%20%28Italy%29%20%28Disc%202%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hide Loading Book Icon]
+8003D8C0 0000
+
+[Always Have Acid Bottle (Bottiglia Di Acido)]
+300A4618 0001
+
+[Always Have All Items]
+50000304 0000
+300A45D8 0001
+50000604 0000
+300A45E8 0001
+50000804 0000
+300A4604 0001
+
+[Always Have Angel Plate (Lastra Angelo)]
+300A4610 0001
+
+[Always Have Blue Diamond (Diamante Blu)]
+300A4608 0001
+
+[Always Have Blue Orb (Sfera Blu)]
+300A45E0 0000
+300A45E4 0001
+
+[Always Have Brown Orb (Sfera Marrone)]
+300A45E0 0001
+300A45E4 0000
+
+[Always Have Brown Sack (Sacca Marrone)]
+300A461C 0001
+
+[Always Have Courtyard Key (Chiave Cortile)]
+300A45D8 0001
+
+[Always Have Crank Key (Chiave Manovella)]
+300A460C 0001
+
+[Always Have Dragon Painting (Dipinto Drago)]
+300A45F0 0001
+
+[Always Have Electric Bulb (Bulbo Elettrico)]
+300A45E8 0001
+
+[Always Have Gauntlet (Guanto)]
+300A45DC 0001
+
+[Always Have Handle (Maniglia)]
+300A4620 0001
+
+[Always Have Iron Cross (Croce Di Ferro)]
+300A45F4 0001
+
+[Always Have Jeweled Key (Chiave Incastonata)]
+300A45F8 0001
+
+[Always Have Restored Medallion (Medaglione Restaurato)]
+300A45FC 0000
+300A4600 0001
+
+[Always Have Scratched Medallion (Medaglione Graffiato)]
+300A45FC 0001
+300A4600 0000
+
+[Always Have Sword (Spada)]
+300A4604 0001
+
+[Always Have TCNCT Cross (Croce TCNCT)]
+300A4614 0001
+
+[Always Have Zodiac Painting (Dipinto Zodiaco)]
+300A45EC 0001

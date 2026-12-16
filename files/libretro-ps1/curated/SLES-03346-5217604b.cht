@@ -1,0 +1,56 @@
+# F1 World Grand Prix (SLES-03346)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/F1%20World%20Grand%20Prix%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Arcade-Modus - Versuche nehmen zu]
+D00BFCC4 FFFF
+800BFCC4 0001
+
+[Beginne mit viel Geld - Arrows]
+D00293F8 0000
+800293F8 D02C
+D00293FA 0000
+800293FA 0160
+
+[Beginne mit viel Geld - BAR]
+D00293F0 0000
+800293F0 D02C
+D00293F2 0000
+800293F2 0160
+
+[Beginne mit viel Geld - Minardi]
+D00293F4 0000
+800293F4 D02C
+D00293F6 0000
+800293F6 0160
+
+[Beginne mit viel Geld - Sauber]
+D00293FC 0000
+800293FC D02C
+D00293FE 0000
+800293FE 0160
+
+[Beginne mit vielen Punkten - Arrows]
+D0029336 0000
+80029336 00AA
+
+[Beginne mit vielen Punkten - Sauber]
+D0029338 0000
+80029338 00AA
+
+[Beginne mit vielen Punkten - BAR]
+D0029332 0000
+80029332 00AA
+
+[Beginne mit vielen Punkten - Minardi]
+D0029334 0000
+80029334 00AA
+
+[Grand-Prix-Modus - Nur eine Runde zu fahren / immer erster (ROM-Version 2.2 oder höher benötigt)]
+D302988A 0005
+3002988A 0005
+D00327D2 FAFF
+30068264 0005

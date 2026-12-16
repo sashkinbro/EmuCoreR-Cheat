@@ -1,0 +1,46 @@
+# Tom and Jerry in House Trap (SLES-03181)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tom%20and%20Jerry%20in%20House%20Trap%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Jerry töten (Drücke Select & L2 Pad 2)]
+D00327FA FEFE
+8006CCD4 0000
+
+[PAL2NTSC]
+3001F356 0040
+
+[Tom töten (Drücke Select & L2)]
+D00327D2 FEFE
+8006D0FC 0000
+
+[Volle Gesundheit Jerry (Drücke Select & R2)]
+D00327D2 FDFE
+8006CCD4 03E8
+
+[Volle Gesundheit Tom (Drücke Select & R2 Pad 2)]
+D00327FA FDFE
+8006D0FC 03E8
+
+[Y-Fix]
+80022A00 0000
+
+[Durch Gegenstände gehen - An (Drücke Select & Links)]
+D00327D2 FF7E
+50000238 0000
+800454C4 0000
+
+[Durch Gegenstände gehen - Aus (Drücke Select & Rechts)]
+D00327D2 FFDE
+50000238 FFF3
+800454C4 0012
+
+[In Wände gehen - An (Drücke Select & Oben)]
+D00327D2 FFEE
+80042186 3400
+
+[In Wände gehen - Aus (Drücke Select & Unten)]
+D00327D2 FFBE
+80042186 0C01

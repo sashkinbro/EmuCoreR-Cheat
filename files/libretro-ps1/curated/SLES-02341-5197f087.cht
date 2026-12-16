@@ -1,0 +1,54 @@
+# Autobahn Raser II (SLES-02341)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Autobahn%20Raser%20II%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Rundkursmodifizierer - Beide Runden fahren (Drücke L2 & Kreis)]
+D00B28E4 0021
+300471C0 0001
+
+[Rundkursmodifizierer - Nur 1 Runde fahren (Drücke L2 & Dreieck)]
+D00B28E4 0011
+300471C0 0002
+
+[Rundkursmodifizierer - Unendlich Runden (Drücke L2 & Viereck)]
+D00B28E4 0081
+300471C0 0000
+
+[Streckenauswahl - Berlin (Drücke L2 Pad 2) (GameBuster 2.2 oder höher benötigt)]
+D00E1300 FEFF
+300DA4E8 0002
+
+[Streckenauswahl - Dortmund (Drücke R1 Pad 2) (GameBuster 2.2 oder höher benötigt)]
+D00E1300 F7FF
+300DA4E8 0003
+
+[Streckenauswahl - Dortmund-Frankfurt (Drücke R2 Pad 2) (GameBuster 2.2 oder höher benötigt)]
+D00E1300 FDFF
+300DA4E8 0004
+
+[Streckenauswahl - Frankfurt (Drücke Links Pad 2) (GameBuster 2.2 oder höher benötigt)]
+D00E1300 FF7F
+300DA4E8 0005
+
+[Streckenauswahl - Hamburg (Drücke Start Pad 2) (GameBuster 2.2 oder höher benötigt)]
+D00E1300 FFF7
+300DA4E8 0000
+
+[Streckenauswahl - Hamburg-Berlin (Drücke L1 Pad 2) (GameBuster 2.2 oder höher benötigt)]
+D00E1300 FBFF
+300DA4E8 0001
+
+[Streckenauswahl - München (Drücke Oben Pad 2) (GameBuster 2.2 oder höher benötigt)]
+D00E1300 FFEF
+300DA4E8 0006
+
+[Streckenauswahl - München-Wien (Drücke Rechts Pad 2) (GameBuster 2.2 oder höher benötigt)]
+D00E1300 FFDF
+300DA4E8 0007
+
+[Streckenauswahl - Wien (Drücke Unten Pad 2) (GameBuster 2.2 oder höher benötigt)]
+D00E1300 FFBF
+300DA4E8 0008

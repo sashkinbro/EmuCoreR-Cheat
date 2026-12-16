@@ -1,0 +1,78 @@
+# Fear Effect (SLES-02168)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Fear%20Effect%20%28Germany%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Deke - Habe Handkanone]
+8008E1D8 0002
+8008E1DA 6363
+
+[Deke - Habe Handkanone x2]
+8008E1D0 0002
+8008E1D2 6363
+
+[Deke - Habe MK V Sturm]
+8008E1E8 0001
+8008E1EA 0063
+
+[Deke - Habe Schrotflinte]
+8008E1E4 0001
+8008E1E6 0063
+
+[Deke - Habe SMG]
+8008E1D4 0002
+8008E1D6 6363
+
+[Deke - Habe Sturmgewehr]
+8008E1DC 0001
+8008E1DE 0063
+
+[Hana - Habe Handkanone]
+8008E0D0 0002
+8008E0D2 6363
+
+[Hana - Habe Handkanone x2]
+8008E0C8 0002
+8008E0CA 6363
+
+[Hana - Habe MK V Sturm]
+8008E0E0 0001
+8008E0E2 0063
+
+[Hana - Habe Schrotflinte]
+8008E0DC 0001
+8008E0DE 0063
+
+[Hana - Habe SMG]
+8008E0CC 0002
+8008E0CE 6363
+
+[Hana - Habe Sturmgewehr]
+8008E0D4 0001
+8008E0D6 0063
+
+[Royce - Habe Handkanone]
+8008E154 0002
+8008E156 6363
+
+[Royce - Habe Handkanone x2]
+8008E14C 0002
+8008E14E 6363
+
+[Royce - Habe MK V Sturm]
+8008E164 0001
+8008E166 0063
+
+[Royce - Habe Schrotflinte]
+8008E160 0001
+8008E162 0063
+
+[Royce - Habe SMG]
+8008E150 0002
+8008E152 6363
+
+[Royce - Habe Sturmgewehr]
+8008E158 0001
+8008E15A 0063

@@ -1,0 +1,1377 @@
+# 007 - Der Morgen Stirbt Nie (SLES-02376)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/007%20-%20Der%20Morgen%20Stirbt%20Nie%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto 9mm - Habe Waffe (Skipiste, Hokaido)]
+D001E0D0 0006
+800E53D0 EE24
+
+[Auto 9mm - Habe Waffe (CMGN-Turm, Saigon)]
+D001E0D0 0007
+800F9B2C EE24
+
+[Auto 9mm - Max Munition (Skipiste, Hokaido)]
+D001E0D0 0006
+800E53E4 0063
+
+[Auto 9mm - Max Munition (CMGN-Turm, Saigon)]
+D001E0D0 0007
+800F9B3C 0063
+
+[Auto 9mm - Munition nimmt zu (Skipiste, Hokaido)]
+D001E0D0 0006
+800388E4 0001
+
+[Auto 9mm - Munition nimmt zu (CMGN-Turm, Saigon)]
+D001E0D0 0007
+800374B4 0001
+
+[Auto 9mm - Unendlich Munition (Skipiste, Hokaido)]
+D001E0D0 0006
+800E53E0 0063
+D001E0D0 0006
+800E53E2 0063
+
+[Auto 9mm - Unendlich Munition (CMGN-Turm, Saigon)]
+D001E0D0 0007
+800F9B38 0063
+D001E0D0 0007
+800F9B3A 0063
+
+[BMW Raketen - Schnellfeuer (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+300E0E54 0000
+
+[BMW Raketen - Unendlich (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+300E0E38 0063
+
+[Cheat Camera - An (Drücke Select & Oben) (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+D00F7376 FFEE
+800B9D00 0100
+D001E0D0 0004
+D00F7376 FFEE
+3011C288 0063
+
+[Cheat Camera - An (Drücke Select & Oben) (Dringende Verabredung)]
+D001E0D0 0003
+D00EC8A6 FFEE
+800B2034 0100
+D001E0D0 0003
+D00EC8A6 FFEE
+30118AE0 0063
+
+[Cheat Camera - An (Drücke Select & Oben) (Carver Medien, Hamburg)]
+D001E0D0 0002
+D00E4FAE FFEE
+800BA5F0 0100
+D001E0D0 0002
+D00E4FAE FFEE
+3010FB40 0063
+
+[Cheat Camera - An (Drücke Select & Oben) (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+D00F2F66 FFEE
+800BB0D8 0100
+D001E0D0 0009
+D00F2F66 FFEE
+30117504 0063
+
+[Cheat Camera - An (Drücke Select & Oben) (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+D00D7F46 FFEE
+800B6628 0100
+D001E0D0 0005
+D00D7F46 FFEE
+30100B98 0063
+
+[Cheat Camera - An (Drücke Select & Oben) (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+D00C902E FFEE
+800B2D5C 0100
+D001E0D0 0001
+D00C902E FFEE
+300FEFD4 0063
+
+[Cheat Camera - An (Drücke Select & Oben) (Marktplatz, Saigon)]
+D001E0D0 0008
+D00F70A6 FFEE
+800B6BDC 0100
+D001E0D0 0008
+D00F70A6 FFEE
+30114880 0063
+
+[Cheat Camera - An (Drücke Select & Oben) (Skipiste, Hokaido)]
+D001E0D0 0006
+D00DC426 FFEE
+800C1098 0100
+D001E0D0 0006
+D00DC426 FFEE
+30112C10 0063
+
+[Cheat Camera - An (Drücke Select & Oben) (CMGN-Turm, Saigon)]
+D001E0D0 0007
+D00F0DD6 FFEE
+800B4EA4 0100
+D001E0D0 0007
+D00F0DD6 FFEE
+301172B4 0063
+
+[Cheat Camera - An (Drücke Select & Oben) (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+D00E2016 FFEE
+800C5D04 0100
+D001E0D0 0000
+D00E2016 FFEE
+30116094 0063
+
+[Cheat Camera - Aus (Drücke Select & Unten) (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+D00F7376 FFBE
+800B9D00 0000
+D001E0D0 0004
+D00F7376 FFBE
+3011C288 0000
+
+[Cheat Camera - Aus (Drücke Select & Unten) (Dringende Verabredung)]
+D001E0D0 0003
+D00EC8A6 FFBE
+800B2034 0000
+D001E0D0 0003
+D00EC8A6 FFBE
+30118AE0 0000
+
+[Cheat Camera - Aus (Drücke Select & Unten) (Carver Medien, Hamburg)]
+D001E0D0 0002
+D00E4FAE FFBE
+800BA5F0 0000
+D001E0D0 0002
+D00E4FAE FFBE
+3010FB40 0000
+
+[Cheat Camera - Aus (Drücke Select & Unten) (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+D00F2F66 FFBE
+800BB0D8 0000
+D001E0D0 0009
+D00F2F66 FFBE
+30117504 0000
+
+[Cheat Camera - Aus (Drücke Select & Unten) (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+D00D7F46 FFBE
+800B6628 0000
+D001E0D0 0005
+D00D7F46 FFBE
+30100B98 0000
+
+[Cheat Camera - Aus (Drücke Select & Unten) (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+D00C902E FFBE
+800B2D5C 0000
+D001E0D0 0001
+D00C902E FFBE
+300FEFD4 0000
+
+[Cheat Camera - Aus (Drücke Select & Unten) (Marktplatz, Saigon)]
+D001E0D0 0008
+D00F70A6 FFBE
+800B6BDC 0000
+D001E0D0 0008
+D00F70A6 FFBE
+30114880 0000
+
+[Cheat Camera - Aus (Drücke Select & Unten) (Skipiste, Hokaido)]
+D001E0D0 0006
+D00DC426 FFBE
+800C1098 0000
+D001E0D0 0006
+D00DC426 FFBE
+30112C10 0000
+
+[Cheat Camera - Aus (Drücke Select & Unten) (CMGN-Turm, Saigon)]
+D001E0D0 0007
+D00F0DD6 FFBE
+800B4EA4 0000
+D001E0D0 0007
+D00F0DD6 FFBE
+301172B4 0000
+
+[Cheat Camera - Aus (Drücke Select & Unten) (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+D00E2016 FFBE
+800C5D04 0000
+D001E0D0 0000
+D00E2016 FFBE
+30116094 0000
+
+[Leben nehmen zu]
+8002D6A8 0001
+
+[PAL2NTSC (Alt)]
+3001516A 0040
+D005FA8A 8C42
+3005FA8A 0040
+D00B5F52 8C42
+300B5F52 0040
+D00A332A 8C42
+300A332A 0040
+D00AA6FE 8C42
+300AA6FE 0040
+D00A23D2 8C42
+300A23D2 0040
+D00A9F6E 8C42
+300A9F6E 0040
+D00A6896 8C42
+300A6896 0040
+D00B12F6 8C42
+300B12F6 0040
+D00A5242 8C42
+300A5242 0040
+D00A6F7A 8C42
+300A6F7A 0040
+D00AB476 8C42
+300AB476 0040
+
+[Tote Feinde lösen sich nicht auf]
+D0073088 0080
+80073088 0000
+D006CFB0 0080
+8006CFB0 0000
+D0068FC4 0080
+80068FC4 0000
+D0068540 0080
+80068540 0000
+D0068E04 0080
+80068E04 0000
+D006F738 0080
+8006F738 0000
+D0071738 0080
+80071738 0000
+D0067DC0 0080
+80067DC0 0000
+D006A2D4 0080
+8006A2D4 0000
+D006B420 0080
+8006B420 0000
+
+[Y-Fix]
+80012B6C 0000
+D0061344 0010
+80061344 0000
+D00AD0CC 0010
+800AD0CC 0000
+D009A4A4 0010
+8009A4A4 0000
+D00A1878 0010
+800A1878 0000
+D009954C 0010
+8009954C 0000
+D00A10E8 0010
+800A10E8 0000
+D009DA10 0010
+8009DA10 0000
+D00A8470 0010
+800A8470 0000
+D009C3BC 0010
+8009C3BC 0000
+D009E0F4 0010
+8009E0F4 0000
+D00A25F0 0010
+800A25F0 0000
+
+[Dumme Gegner - An (Drücke Select & L2) (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+D00F7376 FEFE
+80085A62 1000
+
+[Dumme Gegner - An (Drücke Select & L2) (Dringende Verabredung)]
+D001E0D0 0003
+D00EC8A6 FEFE
+80086AB6 1000
+
+[Dumme Gegner - An (Drücke Select & L2) (Carver Medien, Hamburg)]
+D001E0D0 0002
+D00E4FAE FEFE
+800876FE 1000
+
+[Dumme Gegner - An (Drücke Select & L2) (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+D00F2F66 FEFE
+8008960E 1000
+
+[Dumme Gegner - An (Drücke Select & L2) (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+D00D7F46 FEFE
+8007D2A2 1000
+
+[Dumme Gegner - An (Drücke Select & L2) (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+D00C902E FEFE
+8007C7AE 1000
+
+[Dumme Gegner - An (Drücke Select & L2) (Marktplatz, Saigon)]
+D001E0D0 0008
+D00F70A6 FEFE
+800866C6 1000
+
+[Dumme Gegner - An (Drücke Select & L2) (Skipiste, Hokaido)]
+D001E0D0 0006
+D00DC426 FEFE
+80081FF2 1000
+
+[Dumme Gegner - An (Drücke Select & L2) (CMGN-Turm, Saigon)]
+D001E0D0 0007
+D00F0DD6 FEFE
+80086306 1000
+
+[Dumme Gegner - An (Drücke Select & L2) (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+D00E2016 FEFE
+800861F2 1000
+
+[Dumme Gegner - Aus (Drücke Select & R2) (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+D00F7376 FDFE
+80085A62 1040
+
+[Dumme Gegner - Aus (Drücke Select & R2) (Dringende Verabredung)]
+D001E0D0 0003
+D00EC8A6 FDFE
+80086AB6 1040
+
+[Dumme Gegner - Aus (Drücke Select & R2) (Carver Medien, Hamburg)]
+D001E0D0 0002
+D00E4FAE FEFE
+800876FE 1040
+
+[Dumme Gegner - Aus (Drücke Select & R2) (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+D00F2F66 FDFE
+8008960E 1040
+
+[Dumme Gegner - Aus (Drücke Select & R2) (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+D00D7F46 FDFE
+8007D2A2 1040
+
+[Dumme Gegner - Aus (Drücke Select & R2) (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+D00C902E FDFE
+8007C7AE 1040
+
+[Dumme Gegner - Aus (Drücke Select & R2) (Marktplatz, Saigon)]
+D001E0D0 0008
+D00F70A6 FDFE
+800866C6 1040
+
+[Dumme Gegner - Aus (Drücke Select & R2) (Skipiste, Hokaido)]
+D001E0D0 0006
+D00DC426 FDFE
+80081FF2 1040
+
+[Dumme Gegner - Aus (Drücke Select & R2) (CMGN-Turm, Saigon)]
+D001E0D0 0007
+D00F0DD6 FDFE
+80086306 1040
+
+[Dumme Gegner - Aus (Drücke Select & R2) (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+D00E2016 FDFE
+800861F2 1040
+
+[Dumme Gegner - Dumme Ski-fahrende Gegner (Skipiste, Hokaido)]
+D001E0D0 0006
+D00822EA 1040
+800822EA 1000
+
+[Durch Wände gehen - An (Drücke Select & Links) (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+D00F7376 FF7E
+80086306 3400
+
+[Durch Wände gehen - An (Drücke Select & Links) (Dringende Verabredung)]
+D001E0D0 0003
+D00EC8A6 FF7E
+8008735A 3400
+
+[Durch Wände gehen - An (Drücke Select & Links) (Carver Medien, Hamburg)]
+D001E0D0 0002
+D00E4FAE FF7E
+80087FA2 3400
+
+[Durch Wände gehen - An (Drücke Select & Links) (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+D00F2F66 FF7E
+80089EB2 3400
+
+[Durch Wände gehen - An (Drücke Select & Links) (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+D00D7F46 FF7E
+80034FAA 3400
+
+[Durch Wände gehen - An (Drücke Select & Links) (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+D00C902E FF7E
+800349E6 3400
+
+[Durch Wände gehen - An (Drücke Select & Links) (Marktplatz, Saigon)]
+D001E0D0 0008
+D00F70A6 FF7E
+80086F6A 3400
+
+[Durch Wände gehen - An (Drücke Select & Links) (Skipiste, Hokaido)]
+D001E0D0 0006
+D00DC426 FF7E
+8003516A 3400
+
+[Durch Wände gehen - An (Drücke Select & Links) (CMGN-Turm, Saigon)]
+D001E0D0 0007
+D00F0DD6 FF7E
+80086BAA 3400
+
+[Durch Wände gehen - An (Drücke Select & Links) (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+D00E2016 FF7E
+80035526 3400
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts) (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+D00F7376 FFDE
+80086306 0C02
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts) (Dringende Verabredung)]
+D001E0D0 0003
+D00EC8A6 FFDE
+8008735A 0C02
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts) (Carver Medien, Hamburg)]
+D001E0D0 0002
+D00E4FAE FFDE
+80087FA2 0C02
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts) (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+D00F2F66 FFDE
+80089EB2 0C02
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts) (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+D00D7F46 FFDE
+80034FAA 0C00
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts) (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+D00C902E FFDE
+800349E6 0C00
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts) (Marktplatz, Saigon)]
+D001E0D0 0008
+D00F70A6 FFDE
+80086F6A 0C02
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts) (Skipiste, Hokaido)]
+D001E0D0 0006
+D00DC426 FFDE
+8003516A 0C00
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts) (CMGN-Turm, Saigon)]
+D001E0D0 0007
+D00F0DD6 FFDE
+80086BAA 0C02
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts) (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+D00E2016 FFDE
+80035526 0C00
+
+[Gasbomben - Habe Waffe (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+301001FC 002C
+
+[Gasbomben - Nehmen zu (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+80037E9C 0001
+
+[Gasbomben - Schnelles Bombenwerfen (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+30100224 0000
+
+[Gasbomben - Unendlich (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+80100208 0063
+
+[GL 40 - Habe Waffe (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+300FBD20 002C
+
+[GL 40 - Max Munition (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBD30 0063
+
+[GL 40 - Munition nimmt zu (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+80037CC4 0001
+
+[GL 40 - Schnellfeuer (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+300FBD48 0000
+
+[GL 40 - Unendlich Munition (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBD2C 0063
+D001E0D0 0009
+800FBD2E 0063
+
+[Hypermodus - An (Drücke Select & Oben & L2) (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+D00F7376 FEEE
+30025A7C 0000
+
+[Hypermodus - An (Drücke Select & Oben & L2) (Dringende Verabredung)]
+D001E0D0 0003
+D00EC8A6 FEEE
+30025A7C 0000
+
+[Hypermodus - An (Drücke Select & Oben & L2) (Carver Medien, Hamburg)]
+D001E0D0 0002
+D00E4FAE FEEE
+30025A7C 0000
+
+[Hypermodus - An (Drücke Select & Oben & L2) (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+D00F2F66 FEEE
+30025A7C 0000
+
+[Hypermodus - An (Drücke Select & Oben & L2) (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+D00D7F46 FEEE
+30025A7C 0000
+
+[Hypermodus - An (Drücke Select & Oben & L2) (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+D00C902E FEEE
+30025A7C 0000
+
+[Hypermodus - An (Drücke Select & Oben & L2) (Marktplatz, Saigon)]
+D001E0D0 0008
+D00F70A6 FEEE
+30025A7C 0000
+
+[Hypermodus - An (Drücke Select & Oben & L2) (Skipiste, Hokaido)]
+D001E0D0 0006
+D00DC426 FEEE
+30025A7C 0000
+
+[Hypermodus - An (Drücke Select & Oben & L2) (CMGN-Turm, Saigon)]
+D001E0D0 0007
+D00F0DD6 FEEE
+30025A7C 0000
+
+[Hypermodus - An (Drücke Select & Oben & L2) (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+D00E2016 FEEE
+30025A7C 0000
+
+[Hypermodus - Aus (Drücke Select & Unten & L2) (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+D00F7376 FEBE
+30025A7C 0004
+
+[Hypermodus - Aus (Drücke Select & Unten & L2) (Dringende Verabredung)]
+D001E0D0 0003
+D00EC8A6 FEBE
+30025A7C 0004
+
+[Hypermodus - Aus (Drücke Select & Unten & L2) (Carver Medien, Hamburg)]
+D001E0D0 0002
+D00E4FAE FEBE
+30025A7C 0004
+
+[Hypermodus - Aus (Drücke Select & Unten & L2) (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+D00F2F66 FEBE
+30025A7C 0004
+
+[Hypermodus - Aus (Drücke Select & Unten & L2) (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+D00D7F46 FEBE
+30025A7C 0004
+
+[Hypermodus - Aus (Drücke Select & Unten & L2) (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+D00C902E FEBE
+30025A7C 0004
+
+[Hypermodus - Aus (Drücke Select & Unten & L2) (Marktplatz, Saigon)]
+D001E0D0 0008
+D00F70A6 FEBE
+30025A7C 0004
+
+[Hypermodus - Aus (Drücke Select & Unten & L2) (Skipiste, Hokaido)]
+D001E0D0 0006
+D00DC426 FEBE
+30025A7C 0004
+
+[Hypermodus - Aus (Drücke Select & Unten & L2) (CMGN-Turm, Saigon)]
+D001E0D0 0007
+D00F0DD6 FEBE
+30025A7C 0004
+
+[Hypermodus - Aus (Drücke Select & Unten & L2) (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+D00E2016 FEBE
+30025A7C 0004
+
+[IR-Scharfschützengewehr - Habe Waffe (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+800E0D00 002C
+
+[IR-Scharfschützengewehr - Habe Waffe (Skipiste, Hokaido)]
+D001E0D0 0006
+800E51E0 002C
+
+[IR-Scharfschützengewehr - Max Munition (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+800E0D10 0063
+
+[IR-Scharfschützengewehr - Max Munition (Skipiste, Hokaido)]
+D001E0D0 0006
+800E51F0 0063
+
+[IR-Scharfschützengewehr - Munition nimmt zu (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+800387B8 0001
+
+[IR-Scharfschützengewehr - Munition nimmt zu (Skipiste, Hokaido)]
+D001E0D0 0006
+800389F4 0001
+
+[IR-Scharfschützengewehr - Schnellfeuer (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+300E0D28 0000
+
+[IR-Scharfschützengewehr - Schnellfeuer (Skipiste, Hokaido)]
+D001E0D0 0006
+300E5208 0000
+
+[IR-Scharfschützengewehr - Unendlich Munition (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+800E0D0C 0063
+D001E0D0 0005
+800E0D0E 0063
+
+[IR-Scharfschützengewehr - Unendlich Munition (Skipiste, Hokaido)]
+D001E0D0 0006
+800E51EC 0063
+D001E0D0 0006
+800E51EE 0063
+
+[Magnethaftminen - Schnell verteilen (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+800D1E74 0000
+
+[Magnethaftminen - Unendlich (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+800D1E58 0063
+D001E0D0 0001
+800D1E5C 0063
+
+[Medipacks - Nehmen zu (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+80037DC4 0001
+
+[Medipacks - Nehmen zu (Dringende Verabredung)]
+D001E0D0 0003
+80037EBC 0001
+
+[Medipacks - Nehmen zu (Carver Medien, Hamburg)]
+D001E0D0 0002
+80037F08 0001
+
+[Medipacks - Nehmen zu (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+80038714 0001
+
+[Medipacks - Nehmen zu (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+80038F58 0001
+
+[Medipacks - Nehmen zu (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+80038A7C 0001
+
+[Medipacks - Nehmen zu (Marktplatz, Saigon)]
+D001E0D0 0008
+800381A0 0001
+
+[Medipacks - Nehmen zu (Skipiste, Hokaido)]
+D001E0D0 0006
+800391B4 0001
+
+[Medipacks - Nehmen zu (CMGN-Turm, Saigon)]
+D001E0D0 0007
+80037B90 0001
+
+[Medipacks - Nehmen zu (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+800390BC 0001
+
+[Medipacks - Unendlich]
+800F566C 0063
+D001E0D0 0003
+
+[Medipacks - Unendlich (Carver Medien, Hamburg)]
+D001E0D0 0002
+800EDEA0 0063
+
+[Medipacks - Unendlich (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBDF4 0063
+
+[Medipacks - Unendlich (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+800E0D70 0063
+
+[Medipacks - Unendlich (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+300D1EBC 0063
+
+[Medipacks - Unendlich (Marktplatz, Saigon)]
+D001E0D0 0008
+800FFE6C 0063
+
+[Medipacks - Unendlich (Skipiste, Hokaido)]
+D001E0D0 0006
+800E52B4 0063
+
+[Medipacks - Unendlich (CMGN-Turm, Saigon)]
+D001E0D0 0007
+800F9C64 0063
+
+[Medipacks - Unendlich (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+800EAEA4 0063
+
+[Medipacks - Unendlich Medipacks (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+801001A4 0063
+
+[Mission 1 - Unendlich Munition Angriffswaffe]
+800EAD78 0063
+800EAD7A 0063
+
+[Mission 1 - Unendlich Munition Scharfschützengewehr]
+800EADDC 0063
+800EADDE 0063
+
+[Mission 10 - Unendlich Munition Angriffswaffe]
+800FBCC8 0063
+800FBCCA 0063
+
+[Mission 10 - Unendlich Munition GL40]
+800FBD2C 0063
+800FBD2E 0063
+
+[Mission 10 - Unendlich Munition SMG45]
+800FBD90 0063
+800FBD92 0063
+
+[Mission 2 - Unendlich Munition Scharfschützengewehr]
+800D1DF4 0063
+800D1DF6 0063
+
+[Mission 3 - Unendlich Munition Angriffswaffe]
+800EDE14 0063
+800EDE16 0063
+
+[Mission 3 - Unendlich Munition SMG45]
+800EDE78 0063
+800EDE7A 0063
+
+[Mission 4 - Unendlich Munition Angriffswaffe]
+800F5608 0063
+800F560A 0063
+
+[Mission 5 - Unendlich Munition Angriffswaffe]
+801000DC 0063
+801000DE 0063
+
+[Mission 6 - Unendlich Munition Angriffswaffe]
+800E0CA8 0063
+800E0CAA 0063
+
+[Mission 6 - Unendlich Munition IR-Scharfschützengewehr]
+800E0D0C 0063
+800E0D0E 0063
+
+[Mission 7 - Unendlich Munition Angriffswaffe]
+800E5188 0063
+800E518A 0063
+
+[Mission 7 - Unendlich Munition Auto 9mm]
+800E53E0 0063
+800E53E2 0063
+
+[Mission 7 - Unendlich Munition IR-Scharfschützengewehr]
+800E51EC 0063
+800E51EE 0063
+
+[Mission 8 - Unendlich Munition Angriffswaffe]
+800F9B9C 0063
+800F9B9E 0063
+
+[Mission 8 - Unendlich Munition Auto 9mm]
+800F9B38 0063
+800F9B3A 0063
+
+[Mission 9 - Unendlich Munition Angriffswaffe]
+800FFE08 0063
+800FFE0A 0063
+
+[Carver Medien, Hamburg - Freigeschaltet]
+3001E286 0001
+
+[Carver Medien, Hamburg - Unendlich Panzerung]
+D001E0D0 0002
+300BA9D4 0064
+
+[Carver Medien, Hamburg - Unverwundbar]
+D001E0D0 0002
+300BA560 0001
+
+[CMGN-Turm, Saigon - Besitze Schlüssel]
+D001E0D0 0007
+800DE328 0001
+
+[CMGN-Turm, Saigon - Freigeschaltet]
+3001E28B 0001
+
+[CMGN-Turm, Saigon - Unendlich Panzerung]
+D001E0D0 0007
+300B5288 0064
+
+[CMGN-Turm, Saigon - Unverwundbar]
+D001E0D0 0007
+300B4E14 0001
+
+[Dringende Verabredung - Freigeschaltet]
+3001E287 0001
+
+[Dringende Verabredung - Unendlich Panzerung]
+D001E0D0 0003
+300B2418 0064
+
+[Dringende Verabredung - Unverwundbar]
+D001E0D0 0003
+300B1FA4 0001
+
+[Hotel Atlantic, Hamburg - Freigeschaltet]
+3001E288 0001
+
+[Hotel Atlantic, Hamburg - Unendlich Panzerung]
+D001E0D0 0004
+300BA0E4 0064
+
+[Konvoi, Schweizer Alpen - Freigeschaltet]
+3001E289 0001
+
+[Konvoi, Schweizer Alpen - Unendlich Panzerung]
+D001E0D0 0005
+300B6A0C 0064
+
+[Konvoi, Schweizer Alpen - Unverwundbar]
+D001E0D0 0005
+300B6598 0001
+
+[Marktplatz, Saigon - Freigeschaltet]
+3001E28C 0001
+
+[Marktplatz, Saigon - Unendlich Panzerung]
+D001E0D0 0008
+300B6FC0 0064
+
+[Marktplatz, Saigon - Unverwundbar]
+D001E0D0 0008
+300B64BC 0001
+
+[Skipiste, Hokaido - Freigeschaltet]
+3001E28A 0001
+
+[Skipiste, Hokaido - Unverwundbar]
+D001E0D0 0006
+300C1450 0001
+
+[Stützpunkt, Russische Grenze - Habe Skistock]
+D001E0D0 0000
+300EAEFC 002C
+
+[Stützpunkt, Russische Grenze - Unendlich Panzerung]
+D001E0D0 0000
+300C60E8 0064
+
+[Stützpunkt, Russische Grenze - Unverwundbar]
+D001E0D0 0000
+300C5C74 0001
+
+[Tarn-Boot, Ha-Long-Bucht - Freigeschaltet]
+3001E28D 0001
+
+[Tarn-Boot, Ha-Long-Bucht - Unendlich Panzerung]
+D001E0D0 0009
+300BB4BC 0064
+
+[Tarn-Boot, Ha-Long-Bucht - Unverwundbar]
+D001E0D0 0009
+300BB048 0001
+
+[Waffenmarkt, Russische Grenze - Freigeschaltet]
+3001E285 0001
+
+[Waffenmarkt, Russische Grenze - Unendlich Panzerung]
+D001E0D0 0001
+300B3140 0064
+
+[Waffenmarkt, Russische Grenze - Unverwundbar]
+D001E0D0 0001
+300B2CCC 0001
+
+[PK7 - Habe Waffe (Carver Medien, Hamburg)]
+D001E0D0 0002
+800EDCA0 EE24
+
+[PK7 - Munition nimmt zu (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+800376B8 0001
+
+[PK7 - Munition nimmt zu (Dringende Verabredung)]
+D001E0D0 0003
+80037800 0001
+
+[PK7 - Munition nimmt zu (Carver Medien, Hamburg)]
+D001E0D0 0002
+800376F8 0001
+
+[PK7 - Munition nimmt zu (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+80037EC4 0001
+
+[PK7 - Munition nimmt zu (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+800386AC 0001
+
+[PK7 - Munition nimmt zu (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+80038188 0001
+
+[PK7 - Munition nimmt zu (Marktplatz, Saigon)]
+D001E0D0 0008
+80037A94 0001
+
+[PK7 - Munition nimmt zu (Skipiste, Hokaido)]
+D001E0D0 0006
+80038770 0001
+
+[PK7 - Munition nimmt zu (CMGN-Turm, Saigon)]
+D001E0D0 0007
+80037384 0001
+
+[PK7 - Munition nimmt zu (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+80038800 0001
+
+[PK7 - Schnellfeuer (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+30100094 0000
+
+[PK7 - Schnellfeuer (Dringende Verabredung)]
+D001E0D0 0003
+300F55C0 0000
+
+[PK7 - Schnellfeuer (Carver Medien, Hamburg)]
+D001E0D0 0002
+300EDCC8 0000
+
+[PK7 - Schnellfeuer (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+300EBC80 0000
+
+[PK7 - Schnellfeuer (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+300E0C60 0000
+
+[PK7 - Schnellfeuer (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+300D1D48 0000
+
+[PK7 - Schnellfeuer (Marktplatz, Saigon)]
+D001E0D0 0008
+300FF9E8 0000
+
+[PK7 - Schnellfeuer (Skipiste, Hokaido)]
+D001E0D0 0006
+300E513A 0063
+
+[PK7 - Schnellfeuer (CMGN-Turm, Saigon)]
+D001E0D0 0007
+300F9AF0 0000
+
+[PK7 - Schnellfeuer (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+300EAD30 0000
+
+[PK7 - Unendlich Munition (Carver Medien, Hamburg)]
+D001E0D0 0002
+800EDCAC 0063
+
+[PK7 - Unendlich Munition (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBC64 0063
+
+[PK7 - Unendlich Munition (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+800E0C44 0063
+
+[PK7 - Unendlich Munition (Marktplatz, Saigon)]
+D001E0D0 0008
+800FFDA4 0063
+
+[PK7 - Unendlich Munition (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+800EAD14 0063
+
+[PK7 - Unendlich Munition PK7 (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+80100076 0063
+D001E0D0 0004
+80100078 0063
+
+[PK7 - Unendlich Munition PK7 (Dringende Verabredung)]
+D001E0D0 0003
+800F55A4 0063
+
+[PK7 - Unendlich Munition PK7 (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+800D1D2C 0063
+
+[PK7 - Unendlich Munition PK7 (Skipiste, Hokaido)]
+D001E0D0 0006
+800E5124 0063
+
+[PK7 - Unendlich Munition PK7 (CMGN-Turm, Saigon)]
+D001E0D0 0007
+800F9AD4 0063
+
+[RL66 - Habe Waffe (Marktplatz, Saigon)]
+D001E0D0 0008
+300FFEC4 002C
+
+[RL66 - Munition nimmt zu (Marktplatz, Saigon)]
+D001E0D0 0008
+80037940 0001
+
+[RL66 - Schnellfeuer (Marktplatz, Saigon)]
+D001E0D0 0008
+300FFEEC 0000
+
+[RL66 - Unendlich Munition (Marktplatz, Saigon)]
+D001E0D0 0008
+800FFED0 0063
+D001E0D0 0008
+800FFED4 0063
+
+[Scharfschützengewehr - Habe Waffe (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+800D1DE8 002C
+
+[Scharfschützengewehr - Habe Waffe (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+300EADD0 002C
+
+[Scharfschützengewehr - Max Munition (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+800D1DF8 0063
+
+[Scharfschützengewehr - Max Munition (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+800EADE0 0063
+
+[Scharfschützengewehr - Munition nimmt zu (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+80038294 0001
+
+[Scharfschützengewehr - Munition nimmt zu (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+80038918 0001
+
+[Scharfschützengewehr - Schnellfeuer (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+300D1E10 0000
+
+[Scharfschützengewehr - Schnellfeuer (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+300EADF8 0000
+
+[Scharfschützengewehr - Unendlich Munition (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+800D1DF4 0063
+D001E0D0 0001
+800D1DF6 0063
+
+[Scharfschützengewehr - Unendlich Munition (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+800EADDC 0063
+D001E0D0 0000
+800EADDE 0063
+
+[SMG 45 - Habe Waffe (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBD84 EE24
+
+[SMG 45 - Max Munition (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBD94 0063
+
+[SMG 45 - Munition nimmt zu (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+80037FC8 0001
+
+[SMG 45 - Unendlich Munition (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBD90 0063
+D001E0D0 0009
+800FBD92 0063
+
+[SMG45 - Habe Waffe (Carver Medien, Hamburg)]
+D001E0D0 0002
+800EDE6C EE24
+
+[SMG45 - Max Munition (Carver Medien, Hamburg)]
+D001E0D0 0002
+800EDD78 0063
+
+[SMG45 - Munition nimmt zu (Carver Medien, Hamburg)]
+D001E0D0 0002
+800377FC 0001
+
+[SMG45 - Unendlich Munition (Carver Medien, Hamburg)]
+D001E0D0 0002
+800EDE78 0063
+D001E0D0 0002
+800EDE7A 0063
+
+[Sturmgewehr - Habe Waffe (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+301000D0 002C
+
+[Sturmgewehr - Habe Waffe (Dringende Verabredung)]
+D001E0D0 0003
+800F55FC 002C
+
+[Sturmgewehr - Habe Waffe (Carver Medien, Hamburg)]
+D001E0D0 0002
+300EDD04 002C
+
+[Sturmgewehr - Habe Waffe (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBCBC 002C
+
+[Sturmgewehr - Habe Waffe (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+300E0C9C 002C
+
+[Sturmgewehr - Habe Waffe (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+800D1D84 002C
+
+[Sturmgewehr - Habe Waffe (Marktplatz, Saigon)]
+D001E0D0 0008
+800FFDFC 002C
+
+[Sturmgewehr - Habe Waffe (Skipiste, Hokaido)]
+D001E0D0 0006
+800E517C 002C
+
+[Sturmgewehr - Habe Waffe (CMGN-Turm, Saigon)]
+D001E0D0 0007
+300F9B90 002C
+
+[Sturmgewehr - Habe Waffe (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+300EAD6C 002C
+
+[Sturmgewehr - Max Munition (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+801000E0 0063
+
+[Sturmgewehr - Max Munition (Dringende Verabredung)]
+D001E0D0 0003
+800F560C 0063
+
+[Sturmgewehr - Max Munition (Carver Medien, Hamburg)]
+D001E0D0 0002
+800EDE18 0063
+
+[Sturmgewehr - Max Munition (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBCCC 0063
+
+[Sturmgewehr - Max Munition (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+800E0CAC 0063
+
+[Sturmgewehr - Max Munition (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+800D1D96 0063
+
+[Sturmgewehr - Max Munition (Marktplatz, Saigon)]
+D001E0D0 0008
+800FFE0C 0063
+
+[Sturmgewehr - Max Munition (Skipiste, Hokaido)]
+D001E0D0 0006
+800E518C 0063
+
+[Sturmgewehr - Max Munition (CMGN-Turm, Saigon)]
+D001E0D0 0007
+800F9BA0 0063
+
+[Sturmgewehr - Max Munition (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+800EAD7C 0063
+
+[Sturmgewehr - Munition nimmt zu (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+8003868C 0001
+
+[Sturmgewehr - Munition nimmt zu (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+8003756C 0001
+
+[Sturmgewehr - Munition nimmt zu (Dringende Verabredung)]
+D001E0D0 0003
+800376B4 0001
+
+[Sturmgewehr - Munition nimmt zu (Carver Medien, Hamburg)]
+D001E0D0 0002
+800375AC 0001
+
+[Sturmgewehr - Munition nimmt zu (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+80037B90 0001
+
+[Sturmgewehr - Munition nimmt zu (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+8003853C 0001
+
+[Sturmgewehr - Munition nimmt zu (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+80038018 0001
+
+[Sturmgewehr - Munition nimmt zu (Marktplatz, Saigon)]
+D001E0D0 0008
+8003780C 0001
+
+[Sturmgewehr - Munition nimmt zu (Skipiste, Hokaido)]
+D001E0D0 0006
+800385FC 0001
+
+[Sturmgewehr - Munition nimmt zu (CMGN-Turm, Saigon)]
+D001E0D0 0007
+80037328 0001
+
+[Sturmgewehr - Schnellfeuer (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBCE4 0000
+
+[Sturmgewehr - Schnellfeuer (Marktplatz, Saigon)]
+D001E0D0 0008
+800FFE24 0000
+
+[Sturmgewehr - Schnellfeuern (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+801000F8 0000
+
+[Sturmgewehr - Schnellfeuern (Dringende Verabredung)]
+D001E0D0 0003
+800F5624 0000
+
+[Sturmgewehr - Schnellfeuern (Carver Medien, Hamburg)]
+D001E0D0 0002
+800EDE2E 0000
+
+[Sturmgewehr - Schnellfeuern (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+800D1DA8 0000
+
+[Sturmgewehr - Schnellfeuern (Skipiste, Hokaido)]
+D001E0D0 0006
+800E51A4 0000
+
+[Sturmgewehr - Schnellfeuern (CMGN-Turm, Saigon)]
+D001E0D0 0007
+800F9AEA 0000
+
+[Sturmgewehr - Unendlich Munition (Hotel Atlantic, Hamburg)]
+D001E0D0 0004
+801000DC 0063
+D001E0D0 0004
+801000DE 0063
+
+[Sturmgewehr - Unendlich Munition (Dringende Verabredung)]
+D001E0D0 0003
+800F5608 0063
+D001E0D0 0003
+800F560A 0063
+
+[Sturmgewehr - Unendlich Munition (Carver Medien, Hamburg)]
+D001E0D0 0002
+800EDE14 0063
+D001E0D0 0002
+800EDE16 0063
+
+[Sturmgewehr - Unendlich Munition (Tarn-Boot, Ha-Long-Bucht)]
+D001E0D0 0009
+800FBCC8 0063
+D001E0D0 0009
+800FBCCA 0063
+
+[Sturmgewehr - Unendlich Munition (Konvoi, Schweizer Alpen)]
+D001E0D0 0005
+800E0CA8 0063
+D001E0D0 0005
+800E0CAA 0063
+
+[Sturmgewehr - Unendlich Munition (Waffenmarkt, Russische Grenze)]
+D001E0D0 0001
+800D1D92 0063
+D001E0D0 0001
+800D1D94 0063
+
+[Sturmgewehr - Unendlich Munition (Marktplatz, Saigon)]
+D001E0D0 0008
+800FFE08 0063
+D001E0D0 0008
+800FFE0A 0063
+
+[Sturmgewehr - Unendlich Munition (Skipiste, Hokaido)]
+D001E0D0 0006
+800E5188 0063
+D001E0D0 0006
+800E518A 0063
+
+[Sturmgewehr - Unendlich Munition (CMGN-Turm, Saigon)]
+D001E0D0 0007
+800F9B9C 0063
+D001E0D0 0007
+800F9B9E 0063
+
+[Sturmgewehr - Unendlich Munition (Stützpunkt, Russische Grenze)]
+D001E0D0 0000
+800EAD78 0063
+D001E0D0 0000
+800EAD7A 0063

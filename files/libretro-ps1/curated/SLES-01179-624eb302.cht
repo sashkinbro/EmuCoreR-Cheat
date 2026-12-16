@@ -1,0 +1,30 @@
+# Test Drive 4x4 (SLES-01179)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Test%20Drive%204x4%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Bumping into walls doesn't reduce speed]
+8001D936 1000
+
+[Checkpoint timer stopped]
+800387DE 1000
+
+[Drive through other cars]
+80020432 2400
+80020462 2400
+800204A6 2400
+
+[Drive through walls]
+8001DB32 1000
+
+[Infinite Credits]
+8006A81C FFFF
+8006A81E 00FF
+
+[Opponents don't move]
+8001C29E 2400
+
+[PAL2NTSC]
+80072B20 0000

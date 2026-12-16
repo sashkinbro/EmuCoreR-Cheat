@@ -1,0 +1,60 @@
+# Castlevania - Symphony of the Night (SLES-00524)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Castlevania%20-%20Symphony%20of%20the%20Night%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Inventory - Have Beryl Circlet]
+30097A6D 00FF
+
+[Inventory - Have Bronze Cuirass]
+30097A46 00FF
+
+[Inventory - Have Cat-Eye Circlet]
+30097A6E 00FF
+
+[Inventory - Have Circlet]
+30097A68 00FF
+
+[Inventory - Have Cloth Tunica]
+30097A44 00FF
+
+[Inventory - Have Coral Circlet]
+30097A6F 00FF
+
+[Inventory - Have Diamond Plate]
+30097A4C 00FF
+
+[Inventory - Have Gold Circlet]
+30097A69 00FF
+
+[Inventory - Have Gold Plate]
+30097A4A 00FF
+
+[Inventory - Have Hide Cuirass]
+30097A45 00FF
+
+[Inventory - Have Iron Cuirass]
+30097A47 00FF
+
+[Inventory - Have Opal Circlet]
+30097A6B 00FF
+
+[Inventory - Have Platinum Mail]
+30097A4B 00FF
+
+[Inventory - Have Ruby Circlet]
+30097A6A 00FF
+
+[Inventory - Have Silver Crown]
+30097A72 00FF
+
+[Inventory - Have Silver Plate]
+30097A49 00FF
+
+[Inventory - Have Steel Cuirass]
+30097A48 00FF
+
+[Inventory - Have Topaz Circlet]
+30097A6C 00FF

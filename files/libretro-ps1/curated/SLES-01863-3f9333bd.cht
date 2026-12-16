@@ -1,0 +1,17 @@
+# Street Fighter Alpha 3 (SLES-01863)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20Alpha%203%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D0163914 0010
+80163914 FFF0
+D0191E2C 0001
+80191E2C 0000
+
+[Hit Anywhere (Both Players)]
+80133D3C FFFF
+80133D3E FFFF

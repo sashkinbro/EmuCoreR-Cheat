@@ -1,0 +1,26 @@
+# Constructor (SLES-00927)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Constructor%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Money = 2000000 (Press L1+L2+R1)]
+D00B141C 000D
+800A35C8 88DD
+D00B141C 000D
+800FAA18 88DD
+D00B141C 000D
+800A35CA 001E
+D00B141C 000D
+800FAA1A 001E
+
+[Money = 100000 (Press L1+L2+R2)]
+D00B141C 0007
+800A35C8 86A0
+D00B141C 0007
+800A35CA 0000
+D00B141C 0007
+800FAA18 86A0
+D00B141C 0007
+800FAA1A 0000

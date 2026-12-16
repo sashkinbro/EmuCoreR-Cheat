@@ -1,0 +1,457 @@
+# TOCA Touring Car Championship (SLES-00376)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/TOCA%20Touring%20Car%20Championship%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Rev%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[1 Lap To Win (Both Modes)]
+800B6E2C 0003
+
+[1 Lap To Win (Championship Mode)]
+800B7468 0040
+
+[1 Lap To Win (Single Race Mode)]
+800B6EF4 0040
+
+[500 Race Points]
+80010480 01F4
+
+[PAL2NTSC]
+D008EA58 0008
+3008EA56 0040
+D016D294 0008
+3016D292 0040
+
+[Y-Fix]
+D0086BE0 0010
+80086BE0 0000
+D01651AC 0010
+801651AC 0000
+
+[Audi A4 - Start with 500 points]
+D0010478 0000
+80010478 01F4
+
+[Ford Mondeo / Cadillac - Start with 500 points]
+D0010484 0000
+80010484 01F4
+
+[Honda Accord - Start with 500 points]
+D0010474 0000
+80010474 01F4
+
+[Nissan Primera - Start with 500 points]
+D0010488 0000
+80010488 01F4
+
+[Peugeot 405 / Tank - Start with 500 points]
+D001048C 0000
+8001048C 01F4
+
+[Renault Laguna - Start with 500 points]
+D0010490 0000
+80010490 01F4
+
+[Start At Last Lap / Always First For - 10-lap-race]
+D00A729C 000A
+300B6E2C 000A
+
+[Start At Last Lap / Always First For - 10-lap-race (Alt)]
+D00A729C 000A
+300B6FBC 000A
+
+[Start At Last Lap / Always First For - 10-lap-race (Alt 2)]
+D00A729C 000A
+300B714C 000A
+
+[Start At Last Lap / Always First For - 10-lap-race (Alt 3)]
+D00A729C 000A
+300B72DC 000A
+
+[Start At Last Lap / Always First For - 10-lap-race (Alt 4)]
+D00A729C 000A
+300B746C 000A
+
+[Start At Last Lap / Always First For - 10-lap-race (Alt 5)]
+D00A729C 000A
+300B75FC 000A
+
+[Start At Last Lap / Always First For - 10-lap-race (Alt 6)]
+D00A729C 000A
+300B778C 000A
+
+[Start At Last Lap / Always First For - 10-lap-race (Alt 7)]
+D00A729C 000A
+300B791C 000A
+
+[Start At Last Lap / Always First For - 11-lap-race]
+D00A729C 000B
+300B6E2C 000B
+
+[Start At Last Lap / Always First For - 11-lap-race (Alt)]
+D00A729C 000B
+300B6FBC 000B
+
+[Start At Last Lap / Always First For - 11-lap-race (Alt 2)]
+D00A729C 000B
+300B714C 000B
+
+[Start At Last Lap / Always First For - 11-lap-race (Alt 3)]
+D00A729C 000B
+300B72DC 000B
+
+[Start At Last Lap / Always First For - 11-lap-race (Alt 4)]
+D00A729C 000B
+300B746C 000B
+
+[Start At Last Lap / Always First For - 11-lap-race (Alt 5)]
+D00A729C 000B
+300B75FC 000B
+
+[Start At Last Lap / Always First For - 11-lap-race (Alt 6)]
+D00A729C 000B
+300B778C 000B
+
+[Start At Last Lap / Always First For - 11-lap-race (Alt 7)]
+D00A729C 000B
+300B791C 000B
+
+[Start At Last Lap / Always First For - 12-lap-race]
+D00A729C 000C
+300B6E2C 000C
+
+[Start At Last Lap / Always First For - 12-lap-race (Alt)]
+D00A729C 000C
+300B6FBC 000C
+
+[Start At Last Lap / Always First For - 12-lap-race (Alt 2)]
+D00A729C 000C
+300B714C 000C
+
+[Start At Last Lap / Always First For - 12-lap-race (Alt 3)]
+D00A729C 000C
+300B72DC 000C
+
+[Start At Last Lap / Always First For - 12-lap-race (Alt 4)]
+D00A729C 000C
+300B746C 000C
+
+[Start At Last Lap / Always First For - 12-lap-race (Alt 5)]
+D00A729C 000C
+300B75FC 000C
+
+[Start At Last Lap / Always First For - 12-lap-race (Alt 6)]
+D00A729C 000C
+300B778C 000C
+
+[Start At Last Lap / Always First For - 12-lap-race (Alt 7)]
+D00A729C 000C
+300B791C 000C
+
+[Start At Last Lap / Always First For - 15-lap-race]
+D00A729C 000F
+300B6E2C 000F
+
+[Start At Last Lap / Always First For - 15-lap-race (Alt)]
+D00A729C 000F
+300B6FBC 000F
+
+[Start At Last Lap / Always First For - 15-lap-race (Alt 2)]
+D00A729C 000F
+300B714C 000F
+
+[Start At Last Lap / Always First For - 15-lap-race (Alt 3)]
+D00A729C 000F
+300B72DC 000F
+
+[Start At Last Lap / Always First For - 15-lap-race (Alt 4)]
+D00A729C 000F
+300B746C 000F
+
+[Start At Last Lap / Always First For - 15-lap-race (Alt 5)]
+D00A729C 000F
+300B75FC 000F
+
+[Start At Last Lap / Always First For - 15-lap-race (Alt 6)]
+D00A729C 000F
+300B778C 000F
+
+[Start At Last Lap / Always First For - 15-lap-race (Alt 7)]
+D00A729C 000F
+300B791C 000F
+
+[Start At Last Lap / Always First For - 2-lap-race]
+D00A729C 0002
+300B6E2C 0002
+
+[Start At Last Lap / Always First For - 2-lap-race (Alt)]
+D00A729C 0002
+300B6FBC 0002
+
+[Start At Last Lap / Always First For - 2-lap-race (Alt 2)]
+D00A729C 0002
+300B714C 0002
+
+[Start At Last Lap / Always First For - 2-lap-race (Alt 3)]
+D00A729C 0002
+300B72DC 0002
+
+[Start At Last Lap / Always First For - 2-lap-race (Alt 4)]
+D00A729C 0002
+300B746C 0002
+
+[Start At Last Lap / Always First For - 2-lap-race (Alt 5)]
+D00A729C 0002
+300B75FC 0002
+
+[Start At Last Lap / Always First For - 2-lap-race (Alt 6)]
+D00A729C 0002
+300B778C 0002
+
+[Start At Last Lap / Always First For - 2-lap-race (Alt 7)]
+D00A729C 0002
+300B791C 0002
+
+[Start At Last Lap / Always First For - 20-lap-race]
+D00A729C 0014
+300B6E2C 0014
+
+[Start At Last Lap / Always First For - 20-lap-race (Alt)]
+D00A729C 0014
+300B6FBC 0014
+
+[Start At Last Lap / Always First For - 20-lap-race (Alt 2)]
+D00A729C 0014
+300B714C 0014
+
+[Start At Last Lap / Always First For - 20-lap-race (Alt 3)]
+D00A729C 0014
+300B72DC 0014
+
+[Start At Last Lap / Always First For - 20-lap-race (Alt 4)]
+D00A729C 0014
+300B746C 0014
+
+[Start At Last Lap / Always First For - 20-lap-race (Alt 5)]
+D00A729C 0014
+300B75FC 0014
+
+[Start At Last Lap / Always First For - 20-lap-race (Alt 6)]
+D00A729C 0014
+300B778C 0014
+
+[Start At Last Lap / Always First For - 20-lap-race (Alt 7)]
+D00A729C 0014
+300B791C 0014
+
+[Start At Last Lap / Always First For - 3-lap-race]
+D00A729C 0003
+300B6E2C 0003
+
+[Start At Last Lap / Always First For - 3-lap-race (Alt)]
+D00A729C 0003
+300B6FBC 0003
+
+[Start At Last Lap / Always First For - 3-lap-race (Alt 2)]
+D00A729C 0003
+300B714C 0003
+
+[Start At Last Lap / Always First For - 3-lap-race (Alt 3)]
+D00A729C 0003
+300B72DC 0003
+
+[Start At Last Lap / Always First For - 3-lap-race (Alt 4)]
+D00A729C 0003
+300B746C 0003
+
+[Start At Last Lap / Always First For - 3-lap-race (Alt 5)]
+D00A729C 0003
+300B75FC 0003
+
+[Start At Last Lap / Always First For - 3-lap-race (Alt 6)]
+D00A729C 0003
+300B778C 0003
+
+[Start At Last Lap / Always First For - 3-lap-race (Alt 7)]
+D00A729C 0003
+300B791C 0003
+
+[Start At Last Lap / Always First For - 5-lap-race]
+D00A729C 0005
+300B6E2C 0005
+
+[Start At Last Lap / Always First For - 5-lap-race (Alt)]
+D00A729C 0005
+300B6FBC 0005
+
+[Start At Last Lap / Always First For - 5-lap-race (Alt 2)]
+D00A729C 0005
+300B714C 0005
+
+[Start At Last Lap / Always First For - 5-lap-race (Alt 3)]
+D00A729C 0005
+300B72DC 0005
+
+[Start At Last Lap / Always First For - 5-lap-race (Alt 4)]
+D00A729C 0005
+300B746C 0005
+
+[Start At Last Lap / Always First For - 5-lap-race (Alt 5)]
+D00A729C 0005
+300B75FC 0005
+
+[Start At Last Lap / Always First For - 5-lap-race (Alt 6)]
+D00A729C 0005
+300B778C 0005
+
+[Start At Last Lap / Always First For - 5-lap-race (Alt 7)]
+D00A729C 0005
+300B791C 0005
+
+[Start At Last Lap / Always First For - 6-lap-race]
+D00A729C 0006
+300B6E2C 0006
+
+[Start At Last Lap / Always First For - 6-lap-race (Alt)]
+D00A729C 0006
+300B6FBC 0006
+
+[Start At Last Lap / Always First For - 6-lap-race (Alt 2)]
+D00A729C 0006
+300B714C 0006
+
+[Start At Last Lap / Always First For - 6-lap-race (Alt 3)]
+D00A729C 0006
+300B72DC 0006
+
+[Start At Last Lap / Always First For - 6-lap-race (Alt 4)]
+D00A729C 0006
+300B746C 0006
+
+[Start At Last Lap / Always First For - 6-lap-race (Alt 5)]
+D00A729C 0006
+300B75FC 0006
+
+[Start At Last Lap / Always First For - 6-lap-race (Alt 6)]
+D00A729C 0006
+300B778C 0006
+
+[Start At Last Lap / Always First For - 6-lap-race (Alt 7)]
+D00A729C 0006
+300B791C 0006
+
+[Start At Last Lap / Always First For - 7-lap-race]
+D00A729C 0007
+300B6E2C 0007
+
+[Start At Last Lap / Always First For - 7-lap-race (Alt)]
+D00A729C 0007
+300B6FBC 0007
+
+[Start At Last Lap / Always First For - 7-lap-race (Alt 2)]
+D00A729C 0007
+300B714C 0007
+
+[Start At Last Lap / Always First For - 7-lap-race (Alt 3)]
+D00A729C 0007
+300B72DC 0007
+
+[Start At Last Lap / Always First For - 7-lap-race (Alt 4)]
+D00A729C 0007
+300B746C 0007
+
+[Start At Last Lap / Always First For - 7-lap-race (Alt 5)]
+D00A729C 0007
+300B75FC 0007
+
+[Start At Last Lap / Always First For - 7-lap-race (Alt 6)]
+D00A729C 0007
+300B778C 0007
+
+[Start At Last Lap / Always First For - 7-lap-race (Alt 7)]
+D00A729C 0007
+300B791C 0007
+
+[Start At Last Lap / Always First For - 8-lap-race]
+D00A729C 0008
+300B6E2C 0008
+
+[Start At Last Lap / Always First For - 8-lap-race (Alt)]
+D00A729C 0008
+300B6FBC 0008
+
+[Start At Last Lap / Always First For - 8-lap-race (Alt 2)]
+D00A729C 0008
+300B714C 0008
+
+[Start At Last Lap / Always First For - 8-lap-race (Alt 3)]
+D00A729C 0008
+300B72DC 0008
+
+[Start At Last Lap / Always First For - 8-lap-race (Alt 4)]
+D00A729C 0008
+300B746C 0008
+
+[Start At Last Lap / Always First For - 8-lap-race (Alt 5)]
+D00A729C 0008
+300B75FC 0008
+
+[Start At Last Lap / Always First For - 8-lap-race (Alt 6)]
+D00A729C 0008
+300B778C 0008
+
+[Start At Last Lap / Always First For - 8-lap-race (Alt 7)]
+D00A729C 0008
+300B791C 0008
+
+[Start At Last Lap / Always First For - 9-lap-race]
+D00A729C 0009
+300B6E2C 0009
+
+[Start At Last Lap / Always First For - 9-lap-race (Alt)]
+D00A729C 0009
+300B6FBC 0009
+
+[Start At Last Lap / Always First For - 9-lap-race (Alt 2)]
+D00A729C 0009
+300B714C 0009
+
+[Start At Last Lap / Always First For - 9-lap-race (Alt 3)]
+D00A729C 0009
+300B72DC 0009
+
+[Start At Last Lap / Always First For - 9-lap-race (Alt 4)]
+D00A729C 0009
+300B746C 0009
+
+[Start At Last Lap / Always First For - 9-lap-race (Alt 5)]
+D00A729C 0009
+300B75FC 0009
+
+[Start At Last Lap / Always First For - 9-lap-race (Alt 6)]
+D00A729C 0009
+300B778C 0009
+
+[Start At Last Lap / Always First For - 9-lap-race (Alt 7)]
+D00A729C 0009
+300B791C 0009
+
+[Unlocked - All tracks (Arcade)]
+300100B0 0009
+300100C6 0001
+
+[Unlocked - Head-over-Heels-mode]
+300100BD 0001
+
+[Unlocked - It's raining fishes]
+300100BB 0001
+
+[Vauxhall Vectra - Start with 500 points]
+D001047C 0000
+8001047C 01F4
+
+[Volvo S40 - Start with 500 points]
+D0010480 0000
+80010480 01F4

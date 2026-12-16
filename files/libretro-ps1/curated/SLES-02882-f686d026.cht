@@ -1,0 +1,16 @@
+# RayCrisis (SLES-02882)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/RayCrisis%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Invincible (Nearly) - Part 1]
+D00D4AA2 FFFD
+80000002 2312
+D00D4AA2 FFFB
+80000002 0000
+
+[Invincible (Nearly) - Part 2]
+D0000002 2312
+300D79EC 008C

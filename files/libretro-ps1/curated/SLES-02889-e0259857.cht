@@ -1,0 +1,71 @@
+# Spider-Man (SLES-02889)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Spider-Man%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Disable HUD]
+800B5CE4 0000
+
+[Display FPS]
+800B5D20 0001
+
+[Enable level select]
+800B5CF0 0001
+
+[Enable skip to restart]
+800B5CF8 0001
+
+[Have all characters]
+800A64FC FFFF
+800A64FE FFFF
+
+[Have all comics]
+800A6504 FFFF
+800A6506 FFFF
+
+[Have all costumes]
+800A64F8 FFFF
+800A64FA FFFF
+
+[Have all covers]
+800A6508 FFFF
+800A650A FFFF
+
+[Have all movies]
+800A6500 FFFF
+800A6502 FFFF
+
+[Invulnerable]
+8004B492 1000
+
+[Jameson invulnerable]
+D01AF56A 0620
+801AF56A 1000
+
+[Jump in midair (Select+X On, Select+Triangle Off)]
+D00A5EDE BFFE
+80035942 2400
+D00A5EDE EFFE
+80035942 A660
+
+[Shoot webs even when run out of them]
+8004907E 2400
+
+[Show debug info]
+800B5CFC 0001
+
+[Take objects anywhere]
+80045F42 2400
+8001E65E 1000
+8001E6B6 1000
+
+[Timer stopped]
+80066B66 2400
+
+[Unlock storyboard]
+300A64CD 0001
+
+[What if...? contest enabled]
+800B5CCC 0001

@@ -1,0 +1,65 @@
+# Croc 2 (SLES-02088)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Croc%202%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max Crystals]
+D007A1F8 0000
+8007A1F8 0064
+
+[Max Inventory (After pickup)]
+D007A1FC 0001
+8007A1FC 0009
+D007A200 0001
+8007A200 0009
+D007A204 0001
+8007A204 0009
+D007A208 0001
+8007A208 0009
+D007A20C 0001
+8007A20C 0009
+D007A210 0001
+8007A210 0009
+
+[Moonjump]
+80036B86 2400
+
+[Move in mid-air]
+80036B52 AC82
+E00757A5 0040
+80036B52 2400
+
+[Skip logos]
+D01007BC FF68
+801007BC 0008
+D01007BE 27BD
+801007BE 03E0
+
+[Take diamonds, hearts, keys anywhere]
+80008000 00D0
+80008002 8E83
+80008004 00D0
+80008006 969B
+80008008 0022
+8000800A 2401
+8000800C 0003
+8000800E 1361
+80008010 0000
+80008012 0000
+80008014 CC24
+80008016 0800
+80008018 0000
+8000801A 0000
+8000801C CC27
+8000801E 0800
+80033088 00D0
+E00757A5 0012
+80033088 2000
+8003308A 8E83
+E00757A5 0012
+8003308A 0800
+
+[You don't die if you fall from too high]
+800388EA 1000

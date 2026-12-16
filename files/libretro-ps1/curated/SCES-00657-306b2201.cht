@@ -1,0 +1,21 @@
+# Time Crisis (SCES-00657)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Time%20Crisis%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D00964C8 0010
+800964C8 0000
+D009F00A 8C42
+8009F008 0000
+D009F00A 8C42
+8009F00A 2402
+
+[Infinite Energy]
+8009788E 007E
+
+[Stop Clock]
+800527A6 1440

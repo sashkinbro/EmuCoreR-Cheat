@@ -1,0 +1,25 @@
+# Bomberman World (SCES-01078)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bomberman%20World%20%28Europe%2C%20Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Battle Mode - P1 no wins]
+30077C64 0000
+
+[Battle Mode - P2 no wins]
+30077C65 0000
+
+[Battle Mode - P3 no wins]
+30077C66 0000
+
+[Battle Mode - P4 no wins]
+30077C67 0000
+
+[Battle Mode - P5 no wins]
+80077C68 0000
+
+[Normal Game Mode - Indestructable Bomberman]
+D00CCAE2 0000
+800CCAE2 2000

@@ -1,0 +1,261 @@
+# Final Fantasy Origins - Final Fantasy (SLES-04034)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20Origins%20-%20Final%20Fantasy%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Gil]
+800BDFF8 423F
+800BDFFA 000F
+
+[Activate Crystals]
+800BE02A FFFF
+300BE02C 00BF
+
+[1HitKill during battles]
+D00C60DA A4C4
+800C60DA A4C0
+
+[GodMode during battles]
+D00C6308 FFC0
+800C6308 0008
+D00C630A 27BD
+800C630A 03E0
+D00C630E AFBE
+800C630E 2400
+
+[Gold Power P1]
+800AC278 FFFF
+
+[Gold Power P2]
+800AC290 FFFF
+
+[Infinite Energy P1]
+800AC274 1000
+
+[Infinite Energy P2]
+800AC28C 1000
+
+[Low Health P2]
+800AC28C 0000
+
+[No random battles]
+D00D2A7A 0C03
+800D2A7A 2400
+
+[Statistics - Character 1 - Infinite HP]
+800BDDEC 03E7
+
+[Statistics - Character 1 - Infinite MP (Level 1)]
+300BDDF0 0063
+
+[Statistics - Character 1 - Infinite MP (Level 2)]
+300BDDF1 0063
+
+[Statistics - Character 1 - Infinite MP (Level 3)]
+300BDDF2 0063
+
+[Statistics - Character 1 - Infinite MP (Level 4)]
+300BDDF3 0063
+
+[Statistics - Character 1 - Infinite MP (Level 5)]
+300BDDF4 0063
+
+[Statistics - Character 1 - Infinite MP (Level 6)]
+300BDDF5 0063
+
+[Statistics - Character 1 - Infinite MP (Level 7)]
+300BDDF6 0063
+
+[Statistics - Character 1 - Infinite MP (Level 8)]
+300BDDF7 0063
+
+[Statistics - Character 1 - Level 50]
+300BDDE6 0032
+
+[Statistics - Character 1 - Max Agility]
+300BDE01 0063
+
+[Statistics - Character 1 - Max Endurance]
+300BDE03 0063
+
+[Statistics - Character 1 - Max HP]
+800BDDEE 03E7
+
+[Statistics - Character 1 - Max Intelligence]
+300BDE02 0063
+
+[Statistics - Character 1 - Max Luck]
+300BDE04 0063
+
+[Statistics - Character 1 - Max MP (Level 1)]
+300BDDF8 0063
+
+[Statistics - Character 1 - Max MP (Level 2)]
+300BDDF9 0063
+
+[Statistics - Character 1 - Max MP (Level 3)]
+300BDDFA 0063
+
+[Statistics - Character 1 - Max MP (Level 4)]
+300BDDFB 0063
+
+[Statistics - Character 1 - Max MP (Level 5)]
+300BDDFC 0063
+
+[Statistics - Character 1 - Max MP (Level 6)]
+300BDDFD 0063
+
+[Statistics - Character 1 - Max MP (Level 7)]
+300BDDFE 0063
+
+[Statistics - Character 1 - Max MP (Level 8)]
+300BDDFF 0063
+
+[Statistics - Character 1 - Max Strength]
+300BDE00 0063
+
+[Statistics - Character 2 - Infinite HP]
+800BDE3C 03E7
+
+[Statistics - Character 2 - Infinite MP (Level 1)]
+300BDE40 0063
+
+[Statistics - Character 2 - Infinite MP (Level 2)]
+300BDE41 0063
+
+[Statistics - Character 2 - Infinite MP (Level 3)]
+300BDE42 0063
+
+[Statistics - Character 2 - Infinite MP (Level 4)]
+300BDE43 0063
+
+[Statistics - Character 2 - Infinite MP (Level 5)]
+300BDE44 0063
+
+[Statistics - Character 2 - Infinite MP (Level 6)]
+300BDE45 0063
+
+[Statistics - Character 2 - Infinite MP (Level 7)]
+300BDE46 0063
+
+[Statistics - Character 2 - Infinite MP (Level 8)]
+300BDE47 0063
+
+[Statistics - Character 2 - Level 50]
+300BDE36 0032
+
+[Statistics - Character 2 - Max Agility]
+300BDE51 0063
+
+[Statistics - Character 2 - Max Endurance]
+300BDE53 0063
+
+[Statistics - Character 2 - Max HP]
+800BDE3E 03E7
+
+[Statistics - Character 2 - Max Intelligence]
+300BDE52 0063
+
+[Statistics - Character 2 - Max Luck]
+300BDE54 0063
+
+[Statistics - Character 2 - Max MP (Level 1)]
+300BDE48 0063
+
+[Statistics - Character 2 - Max MP (Level 2)]
+300BDE49 0063
+
+[Statistics - Character 2 - Max MP (Level 3)]
+300BDE4A 0063
+
+[Statistics - Character 2 - Max MP (Level 4)]
+300BDE4B 0063
+
+[Statistics - Character 2 - Max MP (Level 5)]
+300BDE4C 0063
+
+[Statistics - Character 2 - Max MP (Level 6)]
+300BDE4D 0063
+
+[Statistics - Character 2 - Max MP (Level 7)]
+300BDE4E 0063
+
+[Statistics - Character 2 - Max MP (Level 8)]
+300BDE4F 0063
+
+[Statistics - Character 2 - Max Strength]
+300BDE50 0063
+
+[Statistics - Character 3 - Infinite HP]
+800BDE8C 03E7
+
+[Statistics - Character 3 - Infinite MP (Level 1)]
+300BDE90 0063
+
+[Statistics - Character 3 - Infinite MP (Level 2)]
+300BDE91 0063
+
+[Statistics - Character 3 - Infinite MP (Level 3)]
+300BDE92 0063
+
+[Statistics - Character 3 - Infinite MP (Level 4)]
+300BDE93 0063
+
+[Statistics - Character 3 - Infinite MP (Level 5)]
+300BDE94 0063
+
+[Statistics - Character 3 - Infinite MP (Level 6)]
+300BDE95 0063
+
+[Statistics - Character 3 - Infinite MP (Level 7)]
+300BDE96 0063
+
+[Statistics - Character 3 - Infinite MP (Level 8)]
+300BDE97 0063
+
+[Statistics - Character 3 - Level 50]
+300BDE86 0032
+
+[Statistics - Character 3 - Max Agility]
+300BDEA1 0063
+
+[Statistics - Character 3 - Max Endurance]
+300BDEA3 0063
+
+[Statistics - Character 3 - Max HP]
+800BDE8E 03E7
+
+[Statistics - Character 3 - Max Intelligence]
+300BDEA2 0063
+
+[Statistics - Character 3 - Max Luck]
+300BDEA4 0063
+
+[Statistics - Character 3 - Max MP (Level 1)]
+300BDE98 0063
+
+[Statistics - Character 3 - Max MP (Level 2)]
+300BDE99 0063
+
+[Statistics - Character 3 - Max MP (Level 3)]
+300BDE9A 0063
+
+[Statistics - Character 3 - Max MP (Level 4)]
+300BDE9B 0063
+
+[Statistics - Character 3 - Max MP (Level 5)]
+300BDE9C 0063
+
+[Statistics - Character 3 - Max MP (Level 6)]
+300BDE9D 0063
+
+[Statistics - Character 3 - Max MP (Level 7)]
+300BDE9E 0063
+
+[Statistics - Character 3 - Max MP (Level 8)]
+300BDE9F 0063
+
+[Statistics - Character 3 - Max Strength]
+300BDEA0 0063

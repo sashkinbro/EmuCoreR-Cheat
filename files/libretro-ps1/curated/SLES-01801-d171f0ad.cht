@@ -1,0 +1,39 @@
+# Guardian's Crusade (SLES-01801)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Guardian%27s%20Crusade%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always run instead of walking]
+D0194CB6 1440
+80194CB6 1000
+
+[Infinite and MAX PF]
+801CDBF4 7FFF
+801CDBF8 7FFF
+
+[Infinite and MAX PP]
+801CDBFE 7FFF
+801CDBFA 7FFF
+
+[Level and stats maxed out]
+801CDBFC 7FFF
+801CDBFE 7FFF
+801CDC00 7FFF
+801CDC02 7FFF
+301CDC06 00FF
+
+[MAX EXP after each battle]
+801B56B0 FFFF
+
+[MAX rubies after each battle]
+801B56B4 FFFF
+
+[Run faster]
+D0194DA2 2416
+80194DA0 0018
+
+[Walk faster]
+D0194D9A 2416
+80194D98 0012

@@ -1,0 +1,38 @@
+# Muppet Monster Adventure (SCES-03092)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Muppet%20Monster%20Adventure%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable level select]
+300AEF38 00FF
+
+[GodMode]
+800365D6 1000
+
+[If you fall into the void you don't die]
+80016D4E 2400
+
+[Jump in midair]
+80078032 AF80
+80071EA8 AF80
+
+[Skip intro logos]
+80014CAE 2400
+80017406 2400
+8001740E 2400
+80017416 2400
+
+[Take stars anywhere]
+8002F41C 0031
+8002F41E 1000
+
+[The main menu disappear and you can play with Robin]
+D00BF90A EBFF
+300B81B4 0000
+D00BF90A FFFE
+300B81B4 0006
+
+[Unlock all levels]
+300AEEAC 0001

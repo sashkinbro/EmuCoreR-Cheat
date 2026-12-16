@@ -1,0 +1,23 @@
+# Shadow Man (SLES-02281)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Shadow%20Man%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Mike/Shadow Man is invulnerable]
+80040B64 0008
+80040B66 03E0
+80040B68 2400
+
+[MoonJump v1 - RAM]
+800C1A94 0010
+E00B57B4 0001
+800C1A94 0050
+
+[MoonJump v2 - RAM]
+E00B57B4 0001
+800C1AD4 FFFF
+
+[MoonJump - Super jumps - ASM]
+8003FD68 FB00

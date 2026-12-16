@@ -1,0 +1,49 @@
+# Fifth Element, The (SCES-01285)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Fifth%20Element%2C%20The%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have All weapons]
+D00321D6 0000
+800321D6 0100
+
+[Have Contact Bombs]
+801FFF5A 0001
+
+[Have Earth Element]
+801FFF62 0001
+
+[Have Earth-Activator]
+801FFF76 0001
+
+[Have Fire Element]
+801FFF60 0001
+
+[Have Fire-Activator]
+801FFF74 0001
+
+[Have Grenades]
+801FFF82 0001
+
+[Have ???]
+801FFF6A 0001
+
+[Have ??? (Alt)]
+801FFF6E 0001
+801FFF78 0001
+
+[Have ??? (Invisible)]
+801FFF7C 0001
+801FFF7E 0001
+801FFF80 0001
+
+[Have Water Element]
+801FFF5E 0001
+
+[Have Water-Activator]
+801FFF72 0001
+
+[Have ZFX Energy Cell]
+801FFF66 0001

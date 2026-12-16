@@ -1,0 +1,22 @@
+# Test Drive Off-Road (SLES-00194)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Test%20Drive%20Off-Road%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Drive through other cars]
+80027896 1000
+
+[Drive through walls and obstacles]
+800277BE 1000
+
+[Opponents don't move]
+8002EB78 BAEA
+
+[Skip logos and intro video]
+800143CA 2400
+800143DA 1000
+
+[Skip warning]
+80014066 2400

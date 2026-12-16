@@ -1,0 +1,65 @@
+# Tetris Plus (SLES-00442)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tetris%20Plus%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Classic Tetris - L Shape Left Blocks Only]
+800C4D40 0005
+
+[Classic Tetris - L Shape Right Blocks Only]
+800C4D40 0004
+
+[Classic Tetris - Press R1 to make a square block]
+D00C861E 0008
+800C4D40 0002
+
+[Classic Tetris - Special Bonus x 10]
+800C4DB0 00FF
+
+[Classic Tetris - Square Blocks Only]
+800C4D40 0002
+
+[Classic Tetris - Straight Line Only]
+800C4D40 0001
+
+[Classic Tetris - T Shape Right Only]
+800C4D40 0003
+
+[Classic Tetris - Z Shape Left Blocks Only]
+800C4D40 0007
+
+[Classic Tetris - Z Shape Right Blocks Only]
+800C4D40 0006
+
+[Puzzle Tetris - L Shape Left Blocks Only]
+800EE1A8 0005
+
+[Puzzle Tetris - L Shape Right Blocks Only]
+800EE1A8 0004
+
+[Puzzle Tetris - Press R2 to Make a Square Block]
+D00F3582 0002
+800EE1A8 0002
+
+[Puzzle Tetris - Square Blocks Only]
+800EE1A8 0002
+
+[Puzzle Tetris - Stop Spiky Roof from Descending]
+80045866 000A
+
+[Puzzle Tetris - Stop Timer]
+800EE3A4 0000
+
+[Puzzle Tetris - Straight Line Only]
+800EE1A8 0001
+
+[Puzzle Tetris - T Shape Blocks Only]
+800EE1A8 0003
+
+[Puzzle Tetris - Z Shape Left Blocks Only]
+800EE1A8 0007
+
+[Puzzle Tetris - Z Shape Right Blocks Only]
+800EE1A8 0006

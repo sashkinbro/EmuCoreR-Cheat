@@ -1,0 +1,1036 @@
+# WWF SmackDown! 2 - Know Your Role (SLES-03251)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WWF%20SmackDown%21%202%20-%20Know%20Your%20Role%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ability Points Don't Decrease - Off (Press L1 & L2 & R1 & R2)]
+D0114EEA F0FF
+800D26BC 0132
+D0114EEA F0FF
+800D26BE 22A6
+D0114EEA F0FF
+800EAAD0 0132
+D0114EEA F0FF
+800EAAD2 A622
+
+[Ability Points Don't Decrease - On (Press R1 & R2)]
+D0114EEA F5FF
+800D26BC 0000
+D0114EEA F5FF
+800D26BE 0000
+D0114EEA F5FF
+800EB164 0001
+D0114EEA F5FF
+800EB224 0001
+D0114EEA F5FF
+800EB2E4 0001
+D0114EEA F5FF
+800EAAD0 0000
+D0114EEA F5FF
+800EAAD2 0000
+
+[Additional - 2 out of 3 falls match]
+D00963B4 0002
+8008BDB4 FFFF
+D00963B6 0002
+8008BDB4 FFFF
+
+[Additional - 30 foot tall ladder]
+D00B5976 1000
+800B5976 2600
+D00BA176 F1F0
+800BA176 E3F0
+D00BA176 F6A0
+800BA176 E8A0
+D00C6576 F1F0
+800C6576 E3F0
+D00C6576 F6A0
+800C6576 E8A0
+
+[Additional - Announcer tables as a weapon]
+D00B63BC 000D
+800B63BC 000C
+D00B67E0 000D
+800B67E0 000C
+D00E2D68 000D
+800E2D68 000C
+D00E318C 000D
+800E318C 000C
+
+[Additional - Don't need to fill slots using smackdown moves (All Players)]
+8004E24A 2800
+
+[Additional - First chop kill (all players)]
+800494B6 2800
+8004948A 2800
+80049476 2800
+80049452 2800
+
+[Additional - Hit and chop anywhere (all characters)]
+8001C600 719A
+8001C602 0800
+8001C67A 1000
+8001C6DA 2800
+
+[Additional - Hyper mode]
+80022F7E 2400
+80022EE2 1000
+80022EFE 1000
+80022F36 1000
+80022F9A 1000
+80022FAE 1000
+80023012 1000
+8006A224 0000
+8008BE1C 0000
+8008BE1E 0000
+
+[Additional - Reset time to zero (Press Select)]
+D008527E FFFE
+8008BDB4 0000
+
+[Additional - Slobber knocker table match]
+300808F0 0001
+D0096384 0002
+300A2824 0000
+D0096384 0002
+300A28E4 0000
+
+[Additional - Smackdown accessible from anywhere (all players):]
+8004E24A 2800
+8004E35A 2800
+8004E372 2800
+8004E36A 2800
+8004E2CA 2800
+
+[Additional - Stacked announcers tables]
+D008527E FBFF
+800B5ECE 0000
+D008527E FBFF
+800B5ED0 0000
+D008527E FBFF
+800B5ED2 0000
+D008527E FBFF
+800B5ED4 0000
+D008527E FBFF
+800B59C2 0000
+D008527E FBFF
+800B59C4 0000
+D008527E FBFF
+800B59C6 0000
+D008527E FBFF
+800B59C8 0000
+D008527E FBFF
+800B5978 0100
+D00B5978 0100
+800B59D6 8000
+D008527E FDFF
+800BA176 F700
+D008527E FDFF
+800C6576 F700
+D008527E FDFF
+800B5978 2000
+D008527E FDFF
+300A1264 0000
+D008527E FBFF
+300A1264 0001
+D00A1324 0001
+300A1264 0001
+D00A1324 0001
+800B5978 1200
+D00A1324 0001
+800BA176 FB50
+D00A1324 0001
+800C6576 FB50
+
+[Additional - Time automatically resets to 0]
+D008BDB4 0020
+800BBDB4 0000
+
+[Additional - Whip opponent of the top of the HIAC roof]
+D00BA23E 068E
+800BA23E 157C
+D00BA23E 157C
+800BA244 0001
+D00C663E 068E
+800C663E 157C
+D00C663E 157C
+800C6644 0001
+
+[All Hidden Entrance Movies & Music - All wrestlers]
+80093878 FFFF
+8009387A FFFF
+8009387C FFFF
+8009387E FFFF
+80093880 FFFF
+
+[Alternative - Anywhere falls]
+30096374 0001
+
+[Alternative - Cage]
+3009636F 0001
+
+[Alternative - Hell in a cell]
+3009637D 0010
+
+[Alternative - I quit]
+30096376 0001
+
+[Alternative - Iron man]
+30096373 0001
+
+[Alternative - Ladder]
+3009637B 0010
+
+[Alternative - Microphone]
+30096376 0010
+
+[Alternative - No way out]
+30096370 0010
+
+[Alternative - Slobber knocker]
+30096380 0001
+
+[Alternative - Table]
+3009637A 0010
+
+[Alternative - Tables, ladders & chairs]
+30096381 0010
+
+[Alternative - Tag team]
+30096375 0001
+
+[Always Fight A ? Match - 'Announcers table']
+D00B63BC 000D
+800B63BC 000C
+D00B67E0 000D
+800B67E0 000C
+D00E2D68 000D
+800E2D68 000C
+D00E318C 000D
+800E318C 000C
+D00A1464 0001
+80096384 0002
+D00A14E4 0001
+80096384 0002
+
+[Always Fight A ? Match - Anywhere falls]
+300808E4 0001
+
+[Always Fight A ? Match - Cage]
+300808DF 0001
+
+[Always Fight A ? Match - Casket]
+300808EA 0001
+
+[Always Fight A ? Match - Hardcore]
+300808E9 0010
+
+[Always Fight A ? Match - Hell in a cell]
+300808ED 0010
+
+[Always Fight A ? Match - I quit]
+300808EE 0001
+
+[Always Fight A ? Match - Iron man]
+300808EF 0001
+
+[Always Fight A ? Match - Ladder]
+300808EA 0010
+
+[Always Fight A ? Match - Microphone]
+300808E6 0001
+
+[Always Fight A ? Match - No way out]
+300808E0 0001
+
+[Always Fight A ? Match - Slobber knocker]
+300808F0 0001
+
+[Always Fight A ? Match - Special referee]
+300808ED 0001
+
+[Always Fight A ? Match - Tables, ladders & chairs]
+300808F1 0010
+
+[Always Fight A ? Match - Tag team]
+300808E5 0001
+
+[Anywhere Falls/TLC - Break (Press R2)]
+D008527E FDFF
+300A14A4 0001
+
+[Anywhere Falls/TLC - Unbreak (Press Select)]
+D008527E FFFE
+300A14A4 0000
+
+[Computer Controlled Wrestlers Only - P1]
+D00BA4A8 0000
+800BA378 0000
+D00BA4A8 0000
+800BA37A 0000
+
+[Computer Controlled Wrestlers Only - P2]
+D00C68A8 0000
+800C6778 0000
+D00C68A8 0000
+800C677A 0000
+
+[Computer Controlled Wrestlers Only - P3]
+D00D2CA8 0000
+800D2B78 0000
+D00D2CA8 0000
+800D2B7A 0000
+
+[Computer Controlled Wrestlers Only - P4]
+D00DF0A8 0000
+800DEF78 0000
+D00DF0A8 0000
+800DEF7A 0000
+
+[Enable - 15 minute time limit for all matches]
+8009637E 1000
+
+[Enable - Barbed wire ropes]
+8008C012 005F
+8008C014 005F
+
+[Enable - Disappearing HIAC roof (Press Select during a HIAC match)]
+D008527E FFFE
+800E0F24 0000
+D008527E FFFE
+800E2880 0000
+
+[Enable - Ken Shamrock at character select screen]
+800A148C 654B
+
+[Enable - Ken Shamrock name change]
+D008527E FFFE
+800BA556 654B
+D008527E FFFE
+800BA558 206E
+D008527E FFFE
+800BA55A 6853
+D008527E FFFE
+800BA55C 6D61
+D008527E FFFE
+800BA55E 6F72
+D008527E FFFE
+800BA560 6B63
+
+[Enable - Mega hits with/without weapons all players]
+3004C01E 000F
+
+[Enable - Never ending match]
+80096384 0000
+
+[Enable - The Big Show at character select screen]
+800A119C 6942
+
+[Enable - The Big Show name change]
+D008527E FFFE
+800A119C 6942
+D008527E FFFE
+800BA556 6942
+D008527E FFFE
+800BA558 2067
+D008527E FFFE
+800BA55A 6853
+
+[Enable - Titantron ring apron (Press Select during a match)]
+D008527E FFFE
+800A082C 0500
+
+[Enable - Weird close camera view]
+800807FE 0F00
+
+[Finishing Moves - Meter Doesn't Increase - P1]
+800BA59E 0000
+
+[Finishing Moves - Meter Doesn't Increase - P2]
+800C699E 0000
+
+[Finishing Moves - Meter Doesn't Increase - P3]
+800D2D9E 0000
+
+[Finishing Moves - Meter Doesn't Increase - P4]
+800DF19E 0000
+
+[Floating Wrestler - P1 (Press Select & L1)]
+D008527E FBFE
+800BA176 F000
+
+[Floating Wrestler - P2 (Press Select & L2)]
+D008527E FEFE
+800C6576 F000
+
+[Floating Wrestler - P3 (Press Select & R1)]
+D008527E F7FE
+800D2976 F000
+
+[Floating Wrestler - P4 (Press Select & R2)]
+D008527E FDFE
+800DED76 F000
+
+[Full Size HIAC - Backside of cage]
+D00E142A 0000
+800E142A 0700
+D00E1432 1000
+800E1432 1300
+D00E1434 1000
+800E1434 1300
+D00E1436 1000
+800E1436 1400
+
+[Full Size HIAC - Front part of cage]
+D00E0C92 0000
+800E0C92 0800
+D00E0C94 0000
+800E0C94 0300
+D00E0C9A 1000
+800E0C9A 1300
+D00E0C9C 1000
+800E0C9C 1300
+D00E0C9E 1000
+800E0C9E 1500
+
+[Full Size HIAC - Left side of cage]
+D00E16B2 0000
+800E16B2 0700
+D00E16BA 1000
+800E16BA 1400
+D00E16BC 1000
+800E16BC 1300
+D00E16BE 1000
+800E16BE 1300
+
+[Full Size HIAC - Right side of cage]
+D00E11A2 0000
+800E11A2 0700
+D00E11AA 1000
+800E11AA 1400
+D00E11AC 1000
+800E11AC 1300
+D00E11AE 1000
+800E11AE 1300
+
+[Full Size HIAC - The square on top of cage]
+D00E2882 1000
+800E2882 1700
+D00E2886 1000
+800E2886 1A00
+
+[Full Size HIAC - Top of cage]
+D00E0F22 1000
+800E0F22 1300
+D00E0F26 1000
+800E0F26 1400
+
+[Get 240 Wins In Iron Man Match - P1 (Press Select)]
+D008527E FFFE
+300963B4 00F0
+
+[Get 240 Wins In Iron Man Match - P2 (Press Select)]
+D008527E FFFE
+300963B6 00F0
+
+[Get KO'ed When Put Through Announcer Table - Harcore (all types)]
+D00A12A4 0001
+80096384 0002
+
+[Get KO'ed When Put Through Announcer Table - HIAC]
+D00A18E4 0001
+80096384 0002
+
+[Get KO'ed When Put Through Announcer Table - Ladder]
+D00A1664 0001
+80096384 0002
+
+[Get KO'ed When Put Through Announcer Table - TLC / Anywhere Falls]
+D00A14A4 0001
+80096384 0002
+
+[Get KO'ed When Put Through Announcer Table - Triple Threat / Fatal 4 Way / Iron Man / Single / Tornado Tag]
+D00A1464 0001
+80096384 0002
+
+[Hardcore (All Types) - Break (Press R2)]
+D008527E FDFF
+300A12A4 0001
+
+[Hardcore (All Types) - Unbreak (Press Select)]
+D008527E FFFE
+300A12A4 0000
+
+[HIAC - Break (Press R2)]
+D008527E FDFF
+300A18E4 0001
+
+[HIAC - Unbreak (Press Select)]
+D008527E FFFE
+300A18E4 0000
+
+[Hit And Chop Anywhere But Not Your Partner (Team Mode) - Part one]
+8001C600 719A
+8001C602 0800
+8001C67A 1000
+8001C6DA 2800
+D008527E FEFE
+8001C5FA 0C00
+D008527E FDFE
+8001C5FA 2800
+D001C5FA 0000
+8001C5FA 2800
+8001C5F8 2002
+80007F94 7F7C
+80007F96 AC02
+80007F9C 0003
+80007F9E 2417
+80007FA0 0002
+80007FA2 16E5
+80007FA8 7F80
+80007FAA AC46
+80007FB0 0002
+80007FB2 16E3
+80007FB8 7F60
+80007FBA AC47
+
+[Hit And Chop Anywhere But Not Your Partner (Team Mode) - Part three]
+8000801E 8C62
+80008024 0013
+80008026 1222
+8000802C FFF7
+8000802E 1003
+80008030 0008
+80008032 2403
+80008036 2403
+80008038 7F64
+8000803A 8C62
+80008040 0005
+80008042 1602
+80008048 7F80
+8000804A 8C62
+80008050 0008
+80008052 1222
+80008058 FFF7
+8000805A 1003
+8000805C 0008
+8000805E 2403
+80008070 0008
+80008072 03E0
+80008076 2402
+80008078 71C2
+8000807A 0800
+
+[Hit And Chop Anywhere But Not Your Partner (Team Mode) - Part two]
+80007FBC FFFF
+80007FBE 26F7
+80007FC0 0004
+80007FC2 2442
+80007FC8 FFF5
+80007FCA 06E1
+80007FD0 7F7C
+80007FD2 8C02
+80007FD4 2821
+80007FD6 00C0
+80007FD8 3021
+80007FDA 00E0
+80007FDE 00E0
+80007FE0 0008
+80007FE2 03E0
+8001B68C 1FE5
+8001B68E 0C00
+8001B692 2800
+8000800A 2403
+8000800C 7F60
+8000800E 8C62
+80008014 0005
+80008016 1602
+8000801C 7F84
+
+[Human Controlled Wrestlers Only - P1]
+D00BA4A8 0101
+800BA378 0000
+D00BA4A8 0101
+800BA37A 0000
+
+[Human Controlled Wrestlers Only - P2]
+D00C68A8 0101
+800C6778 0000
+D00C68A8 0101
+800C677A 0000
+
+[Human Controlled Wrestlers Only - P3]
+D00D2CA8 0101
+800D2B78 0000
+D00D2CA8 0101
+800D2B7A 0000
+
+[Human Controlled Wrestlers Only - P4]
+D00DF0A8 0101
+800DEF78 0000
+D00DF0A8 0101
+800DEF7A 0000
+
+[Ladder - Break (Press R2)]
+D008527E FDFF
+300A1664 0001
+
+[Ladder - Unbreak (Press Select)]
+D008527E FFFE
+300A1664 0000
+
+[Delete all rope shadows (ROM-Version 2.2 or higher required) (Press Select)]
+D008527E FFFE
+50000E08 0000
+800A4C54 0000
+
+[PAL2NTSC]
+D006AEE8 0008
+3006AEE6 0040
+D00BF350 0008
+300BF34E 0040
+
+[Players can select the same wrestler]
+D00B1B80 C6F1
+800B1B96 1000
+
+[Y-Fix]
+D0067DF0 0010
+80067DF0 0000
+D00BC208 0010
+800BC208 0000
+
+[Modify HIAC - Bigger]
+D00E0C9A 1000
+800E0C9A 1800
+D00E0C9E 1000
+800E0C9E 1800
+D00E0F22 1000
+800E0F22 1800
+D00E0F26 1000
+800E0F26 1800
+D00E11AA 1000
+800E11AA 1800
+D00E11AE 1000
+800E11AE 1800
+D00E1432 1000
+800E1432 1800
+D00E1436 1000
+800E1436 1800
+D00E16BA 1000
+800E16BA 1800
+D00E16BE 1000
+800E16BE 1800
+D00E2882 1000
+800E2882 2400
+D00E2886 1000
+800E2886 2400
+
+[Modify HIAC - Smaller]
+D00E0C9A 1000
+800E0C9A 0A00
+D00E0C9E 1000
+800E0C9E 0A00
+D00E0F22 1000
+800E0F22 0A00
+D00E0F26 1000
+800E0F26 0A00
+D00E11AA 1000
+800E11AA 0A00
+D00E11AE 1000
+800E11AE 0A00
+D00E1432 1000
+800E1432 0A00
+D00E1436 1000
+800E1436 0A00
+D00E16BA 1000
+800E16BA 0A00
+D00E16BE 1000
+800E16BE 0A00
+D00E2882 1000
+800E2882 0A00
+D00E2886 1000
+800E2886 0A00
+800E2882 0600
+800E2886 0600
+
+[Modify Table / Ladder - Big size (Press Select At Start of Match)]
+D008527E FFFE
+800B5976 1500
+D008527E FFFE
+800B5978 1500
+D008527E FFFE
+800B597A 1500
+
+[Modify Table / Ladder - Half size (Press Select At Start of Match)]
+D008527E FFFE
+800B5976 0B00
+D008527E FFFE
+800B5978 0B00
+D008527E FFFE
+800B597A 0B00
+
+[Modify Table / Ladder - Tiny (Press Select At Start of Match)]
+D008527E FFFE
+800B5976 0500
+D008527E FFFE
+800B5978 0500
+D008527E FFFE
+800B597A 0500
+
+[Neon Glowing Wrestlers - Blue]
+80080840 7000
+
+[Neon Glowing Wrestlers - Green]
+8008083E 7000
+
+[Neon Glowing Wrestlers - Orange]
+80080840 8000
+
+[Neon Glowing Wrestlers - Purple]
+8008083E 8000
+
+[One Hit Gains A Finishing Move - P2]
+300C699E 0067
+
+[One Hit Gains A Finishing Move - P3]
+300D2D9E 0067
+
+[One Hit Gains A Finishing Move - P4]
+300DF19E 0067
+
+[P1 - Enable big weapon (Press Select)]
+D008527E FFFE
+800B61BE 3000
+D008527E FFFE
+800B61C0 3000
+D008527E FFFE
+800B61C2 3000
+
+[P1 - Enable invisible weapon (Press Select)]
+D008527E FFFE
+800B61BE 0000
+D008527E FFFE
+800B61C0 0000
+D008527E FFFE
+800B61C2 0000
+
+[P1 - Enable small weapon (Press Select)]
+D008527E FFFE
+800B61BE 0600
+D008527E FFFE
+800B61C0 0600
+D008527E FFFE
+800B61C2 0600
+
+[P1 - Has 5 finishing moves (Press L1 & L2)]
+D008527E FAFF
+300BA5A0 0005
+
+[P1 - Has 5 finishing moves (Press L1 & L2) (Alt)]
+D0085280 FAFF
+300BA5A0 0005
+
+[P1 - Is CPU-controlled (Press R1 & R2)]
+D008527E F5FF
+800BA4A8 0000
+
+[P1 - Is CPU-controlled (Press R1 & R2) (Alt)]
+D0085280 F5FF
+800BA4A8 0000
+
+[P1 - P2 has no finishing moves (Press L1 & L2)]
+D008527E FAFF
+300C69A0 0000
+
+[P1 - P2 has no finishing moves (Press L1 & L2) (Alt)]
+D0085280 FAFF
+300C69A0 0000
+
+[P1 - P2 is human-controlled (Press R1 & R2)]
+D008527E F5FF
+800C68A8 0101
+
+[P1 - P2 is human-controlled (Press R1 & R2) (Alt)]
+D0085280 F5FF
+800C68A8 0101
+
+[P1 - P3 has no finishing moves (Press L1 & L2)]
+D008527E FAFF
+300D2DA0 0000
+
+[P1 - P3 has no finishing moves (Press L1 & L2) (Alt)]
+D0085280 FAFF
+300D2DA0 0000
+
+[P1 - P3 is human-controlled (Press R1 & R2)]
+D008527E F5FF
+800D2CA8 0101
+
+[P1 - P3 is human-controlled (Press R1 & R2) (Alt)]
+D0085280 F5FF
+800D2CA8 0101
+
+[P1 - P4 has no finishing moves (Press L1 & L2)]
+D008527E FAFF
+300DF1A0 0000
+
+[P1 - P4 has no finishing moves (Press L1 & L2) (Alt)]
+D0085280 FAFF
+300DF1A0 0000
+
+[P1 - P4 is human-controlled (Press R1 & R2)]
+D008527E F5FF
+800DF0A8 0101
+
+[P1 - P4 is human-controlled (Press R1 & R2) (Alt)]
+D0085280 F5FF
+800DF0A8 0101
+
+[P2 - Has 5 finishing moves (Press L1 & L2)]
+D00852A0 FAFF
+300C69A0 0005
+
+[P2 - Has 5 finishing moves (Press L1 & L2) (Alt)]
+D0085288 FAFF
+300C69A0 0005
+
+[P2 - Is CPU-controlled (Press R1 & R2)]
+D00852A0 F5FF
+800C68A8 0000
+
+[P2 - Is CPU-controlled (Press R1 & R2) (Alt)]
+D0085288 F5FF
+800C68A8 0000
+
+[P2 - P1 has no finishing moves (Press L1 & L2)]
+D00852A0 FAFF
+300BA5A0 0000
+
+[P2 - P1 has no finishing moves (Press L1 & L2) (Alt)]
+D0085288 FAFF
+300BA5A0 0000
+
+[P2 - P1 is human-controlled (Press R1 & R2)]
+D00852A0 F5FF
+800BA4A8 0101
+
+[P2 - P1 is human-controlled (Press R1 & R2) (Alt)]
+D0085288 F5FF
+800BA4A8 0101
+
+[P2 - P3 has no finishing moves (Press L1 & L2)]
+D00852A0 FAFF
+300D2DA0 0000
+
+[P2 - P3 has no finishing moves (Press L1 & L2) (Alt)]
+D0085288 FAFF
+300D2DA0 0000
+
+[P2 - P3 is human-controlled (Press R1 & R2)]
+D00852A0 F5FF
+800D2CA8 0101
+
+[P2 - P3 is human-controlled (Press R1 & R2) (Alt)]
+D0085288 F5FF
+800D2CA8 0101
+
+[P2 - P4 has no finishing moves (Press L1 & L2)]
+D00852A0 FAFF
+300DF1A0 0000
+
+[P2 - P4 has no finishing moves (Press L1 & L2) (Alt)]
+D0085288 FAFF
+300DF1A0 0000
+
+[P2 - P4 is human-controlled (Press R1 & R2)]
+D00852A0 F5FF
+800DF0A8 0101
+
+[P2 - P4 is human-controlled (Press R1 & R2) (Alt)]
+D0085288 F5FF
+800DF0A8 0101
+
+[P3 - Has 5 finishing moves (Press L1 & L2)]
+D0085290 FAFF
+300D2DA0 0005
+
+[P3 - Is CPU-controlled (Press R1 & R2)]
+D0085290 F5FF
+800D2CA8 0000
+
+[P3 - P1 has no finishing moves (Press L1 & L2)]
+D0085290 FAFF
+300BA5A0 0000
+
+[P3 - P1 is human-controlled (Press R1 & R2)]
+D0085290 F5FF
+800BA4A8 0101
+
+[P3 - P2 has no finishing moves (Press L1 & L2)]
+D0085290 FAFF
+300C69A0 0000
+
+[P3 - P2 is human-controlled (Press R1 & R2)]
+D0085290 F5FF
+800C68A8 0101
+
+[P3 - P4 has no finishing moves (Press L1 & L2)]
+D0085290 FAFF
+300DF1A0 0000
+
+[P3 - P4 is human-controlled (Press R1 & R2)]
+D0085290 F5FF
+800DF0A8 0101
+
+[P4 - Has 5 finishing moves (Press L1 & L2)]
+D0085298 FAFF
+300DF1A0 0005
+
+[P4 - Is CPU-controlled (Press R1 & R2)]
+D0085298 F5FF
+800DF0A8 0000
+
+[P4 - P1 has no finishing moves (Press L1 & L2)]
+D0085298 FAFF
+300BA5A0 0000
+
+[P4 - P1 is human-controlled (Press R1 & R2)]
+D0085298 F5FF
+800BA4A8 0101
+
+[P4 - P2 has no finishing moves (Press L1 & L2)]
+D0085298 FAFF
+300C69A0 0000
+
+[P4 - P2 is human-controlled (Press R1 & R2)]
+D0085298 F5FF
+800C68A8 0101
+
+[P4 - P3 has no finishing moves (Press L1 & L2)]
+D0085298 FAFF
+300D2DA0 0000
+
+[P4 - P3 is human-controlled (Press R1 & R2)]
+D0085298 F5FF
+800D2CA8 0101
+
+[Fight under ring (Press Select)]
+D008527E FFFE
+800BA176 0500
+D008527E FFFE
+800C6576 0500
+
+[Ring - Get back out (Press L1)]
+D008527E FBFF
+800BA176 FB50
+D008527E FBFF
+800C6576 FBF0
+
+[Ring - Get back up (Press L1)]
+D008527E FBFF
+800BA176 FB50
+
+[Hide under ring (Press Select)]
+D008527E FFFE
+800BA176 0500
+
+[Slow Motion - Off (Press Select & Down)]
+D008527E FFBE
+80019C2A 0C00
+
+[Slow Motion - On (Press Select & Up)]
+D008527E FFEE
+80019C2A 2800
+
+[Table 1 - Break (Press L2)]
+D008527E FFFE
+800A2864 0001
+
+[Table 1 - Unbreak (Press Select)]
+D008527E FEFF
+800A2864 0000
+
+[Table 2 - Break (Press R2)]
+D008527E FFFD
+800A27A4 0001
+
+[Table 2 - Unbreak (Press L1)]
+D008527E FFFB
+800A27A4 0000
+
+[Triple Threat / Fatal 4 Way / Iron Man / Single / Tornado Tag - Break table (Press R2)]
+D008527E FDFF
+300A1464 0001
+
+[Triple Threat / Fatal 4 Way / Iron Man / Single / Tornado Tag - Unbreak (Press Select)]
+D008527E FFFE
+300A1464 0000
+
+[Vanishing Wrestler - P1 (Press Select and L1)]
+D008527E FBFE
+300BA123 0000
+D008527E FBFE
+300BA125 0000
+D008527E FBFE
+300BA127 0000
+
+[Vanishing Wrestler - P2 (Press Select and L2)]
+D008527E FEFE
+300C6523 0000
+D008527E FEFE
+300C6525 0000
+D008527E FEFE
+300C6527 0000
+
+[Vanishing Wrestler - P4 (Press Select and R2)]
+D008527E FDFE
+300DED23 0000
+D008527E FDFE
+300DED25 0000
+D008527E FDFE
+300DED27 0000
+
+[Walkthrough Anything - P1 (Press Select)]
+D008527E FFFE
+800BA182 8000
+
+[Walkthrough Anything - P2 (Press Select)]
+D008527E FFFE
+800C6582 8000
+
+[Walkthrough Scenery - P1 (Press Select & L1)]
+D008527E FBFE
+800BA182 0000
+
+[Walkthrough Scenery - P2 (Press Select & L2)]
+D008527E FEFE
+800C6582 0000
+
+[Walkthrough Scenery - P3 (Press Select & R1)]
+D008527E F7FE
+800D2982 0000
+
+[Walkthrough Scenery - P4 (Press Select & R2)]
+D008527E FDFE
+800DED82 0000
+
+[Weapons Ontop of HIAC - Player 1 & 2 teleport]
+800808E8 1000
+D008527E FFFE
+800BA176 EDA4
+D008527E FBFE
+800BA176 FB50
+D008527E FFFE
+800C6576 EDA4
+D008527E FBFE
+800C6576 FB50
+
+[Weapons Ontop of HIAC - Player 1 teleports]
+800808E8 1000
+D008527E FFFE
+800BA176 EDA4
+D008527E FBFE
+800BA176 FB50

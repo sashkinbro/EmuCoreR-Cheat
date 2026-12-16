@@ -1,0 +1,10 @@
+# Jungla de Cristal Trilogia 2 - Viva Las Vegas (SLES-02750)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jungla%20de%20Cristal%20Trilogia%202%20-%20Viva%20Las%20Vegas%20%28Spain%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Tiempo Infinito En Fases De Coche]
+300FCB19 007C
+300FCB1A 0064

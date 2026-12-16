@@ -1,0 +1,26 @@
+# Nickelodeon Rugrats in Paris - The Movie (SLES-03342)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Nickelodeon%20Rugrats%20in%20Paris%20-%20The%20Movie%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 red ticket gives 999 red tickets and 999 gold tickets]
+80018EC2 2400
+80018ECA 2400
+80018ED2 2400
+80018EDC 03E7
+80018EDE 2402
+
+[No tickets are required to buy at the prize center]
+D0075C7E 1060
+80075C7E 1000
+
+[Place the jigsaw pieces anywhere, it is always correct]
+D0075C56 1444
+80075C56 1000
+D0075C54 0038
+80075C54 0005
+
+[Take red tickets anywhere]
+8001F97A 2400

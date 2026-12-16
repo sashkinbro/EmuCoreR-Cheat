@@ -1,0 +1,40 @@
+# Command & Conquer: Alarmstufe Rot: Gegenschlag (SLES-01345)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Command%20%26%20Conquer%20-%20Alarmstufe%20Rot%20-%20Gegenschlag%20%28Germany%29%20%28Disc%201%29%20%28Die%20Alliierten%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+3014F512 0040
+
+[Y-Fix]
+80151A60 0000
+
+[Y-Fix 2]
+80151AE0 0000
+80151AE4 0000
+
+[Habe alle Spezialwaffen (ROM-Version 2.2 oder höher benötigt)]
+50000802 0000
+30156B71 0001
+
+[Unendlich Geld (ROM-Version 2.2 oder höher benötigt)]
+50000402 0000
+8010339C 0000
+
+[Schneller bauen Select drücken während der Bauphase]
+D01BD298 0100
+80029850 0000
+
+[Alle Flugzeuge im Baumenü]
+30156BEB 0001
+30156BEF 0001
+
+[Komplette Karte - An (Drücke L1 Pad2)]
+D01B594C FBFF
+301B48EC 0001
+
+[Komplette Karte - Aus (Drücke R1 Pad2)]
+D01B594C F7FF
+301B48EC 0000

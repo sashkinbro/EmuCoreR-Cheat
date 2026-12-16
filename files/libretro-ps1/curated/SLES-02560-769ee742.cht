@@ -1,0 +1,85 @@
+# Parasite Eve II (SLES-02560)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Parasite%20Eve%20II%20%28Germany%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Y-Fix]
+80025EFC 0000
+
+[Zeit nimmt zu (Schiessstand)]
+D01850BC FFFF
+801850BC 0001
+
+[Max PE-Level - Feuer (ROM-Version 2.2 oder höher benötigt)]
+50000301 0000
+80073C70 0003
+
+[Max PE-Level - Wasser (ROM-Version 2.2 oder höher benötigt)]
+50000301 0000
+80073C76 0003
+
+[Max PE-Level - Alle PEs (ROM-Version 2.2 oder höher benötigt)]
+50000C01 0000
+80073C70 0003
+
+[Unendlich Inventar - Inventarplatz 1]
+800735CE 03E7
+
+[Unendlich Inventar - Inventarplatz 2]
+800735D2 03E7
+
+[Unendlich Inventar - Inventarplatz 3]
+800735D6 03E7
+
+[Unendlich Inventar - Inventarplatz 4]
+800735DA 03E7
+
+[Unendlich Inventar - Inventarplatz 5]
+800735DE 03E7
+
+[Unendlich Inventar - Inventarplatz 6]
+800735E2 03E7
+
+[Unendlich Inventar - Inventarplatz 7]
+800735E6 03E7
+
+[Unendlich Inventar - Inventarplatz 8]
+800735EA 03E7
+
+[Unendlich Inventar - Inventarplatz 9]
+800735EE 03E7
+
+[Unendlich Inventar - Inventarplatz 10]
+800735F2 03E7
+
+[Unendlich Inventar - Inventarplatz 11]
+800735F6 03E7
+
+[Unendlich Inventar - Inventarplatz 12]
+800735FA 03E7
+
+[Unendlich Inventar - Inventarplatz 13]
+800735FE 03E7
+
+[Unendlich Inventar - Inventarplatz 14]
+80073602 03E7
+
+[Unendlich Inventar - Inventarplatz 15]
+80073606 03E7
+
+[Unendlich Inventar - Inventarplatz 16]
+8007360A 03E7
+
+[Unendlich Inventar - Inventarplatz 17]
+8007360E 03E7
+
+[Unendlich Inventar - Inventarplatz 18]
+80073612 03E7
+
+[Unendlich Inventar - Inventarplatz 19]
+80073616 03E7
+
+[Unendlich Inventar - Inventarplatz 20]
+8007361A 03E7

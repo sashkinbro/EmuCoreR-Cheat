@@ -1,0 +1,89 @@
+# Phat Air - Extreme Snowboarding (SLES-01178)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Phat%20Air%20-%20Extreme%20Snowboarding%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Baby-Face - Cornering]
+8010F2A6 0050
+
+[Baby-Face - Max speed]
+8010F2A4 0050
+
+[Baby-Face - Power]
+8010F2AA 0050
+
+[Baby-Face - Recovery]
+8010F2AC 0050
+
+[Baby-Face - Technic]
+8010F2A8 0050
+
+[Cherry Boy - Cornering]
+8010F2BA 0050
+
+[Cherry Boy - Max speed]
+8010F2B8 0050
+
+[Cherry Boy - Power]
+8010F2BE 0050
+
+[Cherry Boy - Recovery]
+8010F2C0 0050
+
+[Cherry Boy - Technic]
+8010F2BC 0050
+
+[Drive Through Walls - Off (Press Select & Right)]
+D01188AA FFDE
+8004FADA 1440
+
+[Drive Through Walls - On (Press Select & Left)]
+D01188AA FF7E
+8004FADA 1000
+
+[Honey B - Cornering]
+8010F2B0 0050
+
+[Honey B - Max speed]
+8010F2AE 0050
+
+[Honey B - Power]
+8010F2B4 0050
+
+[Honey B - Recovery]
+8010F2B6 0050
+
+[Honey B - Technic]
+8010F2B2 0050
+
+[Kaiser - Cornering]
+8010F292 0050
+
+[Kaiser - Max speed]
+8010F290 0050
+
+[Kaiser - Power]
+8010F296 0050
+
+[Kaiser - Recovery]
+8010F298 0050
+
+[Kaiser - Technic]
+8010F294 0050
+
+[Spin-King - Cornering]
+8010F29C 0050
+
+[Spin-King - Max speed]
+8010F29A 0050
+
+[Spin-King - Power]
+8010F2A0 0050
+
+[Spin-King - Recovery]
+8010F2A2 0050
+
+[Spin-King - Technic]
+8010F29E 0050

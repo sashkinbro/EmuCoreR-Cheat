@@ -1,0 +1,28 @@
+# Duke Nukem - Land of the Babes (SLES-03405)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Duke%20Nukem%20-%20Land%20of%20the%20Babes%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D0059FC0 0008
+30059FBE 0040
+
+[Y-Fix]
+D005BB18 0010
+8005BB18 0000
+
+[Infinite health]
+D00CBD98 0032
+300CBD98 0000
+
+[Armor increases]
+D00E7F48 0000
+800E7F4A 2B5C
+D00CB4EC 0250
+800CB4EC 0000
+
+[Infinite oxygen]
+D008457E A602
+8008457E 0000

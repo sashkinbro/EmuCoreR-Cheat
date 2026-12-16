@@ -1,0 +1,368 @@
+# Ehrgeiz - God Bless the Ring (SLES-02111)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ehrgeiz%20-%20God%20Bless%20the%20Ring%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Arcade - All characters unlocked]
+300F50E1 00FF
+300F50E2 000B
+300F50E8 0011
+
+[Arcade - Enable all endings]
+801EF0D0 FFFF
+
+[Arcade - Enable extra costumes]
+801EF0C8 FFFF
+
+[Arcade - Hit anywhere (both players)]
+80053C96 1000
+80053F66 2400
+80053FCA 2400
+
+[Arcade - Infinite battle time]
+800F5364 18D5
+
+[Arcade - Infinite power bars (both players)]
+8003460E 2400
+
+[Arcade - Infinite time to choose character]
+300F50BE 00FF
+
+[Arcade - No hit sparks]
+D0095708 0022
+8009570A 1000
+
+[Arcade - Start with 50 seconds battle time]
+8001930C 0CB3
+8001930E 2403
+
+[Arcade - Start with 99 seconds battle time]
+8001930C 18D5
+8001930E 2403
+
+[Arcade - Start with last fight]
+D00F52F8 0000
+300F52F8 000A
+
+[Arcade - Throw opponent from anywhere on screen]
+8004E576 2400
+8004E586 1000
+8004E5B6 1000
+8004E632 1000
+
+[Arcade - Time frozen]
+800F5300 0000
+
+[Battle Beach - V/max (Press L2)]
+D01A540A FEFF
+301889F6 0005
+
+[Battle Runner - Only 1 lap to run (Press L2 & R2)]
+D01F6DAA FCFF
+300F53D4 0001
+
+[Character Modifier - ? (Tarkus) (P1)]
+300F50CC 0005
+
+[Character Modifier - ? (Tarkus) (P2)]
+300F50FC 0005
+
+[Character Modifier - Dasher Inoba (P1)]
+300F50CC 0004
+
+[Character Modifier - Dasher Inoba (P2)]
+300F50FC 0004
+
+[Character Modifier - Django (P1)]
+300F50CC 000C
+
+[Character Modifier - Django (P2)]
+300F50FC 000C
+
+[Character Modifier - Godhand (P1)]
+300F50CC 0002
+
+[Character Modifier - Godhand (P2)]
+300F50FC 0002
+
+[Character Modifier - Han Daehan (P1)]
+300F50CC 0001
+
+[Character Modifier - Han Daehan (P2)]
+300F50FC 0001
+
+[Character Modifier - Jo (P1)]
+300F50CC 0009
+
+[Character Modifier - Jo (P2)]
+300F50FC 0009
+
+[Character Modifier - Lee Shuwen (P1)]
+300F50CC 0003
+
+[Character Modifier - Lee Shuwen (P2)]
+300F50FC 0003
+
+[Character Modifier - Prince Doza (P1)]
+300F50CC 0007
+
+[Character Modifier - Prince Doza (P2)]
+300F50FC 0007
+
+[Character Modifier - Rio (P1)]
+300F50CC 0000
+
+[Character Modifier - Rio (P2)]
+300F50FC 0000
+
+[Character Modifier - Sasuke (P1)]
+300F50CC 0006
+
+[Character Modifier - Sasuke (P2)]
+300F50FC 0006
+
+[Character Modifier - Sephiroth (P1)]
+300F50CC 000D
+
+[Character Modifier - Sephiroth (P2)]
+300F50FC 000D
+
+[Character Modifier - Special Costume (P1)]
+300F50CE 0001
+
+[Character Modifier - Special Costume (P2)]
+300F50FE 0001
+
+[Character Modifier - Vincent Valentine (P1)]
+300F50CC 0011
+
+[Character Modifier - Vincent Valentine (P2)]
+300F50FC 0011
+
+[Character Modifier - YoYoYoko (P1)]
+300F50CC 0008
+
+[Character Modifier - YoYoYoko (P2)]
+300F50FC 0008
+
+[Character Modifier - Yuffie Kisaragi (P1)]
+300F50CC 0010
+
+[Character Modifier - Yuffie Kisaragi (P2)]
+300F50FC 0010
+
+[Character Modifier - Zack (P1)]
+300F50CC 0013
+
+[Character Modifier - Zack (P2)]
+300F50FC 0013
+
+[P1 - 25% health]
+D011D1AE 00B8
+3011D1AE 002E
+
+[P1 - 50% health]
+D011D1AE 00B8
+3011D1AE 005C
+
+[P1 - 75% health]
+D011D1AE 00B8
+3011D1AE 008A
+
+[P1 - All attacks hurt P2]
+80034494 8012
+80034496 3C10
+800344A4 0EA4
+800344A6 3610
+
+[P1 - Always one fight won]
+D00F52F0 0000
+300F52F0 0001
+
+[P1 - Decrease time (Press R1 & R2) (ROM-Version 2.0 or higher required)]
+D01F6DAA F5FF
+800F5364 0001
+
+[P1 - Increase time (Press L1 & L2) (ROM-Version 2.0 or higher required)]
+D01F6DAA FAFF
+800F5364 0F30
+
+[P1 - Infinite energy for special attacks]
+3011DEA6 00D0
+
+[P1 - Infinite health]
+3011D1AE 00B8
+
+[P1 - No energy for special attacks]
+3011DEA6 0000
+
+[P1 - No fight won]
+D00F52F0 0001
+300F52F0 0000
+
+[P1 - Nohealth]
+3011D1AE 0000
+
+[P2's wins count for P1]
+800199B0 52C0
+800199B2 3423
+
+[P1 - SuddenDeath]
+D011D1AE 00B8
+3011D1AE 0001
+
+[P2 - 25% health]
+D0120FC2 00B8
+30120FC2 002E
+
+[P2 - 50% health]
+D0120FC2 00B8
+30120FC2 005C
+
+[P2 - 75% health]
+D0120FC2 00B8
+30120FC2 008A
+
+[P2 - All attacks hurt P1]
+80034494 8011
+80034496 3C10
+800344A4 D090
+800344A6 3610
+
+[P2 - Always one fight won]
+D00F533C 0000
+300F533C 0001
+
+[P2 - Decrease time (Press R1 & R2) (ROM-Version 2.0 or higher required)]
+D01F6DCC F5FF
+800F5364 0001
+
+[P2 - Increase time (Press L1 & L2) (ROM-Version 2.0 or higher required)]
+D01F6DCC FAFF
+800F5364 0F30
+
+[P2 - Infinite energy for special attacks]
+30121CBA 00D0
+
+[P2 - Infinite health]
+30120FC2 00B8
+
+[P2 - No fight won]
+D00F533C 0001
+300F533C 0000
+
+[P2 - Nohealth]
+30120FC2 0000
+
+[P1's wins count for P2]
+80019974 530C
+80019976 3423
+
+[P2 - SuddenDeath]
+D0120FC2 00B8
+30120FC2 0001
+
+[Quest - Infinite money]
+801F3B34 C929
+
+[Quest - Level 255]
+301F3AB4 00FF
+
+[Quest - Max Attack (Base)]
+301F3A84 00FF
+
+[Quest - Max Attack (Current)]
+301F3A96 00FF
+
+[Quest - Max Consum. Rate (Base)]
+301F3A90 00FF
+
+[Quest - Max Consum. Rate (Current)]
+301F3AA2 00FF
+
+[Quest - Max Defense (Base)]
+301F3A86 00FF
+
+[Quest - Max Defense (Current)]
+301F3A98 00FF
+
+[Quest - Max Dexterity (Base)]
+301F3A8C 00FF
+
+[Quest - Max Dexterity (Current)]
+301F3A9E 00FF
+
+[Quest - Max EXP Gain Rate (Base)]
+301F3A92 00FF
+
+[Quest - Max Exp Gain Rate (Current)]
+301F3AA4 00FF
+
+[Quest - Max Magic Atk (Base)]
+301F3A88 00FF
+
+[Quest - Max Magic Atk (Current)]
+301F3A9A 00FF
+
+[Quest - Max Magic Def (Current)]
+301F3A9C 00FF
+
+[Quest - Max Magic Dev (Base)]
+301F3A8A 00FF
+
+[Quest - Max Magic Stones]
+801F3B5C 032A
+
+[Quest - Max Max HP (Base)]
+301F3A82 00FF
+
+[Quest - Max Max HP (Current)]
+301F3A7E 0080
+
+[Quest - Max Speed (Base)]
+301F3A8E 00FF
+
+[Quest - Max Speed (Current)]
+301F3AA0 00FF
+
+[Quest - WalkThroughWalls]
+D003D5D0 0003
+8003D5D2 1000
+
+[Stage Modifier - Airship]
+300F5404 0002
+
+[Stage Modifier - Colliseum]
+300F5404 0005
+
+[Stage Modifier - Computer]
+300F5404 000A
+
+[Stage Modifier - DigUp]
+300F5404 0006
+
+[Stage Modifier - Dome]
+300F5404 0000
+
+[Stage Modifier - Elevator]
+300F5404 0008
+
+[Stage Modifier - HongKong]
+300F5404 0003
+
+[Stage Modifier - Random]
+300F5404 000B
+
+[Stage Modifier - Roof]
+300F5404 0001
+
+[Stage Modifier - Shelter]
+300F5404 0007
+
+[Stage Modifier - Train]
+300F5404 0004
+
+[Stage Modifier - Underground]
+300F5404 0009

@@ -1,0 +1,41 @@
+# Armorines - Project S.W.A.R.M. (SLES-02726)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Armorines%20-%20Project%20S.W.A.R.M.%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alle einfrieren - An (Drücke R1 & L3)]
+D003E27A F7FD
+80056F3E 1000
+
+[Alle einfrieren - Aus (Drücke R1 & R3)]
+D003E27A F7FB
+80056F3E 1040
+
+[Alles einfrieren & durchgehen - An (Drücke R2 & L3)]
+D003E27A FDFD
+800289B2 1000
+
+[Alles einfrieren & durchgehen - Aus (Drücke R2 & R3)]
+D003E27A FDFB
+800289B2 1054
+
+[Hypermodus Spiel - An (Drücke L1 & R1)]
+D003E27A F3FF
+8001C768 0000
+
+[Hypermodus Spiel - Aus (Drücke L1 & R2)]
+D003E27A F9FF
+8001C768 0001
+
+[Keine Feinde, Kameraden & Gegenstände - An (Drücke L1 & L3)]
+D003E27A FBFD
+800287E6 1000
+
+[Keine Feinde, Kameraden & Gegenstände - Aus (Drücke L1 & R3)]
+D003E27A FBFB
+800287E6 1040
+
+[P2 - Kein Nachladen Lightbringer]
+80061104 03E7

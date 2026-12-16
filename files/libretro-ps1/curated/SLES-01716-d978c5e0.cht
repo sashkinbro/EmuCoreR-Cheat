@@ -1,0 +1,18 @@
+# Millennium Soldier - Expendable (SLES-01716)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Millennium%20Soldier%20-%20Expendable%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Ammo After Pick-Up - 1st weapon]
+80036412 3C00
+
+[Infinite Ammo After Pick-Up - Green weapon]
+800354EA 3C00
+
+[Infinite Ammo After Pick-Up - Homing-weapon]
+80036B82 3C00
+
+[Infinite Ammo After Pick-Up - Spreadshot]
+8003515E 3C00

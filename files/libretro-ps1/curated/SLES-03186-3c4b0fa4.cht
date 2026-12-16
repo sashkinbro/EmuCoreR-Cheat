@@ -1,0 +1,10 @@
+# Oro e Gloria - La Strada per El Dorado (SLES-03186)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Oro%20e%20Gloria%20-%20La%20Strada%20per%20El%20Dorado%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Pesetas In Dice Minigame]
+8009FDF0 FFFF
+8009FDF2 7FFF

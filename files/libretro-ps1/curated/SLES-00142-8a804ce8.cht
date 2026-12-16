@@ -1,0 +1,57 @@
+# Lone Soldier (SLES-00142)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Lone%20Soldier%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unendlich Vibro-Bomben - Canyon Level 1]
+801F8860 0005
+
+[Unendlich Vibro-Bomben - Canyon Level 2]
+801F792C 0005
+
+[Unendlich Vibro-Bomben - Canyon Level 3]
+801F3C08 0005
+
+[Unendlich Vibro-Bomben - Canyon Level 4]
+8019FD34 0005
+
+[Unendlich Vibro-Bomben - Dschungel Level 1]
+801E9D10 0005
+
+[Unendlich Vibro-Bomben - Dschungel Level 2]
+801F2910 0005
+
+[Unendlich Vibro-Bomben - Dschungel Level 3]
+801C8CCC 0005
+
+[Unendlich Vibro-Bomben - Dschungel Level 4]
+801DBC6C 0005
+
+[Unendlich Vibro-Bomben - Dschungel Level 5]
+8019C688 0005
+
+[Unendlich Vibro-Bomben - Raumschiff Level 1]
+801FAB8C 0005
+
+[Unendlich Vibro-Bomben - Raumschiff Level 2]
+801E64E8 0005
+
+[Unendlich Vibro-Bomben - Raumschiff Level 3]
+801FA180 0005
+
+[Unendlich Vibro-Bomben - Raumschiff Level 4]
+80194758 0005
+
+[Unendlich Vibro-Bomben - Stadt Level 1]
+801F39E4 0005
+
+[Unendlich Vibro-Bomben - Stadt Level 2]
+801F4984 0005
+
+[Unendlich Vibro-Bomben - Stadt Level 3]
+801F75BC 0005
+
+[Unendlich Vibro-Bomben - Stadt Level 4]
+801E3B2C 0005

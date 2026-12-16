@@ -1,0 +1,56 @@
+# Resident Evil - Survivor (SLES-02732)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Resident%20Evil%20-%20Survivor%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) Mod-Chip Protection Bypass]
+D001713E 1040
+8001713E 1000
+
+[(M) PAL to NTSC]
+C1000000 0000
+D005B32C 0001
+8005B32C 0000
+
+[Have All Files]
+50000D01 0001
+300B4018 0000
+300B4025 00FF
+
+[Have All Guns, Ammo, & Recovery Items + Inf. Ammo]
+E00A8A70 0002
+300A8A70 000F
+50000908 0001
+800AF9B0 0000
+50000908 0000
+800AF9B2 0009
+50000908 0000
+800AF9B6 FFFF
+50000608 0001
+800AF9F8 000A
+50000608 0000
+800AF9FA FFFF
+50000A08 0001
+800AFBB0 0014
+E00B4DE8 0000
+300B4DE8 000A
+
+[Inf. Ammo / No Reload]
+D006FD9A 2462
+8006FD98 0000
+
+[Inf. Credits]
+300B623C 0009
+
+[Total Hit Rate = 100%]
+80063438 03E7
+8006343C 03E7
+
+[Total Kills = 999]
+80063440 03E7
+
+[Total Time = 00:00]
+80063444 0000
+80063446 0000

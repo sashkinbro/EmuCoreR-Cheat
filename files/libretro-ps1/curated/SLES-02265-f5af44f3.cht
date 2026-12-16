@@ -1,0 +1,49 @@
+# Xena - Warrior Princess (SLES-02265)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Xena%20-%20Warrior%20Princess%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+800756B2 A600
+
+[Always have chakram power]
+800FAFD8 0001
+800F1620 0001
+
+[Always have the invincibility power]
+800FB020 0001
+800F1622 0001
+
+[Disable enemy AI - except for bosses]
+8001F576 1000
+
+[Invincibility cheat always active]
+80036C5E 2400
+
+[Moonjump]
+8003A964 1023
+8003A966 0056
+E00F04C1 0004
+8003A964 FF93
+E00F04C1 0004
+8003A966 2442
+
+[No damage if you fall from very high]
+8003AC3A 2400
+
+[Open doors even without keys]
+80024E02 2400
+
+[Skip logos and intro]
+800EC9B4 0000
+800EC9B6 0000
+800ECA40 0000
+800ECA42 0000
+800ECA14 0000
+800ECA16 0000
+
+[Xena always invulnerable]
+800EFC0A 01C2
+300EFC24 0001

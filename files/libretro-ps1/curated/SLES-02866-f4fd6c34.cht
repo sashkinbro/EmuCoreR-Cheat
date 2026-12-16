@@ -1,0 +1,722 @@
+# X-Men - Mutant Academy (SLES-02866)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-Men%20-%20Mutant%20Academy%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Akademie - Zeit nimmt zu]
+D002F478 FFFF
+8002F478 0001
+
+[Cyclops - Fortschritt 100 %]
+300BCD78 0064
+
+[Cyclops - Geduckte Attacken 100 %]
+800BCD28 0064
+
+[Cyclops - Gesamtwertung A]
+300BCD1D 0000
+
+[Cyclops - Gesamtwertung A (Alt)]
+300BCD2D 0000
+
+[Cyclops - Gesamtwertung A (Alt 2)]
+300BCD3D 0000
+
+[Cyclops - Gesamtwertung A (Alt 3)]
+300BCD4D 0000
+
+[Cyclops - Gesamtwertung A (Alt 4)]
+300BCD57 0000
+
+[Cyclops - Gesamtwertung A (Alt 5)]
+300BCD6D 0000
+
+[Cyclops - Spezialattacken 100 %]
+800BCD52 0064
+
+[Cyclops - Sprungattacken 100 %]
+800BCD38 0064
+
+[Cyclops - Stehende Attacken 100 %]
+800BCD18 0064
+
+[Cyclops - Superattacken 100 %]
+800BCD68 0064
+
+[Cyclops - Wertung A]
+300BCD1B 0000
+
+[Cyclops - Wertung A (Alt)]
+300BCD2B 0000
+
+[Cyclops - Wertung A (Alt 2)]
+300BCD3B 0064
+
+[Cyclops - Wertung A (Alt 3)]
+300BCD4B 0064
+
+[Cyclops - Wertung A (Alt 4)]
+300BCD55 0064
+
+[Cyclops - Wertung A (Alt 5)]
+300BCD6B 0064
+
+[Cyclops - Wertung insgesamt : A]
+300BCD77 0000
+
+[Cyclops - Wuerfe 100 %]
+800BCD48 0064
+
+[Beide Kämpfer unverwundbar]
+D0015578 FFFF
+30015574 0000
+
+[PAL2NTSC]
+8009D25C 0000
+
+[Wer zuerst trifft, gewinnt]
+D0015578 FFFF
+80015564 0000
+D0015578 FFFF
+80015566 3403
+
+[Y-Fix]
+80079280 0000
+
+[Zeit nimmt zu]
+D002F2E0 FFFF
+8002F2E0 0001
+
+[Gambit - Fortschritt 100 %]
+300BCE3C 0064
+
+[Gambit - Geduckte Attacken 100 %]
+800BCDEC 0064
+
+[Gambit - Gesamtwertung A]
+300BCDE1 0000
+
+[Gambit - Gesamtwertung A (Alt)]
+300BCDF1 0000
+
+[Gambit - Gesamtwertung A (Alt 2)]
+300BCE01 0000
+
+[Gambit - Gesamtwertung A (Alt 3)]
+300BCE11 0000
+
+[Gambit - Gesamtwertung A (Alt 4)]
+300BCE1B 0000
+
+[Gambit - Gesamtwertung A (Alt 5)]
+300BCE31 0000
+
+[Gambit - Spezialattacken 100 %]
+800BCE16 0064
+
+[Gambit - Sprungattacken 100 %]
+800BCDFC 0064
+
+[Gambit - Stehende Attacken 100 %]
+800BCDDC 0064
+
+[Gambit - Superattacken 100 %]
+800BCE2C 0064
+
+[Gambit - Wertung A]
+300BCDDF 0000
+
+[Gambit - Wertung A (Alt)]
+300BCDEF 0000
+
+[Gambit - Wertung A (Alt 2)]
+300BCDFF 0000
+
+[Gambit - Wertung A (Alt 3)]
+300BCE0F 0000
+
+[Gambit - Wertung A (Alt 4)]
+300BCE19 0000
+
+[Gambit - Wertung A (Alt 5)]
+300BCE2F 0000
+
+[Gambit - Wertung insgesamt : A]
+300BCE3B 0000
+
+[Gambit - Wuerfe 100 %]
+800BCE0C 0064
+
+[Magneto - Fortschritt 100 %]
+300BD0EA 0064
+
+[Magneto - Geduckte Attacken 100 %]
+800BD09A 0064
+
+[Magneto - Gesamtwertung A]
+300BD08F 0000
+
+[Magneto - Gesamtwertung A (Alt)]
+300BD09F 0000
+
+[Magneto - Gesamtwertung A (Alt 2)]
+300BD0AF 0000
+
+[Magneto - Gesamtwertung A (Alt 3)]
+300BD0BF 0000
+
+[Magneto - Gesamtwertung A (Alt 4)]
+300BD0C9 0000
+
+[Magneto - Gesamtwertung A (Alt 5)]
+300BD0DF 0000
+
+[Magneto - Spezialattacken 100 %]
+800BD0C4 0064
+
+[Magneto - Sprungattacken 100 %]
+800BD0AA 0064
+
+[Magneto - Stehende Attacken 100 %]
+800BD08A 0064
+
+[Magneto - Superattacken 100 %]
+800BD0DA 0064
+
+[Magneto - Wertung A]
+300BD08D 0000
+
+[Magneto - Wertung A (Alt)]
+300BD09D 0000
+
+[Magneto - Wertung A (Alt 2)]
+300BD0AD 0000
+
+[Magneto - Wertung A (Alt 3)]
+300BD0BD 0000
+
+[Magneto - Wertung A (Alt 4)]
+300BD0C7 0000
+
+[Magneto - Wertung A (Alt 5)]
+300BD0DD 0000
+
+[Magneto - Wertung insgesamt : A]
+300BD0E9 0000
+
+[Magneto - Wuerfe 100 %]
+800BD0BA 0064
+
+[Mystique - Fortschritt 100 %]
+300BD026 0064
+
+[Mystique - Geduckte Attacken 100 %]
+800BCFD6 0064
+
+[Mystique - Gesamtwertung A]
+300BCFCB 0000
+
+[Mystique - Gesamtwertung A (Alt)]
+300BCFDB 0000
+
+[Mystique - Gesamtwertung A (Alt 2)]
+300BCFEB 0000
+
+[Mystique - Gesamtwertung A (Alt 3)]
+300BCFFB 0000
+
+[Mystique - Gesamtwertung A (Alt 4)]
+300BD005 0000
+
+[Mystique - Gesamtwertung A (Alt 5)]
+300BD01B 0000
+
+[Mystique - Spezialattacken 100 %]
+800BD000 0064
+
+[Mystique - Sprungattacken 100 %]
+800BCFE6 0064
+
+[Mystique - Stehende Attacken 100 %]
+800BCFC6 0064
+
+[Mystique - Superattacken 100 %]
+800BD016 0064
+
+[Mystique - Wertung A]
+300BCFC9 0000
+
+[Mystique - Wertung A (Alt)]
+300BCFD9 0000
+
+[Mystique - Wertung A (Alt 2)]
+300BCFE9 0000
+
+[Mystique - Wertung A (Alt 3)]
+300BCFF9 0000
+
+[Mystique - Wertung A (Alt 4)]
+300BD003 0000
+
+[Mystique - Wertung A (Alt 5)]
+300BD019 0000
+
+[Mystique - Wertung insgesamt : A]
+300BD025 0000
+
+[Mystique - Wuerfe 100 %]
+800BCFF6 0064
+
+[P1 - 25% Energie]
+D009FDF4 B400
+8009FDF4 2D00
+
+[P1 - 50% Energie]
+D009FDF4 B400
+8009FDF4 5A00
+
+[P1 - 75% Energie]
+D009FDF4 B400
+8009FDF4 8700
+
+[P1 - Braucht nur einen Sieg pro Runde]
+D009FEC0 0000
+8009FEC0 0001
+
+[P1 - Kein Extremsuper-Meter]
+8009FED4 0000
+
+[P1 - Kein Megasuper-Meter]
+8009FED2 0000
+
+[P1 - Kein Super-Meter]
+8009FED0 0000
+
+[P1 - SuddenDeath]
+D109FDF4 B400
+8009FDF4 0000
+
+[P1 - Unendlich Energie]
+50000202 0000
+8009FDF4 BB80
+
+[P1 - Unendlich Extremsuper-Meter]
+8009FED4 2A00
+
+[P1 - Unendlich Megasuper-Meter]
+8009FED2 1E00
+
+[P1 - Unendlich Super-Meter]
+8009FED0 1400
+
+[P1 - Verliert nie]
+800A0494 0000
+
+[P2 - 25% Energie]
+D00A03C8 B400
+800A03C8 2D00
+
+[P2 - 50% Energie]
+D00A03C8 B400
+800A03C8 5A00
+
+[P2 - 75% Energie]
+D00A03C8 B400
+800A03C8 8700
+
+[P2 - Braucht nur einen Sieg pro Runde]
+D00A0494 0000
+800A0494 0001
+
+[P2 - Kein Extremsuper-Meter]
+800A04A8 0000
+
+[P2 - Kein Megasuper-Meter]
+800A04A6 0000
+
+[P2 - Kein Super-Meter]
+800A04A4 0000
+
+[Keine Konter P2]
+800A04AC 0003
+
+[Unendlich Energie P2]
+50000202 0000
+800A03C8 BB80
+
+[P2 - Unendlich Extremsuper-Meter]
+800A04A8 2A00
+
+[Unendlich Konter P2]
+800A04AC 0000
+
+[P2 - Unendlich Megasuper-Meter]
+800A04A6 1E00
+
+[P2 - Unendlich Super-Meter]
+800A04A4 1400
+
+[P2 - Verliert nie]
+8009FEC0 0000
+
+[Phoenix - Fortschritt 100 %]
+300BCF62 0064
+
+[Phoenix - Geduckte Attacken 100 %]
+800BCF12 0064
+
+[Phoenix - Gesamtwertung A]
+300BCF07 0000
+
+[Phoenix - Gesamtwertung A (Alt)]
+300BCF17 0000
+
+[Phoenix - Gesamtwertung A (Alt 2)]
+300BCF27 0000
+
+[Phoenix - Gesamtwertung A (Alt 3)]
+300BCF37 0000
+
+[Phoenix - Gesamtwertung A (Alt 4)]
+300BCF41 0000
+
+[Phoenix - Gesamtwertung A (Alt 5)]
+300BCF57 0000
+
+[Phoenix - Spezialattacken 100 %]
+800BCF3C 0064
+
+[Phoenix - Sprungattacken 100 %]
+800BCF22 0064
+
+[Phoenix - Stehende Attacken 100 %]
+800BCF02 0064
+
+[Phoenix - Superattacken 100 %]
+800BCF52 0064
+
+[Phoenix - Wertung A]
+300BCF05 0000
+
+[Phoenix - Wertung A (Alt)]
+300BCF15 0000
+
+[Phoenix - Wertung A (Alt 2)]
+300BCF25 0000
+
+[Phoenix - Wertung A (Alt 3)]
+300BCF35 0000
+
+[Phoenix - Wertung A (Alt 4)]
+300BCF3F 0000
+
+[Phoenix - Wertung A (Alt 5)]
+300BCF55 0000
+
+[Phoenix - Wertung insgesamt : A]
+300BCF61 0000
+
+[Phoenix - Wuerfe 100 %]
+800BCF32 0064
+
+[Sabretooth - Fortschritt 100 %]
+300BD088 0064
+
+[Sabretooth - Geduckte Attacken 100 %]
+800BD038 0064
+
+[Sabretooth - Gesamtwertung A]
+300BD02D 0000
+
+[Sabretooth - Gesamtwertung A (Alt)]
+300BD03D 0000
+
+[Sabretooth - Gesamtwertung A (Alt 2)]
+300BD04D 0000
+
+[Sabretooth - Gesamtwertung A (Alt 3)]
+300BD05D 0000
+
+[Sabretooth - Gesamtwertung A (Alt 4)]
+300BD067 0000
+
+[Sabretooth - Gesamtwertung A (Alt 5)]
+300BD07D 0000
+
+[Sabretooth - Spezialattacken 100 %]
+800BD062 0064
+
+[Sabretooth - Sprungattacken 100 %]
+800BD048 0064
+
+[Sabretooth - Stehende Attacken 100 %]
+800BD028 0064
+
+[Sabretooth - Superattacken 100 %]
+800BD078 0064
+
+[Sabretooth - Wertung A]
+300BD02B 0000
+
+[Sabretooth - Wertung A (Alt)]
+300BD03B 0000
+
+[Sabretooth - Wertung A (Alt 2)]
+300BD04B 0000
+
+[Sabretooth - Wertung A (Alt 3)]
+300BD05B 0000
+
+[Sabretooth - Wertung A (Alt 4)]
+300BD065 0000
+
+[Sabretooth - Wertung A (Alt 5)]
+300BD07B 0000
+
+[Sabretooth - Wertung insgesamt : A]
+300BD087 0000
+
+[Sabretooth - Wuerfe 100 %]
+800BD058 0064
+
+[The Beast - Fortschritt 100 %]
+300BCF00 0064
+
+[The Beast - Geduckte Attacken 100 %]
+800BCEB0 0064
+
+[The Beast - Gesamtwertung A]
+300BCEA5 0000
+
+[The Beast - Gesamtwertung A (Alt)]
+300BCEB5 0000
+
+[The Beast - Gesamtwertung A (Alt 2)]
+300BCEC5 0000
+
+[The Beast - Gesamtwertung A (Alt 3)]
+300BCED5 0000
+
+[The Beast - Gesamtwertung A (Alt 4)]
+300BCEDF 0000
+
+[The Beast - Gesamtwertung A (Alt 5)]
+300BCEF5 0000
+
+[The Beast - Spezialattacken 100 %]
+800BCEDA 0064
+
+[The Beast - Sprungattacken 100 %]
+800BCEC0 0064
+
+[The Beast - Stehende Attacken 100 %]
+800BCEA0 0064
+
+[The Beast - Superattacken 100 %]
+800BCEF0 0064
+
+[The Beast - Wertung A]
+300BCEA3 0000
+
+[The Beast - Wertung A (Alt)]
+300BCEB3 0000
+
+[The Beast - Wertung A (Alt 2)]
+300BCEC3 0000
+
+[The Beast - Wertung A (Alt 3)]
+300BCED3 0000
+
+[The Beast - Wertung A (Alt 4)]
+300BCEDD 0000
+
+[The Beast - Wertung A (Alt 5)]
+300BCEF3 0000
+
+[The Beast - Wertung insgesamt : A]
+300BCEFF 0000
+
+[The Beast - Wuerfe 100 %]
+800BCED0 0064
+
+[The Storm - Fortschritt 100 %]
+300BCE9E 0064
+
+[The Storm - Geduckte Attacken 100 %]
+800BCE4E 0064
+
+[The Storm - Gesamtwertung A]
+300BCE43 0000
+
+[The Storm - Gesamtwertung A (Alt)]
+300BCE53 0000
+
+[The Storm - Gesamtwertung A (Alt 2)]
+300BCE63 0000
+
+[The Storm - Gesamtwertung A (Alt 3)]
+300BCE73 0000
+
+[The Storm - Gesamtwertung A (Alt 4)]
+300BCE7D 0000
+
+[The Storm - Gesamtwertung A (Alt 5)]
+300BCE93 0000
+
+[The Storm - Spezialattacken 100 %]
+800BCE78 0064
+
+[The Storm - Sprungattacken 100 %]
+800BCE5E 0064
+
+[The Storm - Stehende Attacken 100 %]
+800BCE3E 0064
+
+[The Storm - Superattacken 100 %]
+800BCE8E 0064
+
+[The Storm - Wertung A]
+300BCE41 0000
+
+[The Storm - Wertung A (Alt)]
+300BCE51 0000
+
+[The Storm - Wertung A (Alt 2)]
+300BCE61 0000
+
+[The Storm - Wertung A (Alt 3)]
+300BCE71 0000
+
+[The Storm - Wertung A (Alt 4)]
+300BCE7B 0000
+
+[The Storm - Wertung A (Alt 5)]
+300BCE91 0000
+
+[The Storm - Wertung insgesamt : A]
+300BCE9D 0000
+
+[The Storm - Wuerfe 100 %]
+800BCE6E 0064
+
+[The Toad - Fortschritt 100 %]
+300BCFC4 0064
+
+[The Toad - Geduckte Attacken 100 %]
+800BCF74 0064
+
+[The Toad - Gesamtwertung A]
+300BCF69 0000
+
+[The Toad - Gesamtwertung A (Alt)]
+300BCF79 0000
+
+[The Toad - Gesamtwertung A (Alt 2)]
+300BCF89 0000
+
+[The Toad - Gesamtwertung A (Alt 3)]
+300BCF99 0000
+
+[The Toad - Gesamtwertung A (Alt 4)]
+300BCFA3 0000
+
+[The Toad - Gesamtwertung A (Alt 5)]
+300BCFB9 0000
+
+[The Toad - Spezialattacken 100 %]
+800BCF9E 0064
+
+[The Toad - Sprungattacken 100 %]
+800BCF84 0064
+
+[The Toad - Stehende Attacken 100 %]
+800BCF64 0064
+
+[The Toad - Superattacken 100 %]
+800BCFB4 0064
+
+[The Toad - Wertung A]
+300BCF67 0000
+
+[The Toad - Wertung A (Alt)]
+300BCF77 0000
+
+[The Toad - Wertung A (Alt 2)]
+300BCF87 0000
+
+[The Toad - Wertung A (Alt 3)]
+300BCF97 0000
+
+[The Toad - Wertung A (Alt 4)]
+300BCFA1 0000
+
+[The Toad - Wertung A (Alt 5)]
+300BCFB7 0000
+
+[The Toad - Wertung insgesamt : A]
+300BCFC3 0000
+
+[The Toad - Wuerfe 100 %]
+800BCF94 0064
+
+[Wolverine - Fortschritt 100 %]
+300BCDDA 0064
+
+[Wolverine - Geduckte Attacken 100 %]
+800BCD8A 0064
+
+[Wolverine - Gesamtwertung A]
+300BCD7F 0000
+
+[Wolverine - Gesamtwertung A (Alt)]
+300BCD8F 0000
+
+[Wolverine - Gesamtwertung A (Alt 2)]
+300BCD9F 0000
+
+[Wolverine - Gesamtwertung A (Alt 3)]
+300BCDAF 0000
+
+[Wolverine - Gesamtwertung A (Alt 4)]
+300BCDB9 0000
+
+[Wolverine - Gesamtwertung A (Alt 5)]
+300BCDCF 0000
+
+[Wolverine - Spezialattacken 100 %]
+800BCDB4 0064
+
+[Wolverine - Sprungattacken 100 %]
+800BCD9A 0064
+
+[Wolverine - Stehende Attacken 100 %]
+800BCD7A 0064
+
+[Wolverine - Superattacken 100 %]
+800BCDCA 0064
+
+[Wolverine - Wertung A]
+300BCD7D 0000
+
+[Wolverine - Wertung A (Alt)]
+300BCD8D 0000
+
+[Wolverine - Wertung A (Alt 2)]
+300BCD9D 0000
+
+[Wolverine - Wertung A (Alt 3)]
+300BCDAD 0000
+
+[Wolverine - Wertung A (Alt 4)]
+300BCDB7 0000
+
+[Wolverine - Wertung A (Alt 5)]
+300BCDCD 0000
+
+[Wolverine - Wertung insgesamt : A]
+300BCDD9 0000
+
+[Wolverine - Wuerfe 100 %]
+800BCDAA 0064

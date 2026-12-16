@@ -1,0 +1,1964 @@
+# Legend of Legaia (SCES-01945)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Legend%20of%20Legaia%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Jederzeit speichern (Drücke L1 & L2)]
+D00850E2 FAFF
+3007C690 0001
+
+[Nach dem Speichern (Drücke R1 & R2)]
+D00850E2 F5FF
+3007C690 0000
+
+[PAL2NTSC]
+8007B8EC 0000
+
+[Spielzeit 0:00:00]
+80085558 0000
+
+[UE Gold]
+80085584 E0FF
+80085586 05F5
+
+[Fusschutz - Gala - Elektrische Schuhe]
+300860B2 0060
+
+[Fusschutz - Gala - Expertenstiefel]
+300860B2 005C
+
+[Fusschutz - Gala - Heldenstiefel]
+300860B2 005D
+
+[Fusschutz - Gala - Ironman-Stiefel]
+300860B2 005A
+
+[Fusschutz - Gala - Kampfstiefel]
+300860B2 0067
+
+[Fusschutz - Gala - Kriegerstiefel]
+300860B2 0059
+
+[Fusschutz - Gala - Kriegsgottstiefel]
+300860B2 0068
+
+[Fusschutz - Gala - Meister-Stiefel]
+300860B2 005B
+
+[Fusschutz - Gala - Olivgrüne Schuhe]
+300860B2 0062
+
+[Fusschutz - Gala - Power-Schuhe]
+300860B2 0066
+
+[Fusschutz - Gala - Ra-Seru-Riemen]
+300860B2 0069
+
+[Fusschutz - Gala - Ra-Seru-Schuhe]
+300860B2 0064
+
+[Fusschutz - Gala - Ra-Seru-Stiefel]
+300860B2 005F
+
+[Fusschutz - Gala - Siegesstiefel]
+300860B2 005E
+
+[Fusschutz - Gala - Stahlstiefel]
+300860B2 0063
+
+[Fusschutz - Gala - Sturmschuhe]
+300860B2 0061
+
+[Fusschutz - Noa - Elektrische Schuhe]
+30085C9E 0060
+
+[Fusschutz - Noa - Expertenstiefel]
+30085C9E 005C
+
+[Fusschutz - Noa - Heldenstiefel]
+30085C9E 005D
+
+[Fusschutz - Noa - Ironman-Stiefel]
+30085C9E 005A
+
+[Fusschutz - Noa - Kampfstiefel]
+30085C9E 0067
+
+[Fusschutz - Noa - Kriegerstiefel]
+30085C9E 0059
+
+[Fusschutz - Noa - Kriegsgottstiefel]
+30085C9E 0068
+
+[Fusschutz - Noa - Meister-Stiefel]
+30085C9E 005B
+
+[Fusschutz - Noa - Olivgrüne Schuhe]
+30085C9E 0062
+
+[Fusschutz - Noa - Power-Schuhe]
+30085C9E 0066
+
+[Fusschutz - Noa - Ra-Seru-Riemen]
+30085C9E 0069
+
+[Fusschutz - Noa - Ra-Seru-Schuhe]
+30085C9E 0064
+
+[Fusschutz - Noa - Ra-Seru-Stiefel]
+30085C9E 005F
+
+[Fusschutz - Noa - Siegesstiefel]
+30085C9E 005E
+
+[Fusschutz - Noa - Stahlstiefel]
+30085C9E 0063
+
+[Fusschutz - Noa - Sturmschuhe]
+30085C9E 0061
+
+[Fusschutz - Vahn - Elektrische Schuhe]
+3008588A 0060
+
+[Fusschutz - Vahn - Expertenstiefel]
+3008588A 005C
+
+[Fusschutz - Vahn - Heldenstiefel]
+3008588A 005D
+
+[Fusschutz - Vahn - Ironman-Stiefel]
+3008588A 005A
+
+[Fusschutz - Vahn - Kampfstiefel]
+3008588A 0067
+
+[Fusschutz - Vahn - Kriegerstiefel]
+3008588A 0059
+
+[Fusschutz - Vahn - Kriegsgottstiefel]
+3008588A 0068
+
+[Fusschutz - Vahn - Meister-Stiefel]
+3008588A 005B
+
+[Fusschutz - Vahn - Olivgrüne Schuhe]
+3008588A 0062
+
+[Fusschutz - Vahn - Power-Schuhe]
+3008588A 0066
+
+[Fusschutz - Vahn - Ra-Seru-Riemen]
+3008588A 0069
+
+[Fusschutz - Vahn - Ra-Seru-Schuhe]
+3008588A 0064
+
+[Fusschutz - Vahn - Ra-Seru-Stiefel]
+3008588A 005F
+
+[Fusschutz - Vahn - Siegesstiefel]
+3008588A 005E
+
+[Fusschutz - Vahn - Stahlstiefel]
+3008588A 0063
+
+[Fusschutz - Vahn - Sturmschuhe]
+3008588A 0061
+
+[Gala - Diverse - 100 KP]
+80086026 03E7
+
+[Gala - Diverse - Habe alle Bewegungen]
+3008609D 0010
+50000802 0202
+8008609E 0201
+
+[Gala - Diverse - Level 99]
+80086048 6363
+
+[Gala - Diverse - Max AGL]
+80086028 03E7
+8008603A 03E7
+
+[Gala - Diverse - Max ANG]
+8008602A 03E7
+8008603C 03E7
+
+[Gala - Diverse - Max Exp]
+80085F18 FFFF
+80085F1A 2FFF
+
+[Gala - Diverse - Max GES]
+80086030 03E7
+80086042 03E7
+
+[Gala - Diverse - Max GP]
+8008601C 03E7
+8008601E 03E7
+80086034 03E7
+
+[Gala - Diverse - Max INT]
+80086032 03E7
+80086044 03E7
+
+[Gala - Diverse - Max OKV]
+8008602C 03E7
+8008603E 03E7
+
+[Gala - Diverse - Max UKV]
+8008602E 03E7
+80086040 03E7
+
+[Gala - Diverse - Noa & Gala freigeschaltet]
+8008557C 0003
+80085582 0002
+
+[Gala - Diverse - Nächster Level = 1]
+80085F1C 0001
+
+[Gala - Magie - Magie freischalten (muss an sein)]
+30086054 0024
+
+[Gala - Magie - Ozma auf Lv 99 freigeschaltet (muss für Magie aktiviert sein)]
+300860B1 0075
+
+[Körperpanzer - Gala - Badeanzug]
+300860AE 0058
+
+[Körperpanzer - Gala - Expertenpanzer]
+300860AE 0048
+
+[Körperpanzer - Gala - Grüne Robe]
+300860AE 004D
+
+[Körperpanzer - Gala - Heldenpanzer]
+300860AE 0049
+
+[Körperpanzer - Gala - Ironman-Panzer]
+300860AE 0046
+
+[Körperpanzer - Gala - Jägerkleidung]
+300860AE 0043
+
+[Körperpanzer - Gala - Kampfplatte]
+300860AE 0054
+
+[Körperpanzer - Gala - Kampfrobe]
+300860AE 004C
+
+[Körperpanzer - Gala - Kriegerpanzer]
+300860AE 0045
+
+[Körperpanzer - Gala - Kriegsgottplatte]
+300860AE 0056
+
+[Körperpanzer - Gala - Kriegsrobe]
+300860AE 0050
+
+[Körperpanzer - Gala - Meisterpanzer]
+300860AE 0047
+
+[Körperpanzer - Gala - Power-Platte]
+300860AE 0053
+
+[Körperpanzer - Gala - Ra-Seru-Panzer]
+300860AE 004B
+
+[Körperpanzer - Gala - Ra-Seru-Platte]
+300860AE 0057
+
+[Körperpanzer - Gala - Ra-Seru-Robe]
+300860AE 0051
+
+[Körperpanzer - Gala - Retterkleidung]
+300860AE 0044
+
+[Körperpanzer - Gala - Scharlachrote Robe]
+300860AE 004E
+
+[Körperpanzer - Gala - Siegespanzer]
+300860AE 004A
+
+[Körperpanzer - Gala - Sturmrobe]
+300860AE 004F
+
+[Körperpanzer - Gala - Tapferkeitsplatte]
+300860AE 0055
+
+[Körperpanzer - Noa - Badeanzug]
+30085C9A 0058
+
+[Körperpanzer - Noa - Expertenpanzer]
+30085C9A 0048
+
+[Körperpanzer - Noa - Grüne Robe]
+30085C9A 004D
+
+[Körperpanzer - Noa - Heldenpanzer]
+30085C9A 0049
+
+[Körperpanzer - Noa - Ironman-Panzer]
+30085C9A 0046
+
+[Körperpanzer - Noa - Jägerkleidung]
+30085C9A 0043
+
+[Körperpanzer - Noa - Kampfplatte]
+30085C9A 0054
+
+[Körperpanzer - Noa - Kampfrobe]
+30085C9A 004C
+
+[Körperpanzer - Noa - Kriegerpanzer]
+30085C9A 0045
+
+[Körperpanzer - Noa - Kriegsgottplatte]
+30085C9A 0056
+
+[Körperpanzer - Noa - Kriegsrobe]
+30085C9A 0050
+
+[Körperpanzer - Noa - Meisterpanzer]
+30085C9A 0047
+
+[Körperpanzer - Noa - Power-Platte]
+30085C9A 0053
+
+[Körperpanzer - Noa - Ra-Seru-Panzer]
+30085C9A 004B
+
+[Körperpanzer - Noa - Ra-Seru-Platte]
+30085C9A 0057
+
+[Körperpanzer - Noa - Ra-Seru-Robe]
+30085C9A 0051
+
+[Körperpanzer - Noa - Retterkleidung]
+30085C9A 0044
+
+[Körperpanzer - Noa - Scharlachrote Robe]
+30085C9A 004E
+
+[Körperpanzer - Noa - Siegespanzer]
+30085C9A 004A
+
+[Körperpanzer - Noa - Sturmrobe]
+30085C9A 004F
+
+[Körperpanzer - Noa - Tapferkeitsplatte]
+30085C9A 0055
+
+[Körperpanzer - Vahn - Badeanzug]
+30085886 0058
+
+[Körperpanzer - Vahn - Expertenpanzer]
+30085886 0048
+
+[Körperpanzer - Vahn - Grüne Robe]
+30085886 004D
+
+[Körperpanzer - Vahn - Heldenpanzer]
+30085886 0049
+
+[Körperpanzer - Vahn - Ironman-Panzer]
+30085886 0046
+
+[Körperpanzer - Vahn - Jägerkleidung]
+30085886 0043
+
+[Körperpanzer - Vahn - Kampfplatte]
+30085886 0054
+
+[Körperpanzer - Vahn - Kampfrobe]
+30085886 004C
+
+[Körperpanzer - Vahn - Kriegerpanzer]
+30085886 0045
+
+[Körperpanzer - Vahn - Kriegsgottplatte]
+30085886 0056
+
+[Körperpanzer - Vahn - Kriegsrobe]
+30085886 0050
+
+[Körperpanzer - Vahn - Meisterpanzer]
+30085886 0047
+
+[Körperpanzer - Vahn - Power-Platte]
+30085886 0053
+
+[Körperpanzer - Vahn - Ra-Seru-Panzer]
+30085886 004B
+
+[Körperpanzer - Vahn - Ra-Seru-Platte]
+30085886 0057
+
+[Körperpanzer - Vahn - Ra-Seru-Robe]
+30085886 0051
+
+[Körperpanzer - Vahn - Retterkleidung]
+30085886 0044
+
+[Körperpanzer - Vahn - Scharlachrote Robe]
+30085886 004E
+
+[Körperpanzer - Vahn - Siegespanzer]
+30085886 004A
+
+[Körperpanzer - Vahn - Sturmrobe]
+30085886 004F
+
+[Körperpanzer - Vahn - Tapferkeitsplatte]
+30085886 0055
+
+[Kopfschutz - R0a-Seru-Siegel]
+30085C9B 0038
+
+[Kopfschutz - Gala - Edelsteinklammer]
+300860AF 003B
+
+[Kopfschutz - Gala - Expertensiegel]
+300860AF 0036
+
+[Kopfschutz - Gala - Gezackte Krone]
+300860AF 003D
+
+[Kopfschutz - Gala - Grüne Klammer]
+300860AF 003A
+
+[Kopfschutz - Gala - Heldensiegel]
+300860AF 0037
+
+[Kopfschutz - Gala - Ironman-Siegel]
+300860AF 0035
+
+[Kopfschutz - Gala - Kriegersiegel]
+300860AF 0034
+
+[Kopfschutz - Gala - Kriegsgottband]
+300860AF 0041
+
+[Kopfschutz - Gala - Kämpferband]
+300860AF 0040
+
+[Kopfschutz - Gala - Königliche Krone]
+300860AF 003C
+
+[Kopfschutz - Gala - Power-Ohrring]
+300860AF 003F
+
+[Kopfschutz - Gala - Ra-Seru Feder]
+300860AF 003E
+
+[Kopfschutz - Gala - Ra-Seru Helm]
+300860AF 0042
+
+[Kopfschutz - Gala - Ra-Seru-Siegel]
+300860AF 0038
+
+[Kopfschutz - Gala - Schützende Klammer]
+300860AF 0039
+
+[Kopfschutz - Noa - Edelsteinklammer]
+30085C9B 003B
+
+[Kopfschutz - Noa - Expertensiegel]
+30085C9B 0036
+
+[Kopfschutz - Noa - Gezackte Krone]
+30085C9B 003D
+
+[Kopfschutz - Noa - Grüne Klammer]
+30085C9B 003A
+
+[Kopfschutz - Noa - Heldensiegel]
+30085C9B 0037
+
+[Kopfschutz - Noa - Ironman-Siegel]
+30085C9B 0035
+
+[Kopfschutz - Noa - Kriegersiegel]
+30085C9B 0034
+
+[Kopfschutz - Noa - Kriegsgottband]
+30085C9B 0041
+
+[Kopfschutz - Noa - Kämpferband]
+30085C9B 0040
+
+[Kopfschutz - Noa - Königliche Krone]
+30085C9B 003C
+
+[Kopfschutz - Noa - Power-Ohrring]
+30085C9B 003F
+
+[Kopfschutz - Noa - Ra-Seru Feder]
+30085C9B 003E
+
+[Kopfschutz - Noa - Ra-Seru Helm]
+30085C9B 0042
+
+[Kopfschutz - Noa - Schützende Klammer]
+30085C9B 0039
+
+[Kopfschutz - Vahn - Edelsteinklammer]
+30085887 003B
+
+[Kopfschutz - Vahn - Expertensiegel]
+30085887 0036
+
+[Kopfschutz - Vahn - Gezackte Krone]
+30085887 003D
+
+[Kopfschutz - Vahn - Grüne Klammer]
+30085887 003A
+
+[Kopfschutz - Vahn - Heldensiegel]
+30085887 0037
+
+[Kopfschutz - Vahn - Ironman-Siegel]
+30085887 0035
+
+[Kopfschutz - Vahn - Kriegersiegel]
+30085887 0034
+
+[Kopfschutz - Vahn - Kriegsgottband]
+30085887 0041
+
+[Kopfschutz - Vahn - Kämpferband]
+30085887 0040
+
+[Kopfschutz - Vahn - Königliche Krone]
+30085887 003C
+
+[Kopfschutz - Vahn - Power-Ohrring]
+30085887 003F
+
+[Kopfschutz - Vahn - Ra-Seru Feder]
+30085887 003E
+
+[Kopfschutz - Vahn - Ra-Seru Helm]
+30085887 0042
+
+[Kopfschutz - Vahn - Ra-Seru-Siegel]
+30085887 0038
+
+[Kopfschutz - Vahn - Schützende Klammer]
+30085887 0039
+
+[Noa - Diverse - 100 KP]
+80085C12 03E7
+
+[Noa - Diverse - Habe alle Bewegungen]
+30085C89 0010
+50000802 0202
+80085C8A 0201
+
+[Noa - Diverse - Level 99]
+80085C34 6363
+
+[Noa - Diverse - Max AGL]
+80085C14 03E7
+80085C26 03E7
+
+[Noa - Diverse - Max ANG]
+80085C16 03E7
+80085C28 03E7
+
+[Noa - Diverse - Max Exp]
+80085B04 FFFF
+80085B06 2FFF
+
+[Noa - Diverse - Max GES]
+80085C1C 03E7
+80085C2E 03E7
+
+[Noa - Diverse - Max GP]
+80085C08 03E7
+80085C0A 03E7
+80085C20 03E7
+
+[Noa - Diverse - Max INT]
+80085C1E 03E7
+80085C30 03E7
+
+[Noa - Diverse - Max MP]
+80085C0C 03E7
+80085C0E 03E7
+80085C22 03E7
+
+[Noa - Diverse - Max OKV]
+80085C18 03E7
+80085C2A 03E7
+
+[Noa - Diverse - Max UKV]
+80085C1A 03E7
+80085C2C 03E7
+
+[Noa - Diverse - Nächster Level = 1]
+80085B08 0001
+
+[Noa - Magie - Magie freischalten (muss an sein)]
+30085C40 0024
+
+[Noa - Magie - Terra auf Lv 99 freigeschaltet (muss für Magie aktiviert sein)]
+30085C9C 006C
+
+[Seite 1 - Inventarplatz 1 - Anzahl]
+30086941 00FF
+
+[Seite 1 - Inventarplatz 2 - Anzahl]
+30086943 00FF
+
+[Seite 1 - Inventarplatz 3 - Anzahl]
+30086945 00FF
+
+[Seite 1 - Inventarplatz 4 - Anzahl]
+30086947 00FF
+
+[Seite 1 - Inventarplatz 5 - Anzahl]
+30086949 00FF
+
+[Seite 1 - Inventarplatz 6 - Anzahl]
+3008694B 00FF
+
+[Seite 1 - Inventarplatz 7 - Anzahl]
+3008694D 00FF
+
+[Seite 1 - Inventarplatz 8 - Anzahl]
+3008694F 00FF
+
+[Seite 1 - Inventarplatz 9 - Anzahl]
+30086951 00FF
+
+[Seite 1 - Inventarplatz 10 - Anzahl]
+30086953 00FF
+
+[Seite 1 - Inventarplatz 11 - Anzahl]
+30086955 00FF
+
+[Seite 1 - Inventarplatz 12 - Anzahl]
+30086957 00FF
+
+[Seite 1 - Gala - Gimard]
+3008605F 0081
+
+[Seite 1 - Gala - Grosse Welle]
+30086057 0056
+
+[Seite 1 - Gala - Heilungsstatus]
+30086055 0011
+
+[Seite 1 - Gala - Rollende Fackel]
+30086059 005A
+
+[Seite 1 - Gala - Sense]
+3008605A 005B
+
+[Seite 1 - Gala - Theeder]
+30086060 0082
+
+[Seite 1 - Gala - Todeskuss]
+3008605D 006E
+
+[Seite 1 - Gala - Tödliche Entscheidung]
+3008605B 005F
+
+[Seite 1 - Gala - Wasserhindernis]
+3008605E 0071
+
+[Seite 1 - Gala - Wasserkristalle]
+30086058 0059
+
+[Seite 1 - Gala - Weisses Schild]
+3008605C 0060
+
+[Seite 1 - Gala - Wiederbeleben]
+30086056 0016
+
+[Seite 1 - Gala - Zauber 1 - Level 9]
+30086079 0009
+
+[Seite 1 - Gala - Zauber 10 - Level 9]
+30086082 0009
+
+[Seite 1 - Gala - Zauber 11 - Level 9]
+30086083 0009
+
+[Seite 1 - Gala - Zauber 12 - Level 9]
+30086084 0009
+
+[Seite 1 - Gala - Zauber 2 - Level 9]
+3008607A 0009
+
+[Seite 1 - Gala - Zauber 3 - Level 9]
+3008607B 0009
+
+[Seite 1 - Gala - Zauber 4 - Level 9]
+3008607C 0009
+
+[Seite 1 - Gala - Zauber 5 - Level 9]
+3008607D 0009
+
+[Seite 1 - Gala - Zauber 6 - Level 9]
+3008607E 0009
+
+[Seite 1 - Gala - Zauber 7 - Level 9]
+3008607F 0009
+
+[Seite 1 - Gala - Zauber 8 - Level 9]
+30086080 0009
+
+[Seite 1 - Gala - Zauber 9 - Level 9]
+30086081 0009
+
+[Seite 1 - Noa - Gimard]
+30085C4B 0081
+
+[Seite 1 - Noa - Grosse Welle]
+30085C43 0056
+
+[Seite 1 - Noa - Heilungsstatus]
+30085C41 0011
+
+[Seite 1 - Noa - Rollende Fackel]
+30085C45 005A
+
+[Seite 1 - Noa - Sense]
+30085C46 005B
+
+[Seite 1 - Noa - Theeder]
+30085C4C 0082
+
+[Seite 1 - Noa - Todeskuss]
+30085C49 006E
+
+[Seite 1 - Noa - Tödliche Entscheidung]
+30085C47 005F
+
+[Seite 1 - Noa - Wasserhindernis]
+30085C4A 0071
+
+[Seite 1 - Noa - Wasserkristalle]
+30085C44 0059
+
+[Seite 1 - Noa - Weisses Schild]
+30085C48 0060
+
+[Seite 1 - Noa - Wiederbeleben]
+30085C42 0016
+
+[Seite 1 - Noa - Zauber 1 - Level 9]
+30085C65 0009
+
+[Seite 1 - Noa - Zauber 10 - Level 9]
+30085C6E 0009
+
+[Seite 1 - Noa - Zauber 11 - Level 9]
+30085C6F 0009
+
+[Seite 1 - Noa - Zauber 12 - Level 9]
+30085C70 0009
+
+[Seite 1 - Noa - Zauber 2 - Level 9]
+30085C66 0009
+
+[Seite 1 - Noa - Zauber 3 - Level 9]
+30085C67 0009
+
+[Seite 1 - Noa - Zauber 4 - Level 9]
+30085C68 0009
+
+[Seite 1 - Noa - Zauber 5 - Level 9]
+30085C69 0009
+
+[Seite 1 - Noa - Zauber 6 - Level 9]
+30085C6A 0009
+
+[Seite 1 - Noa - Zauber 7 - Level 9]
+30085C6B 0009
+
+[Seite 1 - Noa - Zauber 8 - Level 9]
+30085C6C 0009
+
+[Seite 1 - Noa - Zauber 9 - Level 9]
+30085C6D 0009
+
+[Seite 1 - Vahn - Gimard]
+30085837 0081
+
+[Seite 1 - Vahn - Grosse Welle]
+3008582F 0056
+
+[Seite 1 - Vahn - Heilungsstatus]
+3008582D 0011
+
+[Seite 1 - Vahn - Rollende Fackel]
+30085831 005A
+
+[Seite 1 - Vahn - Sense]
+30085832 005B
+
+[Seite 1 - Vahn - Theeder]
+30085838 0082
+
+[Seite 1 - Vahn - Todeskuss]
+30085835 006E
+
+[Seite 1 - Vahn - Tödliche Entscheidung]
+30085833 005F
+
+[Seite 1 - Vahn - Wasserhindernis]
+30085836 0071
+
+[Seite 1 - Vahn - Wasserkristalle]
+30085830 0059
+
+[Seite 1 - Vahn - Weisses Schild]
+30085834 0060
+
+[Seite 1 - Vahn - Wiederbeleben]
+3008582E 0016
+
+[Seite 1 - Vahn - Zauber 1 - Level 9]
+30085851 0009
+
+[Seite 1 - Vahn - Zauber 10 - Level 9]
+3008585A 0009
+
+[Seite 1 - Vahn - Zauber 11 - Level 9]
+3008585B 0009
+
+[Seite 1 - Vahn - Zauber 12 - Level 9]
+3008585C 0009
+
+[Seite 1 - Vahn - Zauber 2 - Level 9]
+30085852 0009
+
+[Seite 1 - Vahn - Zauber 3 - Level 9]
+30085853 0009
+
+[Seite 1 - Vahn - Zauber 4 - Level 9]
+30085854 0009
+
+[Seite 1 - Vahn - Zauber 5 - Level 9]
+30085855 0009
+
+[Seite 1 - Vahn - Zauber 6 - Level 9]
+30085856 0009
+
+[Seite 1 - Vahn - Zauber 7 - Level 9]
+30085857 0009
+
+[Seite 1 - Vahn - Zauber 8 - Level 9]
+30085858 0009
+
+[Seite 1 - Vahn - Zauber 9 - Level 9]
+30085859 0009
+
+[Seite 2 - Inventarplatz 1 - Anzahl]
+30086959 00FF
+
+[Seite 2 - Inventarplatz 2 - Anzahl]
+3008695B 00FF
+
+[Seite 2 - Inventarplatz 3 - Anzahl]
+3008695D 00FF
+
+[Seite 2 - Inventarplatz 4 - Anzahl]
+3008695F 00FF
+
+[Seite 2 - Inventarplatz 5 - Anzahl]
+30086961 00FF
+
+[Seite 2 - Inventarplatz 6 - Anzahl]
+30086963 00FF
+
+[Seite 2 - Inventarplatz 7 - Anzahl]
+30086965 00FF
+
+[Seite 2 - Inventarplatz 8 - Anzahl]
+30086967 00FF
+
+[Seite 2 - Inventarplatz 9 - Anzahl]
+30086969 00FF
+
+[Seite 2 - Inventarplatz 10 - Anzahl]
+3008696B 00FF
+
+[Seite 2 - Inventarplatz 11 - Anzahl]
+3008696D 00FF
+
+[Seite 2 - Inventarplatz 12 - Anzahl]
+3008696F 00FF
+
+[Seite 2 - Gala - Aluru]
+3008606A 008E
+
+[Seite 2 - Gala - Barra]
+3008606B 008F
+
+[Seite 2 - Gala - Gizam]
+30086061 0084
+
+[Seite 2 - Gala - Gola Gola]
+30086068 008C
+
+[Seite 2 - Gala - Kemaro]
+3008606C 0090
+
+[Seite 2 - Gala - Lord Eis]
+30086066 008A
+
+[Seite 2 - Gala - Mushura]
+30086069 008D
+
+[Seite 2 - Gala - Nighto]
+30086062 0085
+
+[Seite 2 - Gala - Nova]
+30086067 008B
+
+[Seite 2 - Gala - Schwertkämpfer]
+30086065 0088
+
+[Seite 2 - Gala - Viguro]
+30086064 0087
+
+[Seite 2 - Gala - Zenoir]
+30086063 0086
+
+[Seite 2 - Gala - Zauber 1 - Level 9]
+30086085 0009
+
+[Seite 2 - Gala - Zauber 10 - Level 9]
+3008608E 0009
+
+[Seite 2 - Gala - Zauber 11 - Level 9]
+3008608F 0009
+
+[Seite 2 - Gala - Zauber 12 - Level 9]
+30086090 0009
+
+[Seite 2 - Gala - Zauber 2 - Level 9]
+30086086 0009
+
+[Seite 2 - Gala - Zauber 3 - Level 9]
+30086087 0009
+
+[Seite 2 - Gala - Zauber 4 - Level 9]
+30086088 0009
+
+[Seite 2 - Gala - Zauber 5 - Level 9]
+30086089 0009
+
+[Seite 2 - Gala - Zauber 6 - Level 9]
+3008608A 0009
+
+[Seite 2 - Gala - Zauber 7 - Level 9]
+3008608B 0009
+
+[Seite 2 - Gala - Zauber 8 - Level 9]
+3008608C 0009
+
+[Seite 2 - Gala - Zauber 9 - Level 9]
+3008608D 0009
+
+[Seite 2 - Noa - Aluru]
+30085C56 008E
+
+[Seite 2 - Noa - Barra]
+30085C57 008F
+
+[Seite 2 - Noa - Gizam]
+30085C4D 0084
+
+[Seite 2 - Noa - Gola Gola]
+30085C54 008C
+
+[Seite 2 - Noa - Kemaro]
+30085C58 0090
+
+[Seite 2 - Noa - Lord Eis]
+30085C52 008A
+
+[Seite 2 - Noa - Mushura]
+30085C55 008D
+
+[Seite 2 - Noa - Nighto]
+30085C4E 0085
+
+[Seite 2 - Noa - Nova]
+30085C53 008B
+
+[Seite 2 - Noa - Schwertkämpfer]
+30085C51 0088
+
+[Seite 2 - Noa - Viguro]
+30085C50 0087
+
+[Seite 2 - Noa - Zenoir]
+30085C4F 0086
+
+[Seite 2 - Noa - Zauber 1 - Level 9]
+30085C71 0009
+
+[Seite 2 - Noa - Zauber 10 - Level 9]
+30085C7A 0009
+
+[Seite 2 - Noa - Zauber 11 - Level 9]
+30085C7B 0009
+
+[Seite 2 - Noa - Zauber 12 - Level 9]
+30085C7C 0009
+
+[Seite 2 - Noa - Zauber 2 - Level 9]
+30085C72 0009
+
+[Seite 2 - Noa - Zauber 3 - Level 9]
+30085C73 0009
+
+[Seite 2 - Noa - Zauber 4 - Level 9]
+30085C74 0009
+
+[Seite 2 - Noa - Zauber 5 - Level 9]
+30085C75 0009
+
+[Seite 2 - Noa - Zauber 6 - Level 9]
+30085C76 0009
+
+[Seite 2 - Noa - Zauber 7 - Level 9]
+30085C77 0009
+
+[Seite 2 - Noa - Zauber 8 - Level 9]
+30085C78 0009
+
+[Seite 2 - Noa - Zauber 9 - Level 9]
+30085C79 0009
+
+[Seite 2 - Vahn - Aluru]
+30085842 008E
+
+[Seite 2 - Vahn - Barra]
+30085843 008F
+
+[Seite 2 - Vahn - Gizam]
+30085839 0084
+
+[Seite 2 - Vahn - Gola Gola]
+30085840 008C
+
+[Seite 2 - Vahn - Kemaro]
+30085844 0090
+
+[Seite 2 - Vahn - Lord Eis]
+3008583E 008A
+
+[Seite 2 - Vahn - Mushura]
+30085841 008D
+
+[Seite 2 - Vahn - Nighto]
+3008583A 0085
+
+[Seite 2 - Vahn - Nova]
+3008583F 008B
+
+[Seite 2 - Vahn - Schwertkämpfer]
+3008583D 0088
+
+[Seite 2 - Vahn - Viguro]
+3008583C 0087
+
+[Seite 2 - Vahn - Zenoir]
+3008583B 0086
+
+[Seite 2 - Vahn - Zauber 1 - Level 9]
+3008585D 0009
+
+[Seite 2 - Vahn - Zauber 10 - Level 9]
+30085866 0009
+
+[Seite 2 - Vahn - Zauber 11 - Level 9]
+30085867 0009
+
+[Seite 2 - Vahn - Zauber 12 - Level 9]
+30085868 0009
+
+[Seite 2 - Vahn - Zauber 2 - Level 9]
+3008585E 0009
+
+[Seite 2 - Vahn - Zauber 3 - Level 9]
+3008585F 0009
+
+[Seite 2 - Vahn - Zauber 4 - Level 9]
+30085860 0009
+
+[Seite 2 - Vahn - Zauber 5 - Level 9]
+30085861 0009
+
+[Seite 2 - Vahn - Zauber 6 - Level 9]
+30085862 0009
+
+[Seite 2 - Vahn - Zauber 7 - Level 9]
+30085863 0009
+
+[Seite 2 - Vahn - Zauber 8 - Level 9]
+30085864 0009
+
+[Seite 2 - Vahn - Zauber 9 - Level 9]
+30085865 0009
+
+[Seite 3 - Inventarplatz 1 - Anzahl]
+30086971 00FF
+
+[Seite 3 - Inventarplatz 2 - Anzahl]
+30086973 00FF
+
+[Seite 3 - Inventarplatz 3 - Anzahl]
+30086975 00FF
+
+[Seite 3 - Inventarplatz 4 - Anzahl]
+30086977 00FF
+
+[Seite 3 - Inventarplatz 5 - Anzahl]
+30086979 00FF
+
+[Seite 3 - Inventarplatz 6 - Anzahl]
+3008697B 00FF
+
+[Seite 3 - Inventarplatz 7 - Anzahl]
+3008697D 00FF
+
+[Seite 3 - Inventarplatz 8 - Anzahl]
+3008697F 00FF
+
+[Seite 3 - Inventarplatz 9 - Anzahl]
+30086981 00FF
+
+[Seite 3 - Inventarplatz 10 - Anzahl]
+30086983 00FF
+
+[Seite 3 - Inventarplatz 11 - Anzahl]
+30086985 00FF
+
+[Seite 3 - Inventarplatz 12 - Anzahl]
+30086987 00FF
+
+[Seite 3 - Terra]
+30086077 009F
+
+[Seite 3 - Terra (Alt 2)]
+30085C63 009F
+
+[Seite 3 - Gala - Böser Seru-Zauber]
+30086071 0099
+
+[Seite 3 - Gala - Gilium]
+30086070 0095
+
+[Seite 3 - Gala - Horn]
+30086074 009C
+
+[Seite 3 - Gala - Iota]
+3008606E 0093
+
+[Seite 3 - Gala - Jedo]
+30086075 009D
+
+[Seite 3 - Gala - Maultier]
+30086073 009B
+
+[Seite 3 - Gala - Meta]
+30086076 009E
+
+[Seite 3 - Gala - Ozma]
+30086078 00A0
+
+[Seite 3 - Gala - Palma]
+30086072 009A
+
+[Seite 3 - Gala - Puera]
+3008606F 0094
+
+[Seite 3 - Gala - Schlüpfrig]
+3008606D 0092
+
+[Seite 3 - Gala - Zauber 1 - Level 9]
+30086091 0009
+
+[Seite 3 - Gala - Zauber 10 - Level 9]
+3008609A 0009
+
+[Seite 3 - Gala - Zauber 11 - Level 9]
+3008609B 0009
+
+[Seite 3 - Gala - Zauber 12 - Level 9]
+3008609C 0009
+
+[Seite 3 - Gala - Zauber 2 - Level 9]
+30086092 0009
+
+[Seite 3 - Gala - Zauber 3 - Level 9]
+30086093 0009
+
+[Seite 3 - Gala - Zauber 4 - Level 9]
+30086094 0009
+
+[Seite 3 - Gala - Zauber 5 - Level 9]
+30086095 0009
+
+[Seite 3 - Gala - Zauber 6 - Level 9]
+30086096 0009
+
+[Seite 3 - Gala - Zauber 7 - Level 9]
+30086097 0009
+
+[Seite 3 - Gala - Zauber 8 - Level 9]
+30086098 0009
+
+[Seite 3 - Gala - Zauber 9 - Level 9]
+30086099 0009
+
+[Seite 3 - Noa - Böser Seru-Zauber]
+30085C5D 0099
+
+[Seite 3 - Noa - Gilium]
+30085C5C 0095
+
+[Seite 3 - Noa - Horn]
+30085C60 009C
+
+[Seite 3 - Noa - Iota]
+30085C5A 0093
+
+[Seite 3 - Noa - Jedo]
+30085C61 009D
+
+[Seite 3 - Noa - Maultier]
+30085C5F 009B
+
+[Seite 3 - Noa - Meta]
+30085C62 009E
+
+[Seite 3 - Noa - Ozma]
+30085C64 00A0
+
+[Seite 3 - Noa - Palma]
+30085C5E 009A
+
+[Seite 3 - Noa - Puera]
+30085C5B 0094
+
+[Seite 3 - Noa - Schlüpfrig]
+30085C59 0092
+
+[Seite 3 - Noa - Zauber 1 - Level 9]
+30085C7D 0009
+
+[Seite 3 - Noa - Zauber 10 - Level 9]
+30085C86 0009
+
+[Seite 3 - Noa - Zauber 11 - Level 9]
+30085C87 0009
+
+[Seite 3 - Noa - Zauber 12 - Level 9]
+30085C88 0009
+
+[Seite 3 - Noa - Zauber 2 - Level 9]
+30085C7E 0009
+
+[Seite 3 - Noa - Zauber 3 - Level 9]
+30085C7F 0009
+
+[Seite 3 - Noa - Zauber 4 - Level 9]
+30085C80 0009
+
+[Seite 3 - Noa - Zauber 5 - Level 9]
+30085C81 0009
+
+[Seite 3 - Noa - Zauber 6 - Level 9]
+30085C82 0009
+
+[Seite 3 - Noa - Zauber 7 - Level 9]
+30085C83 0009
+
+[Seite 3 - Noa - Zauber 8 - Level 9]
+30085C84 0009
+
+[Seite 3 - Noa - Zauber 9 - Level 9]
+30085C85 0009
+
+[Seite 3 - Vahn - Böser Seru-Zauber]
+30085849 0099
+
+[Seite 3 - Vahn - Gilium]
+30085848 0095
+
+[Seite 3 - Vahn - Horn]
+3008584C 009C
+
+[Seite 3 - Vahn - Iota]
+30085846 0093
+
+[Seite 3 - Vahn - Jedo]
+3008584D 009D
+
+[Seite 3 - Vahn - Maultier]
+3008584B 009B
+
+[Seite 3 - Vahn - Meta]
+3008584E 009E
+
+[Seite 3 - Vahn - Ozma]
+30085850 00A0
+
+[Seite 3 - Vahn - Palma]
+3008584A 009A
+
+[Seite 3 - Vahn - Puera]
+30085847 0094
+
+[Seite 3 - Vahn - Schlüpfrig]
+30085845 0092
+
+[Seite 3 - Vahn - Zauber 1 - Level 9]
+30085869 0009
+
+[Seite 3 - Vahn - Zauber 10 - Level 9]
+30085872 0009
+
+[Seite 3 - Vahn - Zauber 11 - Level 9]
+30085873 0009
+
+[Seite 3 - Vahn - Zauber 12 - Level 9]
+30085874 0009
+
+[Seite 3 - Vahn - Zauber 2 - Level 9]
+3008586A 0009
+
+[Seite 3 - Vahn - Zauber 3 - Level 9]
+3008586B 0009
+
+[Seite 3 - Vahn - Zauber 4 - Level 9]
+3008586C 0009
+
+[Seite 3 - Vahn - Zauber 5 - Level 9]
+3008586D 0009
+
+[Seite 3 - Vahn - Zauber 6 - Level 9]
+3008586E 0009
+
+[Seite 3 - Vahn - Zauber 7 - Level 9]
+3008586F 0009
+
+[Seite 3 - Vahn - Zauber 8 - Level 9]
+30085870 0009
+
+[Seite 3 - Vahn - Zauber 9 - Level 9]
+30085871 0009
+
+[Seite 4 - Inventarplatz 1 - Anzahl]
+30086989 00FF
+
+[Seite 4 - Inventarplatz 2 - Anzahl]
+3008698B 00FF
+
+[Seite 4 - Inventarplatz 3 - Anzahl]
+3008698D 00FF
+
+[Seite 4 - Inventarplatz 4 - Anzahl]
+3008698F 00FF
+
+[Seite 4 - Inventarplatz 5 - Anzahl]
+30086991 00FF
+
+[Seite 4 - Inventarplatz 6 - Anzahl]
+30086993 00FF
+
+[Seite 4 - Inventarplatz 7 - Anzahl]
+30086995 00FF
+
+[Seite 4 - Inventarplatz 8 - Anzahl]
+30086997 00FF
+
+[Seite 4 - Inventarplatz 9 - Anzahl]
+30086999 00FF
+
+[Seite 4 - Inventarplatz 10 - Anzahl]
+3008699B 00FF
+
+[Seite 4 - Inventarplatz 11 - Anzahl]
+3008699D 00FF
+
+[Seite 4 - Inventarplatz 12 - Anzahl]
+3008699F 00FF
+
+[Seite 5 - Inventarplatz 1 - Anzahl]
+300869A1 00FF
+
+[Seite 5 - Inventarplatz 2 - Anzahl]
+300869A3 00FF
+
+[Seite 5 - Inventarplatz 3 - Anzahl]
+300869A5 00FF
+
+[Seite 5 - Inventarplatz 4 - Anzahl]
+300869A7 00FF
+
+[Seite 5 - Inventarplatz 5 - Anzahl]
+300869A9 00FF
+
+[Seite 5 - Inventarplatz 6 - Anzahl]
+300869AB 00FF
+
+[Seite 5 - Inventarplatz 7 - Anzahl]
+300869AD 00FF
+
+[Seite 5 - Inventarplatz 8 - Anzahl]
+300869AF 00FF
+
+[Seite 5 - Inventarplatz 9 - Anzahl]
+300869B1 00FF
+
+[Seite 5 - Inventarplatz 10 - Anzahl]
+300869B3 00FF
+
+[Seite 5 - Inventarplatz 11 - Anzahl]
+300869B5 00FF
+
+[Seite 5 - Inventarplatz 12 - Anzahl]
+300869B7 00FF
+
+[Seite 6 - Inventarplatz 1 - Anzahl]
+300869B9 00FF
+
+[Seite 6 - Inventarplatz 2 - Anzahl]
+300869BB 00FF
+
+[Seite 6 - Inventarplatz 3 - Anzahl]
+300869BD 00FF
+
+[Seite 6 - Inventarplatz 4 - Anzahl]
+300869BF 00FF
+
+[Seite 6 - Inventarplatz 5 - Anzahl]
+300869C1 00FF
+
+[Seite 6 - Inventarplatz 6 - Anzahl]
+300869C3 00FF
+
+[Seite 6 - Inventarplatz 7 - Anzahl]
+300869C5 00FF
+
+[Seite 6 - Inventarplatz 8 - Anzahl]
+300869C7 00FF
+
+[Seite 6 - Inventarplatz 9 - Anzahl]
+300869C9 00FF
+
+[Seite 6 - Inventarplatz 10 - Anzahl]
+300869CB 00FF
+
+[Seite 6 - Inventarplatz 11 - Anzahl]
+300869CD 00FF
+
+[Seite 6 - Inventarplatz 12 - Anzahl]
+300869CF 00FF
+
+[Vahn - Diverse - 100 KP]
+800857FE 03E7
+
+[Vahn - Diverse - Habe alle Bewegungen]
+30085875 0010
+50000802 0202
+80085876 0201
+
+[Vahn - Diverse - Level 99]
+80085820 6363
+
+[Vahn - Diverse - Max AGL]
+80085800 03E7
+80085812 03E7
+
+[Vahn - Diverse - Max ANG]
+80085802 03E7
+80085814 03E7
+
+[Vahn - Diverse - Max Exp]
+800856F0 FFFF
+800856F2 2FFF
+
+[Vahn - Diverse - Max GES]
+80085808 03E7
+8008581A 03E7
+
+[Vahn - Diverse - Max INT]
+8008580A 03E7
+8008581C 03E7
+
+[Vahn - Diverse - Max MP]
+800857F8 03E7
+800857FA 03E7
+8008580E 03E7
+
+[Vahn - Diverse - Max OKV]
+80085804 03E7
+80085816 03E7
+
+[Vahn - Diverse - Max UKV]
+80085806 03E7
+80085818 03E7
+
+[Vahn - Diverse - Nächster Level = 1]
+800856F4 0001
+
+[Vahn - Diverse - Vahn freigeschaltet]
+800857F4 03E7
+800857F6 03E7
+8008580C 03E7
+
+[Vahn - Magie - Magie freischalten (muss an sein)]
+3008582C 0024
+
+[Vahn - Magie - Meta auf Lv 99 freigeschaltet (muss für Magie aktiviert sein)]
+30085889 0070
+
+[Waffe - Gala - BlutigeKlaue]
+800860B0 002B
+
+[Waffe - Gala - Chaosbrecher]
+300860B0 0027
+
+[Waffe - Gala - Gala Streitkolben]
+300860B0 0020
+
+[Waffe - Gala - Goldene Klaue]
+300860B0 002D
+
+[Waffe - Gala - Grosse Axt]
+300860B0 0033
+
+[Waffe - Gala - Harter Schlag]
+300860B0 001D
+
+[Waffe - Gala - Heilige Klaue]
+300860B0 002C
+
+[Waffe - Gala - Kampfaxt]
+300860B0 0032
+
+[Waffe - Gala - Kampfklinge]
+300860B0 0025
+
+[Waffe - Gala - Kampfmesser]
+300860B0 0023
+
+[Waffe - Gala - Kurzschwert]
+300860B0 0024
+
+[Waffe - Gala - Kämpferklaue]
+300860B0 002A
+
+[Waffe - Gala - Massiver Schlag]
+300860B0 001E
+
+[Waffe - Gala - Nagelhandschuh]
+300860B0 0028
+
+[Waffe - Gala - Noa Gewaltwaffe]
+300860B0 001C
+
+[Waffe - Gala - Power-Keule]
+300860B0 0030
+
+[Waffe - Gala - Purpurrote Nägel]
+300860B0 0029
+
+[Waffe - Gala - Ra-Seru Keule]
+300860B0 0021
+
+[Waffe - Gala - Ra-Seru Klinge]
+300860B0 001B
+
+[Waffe - Gala - Ra-Seru Meta Lv1]
+300860B0 0001
+
+[Waffe - Gala - Ra-Seru Meta Lv2]
+300860B0 0002
+
+[Waffe - Gala - Ra-Seru Meta Lv4]
+300860B0 0004
+
+[Waffe - Gala - Ra-Seru Meta Lv5]
+300860B0 0005
+
+[Waffe - Gala - Ra-Seru Meta Lv6]
+300860B0 0006
+
+[Waffe - Gala - Ra-Seru Meta Lv7]
+300860B0 0007
+
+[Waffe - Gala - Ra-Seru Meta Lv8]
+300860B0 0008
+
+[Waffe - Gala - Ra-Seru Meta Lv9]
+300860B0 0009
+
+[Waffe - Gala - Ra-Seru Ozma Lv1]
+300860B0 0013
+
+[Waffe - Gala - Ra-Seru Ozma Lv2]
+300860B0 0014
+
+[Waffe - Gala - Ra-Seru Ozma Lv3]
+300860B0 0015
+
+[Waffe - Gala - Ra-Seru Ozma Lv4]
+300860B0 0016
+
+[Waffe - Gala - Ra-Seru Ozma Lv5]
+300860B0 0017
+
+[Waffe - Gala - Ra-Seru Ozma Lv6]
+300860B0 0018
+
+[Waffe - Gala - Ra-Seru Ozma Lv7]
+300860B0 0019
+
+[Waffe - Gala - Ra-Seru Terra Lv1]
+300860B0 000A
+
+[Waffe - Gala - Ra-Seru Terra Lv2]
+300860B0 000B
+
+[Waffe - Gala - Ra-Seru Terra Lv3]
+300860B0 000C
+
+[Waffe - Gala - Ra-Seru Terra Lv4]
+300860B0 000D
+
+[Waffe - Gala - Ra-Seru Terra Lv5]
+300860B0 000E
+
+[Waffe - Gala - Ra-Seru Terra Lv6]
+300860B0 000F
+
+[Waffe - Gala - Ra-Seru Terra Lv7]
+300860B0 0010
+
+[Waffe - Gala - Ra-Seru Terra Lv8]
+300860B0 0011
+
+[Waffe - Gala - Ra-Seru Zähne]
+300860B0 001F
+
+[Waffe - Gala - Rote Keule]
+300860B0 002F
+
+[Waffe - Gala - Tierjäger]
+300860B0 0026
+
+[Waffe - Gala - Vahn Faust]
+300860B0 001A
+
+[Waffe - Gala - Überlebensaxt]
+300860B0 0031
+
+[Waffe - Gala - Überlebenskeule]
+300860B0 002E
+
+[Waffe - Gala - Überlebensmesser]
+300860B0 0022
+
+[Waffe - Noa - Chaosbrecher]
+30085C9D 0027
+
+[Waffe - Noa - Gala Streitkolben]
+30085C9D 0020
+
+[Waffe - Noa - Goldene Klaue]
+30085C9D 002D
+
+[Waffe - Noa - Grosse Axt]
+30085C9D 0033
+
+[Waffe - Noa - Harter Schlag]
+30085C9D 001D
+
+[Waffe - Noa - Heilige Klaue]
+30085C9D 002C
+
+[Waffe - Noa - Kampfaxt]
+30085C9D 0032
+
+[Waffe - Noa - Kampfklinge]
+30085C9D 0025
+
+[Waffe - Noa - Kampfmesser]
+30085C9D 0023
+
+[Waffe - Noa - Kurzschwert]
+30085C9D 0024
+
+[Waffe - Noa - Kämpferklaue]
+30085C9D 002A
+
+[Waffe - Noa - Massiver Schlag]
+30085C9D 001E
+
+[Waffe - Noa - Nagelhandschuh]
+30085C9D 0028
+
+[Waffe - Noa - Noa Gewaltwaffe]
+30085C9D 001C
+
+[Waffe - Noa - Power-Keule]
+30085C9D 0030
+
+[Waffe - Noa - Purpurrote Nägel]
+30085C9D 0029
+
+[Waffe - Noa - Ra-Seru Keule]
+30085C9D 0021
+
+[Waffe - Noa - Ra-Seru Klinge]
+30085C9D 001B
+
+[Waffe - Noa - Ra-Seru Meta Lv1]
+30085C9D 0001
+
+[Waffe - Noa - Ra-Seru Meta Lv2]
+30085C9D 0002
+
+[Waffe - Noa - Ra-Seru Meta Lv4]
+30085C9D 0004
+
+[Waffe - Noa - Ra-Seru Meta Lv5]
+30085C9D 0005
+
+[Waffe - Noa - Ra-Seru Meta Lv6]
+30085C9D 0006
+
+[Waffe - Noa - Ra-Seru Meta Lv7]
+30085C9D 0007
+
+[Waffe - Noa - Ra-Seru Meta Lv8]
+30085C9D 0008
+
+[Waffe - Noa - Ra-Seru Meta Lv9]
+30085C9D 0009
+
+[Waffe - Noa - Ra-Seru Ozma Lv1]
+30085C9D 0013
+
+[Waffe - Noa - Ra-Seru Ozma Lv2]
+30085C9D 0014
+
+[Waffe - Noa - Ra-Seru Ozma Lv3]
+30085C9D 0015
+
+[Waffe - Noa - Ra-Seru Ozma Lv4]
+30085C9D 0016
+
+[Waffe - Noa - Ra-Seru Ozma Lv5]
+30085C9D 0017
+
+[Waffe - Noa - Ra-Seru Ozma Lv6]
+30085C9D 0018
+
+[Waffe - Noa - Ra-Seru Ozma Lv7]
+30085C9D 0019
+
+[Waffe - Noa - Ra-Seru Terra Lv1]
+30085C9D 000A
+
+[Waffe - Noa - Ra-Seru Terra Lv2]
+30085C9D 000B
+
+[Waffe - Noa - Ra-Seru Terra Lv3]
+30085C9D 000C
+
+[Waffe - Noa - Ra-Seru Terra Lv4]
+30085C9D 000D
+
+[Waffe - Noa - Ra-Seru Terra Lv5]
+30085C9D 000E
+
+[Waffe - Noa - Ra-Seru Terra Lv6]
+30085C9D 000F
+
+[Waffe - Noa - Ra-Seru Terra Lv7]
+30085C9D 0010
+
+[Waffe - Noa - Ra-Seru Terra Lv8]
+30085C9D 0011
+
+[Waffe - Noa - Ra-Seru Zähne]
+30085C9D 001F
+
+[Waffe - Noa - Rote Keule]
+30085C9D 002F
+
+[Waffe - Noa - Tierjäger]
+30085C9D 0026
+
+[Waffe - Noa - Vahn Faust]
+30085C9D 001A
+
+[Waffe - Noa - Überlebensaxt]
+30085C9D 0031
+
+[Waffe - Noa - Überlebenskeule]
+30085C9D 002E
+
+[Waffe - Noa - Überlebensmesser]
+30085C9D 0022
+
+[Waffe - Vahn - BlutigeKlaue]
+80085888 002B
+
+[Waffe - Vahn - Chaosbrecher]
+30085888 0027
+
+[Waffe - Vahn - Gala Streitkolben]
+30085888 0020
+
+[Waffe - Vahn - Goldene Klaue]
+30085888 002D
+
+[Waffe - Vahn - Grosse Axt]
+30085888 0033
+
+[Waffe - Vahn - Harter Schlag]
+30085888 001D
+
+[Waffe - Vahn - Heilige Klaue]
+30085888 002C
+
+[Waffe - Vahn - Kampfaxt]
+30085888 0032
+
+[Waffe - Vahn - Kampfklinge]
+30085888 0025
+
+[Waffe - Vahn - Kampfmesser]
+30085888 0023
+
+[Waffe - Vahn - Kurzschwert]
+30085888 0024
+
+[Waffe - Vahn - Kämpferklaue]
+30085888 002A
+
+[Waffe - Vahn - Massiver Schlag]
+30085888 001E
+
+[Waffe - Vahn - Nagelhandschuh]
+30085888 0028
+
+[Waffe - Vahn - Noa Gewaltwaffe]
+30085888 001C
+
+[Waffe - Vahn - Power-Keule]
+30085888 0030
+
+[Waffe - Vahn - Purpurrote Nägel]
+30085888 0029
+
+[Waffe - Vahn - Ra-Seru Keule]
+30085888 0021
+
+[Waffe - Vahn - Ra-Seru Klinge]
+30085888 001B
+
+[Waffe - Vahn - Ra-Seru Meta Lv1]
+30085888 0001
+
+[Waffe - Vahn - Ra-Seru Meta Lv2]
+30085888 0002
+
+[Waffe - Vahn - Ra-Seru Meta Lv4]
+30085888 0004
+
+[Waffe - Vahn - Ra-Seru Meta Lv5]
+30085888 0005
+
+[Waffe - Vahn - Ra-Seru Meta Lv6]
+30085888 0006
+
+[Waffe - Vahn - Ra-Seru Meta Lv7]
+30085888 0007
+
+[Waffe - Vahn - Ra-Seru Meta Lv8]
+30085888 0008
+
+[Waffe - Vahn - Ra-Seru Meta Lv9]
+30085888 0009
+
+[Waffe - Vahn - Ra-Seru Ozma Lv1]
+30085888 0013
+
+[Waffe - Vahn - Ra-Seru Ozma Lv2]
+30085888 0014
+
+[Waffe - Vahn - Ra-Seru Ozma Lv3]
+30085888 0015
+
+[Waffe - Vahn - Ra-Seru Ozma Lv4]
+30085888 0016
+
+[Waffe - Vahn - Ra-Seru Ozma Lv5]
+30085888 0017
+
+[Waffe - Vahn - Ra-Seru Ozma Lv6]
+30085888 0018
+
+[Waffe - Vahn - Ra-Seru Ozma Lv7]
+30085888 0019
+
+[Waffe - Vahn - Ra-Seru Terra Lv1]
+30085888 000A
+
+[Waffe - Vahn - Ra-Seru Terra Lv2]
+30085888 000B
+
+[Waffe - Vahn - Ra-Seru Terra Lv3]
+30085888 000C
+
+[Waffe - Vahn - Ra-Seru Terra Lv4]
+30085888 000D
+
+[Waffe - Vahn - Ra-Seru Terra Lv5]
+30085888 000E
+
+[Waffe - Vahn - Ra-Seru Terra Lv6]
+30085888 000F
+
+[Waffe - Vahn - Ra-Seru Terra Lv7]
+30085888 0010
+
+[Waffe - Vahn - Ra-Seru Terra Lv8]
+30085888 0011
+
+[Waffe - Vahn - Ra-Seru Zähne]
+30085888 001F
+
+[Waffe - Vahn - Rote Keule]
+30085888 002F
+
+[Waffe - Vahn - Tierjäger]
+30085888 0026
+
+[Waffe - Vahn - Vahn Faust]
+30085888 001A
+
+[Waffe - Vahn - Überlebensaxt]
+30085888 0031
+
+[Waffe - Vahn - Überlebenskeule]
+30085888 002E
+
+[Waffe - Vahn - Überlebensmesser]
+30085888 0022

@@ -1,0 +1,30 @@
+# Thrasher - Skate and Destroy (SLES-02340)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Thrasher%20-%20Skate%20and%20Destroy%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite time]
+800C408E 3C00
+
+[Max score]
+800B25F4 FFFF
+
+[PAL2NTSC]
+80084698 0001
+
+[Unlock all levels]
+800B264C 0B03
+
+[Skip Logo FMV - Rockstar]
+D00325C8 6FB5
+800325CA 2400
+
+[Skip Logo FMV - Rockstar & Z Axis]
+D001BEFC 0006
+8001BEFE 1000
+
+[Skip Logo FMV - Z Axis]
+D00325D0 6FB5
+800325D2 2400

@@ -1,0 +1,33 @@
+# Rollcage (SLES-01660)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rollcage%20%28Europe%2C%20Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto drive]
+D005BD96 2402
+8005BD94 0008
+
+[Invisible cars]
+D003A5BE 0C00
+8003A5BE 2400
+
+[Opponents don't move]
+D005633E 1440
+8005633E 1220
+D005644E 1040
+8005644E 2400
+D005648E 1040
+8005648E 2400
+
+[Opponents don't move (Alternate code)]
+D005BD9A A243
+8005BD9A A240
+
+[Race alone]
+30010B5D 0001
+
+[Stupid AI]
+D0078332 1460
+80078332 2400

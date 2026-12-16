@@ -1,0 +1,106 @@
+# Moto Racer (SLES-00469)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Moto%20Racer%20%28Europe%29%20%28EDC%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Display - Off (Press Select & L1 & R1)]
+D00BCE92 F3FE
+8003102E 3400
+
+[Display - On (Press Select & L2 & R2)]
+D00BCE92 FCFE
+8003102E 0C01
+
+[Drive Through Walls - Off (Press Select & Right)]
+D00BCE92 FFDE
+8004EDE2 0C02
+D00BCE92 FFDE
+8004EDF6 0C02
+D00BCE92 FFDE
+8004EE06 0C02
+D00BCE92 FFDE
+8004EE1A 0C01
+
+[Drive Through Walls - On (Press Select & Left)]
+D00BCE92 FF7E
+8004EDE2 3400
+D00BCE92 FF7E
+8004EDF6 3400
+D00BCE92 FF7E
+8004EE06 3400
+D00BCE92 FF7E
+8004EE1A 3400
+
+[Hyper Mode - Off (Press Select & R1)]
+D00B433A F7FE
+8006CAC4 1023
+
+[Hyper Mode - Off (Press Select & R1) (Alt)]
+D00B435C F7FE
+8006CAC4 1023
+
+[Hyper Mode - On (Press Select & L1)]
+D00B433A FBFE
+8006CAC4 0023
+
+[Hyper Mode - On (Press Select & L1) (Alt)]
+D00B435C FBFE
+8006CAC4 0023
+
+[Hyper Mode 1000% - Off (Press Select & R1 & R2)]
+D00BCE92 F5FE
+8002657C 1023
+
+[Hyper Mode 1000% - On (Press Select & L1 & L2)]
+D00BCE92 FAFE
+8002657C 0023
+
+[Hyper Mode 140% - Off (Press Select & R1)]
+D00BCE92 F7FE
+80031018 1021
+
+[Hyper Mode 140% - On (Press Select & L1)]
+D00BCE92 FBFE
+80031018 0021
+
+[Hyper Mode 200% - Off (Press Select & R2)]
+D00BCE92 FDFE
+80077FBC 0005
+
+[Hyper Mode 200% - On (Press Select & L2)]
+D00BCE92 FEFE
+80077FBC 0000
+
+[Infinite Checkpoint Time - Off (Press Select & Down)]
+D00BCE92 FFBE
+8003B09C 1023
+
+[Infinite Checkpoint Time - Off (Press Select & Down) (Alt)]
+D00B433A FFBE
+800643B8 1823
+
+[Infinite Checkpoint Time - Off (Press Select & Down) (Alt 2)]
+D00B435C FFBE
+800643EC 1823
+
+[Infinite Checkpoint Time - On (Press Select & Up) (Alt)]
+D00B433A FFEE
+800643B8 0023
+
+[Infinite Checkpoint Time - On (Press Select & Up) (Alt 2)]
+D00B435C FFEE
+800643EC 0023
+
+[Zero Time - Lap 1]
+8008EB64 0000
+
+[Zero Time - Lap 2]
+8008EB68 0000
+
+[Zero Time - Lap 3]
+8008EB6C 0000
+
+[Zero Time - Lap 4]
+8008EB70 0000

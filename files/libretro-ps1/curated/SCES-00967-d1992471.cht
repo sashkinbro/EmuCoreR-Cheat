@@ -1,0 +1,46 @@
+# Crash Bandicoot 2 - Cortex Strikes Back (SCES-00967)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bandicoot%202%20-%20Cortex%20Strikes%20Back%20%28Europe%2C%20Australia%29%20%28EDC%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Crystals]
+8006D03C FFFF
+8006D03E FFFF
+8006D040 FFFF
+
+[All Gems]
+8006CEC0 FFFF
+8006CEC2 FFFF
+8006CEC4 FFFF
+8006CEC6 FFFF
+
+[Open all Levels]
+8006CE74 43C8
+
+[Always have Aku Aku mask]
+8006CE6C 0200
+800446C4 1D80
+800446C6 0800
+80007600 8007
+80007602 3C01
+80007604 CE48
+80007606 8C21
+80007608 0174
+8000760A 8429
+8000760C 0300
+8000760E 340A
+80007610 0002
+80007612 112A
+80007614 0200
+80007616 340A
+80007618 0174
+8000761A A42A
+8000761C 0008
+8000761E 03E0
+
+[MoonJump]
+8001E516 0062
+E0069BE0 0040
+8001E516 2400

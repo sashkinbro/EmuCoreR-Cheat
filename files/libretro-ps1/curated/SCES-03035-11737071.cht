@@ -1,0 +1,39 @@
+# Disney La Sirenetta II (SCES-03035)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%20La%20Sirenetta%20II%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 coin == 50 coins]
+8004FB18 0032
+8004FB1A 2402
+
+[1 perl == 5 perls]
+800509E4 0005
+800509E6 2402
+
+[Erik's health at 255]
+D015E2D0 005A
+8015E2D0 00FF
+
+[Morgana's life at 0]
+D0177AC8 0064
+80177AC8 0000
+
+[Unlock the cheat menu in the main menu]
+8007734E 1000
+8007734C 0021
+
+[Ursula's life at 0]
+D01CD5F4 0064
+801CD5F4 0000
+
+[No video - No Blitz25's logo]
+8001CE22 2400
+
+[No video - No Disney's logo]
+8001CE1A 2400
+
+[No videos at the beginning of each level]
+8006A9F2 2400

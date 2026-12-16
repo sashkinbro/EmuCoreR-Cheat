@@ -1,0 +1,16 @@
+# Earthworm Jim 2 (SLES-00343)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Earthworm%20Jim%202%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto Play Ending]
+80010000 455C
+80010002 444E
+80010004 455C
+80010006 444E
+80010008 452E
+8001000A 4558
+8001000C 313B
+8001000E 0000

@@ -1,0 +1,112 @@
+# Moorhuhn 2 - Die Jagd Geht Weiter (SLES-03278)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Moorhuhn%202%20-%20Die%20Jagd%20Geht%20Weiter%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[98 Moorballons - Energie nimmt nicht ab (Drücke L1)]
+D0169DB6 FBFF
+8002A6CC 0000
+
+[98 Moorballons - Energie nimmt schnell ab (Drücke R1)]
+D0169DB6 F7FF
+3002A6C4 0000
+
+[98 Moorballons - Energie nimmt wieder ab (Drücke L2)]
+D0169DB6 FEFF
+8002A6CC 0894
+
+[Memoory Huhn - Hühner nehmen zu]
+D0026E90 FFFF
+80026E90 0001
+
+[Memoory Huhn - Unendlich Hühner]
+D0026E90 FFFF
+80026E96 0000
+
+[Munition - Nimmt zu]
+D001DEAC FFFF
+8001DEAC 0001
+
+[Munition - Unendlich]
+D001DEAC FFFF
+8001DEB6 0000
+
+[Weidmannshuhn - 20 Minuten gespielt]
+D00CEAC0 0000
+800CEAC0 EA78
+
+[Weidmannshuhn - Energie nimmt nicht ab (Drücke L1)]
+D0169DB6 FBFF
+8002D660 0000
+
+[Weidmannshuhn - Energie nimmt schnell ab (Drücke R1)]
+D0169DB6 F7FF
+8002D662 0000
+
+[Weidmannshuhn - Energie nimmt wieder ab (Drücke L2)]
+D0169DB6 FEFF
+8002D660 1023
+
+[Zeit - Angehalten (Drücke L1)]
+D0169DB6 FBFF
+8001E090 0000
+
+[Zeit - Angehalten (Drücke L1) (Alt)]
+D0169DB6 FBFF
+80029194 0000
+
+[Zeit - Angehalten (Drücke L1) (Alt 2)]
+D0169DB6 FBFF
+80027C24 0000
+
+[Zeit - Fliegt (Drücke R1)]
+D0169DB6 F7FF
+8001E088 F0FF
+
+[Zeit - Fliegt (Drücke R1) (Alt)]
+D0169DB6 F7FF
+8002918C F0FF
+
+[Zeit - Fliegt (Drücke R1) (Alt 2)]
+D0169DB6 F7FF
+80027C1C F0FF
+
+[Zeit - Hühner nehmen zu]
+D0028854 FFFF
+80028854 0001
+
+[Zeit - Nimmt zu (Drücke L2)]
+D0169DB6 FEFF
+8001E088 0001
+
+[Zeit - Nimmt zu (Drücke L2) (Alt)]
+D0169DB6 FEFF
+8002918C 0001
+
+[Zeit - Nimmt zu (Drücke L2) (Alt 2)]
+D0169DB6 FEFF
+80027C1C 0001
+
+[Zeit - Normal (Drücke R2)]
+D0169DB6 FDFF
+8001E088 FFFF
+D0169DB6 FDFF
+8001E090 EAC0
+
+[Zeit - Normal (Drücke R2) (Alt)]
+D0169DB6 FDFF
+8002918C FFFF
+D0169DB6 FDFF
+80029194 EAC0
+
+[Zeit - Normal (Drücke R2) (Alt 2)]
+D0169DB6 FDFF
+80027C24 FFFF
+D0169DB6 FDFF
+80027C1C EAC0
+
+[Zeit - Unendlich Hühner]
+D0028854 FFFF
+8002885A 0000

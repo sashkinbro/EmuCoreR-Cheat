@@ -1,0 +1,53 @@
+# Carmageddon (SLES-01961)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Carmageddon%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unzerstörbar P1]
+300D424E 0000
+
+[Unzerstörbar P2]
+300D35EA 0000
+
+[Unendlich Zeit]
+80076E3C 1A5E
+
+[Unendlich Geld P1 (Einzelspieler)]
+D0076E40 2710
+80076E40 D02C
+D0076E42 0000
+80076E42 0160
+D007847C 2710
+8007847C D02C
+D007847E 0000
+8007847E 0160
+
+[Unendlich Geld P2 (Head to Head)]
+D0076FAC 0FA0
+80076FAC D02C
+D0076FAE 0000
+80076FAE 0160
+
+[Nur noch ein Zombie übrig (Drücke L1+L2)]
+D00BBE6C 0500
+8006C0BC 0001
+
+[Unendlich kostenlose Bergung]
+30076E4B 0005
+
+[Unendlich Pick-Up-Zeit]
+D006BE6C 0C00
+80000002 6464
+D006BE6C 0300
+80000002 0000
+
+[Unendlich Pick-Up-Zeit Teil 2]
+D0000002 6464
+8006BDDC 0258
+
+[L2+R2 schaltet alle Autos frei (GameBuster 2.2 oder höher nötig)]
+E00BBE6D 0003
+50000F02 0000
+80078480 0101

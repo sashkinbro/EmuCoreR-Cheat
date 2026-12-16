@@ -1,0 +1,57 @@
+# Breath of Fire III (SLES-01304)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20III%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Garr - Maximum stats]
+80144AD0 03E7
+80144AD2 03E7
+80144AD6 03E7
+80144AD4 03E7
+
+[Garr - Quick level gain]
+80144AB8 FFFF
+
+[Momo - Maximum stats]
+80144CBC 03E7
+80144CBE 03E7
+80144CC2 03E7
+80144CC0 03E7
+
+[Momo - Quick level gain]
+80144CA4 FFFF
+
+[Nina - Maximum stats]
+80144A2C 03E7
+80144A2E 03E7
+80144A32 03E7
+80144A30 03E7
+
+[Nina - Quick level gain]
+80144A14 FFFF
+
+[Peco - Maximum stats]
+80144D60 03E7
+80144D62 03E7
+80144D66 03E7
+80144D64 03E7
+
+[Peco - Quick level gain]
+80144D48 FFFF
+
+[Rei - Maximum stats]
+80144C18 03E7
+80144C1A 03E7
+80144C1E 03E7
+80144C1C 03E7
+
+[Rei - Quick level gain]
+80144C00 FFFF
+
+[Ryu - Quick level gain]
+80144970 FFFF
+
+[Teepo - Quick level gain]
+80144B5C FFFF

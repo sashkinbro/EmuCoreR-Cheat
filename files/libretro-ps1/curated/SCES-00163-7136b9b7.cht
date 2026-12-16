@@ -1,0 +1,44 @@
+# Mickey's Wild Adventure (SCES-00163)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mickey%27s%20Wild%20Adventure%20%28Europe%29%20%28EDC%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[2-Hit Kill (Pete Eol - Final Battle)]
+D00BDDF6 0004
+300BDDF6 0001
+
+[Never Lose Your Position]
+300B03BC 0001
+
+[Switch Flipped (Steps Level)]
+D00FE0D0 0081
+300FE0D0 0082
+
+[Unlimited Health Cheat]
+300AFF90 0001
+
+[Fly On The Spiral Staircase - Off (Press R2 & Triangle)]
+D00C985E EDFF
+300506A8 0023
+
+[Fly On The Spiral Staircase - On (Press Select & Triangle)]
+D00C985E EFFE
+300506A8 0021
+
+[Hyper Mode - Bisect speed (Press Select & R1)]
+D00C985E F7FE
+3007FD7C 0002
+
+[Hyper Mode - Double speed (Press Select & L1)]
+D00C985E FBFE
+3007FD7C 0000
+
+[Hyper Mode - Normal speed (Press Select & L2)]
+D00C985E FEFE
+3007FD7C 0001
+
+[Phantom Mode - On (Press Select & Left)]
+D00C985E FF7E
+3001904F 0034

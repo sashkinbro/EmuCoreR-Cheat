@@ -1,0 +1,156 @@
+# X-Men vs. Street Fighter (SLES-01247)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-Men%20vs.%20Street%20Fighter%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 1-Hit-Death]
+D00433FC 0090
+800433FC 0001
+
+[P1 1/3 Energy]
+D00433FC 0090
+800433FC 0030
+
+[P1 2/3 Energy]
+D00433FC 0090
+800433FC 0060
+
+[P1 No Energy]
+D00433FC 0090
+800433FC 0000
+
+[P1 No Power Bar]
+80043400 0000
+
+[P2 1-Hit-Death]
+D00433FC 0090
+80043744 0001
+
+[P2 1/3 Energy]
+D00433FC 0090
+80043744 0030
+
+[P2 2/3 Energy]
+D00433FC 0090
+80043744 0060
+
+[P2 Max Power Bar]
+80043748 0203
+
+[P2 No Energy]
+D00433FC 0090
+80043744 0000
+
+[P2 No Power Bar]
+80043748 0000
+
+[Hit Anywhere (Both Players)]
+8003346E 2400
+800334EE 2400
+
+[Infinite Time]
+30042350 0063
+
+[Press Select To Open EX Menu At Main Menu]
+D00420D0 0100
+80042180 0107
+
+[Tag Team Mode Always Active All Modes]
+8004278C 0000
+
+[Player 1 - 1/3 Energy]
+800433FC 0030
+
+[Player 1 - 2/3 Energy]
+800433FC 0060
+
+[Player 1 - No Energy]
+800433FC 0000
+
+[1-Hit Death P1]
+D0042C34 0090
+80042C34 0001
+
+[25% Energy P1]
+D0042C34 0090
+80042C34 0024
+
+[50% Energy P1]
+D0042C34 0090
+80042C34 0048
+
+[75% Energy P1]
+D0042C34 0090
+80042C34 007C
+
+[All Attacks Hurt P1]
+80072B9C 8004
+80072B9E 3C11
+80072BA4 2A10
+80072BA6 3631
+
+[Infinite Energy P1]
+80042C34 0090
+
+[No Energy P1]
+80042C34 0000
+
+[No Power Bar P1]
+30042C38 0000
+
+[P1 Can Heal All Life]
+30042C3C 0090
+
+[P1 Is CPU Controlled]
+80042A12 0000
+
+[Play As Apocalypse P1]
+80042A64 0010
+
+[Player 2 - 1/3 Energy]
+80043744 0030
+
+[Player 2 - 2/3 Energy]
+80043744 0060
+
+[1-Hit Death P2]
+D0042F7C 0090
+80042F7C 0001
+
+[25% Energy P2]
+D0042F7C 0090
+80042F7C 0024
+
+[50% Energy P2]
+D0042F7C 0090
+80042F7C 0048
+
+[75% Energy P2]
+D0042F7C 0090
+80042F7C 007C
+
+[All Attacks Hurt P2]
+80072B9C 8004
+80072B9E 3C11
+80072BA4 2D58
+80072BA6 3631
+
+[Infinite Energy P2]
+80042F7C 0090
+
+[No Energy P2]
+80042F7C 0000
+
+[No Power Bar P2]
+30042F80 0000
+
+[P2 Can Heal All Life]
+30042F84 0090
+
+[P2 Is CPU Controlled]
+80042D5A 0000
+
+[Play As Apocalypse P2]
+80042DAC 0010

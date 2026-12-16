@@ -1,0 +1,21 @@
+# Magische Tetris Uitdaging (SCES-02178)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Magische%20Tetris%20Uitdaging%20%28Netherlands%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D01932F0 0010
+801932F0 0000
+D01BA998 0001
+801BA998 0000
+
+[Max Score (P1)]
+801E04E4 C9FF
+801E04E6 3B9A
+
+[Max Score (P2)]
+801E0624 C9FF
+801E0626 3B9A

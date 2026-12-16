@@ -1,0 +1,57 @@
+# NanoTek Warrior (SLES-00329)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NanoTek%20Warrior%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Weapon - Amplitude-Laser (Press Select & R1)]
+D00B531C 0108
+800CA510 0007
+
+[Weapon - Arrow-Shot (Press Triangle & L2)]
+D00B531C 0011
+800CA510 0002
+
+[Weapon - Circle Shot (Press Triangle & R2)]
+D00B531C 0012
+800CA510 0004
+
+[Weapon - Grenade Launcher (Press Select & L2)]
+D00B531C 0101
+800CA510 0006
+
+[Weapon - HiSpeed-Laser (Press Triangle & L1)]
+D00B531C 0014
+800CA510 0001
+
+[Weapon - Homing Missiles (Press L2 & R2)]
+D00B531C 0003
+800CA510 000A
+
+[Infinite Special Weapon Ammo]
+D00CA508 0001
+800CA508 0008
+
+[Weapon - Lightning (Press Select & R2)]
+D00B531C 0102
+800CA510 0008
+
+[Weapon - Multiple Rockets (Press L1 & R1)]
+D00B531C 000C
+800CA510 0009
+
+[Weapon - Perfect Hit Bonus]
+8009A434 0064
+
+[Weapon - Rocket (Press Triangle & R1)]
+D00B531C 0018
+800CA510 0003
+
+[Weapon - Rotating Bombs (Press Select & L1)]
+D00B531C 0104
+800CA510 0005
+
+[Weapon - Start With High Score]
+D00CA514 0000
+800CA514 FFFF

@@ -1,0 +1,196 @@
+# MediEvil (SCES-01494)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MediEvil%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Abilita menu' trucchi avanzato]
+300EF0A2 0003
+
+[Ambra (7/7)]
+800F84B8 0007
+
+[Arco lungo Infinito]
+800F847C 0064
+
+[Arco lungo infuocato Infinito]
+800F8480 0064
+
+[Arco lungo magico Infinito]
+800F8484 0064
+
+[Armatura del drago]
+800F84FC 1000
+
+[Ascia]
+800F8470 0001
+
+[Attacco Rapido (Tieni premuto L1)]
+D00F1D82 FFFF
+800331E2 1043
+D00F1D82 FBFF
+800331E2 1000
+
+[Balestra Infinita]
+800F8478 0064
+
+[Bastone sempre al 100%]
+800F8464 1000
+
+[Boost FPS (L1 + R1 On L2 + R2 Off)]
+D00F1B92 0500
+800A3FAE 1000
+D00F1B92 0A00
+800A3FAE 1040
+
+[Busto del padrone]
+800F84D8 0001
+
+[Calice delle anime sempre pieno]
+800EEBE0 00FF
+
+[Cambio colonna sonora]
+800EF164 000F
+800F0BFC 0000
+
+[Carica dell'arma istantanea]
+800F8A3C 0025
+
+[Carica dell'arma istantanea (Codice Alternativo)]
+800F8A36 0002
+800F8A3C 0025
+
+[Chiave del teschio]
+800F84AC 0001
+
+[Chiave del teschio 2]
+800F84B0 0001
+
+[Chiave della cassaforte]
+800F84D4 0001
+
+[Corona del re pellegrino]
+800F84E8 0001
+
+[Cosce di pollo Infinite]
+800F8474 0064
+
+[Crocefisso]
+800F84CC 0001
+
+[Elmo dell'anima smarrita (8/8)]
+800F84BC 0008
+
+[Energia infinita]
+800F83D8 012C
+
+[Gemma del drago (2/2)]
+800F84F4 0002
+
+[Infinite bottiglie della vita]
+800F83DC 0960
+800F83E0 0960
+
+[Ingranaggio]
+800F84B4 0001
+
+[Invulnerabilita']
+801C0834 FFFF
+
+[Lancia Infinita]
+800F8488 0064
+
+[Martello]
+800F8468 0001
+
+[Mega Salto (Tieni premuto cerchio)]
+D00F1D82 FFFF
+8004481A 1040
+D00F1D82 DFFF
+8004481A 1000
+
+[Mega Salto 2 (Tieni premuto cerchio)]
+D00F1D82 FFFF
+80044DA2 1040
+D00F1D82 FFFF
+80044B4A 1040
+D00F1D82 FFFF
+8006C6C6 1440
+D00F1D82 DFFF
+80044DA2 2400
+D00F1D82 DFFF
+80044B4A 2400
+D00F1D82 DFFF
+8006C6C6 2400
+
+[Nessun danno da caduta]
+8004509A 1000
+
+[Oro infinito]
+800F84F0 2710
+
+[Partitura]
+800F84A8 0001
+
+[Pugnali Infiniti]
+800F846C 0064
+
+[Runa caos]
+800F8494 0001
+
+[Runa luna]
+800F849C 0001
+
+[Runa Stella]
+800F84A0 0001
+
+[Runa tempo]
+800F84A4 0001
+
+[Runa terra]
+800F8498 0001
+
+[Saetta del bene]
+800F8490 0001
+
+[Saetta sempre al 100%]
+800F848C 1000
+
+[Sblocca tutti i livelli]
+800F8408 FFFF
+300F840A 00FF
+
+[Scudo d'argento Infinito]
+800F84E4 00FA
+
+[Scudo d'oro Infinito]
+800F84F8 0190
+
+[Scudo di rame Infinito]
+800F84E0 0096
+
+[Sigillo delle tenebre]
+800F84C0 0001
+
+[Spada magica]
+800F8460 0001
+
+[Spadino]
+800F8458 0001
+
+[Spadone sempre al 100%]
+800F845C 1000
+
+[Spinta infinita]
+D4000000 0010
+800F8A6C 0012
+
+[Stampo del crocefisso]
+800F84D0 0001
+
+[Talismano delle streghe]
+800F84C8 0001
+
+[Talismano delle tenebre]
+800F84C4 0001

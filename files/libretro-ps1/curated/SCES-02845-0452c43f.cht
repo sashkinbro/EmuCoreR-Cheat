@@ -1,0 +1,35 @@
+# Wipeout 3 - Special Edition (SCES-02845)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wipeout%203%20-%20Special%20Edition%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always one lap to finish races]
+800FDCDC 0001
+800FDCF6 2400
+
+[Auto acceleration]
+8011A5D6 2400
+
+[Auto acceleration at double the speed]
+8011A5D6 2400
+8011A608 1840
+8011A60A 0003
+
+[Auto drive]
+80119832 1000
+
+[Auto drive super fast]
+80119832 1000
+800E2FA6 2400
+
+[Double the speed of the vehicle]
+80109318 0400
+8010931A 3442
+80109320 0136
+80109322 A482
+
+[Opponents don't move]
+800E2D00 0008
+800E2D02 03E0

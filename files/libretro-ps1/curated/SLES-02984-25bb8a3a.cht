@@ -1,0 +1,12 @@
+# Alla Ricerca della Valle Incantata - Ritorno alla Grande Vallata (SLES-02984)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alla%20Ricerca%20della%20Valle%20Incantata%20-%20Ritorno%20alla%20Grande%20Vallata%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite jumps]
+E00968A0 0040
+800967E4 2440
+E00968A0 0040
+800967E6 0000

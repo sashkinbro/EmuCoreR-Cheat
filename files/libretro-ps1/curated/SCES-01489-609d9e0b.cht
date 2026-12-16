@@ -1,0 +1,102 @@
+# Disney-Pixar A Bug's Life (SCES-01489)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney-Pixar%20A%20Bug%27s%20Life%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Kills 'L1+L2/LB+LT to enable, R1+R2/RB+RT to disable' (ASM)]
+D00890DA FAFF
+800591EE 2400
+D00890DA F5FF
+800591EE 1C40
+
+[Always have the Grain Machine 'Select/Back+Up to Enable, Select/Back+Down to disable' (ASM)]
+D00890DA FFEE
+80051F82 2400
+D00890DA FFBE
+80051F82 1040
+
+[Always have the Super Jump (ASM)]
+8004820E 2400
+80055012 2400
+
+[Attract grains from anywhere (ASM)]
+80053C8A 2400
+80053CAE 2400
+
+[Attract grains from anywhere when you have the grain machine (ASM)]
+80053C8A 2400
+
+[Grab anything from anywhere (ASM)]
+80053CF2 2400
+800545E4 5198
+800545E6 0801
+
+[Infinite Jumps (ASM)]
+80048C12 1000
+
+[Invincibility (ASM)]
+8004A80E 1000
+
+[Invincibility No Hit 'L3/LS to enable, R3/RS to disable' (ASM)]
+D00890DA FFFD
+8004AF0A 1000
+D00890DA FFFB
+8004AF0A 1040
+
+[Moon Jump (ASM)]
+80048DEE 1440
+E00A6620 0001
+80048DEE 1000
+
+[Moon Jump (RAM)]
+E00A6620 0001
+800A65D0 F500
+
+[Moon Jump with custom routine (ASM)]
+80048DE4 3000
+80048DE6 0C00
+8000C000 FFE8
+8000C002 27BD
+8000C004 0010
+8000C006 AFA8
+8000C008 8009
+8000C00A 3C08
+8000C00C 90DA
+8000C00E 9508
+8000C014 4027
+8000C016 0008
+8000C018 4000
+8000C01A 3108
+8000C01C 4000
+8000C01E 3908
+8000C020 0002
+8000C022 1100
+8000C028 0082
+8000C02A 8622
+8000C030 0010
+8000C032 8FA8
+8000C034 0018
+8000C036 27BD
+8000C038 0008
+8000C03A 03E0
+
+[Rapid Berry Throw (ASM)]
+8004910A 1462
+D00890DA 7FFF
+8004910A 2400
+D00890DA 3FFF
+8004910A 2400
+
+[Rapid Berry Throw (RAM)]
+D00890DA 7FFF
+300A6626 000A
+D00890DA 3FFF
+300A6626 000A
+
+[Widescreen 16:9 (ASM)]
+D0027E24 6666
+80027E24 4CCC
+D0027E2C 6667
+80027E2C CCCD

@@ -1,0 +1,21 @@
+# Penny Racers (SCES-00391)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Penny%20Racers%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Buy even without gold]
+801A1F5A 1000
+801A379E 1000
+801ABDA2 1000
+
+[Driving against walls doesn't reduce speed]
+8018E696 2400
+
+[Race alone - Sprint race and World grand prix]
+8018BC92 2400
+
+[Race alone and auto drive at maximum speed - Sprint race and world grand prix]
+8018C7D8 1821
+8018C7DA 0000

@@ -1,0 +1,29 @@
+# Pink Panther - Pinkadelic Pursuit (SLES-03932)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Pink%20Panther%20-%20Pinkadelic%20Pursuit%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Access all levels even without keys]
+801D5246 2400
+801D6A32 2400
+
+[If a bomb blows up near you or in your hand, you don't die]
+8005920E 1000
+
+[Invulnerable]
+80051CBA 2400
+80051CC2 2402
+80051CFA 2400
+
+[Jump higher]
+80070B22 D85E
+
+[Jump much higher]
+80070B22 C85E
+
+[Take coins anywhere]
+8002A89E 2400
+8002A876 2400
+8002A84A 2400

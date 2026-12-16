@@ -1,0 +1,34 @@
+# Aqua GT (SLES-03390)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Aqua%20GT%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto drive]
+8003AE3E 1000
+
+[Auto drive and start instantly]
+8003AE4C 0001
+8003AE4E 2402
+
+[Drive alone]
+30088B76 0001
+
+[Drive anywhere]
+800340C6 1000
+8003CD96 2400
+8003D602 1000
+8003D68A 1000
+
+[Drive through other opponents]
+80034C8E 1000
+
+[Maximum auto acceleration]
+8003F082 2400
+
+[Opponents don't move]
+8003C2EA 16E0
+
+[Opponents don't move (Alternate code)]
+8001B26E 2400

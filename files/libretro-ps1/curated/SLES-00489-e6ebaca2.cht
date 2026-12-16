@@ -1,0 +1,117 @@
+# Wreckin Crew - Drive Dangerously (SLES-00489)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wreckin%20Crew%20-%20Drive%20Dangerously%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite nitros P1 & P2]
+80048E30 0000
+80048E32 0000
+
+[PAL2NTSC]
+800A3D9C 0000
+
+[PAL2NTSC (Alt)]
+3006A98E 0040
+
+[Y-Fix]
+80067948 0000
+
+[Drive Through Opponents - Off (Press Select & R2)]
+D00A7242 FDFE
+80048586 0C01
+
+[Drive Through Opponents - On (Press Select & L2)]
+D00A7242 FEFE
+80048586 3400
+
+[Drive Through Walls - Off (Press Select & R1)]
+D00A7242 F7FE
+8002242A 1040
+
+[Drive Through Walls - On (Press Select & L1)]
+D00A7242 FBFE
+8002242A 1000
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Access All Cups, Night, Day And Reverse Modes]
+800A66A2 0004
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Always First Place]
+D010DFF6 0100
+8010DFF6 0400
+D010E1A2 0100
+8010E1A2 0400
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Extra Characters]
+800A66A0 000A
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Infinite Nitros]
+3010DFEF 0063
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Infinite Stars]
+3010DFEE 0063
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Minimum Lap Time - Lap 1]
+800BB450 0000
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Minimum Lap Time - Lap 2]
+800BB460 0000
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Minimum Lap Time - Lap 3]
+800BB470 0000
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Minimum Lap Time - Lap 4]
+800BB480 0000
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Minimum Lap Time - Lap 5]
+800BB490 0000
+
+[For Version 2.2 You Must Have This Code On - 90000000 0000 - Open All Movies]
+800A628A 03FF
+
+[Hypermode - Default (Press Select & X)]
+D00A7242 BFFE
+8002FF78 0001
+
+[Hypermode - Double (Press Select & Circle)]
+D00A7242 DFFE
+8002FF78 0002
+
+[Hypermode - Fourfold (Press Select & Square)]
+D00A7242 7FFE
+8002FF78 0004
+
+[Hypermode - Triple (Press Select & Triangle)]
+D00A7242 EFFE
+8002FF78 0003
+
+[Infinite Turbo - P2]
+3010E4F3 0063
+
+[Secret Characters - P1 (Press R2 and Up/R2 and Down)]
+D00A675C 0240
+800A68EC 0008
+D00A675C 0210
+800A68EC 0009
+
+[Secret Characters - P2 (Press R2 and Up/R2 and Down)]
+D00A675E 0240
+800A68EC 0008
+D00A675E 0210
+800A68EC 0009
+
+[Unlocked - All reverse tracks at day]
+300A66A2 0003
+
+[Unlocked - All reverse tracks at night]
+300A66A2 0004
+
+[Unlocked - All tracks at day]
+300A66A2 0001
+
+[Unlocked - All tracks at night]
+300A66A2 0002
+
+[Unlocked - All FMVs]
+800A628A FFFF

@@ -1,0 +1,71 @@
+# Driver (SLES-01977)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Driver%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Fellone a zero]
+800971C0 0000
+
+[La bomba non esplode]
+80097220 0000
+
+[Le Macchine nemiche sono fuori uso]
+8009D06C 5050
+
+[Nessun Danno nel Parcheggio (Prima Missione)]
+801E35F0 0000
+
+[Neve]
+80096B54 FF00
+80096F30 1B5F
+
+[Nitro (Premere L1 + X)]
+D0096BB4 0044
+8009AC4C FFFF
+
+[Sbloccare tutte le città]
+800962EC 0004
+
+[Sempre Giorno]
+80097260 0000
+
+[Sempre Notte]
+80097260 FFFF
+
+[Sempre Pioggia]
+80096B54 0044
+80096F30 1B5F
+
+[Tempo Bloccato]
+801E42B0 0018
+800C6C4E 0001
+
+[Abilita Menu Trucchi - Degli Antipodi]
+800863B0 FFFE
+800863B2 FFFF
+
+[Abilita Menu Trucchi - Immunità]
+80086298 FFFE
+8008629A FFFF
+
+[Abilita Menu Trucchi - Invincibilità]
+80086260 FFFE
+80086262 FFFF
+
+[Abilita Menu Trucchi - Miniature]
+80086308 FFFE
+8008630A FFFF
+
+[Abilita Menu Trucchi - Retro Sterzo]
+800862D0 FFFE
+800862D2 FFFF
+
+[Abilita Menu Trucchi - Riconoscimenti]
+80086228 FFFE
+8008622A FFFF
+
+[Abilita Menu Trucchi - Trampoli]
+80086340 FFFE
+80086342 FFFF

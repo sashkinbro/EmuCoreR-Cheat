@@ -1,0 +1,31 @@
+# Jade Cocoon - Die Tamamayu Legende (SLES-02203)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jade%20Cocoon%20-%20Die%20Tamamayu%20Legende%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hyper Mode]
+D001B690 D608
+8001B68A 2400
+
+[Infinite items all positions]
+800AD4C0 0063
+800AD4C2 2402
+800AD4C6 A042
+
+[PAL2NTSC]
+D0058750 5EA4
+80057A94 0000
+D0058750 5EA4
+80057A96 3402
+
+[Skip all intro's / FMV's]
+D0042158 D444
+8004215C 000F
+D0042158 D444
+8004215E 1000
+
+[Kokonmeister - Max HP]
+8008BE18 03E7
+8008BE1A 03E7

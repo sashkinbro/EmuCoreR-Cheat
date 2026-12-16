@@ -1,0 +1,131 @@
+# Blade (SLES-03215)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Blade%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Gegenstände - Energie-Booster nehmen zu]
+D001EA8C FFFF
+8001EA8C 0001
+
+[Gegenstände - Energy Drinks nehmen zu]
+D001EB6C FFFF
+8001EB6C 0001
+
+[Gegenstände - Gerinnungsmittel nehmen zu]
+D001EA40 FFFF
+8001EA40 0001
+
+[Gegenstände - Habe Energie-Booster]
+D00C3904 0000
+300C3904 0003
+
+[Gegenstände - Habe Energy Drink]
+D00C3908 0000
+300C3908 0003
+
+[Gegenstände - Habe Gerinnungsmittel]
+D00C3906 0000
+300C3906 0003
+
+[Gegenstände - Habe Medi-Kit]
+D00C3900 0000
+300C3900 0003
+
+[Gegenstände - Habe Serum klein]
+D00C3902 0000
+300C3902 0003
+
+[Gegenstände - Medi-Kits nehmen zu]
+D001E9B4 FFFF
+8001E9B4 0001
+
+[Gegenstände - Seren gross nehmen zu]
+D001EA08 FFFF
+8001EA08 0001
+
+[Gegenstände - Seren klein nehmen zu]
+D001EAD8 FFFF
+8001EAD8 0001
+
+[Gegenstände - Unendlich Energie-Booster]
+D001EA90 0094
+8001EA92 0000
+
+[Gegenstände - Unendlich Energy Drinks]
+D001EB70 0098
+8001EB72 0000
+
+[Gegenstände - Unendlich Gerinnungsmittel]
+D001EB44 0096
+8001EB44 0000
+
+[Gegenstände - Unendlich Serum gross]
+D001EA0C 008E
+8001EA0E 0000
+
+[Gegenstände - Unendlich Serum klein]
+D001EAE8 0092
+8001EAEA 0000
+
+[Habe - Maschinenpistole]
+300C38D8 0001
+
+[Habe - Multi-Werfer]
+300C38DC 0001
+
+[Habe - UV Laserkanone]
+300C38DA 0001
+
+[Munition - Explosive Multiwerfer-Bolzen]
+D00C38F2 0000
+800C38F2 0606
+
+[Munition - Explosive Schrotpatronen]
+D00C38EC 0000
+800C38EC 0606
+
+[Munition - Granate]
+D00C38F8 0000
+800C38F8 0606
+
+[Munition - Karbon-MP-Kugeln]
+D00C38E6 0000
+800C38E6 0606
+
+[Munition - Multiwerfer-Bolzen]
+D00C38F0 0000
+800C38F0 0606
+
+[Munition - Multiwerfer-Messer]
+D00C38F4 0000
+800C38F4 0606
+
+[Munition - Nimmt zu]
+D001D9C0 FFFF
+8001D9C0 0001
+
+[Munition - Normale MP-Kugeln]
+D00C38E4 0000
+800C38E4 0606
+
+[Munition - Normale Schrotpatronen]
+D00C38EA 0000
+800C38EA 0606
+
+[Munition - Silber-MP-Kugeln]
+D00C38E8 0000
+800C38E8 0606
+
+[Munition - Silber-Nitrat Schrotpatronen]
+D00C38EE 0000
+800C38EE 0606
+
+[Munition - Silberne Multiwerfer-Messer]
+D00C38F6 0000
+800C38F6 0606
+
+[Munition - UV-Granate]
+D00C38FA 0000
+800C38FA 0606

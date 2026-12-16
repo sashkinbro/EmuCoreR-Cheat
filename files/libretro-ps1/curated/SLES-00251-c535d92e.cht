@@ -1,0 +1,37 @@
+# Darkstalkers - The Night Warriors (SLES-00251)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Darkstalkers%20-%20The%20Night%20Warriors%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Powerboost P1]
+800CD36E 0051
+800CD36C 00FF
+
+[PAL2NTSC]
+800B15DC 0000
+
+[Hyper Mode P1]
+800CD148 0001
+
+[P2 stays an animal]
+800CD68C 00DC
+
+[All attacks hurt P1]
+80073558 800C
+8007355A 3C14
+8007355C D134
+8007355E 3694
+
+[All attacks hurt P2]
+80073558 800C
+8007355A 3C14
+8007355C D4A8
+8007355E 3694
+
+[Always in 'Special' mode P1]
+800CD374 FFFF
+
+[Always in 'Special' mode P2]
+800CD6E8 FFFF

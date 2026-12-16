@@ -1,0 +1,88 @@
+# 007 - Tomorrow Never Dies (SLES-01324)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/007%20-%20Tomorrow%20Never%20Dies%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Mission 1 - Infinite Ammo Assault Rifle]
+800EA938 0063
+800EA93A 0063
+
+[Mission 1 - Infinite Ammo Sniper Rifle]
+800EA99C 0063
+800EA99E 0063
+
+[Mission 10 - Infinite Ammo Assault Rifle]
+800FB908 0063
+800FB90A 0063
+
+[Mission 10 - Infinite Ammo GL 40]
+800FB96C 0063
+800FB96E 0063
+
+[Mission 10 - Infinite Ammo SMG 45]
+800FB9D0 0063
+800FB9D2 0063
+
+[Mission 2 - Infinite Ammo Sniper Rifle]
+800D1A54 0063
+800D1A56 0063
+
+[Mission 3 - Infinite Ammo Assault Rifle]
+800ED978 0063
+800ED97A 0063
+
+[Mission 3 - Infinite Ammo SMG45]
+800ED9DC 0063
+800ED9DE 0063
+
+[Mission 4 - Infinite Ammo Assault Rifle]
+800F5250 0063
+800F5252 0063
+
+[Mission 5 - Infinite Ammo Assault Rifle]
+800FFD8C 0063
+800FFD8E 0063
+
+[Mission 6 - Infinite Ammo Assault Rifle]
+800E0928 0063
+800E092A 0063
+
+[Mission 6 - Infinite Ammo Infrared Sniper Rifle]
+800E098C 0063
+800E098E 0063
+
+[Mission 7 - Infinite Ammo Assault Rifle]
+800E4DC0 0063
+800E4DC2 0063
+
+[Mission 7 - Infinite Ammo Auto 9MM]
+800E5018 0063
+800E501A 0063
+
+[Mission 7 - Infinite Ammo Infrared Sniper Rifle]
+800E4E24 0063
+800E4E26 0063
+
+[Mission 7 - Non-Reloadable Auto 9MM]
+800E500E 0000
+800E5018 0063
+800E501A 0063
+
+[Mission 8 - Infinite Ammo Assault Rifle]
+800F985C 0063
+800F985E 0063
+
+[Mission 8 - Infinite Ammo Auto 9MM]
+800F97F8 0063
+800F97FA 0063
+
+[Mission 8 - Non Reloadable Auto 9MM]
+800F97EE 0000
+800F97F8 0063
+800F97FA 0063
+
+[Mission 9 - Infinite Ammo Assault Rifle]
+800FFA88 0063
+800FFA8A 0063

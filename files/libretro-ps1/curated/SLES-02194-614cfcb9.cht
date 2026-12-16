@@ -1,0 +1,16 @@
+# Sled Storm (SLES-02194)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Sled%20Storm%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[No money is needed to buy upgrades]
+80024962 1000
+8002328A 1000
+
+[Opponents don't move]
+80034A6A AE20
+
+[Skip intro]
+8001444A 1000

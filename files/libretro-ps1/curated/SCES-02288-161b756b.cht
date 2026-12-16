@@ -1,0 +1,64 @@
+# Syphon Filter 2 (SCES-02288)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Syphon%20Filter%202%20%28Italy%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Abilita menu' trucchi]
+8011F4D0 FFFF
+8011F4D2 FFFF
+
+[Guardia ed immunità cadute]
+80089F8E 2400
+80091476 1000
+
+[Invisibilità incompleta]
+8011F68C FFFF
+
+[Tutti gli equipaggiamenti + munizioni infinite]
+8012A544 FFFF
+8012A546 FFFF
+3012A550 004B
+3012A552 000F
+3012A554 004B
+3012A556 000F
+3012A558 0032
+3012A55A 000A
+3012A55C 0096
+3012A55E 001E
+3012A560 00A0
+3012A562 0020
+3012A564 00A0
+3012A566 0020
+3012A568 0096
+3012A56A 001E
+3012A56E 0019
+3012A5A2 000F
+3012A572 000C
+3012A574 00A5
+3012A576 0021
+3012A578 01FA
+3012A57A 0042
+3012A57C 0064
+3012A57E 0014
+3012A580 00FA
+3012A582 0032
+3012A584 0014
+3012A586 000A
+3012A588 0014
+3012A58A 000A
+3012A58C 0014
+3012A58E 000A
+3012A590 0005
+3012A592 0005
+3012A5A6 000A
+3012A5A8 000A
+3012A5AA 000A
+3012A5BE 0005
+
+[Uccisione facile (R3+destra attiva R3+sinistra disattiva)]
+D4000000 2400
+8011F4C0 0001
+D4000000 8400
+8011F4C0 0000

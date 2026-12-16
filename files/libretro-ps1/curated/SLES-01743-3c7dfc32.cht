@@ -1,0 +1,123 @@
+# Warzone 2100 (SLES-01743)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Warzone%202100%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Mission 1 - LKW Viper 1 Unzerstörbar]
+80134EA0 00B5
+
+[Mission 1 - LKW Viper 2 Unzerstörbar]
+80135710 00B5
+
+[Mission 1 - LKW Viper 3 Unzerstörbar]
+801358C0 00B5
+
+[Mission 1 - Viper 1 Unzerstörbar]
+80135050 00CD
+
+[Mission 1 - Viper 2 Unzerstörbar]
+80135200 00CD
+
+[Mission 1 - Viper 3 Unzerstörbar]
+801353B0 00CD
+
+[Mission 1 - Viper 4 Unzerstörbar]
+80135560 00CD
+
+[Mission 2 - LKW Viper 1 Unzerstörbar]
+8012FF50 00B5
+
+[Mission 2 - LKW Viper 2 Unzerstörbar]
+80130100 00B5
+
+[Mission 2 - LKW Viper 3 Unzerstörbar]
+80130970 00B5
+
+[Mission 2 - Viper 1 Unzerstörbar]
+801302B0 00CD
+
+[Mission 2 - Viper 2 Unzerstörbar]
+80130460 00CD
+
+[Mission 2 - Viper 3 Unzerstörbar]
+80130610 00CD
+
+[Mission 2 - Viper 4 Unzerstörbar]
+801307C0 00CD
+
+[Mission 3 - LKW Viper 1 Unzerstörbar]
+80123040 00B5
+
+[Mission 3 - LKW Viper 2 Unzerstörbar]
+80133A60 00B5
+
+[Mission 3 - LKW Viper 3 Unzerstörbar]
+80133F10 00B5
+
+[Mission 3 - Viper 2 Unzerstörbar]
+80130970 00CD
+
+[Mission 3 - Viper 3 Unzerstörbar]
+80130B20 00CD
+
+[Mission 3 - Viper 4 Unzerstörbar]
+80130CD0 00CD
+
+[Mission 4 - LKW Viper 1 Unzerstörbar]
+80133700 00B5
+
+[Mission 4 - LKW Viper 2 Unzerstörbar]
+801338B0 00B5
+
+[Mission 4 - LKW Viper 3 Unzerstörbar]
+80134120 00B5
+
+[Mission 5 - LKW Viper 1 Unzerstörbar]
+80131030 0156
+
+[Mission 5 - LKW Viper 2 Unzerstörbar]
+801311E0 0156
+
+[Mission 5 - LKW Viper 3 Unzerstörbar]
+801331F0 0156
+
+[Mission 5 - Viper 1 Unzerstörbar]
+80130610 0185
+
+[Mission 5 - Viper 2 Unzerstörbar]
+801307C0 0185
+
+[Mission 5 - Viper 3 Unzerstörbar]
+80130970 0185
+
+[Mission 5 - Viper 4 Unzerstörbar]
+80130B20 0185
+
+[Mission 6 - LKW Viper 1 Unzerstörbar]
+801302B0 0156
+
+[Mission 6 - LKW Viper 2 Unzerstörbar]
+80131390 0156
+
+[Mission 6 - LKW Viper 3 Unzerstörbar]
+801333A0 0156
+
+[Mission 6 - Viper 1 Unzerstörbar]
+80130100 0185
+
+[Mission 6 - Viper 2 Unzerstörbar]
+80130460 0185
+
+[Mission 7 - LKW Viper 1 Unzerstörbar]
+801327D0 0156
+
+[Mission 7 - LKW Viper 2 Unzerstörbar]
+80132980 0156
+
+[Mission 7 - LKW Viper 3 Unzerstörbar]
+80133700 0156
+
+[Mission 7 - Viper 4 Unzerstörbar]
+80131030 0185

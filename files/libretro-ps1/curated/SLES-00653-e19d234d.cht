@@ -1,0 +1,24 @@
+# Herc's Adventures (SLES-00653)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Herc%27s%20Adventures%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Coins P1]
+800C5264 270F
+
+[Infinite Energy P1]
+800C525C 0032
+
+[Infinite Energy P2]
+800C52C6 0032
+
+[Infinite Running Hercules]
+800C5260 0046
+
+[Infinite Running Jason]
+800C52CA 0032
+
+[Infinite Spears P2]
+800C52DC 03E7

@@ -1,0 +1,13 @@
+# Jumping Flash! (SCES-00003)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jumping%20Flash%21%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D00473D4 0001
+800473D4 0000
+D0047D34 0001
+80047D34 0000

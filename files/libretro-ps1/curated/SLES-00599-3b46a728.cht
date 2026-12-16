@@ -1,0 +1,41 @@
+# MDK (SLES-00599)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MDK%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill - normal mode]
+8001721E AE00
+
+[1HitKill - sniper mode]
+8005D3DA AE60
+
+[Auto-fire - normal mode]
+80016B1E 2400
+
+[GodMode]
+800276B6 1000
+D00F4236 12A0
+800F4236 1000
+
+[Hit enemies anywhere - normal mode]
+8001794E 2400
+800179B6 2400
+800179EA 2400
+
+[Skip message about piracy and initial logos]
+80012622 2400
+80012642 2400
+8001265A 2400
+8001267A 2400
+8001262A 2400
+8001264A 2400
+80012662 2400
+80012682 2400
+
+[Take objects anywhere]
+80060172 2400
+
+[Very fast text in the dialogues with Dr. Hawkins]
+80010F3A 2400

@@ -1,0 +1,728 @@
+# Worms Armageddon (SLES-02332)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Worms%20Armageddon%20%28Europe%29%20%28Fr%2CNl%2CSv%2CNo%2CDa%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have most weapons P1 (ROM-Version 2.2 or higher required)]
+50000F04 0000
+8014B4EC 0001
+
+[Infinite ammo P1 (ROM-Version 2.2 or higher required)]
+50000F04 0000
+8014B4EE 0001
+
+[Moon gravity]
+80148DF0 0000
+
+[P1 - Air Strike]
+8014B550 0001
+
+[P1 - Aqua Sheep]
+8014B548 0001
+
+[P1 - Armageddon]
+8014B5B8 0001
+
+[P1 - Banana Bomb]
+8014B508 0001
+
+[P1 - Baseball Bat]
+8014B56C 0001
+
+[P1 - Battle Axe]
+8014B50C 0001
+
+[P1 - Bazooka]
+8014B4EC 0001
+
+[P1 - Blowtorch]
+8014B560 0001
+
+[P1 - Bungee]
+8014B578 0001
+
+[P1 - Carpet Bomb]
+8014B5A4 0001
+
+[P1 - Cluster Bomb]
+8014B504 0001
+
+[P1 - Concrete Donkey]
+8014B5B0 0001
+
+[P1 - Dragon Ball]
+8014B528 0001
+
+[P1 - Dynamite]
+8014B538 0001
+
+[P1 - Earthquake]
+8014B510 0001
+
+[P1 - Fast Walk]
+8014B5D8 0001
+
+[P1 - Fire Punch]
+8014B524 0001
+
+[P1 - Freeze]
+8014B5C8 0001
+
+[P1 - Girder]
+8014B568 0001
+
+[P1 - Girder Pack]
+8014B570 0001
+
+[P1 - Grenade]
+8014B500 0001
+
+[P1 - Handgun]
+8014B518 0001
+
+[P1 - Holy Hand Grenade]
+8014B58C 0001
+
+[P1 - Homing Missile]
+8014B4F0 0001
+
+[P1 - Homing Pigeon]
+8014B4F8 0001
+
+[P1 - Jet Pack]
+8014B5D0 0001
+
+[P1 - Kamikaze]
+8014B52C 0001
+
+[P1 - Laser Sight]
+8014B5DC 0001
+
+[P1 - Low Gravity]
+8014B5D4 0001
+
+[P1 - Mad Cow]
+8014B5A8 0001
+
+[P1 - Magic Bullet]
+8014B5CC 0001
+
+[P1 - Mail Strike]
+8014B554 0001
+
+[P1 - MB Bomb]
+8014B594 0001
+
+[P1 - Mine]
+8014B53C 0001
+
+[P1 - Mine Strike]
+8014B558 0001
+
+[P1 - Ming Vase]
+8014B59C 0001
+
+[P1 - Mini Gun]
+8014B520 0001
+
+[P1 - Mole Bomb]
+8014B54C 0001
+
+[P1 - Mole Squadron]
+8014B55C 0001
+
+[P1 - Mortar]
+8014B4F4 0001
+
+[P1 - Ninja Rope]
+8014B574 0001
+
+[P1 - Nuclear Test]
+8014B5B4 0001
+
+[P1 - Old Woman]
+8014B5AC 0001
+
+[P1 - Parachute]
+8014B57C 0001
+
+[P1 - Pneumatic Drill]
+8014B564 0001
+
+[P1 - Prod]
+8014B534 0001
+
+[P1 - Sally Army]
+8014B590 0001
+
+[P1 - Scales Of Justice]
+8014B584 0001
+
+[P1 - Sheep]
+8014B540 0001
+
+[P1 - Sheep Launcher]
+8014B4FC 0001
+
+[P1 - Sheep Strike]
+8014B5A0 0001
+
+[P1 - Shotgun]
+8014B514 0001
+
+[P1 - Skunk]
+8014B598 0001
+
+[P1 - Suicide Bomber]
+8014B530 0001
+
+[P1 - Super Banana Bomb]
+8014B588 0001
+
+[P1 - Super Sheep]
+8014B544 0001
+
+[P1 - Teleport]
+8014B580 0001
+
+[P1 - UZI]
+8014B51C 0001
+
+[P1 - Worm 1 - Infinite Health]
+8014AAA8 0064
+
+[P1 - Worm Select (requires at least 2 worms)]
+8014B5C4 0001
+
+[P2 - Air Strike]
+8014B768 0001
+
+[P2 - Aqua Sheep]
+8014B760 0001
+
+[P2 - Armageddon]
+8014B7D0 0001
+
+[P2 - Banana Bomb]
+8014B720 0001
+
+[P2 - Baseball Bat]
+8014B784 0001
+
+[P2 - Battle Axe]
+8014B724 0001
+
+[P2 - Bazooka]
+8014B704 0001
+
+[P2 - Blowtorch]
+8014B778 0001
+
+[P2 - Bungee]
+8014B790 0001
+
+[P2 - Carpet Bomb]
+8014B7BC 0001
+
+[P2 - Cluster Bomb]
+8014B71C 0001
+
+[P2 - Concrete Donkey]
+8014B7C8 0001
+
+[P2 - Dragon Ball]
+8014B740 0001
+
+[P2 - Dynamite]
+8014B750 0001
+
+[P2 - Earthquake]
+8014B728 0001
+
+[P2 - Fast Walk]
+8014B7F0 0001
+
+[P2 - Fire Punch]
+8014B73C 0001
+
+[P2 - Freeze]
+8014B7E0 0001
+
+[P2 - Girder]
+8014B780 0001
+
+[P2 - Girder Pack]
+8014B788 0001
+
+[P2 - Grenade]
+8014B718 0001
+
+[P2 - Handgun]
+8014B730 0001
+
+[P2 - Holy Hand Grenade]
+8014B7A4 0001
+
+[P2 - Homing Missile]
+8014B708 0001
+
+[P2 - Homing Pigeon]
+8014B710 0001
+
+[P2 - Jet Pack]
+8014B7E8 0001
+
+[P2 - Kamikaze]
+8014B744 0001
+
+[P2 - Laser Sight]
+8014B7F4 0001
+
+[P2 - Low Gravity]
+8014B7EC 0001
+
+[P2 - Mad Cow]
+8014B7C0 0001
+
+[P2 - Magic Bullet]
+8014B7E4 0001
+
+[P2 - Mail Strike]
+8014B76C 0001
+
+[P2 - MB Bomb]
+8014B7AC 0001
+
+[P2 - Mine]
+8014B754 0001
+
+[P2 - Mine Strike]
+8014B770 0001
+
+[P2 - Ming Vase]
+8014B7B4 0001
+
+[P2 - Mini Gun]
+8014B738 0001
+
+[P2 - Mole Bomb]
+8014B764 0001
+
+[P2 - Mole Squadron]
+8014B774 0001
+
+[P2 - Mortar]
+8014B70C 0001
+
+[P2 - Ninja Rope]
+8014B78C 0001
+
+[P2 - Nuclear Test]
+8014B7CC 0001
+
+[P2 - Old Woman]
+8014B7C4 0001
+
+[P2 - Parachute]
+8014B794 0001
+
+[P2 - Pneumatic Drill]
+8014B77C 0001
+
+[P2 - Prod]
+8014B74C 0001
+
+[P2 - Sally Army]
+8014B7A8 0001
+
+[P2 - Scales Of Justice]
+8014B79C 0001
+
+[P2 - Sheep]
+8014B758 0001
+
+[P2 - Sheep Launcher]
+8014B714 0001
+
+[P2 - Sheep Strike]
+8014B7B8 0001
+
+[P2 - Shotgun]
+8014B72C 0001
+
+[P2 - Skunk]
+8014B7B0 0001
+
+[P2 - Suicide Bomber]
+8014B748 0001
+
+[P2 - Super Banana Bomb]
+8014B7A0 0001
+
+[P2 - Super Sheep]
+8014B75C 0001
+
+[P2 - Teleport]
+8014B798 0001
+
+[P2 - UZI]
+8014B734 0001
+
+[P2 - Worm Select (requires at least 2 worms)]
+8014B7DC 0001
+
+[P3 - Air Strike]
+8014B980 0001
+
+[P3 - Aqua Sheep]
+8014B978 0001
+
+[P3 - Armageddon]
+8014B9E8 0001
+
+[P3 - Banana Bomb]
+8014B938 0001
+
+[P3 - Baseball Bat]
+8014B99C 0001
+
+[P3 - Battle Axe]
+8014B93C 0001
+
+[P3 - Bazooka]
+8014B91C 0001
+
+[P3 - Blowtorch]
+8014B990 0001
+
+[P3 - Bungee]
+8014B9A8 0001
+
+[P3 - Carpet Bomb]
+8014B9D4 0001
+
+[P3 - Cluster Bomb]
+8014B934 0001
+
+[P3 - Concrete Donkey]
+8014B9E0 0001
+
+[P3 - Dragon Ball]
+8014B958 0001
+
+[P3 - Dynamite]
+8014B968 0001
+
+[P3 - Earthquake]
+8014B940 0001
+
+[P3 - Fast Walk]
+8014BA08 0001
+
+[P3 - Fire Punch]
+8014B954 0001
+
+[P3 - Freeze]
+8014B9F8 0001
+
+[P3 - Girder]
+8014B998 0001
+
+[P3 - Girder Pack]
+8014B9A0 0001
+
+[P3 - Grenade]
+8014B930 0001
+
+[P3 - Handgun]
+8014B948 0001
+
+[P3 - Holy Hand Grenade]
+8014B9BC 0001
+
+[P3 - Homing Missile]
+8014B920 0001
+
+[P3 - Homing Pigeon]
+8014B928 0001
+
+[P3 - Jet Pack]
+8014BA00 0001
+
+[P3 - Kamikaze]
+8014B95C 0001
+
+[P3 - Laser Sight]
+8014BA0C 0001
+
+[P3 - Low Gravity]
+8014BA04 0001
+
+[P3 - Mad Cow]
+8014B9D8 0001
+
+[P3 - Magic Bullet]
+8014B9FC 0001
+
+[P3 - Mail Strike]
+8014B984 0001
+
+[P3 - MB Bomb]
+8014B9C4 0001
+
+[P3 - Mine]
+8014B96C 0001
+
+[P3 - Mine Strike]
+8014B988 0001
+
+[P3 - Ming Vase]
+8014B9CC 0001
+
+[P3 - Mini Gun]
+8014B950 0001
+
+[P3 - Mole Bomb]
+8014B97C 0001
+
+[P3 - Mole Squadron]
+8014B98C 0001
+
+[P3 - Mortar]
+8014B924 0001
+
+[P3 - Ninja Rope]
+8014B9A4 0001
+
+[P3 - Nuclear Test]
+8014B9E4 0001
+
+[P3 - Old Woman]
+8014B9DC 0001
+
+[P3 - Parachute]
+8014B9AC 0001
+
+[P3 - Pneumatic Drill]
+8014B994 0001
+
+[P3 - Prod]
+8014B964 0001
+
+[P3 - Sally Army]
+8014B9C0 0001
+
+[P3 - Scales Of Justice]
+8014B9B4 0001
+
+[P3 - Sheep]
+8014B970 0001
+
+[P3 - Sheep Launcher]
+8014B92C 0001
+
+[P3 - Sheep Strike]
+8014B9D0 0001
+
+[P3 - Shotgun]
+8014B944 0001
+
+[P3 - Skunk]
+8014B9C8 0001
+
+[P3 - Suicide Bomber]
+8014B960 0001
+
+[P3 - Super Banana Bomb]
+8014B9B8 0001
+
+[P3 - Super Sheep]
+8014B974 0001
+
+[P3 - Teleport]
+8014B9B0 0001
+
+[P3 - UZI]
+8014B94C 0001
+
+[P3 - Worm Select (requires at least 2 worms)]
+8014B9F4 0001
+
+[P4 - Air Strike]
+8014BB98 0001
+
+[P4 - Aqua Sheep]
+8014BB90 0001
+
+[P4 - Armageddon]
+8014BC00 0001
+
+[P4 - Banana Bomb]
+8014BB50 0001
+
+[P4 - Baseball Bat]
+8014BBB4 0001
+
+[P4 - Battle Axe]
+8014BB54 0001
+
+[P4 - Bazooka]
+8014BB34 0001
+
+[P4 - Blowtorch]
+8014BBA8 0001
+
+[P4 - Bungee]
+8014BBC0 0001
+
+[P4 - Carpet Bomb]
+8014BBEC 0001
+
+[P4 - Cluster Bomb]
+8014BB4C 0001
+
+[P4 - Concrete Donkey]
+8014BBF8 0001
+
+[P4 - Dragon Ball]
+8014BB70 0001
+
+[P4 - Dynamite]
+8014BB80 0001
+
+[P4 - Earthquake]
+8014BB58 0001
+
+[P4 - Fast Walk]
+8014BC20 0001
+
+[P4 - Fire Punch]
+8014BB6C 0001
+
+[P4 - Freeze]
+8014BC10 0001
+
+[P4 - Girder]
+8014BBB0 0001
+
+[P4 - Girder Pack]
+8014BBB8 0001
+
+[P4 - Grenade]
+8014BB48 0001
+
+[P4 - Handgun]
+8014BB60 0001
+
+[P4 - Holy Hand Grenade]
+8014BBD4 0001
+
+[P4 - Homing Missile]
+8014BB38 0001
+
+[P4 - Homing Pigeon]
+8014BB40 0001
+
+[P4 - Jet Pack]
+8014BC18 0001
+
+[P4 - Kamikaze]
+8014BB74 0001
+
+[P4 - Laser Sight]
+8014BC24 0001
+
+[P4 - Low Gravity]
+8014BC1C 0001
+
+[P4 - Mad Cow]
+8014BBF0 0001
+
+[P4 - Magic Bullet]
+8014BC14 0001
+
+[P4 - Mail Strike]
+8014BB9C 0001
+
+[P4 - MB Bomb]
+8014BBDC 0001
+
+[P4 - Mine]
+8014BB84 0001
+
+[P4 - Mine Strike]
+8014BBA0 0001
+
+[P4 - Ming Vase]
+8014BBE4 0001
+
+[P4 - Mini Gun]
+8014BB68 0001
+
+[P4 - Mole Bomb]
+8014BB94 0001
+
+[P4 - Mole Squadron]
+8014BBA4 0001
+
+[P4 - Mortar]
+8014BB3C 0001
+
+[P4 - Ninja Rope]
+8014BBBC 0001
+
+[P4 - Nuclear Test]
+8014BBFC 0001
+
+[P4 - Old Woman]
+8014BBF4 0001
+
+[P4 - Parachute]
+8014BBC4 0001
+
+[P4 - Pneumatic Drill]
+8014BBAC 0001
+
+[P4 - Prod]
+8014BB7C 0001
+
+[P4 - Sally Army]
+8014BBD8 0001
+
+[P4 - Scales Of Justice]
+8014BBCC 0001
+
+[P4 - Sheep]
+8014BB88 0001
+
+[P4 - Sheep Launcher]
+8014BB44 0001
+
+[P4 - Sheep Strike]
+8014BBE8 0001
+
+[P4 - Shotgun]
+8014BB5C 0001
+
+[P4 - Skunk]
+8014BBE0 0001
+
+[P4 - Suicide Bomber]
+8014BB78 0001
+
+[P4 - Super Banana Bomb]
+8014BBD0 0001
+
+[P4 - Super Sheep]
+8014BB8C 0001
+
+[P4 - Teleport]
+8014BBC8 0001
+
+[P4 - UZI]
+8014BB64 0001
+
+[P4 - Worm Select (requires at least 2 worms)]
+8014BC0C 0001

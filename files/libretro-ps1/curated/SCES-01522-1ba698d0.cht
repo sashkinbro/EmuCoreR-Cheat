@@ -1,0 +1,59 @@
+# Disney-Pixar A Bug's Life - Megaminimondo (SCES-01522)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney-Pixar%20A%20Bug%27s%20Life%20-%20Megaminimondo%20%28Italy%29%20%28Rev%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Always have super jump power]
+800487FE 2400
+80056302 2400
+
+[Always have the grain harvesting machine at hand]
+80052572 2400
+
+[Attract grains anywhere]
+8005427A 2400
+8005429E 2400
+
+[Attract grains like when you have the grain harvesting machine]
+8005427A 2400
+
+[Get all items anywhere]
+80054BD4 5314
+80054BD6 0801
+D00891BA FFFE
+800542E2 2400
+D00891BA EFFE
+800542E2 1040
+
+[GodMode]
+80048CB6 2400
+80048CBC 7FFF
+80048CBE 3462
+
+[Jump in midair]
+80049202 1000
+
+[Level 2 - No need to harvest grain to open gates]
+D00B6BCE 1460
+800B6BCE 2400
+
+[Level 7 - No need to harvest grain to open gates]
+D00B651A 1480
+800B651A 2400
+
+[Low gravity]
+800493E4 0050
+
+[MoonJump]
+800493DE 1440
+E00A8C80 0001
+800493DE 1000
+
+[Skip all videos]
+D00BA162 1620
+800BA162 2400
+D00B9B22 1040
+800B9B22 2400

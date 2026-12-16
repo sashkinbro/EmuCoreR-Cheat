@@ -1,0 +1,322 @@
+# Ms. Pac-Man Maze Madness (SCES-03085)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ms.%20Pac-Man%20Maze%20Madness%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Bats A Wrap - Fruits]
+301FF4D9 0001
+
+[Bats A Wrap - Pac-Dots]
+301FF4D8 0001
+
+[Bats A Wrap - Score]
+301FF4DB 0001
+
+[Bats A Wrap - Time-Trial]
+301FF4DA 0001
+
+[Both Players - Lives increase]
+D003620C FFFF
+8003620C 0001
+
+[Boulder Over - Fruits]
+301FF4B9 0001
+
+[Boulder Over - Pac-Dots]
+301FF4B8 0001
+
+[Boulder Over - Score]
+301FF4BB 0001
+
+[Boulder Over - Time-Trial]
+301FF4BA 0001
+
+[Classic Mode - Blue ghosts (Press L1 & L2) (ROM-Version 2.2 or higher required)]
+D00C0722 FAFF
+50002C04 0000
+800F4E78 0000
+D00C0722 FAFF
+50002C04 0000
+800F4E7A 0000
+
+[Classic Mode - PAL2NTSC]
+D00160B0 0008
+800160AE 0040
+
+[Classic Mode - Y-Fix]
+80016EE8 0000
+
+[Cleopactra - Fruits]
+301FF3A9 0001
+
+[Cleopactra - Pac-Dots]
+301FF3A8 0001
+
+[Cleopactra - Score]
+301FF3AB 0001
+
+[Cleopactra - Time-Trial]
+301FF3AA 0001
+
+[Creature Feature - Fruits]
+301FF479 0001
+
+[Creature Feature - Pac-Dots]
+301FF478 0001
+
+[Creature Feature - Score]
+301FF47B 0001
+
+[Creature Feature - Time-Trial]
+301FF47A 0001
+
+[Crystal Caves - Fruits]
+301FF3D9 0001
+
+[Crystal Caves - Pac-Dots]
+301FF3D8 0001
+
+[Crystal Caves - Score]
+301FF3DB 0001
+
+[Crystal Caves - Time-Trial]
+301FF3DA 0001
+
+[Freezer Burn - Fruits]
+301FF409 0001
+
+[Freezer Burn - Pac-Dots]
+301FF408 0001
+
+[Freezer Burn - Score]
+301FF40B 0001
+
+[Freezer Burn - Time-Trial]
+301FF40A 0001
+
+[Gobblin - Score]
+301FF49B 0001
+
+[Haunted Halloween - Fruits]
+301FF459 0001
+
+[Haunted Halloween - Pac-Dots]
+301FF458 0001
+
+[Haunted Halloween - Score]
+301FF45B 0001
+
+[Haunted Halloween - Time-Trial]
+301FF45A 0001
+
+[Have - Apple]
+3010D188 0001
+
+[Have - Banana]
+3010D18C 0001
+
+[Have - Blue key]
+3010D192 0001
+
+[Have - Cherry]
+3010D180 0001
+
+[Have - Green key]
+3010D194 0001
+
+[Have - Peach]
+3010D184 0001
+
+[Have - Pear]
+3010D18A 0001
+
+[Have - Pretzel]
+3010D186 0001
+
+[Have - Purple key]
+3010D196 0001
+
+[Have - Red key]
+3010D190 0001
+
+[Have - Strawberry]
+3010D182 0001
+
+[Have Gems - Blue]
+301FF53C 0003
+
+[Mesmeralda - Score]
+301FF4EB 0001
+
+[Mummy Dearest - Fruits]
+301FF3B9 0001
+
+[Mummy Dearest - Pac-Dots]
+301FF3B8 0001
+
+[Mummy Dearest - Score]
+301FF3BB 0001
+
+[Mummy Dearest - Time-Trial]
+301FF3BA 0001
+
+[Out To Launch - Fruits]
+301FF4C9 0001
+
+[Out To Launch - Pac-Dots]
+301FF4C8 0001
+
+[Out To Launch - Score]
+301FF4CB 0001
+
+[Out To Launch - Time-Trial]
+301FF4CA 0001
+
+[Pac Crackle Pop - Fruits]
+301FF449 0001
+
+[Pac Crackle Pop - Pac-Dots]
+301FF448 0001
+
+[Pac Crackle Pop - Score]
+301FF44B 0001
+
+[Pac Crackle Pop - Time-Trial]
+301FF44A 0001
+
+[Pac Ping Harbour - Fruits]
+301FF419 0001
+
+[Pac Ping Harbour - Pac-Dots]
+301FF418 0001
+
+[Pac Ping Harbour - Score]
+301FF41B 0001
+
+[Pac Ping Harbour - Time-Trial]
+301FF41A 0001
+
+[Pacfooticus Stompicus - Fruits]
+301FF3F9 0001
+
+[Pacfooticus Stompicus - Pac-Dots]
+301FF3F8 0001
+
+[Pacfooticus Stompicus - Score]
+301FF3FB 0001
+
+[Pacfooticus Stompicus - Time-Trial]
+301FF3FA 0001
+
+[Pier Pressure - Fruits]
+301FF439 0001
+
+[Pier Pressure - Pac-Dots]
+301FF438 0001
+
+[Pier Pressure - Score]
+301FF43B 0001
+
+[Quest Mode - Always good grip]
+D01F7A7A 20FF
+801F7A7A 00FF
+
+[Quest Mode - Infinite lives]
+3005BC14 0000
+
+[Quest Mode - Lives increase]
+D004BC10 FFFF
+8004BC10 0001
+
+[Quest Mode - Max score]
+80101FAC FFFF
+
+[Quest Mode - PAL2NTSC]
+D00CD1E0 0008
+800CD1DE 0040
+
+[Quest Mode - Y-Fix]
+800CED38 0000
+
+[Sand Witch - Fruits]
+301FF4A9 0001
+
+[Sand Witch - Pac-Dots]
+301FF4A8 0001
+
+[Sand Witch - Score]
+301FF4AB 0001
+
+[Sand Witch - Time-Trial]
+301FF4AA 0001
+
+[Shock Therapy - Fruits]
+301FF469 0001
+
+[Shock Therapy - Pac-Dots]
+301FF468 0001
+
+[Shock Therapy - Score]
+301FF46B 0001
+
+[Shock Therapy - Time-Trial]
+301FF46A 0001
+
+[Slip Sliding Away - Fruits]
+301FF3E9 0001
+
+[Slip Sliding Away - Pac-Dots]
+301FF3E8 0001
+
+[Slip Sliding Away - Score]
+301FF3EB 0001
+
+[Start With HighScore - P1]
+D00F5798 0000
+800F5798 C350
+
+[Start With HighScore - P2]
+D00F579C 0000
+800F579C C350
+
+[Temple Of Dots - Fruits]
+301FF3C9 0001
+
+[Temple Of Dots - Pac-Dots]
+301FF3C8 0001
+
+[Temple Of Dots - Score]
+301FF3CB 0001
+
+[Temple Of Dots - Time-Trial]
+301FF3CA 0001
+
+[Time Trials - Time increases]
+D00478D2 0043
+800478D0 1022
+
+[Watch Your Pac - Fruits]
+301FF489 0001
+
+[Watch Your Pac - Pac-Dots]
+301FF488 0001
+
+[Watch Your Pac - Score]
+301FF48B 0001
+
+[Watch Your Pac - Time-Trial]
+301FF48A 0001
+
+[Year Of The Pac - Fruits]
+301FF429 0001
+
+[Year Of The Pac - Pac-Dots]
+301FF428 0001
+
+[Year Of The Pac - Score]
+301FF42B 0001
+
+[Year Of The Pac - Time-Trial]
+301FF42A 0001

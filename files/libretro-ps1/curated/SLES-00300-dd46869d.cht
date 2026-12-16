@@ -1,0 +1,21 @@
+# DragonHeart - Fire & Steel (SLES-00300)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/DragonHeart%20-%20Fire%20%26%20Steel%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+3005A8C2 0040
+
+[Move screen up / down (Press Select & Up / Down Pad 2) (ROM-Version 2.2 or higher required)]
+50000230 0000
+80052594 0000
+D00AB87C FFEE
+110525CC 0001
+D00AB87C FFBE
+100525CC 0001
+
+[Cup fills health to maximum]
+8003FE64 00C8
+3003FE66 0002

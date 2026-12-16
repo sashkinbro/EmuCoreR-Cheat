@@ -1,0 +1,15 @@
+# Tekken (SCES-00005)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tekken%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[CPU don't move]
+801240D8 0002
+
+[CPU is player half-controlled]
+801240D8 0001
+
+[Player is CPU controlled]
+801230A4 0004

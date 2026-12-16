@@ -1,0 +1,21 @@
+# Disney-Pixar Das grosse Krabbeln (SCES-01521)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney-Pixar%20Das%20grosse%20Krabbeln%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alle Level anwählbar]
+30082914 000F
+
+[FLIK]
+300A91B2 000F
+
+[Unendlich Energie]
+300A91A4 0004
+
+[Unendlich Leben]
+300A91B0 0005
+
+[Unverwundbar]
+300A91A2 0021

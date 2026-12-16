@@ -1,0 +1,78 @@
+# Dracula - Resurreccion (SLES-12760)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dracula%20-%20Resurreccion%20%28Spain%29%20%28Disc%202%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hide Loading Book Icon]
+8003D8C0 0000
+
+[Always Have Acid Bottle (Botella De Ácido)]
+300A4704 0001
+
+[Always Have All Items]
+50000304 0000
+300A46C4 0001
+50000604 0000
+300A46D4 0001
+50000804 0000
+300A46F0 0001
+
+[Always Have Angel Plate (Placa Ángel)]
+300A46FC 0001
+
+[Always Have Blue Diamond (Diamante Azul)]
+300A46F4 0001
+
+[Always Have Blue Orb (Orbe Azul)]
+300A46CC 0000
+300A46D0 0001
+
+[Always Have Brown Orb (Orbe Marrón)]
+300A46CC 0001
+300A46D0 0000
+
+[Always Have Brown Sack (Saco Marrón)]
+300A4708 0001
+
+[Always Have Courtyard Key (Llave Del Patio)]
+300A46C4 0001
+
+[Always Have Crank Key (Llave De Manivela)]
+300A46F8 0001
+
+[Always Have Dragon Painting (Pintura Del Dragón)]
+300A46DC 0001
+
+[Always Have Electric Bulb (Bombilla)]
+300A46D4 0001
+
+[Always Have Gauntlet (Guantelete)]
+300A46C8 0001
+
+[Always Have Handle (Manija)]
+300A470C 0001
+
+[Always Have Iron Cross (Cruz De Hierro)]
+300A46E0 0001
+
+[Always Have Jeweled Key (Llave Enjoyada)]
+300A46E4 0001
+
+[Always Have Restored Medallion (Medallón Restaurado)]
+300A46E8 0000
+300A46EC 0001
+
+[Always Have Scratched Medallion (Medallón Rayado)]
+300A46E8 0001
+300A46EC 0000
+
+[Always Have Sword (Espada)]
+300A46F0 0001
+
+[Always Have TCNCT Cross (Cruz TCNCT)]
+300A4700 0001
+
+[Always Have Zodiac Painting (Pintura Del Zodiaco)]
+300A46D8 0001

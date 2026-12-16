@@ -1,0 +1,48 @@
+# Beatmania (SLES-02096)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Beatmania%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 - Always get 'A'-ranking]
+D00A5360 0000
+800A5360 86A0
+D00A5360 0000
+300A5362 0001
+
+[P1 - Bad = 0]
+300A536C 0000
+
+[P1 - Good = 0]
+300A536A 0000
+
+[P1 - Poor = 0]
+300A536E 0000
+
+[P1 - Start with high total score]
+D00A51D0 0000
+800A51D0 86A0
+D00A51D0 0000
+300A51D2 0001
+
+[P2 - Always get 'A'-ranking]
+D00A5364 0000
+800A5364 86A0
+D00A5364 0000
+300A5366 0001
+
+[P2 - Bad = 0]
+300A5374 0000
+
+[P2 - Good = 0]
+300A5372 0000
+
+[P2 - Poor = 0]
+300A5376 0000
+
+[P2 - Start with high total score]
+D00A51D4 0000
+800A51D4 86A0
+D00A51D4 0000
+300A51D6 0001

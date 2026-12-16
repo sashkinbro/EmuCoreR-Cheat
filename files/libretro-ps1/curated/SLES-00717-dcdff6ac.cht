@@ -1,0 +1,18 @@
+# World League Soccer '98 (SLES-00717)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/World%20League%20Soccer%20%2798%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Team 1 Has 99 Goals]
+800ED5A4 0063
+
+[Team 1 Has 0 Goals]
+800ED5A4 0000
+
+[Team 2 Has 99 Goals]
+800ED5A6 0063
+
+[Team 2 Has 0 Goals]
+800ED5A6 0000

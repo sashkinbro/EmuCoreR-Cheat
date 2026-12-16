@@ -1,0 +1,38 @@
+# Disney Atlantis - L'Impero Perduto (SCES-03539)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%20Atlantis%20-%20L%27Impero%20Perduto%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Jump in midair]
+80058FCE 2400
+8005EC9A 2400
+80056CFA 2400
+80056CFC 0001
+80057FF6 2400
+
+[Leviathan automatically defeated]
+D00A11FA A443
+800A11FA A440
+
+[Low Gravity - Revisited code]
+8003EEE4 0800
+8003EEE6 2403
+
+[MoonJump]
+8003EEEE 0043
+E0096D51 0040
+8003EEEE 2442
+8003EEEC 1023
+E0096D51 0040
+8003EEEC 1000
+
+[NoDamage]
+80013BD4 0008
+80013BD6 03E0
+80013BDA 2400
+
+[Take objects anywhere]
+80038706 2400
+80038716 2400

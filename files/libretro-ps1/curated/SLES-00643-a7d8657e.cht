@@ -1,0 +1,15 @@
+# Star Wars - Rebel Assault II - The Hidden Empire (SLES-00643)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Rebel%20Assault%20II%20-%20The%20Hidden%20Empire%20%28Italy%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All levels unlocked]
+800C43C8 0010
+
+[Invulnerable]
+800EAF04 0002
+
+[No need to shoot enemies - on-foot sequences]
+800C2048 0000

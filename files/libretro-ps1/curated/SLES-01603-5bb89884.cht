@@ -1,0 +1,14 @@
+# Atlantis - Das sagenhafte Abenteuer (SLES-01603)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Atlantis%20-%20Das%20sagenhafte%20Abenteuer%20%28Germany%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[HyperModus (ROM-Version 2.0 oder höher benötigt) - An (Drücke Select & Links Pad 2)]
+D006F418 FF7E
+30038930 0000
+
+[HyperModus (ROM-Version 2.0 oder höher benötigt) - Aus (Drücke Select & Rechts Pad 2)]
+D006F418 FFDE
+30038930 0005

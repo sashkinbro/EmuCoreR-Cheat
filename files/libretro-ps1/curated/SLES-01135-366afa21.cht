@@ -1,0 +1,51 @@
+# Alundra (SLES-01135)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alundra%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Book Of Elna]
+301EACE8 0001
+
+[Book Of Runes]
+301EACE4 0001
+
+[Curious Key]
+301EACEC 0001
+
+[Diamond Crest]
+301EAC98 0001
+
+[Fiend Blade]
+301EAB94 0001
+
+[Holy Sword]
+301EAB98 0001
+
+[Hunter's Bow]
+301EAB9C 0001
+
+[Jess' Letter]
+301EACB8 0001
+
+[Strength Tonic]
+301EAC2C 0001
+
+[Sword]
+301EAB90 0001
+
+[Tree Gem]
+301EACBC 0001
+
+[Zolist's Stone]
+301EACC0 0001
+
+[(Unused Weapon) Unusable Flail 1]
+301EABB4 0001
+
+[(Unused Weapon) Unusable Flail 2]
+301EABB8 0001
+
+[(Unused Weapon) Unusable Wand]
+301EABC4 0001

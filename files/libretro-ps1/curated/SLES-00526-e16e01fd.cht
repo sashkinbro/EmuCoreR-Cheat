@@ -1,0 +1,59 @@
+# Pandemonium! (SLES-00526)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Pandemonium%21%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always invulnerable]
+8004227A 2400
+800422B0 0200
+800422B8 0000
+800422BC 1025
+
+[Disable jump height limit]
+3009429C 00FF
+
+[Jump in midair]
+E008D96B 00BF
+800940F0 0001
+E008D96B 00BF
+800940F2 0000
+
+[Move faster]
+80094280 3778
+
+[Move faster when in the air]
+30094285 0024
+
+[Power always active]
+300940E4 0001
+
+[Rapid Fire (ASM)]
+8004265E 1040
+E008D96B 007F
+8004265E 2400
+E008D96B 003F
+8004265E 2400
+
+[Skip Crystal Dynamics logo]
+80010264 0000
+
+[Skip intro]
+80010270 0000
+
+[Skip logos and FMWs]
+8004E172 2400
+
+[Skip outro]
+80010280 0000
+
+[Super jump]
+80094268 3733
+
+[Take objects anywhere]
+80030022 2400
+80030042 2400
+80030062 2400
+800300E6 2400
+800300FA 2400

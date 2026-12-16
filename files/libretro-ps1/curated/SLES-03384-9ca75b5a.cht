@@ -1,0 +1,35 @@
+# Dancing Stage - Disney Mix (SLES-03384)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dancing%20Stage%20-%20Disney%20Mix%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC / Beat-Sync (+centering)]
+C1000000 0000
+D005B78C 0010
+8005B78C 0000
+D0071D70 0001
+80071D70 0000
+D00ACBCC 1000
+800ACBCC 132E
+
+[Dance Magic Mode: Max Power Gauge (P1)]
+800E433C 0002
+800E433E 00FF
+
+[Dance Magic Mode: Max Power Gauge (P2)]
+800E4348 0002
+800E434A 00FF
+
+[Perfect Stage Results (P1)]
+80081336 03E7
+80082DE2 03E7
+50000402 0000
+80082DE4 0000
+
+[Perfect Stage Results (P2)]
+80082E8E 03E7
+8008493A 03E7
+50000402 0000
+8008493C 0000

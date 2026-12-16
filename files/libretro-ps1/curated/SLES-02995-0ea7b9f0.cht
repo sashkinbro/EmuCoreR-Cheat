@@ -1,0 +1,22 @@
+# Driver 2 - Back on the Streets (SLES-02995)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Driver%202%20-%20Back%20on%20the%20Streets%20%28Germany%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D00914C8 0008
+300914C6 0040
+D011C254 0008
+3011C252 0040
+
+[Y-Fix]
+D008D628 0010
+8008D628 0000
+D011915C 0010
+8011915C 0000
+
+[Kann Fahrzeug auch während Verfolgung verlassen]
+D0055AC4 000A
+80055AC6 1000

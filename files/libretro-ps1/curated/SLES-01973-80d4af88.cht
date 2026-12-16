@@ -1,0 +1,36 @@
+# Re-Volt (SLES-01973)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Re-Volt%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[One lap to finish races - Italian language only]
+8006ADEA 2400
+
+[Opponents don't move - All languages]
+801E8500 0000
+801E8502 0000
+801E8224 0000
+801E8226 0000
+801E7F48 0000
+801E7F4A 0000
+
+[Opponents don't move - alternate code - Italian language only]
+8003435E 2400
+
+[Opponents don't move - Italian language only]
+800454F4 2000
+800454F6 0800
+80008000 0248
+80008002 8E42
+80008004 8011
+80008006 3C01
+80008008 3B94
+8000800A 8C21
+8000800C 0002
+8000800E 1032
+80008014 0000
+80008016 AE40
+80008018 153F
+8000801A 0801

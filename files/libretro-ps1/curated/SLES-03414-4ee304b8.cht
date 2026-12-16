@@ -1,0 +1,233 @@
+# Army Men - Lock 'n' Load (SLES-03414)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Army%20Men%20-%20Lock%20%27n%27%20Load%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ammo & items increase - Off (Press Square & Down)]
+D012709E 7FBF
+8002B354 FFFF
+
+[Ammo & items increase - On (Press Square & Up)]
+D012709E 7FEF
+8002B354 0001
+
+[Ancient Menace - Infinite health]
+D01268D4 0201
+801B5250 1F90
+D01268D4 0201
+801B50DC 0190
+D01268D4 0201
+801B624C 0770
+
+[Ancient Menace - Play mission]
+D0108C50 0000
+30108C50 0004
+D0108C54 0000
+30108C54 0002
+
+[Bunker Assault - Infinite health]
+D01268D4 0201
+8019688C 0210
+
+[Bunker Assault - Play mission]
+D0108C50 0000
+30108C50 0000
+D0108C54 0000
+30108C54 0002
+
+[Castle Attack - Infinite health]
+D01268D4 0601
+80193D98 0210
+
+[Castle Attack - Play mission]
+D0108C50 0000
+30108C50 0001
+D0108C54 0000
+30108C54 0002
+
+[Cavern Destruction - Infinite health]
+D01268D4 0401
+80195A98 0190
+
+[Cavern Destruction - Play mission]
+D0108C50 0000
+30108C50 0001
+D0108C54 0000
+30108C54 0001
+
+[Chameleon - Infinite health]
+D01268D4 0E01
+801BBC34 0210
+D01268D4 0E01
+801BBDA8 32B0
+
+[Chameleon - Play mission]
+D0108C50 0000
+30108C50 0003
+D0108C54 0000
+30108C54 0002
+
+[Cycle Run - Infinite health]
+D01268D4 0301
+80190944 32D0
+
+[Cycle Run - Play mission]
+D0108C50 0000
+30108C50 0001
+D0108C54 0000
+30108C54 0000
+
+[Have - All weapons & items (Press Triangle & Up) (ROM-Version 2.2 or higher required)]
+D012709E EFEF
+50000502 0000
+80109466 0101
+
+[Have - Automatic gun (Press Triangle & Up)]
+D012709E EFEF
+3010946A 0021
+
+[Have - Bazooka (Press Triangle & Up)]
+D012709E EFEF
+30109468 0003
+
+[Have - Binoculars (Press Triangle & Up)]
+D012709E EFEF
+3010946F 0001
+
+[Have - Dynamite (Press Triangle & Up)]
+D012709E EFEF
+3010946B 0003
+
+[Have - Flame thrower (Press Triangle & Up)]
+D012709E EFEF
+30109469 006F
+
+[Have - Hand grenade (Press Triangle & Up)]
+D012709E EFEF
+30109466 0003
+
+[Have - Medi pack (Press Triangle & Up)]
+D012709E EFEF
+3010946D 0003
+
+[Have - Mine detector (Press Triangle & Up)]
+D012709E EFEF
+3010946E 0001
+
+[Have - Mines (Press Triangle & Up)]
+D012709E EFEF
+3010946C 0003
+
+[Have - Mortar (Press Triangle & Up)]
+D012709E EFEF
+30109467 0003
+
+[Hit And Run - Infinite health]
+D01268D4 0D01
+8019CB98 0210
+
+[Hit And Run - Play mission]
+D0108C50 0000
+30108C50 0003
+D0108C54 0000
+30108C54 0001
+
+[Infinite ammo & items - Off (Press Square & Down)]
+D012709E 7FBF
+3002B358 0009
+
+[Infinite ammo & items - On (Press Square & Left)]
+D012709E 7F7F
+3002B358 0000
+
+[Infinite Health All - Off (Press L2 & Circle)]
+D012709E DEFF
+8005FB9E AE23
+D012709E DEFF
+80060292 AE22
+
+[Infinite Health All - On (Press L1 & Circle)]
+D012709E DBFF
+8005FB9E 0000
+D012709E DBFF
+80060292 0000
+
+[Night Strike - Infinite health]
+D01268D4 0B01
+80197400 3910
+D01268D4 0B01
+8019728C 0190
+
+[Night Strike - Play mission]
+D0108C50 0000
+30108C50 0003
+D0108C54 0000
+30108C54 0000
+
+[River Of Death - Infinite health]
+D01268D4 0A01
+801980E8 0190
+D01268D4 0A01
+8019B250 3CD0
+
+[River Of Death - Play mission]
+D0108C50 0000
+30108C50 0002
+D0108C54 0000
+30108C54 0000
+
+[Rooftop Battle - Infinite health]
+D01268D4 0101
+801BEFF4 0190
+
+[Rooftop Battle - Play mission]
+D0108C50 0000
+30108C50 0000
+D0108C54 0000
+30108C54 0001
+
+[Secret Base - Infinite health]
+D01268D4 0001
+80196958 0210
+
+[Secret Base - Play mission]
+D0108C50 0000
+30108C50 0004
+D0108C54 0000
+30108C54 0000
+
+[Street Sweeper - Infinite health]
+D01268D4 0001
+80197FDC 0210
+
+[Sub Chase - Infinite health]
+D01268D4 0101
+8019C418 CA10
+
+[Sub Chase - Play mission]
+D0108C50 0000
+30108C50 0004
+D0108C54 0000
+30108C54 0001
+
+[Tank Commando - Infinite health]
+D01268D4 0801
+801B7278 F2D0
+
+[Tank Commando - Play mission]
+D0108C50 0000
+30108C50 0002
+D0108C54 0000
+30108C54 0001
+
+[Tomb Runner - Infinite health]
+D01268D4 0901
+801BBE88 0210
+
+[Tomb Runner - Play mission]
+D0108C50 0000
+30108C50 0002
+D0108C54 0000
+30108C54 0002

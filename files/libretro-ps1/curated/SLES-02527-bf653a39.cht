@@ -1,0 +1,44 @@
+# Formula Nippon (SLES-02527)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Formula%20Nippon%20%28Europe%29%20%28Fr%2CDe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Immer auf Pole (Drücke L1 & L2 & R1 & R2)]
+D00A2A02 F0FF
+800F625C 0001
+D00A2A02 F0FF
+800F626C 0001
+
+[PAL2NTSC]
+D00114C8 0008
+300114C6 0040
+D002B41C 0008
+3002B41A 0040
+
+[Y-Fix]
+D0012300 0010
+80012300 0000
+D002C254 0010
+8002C254 0000
+
+[Arcade - Bin in Runde 2 (Drücke Select & R2)]
+D00A2A02 FDFE
+30106F84 0001
+
+[Arcade - Sofort gewonnen (Drücke Select & L2 & R2)]
+D00A2A02 FCFE
+30106F84 0002
+
+[Kart / Formel 3 / Formula Nippon - Bin in Runde 8 (Drücke Select)]
+D00A2A02 FFFE
+30106F84 0007
+
+[Schule - Bin in Runde 4 (Drücke Select)]
+D00A2A02 FFFE
+30106F84 0003
+
+[Schule - Sofort gewonnen (Drücke Select & L2)]
+D00A2A02 FEFE
+30106F84 0004

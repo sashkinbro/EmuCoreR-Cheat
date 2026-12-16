@@ -1,0 +1,20 @@
+# Ridge Racer (SCES-00001)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ridge%20Racer%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Drive anywhere]
+8001CA8A 2400
+8001CA82 2400
+
+[No loss of speed if you go against walls or other machines]
+8001CCBA 2400
+8001CCB6 2400
+
+[Opponents don't move]
+80025292 2400
+
+[Skip initial legal screen]
+80011CEE 2400

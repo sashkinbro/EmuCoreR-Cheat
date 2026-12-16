@@ -1,0 +1,80 @@
+# Dracula - Resurrection (SLES-02758)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dracula%20-%20Resurrection%20%28France%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hide Loading Book Icon]
+8003D8C0 0000
+
+[Always Have All Items]
+50001004 0000
+300A51A8 0001
+50000404 0000
+300A51EC 0001
+
+[Always Have Bar With Handles (Barre Avec Poignées)]
+300A51F0 0001
+
+[Always Have Bat (Bâton)]
+300A51BC 0001
+
+[Always Have Cabinet Key (Clé Du Placard)]
+300A51DC 0001
+
+[Always Have Crowbar (Pied-De-Biche)]
+300A51E4 0001
+
+[Always Have Dragon Ring (Anneau Du Dragon)]
+300A51B0 0001
+
+[Always Have Evil Flute (Flûte Maléfique)]
+300A51B4 0001
+
+[Always Have Grappling Hook (Grappin)]
+300A51D8 0001
+
+[Always Have Knife (Couteau)]
+300A51C0 0001
+
+[Always Have Knob (Poignée)]
+300A51C4 0001
+
+[Always Have Lake House Key (Clé De La Maison Du Lac)]
+300A51D0 0001
+
+[Always Have Lantern (Lanterne)]
+300A51A8 0001
+
+[Always Have Large Barrel Key (Grande Clé Du Tonneau)]
+300A51E0 0001
+
+[Always Have Lighter (Briquet)]
+300A51D4 0001
+
+[Always Have Mine Lever Hook (Crochet De Levier De Mine)]
+300A51F4 0001
+
+[Always Have Oil Lamp (Lampe À Huile)]
+300A51F8 0001
+
+[Always Have Pickaxe (Pioche)]
+300A51B8 0001
+
+[Always Have Plank (Planche)]
+300A51C8 0000
+300A51E8 0001
+
+[Always Have Skeleton Arm (Bras De Squelette)]
+300A51EC 0001
+
+[Always Have Slingshot (Lance-Pierre)]
+300A51AC 0001
+
+[Always Have Telescope (Télescope)]
+300A51E8 0000
+300A51C8 0001
+
+[Always Have Well Key (Clé Du Puits)]
+300A51CC 0001

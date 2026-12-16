@@ -1,0 +1,50 @@
+# Mortal Kombat - Special Forces (SLES-02338)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%20-%20Special%20Forces%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[HyperMode - Off (Press L2 & R1) (ROM-Version 2.2 or higher required)]
+D010385A F6FF
+30018004 0001
+
+[HyperMode - On (PressL2 & R2) (ROM-Version 2.2 or higher required)]
+D010385A FCFF
+30018004 0000
+
+[Item Angle Modifier - Default angle (Press Select & L2 Pad 2) (ROM-Version 2.2 or higher required)]
+D010387C FEFE
+800B7F90 0100
+
+[Item Angle Modifier - Modify angle (Press L2 & Left/Right Pad 2) (ROM-Version 2.2 or higher required)]
+D010387C FE7F
+110B7F90 0040
+D010387C FEDF
+100B7F90 0040
+
+[Item Size Modifier - Default Size (Press Select & L1 Pad 2) (ROM-Version 2.2 or higher required)]
+D010387C FBFE
+800B7F8C 0200
+
+[Item Size Modifier - Modify size (Press L1 & Left/Right Pad 2) (ROM-Version 2.2 or higher required)]
+D010387C FB7F
+110B7F8C 0040
+D010387C FBDF
+100B7F8C 0040
+
+[Sudden Death - Off (Press R3) (ROM-Version 2.2 or higher required)]
+D010385A FFFB
+3004F832 0030
+
+[Sudden Death - On (Press L3) (ROM-Version 2.2 or higher required)]
+D010385A FFFD
+3004F832 0020
+
+[WalkThroughWalls - Off (Press R2 & Right) (ROM-Version 2.2 or higher required)]
+D010385A FDDF
+80031F96 0C00
+
+[WalkThroughWalls - On (Press R2 & Left) (ROM-Version 2.2 or higher required)]
+D010385A FD7F
+80031F96 3400

@@ -1,0 +1,66 @@
+# Colin McRae Rally 2.0 (SLES-02605)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Colin%20McRae%20Rally%202.0%20%28Europe%29%20%28Rev%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Cpu Cars Don't Progress In Position]
+D00C92EC 25DB
+800C92FA 0231
+
+[Infinite Repair Time]
+D0067560 0000
+80067562 2400
+
+[Instant Win Rally]
+D00E29A4 0000
+800E29A4 0FFF
+
+[Unlock All Cheats]
+3004C65C 00FF
+
+[Win Race Instantly]
+D00C92EC 25DB
+800CA0E8 000C
+D00C92EC 25DB
+800C92FA 0231
+
+[Hyper mode - Arcade (5 players)(Press L2)(ROM-Version 2.0 or higher required)]
+D0058286 FEFF
+8008BC5E 2402
+D0058286 FEFF
+8008BC5C 0008
+
+[Hyper mode - Arcade (Time trial)(Press L2)(ROM-Version 2.0 or higher required)]
+D0058286 FEFF
+8008BC5E 2402
+D0058286 FEFF
+8008BC5C 0003
+
+[Hyper mode - Rally (Press L2) (ROM-Version 2.0 or higher required)]
+D0058286 FEFF
+8008BC5E 2402
+D0058286 FEFF
+8008BC5C 0002
+
+[Max grip - Off (Press L3) (ROM-Version 2.0 or higher required)]
+D0058286 FFFD
+80083E9A 90A2
+
+[Max grip - On (Press R3) (ROM-Version 2.0 or higher required)]
+D0058286 FFFB
+80083E9A 2A00
+
+[RALLY-MODE - Infinite setup- & repair-time]
+D006765E AC85
+8006765C 0000
+D006765E AC85
+8006765E 0000
+
+[RALLY-MODE - Timer stopped always 1st]
+D006F768 0004
+8006F768 0000
+D006F768 0004
+8006F76A 0000

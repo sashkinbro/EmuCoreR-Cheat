@@ -1,0 +1,34 @@
+# PaRappa the Rapper - The Hip Hop Hero (SCES-00743)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/PaRappa%20the%20Rapper%20-%20The%20Hip%20Hop%20Hero%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+30035F86 0020
+
+[Y-Fix]
+800451B4 0000
+
+[KT & The Sunny Funny Band (Press Select & L1) ROM-Version 2.0 or higher required]
+D0007572 FBFE
+3008CE08 0007
+
+[Infinite score]
+3001DA5C 0000
+
+[Stage Unlock - Stage 2 Unlocked]
+3008CE10 0003
+
+[Stage Unlock - Stage 3 Unlocked]
+3008CE12 0003
+
+[Stage Unlock - Stage 4 Unlocked]
+3008CE14 0003
+
+[Stage Unlock - Stage 5 Unlocked]
+3008CE16 0003
+
+[Stage Unlock - Stage 6 Unlocked]
+3008CE18 0003

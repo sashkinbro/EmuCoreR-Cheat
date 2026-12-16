@@ -1,0 +1,80 @@
+# Dracula - Resurreccion (SLES-02760)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dracula%20-%20Resurreccion%20%28Spain%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hide Loading Book Icon]
+8003D8C0 0000
+
+[Always Have All Items]
+50001004 0000
+300A51D8 0001
+50000404 0000
+300A521C 0001
+
+[Always Have Bar With Handles (Barra Con Asas)]
+300A5220 0001
+
+[Always Have Bat (Maza)]
+300A51EC 0001
+
+[Always Have Cabinet Key (Llave Del Armario)]
+300A520C 0001
+
+[Always Have Crowbar (Palanca)]
+300A5214 0001
+
+[Always Have Dragon Ring (Anillo Del Dragón)]
+300A51E0 0001
+
+[Always Have Evil Flute (Flauta Maldita)]
+300A51E4 0001
+
+[Always Have Grappling Hook (Gancho)]
+300A5208 0001
+
+[Always Have Knife (Cuchillo)]
+300A51F0 0001
+
+[Always Have Knob (Manija)]
+300A51F4 0001
+
+[Always Have Lake House Key (Llave De La Casa Del Lago)]
+300A5200 0001
+
+[Always Have Lantern (Linterna)]
+300A51D8 0001
+
+[Always Have Large Barrel Key (Llave Del Barril Grande)]
+300A5210 0001
+
+[Always Have Lighter (Encendedor)]
+300A5204 0001
+
+[Always Have Mine Lever Hook (Gancho Palanca De La Mina)]
+300A5224 0001
+
+[Always Have Oil Lamp (Lámpara De Aceite)]
+300A5228 0001
+
+[Always Have Pickaxe (Pico)]
+300A51E8 0001
+
+[Always Have Plank (Tabla)]
+300A51F8 0000
+300A5218 0001
+
+[Always Have Skeleton Arm (Brazo De Esqueleto)]
+300A521C 0001
+
+[Always Have Slingshot (Resortera)]
+300A51DC 0001
+
+[Always Have Telescope (Telescopio)]
+300A5218 0000
+300A51F8 0001
+
+[Always Have Well Key (Llave Del Pozo)]
+300A51FC 0001

@@ -1,0 +1,72 @@
+# B-Movie (SLES-01550)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/B-Movie%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unendlich Energie - B-62 MK]
+80076E14 DDED
+
+[Unendlich Energie - Bulldog]
+80076E50 E8B1
+
+[Unendlich Energie - Cargo Master]
+80076CE8 EBBC
+
+[Unendlich Energie - HHIPLASH - MK II]
+80076CAC 2203
+
+[Unendlich Energie - Kobra]
+80076DD8 AAEF
+
+[Unendlich Energie - Manta Ray]
+80076D60 54F6
+
+[Unendlich Energie - Mud Skipper]
+80076D24 503A
+
+[Unendlich Energie - Red Devil]
+80076C70 1E8B
+
+[Unendlich Energie - Schwarzkopf]
+80076E8C EBDA
+
+[Unendlich Energie - Silverfish]
+80076C34 0E7E
+
+[Unendlich Energie - Tsunami]
+80076D9C 8586
+
+[Unendlich Schild - B-62 MK]
+80076E10 099C
+
+[Unendlich Schild - Bulldog]
+80076E4C 0B18
+
+[Unendlich Schild - Cargo Master]
+80076CE4 0E10
+
+[Unendlich Schild - HHIPLASH - MK II]
+80076CA8 04CE
+
+[Unendlich Schild - Kobra]
+80076DD4 0816
+
+[Unendlich Schild - Manta Ray]
+80076D5C 05D2
+
+[Unendlich Schild - Mud Skipper]
+80076D20 06C2
+
+[Unendlich Schild - Red Devil]
+80076C6C 04F6
+
+[Unendlich Schild - Schwarzkopf]
+80076E88 0CC6
+
+[Unendlich Schild - Silverfish]
+80076C30 03E8
+
+[Unendlich Schild - Tsunami]
+80076D98 085C

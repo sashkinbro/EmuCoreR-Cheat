@@ -1,0 +1,49 @@
+# Final Fantasy IX (SLES-02968)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20IX%20%28Italy%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+D00B7EFA 0260
+800B7EFE 9602
+D007407A EFFE
+800B7EFE A600
+
+[Infinite life in battle]
+D00F3474 0000
+800F3474 0028
+D00F3476 0000
+800F3476 A506
+
+[Level max after win a battle]
+D01F25E6 1040
+801F25E6 2400
+
+[Max Guil after win a battle]
+D01F2D32 1040
+801F2D32 2400
+
+[No attacks cooldown during battles]
+D00EADBE 1440
+800EADBE 2400
+
+[No random battles]
+D003945E 1440
+8003945E 1000
+
+[Skip logo and intro videos]
+3008B00B 00FF
+D00A720A 0C02
+800A720A 2400
+
+[Some enemies don't attack]
+D00BDF6C 0008
+800BDF6C 2000
+D00BDF6E 03E0
+800BDF6E 0800
+80008000 002C
+80008002 A480
+80008004 0008
+80008006 03E0

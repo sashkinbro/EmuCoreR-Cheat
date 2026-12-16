@@ -1,0 +1,246 @@
+# Speedball 2100 (SLES-02782)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Speedball%202100%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enemies' Team Never Scores - Baroque]
+D106A866 0000
+3006A866 0000
+
+[Enemies' Team Never Scores - Baroque (Alt)]
+D1069656 0000
+30069656 0000
+
+[Enemies' Team Never Scores - Baroque (Alt 2)]
+D1069ABA 0000
+30069ABA 0000
+
+[Enemies' Team Never Scores - Baroque (Alt 3)]
+D10691F2 0000
+300691F2 0000
+
+[Enemies' Team Never Scores - Damocles]
+D106A8DE 0000
+3006A8DE 0000
+
+[Enemies' Team Never Scores - Damocles (Alt)]
+D10696CE 0000
+300696CE 0000
+
+[Enemies' Team Never Scores - Damocles (Alt 2)]
+D1069B32 0000
+30069B32 0000
+
+[Enemies' Team Never Scores - Damocles (Alt 3)]
+D106926A 0000
+3006926A 0000
+
+[Enemies' Team Never Scores - Explosive Lords]
+D106AA0A 0000
+3006AA0A 0000
+
+[Enemies' Team Never Scores - Explosive Lords (Alt)]
+D10697FA 0000
+300697FA 0000
+
+[Enemies' Team Never Scores - Explosive Lords (Alt 2)]
+D1069C5E 0000
+30069C5E 0000
+
+[Enemies' Team Never Scores - Explosive Lords (Alt 3)]
+D1069396 0000
+30069396 0000
+
+[Enemies' Team Never Scores - Fatal Justice]
+D106AABE 0000
+3006AABE 0000
+
+[Enemies' Team Never Scores - Fatal Justice (Alt)]
+D10698AE 0000
+300698AE 0000
+
+[Enemies' Team Never Scores - Fatal Justice (Alt 2)]
+D1069D12 0000
+30069D12 0000
+
+[Enemies' Team Never Scores - Fatal Justice (Alt 3)]
+D106944A 0000
+3006944A 0000
+
+[Enemies' Team Never Scores - Lethal Formula]
+D106AA46 0000
+3006AA46 0000
+
+[Enemies' Team Never Scores - Lethal Formula (Alt)]
+D1069836 0000
+30069836 0000
+
+[Enemies' Team Never Scores - Lethal Formula (Alt 2)]
+D1069C9A 0000
+30069C9A 0000
+
+[Enemies' Team Never Scores - Lethal Formula (Alt 3)]
+D10693D2 0000
+300693D2 0000
+
+[Enemies' Team Never Scores - Mean Machine]
+D106A9CE 0000
+3006A9CE 0000
+
+[Enemies' Team Never Scores - Mean Machine (Alt)]
+D10697BE 0000
+300697BE 0000
+
+[Enemies' Team Never Scores - Mean Machine (Alt 2)]
+D1069C22 0000
+30069C22 0000
+
+[Enemies' Team Never Scores - Mean Machine (Alt 3)]
+D106935A 0000
+3006935A 0000
+
+[Enemies' Team Never Scores - Powerhouse]
+D106A956 0000
+3006A956 0000
+
+[Enemies' Team Never Scores - Powerhouse (Alt)]
+D1069746 0000
+30069746 0000
+
+[Enemies' Team Never Scores - Powerhouse (Alt 2)]
+D1069BAA 0000
+30069BAA 0000
+
+[Enemies' Team Never Scores - Powerhouse (Alt 3)]
+D10692E2 0000
+300692E2 0000
+
+[Enemies' Team Never Scores - Rage 2100]
+D106A992 0000
+3006A992 0000
+
+[Enemies' Team Never Scores - Rage 2100 (Alt)]
+D1069782 0000
+30069782 0000
+
+[Enemies' Team Never Scores - Rage 2100 (Alt 2)]
+D1069BE6 0000
+30069BE6 0000
+
+[Enemies' Team Never Scores - Rage 2100 (Alt 3)]
+D106931E 0000
+3006931E 0000
+
+[Enemies' Team Never Scores - Raw Messiahs]
+D106A7EE 0000
+3006A7EE 0000
+
+[Enemies' Team Never Scores - Raw Messiahs (Alt)]
+D10695DE 0000
+300695DE 0000
+
+[Enemies' Team Never Scores - Raw Messiahs (Alt 2)]
+D1069A42 0000
+30069A42 0000
+
+[Enemies' Team Never Scores - Raw Messiahs (Alt 3)]
+D106917A 0000
+3006917A 0000
+
+[Enemies' Team Never Scores - Renegades]
+D1069692 0000
+30069692 0000
+
+[Enemies' Team Never Scores - Renegades (Alt)]
+D1069AF6 0000
+30069AF6 0000
+
+[Enemies' Team Never Scores - Renegades (Alt 2)]
+D106922E 0000
+3006922E 0000
+
+[Enemies' Team Never Scores - Revolver]
+D106A7B2 0000
+3006A7B2 0000
+
+[Enemies' Team Never Scores - Revolver (Alt)]
+D10695A2 0000
+300695A2 0000
+
+[Enemies' Team Never Scores - Revolver (Alt 2)]
+D1069A06 0000
+30069A06 0000
+
+[Enemies' Team Never Scores - Revolver (Alt 3)]
+D106913E 0000
+3006913E 0000
+
+[Enemies' Team Never Scores - Steel Fury]
+D106A91A 0000
+3006A91A 0000
+
+[Enemies' Team Never Scores - Steel Fury (Alt)]
+D106970A 0000
+3006970A 0000
+
+[Enemies' Team Never Scores - Steel Fury (Alt 2)]
+D1069B6E 0000
+30069B6E 0000
+
+[Enemies' Team Never Scores - Steel Fury (Alt 3)]
+D10692A6 0000
+300692A6 0000
+
+[Enemies' Team Never Scores - Super Nashwan]
+D106AAFA 0000
+3006AAFA 0000
+
+[Enemies' Team Never Scores - Super Nashwan (Alt)]
+D10698EA 0000
+300698EA 0000
+
+[Enemies' Team Never Scores - Super Nashwan (Alt 2)]
+D1069D4E 0000
+30069D4E 0000
+
+[Enemies' Team Never Scores - Super Nashwan (Alt 3)]
+D1069486 0000
+30069486 0000
+
+[Enemies' Team Never Scores - The Renegades]
+D106A8A2 0000
+3006A8A2 0000
+
+[Enemies' Team Never Scores - Turbo Hammers]
+D106AA82 0000
+3006AA82 0000
+
+[Enemies' Team Never Scores - Turbo Hammers (Alt)]
+D1069872 0000
+30069872 0000
+
+[Enemies' Team Never Scores - Turbo Hammers (Alt 2)]
+D1069CD6 0000
+30069CD6 0000
+
+[Enemies' Team Never Scores - Turbo Hammers (Alt 3)]
+D106940E 0000
+3006940E 0000
+
+[Enemies' Team Never Scores - Violent Desire]
+D106A82A 0000
+3006A82A 0000
+
+[Enemies' Team Never Scores - Violent Desire (Alt)]
+D106961A 0000
+3006961A 0000
+
+[Enemies' Team Never Scores - Violent Desire (Alt 2)]
+D1069A7E 0000
+30069A7E 0000
+
+[Enemies' Team Never Scores - Violent Desire (Alt 3)]
+D10691B6 0000
+300691B6 0000

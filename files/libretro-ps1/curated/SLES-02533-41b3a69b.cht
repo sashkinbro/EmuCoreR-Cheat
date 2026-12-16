@@ -1,0 +1,97 @@
+# Resident Evil 3 - Nemesis (SLES-02533)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Resident%20Evil%203%20-%20Nemesis%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[0 Salvataggi]
+800D4130 0000
+
+[10 slot in modalita' difficile]
+800D444E 000A
+
+[Baule ovunque (L2 + O)]
+D00CEA20 0021
+800D411C 0200
+D00CEA20 0021
+800E23BC 0002
+
+[Completare il gioco (L1+L2+R1+R2)]
+D00CEA20 000F
+800CEA48 C000
+D00CEA20 000F
+800CEA4A 0001
+
+[Fuoco rapido]
+D003FA1C 0003
+8003FA1C 0000
+
+[Immunita' al veleno]
+300CEE87 0004
+
+[Mercenari massima ricompensa]
+800D4188 0078
+
+[Mercenari soldi infiniti]
+800CEA42 FFFF
+
+[Mercenari tempo infinito]
+800D47DC 967F
+800D47DE 0098
+
+[Munizioni infinite]
+8006D79A 2400
+8006D73A 1000
+
+[Nastro infinito]
+8006D402 3C00
+
+[Salute infinita]
+800CEE80 00C8
+
+[Salvare ovunque (L1 + X)]
+D00CEA20 0044
+800D3F08 1A9C
+D00CEA20 0044
+800D3F0A 8005
+
+[Salvare senza nastro]
+80051AD6 2400
+
+[Sbloccare diario di Jill]
+800D4320 001E
+
+[Tempo infinito]
+800C9BAA 0000
+
+[Tempo totale 00:00:00]
+800D4118 0000
+800D411A 0000
+
+[Tutte le mappe]
+300D4317 00FE
+300D431B 00FE
+
+[Tutti gli epiloghi]
+800D412E 0008
+
+[Tutti i file]
+800D431C FFFF
+800D431E FFFF
+
+[Uccisione facile]
+D00454E8 0006
+800454E8 0001
+
+[Creare munizioni potenziate da subito - Granate]
+800D4456 00FF
+
+[Creare munizioni potenziate da subito - Magnum]
+800D4454 00FF
+
+[Creare munizioni potenziate da subito - Pistola]
+800D4450 00FF
+
+[Creare munizioni potenziate da subito - Shotgun]
+800D4452 00FF

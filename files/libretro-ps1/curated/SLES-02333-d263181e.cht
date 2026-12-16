@@ -1,0 +1,42 @@
+# Ready 2 Rumble Boxing (SLES-02333)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ready%202%20Rumble%20Boxing%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Afro Thunder - 100% Dexterity]
+80097E5C 7FFB
+80097E5E 003E
+
+[Afro Thunder - 100% Experience]
+80097E60 7FFB
+80097E62 003E
+
+[Afro Thunder - 100% Stamina]
+80097E58 7FFB
+80097E5A 003E
+
+[Afro Thunder - 100% Strength]
+80097E54 7FFB
+80097E56 003E
+
+[Butcher Brown - 100% Dexterity]
+80097E10 7FFB
+80097E12 003E
+
+[Butcher Brown - 100% Experience]
+80097E14 7FFB
+80097E16 003E
+
+[Butcher Brown - 100% Stamina]
+80097E0C 7FFB
+80097E0E 003E
+
+[Butcher Brown - 100% Strength]
+80097E08 7FFB
+80097E0A 003E
+
+[Championship Mode - Max Money]
+80097DA8 967F
+80097DAA 0098

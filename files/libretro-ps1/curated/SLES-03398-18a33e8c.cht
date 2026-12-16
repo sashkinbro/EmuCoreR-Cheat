@@ -1,0 +1,29 @@
+# Disney-Pixar Toy Story Racer (SLES-03398)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney-Pixar%20Toy%20Story%20Racer%20%28Europe%29%20%28Es%2CIt%2CNl%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto drive]
+300C178F 0001
+
+[Drive through other opponents]
+8005BD66 1000
+
+[Each race has only one lap]
+300A9E3A 0001
+
+[Opponents don't drive]
+80083C56 2407
+80083C54 0000
+
+[Opponents don't move]
+800734A8 CD30
+
+[Race alone]
+300A9E90 0001
+
+[Start On Lap 3]
+300C178B 0002
+301A8B49 0002

@@ -1,0 +1,106 @@
+# Dino Crisis 2 (SLES-03224)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dino%20Crisis%202%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+D00D48A0 1823
+800D48A0 FFFF
+D00D48A2 0062
+800D48A2 2403
+D00D48B8 1023
+800D48B8 FFFF
+D00D48BA 0043
+800D48BA 2402
+
+[Always invulnerable/enemies don't attack]
+8003CB98 0001
+8003CB9A 2402
+8003CBA0 0174
+8003CBA2 A6A2
+8003CBA6 1000
+
+[Completare Il Gioco (L1 + X)]
+D00A7580 0084
+300AE2F7 0008
+
+[Energia Infinita]
+D00224A4 010A
+800224A6 8645
+D00224B8 0108
+800224BA A645
+
+[Fuoco Rapido]
+800B3218 0001
+
+[Munizioni Infinite]
+5000140C 0000
+800AE898 03E7
+5000140C 0000
+800AE89A 03E7
+
+[Oggetti Infiniti]
+D0056090 FFFF
+80056092 2400
+
+[Punti Estinzione Infiniti]
+800AE9C8 967F
+800AE9CA 0098
+800AE9E0 967F
+800AE9E2 0098
+
+[Salvare Ovunque (L1 + Triangolo)]
+D00A7580 0044
+300AE2F6 0002
+
+[Sbloccare Modalità Extra (L1 + R1)]
+D00A7580 000C
+800AE860 0100
+D00A7580 000C
+800AE862 0101
+D00A7580 000C
+800AE864 0101
+
+[Sbloccare Tutte Le porte]
+50000402 0000
+800AEA84 FFFF
+
+[Sbloccare Tutti gli Extra]
+800AE866 0FFF
+800AE868 000F
+
+[Tempo 00:00]
+800AE86C 0000
+800AE86E 0000
+
+[Tempo Infinito]
+800AEA9C 4650
+
+[Tutte le Armi]
+50000B0C 0100
+800AE890 0101
+5000080C 0100
+800AE914 1101
+
+[Tutte le Mappe]
+50000B01 0000
+300AE9E4 00FF
+800AE9F2 FFFF
+
+[Tutti gli oggetti chiave]
+800AEA90 FFFF
+800AEA92 03FF
+
+[Tutti gli oggetti di recupero]
+5000060C 0100
+800AE980 1A01
+5000060C 0000
+800AE988 0009
+5000060C 0000
+800AE98A 0009
+
+[Tutti i File]
+800AEA98 FDF7
+800AEA9A FFF3

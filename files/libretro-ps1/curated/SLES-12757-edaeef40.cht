@@ -1,0 +1,78 @@
+# Dracula - The Resurrection (SLES-12757)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dracula%20-%20The%20Resurrection%20%28Europe%29%20%28Disc%202%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hide Loading Book Icon]
+8003D8C0 0000
+
+[Always Have Acid Bottle]
+300A46F4 0001
+
+[Always Have All Items]
+50000304 0000
+300A46B4 0001
+50000604 0000
+300A46C4 0001
+50000804 0000
+300A46E0 0001
+
+[Always Have Angel Plate]
+300A46EC 0001
+
+[Always Have Blue Diamond]
+300A46E4 0001
+
+[Always Have Blue Orb]
+300A46BC 0000
+300A46C0 0001
+
+[Always Have Brown Orb]
+300A46BC 0001
+300A46C0 0000
+
+[Always Have Brown Sack]
+300A46F8 0001
+
+[Always Have Courtyard Key]
+300A46B4 0001
+
+[Always Have Crank Key]
+300A46E8 0001
+
+[Always Have Dragon Painting]
+300A46CC 0001
+
+[Always Have Electric Bulb]
+300A46C4 0001
+
+[Always Have Gauntlet]
+300A46B8 0001
+
+[Always Have Handle]
+300A46FC 0001
+
+[Always Have Iron Cross]
+300A46D0 0001
+
+[Always Have Jeweled Key]
+300A46D4 0001
+
+[Always Have Restored Medallion]
+300A46D8 0000
+300A46DC 0001
+
+[Always Have Scratched Medallion]
+300A46D8 0001
+300A46DC 0000
+
+[Always Have Sword]
+300A46E0 0001
+
+[Always Have TCNCT Cross]
+300A46F0 0001
+
+[Always Have Zodiac Painting]
+300A46C8 0001

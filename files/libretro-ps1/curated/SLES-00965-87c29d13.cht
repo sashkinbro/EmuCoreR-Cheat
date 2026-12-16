@@ -1,0 +1,64 @@
+# Pandemonium 2 (SLES-00965)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Pandemonium%202%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Fireorb obtained by default]
+300ACB44 0001
+
+[Infinite jumps/MoonJump]
+D00A69F2 BFFF
+800ACB50 0001
+D00A69F2 BFFF
+800ACB52 0000
+D00A69F2 BF7F
+800ACB50 0001
+D00A69F2 BF7F
+800ACB52 0000
+D00A69F2 BFDF
+800ACB50 0001
+D00A69F2 BFDF
+800ACB52 0000
+
+[Rapid Fire (ASM)]
+80051A1A 1040
+E00A69F3 007F
+80051A1A 2400
+E00A69F3 003F
+80051A1A 2400
+
+[Skip logo and FMWs]
+80064C16 2400
+
+[Super jump]
+800ACDFC 3733
+
+[Take objects anywhere]
+8003A76E 2400
+8003A78E 2400
+8003A7AE 2400
+8003A832 2400
+8003A846 2400
+
+[Uncapped Fire]
+300ACB64 0000
+
+[Skip video - Skip credits]
+80010694 0000
+
+[Skip video - Skip Crystal Dynamics logo]
+8001063C 0000
+
+[Skip video - Skip foutro]
+80010684 0000
+
+[Skip video - Skip Gex preview]
+80010668 0000
+
+[Skip video - Skip intro]
+80010658 0000
+
+[Skip video - Skip noutro]
+80010674 0000

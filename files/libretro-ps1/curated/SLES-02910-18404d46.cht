@@ -1,0 +1,4324 @@
+# Tony Hawk's Pro Skater 2 (SLES-02910)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tony%20Hawk%27s%20Pro%20Skater%202%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alle Gaps erledigt - Die Stierarena]
+800BCC68 FFFF
+800BCC6A 7FFF
+
+[Alle Gaps erledigt - Marseille]
+800BCC2C FFFF
+800BCC2E FFFF
+300BCC30 0001
+
+[Alle Gaps erledigt - NY-City]
+800BCC38 FFFF
+800BCC3A FFFF
+800BCC3C 01FF
+
+[Alle Gaps erledigt - Philadelphia]
+800BCC5C FFFF
+800BCC5E FFFF
+800BCC60 1FFF
+
+[Alle Gaps erledigt - SchuleII]
+800BCC20 FFFF
+800BCC22 FFFF
+800BCC24 07FF
+
+[Alle Gaps erledigt - Skatestreet]
+800BCC50 FFFF
+800BCC52 FFFF
+300BCC54 00FF
+
+[Alle Gaps erledigt - Venice Beach]
+800BCC44 FFFF
+800BCC46 FFFF
+800BCC48 01FF
+
+[Andrew Reynolds - Alles maximal]
+50000502 0000
+800BBFB8 0A0A
+
+[Andrew Reynolds - Manuals]
+300BBFC1 000A
+
+[Andrew Reynolds - Max. Air]
+300BBFB8 000A
+
+[Andrew Reynolds - Max. Fusswechsel]
+300BBFBE 000A
+
+[Andrew Reynolds - Max. Hang Time]
+300BBFB9 000A
+
+[Andrew Reynolds - Max. Landung]
+300BBFBD 000A
+
+[Andrew Reynolds - Max. Lip-Balance]
+300BBFC0 000A
+
+[Andrew Reynolds - Max. Rail-Balance]
+300BBFBF 000A
+
+[Andrew Reynolds - Max. Spin]
+300BBFBC 000A
+
+[Andrew Reynolds - Max.Ollie]
+300BBFBA 000A
+
+[Andrew Reynolds - Max.Tempo]
+300BBFBB 000A
+
+[Andrew Reynolds - Viel Geld]
+D00BBF90 0000
+800BBF90 8760
+D00BBF92 0000
+300BBF92 0003
+
+[Andrew Reynolds - Viel Karrieregeld]
+D00BBF8C 0000
+800BBF8C 8760
+D00BBF8E 0000
+300BBF8E 0003
+
+[Bewertung immer 99.9 - Kampfrichter 1]
+D10C3360 0000
+800C3360 03E7
+
+[Bewertung immer 99.9 - Kampfrichter 2]
+D10C3362 0000
+800C3362 03E7
+
+[Bewertung immer 99.9 - Kampfrichter 3]
+D10C3364 0000
+800C3364 03E7
+
+[Bewertung immer 99.9 - Kampfrichter 4]
+D10C3366 0000
+800C3366 03E7
+
+[Bewertung immer 99.9 - Kampfrichter 5]
+D10C3368 0000
+800C3368 03E7
+
+[Bewertung immer 99.9 - Runde 1]
+D10C3266 0000
+800C3266 03E7
+
+[Bewertung immer 99.9 - Runde 2]
+D10C3268 0000
+800C3268 03E7
+
+[Bewertung immer 99.9 - Runde 3]
+D10C326A 0000
+800C326A 03E7
+
+[Bob Burnquest - Alles maximal]
+50000502 0000
+800BB898 0A0A
+
+[Bob Burnquest - Manuals]
+300BB8A1 000A
+
+[Bob Burnquest - Max. Air]
+300BB898 000A
+
+[Bob Burnquest - Max. Fusswechsel]
+300BB89E 000A
+
+[Bob Burnquest - Max. Hang Time]
+300BB899 000A
+
+[Bob Burnquest - Max. Landung]
+300BB89D 000A
+
+[Bob Burnquest - Max. Lip-Balance]
+300BB8A0 000A
+
+[Bob Burnquest - Max. Rail-Balance]
+300BB89F 000A
+
+[Bob Burnquest - Max. Spin]
+300BB89C 000A
+
+[Bob Burnquest - Max.Ollie]
+300BB89A 000A
+
+[Bob Burnquest - Max.Tempo]
+300BB89B 000A
+
+[Bob Burnquest - Viel Geld]
+D00BB870 0000
+800BB870 8760
+D00BB872 0000
+300BB872 0003
+
+[Bob Burnquest - Viel Karrieregeld]
+D00BB86C 8000
+800BB86C 8760
+D00BB86E 0000
+800BB86E 0003
+
+[Bucky Lasek - Alles maximal]
+50000502 0000
+800BBD0C 0A0A
+
+[Bucky Lasek - Manuals]
+300BBD15 000A
+
+[Bucky Lasek - Max. Air]
+300BBD0C 000A
+
+[Bucky Lasek - Max. Fusswechsel]
+300BBD12 000A
+
+[Bucky Lasek - Max. Hang Time]
+300BBD0D 000A
+
+[Bucky Lasek - Max. Landung]
+300BBD11 000A
+
+[Bucky Lasek - Max. Lip-Balance]
+300BBD14 000A
+
+[Bucky Lasek - Max. Rail-Balance]
+300BBD13 000A
+
+[Bucky Lasek - Max. Spin]
+300BBD10 000A
+
+[Bucky Lasek - Max.Ollie]
+300BBD0E 000A
+
+[Bucky Lasek - Max.Tempo]
+300BBD0F 000A
+
+[Bucky Lasek - Viel Geld]
+D00BBCE4 0000
+800BBCE4 8760
+D00BBCE6 0000
+300BBCE6 0003
+
+[Bucky Lasek - Viel Karrieregeld]
+D00BBCE0 0000
+800BBCE0 8760
+D00BBCE2 0000
+300BBCE2 0003
+
+[Chad Muska - Alles maximal]
+50000502 0000
+800BBED4 0A0A
+
+[Chad Muska - Manuals]
+300BBEDD 000A
+
+[Chad Muska - Max. Air]
+300BBED4 000A
+
+[Chad Muska - Max. Fusswechsel]
+300BBEDA 000A
+
+[Chad Muska - Max. Hang Time]
+300BBED5 000A
+
+[Chad Muska - Max. Landung]
+300BBED9 000A
+
+[Chad Muska - Max. Lip-Balance]
+300BBEDC 000A
+
+[Chad Muska - Max. Rail-Balance]
+300BBEDB 000A
+
+[Chad Muska - Max. Spin]
+300BBED8 000A
+
+[Chad Muska - Max.Ollie]
+300BBED6 000A
+
+[Chad Muska - Max.Tempo]
+300BBED7 000A
+
+[Chad Muska - Viel Geld]
+D00BBEAC 0000
+800BBEAC 8760
+D00BBEAE 0000
+300BBEAE 0003
+
+[Chad Muska - Viel Karrieregeld]
+D00BBEA8 0000
+800BBEA8 8760
+D00BBEAA 0000
+300BBEAA 0003
+
+[Cheat freigeschaltet - Big Head]
+300BCD54 0001
+
+[Cheat freigeschaltet - Disco-Modus]
+300BCD64 0001
+
+[Cheat freigeschaltet - Drahtgitter]
+300BCD4C 0001
+
+[Cheat freigeschaltet - Hohe Stats]
+300BCD44 0001
+
+[Cheat freigeschaltet - Kid-Modus]
+300BCD38 0001
+
+[Cheat freigeschaltet - Lauf neu starten]
+300BCD34 0001
+
+[Cheat freigeschaltet - Level-Flip]
+300BCD68 0001
+
+[Cheat freigeschaltet - McSqueeb]
+300BCD28 0001
+
+[Cheat freigeschaltet - Mond-Physik]
+300BCD60 0001
+
+[Cheat freigeschaltet - Nur Spezialtricks]
+300BCD40 0001
+
+[Cheat freigeschaltet - Officer Dick]
+300BCD30 0001
+
+[Cheat freigeschaltet - Perfekte Balance]
+300BCD3C 0001
+
+[Cheat freigeschaltet - Private Carrera]
+300B9108 0001
+
+[Cheat freigeschaltet - Schwergewicht 180 Pfund]
+300BCD48 0001
+
+[Cheat freigeschaltet - Sim-Modus]
+300BCD58 0001
+
+[Cheat freigeschaltet - SlowDown]
+300BCD50 0001
+
+[Cheat freigeschaltet - Spider-Man]
+300BCD2C 0001
+
+[Cheat freigeschaltet - Texturen ade]
+300BCD5C 0001
+
+[Die Stierarena, Mexiko - Character 1 - 100% & 3. Goldmedaille]
+300BB79F 008F
+
+[Die Stierarena, Mexiko - Character 10 - 100% & 3. Goldmedaille]
+300BBFA3 008F
+
+[Die Stierarena, Mexiko - Character 11 - 100% & 3. Goldmedaille]
+300BC087 008F
+
+[Die Stierarena, Mexiko - Character 12 - 100% & 3. Goldmedaille]
+300BC16B 008F
+
+[Die Stierarena, Mexiko - Character 13 - 100% & 3. Goldmedaille]
+300BC24F 008F
+
+[Die Stierarena, Mexiko - Character 14 - 100% & 3. Goldmedaille]
+300BC333 008F
+
+[Die Stierarena, Mexiko - Character 15 - 100% & 3. Goldmedaille]
+300BC417 008F
+
+[Die Stierarena, Mexiko - Character 16 - 100% & 3. Goldmedaille]
+300BC4FB 008F
+
+[Die Stierarena, Mexiko - Character 17 - 100% & 3. Goldmedaille]
+300BC5DF 008F
+
+[Die Stierarena, Mexiko - Character 18 - 100% & 3. Goldmedaille]
+300BC6C3 008F
+
+[Die Stierarena, Mexiko - Character 19 - 100% & 3. Goldmedaille]
+300BC7A7 008F
+
+[Die Stierarena, Mexiko - Character 2 - 100% & 3. Goldmedaille]
+300BB883 008F
+
+[Die Stierarena, Mexiko - Character 20 - 100% & 3. Goldmedaille]
+300BC88B 008F
+
+[Die Stierarena, Mexiko - Character 3 - 100% & 3. Goldmedaille]
+300BB967 008F
+
+[Die Stierarena, Mexiko - Character 4 - 100% & 3. Goldmedaille]
+300BBA4B 008F
+
+[Die Stierarena, Mexiko - Character 5 - 100% & 3. Goldmedaille]
+300BBB2F 008F
+
+[Die Stierarena, Mexiko - Character 6 - 100% & 3. Goldmedaille]
+300BBC13 008F
+
+[Die Stierarena, Mexiko - Character 7 - 100% & 3. Goldmedaille]
+300BBCF7 008F
+
+[Die Stierarena, Mexiko - Character 8 - 100% & 3. Goldmedaille]
+300BBDDB 008F
+
+[Die Stierarena, Mexiko - Character 9 - 100% & 3. Goldmedaille]
+300BBEBF 008F
+
+[50 000 Punkte für jeden Trick]
+D0066364 1021
+80066364 C350
+D0066364 1021
+80066366 3402
+
+[PAL2NTSC]
+800D26F0 0000
+
+[Spezial auf maximal]
+D001FD34 FFFE
+8001FD34 B0C0
+D001FD34 FFFE
+8001FD36 3402
+D001FD50 FFFE
+8001FD50 B0C0
+D001FD50 FFFE
+8001FD52 3402
+
+[Spezial nimmt zu]
+D001FD34 FFFE
+8001FD34 0005
+D001FD50 FFFE
+8001FD50 0005
+
+[Y-Fix]
+8009D570 0000
+
+[Drahtgitter - Aus (Drücke L2 & Unten)]
+D00E2422 FEBF
+300BCD4E 0000
+
+[Elissa Steamer - Alles maximal]
+50000502 0000
+800BC180 0A0A
+
+[Elissa Steamer - Manuals]
+300BC189 000A
+
+[Elissa Steamer - Max. Air]
+300BC180 000A
+
+[Elissa Steamer - Max. Fusswechsel]
+300BC186 000A
+
+[Elissa Steamer - Max. Hang Time]
+300BC181 000A
+
+[Elissa Steamer - Max. Landung]
+300BC185 000A
+
+[Elissa Steamer - Max. Lip-Balance]
+300BC188 000A
+
+[Elissa Steamer - Max. Rail-Balance]
+300BC187 000A
+
+[Elissa Steamer - Max. Spin]
+300BC184 000A
+
+[Elissa Steamer - Max.Ollie]
+300BC182 000A
+
+[Elissa Steamer - Max.Tempo]
+300BC183 000A
+
+[Elissa Steamer - Viel Geld]
+D00BC158 0000
+800BC158 8760
+D00BC15A 0000
+300BC15A 0003
+
+[Elissa Steamer - Viel Karrieregeld]
+D00BC154 0000
+800BC154 8760
+D00BC156 0000
+300BC156 0003
+
+[Eric Koston - Alles maximal]
+50000502 0000
+800BBC28 0A0A
+
+[Eric Koston - Manuals]
+300BBC31 000A
+
+[Eric Koston - Max. Air]
+300BBC28 000A
+
+[Eric Koston - Max. Fusswechsel]
+300BBC2E 000A
+
+[Eric Koston - Max. Hang Time]
+300BBC29 000A
+
+[Eric Koston - Max. Landung]
+300BBC2D 000A
+
+[Eric Koston - Max. Lip-Balance]
+300BBC30 000A
+
+[Eric Koston - Max. Rail-Balance]
+300BBC2F 000A
+
+[Eric Koston - Max. Spin]
+300BBC2C 000A
+
+[Eric Koston - Max.Ollie]
+300BBC2A 000A
+
+[Eric Koston - Max.Tempo]
+300BBC2B 000A
+
+[Eric Koston - Viel Geld]
+D00BBC00 0000
+800BBC00 8760
+D00BBC02 0000
+300BBC02 0003
+
+[Eric Koston - Viel Karrieregeld]
+D00BBBFC 0000
+800BBBFC 8760
+D00BBBFE 0000
+300BBBFE 0003
+
+[Geoff Rowley - Alles maximal]
+50000502 0000
+800BC09C 0A0A
+
+[Geoff Rowley - Manuals]
+300BC0A5 000A
+
+[Geoff Rowley - Max. Air]
+300BC09C 000A
+
+[Geoff Rowley - Max. Fusswechsel]
+300BC0A2 000A
+
+[Geoff Rowley - Max. Hang Time]
+300BC09D 000A
+
+[Geoff Rowley - Max. Landung]
+300BC0A1 000A
+
+[Geoff Rowley - Max. Lip-Balance]
+300BC0A4 000A
+
+[Geoff Rowley - Max. Rail-Balance]
+300BC0A3 000A
+
+[Geoff Rowley - Max. Spin]
+300BC0A0 000A
+
+[Geoff Rowley - Max.Ollie]
+300BC09E 000A
+
+[Geoff Rowley - Max.Tempo]
+300BC09F 000A
+
+[Geoff Rowley - Viel Geld]
+D00BC074 0000
+800BC074 8760
+D00BC076 0000
+300BC076 0003
+
+[Geoff Rowley - Viel Karrieregeld]
+D00BC070 0000
+800BC070 8760
+D00BC072 0000
+300BC072 0003
+
+[Hangar, Mullet Falls, MT - Character 1 - 10 %]
+300BB790 0001
+
+[Hangar, Mullet Falls, MT - Character 1 - 20 %]
+300BB790 0003
+
+[Hangar, Mullet Falls, MT - Character 1 - 30 %]
+300BB790 0007
+
+[Hangar, Mullet Falls, MT - Character 1 - 40%]
+300BB790 000F
+
+[Hangar, Mullet Falls, MT - Character 1 - 50%]
+300BB790 001F
+
+[Hangar, Mullet Falls, MT - Character 1 - 60%]
+300BB790 003F
+
+[Hangar, Mullet Falls, MT - Character 1 - 70%]
+300BB790 007F
+
+[Hangar, Mullet Falls, MT - Character 1 - 80%]
+300BB790 00FF
+
+[Hangar, Mullet Falls, MT - Character 1 - 90%]
+800BB790 01FF
+
+[Hangar, Mullet Falls, MT - Character 1 - 100%]
+800BB790 03FF
+
+[Hangar, Mullet Falls, MT - Character 10 - 10 %]
+300BBF94 0001
+
+[Hangar, Mullet Falls, MT - Character 10 - 20 %]
+300BBF94 0003
+
+[Hangar, Mullet Falls, MT - Character 10 - 30 %]
+300BBF94 0007
+
+[Hangar, Mullet Falls, MT - Character 10 - 40%]
+300BBF94 000F
+
+[Hangar, Mullet Falls, MT - Character 10 - 50%]
+300BBF94 001F
+
+[Hangar, Mullet Falls, MT - Character 10 - 60%]
+300BBF94 003F
+
+[Hangar, Mullet Falls, MT - Character 10 - 70%]
+300BBF94 007F
+
+[Hangar, Mullet Falls, MT - Character 10 - 80%]
+300BBF94 00FF
+
+[Hangar, Mullet Falls, MT - Character 10 - 90%]
+800BBF94 01FF
+
+[Hangar, Mullet Falls, MT - Character 10 - 100%]
+800BBF94 03FF
+
+[Hangar, Mullet Falls, MT - Character 11 - 10 %]
+300BC078 0001
+
+[Hangar, Mullet Falls, MT - Character 11 - 20 %]
+300BC078 0003
+
+[Hangar, Mullet Falls, MT - Character 11 - 30 %]
+300BC078 0007
+
+[Hangar, Mullet Falls, MT - Character 11 - 40%]
+300BC078 000F
+
+[Hangar, Mullet Falls, MT - Character 11 - 50%]
+300BC078 001F
+
+[Hangar, Mullet Falls, MT - Character 11 - 60%]
+300BC078 003F
+
+[Hangar, Mullet Falls, MT - Character 11 - 70%]
+300BC078 007F
+
+[Hangar, Mullet Falls, MT - Character 11 - 80%]
+300BC078 00FF
+
+[Hangar, Mullet Falls, MT - Character 11 - 90%]
+800BC078 01FF
+
+[Hangar, Mullet Falls, MT - Character 11 - 100%]
+800BC078 03FF
+
+[Hangar, Mullet Falls, MT - Character 12 - 10 %]
+300BC15C 0001
+
+[Hangar, Mullet Falls, MT - Character 12 - 20 %]
+300BC15C 0003
+
+[Hangar, Mullet Falls, MT - Character 12 - 30 %]
+300BC15C 0007
+
+[Hangar, Mullet Falls, MT - Character 12 - 40%]
+300BC15C 000F
+
+[Hangar, Mullet Falls, MT - Character 12 - 50%]
+300BC15C 001F
+
+[Hangar, Mullet Falls, MT - Character 12 - 60%]
+300BC15C 003F
+
+[Hangar, Mullet Falls, MT - Character 12 - 70%]
+300BC15C 007F
+
+[Hangar, Mullet Falls, MT - Character 12 - 80%]
+300BC15C 00FF
+
+[Hangar, Mullet Falls, MT - Character 12 - 90%]
+800BC15C 01FF
+
+[Hangar, Mullet Falls, MT - Character 12 - 100%]
+800BC15C 03FF
+
+[Hangar, Mullet Falls, MT - Character 13 - 10 %]
+300BC240 0001
+
+[Hangar, Mullet Falls, MT - Character 13 - 20 %]
+300BC240 0003
+
+[Hangar, Mullet Falls, MT - Character 13 - 30 %]
+300BC240 0007
+
+[Hangar, Mullet Falls, MT - Character 13 - 40%]
+300BC240 000F
+
+[Hangar, Mullet Falls, MT - Character 13 - 50%]
+300BC240 001F
+
+[Hangar, Mullet Falls, MT - Character 13 - 60%]
+300BC240 003F
+
+[Hangar, Mullet Falls, MT - Character 13 - 70%]
+300BC240 007F
+
+[Hangar, Mullet Falls, MT - Character 13 - 80%]
+300BC240 00FF
+
+[Hangar, Mullet Falls, MT - Character 13 - 90%]
+800BC240 01FF
+
+[Hangar, Mullet Falls, MT - Character 13 - 100%]
+800BC240 03FF
+
+[Hangar, Mullet Falls, MT - Character 14 - 10 %]
+300BC324 0001
+
+[Hangar, Mullet Falls, MT - Character 14 - 20 %]
+300BC324 0003
+
+[Hangar, Mullet Falls, MT - Character 14 - 30 %]
+300BC324 0007
+
+[Hangar, Mullet Falls, MT - Character 14 - 40%]
+300BC324 000F
+
+[Hangar, Mullet Falls, MT - Character 14 - 50%]
+300BC324 001F
+
+[Hangar, Mullet Falls, MT - Character 14 - 60%]
+300BC324 003F
+
+[Hangar, Mullet Falls, MT - Character 14 - 70%]
+300BC324 007F
+
+[Hangar, Mullet Falls, MT - Character 14 - 80%]
+300BC324 00FF
+
+[Hangar, Mullet Falls, MT - Character 14 - 90%]
+800BC324 01FF
+
+[Hangar, Mullet Falls, MT - Character 14 - 100%]
+800BC324 03FF
+
+[Hangar, Mullet Falls, MT - Character 15 - 10 %]
+300BC408 0001
+
+[Hangar, Mullet Falls, MT - Character 15 - 20 %]
+300BC408 0003
+
+[Hangar, Mullet Falls, MT - Character 15 - 30 %]
+300BC408 0007
+
+[Hangar, Mullet Falls, MT - Character 15 - 40%]
+300BC408 000F
+
+[Hangar, Mullet Falls, MT - Character 15 - 50%]
+300BC408 001F
+
+[Hangar, Mullet Falls, MT - Character 15 - 60%]
+300BC408 003F
+
+[Hangar, Mullet Falls, MT - Character 15 - 70%]
+300BC408 007F
+
+[Hangar, Mullet Falls, MT - Character 15 - 80%]
+300BC408 00FF
+
+[Hangar, Mullet Falls, MT - Character 15 - 90%]
+800BC408 01FF
+
+[Hangar, Mullet Falls, MT - Character 15 - 100%]
+800BC408 03FF
+
+[Hangar, Mullet Falls, MT - Character 16 - 10 %]
+300BC4EC 0001
+
+[Hangar, Mullet Falls, MT - Character 16 - 20 %]
+300BC4EC 0003
+
+[Hangar, Mullet Falls, MT - Character 16 - 30 %]
+300BC4EC 0007
+
+[Hangar, Mullet Falls, MT - Character 16 - 40%]
+300BC4EC 000F
+
+[Hangar, Mullet Falls, MT - Character 16 - 50%]
+300BC4EC 001F
+
+[Hangar, Mullet Falls, MT - Character 16 - 60%]
+300BC4EC 003F
+
+[Hangar, Mullet Falls, MT - Character 16 - 70%]
+300BC4EC 007F
+
+[Hangar, Mullet Falls, MT - Character 16 - 80%]
+300BC4EC 00FF
+
+[Hangar, Mullet Falls, MT - Character 16 - 90%]
+800BC4EC 01FF
+
+[Hangar, Mullet Falls, MT - Character 16 - 100%]
+800BC4EC 03FF
+
+[Hangar, Mullet Falls, MT - Character 17 - 10 %]
+300BC5D0 0001
+
+[Hangar, Mullet Falls, MT - Character 17 - 20 %]
+300BC5D0 0003
+
+[Hangar, Mullet Falls, MT - Character 17 - 30 %]
+300BC5D0 0007
+
+[Hangar, Mullet Falls, MT - Character 17 - 40%]
+300BC5D0 000F
+
+[Hangar, Mullet Falls, MT - Character 17 - 50%]
+300BC5D0 001F
+
+[Hangar, Mullet Falls, MT - Character 17 - 60%]
+300BC5D0 003F
+
+[Hangar, Mullet Falls, MT - Character 17 - 70%]
+300BC5D0 007F
+
+[Hangar, Mullet Falls, MT - Character 17 - 80%]
+300BC5D0 00FF
+
+[Hangar, Mullet Falls, MT - Character 17 - 90%]
+800BC5D0 01FF
+
+[Hangar, Mullet Falls, MT - Character 17 - 100%]
+800BC5D0 03FF
+
+[Hangar, Mullet Falls, MT - Character 18 - 10 %]
+300BC6B4 0001
+
+[Hangar, Mullet Falls, MT - Character 18 - 20 %]
+300BC6B4 0003
+
+[Hangar, Mullet Falls, MT - Character 18 - 30 %]
+300BC6B4 0007
+
+[Hangar, Mullet Falls, MT - Character 18 - 40%]
+300BC6B4 000F
+
+[Hangar, Mullet Falls, MT - Character 18 - 50%]
+300BC6B4 001F
+
+[Hangar, Mullet Falls, MT - Character 18 - 60%]
+300BC6B4 003F
+
+[Hangar, Mullet Falls, MT - Character 18 - 70%]
+300BC6B4 007F
+
+[Hangar, Mullet Falls, MT - Character 18 - 80%]
+300BC6B4 00FF
+
+[Hangar, Mullet Falls, MT - Character 18 - 90%]
+800BC6B4 01FF
+
+[Hangar, Mullet Falls, MT - Character 18 - 100%]
+800BC6B4 03FF
+
+[Hangar, Mullet Falls, MT - Character 19 - 10 %]
+300BC798 0001
+
+[Hangar, Mullet Falls, MT - Character 19 - 20 %]
+300BC798 0003
+
+[Hangar, Mullet Falls, MT - Character 19 - 30 %]
+300BC798 0007
+
+[Hangar, Mullet Falls, MT - Character 19 - 40%]
+300BC798 000F
+
+[Hangar, Mullet Falls, MT - Character 19 - 50%]
+300BC798 001F
+
+[Hangar, Mullet Falls, MT - Character 19 - 60%]
+300BC798 003F
+
+[Hangar, Mullet Falls, MT - Character 19 - 70%]
+300BC798 007F
+
+[Hangar, Mullet Falls, MT - Character 19 - 80%]
+300BC798 00FF
+
+[Hangar, Mullet Falls, MT - Character 19 - 90%]
+800BC798 01FF
+
+[Hangar, Mullet Falls, MT - Character 19 - 100%]
+800BC798 03FF
+
+[Hangar, Mullet Falls, MT - Character 2 - 10 %]
+300BB874 0001
+
+[Hangar, Mullet Falls, MT - Character 2 - 20 %]
+300BB874 0003
+
+[Hangar, Mullet Falls, MT - Character 2 - 30 %]
+300BB874 0007
+
+[Hangar, Mullet Falls, MT - Character 2 - 40%]
+300BB874 000F
+
+[Hangar, Mullet Falls, MT - Character 2 - 50%]
+300BB874 001F
+
+[Hangar, Mullet Falls, MT - Character 2 - 60%]
+300BB874 003F
+
+[Hangar, Mullet Falls, MT - Character 2 - 70%]
+300BB874 007F
+
+[Hangar, Mullet Falls, MT - Character 2 - 80%]
+300BB874 00FF
+
+[Hangar, Mullet Falls, MT - Character 2 - 90%]
+800BB874 01FF
+
+[Hangar, Mullet Falls, MT - Character 2 - 100%]
+800BB874 03FF
+
+[Hangar, Mullet Falls, MT - Character 20 - 10 %]
+300BC87C 0001
+
+[Hangar, Mullet Falls, MT - Character 20 - 20 %]
+300BC87C 0003
+
+[Hangar, Mullet Falls, MT - Character 20 - 30 %]
+300BC87C 0007
+
+[Hangar, Mullet Falls, MT - Character 20 - 40%]
+300BC87C 000F
+
+[Hangar, Mullet Falls, MT - Character 20 - 50%]
+300BC87C 001F
+
+[Hangar, Mullet Falls, MT - Character 20 - 60%]
+300BC87C 003F
+
+[Hangar, Mullet Falls, MT - Character 20 - 70%]
+300BC87C 007F
+
+[Hangar, Mullet Falls, MT - Character 20 - 80%]
+300BC87C 00FF
+
+[Hangar, Mullet Falls, MT - Character 20 - 90%]
+800BC87C 01FF
+
+[Hangar, Mullet Falls, MT - Character 20 - 100%]
+800BC87C 03FF
+
+[Hangar, Mullet Falls, MT - Character 3 - 10 %]
+300BB958 0001
+
+[Hangar, Mullet Falls, MT - Character 3 - 20 %]
+300BB958 0003
+
+[Hangar, Mullet Falls, MT - Character 3 - 30 %]
+300BB958 0007
+
+[Hangar, Mullet Falls, MT - Character 3 - 40%]
+300BB958 000F
+
+[Hangar, Mullet Falls, MT - Character 3 - 50%]
+300BB958 001F
+
+[Hangar, Mullet Falls, MT - Character 3 - 60%]
+300BB958 003F
+
+[Hangar, Mullet Falls, MT - Character 3 - 70%]
+300BB958 007F
+
+[Hangar, Mullet Falls, MT - Character 3 - 80%]
+300BB958 00FF
+
+[Hangar, Mullet Falls, MT - Character 3 - 90%]
+800BB958 01FF
+
+[Hangar, Mullet Falls, MT - Character 3 - 100%]
+800BB958 03FF
+
+[Hangar, Mullet Falls, MT - Character 4 - 10 %]
+300BBA3C 0001
+
+[Hangar, Mullet Falls, MT - Character 4 - 20 %]
+300BBA3C 0003
+
+[Hangar, Mullet Falls, MT - Character 4 - 30 %]
+300BBA3C 0007
+
+[Hangar, Mullet Falls, MT - Character 4 - 40%]
+300BBA3C 000F
+
+[Hangar, Mullet Falls, MT - Character 4 - 50%]
+300BBA3C 001F
+
+[Hangar, Mullet Falls, MT - Character 4 - 60%]
+300BBA3C 003F
+
+[Hangar, Mullet Falls, MT - Character 4 - 70%]
+300BBA3C 007F
+
+[Hangar, Mullet Falls, MT - Character 4 - 80%]
+300BBA3C 00FF
+
+[Hangar, Mullet Falls, MT - Character 4 - 90%]
+800BBA3C 01FF
+
+[Hangar, Mullet Falls, MT - Character 4 - 100%]
+800BBA3C 03FF
+
+[Hangar, Mullet Falls, MT - Character 5 - 10 %]
+300BBB20 0001
+
+[Hangar, Mullet Falls, MT - Character 5 - 20 %]
+300BBB20 0003
+
+[Hangar, Mullet Falls, MT - Character 5 - 30 %]
+300BBB20 0007
+
+[Hangar, Mullet Falls, MT - Character 5 - 40%]
+300BBB20 000F
+
+[Hangar, Mullet Falls, MT - Character 5 - 50%]
+300BBB20 001F
+
+[Hangar, Mullet Falls, MT - Character 5 - 60%]
+300BBB20 003F
+
+[Hangar, Mullet Falls, MT - Character 5 - 70%]
+300BBB20 007F
+
+[Hangar, Mullet Falls, MT - Character 5 - 80%]
+300BBB20 00FF
+
+[Hangar, Mullet Falls, MT - Character 5 - 90%]
+800BBB20 01FF
+
+[Hangar, Mullet Falls, MT - Character 5 - 100%]
+800BBB20 03FF
+
+[Hangar, Mullet Falls, MT - Character 6 - 10 %]
+300BBC04 0001
+
+[Hangar, Mullet Falls, MT - Character 6 - 20 %]
+300BBC04 0003
+
+[Hangar, Mullet Falls, MT - Character 6 - 30 %]
+300BBC04 0007
+
+[Hangar, Mullet Falls, MT - Character 6 - 40%]
+300BBC04 000F
+
+[Hangar, Mullet Falls, MT - Character 6 - 50%]
+300BBC04 001F
+
+[Hangar, Mullet Falls, MT - Character 6 - 60%]
+300BBC04 003F
+
+[Hangar, Mullet Falls, MT - Character 6 - 70%]
+300BBC04 007F
+
+[Hangar, Mullet Falls, MT - Character 6 - 80%]
+300BBC04 00FF
+
+[Hangar, Mullet Falls, MT - Character 6 - 90%]
+800BBC04 01FF
+
+[Hangar, Mullet Falls, MT - Character 6 - 100%]
+800BBC04 03FF
+
+[Hangar, Mullet Falls, MT - Character 7 - 10 %]
+300BBCE8 0001
+
+[Hangar, Mullet Falls, MT - Character 7 - 20 %]
+300BBCE8 0003
+
+[Hangar, Mullet Falls, MT - Character 7 - 30 %]
+300BBCE8 0007
+
+[Hangar, Mullet Falls, MT - Character 7 - 40%]
+300BBCE8 000F
+
+[Hangar, Mullet Falls, MT - Character 7 - 50%]
+300BBCE8 001F
+
+[Hangar, Mullet Falls, MT - Character 7 - 60%]
+300BBCE8 003F
+
+[Hangar, Mullet Falls, MT - Character 7 - 70%]
+300BBCE8 007F
+
+[Hangar, Mullet Falls, MT - Character 7 - 80%]
+300BBCE8 00FF
+
+[Hangar, Mullet Falls, MT - Character 7 - 90%]
+800BBCE8 01FF
+
+[Hangar, Mullet Falls, MT - Character 7 - 100%]
+800BBCE8 03FF
+
+[Hangar, Mullet Falls, MT - Character 8 - 10 %]
+300BBDCC 0001
+
+[Hangar, Mullet Falls, MT - Character 8 - 20 %]
+300BBDCC 0003
+
+[Hangar, Mullet Falls, MT - Character 8 - 30 %]
+300BBDCC 0007
+
+[Hangar, Mullet Falls, MT - Character 8 - 40%]
+300BBDCC 000F
+
+[Hangar, Mullet Falls, MT - Character 8 - 50%]
+300BBDCC 001F
+
+[Hangar, Mullet Falls, MT - Character 8 - 60%]
+300BBDCC 003F
+
+[Hangar, Mullet Falls, MT - Character 8 - 70%]
+300BBDCC 007F
+
+[Hangar, Mullet Falls, MT - Character 8 - 80%]
+300BBDCC 00FF
+
+[Hangar, Mullet Falls, MT - Character 8 - 90%]
+800BBDCC 01FF
+
+[Hangar, Mullet Falls, MT - Character 8 - 100%]
+800BBDCC 03FF
+
+[Hangar, Mullet Falls, MT - Character 9 - 10 %]
+300BBEB0 0001
+
+[Hangar, Mullet Falls, MT - Character 9 - 20 %]
+300BBEB0 0003
+
+[Hangar, Mullet Falls, MT - Character 9 - 30 %]
+300BBEB0 0007
+
+[Hangar, Mullet Falls, MT - Character 9 - 40%]
+300BBEB0 000F
+
+[Hangar, Mullet Falls, MT - Character 9 - 50%]
+300BBEB0 001F
+
+[Hangar, Mullet Falls, MT - Character 9 - 60%]
+300BBEB0 003F
+
+[Hangar, Mullet Falls, MT - Character 9 - 70%]
+300BBEB0 007F
+
+[Hangar, Mullet Falls, MT - Character 9 - 80%]
+300BBEB0 00FF
+
+[Hangar, Mullet Falls, MT - Character 9 - 90%]
+800BBEB0 01FF
+
+[Hangar, Mullet Falls, MT - Character 9 - 100%]
+800BBEB0 03FF
+
+[Jamie Thomas - Alles maximal]
+50000502 0000
+800BC264 0A0A
+
+[Jamie Thomas - Manuals]
+300BC26D 000A
+
+[Jamie Thomas - Max. Air]
+300BC264 000A
+
+[Jamie Thomas - Max. Fusswechsel]
+300BC26A 000A
+
+[Jamie Thomas - Max. Hang Time]
+300BC265 000A
+
+[Jamie Thomas - Max. Landung]
+300BC269 000A
+
+[Jamie Thomas - Max. Lip-Balance]
+300BC26C 000A
+
+[Jamie Thomas - Max. Rail-Balance]
+300BC26B 000A
+
+[Jamie Thomas - Max. Spin]
+300BC268 000A
+
+[Jamie Thomas - Max.Ollie]
+300BC266 000A
+
+[Jamie Thomas - Max.Tempo]
+300BC267 000A
+
+[Jamie Thomas - Viel Geld]
+D00BC23C 0000
+800BC23C 8760
+D00BC23E 0000
+300BC23E 0003
+
+[Jamie Thomas - Viel Karrieregeld]
+D00BC238 0000
+800BC238 8760
+D00BC23A 0000
+300BC23A 0003
+
+[Kareem Campbell - Alles maximal]
+50000502 0000
+800BBA60 0A0A
+
+[Kareem Campbell - Manuals]
+300BBA69 000A
+
+[Kareem Campbell - Max. Air]
+300BBA60 000A
+
+[Kareem Campbell - Max. Fusswechsel]
+300BBA66 000A
+
+[Kareem Campbell - Max. Hang Time]
+300BBA61 000A
+
+[Kareem Campbell - Max. Landung]
+300BBA65 000A
+
+[Kareem Campbell - Max. Lip-Balance]
+300BBA68 000A
+
+[Kareem Campbell - Max. Rail-Balance]
+300BBA67 000A
+
+[Kareem Campbell - Max. Spin]
+300BBA64 000A
+
+[Kareem Campbell - Max.Ollie]
+300BBA62 000A
+
+[Kareem Campbell - Max.Tempo]
+300BBA63 000A
+
+[Kareem Campbell - Viel Geld]
+D00BBA38 0000
+800BBA38 8760
+D00BBA3A 0000
+300BBA3A 0003
+
+[Kareem Campbell - Viel Karrieregeld]
+D00BBA34 0000
+800BBA34 8760
+D00BBA36 0000
+300BBA36 0003
+
+[Kein Geldverbrauch bei - Skateshop]
+D010EAF0 0008
+8010EAF0 0000
+D010EAF0 0008
+8010EAF2 0000
+
+[Kein Geldverbrauch bei - Status verbessern]
+D00255A6 2402
+800255AC 0000
+D00255A6 2402
+800255AE 0000
+
+[Kein Geldverbrauch bei - Tricks kaufen]
+D00260D8 0008
+800260D8 0000
+D00260D8 0008
+800260DA 0000
+
+[Marseille, Frankreich - Character 1 - 100% & 1. Goldmedaille]
+300BB795 008F
+
+[Marseille, Frankreich - Character 10 - 100% & 1. Goldmedaille]
+300BBF99 008F
+
+[Marseille, Frankreich - Character 11 - 100% & 1. Goldmedaille]
+300BC07D 008F
+
+[Marseille, Frankreich - Character 12 - 100% & 1. Goldmedaille]
+300BC161 008F
+
+[Marseille, Frankreich - Character 13 - 100% & 1. Goldmedaille]
+300BC245 008F
+
+[Marseille, Frankreich - Character 14 - 100% & 1. Goldmedaille]
+300BC329 008F
+
+[Marseille, Frankreich - Character 15 - 100% & 1. Goldmedaille]
+300BC40D 008F
+
+[Marseille, Frankreich - Character 16 - 100% & 1. Goldmedaille]
+300BC4F1 008F
+
+[Marseille, Frankreich - Character 17 - 100% & 1. Goldmedaille]
+300BC5D5 008F
+
+[Marseille, Frankreich - Character 18 - 100% & 1. Goldmedaille]
+300BC6B9 008F
+
+[Marseille, Frankreich - Character 19 - 100% & 1. Goldmedaille]
+300BC79D 008F
+
+[Marseille, Frankreich - Character 2 - 100% & 1. Goldmedaille]
+300BB879 008F
+
+[Marseille, Frankreich - Character 20 - 100% & 1. Goldmedaille]
+300BC881 008F
+
+[Marseille, Frankreich - Character 3 - 100% & 1. Goldmedaille]
+300BB95D 008F
+
+[Marseille, Frankreich - Character 4 - 100% & 1. Goldmedaille]
+300BBA41 008F
+
+[Marseille, Frankreich - Character 5 - 100% & 1. Goldmedaille]
+300BBB25 008F
+
+[Marseille, Frankreich - Character 6 - 100% & 1. Goldmedaille]
+300BBC09 008F
+
+[Marseille, Frankreich - Character 7 - 100% & 1. Goldmedaille]
+300BBCED 008F
+
+[Marseille, Frankreich - Character 8 - 100% & 1. Goldmedaille]
+300BBDD1 008F
+
+[Marseille, Frankreich - Character 9 - 100% & 1. Goldmedaille]
+300BBEB5 008F
+
+[Mat Hoffman's PRO BMX Demo - Max. Spezial]
+D008CC56 1040
+8008CC58 0BC0
+D008CC56 1040
+8008CC5A 3402
+D007D5C0 0002
+8007D5C0 0000
+D007D5C0 0002
+8007D5C2 0000
+
+[Mat Hoffman's PRO BMX Demo - Zeit angehalten]
+D002EBCA 0003
+8002EBCC 0000
+D002EBCA 0003
+8002EBCE 0000
+
+[NY-City, New York - Character 1 - 10 %]
+300BB796 0001
+
+[NY-City, New York - Character 1 - 20 %]
+300BB796 0003
+
+[NY-City, New York - Character 1 - 30 %]
+300BB796 0007
+
+[NY-City, New York - Character 1 - 40%]
+300BB796 000F
+
+[NY-City, New York - Character 1 - 50%]
+300BB796 001F
+
+[NY-City, New York - Character 1 - 60%]
+300BB796 003F
+
+[NY-City, New York - Character 1 - 70%]
+300BB796 007F
+
+[NY-City, New York - Character 1 - 80%]
+300BB796 00FF
+
+[NY-City, New York - Character 1 - 90%]
+800BB796 01FF
+
+[NY-City, New York - Character 1 - 100%]
+800BB796 03FF
+
+[NY-City, New York - Character 10 - 10 %]
+300BBF9A 0001
+
+[NY-City, New York - Character 10 - 20 %]
+300BBF9A 0003
+
+[NY-City, New York - Character 10 - 30 %]
+300BBF9A 0007
+
+[NY-City, New York - Character 10 - 40%]
+300BBF9A 000F
+
+[NY-City, New York - Character 10 - 50%]
+300BBF9A 001F
+
+[NY-City, New York - Character 10 - 60%]
+300BBF9A 003F
+
+[NY-City, New York - Character 10 - 70%]
+300BBF9A 007F
+
+[NY-City, New York - Character 10 - 80%]
+300BBF9A 00FF
+
+[NY-City, New York - Character 10 - 90%]
+800BBF9A 01FF
+
+[NY-City, New York - Character 10 - 100%]
+800BBF9A 03FF
+
+[NY-City, New York - Character 11 - 10 %]
+300BC07E 0001
+
+[NY-City, New York - Character 11 - 20 %]
+300BC07E 0003
+
+[NY-City, New York - Character 11 - 30 %]
+300BC07E 0007
+
+[NY-City, New York - Character 11 - 40%]
+300BC07E 000F
+
+[NY-City, New York - Character 11 - 50%]
+300BC07E 001F
+
+[NY-City, New York - Character 11 - 60%]
+300BC07E 003F
+
+[NY-City, New York - Character 11 - 70%]
+300BC07E 007F
+
+[NY-City, New York - Character 11 - 80%]
+300BC07E 00FF
+
+[NY-City, New York - Character 11 - 90%]
+800BC07E 01FF
+
+[NY-City, New York - Character 11 - 100%]
+800BC07E 03FF
+
+[NY-City, New York - Character 12 - 10 %]
+300BC162 0001
+
+[NY-City, New York - Character 12 - 20 %]
+300BC162 0003
+
+[NY-City, New York - Character 12 - 30 %]
+300BC162 0007
+
+[NY-City, New York - Character 12 - 40%]
+300BC162 000F
+
+[NY-City, New York - Character 12 - 50%]
+300BC162 001F
+
+[NY-City, New York - Character 12 - 60%]
+300BC162 003F
+
+[NY-City, New York - Character 12 - 70%]
+300BC162 007F
+
+[NY-City, New York - Character 12 - 80%]
+300BC162 00FF
+
+[NY-City, New York - Character 12 - 90%]
+800BC162 01FF
+
+[NY-City, New York - Character 12 - 100%]
+800BC162 03FF
+
+[NY-City, New York - Character 13 - 10 %]
+300BC246 0001
+
+[NY-City, New York - Character 13 - 20 %]
+300BC246 0003
+
+[NY-City, New York - Character 13 - 30 %]
+300BC246 0007
+
+[NY-City, New York - Character 13 - 40%]
+300BC246 000F
+
+[NY-City, New York - Character 13 - 50%]
+300BC246 001F
+
+[NY-City, New York - Character 13 - 60%]
+300BC246 003F
+
+[NY-City, New York - Character 13 - 70%]
+300BC246 007F
+
+[NY-City, New York - Character 13 - 80%]
+300BC246 00FF
+
+[NY-City, New York - Character 13 - 90%]
+800BC246 01FF
+
+[NY-City, New York - Character 13 - 100%]
+800BC246 03FF
+
+[NY-City, New York - Character 14 - 10 %]
+300BC32A 0001
+
+[NY-City, New York - Character 14 - 20 %]
+300BC32A 0003
+
+[NY-City, New York - Character 14 - 30 %]
+300BC32A 0007
+
+[NY-City, New York - Character 14 - 40%]
+300BC32A 000F
+
+[NY-City, New York - Character 14 - 50%]
+300BC32A 001F
+
+[NY-City, New York - Character 14 - 60%]
+300BC32A 003F
+
+[NY-City, New York - Character 14 - 70%]
+300BC32A 007F
+
+[NY-City, New York - Character 14 - 80%]
+300BC32A 00FF
+
+[NY-City, New York - Character 14 - 90%]
+800BC32A 01FF
+
+[NY-City, New York - Character 14 - 100%]
+800BC32A 03FF
+
+[NY-City, New York - Character 15 - 10 %]
+300BC40E 0001
+
+[NY-City, New York - Character 15 - 20 %]
+300BC40E 0003
+
+[NY-City, New York - Character 15 - 30 %]
+300BC40E 0007
+
+[NY-City, New York - Character 15 - 40%]
+300BC40E 000F
+
+[NY-City, New York - Character 15 - 50%]
+300BC40E 001F
+
+[NY-City, New York - Character 15 - 60%]
+300BC40E 003F
+
+[NY-City, New York - Character 15 - 70%]
+300BC40E 007F
+
+[NY-City, New York - Character 15 - 80%]
+300BC40E 00FF
+
+[NY-City, New York - Character 15 - 90%]
+800BC40E 01FF
+
+[NY-City, New York - Character 15 - 100%]
+800BC40E 03FF
+
+[NY-City, New York - Character 16 - 10 %]
+300BC4F2 0001
+
+[NY-City, New York - Character 16 - 20 %]
+300BC4F2 0003
+
+[NY-City, New York - Character 16 - 30 %]
+300BC4F2 0007
+
+[NY-City, New York - Character 16 - 40%]
+300BC4F2 000F
+
+[NY-City, New York - Character 16 - 50%]
+300BC4F2 001F
+
+[NY-City, New York - Character 16 - 60%]
+300BC4F2 003F
+
+[NY-City, New York - Character 16 - 70%]
+300BC4F2 007F
+
+[NY-City, New York - Character 16 - 80%]
+300BC4F2 00FF
+
+[NY-City, New York - Character 16 - 90%]
+800BC4F2 01FF
+
+[NY-City, New York - Character 16 - 100%]
+800BC4F2 03FF
+
+[NY-City, New York - Character 17 - 10 %]
+300BC5D6 0001
+
+[NY-City, New York - Character 17 - 20 %]
+300BC5D6 0003
+
+[NY-City, New York - Character 17 - 30 %]
+300BC5D6 0007
+
+[NY-City, New York - Character 17 - 40%]
+300BC5D6 000F
+
+[NY-City, New York - Character 17 - 50%]
+300BC5D6 001F
+
+[NY-City, New York - Character 17 - 60%]
+300BC5D6 003F
+
+[NY-City, New York - Character 17 - 70%]
+300BC5D6 007F
+
+[NY-City, New York - Character 17 - 80%]
+300BC5D6 00FF
+
+[NY-City, New York - Character 17 - 90%]
+800BC5D6 01FF
+
+[NY-City, New York - Character 17 - 100%]
+800BC5D6 03FF
+
+[NY-City, New York - Character 18 - 10 %]
+300BC6BA 0001
+
+[NY-City, New York - Character 18 - 20 %]
+300BC6BA 0003
+
+[NY-City, New York - Character 18 - 30 %]
+300BC6BA 0007
+
+[NY-City, New York - Character 18 - 40%]
+300BC6BA 000F
+
+[NY-City, New York - Character 18 - 50%]
+300BC6BA 001F
+
+[NY-City, New York - Character 18 - 60%]
+300BC6BA 003F
+
+[NY-City, New York - Character 18 - 70%]
+300BC6BA 007F
+
+[NY-City, New York - Character 18 - 80%]
+300BC6BA 00FF
+
+[NY-City, New York - Character 18 - 90%]
+800BC6BA 01FF
+
+[NY-City, New York - Character 18 - 100%]
+800BC6BA 03FF
+
+[NY-City, New York - Character 19 - 10 %]
+300BC79E 0001
+
+[NY-City, New York - Character 19 - 20 %]
+300BC79E 0003
+
+[NY-City, New York - Character 19 - 30 %]
+300BC79E 0007
+
+[NY-City, New York - Character 19 - 40%]
+300BC79E 000F
+
+[NY-City, New York - Character 19 - 50%]
+300BC79E 001F
+
+[NY-City, New York - Character 19 - 60%]
+300BC79E 003F
+
+[NY-City, New York - Character 19 - 70%]
+300BC79E 007F
+
+[NY-City, New York - Character 19 - 80%]
+300BC79E 00FF
+
+[NY-City, New York - Character 19 - 90%]
+800BC79E 01FF
+
+[NY-City, New York - Character 19 - 100%]
+800BC79E 03FF
+
+[NY-City, New York - Character 2 - 10 %]
+300BB87A 0001
+
+[NY-City, New York - Character 2 - 20 %]
+300BB87A 0003
+
+[NY-City, New York - Character 2 - 30 %]
+300BB87A 0007
+
+[NY-City, New York - Character 2 - 40%]
+300BB87A 000F
+
+[NY-City, New York - Character 2 - 50%]
+300BB87A 001F
+
+[NY-City, New York - Character 2 - 60%]
+300BB87A 003F
+
+[NY-City, New York - Character 2 - 70%]
+300BB87A 007F
+
+[NY-City, New York - Character 2 - 80%]
+300BB87A 00FF
+
+[NY-City, New York - Character 2 - 90%]
+800BB87A 01FF
+
+[NY-City, New York - Character 2 - 100%]
+800BB87A 03FF
+
+[NY-City, New York - Character 20 - 10 %]
+300BC882 0001
+
+[NY-City, New York - Character 20 - 20 %]
+300BC882 0003
+
+[NY-City, New York - Character 20 - 30 %]
+300BC882 0007
+
+[NY-City, New York - Character 20 - 40%]
+300BC882 000F
+
+[NY-City, New York - Character 20 - 50%]
+300BC882 001F
+
+[NY-City, New York - Character 20 - 60%]
+300BC882 003F
+
+[NY-City, New York - Character 20 - 70%]
+300BC882 007F
+
+[NY-City, New York - Character 20 - 80%]
+300BC882 00FF
+
+[NY-City, New York - Character 20 - 90%]
+800BC882 01FF
+
+[NY-City, New York - Character 20 - 100%]
+800BC882 03FF
+
+[NY-City, New York - Character 3 - 10 %]
+300BB95E 0001
+
+[NY-City, New York - Character 3 - 20 %]
+300BB95E 0003
+
+[NY-City, New York - Character 3 - 30 %]
+300BB95E 0007
+
+[NY-City, New York - Character 3 - 40%]
+300BB95E 000F
+
+[NY-City, New York - Character 3 - 50%]
+300BB95E 001F
+
+[NY-City, New York - Character 3 - 60%]
+300BB95E 003F
+
+[NY-City, New York - Character 3 - 70%]
+300BB95E 007F
+
+[NY-City, New York - Character 3 - 80%]
+300BB95E 00FF
+
+[NY-City, New York - Character 3 - 90%]
+800BB95E 01FF
+
+[NY-City, New York - Character 3 - 100%]
+800BB95E 03FF
+
+[NY-City, New York - Character 4 - 10 %]
+300BBA42 0001
+
+[NY-City, New York - Character 4 - 20 %]
+300BBA42 0003
+
+[NY-City, New York - Character 4 - 30 %]
+300BBA42 0007
+
+[NY-City, New York - Character 4 - 40%]
+300BBA42 000F
+
+[NY-City, New York - Character 4 - 50%]
+300BBA42 001F
+
+[NY-City, New York - Character 4 - 60%]
+300BBA42 003F
+
+[NY-City, New York - Character 4 - 70%]
+300BBA42 007F
+
+[NY-City, New York - Character 4 - 80%]
+300BBA42 00FF
+
+[NY-City, New York - Character 4 - 90%]
+800BBA42 01FF
+
+[NY-City, New York - Character 4 - 100%]
+800BBA42 03FF
+
+[NY-City, New York - Character 5 - 10 %]
+300BBB26 0001
+
+[NY-City, New York - Character 5 - 20 %]
+300BBB26 0003
+
+[NY-City, New York - Character 5 - 30 %]
+300BBB26 0007
+
+[NY-City, New York - Character 5 - 40%]
+300BBB26 000F
+
+[NY-City, New York - Character 5 - 50%]
+300BBB26 001F
+
+[NY-City, New York - Character 5 - 60%]
+300BBB26 003F
+
+[NY-City, New York - Character 5 - 70%]
+300BBB26 007F
+
+[NY-City, New York - Character 5 - 80%]
+300BBB26 00FF
+
+[NY-City, New York - Character 5 - 90%]
+800BBB26 01FF
+
+[NY-City, New York - Character 5 - 100%]
+800BBB26 03FF
+
+[NY-City, New York - Character 6 - 10 %]
+300BBC0A 0001
+
+[NY-City, New York - Character 6 - 20 %]
+300BBC0A 0003
+
+[NY-City, New York - Character 6 - 30 %]
+300BBC0A 0007
+
+[NY-City, New York - Character 6 - 40%]
+300BBC0A 000F
+
+[NY-City, New York - Character 6 - 50%]
+300BBC0A 001F
+
+[NY-City, New York - Character 6 - 60%]
+300BBC0A 003F
+
+[NY-City, New York - Character 6 - 70%]
+300BBC0A 007F
+
+[NY-City, New York - Character 6 - 80%]
+300BBC0A 00FF
+
+[NY-City, New York - Character 6 - 90%]
+800BBC0A 01FF
+
+[NY-City, New York - Character 6 - 100%]
+800BBC0A 03FF
+
+[NY-City, New York - Character 7 - 10 %]
+300BBCEE 0001
+
+[NY-City, New York - Character 7 - 20 %]
+300BBCEE 0003
+
+[NY-City, New York - Character 7 - 30 %]
+300BBCEE 0007
+
+[NY-City, New York - Character 7 - 40%]
+300BBCEE 000F
+
+[NY-City, New York - Character 7 - 50%]
+300BBCEE 001F
+
+[NY-City, New York - Character 7 - 60%]
+300BBCEE 003F
+
+[NY-City, New York - Character 7 - 70%]
+300BBCEE 007F
+
+[NY-City, New York - Character 7 - 80%]
+300BBCEE 00FF
+
+[NY-City, New York - Character 7 - 90%]
+800BBCEE 01FF
+
+[NY-City, New York - Character 7 - 100%]
+800BBCEE 03FF
+
+[NY-City, New York - Character 8 - 10 %]
+300BBDD2 0001
+
+[NY-City, New York - Character 8 - 20 %]
+300BBDD2 0003
+
+[NY-City, New York - Character 8 - 30 %]
+300BBDD2 0007
+
+[NY-City, New York - Character 8 - 40%]
+300BBDD2 000F
+
+[NY-City, New York - Character 8 - 50%]
+300BBDD2 001F
+
+[NY-City, New York - Character 8 - 60%]
+300BBDD2 003F
+
+[NY-City, New York - Character 8 - 70%]
+300BBDD2 007F
+
+[NY-City, New York - Character 8 - 80%]
+300BBDD2 00FF
+
+[NY-City, New York - Character 8 - 90%]
+800BBDD2 01FF
+
+[NY-City, New York - Character 8 - 100%]
+800BBDD2 03FF
+
+[NY-City, New York - Character 9 - 10 %]
+300BBEB6 0001
+
+[NY-City, New York - Character 9 - 20 %]
+300BBEB6 0003
+
+[NY-City, New York - Character 9 - 30 %]
+300BBEB6 0007
+
+[NY-City, New York - Character 9 - 40%]
+300BBEB6 000F
+
+[NY-City, New York - Character 9 - 50%]
+300BBEB6 001F
+
+[NY-City, New York - Character 9 - 60%]
+300BBEB6 003F
+
+[NY-City, New York - Character 9 - 70%]
+300BBEB6 007F
+
+[NY-City, New York - Character 9 - 80%]
+300BBEB6 00FF
+
+[NY-City, New York - Character 9 - 90%]
+800BBEB6 01FF
+
+[NY-City, New York - Character 9 - 100%]
+800BBEB6 03FF
+
+[Officer Dick - Alles maximal]
+50000502 0000
+800BC6D8 0A0A
+
+[Officer Dick - Manuals]
+300BC6E1 000A
+
+[Officer Dick - Max. Air]
+300BC6D8 000A
+
+[Officer Dick - Max. Fusswechsel]
+300BC6DE 000A
+
+[Officer Dick - Max. Hang Time]
+300BC6D9 000A
+
+[Officer Dick - Max. Landung]
+300BC6DD 000A
+
+[Officer Dick - Max. Lip-Balance]
+300BC6E0 000A
+
+[Officer Dick - Max. Rail-Balance]
+300BC6DF 000A
+
+[Officer Dick - Max. Spin]
+300BC6DC 000A
+
+[Officer Dick - Max.Ollie]
+300BC6DA 000A
+
+[Officer Dick - Max.Tempo]
+300BC6DB 000A
+
+[Officer Dick - Viel Geld]
+D00BC6B0 0000
+800BC6B0 8760
+D00BC6B2 0000
+300BC6B2 0003
+
+[Officer Dick - Viel Karrieregeld]
+D00BC6AC 0000
+800BC6AC 8760
+D00BC6AE 0000
+300BC6AE 0003
+
+[Perfekte Balance - An (Drücke L1 & Oben)]
+D00E2422 FBEF
+300BCD3E 0001
+
+[Perfekte Balance - Aus (Drücke L1 & Unten)]
+D00E2422 FBBF
+300BCD3E 0000
+
+[Philadelphia, Pennsylvania - Character 1 - 10 %]
+300BB79C 0001
+
+[Philadelphia, Pennsylvania - Character 1 - 20 %]
+300BB79C 0003
+
+[Philadelphia, Pennsylvania - Character 1 - 30 %]
+300BB79C 0007
+
+[Philadelphia, Pennsylvania - Character 1 - 40%]
+300BB79C 000F
+
+[Philadelphia, Pennsylvania - Character 1 - 50%]
+300BB79C 001F
+
+[Philadelphia, Pennsylvania - Character 1 - 60%]
+300BB79C 003F
+
+[Philadelphia, Pennsylvania - Character 1 - 70%]
+300BB79C 007F
+
+[Philadelphia, Pennsylvania - Character 1 - 80%]
+300BB79C 00FF
+
+[Philadelphia, Pennsylvania - Character 1 - 90%]
+800BB79C 01FF
+
+[Philadelphia, Pennsylvania - Character 1 - 100%]
+800BB79C 03FF
+
+[Philadelphia, Pennsylvania - Character 10 - 10 %]
+300BBFA0 0001
+
+[Philadelphia, Pennsylvania - Character 10 - 20 %]
+300BBFA0 0003
+
+[Philadelphia, Pennsylvania - Character 10 - 30 %]
+300BBFA0 0007
+
+[Philadelphia, Pennsylvania - Character 10 - 40%]
+300BBFA0 000F
+
+[Philadelphia, Pennsylvania - Character 10 - 50%]
+300BBFA0 001F
+
+[Philadelphia, Pennsylvania - Character 10 - 60%]
+300BBFA0 003F
+
+[Philadelphia, Pennsylvania - Character 10 - 70%]
+300BBFA0 007F
+
+[Philadelphia, Pennsylvania - Character 10 - 80%]
+300BBFA0 00FF
+
+[Philadelphia, Pennsylvania - Character 10 - 90%]
+800BBFA0 01FF
+
+[Philadelphia, Pennsylvania - Character 10 - 100%]
+800BBFA0 03FF
+
+[Philadelphia, Pennsylvania - Character 11 - 10 %]
+300BC084 0001
+
+[Philadelphia, Pennsylvania - Character 11 - 20 %]
+300BC084 0003
+
+[Philadelphia, Pennsylvania - Character 11 - 30 %]
+300BC084 0007
+
+[Philadelphia, Pennsylvania - Character 11 - 40%]
+300BC084 000F
+
+[Philadelphia, Pennsylvania - Character 11 - 50%]
+300BC084 001F
+
+[Philadelphia, Pennsylvania - Character 11 - 60%]
+300BC084 003F
+
+[Philadelphia, Pennsylvania - Character 11 - 70%]
+300BC084 007F
+
+[Philadelphia, Pennsylvania - Character 11 - 80%]
+300BC084 00FF
+
+[Philadelphia, Pennsylvania - Character 11 - 90%]
+800BC084 01FF
+
+[Philadelphia, Pennsylvania - Character 11 - 100%]
+800BC084 03FF
+
+[Philadelphia, Pennsylvania - Character 12 - 10 %]
+300BC168 0001
+
+[Philadelphia, Pennsylvania - Character 12 - 20 %]
+300BC168 0003
+
+[Philadelphia, Pennsylvania - Character 12 - 30 %]
+300BC168 0007
+
+[Philadelphia, Pennsylvania - Character 12 - 40%]
+300BC168 000F
+
+[Philadelphia, Pennsylvania - Character 12 - 50%]
+300BC168 001F
+
+[Philadelphia, Pennsylvania - Character 12 - 60%]
+300BC168 003F
+
+[Philadelphia, Pennsylvania - Character 12 - 70%]
+300BC168 007F
+
+[Philadelphia, Pennsylvania - Character 12 - 80%]
+300BC168 00FF
+
+[Philadelphia, Pennsylvania - Character 12 - 90%]
+800BC168 01FF
+
+[Philadelphia, Pennsylvania - Character 12 - 100%]
+800BC168 03FF
+
+[Philadelphia, Pennsylvania - Character 13 - 10 %]
+300BC24C 0001
+
+[Philadelphia, Pennsylvania - Character 13 - 20 %]
+300BC24C 0003
+
+[Philadelphia, Pennsylvania - Character 13 - 30 %]
+300BC24C 0007
+
+[Philadelphia, Pennsylvania - Character 13 - 40%]
+300BC24C 000F
+
+[Philadelphia, Pennsylvania - Character 13 - 50%]
+300BC24C 001F
+
+[Philadelphia, Pennsylvania - Character 13 - 60%]
+300BC24C 003F
+
+[Philadelphia, Pennsylvania - Character 13 - 70%]
+300BC24C 007F
+
+[Philadelphia, Pennsylvania - Character 13 - 80%]
+300BC24C 00FF
+
+[Philadelphia, Pennsylvania - Character 13 - 90%]
+800BC24C 01FF
+
+[Philadelphia, Pennsylvania - Character 13 - 100%]
+800BC24C 03FF
+
+[Philadelphia, Pennsylvania - Character 14 - 10 %]
+300BC330 0001
+
+[Philadelphia, Pennsylvania - Character 14 - 20 %]
+300BC330 0003
+
+[Philadelphia, Pennsylvania - Character 14 - 30 %]
+300BC330 0007
+
+[Philadelphia, Pennsylvania - Character 14 - 40%]
+300BC330 000F
+
+[Philadelphia, Pennsylvania - Character 14 - 50%]
+300BC330 001F
+
+[Philadelphia, Pennsylvania - Character 14 - 60%]
+300BC330 003F
+
+[Philadelphia, Pennsylvania - Character 14 - 70%]
+300BC330 007F
+
+[Philadelphia, Pennsylvania - Character 14 - 80%]
+300BC330 00FF
+
+[Philadelphia, Pennsylvania - Character 14 - 90%]
+800BC330 01FF
+
+[Philadelphia, Pennsylvania - Character 14 - 100%]
+800BC330 03FF
+
+[Philadelphia, Pennsylvania - Character 15 - 10 %]
+300BC414 0001
+
+[Philadelphia, Pennsylvania - Character 15 - 20 %]
+300BC414 0003
+
+[Philadelphia, Pennsylvania - Character 15 - 30 %]
+300BC414 0007
+
+[Philadelphia, Pennsylvania - Character 15 - 40%]
+300BC414 000F
+
+[Philadelphia, Pennsylvania - Character 15 - 50%]
+300BC414 001F
+
+[Philadelphia, Pennsylvania - Character 15 - 60%]
+300BC414 003F
+
+[Philadelphia, Pennsylvania - Character 15 - 70%]
+300BC414 007F
+
+[Philadelphia, Pennsylvania - Character 15 - 80%]
+300BC414 00FF
+
+[Philadelphia, Pennsylvania - Character 15 - 90%]
+800BC414 01FF
+
+[Philadelphia, Pennsylvania - Character 15 - 100%]
+800BC414 03FF
+
+[Philadelphia, Pennsylvania - Character 16 - 10 %]
+300BC4F8 0001
+
+[Philadelphia, Pennsylvania - Character 16 - 20 %]
+300BC4F8 0003
+
+[Philadelphia, Pennsylvania - Character 16 - 30 %]
+300BC4F8 0007
+
+[Philadelphia, Pennsylvania - Character 16 - 40%]
+300BC4F8 000F
+
+[Philadelphia, Pennsylvania - Character 16 - 50%]
+300BC4F8 001F
+
+[Philadelphia, Pennsylvania - Character 16 - 60%]
+300BC4F8 003F
+
+[Philadelphia, Pennsylvania - Character 16 - 70%]
+300BC4F8 007F
+
+[Philadelphia, Pennsylvania - Character 16 - 80%]
+300BC4F8 00FF
+
+[Philadelphia, Pennsylvania - Character 16 - 90%]
+800BC4F8 01FF
+
+[Philadelphia, Pennsylvania - Character 16 - 100%]
+800BC4F8 03FF
+
+[Philadelphia, Pennsylvania - Character 17 - 10 %]
+300BC5DC 0001
+
+[Philadelphia, Pennsylvania - Character 17 - 20 %]
+300BC5DC 0003
+
+[Philadelphia, Pennsylvania - Character 17 - 30 %]
+300BC5DC 0007
+
+[Philadelphia, Pennsylvania - Character 17 - 40%]
+300BC5DC 000F
+
+[Philadelphia, Pennsylvania - Character 17 - 50%]
+300BC5DC 001F
+
+[Philadelphia, Pennsylvania - Character 17 - 60%]
+300BC5DC 003F
+
+[Philadelphia, Pennsylvania - Character 17 - 70%]
+300BC5DC 007F
+
+[Philadelphia, Pennsylvania - Character 17 - 80%]
+300BC5DC 00FF
+
+[Philadelphia, Pennsylvania - Character 17 - 90%]
+800BC5DC 01FF
+
+[Philadelphia, Pennsylvania - Character 17 - 100%]
+800BC5DC 03FF
+
+[Philadelphia, Pennsylvania - Character 18 - 10 %]
+300BC6C0 0001
+
+[Philadelphia, Pennsylvania - Character 18 - 20 %]
+300BC6C0 0003
+
+[Philadelphia, Pennsylvania - Character 18 - 30 %]
+300BC6C0 0007
+
+[Philadelphia, Pennsylvania - Character 18 - 40%]
+300BC6C0 000F
+
+[Philadelphia, Pennsylvania - Character 18 - 50%]
+300BC6C0 001F
+
+[Philadelphia, Pennsylvania - Character 18 - 60%]
+300BC6C0 003F
+
+[Philadelphia, Pennsylvania - Character 18 - 70%]
+300BC6C0 007F
+
+[Philadelphia, Pennsylvania - Character 18 - 80%]
+300BC6C0 00FF
+
+[Philadelphia, Pennsylvania - Character 18 - 90%]
+800BC6C0 01FF
+
+[Philadelphia, Pennsylvania - Character 18 - 100%]
+800BC6C0 03FF
+
+[Philadelphia, Pennsylvania - Character 19 - 10 %]
+300BC7A4 0001
+
+[Philadelphia, Pennsylvania - Character 19 - 20 %]
+300BC7A4 0003
+
+[Philadelphia, Pennsylvania - Character 19 - 30 %]
+300BC7A4 0007
+
+[Philadelphia, Pennsylvania - Character 19 - 40%]
+300BC7A4 000F
+
+[Philadelphia, Pennsylvania - Character 19 - 50%]
+300BC7A4 001F
+
+[Philadelphia, Pennsylvania - Character 19 - 60%]
+300BC7A4 003F
+
+[Philadelphia, Pennsylvania - Character 19 - 70%]
+300BC7A4 007F
+
+[Philadelphia, Pennsylvania - Character 19 - 80%]
+300BC7A4 00FF
+
+[Philadelphia, Pennsylvania - Character 19 - 90%]
+800BC7A4 01FF
+
+[Philadelphia, Pennsylvania - Character 19 - 100%]
+800BC7A4 03FF
+
+[Philadelphia, Pennsylvania - Character 2 - 10 %]
+300BB880 0001
+
+[Philadelphia, Pennsylvania - Character 2 - 20 %]
+300BB880 0003
+
+[Philadelphia, Pennsylvania - Character 2 - 30 %]
+300BB880 0007
+
+[Philadelphia, Pennsylvania - Character 2 - 40%]
+300BB880 000F
+
+[Philadelphia, Pennsylvania - Character 2 - 50%]
+300BB880 001F
+
+[Philadelphia, Pennsylvania - Character 2 - 60%]
+300BB880 003F
+
+[Philadelphia, Pennsylvania - Character 2 - 70%]
+300BB880 007F
+
+[Philadelphia, Pennsylvania - Character 2 - 80%]
+300BB880 00FF
+
+[Philadelphia, Pennsylvania - Character 2 - 90%]
+800BB880 01FF
+
+[Philadelphia, Pennsylvania - Character 2 - 100%]
+800BB880 03FF
+
+[Philadelphia, Pennsylvania - Character 20 - 10 %]
+300BC888 0001
+
+[Philadelphia, Pennsylvania - Character 20 - 20 %]
+300BC888 0003
+
+[Philadelphia, Pennsylvania - Character 20 - 30 %]
+300BC888 0007
+
+[Philadelphia, Pennsylvania - Character 20 - 40%]
+300BC888 000F
+
+[Philadelphia, Pennsylvania - Character 20 - 50%]
+300BC888 001F
+
+[Philadelphia, Pennsylvania - Character 20 - 60%]
+300BC888 003F
+
+[Philadelphia, Pennsylvania - Character 20 - 70%]
+300BC888 007F
+
+[Philadelphia, Pennsylvania - Character 20 - 80%]
+300BC888 00FF
+
+[Philadelphia, Pennsylvania - Character 20 - 90%]
+800BC888 01FF
+
+[Philadelphia, Pennsylvania - Character 20 - 100%]
+800BC888 03FF
+
+[Philadelphia, Pennsylvania - Character 3 - 10 %]
+300BB964 0001
+
+[Philadelphia, Pennsylvania - Character 3 - 20 %]
+300BB964 0003
+
+[Philadelphia, Pennsylvania - Character 3 - 30 %]
+300BB964 0007
+
+[Philadelphia, Pennsylvania - Character 3 - 40%]
+300BB964 000F
+
+[Philadelphia, Pennsylvania - Character 3 - 50%]
+300BB964 001F
+
+[Philadelphia, Pennsylvania - Character 3 - 60%]
+300BB964 003F
+
+[Philadelphia, Pennsylvania - Character 3 - 70%]
+300BB964 007F
+
+[Philadelphia, Pennsylvania - Character 3 - 80%]
+300BB964 00FF
+
+[Philadelphia, Pennsylvania - Character 3 - 90%]
+800BB964 01FF
+
+[Philadelphia, Pennsylvania - Character 3 - 100%]
+800BB964 03FF
+
+[Philadelphia, Pennsylvania - Character 4 - 10 %]
+300BBA48 0001
+
+[Philadelphia, Pennsylvania - Character 4 - 20 %]
+300BBA48 0003
+
+[Philadelphia, Pennsylvania - Character 4 - 30 %]
+300BBA48 0007
+
+[Philadelphia, Pennsylvania - Character 4 - 40%]
+300BBA48 000F
+
+[Philadelphia, Pennsylvania - Character 4 - 50%]
+300BBA48 001F
+
+[Philadelphia, Pennsylvania - Character 4 - 60%]
+300BBA48 003F
+
+[Philadelphia, Pennsylvania - Character 4 - 70%]
+300BBA48 007F
+
+[Philadelphia, Pennsylvania - Character 4 - 80%]
+300BBA48 00FF
+
+[Philadelphia, Pennsylvania - Character 4 - 90%]
+800BBA48 01FF
+
+[Philadelphia, Pennsylvania - Character 4 - 100%]
+800BBA48 03FF
+
+[Philadelphia, Pennsylvania - Character 5 - 10 %]
+300BBB2C 0001
+
+[Philadelphia, Pennsylvania - Character 5 - 20 %]
+300BBB2C 0003
+
+[Philadelphia, Pennsylvania - Character 5 - 30 %]
+300BBB2C 0007
+
+[Philadelphia, Pennsylvania - Character 5 - 40%]
+300BBB2C 000F
+
+[Philadelphia, Pennsylvania - Character 5 - 50%]
+300BBB2C 001F
+
+[Philadelphia, Pennsylvania - Character 5 - 60%]
+300BBB2C 003F
+
+[Philadelphia, Pennsylvania - Character 5 - 70%]
+300BBB2C 007F
+
+[Philadelphia, Pennsylvania - Character 5 - 80%]
+300BBB2C 00FF
+
+[Philadelphia, Pennsylvania - Character 5 - 90%]
+800BBB2C 01FF
+
+[Philadelphia, Pennsylvania - Character 5 - 100%]
+800BBB2C 03FF
+
+[Philadelphia, Pennsylvania - Character 6 - 10 %]
+300BBC10 0001
+
+[Philadelphia, Pennsylvania - Character 6 - 20 %]
+300BBC10 0003
+
+[Philadelphia, Pennsylvania - Character 6 - 30 %]
+300BBC10 0007
+
+[Philadelphia, Pennsylvania - Character 6 - 40%]
+300BBC10 000F
+
+[Philadelphia, Pennsylvania - Character 6 - 50%]
+300BBC10 001F
+
+[Philadelphia, Pennsylvania - Character 6 - 60%]
+300BBC10 003F
+
+[Philadelphia, Pennsylvania - Character 6 - 70%]
+300BBC10 007F
+
+[Philadelphia, Pennsylvania - Character 6 - 80%]
+300BBC10 00FF
+
+[Philadelphia, Pennsylvania - Character 6 - 90%]
+800BBC10 01FF
+
+[Philadelphia, Pennsylvania - Character 6 - 100%]
+800BBC10 03FF
+
+[Philadelphia, Pennsylvania - Character 7 - 10 %]
+300BBCF4 0001
+
+[Philadelphia, Pennsylvania - Character 7 - 20 %]
+300BBCF4 0003
+
+[Philadelphia, Pennsylvania - Character 7 - 30 %]
+300BBCF4 0007
+
+[Philadelphia, Pennsylvania - Character 7 - 40%]
+300BBCF4 000F
+
+[Philadelphia, Pennsylvania - Character 7 - 50%]
+300BBCF4 001F
+
+[Philadelphia, Pennsylvania - Character 7 - 60%]
+300BBCF4 003F
+
+[Philadelphia, Pennsylvania - Character 7 - 70%]
+300BBCF4 007F
+
+[Philadelphia, Pennsylvania - Character 7 - 80%]
+300BBCF4 00FF
+
+[Philadelphia, Pennsylvania - Character 7 - 90%]
+800BBCF4 01FF
+
+[Philadelphia, Pennsylvania - Character 7 - 100%]
+800BBCF4 03FF
+
+[Philadelphia, Pennsylvania - Character 8 - 10 %]
+300BBDD8 0001
+
+[Philadelphia, Pennsylvania - Character 8 - 20 %]
+300BBDD8 0003
+
+[Philadelphia, Pennsylvania - Character 8 - 30 %]
+300BBDD8 0007
+
+[Philadelphia, Pennsylvania - Character 8 - 40%]
+300BBDD8 000F
+
+[Philadelphia, Pennsylvania - Character 8 - 50%]
+300BBDD8 001F
+
+[Philadelphia, Pennsylvania - Character 8 - 60%]
+300BBDD8 003F
+
+[Philadelphia, Pennsylvania - Character 8 - 70%]
+300BBDD8 007F
+
+[Philadelphia, Pennsylvania - Character 8 - 80%]
+300BBDD8 00FF
+
+[Philadelphia, Pennsylvania - Character 8 - 90%]
+800BBDD8 01FF
+
+[Philadelphia, Pennsylvania - Character 8 - 100%]
+800BBDD8 03FF
+
+[Philadelphia, Pennsylvania - Character 9 - 10 %]
+300BBEBC 0001
+
+[Philadelphia, Pennsylvania - Character 9 - 20 %]
+300BBEBC 0003
+
+[Philadelphia, Pennsylvania - Character 9 - 30 %]
+300BBEBC 0007
+
+[Philadelphia, Pennsylvania - Character 9 - 40%]
+300BBEBC 000F
+
+[Philadelphia, Pennsylvania - Character 9 - 50%]
+300BBEBC 001F
+
+[Philadelphia, Pennsylvania - Character 9 - 60%]
+300BBEBC 003F
+
+[Philadelphia, Pennsylvania - Character 9 - 70%]
+300BBEBC 007F
+
+[Philadelphia, Pennsylvania - Character 9 - 80%]
+300BBEBC 00FF
+
+[Philadelphia, Pennsylvania - Character 9 - 90%]
+800BBEBC 01FF
+
+[Philadelphia, Pennsylvania - Character 9 - 100%]
+800BBEBC 03FF
+
+[Private Carrera - Alles maximal]
+50000502 0000
+800BC7BC 0A0A
+
+[Private Carrera - Manuals]
+300BC7C5 000A
+
+[Private Carrera - Max. Air]
+300BC7BC 000A
+
+[Private Carrera - Max. Fusswechsel]
+300BC7C2 000A
+
+[Private Carrera - Max. Hang Time]
+300BC7BD 000A
+
+[Private Carrera - Max. Landung]
+300BC7C1 000A
+
+[Private Carrera - Max. Lip-Balance]
+300BC7C4 000A
+
+[Private Carrera - Max. Rail-Balance]
+300BC7C3 000A
+
+[Private Carrera - Max. Spin]
+300BC7C0 000A
+
+[Private Carrera - Max.Ollie]
+300BC7BE 000A
+
+[Private Carrera - Max.Tempo]
+300BC7BF 000A
+
+[Private Carrera - Viel Geld]
+D00BC794 0000
+800BC794 8760
+D00BC796 0000
+300BC796 0003
+
+[Private Carrera - Viel Karrieregeld]
+D00BC790 0000
+800BC790 8760
+D00BC792 0000
+300BC792 0003
+
+[Rodney Mullen - Alles maximal]
+50000502 0000
+800BBDF0 0A0A
+
+[Rodney Mullen - Manuals]
+300BBDF9 000A
+
+[Rodney Mullen - Max. Air]
+300BBDF0 000A
+
+[Rodney Mullen - Max. Fusswechsel]
+300BBDF6 000A
+
+[Rodney Mullen - Max. Hang Time]
+300BBDF1 000A
+
+[Rodney Mullen - Max. Landung]
+300BBDF5 000A
+
+[Rodney Mullen - Max. Lip-Balance]
+300BBDF8 000A
+
+[Rodney Mullen - Max. Rail-Balance]
+300BBDF7 000A
+
+[Rodney Mullen - Max. Spin]
+300BBDF4 000A
+
+[Rodney Mullen - Max.Ollie]
+300BBDF2 000A
+
+[Rodney Mullen - Max.Tempo]
+300BBDF3 000A
+
+[Rodney Mullen - Viel Geld]
+D00BBDC8 0000
+800BBDC8 8760
+D00BBDCA 0000
+300BBDCA 0003
+
+[Rodney Mullen - Viel Karrieregeld]
+D00BBDC4 0000
+800BBDC4 8760
+D00BBDC6 0000
+300BBDC6 0003
+
+[Rune Glifberg - Alles maximal]
+50000502 0000
+800BBB44 0A0A
+
+[Rune Glifberg - Manuals]
+300BBB4D 000A
+
+[Rune Glifberg - Max. Air]
+300BBB44 000A
+
+[Rune Glifberg - Max. Fusswechsel]
+300BBB4A 000A
+
+[Rune Glifberg - Max. Hang Time]
+300BBB45 000A
+
+[Rune Glifberg - Max. Landung]
+300BBB49 000A
+
+[Rune Glifberg - Max. Lip-Balance]
+300BBB4C 000A
+
+[Rune Glifberg - Max. Rail-Balance]
+300BBB4B 000A
+
+[Rune Glifberg - Max. Spin]
+300BBB48 000A
+
+[Rune Glifberg - Max.Ollie]
+300BBB46 000A
+
+[Rune Glifberg - Max.Tempo]
+300BBB47 000A
+
+[Rune Glifberg - Viel Geld]
+D00BBB1C 0000
+800BBB1C 8760
+D00BBB1E 0000
+300BBB1E 0003
+
+[Rune Glifberg - Viel Karrieregeld]
+D00BBB18 0000
+800BBB18 8760
+D00BBB1A 0000
+300BBB1A 0003
+
+[Schule II, Südkalifornien - Character 1 - 10 %]
+300BB792 0001
+
+[Schule II, Südkalifornien - Character 1 - 20 %]
+300BB792 0003
+
+[Schule II, Südkalifornien - Character 1 - 30 %]
+300BB792 0007
+
+[Schule II, Südkalifornien - Character 1 - 40%]
+300BB792 000F
+
+[Schule II, Südkalifornien - Character 1 - 50%]
+300BB792 001F
+
+[Schule II, Südkalifornien - Character 1 - 60%]
+300BB792 003F
+
+[Schule II, Südkalifornien - Character 1 - 70%]
+300BB792 007F
+
+[Schule II, Südkalifornien - Character 1 - 80%]
+300BB792 00FF
+
+[Schule II, Südkalifornien - Character 1 - 90%]
+800BB792 01FF
+
+[Schule II, Südkalifornien - Character 1 - 100%]
+800BB792 03FF
+
+[Schule II, Südkalifornien - Character 10 - 10 %]
+300BBF96 0001
+
+[Schule II, Südkalifornien - Character 10 - 20 %]
+300BBF96 0003
+
+[Schule II, Südkalifornien - Character 10 - 30 %]
+300BBF96 0007
+
+[Schule II, Südkalifornien - Character 10 - 40%]
+300BBF96 000F
+
+[Schule II, Südkalifornien - Character 10 - 50%]
+300BBF96 001F
+
+[Schule II, Südkalifornien - Character 10 - 60%]
+300BBF96 003F
+
+[Schule II, Südkalifornien - Character 10 - 70%]
+300BBF96 007F
+
+[Schule II, Südkalifornien - Character 10 - 80%]
+300BBF96 00FF
+
+[Schule II, Südkalifornien - Character 10 - 90%]
+800BBF96 01FF
+
+[Schule II, Südkalifornien - Character 10 - 100%]
+800BBF96 03FF
+
+[Schule II, Südkalifornien - Character 11 - 10 %]
+300BC07A 0001
+
+[Schule II, Südkalifornien - Character 11 - 20 %]
+300BC07A 0003
+
+[Schule II, Südkalifornien - Character 11 - 30 %]
+300BC07A 0007
+
+[Schule II, Südkalifornien - Character 11 - 40%]
+300BC07A 000F
+
+[Schule II, Südkalifornien - Character 11 - 50%]
+300BC07A 001F
+
+[Schule II, Südkalifornien - Character 11 - 60%]
+300BC07A 003F
+
+[Schule II, Südkalifornien - Character 11 - 70%]
+300BC07A 007F
+
+[Schule II, Südkalifornien - Character 11 - 80%]
+300BC07A 00FF
+
+[Schule II, Südkalifornien - Character 11 - 90%]
+800BC07A 01FF
+
+[Schule II, Südkalifornien - Character 11 - 100%]
+800BC07A 03FF
+
+[Schule II, Südkalifornien - Character 12 - 10 %]
+300BC15E 0001
+
+[Schule II, Südkalifornien - Character 12 - 20 %]
+300BC15E 0003
+
+[Schule II, Südkalifornien - Character 12 - 30 %]
+300BC15E 0007
+
+[Schule II, Südkalifornien - Character 12 - 40%]
+300BC15E 000F
+
+[Schule II, Südkalifornien - Character 12 - 50%]
+300BC15E 001F
+
+[Schule II, Südkalifornien - Character 12 - 60%]
+300BC15E 003F
+
+[Schule II, Südkalifornien - Character 12 - 70%]
+300BC15E 007F
+
+[Schule II, Südkalifornien - Character 12 - 80%]
+300BC15E 00FF
+
+[Schule II, Südkalifornien - Character 12 - 90%]
+800BC15E 01FF
+
+[Schule II, Südkalifornien - Character 12 - 100%]
+800BC15E 03FF
+
+[Schule II, Südkalifornien - Character 13 - 10 %]
+300BC242 0001
+
+[Schule II, Südkalifornien - Character 13 - 20 %]
+300BC242 0003
+
+[Schule II, Südkalifornien - Character 13 - 30 %]
+300BC242 0007
+
+[Schule II, Südkalifornien - Character 13 - 40%]
+300BC242 000F
+
+[Schule II, Südkalifornien - Character 13 - 50%]
+300BC242 001F
+
+[Schule II, Südkalifornien - Character 13 - 60%]
+300BC242 003F
+
+[Schule II, Südkalifornien - Character 13 - 70%]
+300BC242 007F
+
+[Schule II, Südkalifornien - Character 13 - 80%]
+300BC242 00FF
+
+[Schule II, Südkalifornien - Character 13 - 90%]
+800BC242 01FF
+
+[Schule II, Südkalifornien - Character 13 - 100%]
+800BC242 03FF
+
+[Schule II, Südkalifornien - Character 14 - 10 %]
+300BC326 0001
+
+[Schule II, Südkalifornien - Character 14 - 20 %]
+300BC326 0003
+
+[Schule II, Südkalifornien - Character 14 - 30 %]
+300BC326 0007
+
+[Schule II, Südkalifornien - Character 14 - 40%]
+300BC326 000F
+
+[Schule II, Südkalifornien - Character 14 - 50%]
+300BC326 001F
+
+[Schule II, Südkalifornien - Character 14 - 60%]
+300BC326 003F
+
+[Schule II, Südkalifornien - Character 14 - 70%]
+300BC326 007F
+
+[Schule II, Südkalifornien - Character 14 - 80%]
+300BC326 00FF
+
+[Schule II, Südkalifornien - Character 14 - 90%]
+800BC326 01FF
+
+[Schule II, Südkalifornien - Character 14 - 100%]
+800BC326 03FF
+
+[Schule II, Südkalifornien - Character 15 - 10 %]
+300BC40A 0001
+
+[Schule II, Südkalifornien - Character 15 - 20 %]
+300BC40A 0003
+
+[Schule II, Südkalifornien - Character 15 - 30 %]
+300BC40A 0007
+
+[Schule II, Südkalifornien - Character 15 - 40%]
+300BC40A 000F
+
+[Schule II, Südkalifornien - Character 15 - 50%]
+300BC40A 001F
+
+[Schule II, Südkalifornien - Character 15 - 60%]
+300BC40A 003F
+
+[Schule II, Südkalifornien - Character 15 - 70%]
+300BC40A 007F
+
+[Schule II, Südkalifornien - Character 15 - 80%]
+300BC40A 00FF
+
+[Schule II, Südkalifornien - Character 15 - 90%]
+800BC40A 01FF
+
+[Schule II, Südkalifornien - Character 15 - 100%]
+800BC40A 03FF
+
+[Schule II, Südkalifornien - Character 16 - 10 %]
+300BC4EE 0001
+
+[Schule II, Südkalifornien - Character 16 - 20 %]
+300BC4EE 0003
+
+[Schule II, Südkalifornien - Character 16 - 30 %]
+300BC4EE 0007
+
+[Schule II, Südkalifornien - Character 16 - 40%]
+300BC4EE 000F
+
+[Schule II, Südkalifornien - Character 16 - 50%]
+300BC4EE 001F
+
+[Schule II, Südkalifornien - Character 16 - 60%]
+300BC4EE 003F
+
+[Schule II, Südkalifornien - Character 16 - 70%]
+300BC4EE 007F
+
+[Schule II, Südkalifornien - Character 16 - 80%]
+300BC4EE 00FF
+
+[Schule II, Südkalifornien - Character 16 - 90%]
+800BC4EE 01FF
+
+[Schule II, Südkalifornien - Character 16 - 100%]
+800BC4EE 03FF
+
+[Schule II, Südkalifornien - Character 17 - 10 %]
+300BC5D2 0001
+
+[Schule II, Südkalifornien - Character 17 - 20 %]
+300BC5D2 0003
+
+[Schule II, Südkalifornien - Character 17 - 30 %]
+300BC5D2 0007
+
+[Schule II, Südkalifornien - Character 17 - 40%]
+300BC5D2 000F
+
+[Schule II, Südkalifornien - Character 17 - 50%]
+300BC5D2 001F
+
+[Schule II, Südkalifornien - Character 17 - 60%]
+300BC5D2 003F
+
+[Schule II, Südkalifornien - Character 17 - 70%]
+300BC5D2 007F
+
+[Schule II, Südkalifornien - Character 17 - 80%]
+300BC5D2 00FF
+
+[Schule II, Südkalifornien - Character 17 - 90%]
+800BC5D2 01FF
+
+[Schule II, Südkalifornien - Character 17 - 100%]
+800BC5D2 03FF
+
+[Schule II, Südkalifornien - Character 18 - 10 %]
+300BC6B6 0001
+
+[Schule II, Südkalifornien - Character 18 - 20 %]
+300BC6B6 0003
+
+[Schule II, Südkalifornien - Character 18 - 30 %]
+300BC6B6 0007
+
+[Schule II, Südkalifornien - Character 18 - 40%]
+300BC6B6 000F
+
+[Schule II, Südkalifornien - Character 18 - 50%]
+300BC6B6 001F
+
+[Schule II, Südkalifornien - Character 18 - 60%]
+300BC6B6 003F
+
+[Schule II, Südkalifornien - Character 18 - 70%]
+300BC6B6 007F
+
+[Schule II, Südkalifornien - Character 18 - 80%]
+300BC6B6 00FF
+
+[Schule II, Südkalifornien - Character 18 - 90%]
+800BC6B6 01FF
+
+[Schule II, Südkalifornien - Character 18 - 100%]
+800BC6B6 03FF
+
+[Schule II, Südkalifornien - Character 19 - 10 %]
+300BC79A 0001
+
+[Schule II, Südkalifornien - Character 19 - 20 %]
+300BC79A 0003
+
+[Schule II, Südkalifornien - Character 19 - 30 %]
+300BC79A 0007
+
+[Schule II, Südkalifornien - Character 19 - 40%]
+300BC79A 000F
+
+[Schule II, Südkalifornien - Character 19 - 50%]
+300BC79A 001F
+
+[Schule II, Südkalifornien - Character 19 - 60%]
+300BC79A 003F
+
+[Schule II, Südkalifornien - Character 19 - 70%]
+300BC79A 007F
+
+[Schule II, Südkalifornien - Character 19 - 80%]
+300BC79A 00FF
+
+[Schule II, Südkalifornien - Character 19 - 90%]
+800BC79A 01FF
+
+[Schule II, Südkalifornien - Character 19 - 100%]
+800BC79A 03FF
+
+[Schule II, Südkalifornien - Character 2 - 10 %]
+300BB876 0001
+
+[Schule II, Südkalifornien - Character 2 - 20 %]
+300BB876 0003
+
+[Schule II, Südkalifornien - Character 2 - 30 %]
+300BB876 0007
+
+[Schule II, Südkalifornien - Character 2 - 40%]
+300BB876 000F
+
+[Schule II, Südkalifornien - Character 2 - 50%]
+300BB876 001F
+
+[Schule II, Südkalifornien - Character 2 - 60%]
+300BB876 003F
+
+[Schule II, Südkalifornien - Character 2 - 70%]
+300BB876 007F
+
+[Schule II, Südkalifornien - Character 2 - 80%]
+300BB876 00FF
+
+[Schule II, Südkalifornien - Character 2 - 90%]
+800BB876 01FF
+
+[Schule II, Südkalifornien - Character 2 - 100%]
+800BB876 03FF
+
+[Schule II, Südkalifornien - Character 20 - 10 %]
+300BC87E 0001
+
+[Schule II, Südkalifornien - Character 20 - 20 %]
+300BC87E 0003
+
+[Schule II, Südkalifornien - Character 20 - 30 %]
+300BC87E 0007
+
+[Schule II, Südkalifornien - Character 20 - 40%]
+300BC87E 000F
+
+[Schule II, Südkalifornien - Character 20 - 50%]
+300BC87E 001F
+
+[Schule II, Südkalifornien - Character 20 - 60%]
+300BC87E 003F
+
+[Schule II, Südkalifornien - Character 20 - 70%]
+300BC87E 007F
+
+[Schule II, Südkalifornien - Character 20 - 80%]
+300BC87E 00FF
+
+[Schule II, Südkalifornien - Character 20 - 90%]
+800BC87E 01FF
+
+[Schule II, Südkalifornien - Character 20 - 100%]
+800BC87E 03FF
+
+[Schule II, Südkalifornien - Character 3 - 10 %]
+300BB95A 0001
+
+[Schule II, Südkalifornien - Character 3 - 20 %]
+300BB95A 0003
+
+[Schule II, Südkalifornien - Character 3 - 30 %]
+300BB95A 0007
+
+[Schule II, Südkalifornien - Character 3 - 40%]
+300BB95A 000F
+
+[Schule II, Südkalifornien - Character 3 - 50%]
+300BB95A 001F
+
+[Schule II, Südkalifornien - Character 3 - 60%]
+300BB95A 003F
+
+[Schule II, Südkalifornien - Character 3 - 70%]
+300BB95A 007F
+
+[Schule II, Südkalifornien - Character 3 - 80%]
+300BB95A 00FF
+
+[Schule II, Südkalifornien - Character 3 - 90%]
+800BB95A 01FF
+
+[Schule II, Südkalifornien - Character 3 - 100%]
+800BB95A 03FF
+
+[Schule II, Südkalifornien - Character 4 - 10 %]
+300BBA3E 0001
+
+[Schule II, Südkalifornien - Character 4 - 20 %]
+300BBA3E 0003
+
+[Schule II, Südkalifornien - Character 4 - 30 %]
+300BBA3E 0007
+
+[Schule II, Südkalifornien - Character 4 - 40%]
+300BBA3E 000F
+
+[Schule II, Südkalifornien - Character 4 - 50%]
+300BBA3E 001F
+
+[Schule II, Südkalifornien - Character 4 - 60%]
+300BBA3E 003F
+
+[Schule II, Südkalifornien - Character 4 - 70%]
+300BBA3E 007F
+
+[Schule II, Südkalifornien - Character 4 - 80%]
+300BBA3E 00FF
+
+[Schule II, Südkalifornien - Character 4 - 90%]
+800BBA3E 01FF
+
+[Schule II, Südkalifornien - Character 4 - 100%]
+800BBA3E 03FF
+
+[Schule II, Südkalifornien - Character 5 - 10 %]
+300BBB22 0001
+
+[Schule II, Südkalifornien - Character 5 - 20 %]
+300BBB22 0003
+
+[Schule II, Südkalifornien - Character 5 - 30 %]
+300BBB22 0007
+
+[Schule II, Südkalifornien - Character 5 - 40%]
+300BBB22 000F
+
+[Schule II, Südkalifornien - Character 5 - 50%]
+300BBB22 001F
+
+[Schule II, Südkalifornien - Character 5 - 60%]
+300BBB22 003F
+
+[Schule II, Südkalifornien - Character 5 - 70%]
+300BBB22 007F
+
+[Schule II, Südkalifornien - Character 5 - 80%]
+300BBB22 00FF
+
+[Schule II, Südkalifornien - Character 5 - 90%]
+800BBB22 01FF
+
+[Schule II, Südkalifornien - Character 5 - 100%]
+800BBB22 03FF
+
+[Schule II, Südkalifornien - Character 6 - 10 %]
+300BBC06 0001
+
+[Schule II, Südkalifornien - Character 6 - 20 %]
+300BBC06 0003
+
+[Schule II, Südkalifornien - Character 6 - 30 %]
+300BBC06 0007
+
+[Schule II, Südkalifornien - Character 6 - 40%]
+300BBC06 000F
+
+[Schule II, Südkalifornien - Character 6 - 50%]
+300BBC06 001F
+
+[Schule II, Südkalifornien - Character 6 - 60%]
+300BBC06 003F
+
+[Schule II, Südkalifornien - Character 6 - 70%]
+300BBC06 007F
+
+[Schule II, Südkalifornien - Character 6 - 80%]
+300BBC06 00FF
+
+[Schule II, Südkalifornien - Character 6 - 90%]
+800BBC06 01FF
+
+[Schule II, Südkalifornien - Character 6 - 100%]
+800BBC06 03FF
+
+[Schule II, Südkalifornien - Character 7 - 10 %]
+300BBCEA 0001
+
+[Schule II, Südkalifornien - Character 7 - 20 %]
+300BBCEA 0003
+
+[Schule II, Südkalifornien - Character 7 - 30 %]
+300BBCEA 0007
+
+[Schule II, Südkalifornien - Character 7 - 40%]
+300BBCEA 000F
+
+[Schule II, Südkalifornien - Character 7 - 50%]
+300BBCEA 001F
+
+[Schule II, Südkalifornien - Character 7 - 60%]
+300BBCEA 003F
+
+[Schule II, Südkalifornien - Character 7 - 70%]
+300BBCEA 007F
+
+[Schule II, Südkalifornien - Character 7 - 80%]
+300BBCEA 00FF
+
+[Schule II, Südkalifornien - Character 7 - 90%]
+800BBCEA 01FF
+
+[Schule II, Südkalifornien - Character 7 - 100%]
+800BBCEA 03FF
+
+[Schule II, Südkalifornien - Character 8 - 10 %]
+300BBDCE 0001
+
+[Schule II, Südkalifornien - Character 8 - 20 %]
+300BBDCE 0003
+
+[Schule II, Südkalifornien - Character 8 - 30 %]
+300BBDCE 0007
+
+[Schule II, Südkalifornien - Character 8 - 40%]
+300BBDCE 000F
+
+[Schule II, Südkalifornien - Character 8 - 50%]
+300BBDCE 001F
+
+[Schule II, Südkalifornien - Character 8 - 60%]
+300BBDCE 003F
+
+[Schule II, Südkalifornien - Character 8 - 70%]
+300BBDCE 007F
+
+[Schule II, Südkalifornien - Character 8 - 80%]
+300BBDCE 00FF
+
+[Schule II, Südkalifornien - Character 8 - 90%]
+800BBDCE 01FF
+
+[Schule II, Südkalifornien - Character 8 - 100%]
+800BBDCE 03FF
+
+[Schule II, Südkalifornien - Character 9 - 10 %]
+300BBEB2 0001
+
+[Schule II, Südkalifornien - Character 9 - 20 %]
+300BBEB2 0003
+
+[Schule II, Südkalifornien - Character 9 - 30 %]
+300BBEB2 0007
+
+[Schule II, Südkalifornien - Character 9 - 40%]
+300BBEB2 000F
+
+[Schule II, Südkalifornien - Character 9 - 50%]
+300BBEB2 001F
+
+[Schule II, Südkalifornien - Character 9 - 60%]
+300BBEB2 003F
+
+[Schule II, Südkalifornien - Character 9 - 70%]
+300BBEB2 007F
+
+[Schule II, Südkalifornien - Character 9 - 80%]
+300BBEB2 00FF
+
+[Schule II, Südkalifornien - Character 9 - 90%]
+800BBEB2 01FF
+
+[Schule II, Südkalifornien - Character 9 - 100%]
+800BBEB2 03FF
+
+[Skater A - Alles maximal]
+50000502 0000
+800BC348 0A0A
+
+[Skater A - Manuals]
+300BC351 000A
+
+[Skater A - Max. Air]
+300BC348 000A
+
+[Skater A - Max. Fusswechsel]
+300BC34E 000A
+
+[Skater A - Max. Hang Time]
+300BC349 000A
+
+[Skater A - Max. Landung]
+300BC34D 000A
+
+[Skater A - Max. Lip-Balance]
+300BC350 000A
+
+[Skater A - Max. Rail-Balance]
+300BC34F 000A
+
+[Skater A - Max. Spin]
+300BC34C 000A
+
+[Skater A - Max.Ollie]
+300BC34A 000A
+
+[Skater A - Max.Tempo]
+300BC34B 000A
+
+[Skater A - Viel Geld]
+D00BC320 0000
+800BC320 8760
+D00BC322 0000
+300BC322 0003
+
+[Skater A - Viel Karrieregeld]
+D00BC31C 0000
+800BC31C 8760
+D00BC31E 0000
+300BC31E 0003
+
+[Skater B - Alles maximal]
+50000502 0000
+800BC42C 0A0A
+
+[Skater B - Manuals]
+300BC435 000A
+
+[Skater B - Max. Air]
+300BC42C 000A
+
+[Skater B - Max. Fusswechsel]
+300BC432 000A
+
+[Skater B - Max. Hang Time]
+300BC42D 000A
+
+[Skater B - Max. Landung]
+300BC431 000A
+
+[Skater B - Max. Lip-Balance]
+300BC434 000A
+
+[Skater B - Max. Rail-Balance]
+300BC433 000A
+
+[Skater B - Max. Spin]
+300BC430 000A
+
+[Skater B - Max.Ollie]
+300BC42E 000A
+
+[Skater B - Max.Tempo]
+300BC42F 000A
+
+[Skater B - Viel Geld]
+D00BC404 0000
+800BC404 8760
+D00BC406 0000
+300BC406 0003
+
+[Skater B - Viel Karrieregeld]
+D00BC400 0000
+800BC400 8760
+D00BC402 0000
+300BC402 0003
+
+[Skater C - Alles maximal]
+50000502 0000
+800BC510 0A0A
+
+[Skater C - Manuals]
+300BC519 000A
+
+[Skater C - Max. Air]
+300BC510 000A
+
+[Skater C - Max. Fusswechsel]
+300BC516 000A
+
+[Skater C - Max. Hang Time]
+300BC511 000A
+
+[Skater C - Max. Landung]
+300BC515 000A
+
+[Skater C - Max. Lip-Balance]
+300BC518 000A
+
+[Skater C - Max. Rail-Balance]
+300BC517 000A
+
+[Skater C - Max. Spin]
+300BC514 000A
+
+[Skater C - Max.Ollie]
+300BC512 000A
+
+[Skater C - Max.Tempo]
+300BC513 000A
+
+[Skater C - Viel Geld]
+D00BC4E8 0000
+800BC4E8 8760
+D00BC4EA 0000
+300BC4EA 0003
+
+[Skater C - Viel Karrieregeld]
+D00BC4E4 0000
+800BC4E4 8760
+D00BC4E6 0000
+300BC4E6 0003
+
+[Skater D - Alles maximal]
+50000502 0000
+800BC5F4 0A0A
+
+[Skater D - Manuals]
+300BC5FD 000A
+
+[Skater D - Max. Air]
+300BC5F4 000A
+
+[Skater D - Max. Fusswechsel]
+300BC5FA 000A
+
+[Skater D - Max. Hang Time]
+300BC5F5 000A
+
+[Skater D - Max. Landung]
+300BC5F9 000A
+
+[Skater D - Max. Lip-Balance]
+300BC5FC 000A
+
+[Skater D - Max. Rail-Balance]
+300BC5FB 000A
+
+[Skater D - Max. Spin]
+300BC5F8 000A
+
+[Skater D - Max.Ollie]
+300BC5F6 000A
+
+[Skater D - Max.Tempo]
+300BC5F7 000A
+
+[Skater D - Viel Geld]
+D00BC5CC 0000
+800BC5CC 8760
+D00BC5CE 0000
+300BC5CE 0003
+
+[Skater D - Viel Karrieregeld]
+D00BC5C8 0000
+800BC5C8 8760
+D00BC5CA 0000
+300BC5CA 0003
+
+[Skatestreet, Ventura - Character 1 - 100% & 2. Goldmedaille]
+300BB79B 008F
+
+[Skatestreet, Ventura - Character 10 - 100% & 2. Goldmedaille]
+300BBF9F 008F
+
+[Skatestreet, Ventura - Character 11 - 100% & 2. Goldmedaille]
+300BC083 008F
+
+[Skatestreet, Ventura - Character 12 - 100% & 2. Goldmedaille]
+300BC167 008F
+
+[Skatestreet, Ventura - Character 13 - 100% & 2. Goldmedaille]
+300BC24B 008F
+
+[Skatestreet, Ventura - Character 14 - 100% & 2. Goldmedaille]
+300BC32F 008F
+
+[Skatestreet, Ventura - Character 15 - 100% & 2. Goldmedaille]
+300BC413 008F
+
+[Skatestreet, Ventura - Character 16 - 100% & 2. Goldmedaille]
+300BC4F7 008F
+
+[Skatestreet, Ventura - Character 17 - 100% & 2. Goldmedaille]
+300BC5DB 008F
+
+[Skatestreet, Ventura - Character 18 - 100% & 2. Goldmedaille]
+300BC6BF 008F
+
+[Skatestreet, Ventura - Character 19 - 100% & 2. Goldmedaille]
+300BC7A3 008F
+
+[Skatestreet, Ventura - Character 2 - 100% & 2. Goldmedaille]
+300BB87F 008F
+
+[Skatestreet, Ventura - Character 20 - 100% & 2. Goldmedaille]
+300BC887 008F
+
+[Skatestreet, Ventura - Character 3 - 100% & 2. Goldmedaille]
+300BB963 008F
+
+[Skatestreet, Ventura - Character 4 - 100% & 2. Goldmedaille]
+300BBA47 008F
+
+[Skatestreet, Ventura - Character 5 - 100% & 2. Goldmedaille]
+300BBB2B 008F
+
+[Skatestreet, Ventura - Character 6 - 100% & 2. Goldmedaille]
+300BBC0F 008F
+
+[Skatestreet, Ventura - Character 7 - 100% & 2. Goldmedaille]
+300BBCF3 008F
+
+[Skatestreet, Ventura - Character 8 - 100% & 2. Goldmedaille]
+300BBDD7 008F
+
+[Skatestreet, Ventura - Character 9 - 100% & 2. Goldmedaille]
+300BBEBB 008F
+
+[SlowDown - An (Drücke R1 & Oben)]
+D00E2422 F7EF
+300BCD52 0001
+
+[SlowDown - Aus (Drücke R1 & Unten)]
+D00E2422 F7BF
+300BCD52 0000
+
+[Spezial bleibt immer auf max - An (Drücke L1 & Select) (ROM-Version 2.0 oder höher benötigt)]
+D00E2422 FBFE
+300BCD42 0001
+
+[Spezial bleibt immer auf max - Aus (Drücke R1 & Select) (ROM-Version 2.0 oder höher benötigt)]
+D00E2422 F7FE
+300BCD42 0000
+
+[Spider-Man - Alles maximal]
+50000502 0000
+800BC8A0 0A0A
+
+[Spider-Man - Manuals]
+300BC8A9 000A
+
+[Spider-Man - Max. Air]
+300BC8A0 000A
+
+[Spider-Man - Max. Fusswechsel]
+300BC8A6 000A
+
+[Spider-Man - Max. Hang Time]
+300BC8A1 000A
+
+[Spider-Man - Max. Landung]
+300BC8A5 000A
+
+[Spider-Man - Max. Lip-Balance]
+300BC8A8 000A
+
+[Spider-Man - Max. Rail-Balance]
+300BC8A7 000A
+
+[Spider-Man - Max. Spin]
+300BC8A4 000A
+
+[Spider-Man - Max.Ollie]
+300BC8A2 000A
+
+[Spider-Man - Max.Tempo]
+300BC8A3 000A
+
+[Spider-Man - Viel Geld]
+D00BC878 0000
+800BC878 8760
+D00BC87A 0000
+300BC87A 0003
+
+[Spider-Man - Viel Karrieregeld]
+D00BC874 0000
+800BC874 8760
+D00BC876 0000
+300BC876 0003
+
+[Steve Caballero - Alles maximal]
+50000502 0000
+800BB97C 0A0A
+
+[Steve Caballero - Manuals]
+300BB985 000A
+
+[Steve Caballero - Max. Air]
+300BB97C 000A
+
+[Steve Caballero - Max. Fusswechsel]
+300BB982 000A
+
+[Steve Caballero - Max. Hang Time]
+300BB97D 000A
+
+[Steve Caballero - Max. Landung]
+300BB981 000A
+
+[Steve Caballero - Max. Lip-Balance]
+300BB984 000A
+
+[Steve Caballero - Max. Rail-Balance]
+300BB983 000A
+
+[Steve Caballero - Max. Spin]
+300BB980 000A
+
+[Steve Caballero - Max.Ollie]
+300BB97E 000A
+
+[Steve Caballero - Max.Tempo]
+300BB97F 000A
+
+[Steve Caballero - Viel Geld]
+D00BB954 0000
+800BB954 8760
+D00BB956 0000
+300BB956 0003
+
+[Steve Caballero - Viel Karrieregeld]
+D00BB950 0000
+800BB950 8760
+D00BB952 0000
+800BB952 0003
+
+[Tony Hawk - Alles maximal]
+50000502 0000
+800BB7B4 0A0A
+
+[Tony Hawk - Manuals]
+300BB7BD 000A
+
+[Tony Hawk - Max. Air]
+300BB7B4 000A
+
+[Tony Hawk - Max. Fusswechsel]
+300BB7BA 000A
+
+[Tony Hawk - Max. Hang Time]
+300BB7B5 000A
+
+[Tony Hawk - Max. Landung]
+300BB7B9 000A
+
+[Tony Hawk - Max. Lip-Balance]
+300BB7BC 000A
+
+[Tony Hawk - Max. Rail-Balance]
+300BB7BB 000A
+
+[Tony Hawk - Max. Spin]
+300BB7B8 000A
+
+[Tony Hawk - Max.Ollie]
+300BB7B6 000A
+
+[Tony Hawk - Max.Tempo]
+300BB7B7 000A
+
+[Tony Hawk - Viel Geld]
+D00BB78C 0000
+800BB78C 8760
+D00BB78E 0000
+300BB78E 0003
+
+[Tony Hawk - Viel Karrieregeld]
+D00BB788 0000
+800BB788 8760
+D00BB78A 0000
+300BB78A 0003
+
+[Turbo Mode - An (Drücke L2 & Select)]
+D00E2422 FEFE
+300D724C 0001
+
+[Turbo Mode - Aus (Drücke R2 & Select)]
+D00E2422 FDFE
+300D724C 0000
+
+[Venice Beach, Kalifornien - Character 1 - 10 %]
+300BB798 0001
+
+[Venice Beach, Kalifornien - Character 1 - 20 %]
+300BB798 0003
+
+[Venice Beach, Kalifornien - Character 1 - 30 %]
+300BB798 0007
+
+[Venice Beach, Kalifornien - Character 1 - 40%]
+300BB798 000F
+
+[Venice Beach, Kalifornien - Character 1 - 50%]
+300BB798 001F
+
+[Venice Beach, Kalifornien - Character 1 - 60%]
+300BB798 003F
+
+[Venice Beach, Kalifornien - Character 1 - 70%]
+300BB798 007F
+
+[Venice Beach, Kalifornien - Character 1 - 80%]
+300BB798 00FF
+
+[Venice Beach, Kalifornien - Character 1 - 90%]
+800BB798 01FF
+
+[Venice Beach, Kalifornien - Character 1 - 100%]
+800BB798 03FF
+
+[Venice Beach, Kalifornien - Character 10 - 10 %]
+300BBF9C 0001
+
+[Venice Beach, Kalifornien - Character 10 - 20 %]
+300BBF9C 0003
+
+[Venice Beach, Kalifornien - Character 10 - 30 %]
+300BBF9C 0007
+
+[Venice Beach, Kalifornien - Character 10 - 40%]
+300BBF9C 000F
+
+[Venice Beach, Kalifornien - Character 10 - 50%]
+300BBF9C 001F
+
+[Venice Beach, Kalifornien - Character 10 - 60%]
+300BBF9C 003F
+
+[Venice Beach, Kalifornien - Character 10 - 70%]
+300BBF9C 007F
+
+[Venice Beach, Kalifornien - Character 10 - 80%]
+300BBF9C 00FF
+
+[Venice Beach, Kalifornien - Character 10 - 90%]
+800BBF9C 01FF
+
+[Venice Beach, Kalifornien - Character 10 - 100%]
+800BBF9C 03FF
+
+[Venice Beach, Kalifornien - Character 11 - 10 %]
+300BC080 0001
+
+[Venice Beach, Kalifornien - Character 11 - 20 %]
+300BC080 0003
+
+[Venice Beach, Kalifornien - Character 11 - 30 %]
+300BC080 0007
+
+[Venice Beach, Kalifornien - Character 11 - 40%]
+300BC080 000F
+
+[Venice Beach, Kalifornien - Character 11 - 50%]
+300BC080 001F
+
+[Venice Beach, Kalifornien - Character 11 - 60%]
+300BC080 003F
+
+[Venice Beach, Kalifornien - Character 11 - 70%]
+300BC080 007F
+
+[Venice Beach, Kalifornien - Character 11 - 80%]
+300BC080 00FF
+
+[Venice Beach, Kalifornien - Character 11 - 90%]
+800BC080 01FF
+
+[Venice Beach, Kalifornien - Character 11 - 100%]
+800BC080 03FF
+
+[Venice Beach, Kalifornien - Character 12 - 10 %]
+300BC164 0001
+
+[Venice Beach, Kalifornien - Character 12 - 20 %]
+300BC164 0003
+
+[Venice Beach, Kalifornien - Character 12 - 30 %]
+300BC164 0007
+
+[Venice Beach, Kalifornien - Character 12 - 40%]
+300BC164 000F
+
+[Venice Beach, Kalifornien - Character 12 - 50%]
+300BC164 001F
+
+[Venice Beach, Kalifornien - Character 12 - 60%]
+300BC164 003F
+
+[Venice Beach, Kalifornien - Character 12 - 70%]
+300BC164 007F
+
+[Venice Beach, Kalifornien - Character 12 - 80%]
+300BC164 00FF
+
+[Venice Beach, Kalifornien - Character 12 - 90%]
+800BC164 01FF
+
+[Venice Beach, Kalifornien - Character 12 - 100%]
+800BC164 03FF
+
+[Venice Beach, Kalifornien - Character 13 - 10 %]
+300BC248 0001
+
+[Venice Beach, Kalifornien - Character 13 - 20 %]
+300BC248 0003
+
+[Venice Beach, Kalifornien - Character 13 - 30 %]
+300BC248 0007
+
+[Venice Beach, Kalifornien - Character 13 - 40%]
+300BC248 000F
+
+[Venice Beach, Kalifornien - Character 13 - 50%]
+300BC248 001F
+
+[Venice Beach, Kalifornien - Character 13 - 60%]
+300BC248 003F
+
+[Venice Beach, Kalifornien - Character 13 - 70%]
+300BC248 007F
+
+[Venice Beach, Kalifornien - Character 13 - 80%]
+300BC248 00FF
+
+[Venice Beach, Kalifornien - Character 13 - 90%]
+800BC248 01FF
+
+[Venice Beach, Kalifornien - Character 13 - 100%]
+800BC248 03FF
+
+[Venice Beach, Kalifornien - Character 14 - 10 %]
+300BC32C 0001
+
+[Venice Beach, Kalifornien - Character 14 - 20 %]
+300BC32C 0003
+
+[Venice Beach, Kalifornien - Character 14 - 30 %]
+300BC32C 0007
+
+[Venice Beach, Kalifornien - Character 14 - 40%]
+300BC32C 000F
+
+[Venice Beach, Kalifornien - Character 14 - 50%]
+300BC32C 001F
+
+[Venice Beach, Kalifornien - Character 14 - 60%]
+300BC32C 003F
+
+[Venice Beach, Kalifornien - Character 14 - 70%]
+300BC32C 007F
+
+[Venice Beach, Kalifornien - Character 14 - 80%]
+300BC32C 00FF
+
+[Venice Beach, Kalifornien - Character 14 - 90%]
+800BC32C 01FF
+
+[Venice Beach, Kalifornien - Character 14 - 100%]
+800BC32C 03FF
+
+[Venice Beach, Kalifornien - Character 15 - 10 %]
+300BC410 0001
+
+[Venice Beach, Kalifornien - Character 15 - 20 %]
+300BC410 0003
+
+[Venice Beach, Kalifornien - Character 15 - 30 %]
+300BC410 0007
+
+[Venice Beach, Kalifornien - Character 15 - 40%]
+300BC410 000F
+
+[Venice Beach, Kalifornien - Character 15 - 50%]
+300BC410 001F
+
+[Venice Beach, Kalifornien - Character 15 - 60%]
+300BC410 003F
+
+[Venice Beach, Kalifornien - Character 15 - 70%]
+300BC410 007F
+
+[Venice Beach, Kalifornien - Character 15 - 80%]
+300BC410 00FF
+
+[Venice Beach, Kalifornien - Character 15 - 90%]
+800BC410 01FF
+
+[Venice Beach, Kalifornien - Character 15 - 100%]
+800BC410 03FF
+
+[Venice Beach, Kalifornien - Character 16 - 10 %]
+300BC4F4 0001
+
+[Venice Beach, Kalifornien - Character 16 - 20 %]
+300BC4F4 0003
+
+[Venice Beach, Kalifornien - Character 16 - 30 %]
+300BC4F4 0007
+
+[Venice Beach, Kalifornien - Character 16 - 40%]
+300BC4F4 000F
+
+[Venice Beach, Kalifornien - Character 16 - 50%]
+300BC4F4 001F
+
+[Venice Beach, Kalifornien - Character 16 - 60%]
+300BC4F4 003F
+
+[Venice Beach, Kalifornien - Character 16 - 70%]
+300BC4F4 007F
+
+[Venice Beach, Kalifornien - Character 16 - 80%]
+300BC4F4 00FF
+
+[Venice Beach, Kalifornien - Character 16 - 90%]
+800BC4F4 01FF
+
+[Venice Beach, Kalifornien - Character 16 - 100%]
+800BC4F4 03FF
+
+[Venice Beach, Kalifornien - Character 17 - 10 %]
+300BC5D8 0001
+
+[Venice Beach, Kalifornien - Character 17 - 20 %]
+300BC5D8 0003
+
+[Venice Beach, Kalifornien - Character 17 - 30 %]
+300BC5D8 0007
+
+[Venice Beach, Kalifornien - Character 17 - 40%]
+300BC5D8 000F
+
+[Venice Beach, Kalifornien - Character 17 - 50%]
+300BC5D8 001F
+
+[Venice Beach, Kalifornien - Character 17 - 60%]
+300BC5D8 003F
+
+[Venice Beach, Kalifornien - Character 17 - 70%]
+300BC5D8 007F
+
+[Venice Beach, Kalifornien - Character 17 - 80%]
+300BC5D8 00FF
+
+[Venice Beach, Kalifornien - Character 17 - 90%]
+800BC5D8 01FF
+
+[Venice Beach, Kalifornien - Character 17 - 100%]
+800BC5D8 03FF
+
+[Venice Beach, Kalifornien - Character 18 - 10 %]
+300BC6BC 0001
+
+[Venice Beach, Kalifornien - Character 18 - 20 %]
+300BC6BC 0003
+
+[Venice Beach, Kalifornien - Character 18 - 30 %]
+300BC6BC 0007
+
+[Venice Beach, Kalifornien - Character 18 - 40%]
+300BC6BC 000F
+
+[Venice Beach, Kalifornien - Character 18 - 50%]
+300BC6BC 001F
+
+[Venice Beach, Kalifornien - Character 18 - 60%]
+300BC6BC 003F
+
+[Venice Beach, Kalifornien - Character 18 - 70%]
+300BC6BC 007F
+
+[Venice Beach, Kalifornien - Character 18 - 80%]
+300BC6BC 00FF
+
+[Venice Beach, Kalifornien - Character 18 - 90%]
+800BC6BC 01FF
+
+[Venice Beach, Kalifornien - Character 18 - 100%]
+800BC6BC 03FF
+
+[Venice Beach, Kalifornien - Character 19 - 10 %]
+300BC7A0 0001
+
+[Venice Beach, Kalifornien - Character 19 - 20 %]
+300BC7A0 0003
+
+[Venice Beach, Kalifornien - Character 19 - 30 %]
+300BC7A0 0007
+
+[Venice Beach, Kalifornien - Character 19 - 40%]
+300BC7A0 000F
+
+[Venice Beach, Kalifornien - Character 19 - 50%]
+300BC7A0 001F
+
+[Venice Beach, Kalifornien - Character 19 - 60%]
+300BC7A0 003F
+
+[Venice Beach, Kalifornien - Character 19 - 70%]
+300BC7A0 007F
+
+[Venice Beach, Kalifornien - Character 19 - 80%]
+300BC7A0 00FF
+
+[Venice Beach, Kalifornien - Character 19 - 90%]
+800BC7A0 01FF
+
+[Venice Beach, Kalifornien - Character 19 - 100%]
+800BC7A0 03FF
+
+[Venice Beach, Kalifornien - Character 2 - 10 %]
+300BB87C 0001
+
+[Venice Beach, Kalifornien - Character 2 - 20 %]
+300BB87C 0003
+
+[Venice Beach, Kalifornien - Character 2 - 30 %]
+300BB87C 0007
+
+[Venice Beach, Kalifornien - Character 2 - 40%]
+300BB87C 000F
+
+[Venice Beach, Kalifornien - Character 2 - 50%]
+300BB87C 001F
+
+[Venice Beach, Kalifornien - Character 2 - 60%]
+300BB87C 003F
+
+[Venice Beach, Kalifornien - Character 2 - 70%]
+300BB87C 007F
+
+[Venice Beach, Kalifornien - Character 2 - 80%]
+300BB87C 00FF
+
+[Venice Beach, Kalifornien - Character 2 - 90%]
+800BB87C 01FF
+
+[Venice Beach, Kalifornien - Character 2 - 100%]
+800BB87C 03FF
+
+[Venice Beach, Kalifornien - Character 20 - 10 %]
+300BC884 0001
+
+[Venice Beach, Kalifornien - Character 20 - 20 %]
+300BC884 0003
+
+[Venice Beach, Kalifornien - Character 20 - 30 %]
+300BC884 0007
+
+[Venice Beach, Kalifornien - Character 20 - 40%]
+300BC884 000F
+
+[Venice Beach, Kalifornien - Character 20 - 50%]
+300BC884 001F
+
+[Venice Beach, Kalifornien - Character 20 - 60%]
+300BC884 003F
+
+[Venice Beach, Kalifornien - Character 20 - 70%]
+300BC884 007F
+
+[Venice Beach, Kalifornien - Character 20 - 80%]
+300BC884 00FF
+
+[Venice Beach, Kalifornien - Character 20 - 90%]
+800BC884 01FF
+
+[Venice Beach, Kalifornien - Character 20 - 100%]
+800BC884 03FF
+
+[Venice Beach, Kalifornien - Character 3 - 10 %]
+300BB960 0001
+
+[Venice Beach, Kalifornien - Character 3 - 20 %]
+300BB960 0003
+
+[Venice Beach, Kalifornien - Character 3 - 30 %]
+300BB960 0007
+
+[Venice Beach, Kalifornien - Character 3 - 40%]
+300BB960 000F
+
+[Venice Beach, Kalifornien - Character 3 - 50%]
+300BB960 001F
+
+[Venice Beach, Kalifornien - Character 3 - 60%]
+300BB960 003F
+
+[Venice Beach, Kalifornien - Character 3 - 70%]
+300BB960 007F
+
+[Venice Beach, Kalifornien - Character 3 - 80%]
+300BB960 00FF
+
+[Venice Beach, Kalifornien - Character 3 - 90%]
+800BB960 01FF
+
+[Venice Beach, Kalifornien - Character 3 - 100%]
+800BB960 03FF
+
+[Venice Beach, Kalifornien - Character 4 - 10 %]
+300BBA44 0001
+
+[Venice Beach, Kalifornien - Character 4 - 20 %]
+300BBA44 0003
+
+[Venice Beach, Kalifornien - Character 4 - 30 %]
+300BBA44 0007
+
+[Venice Beach, Kalifornien - Character 4 - 40%]
+300BBA44 000F
+
+[Venice Beach, Kalifornien - Character 4 - 50%]
+300BBA44 001F
+
+[Venice Beach, Kalifornien - Character 4 - 60%]
+300BBA44 003F
+
+[Venice Beach, Kalifornien - Character 4 - 70%]
+300BBA44 007F
+
+[Venice Beach, Kalifornien - Character 4 - 80%]
+300BBA44 00FF
+
+[Venice Beach, Kalifornien - Character 4 - 90%]
+800BBA44 01FF
+
+[Venice Beach, Kalifornien - Character 4 - 100%]
+800BBA44 03FF
+
+[Venice Beach, Kalifornien - Character 5 - 10 %]
+300BBB28 0001
+
+[Venice Beach, Kalifornien - Character 5 - 20 %]
+300BBB28 0003
+
+[Venice Beach, Kalifornien - Character 5 - 30 %]
+300BBB28 0007
+
+[Venice Beach, Kalifornien - Character 5 - 40%]
+300BBB28 000F
+
+[Venice Beach, Kalifornien - Character 5 - 50%]
+300BBB28 001F
+
+[Venice Beach, Kalifornien - Character 5 - 60%]
+300BBB28 003F
+
+[Venice Beach, Kalifornien - Character 5 - 70%]
+300BBB28 007F
+
+[Venice Beach, Kalifornien - Character 5 - 80%]
+300BBB28 00FF
+
+[Venice Beach, Kalifornien - Character 5 - 90%]
+800BBB28 01FF
+
+[Venice Beach, Kalifornien - Character 5 - 100%]
+800BBB28 03FF
+
+[Venice Beach, Kalifornien - Character 6 - 10 %]
+300BBC0C 0001
+
+[Venice Beach, Kalifornien - Character 6 - 20 %]
+300BBC0C 0003
+
+[Venice Beach, Kalifornien - Character 6 - 30 %]
+300BBC0C 0007
+
+[Venice Beach, Kalifornien - Character 6 - 40%]
+300BBC0C 000F
+
+[Venice Beach, Kalifornien - Character 6 - 50%]
+300BBC0C 001F
+
+[Venice Beach, Kalifornien - Character 6 - 60%]
+300BBC0C 003F
+
+[Venice Beach, Kalifornien - Character 6 - 70%]
+300BBC0C 007F
+
+[Venice Beach, Kalifornien - Character 6 - 80%]
+300BBC0C 00FF
+
+[Venice Beach, Kalifornien - Character 6 - 90%]
+800BBC0C 01FF
+
+[Venice Beach, Kalifornien - Character 6 - 100%]
+800BBC0C 03FF
+
+[Venice Beach, Kalifornien - Character 7 - 10 %]
+300BBCF0 0001
+
+[Venice Beach, Kalifornien - Character 7 - 20 %]
+300BBCF0 0003
+
+[Venice Beach, Kalifornien - Character 7 - 30 %]
+300BBCF0 0007
+
+[Venice Beach, Kalifornien - Character 7 - 40%]
+300BBCF0 000F
+
+[Venice Beach, Kalifornien - Character 7 - 50%]
+300BBCF0 001F
+
+[Venice Beach, Kalifornien - Character 7 - 60%]
+300BBCF0 003F
+
+[Venice Beach, Kalifornien - Character 7 - 70%]
+300BBCF0 007F
+
+[Venice Beach, Kalifornien - Character 7 - 80%]
+300BBCF0 00FF
+
+[Venice Beach, Kalifornien - Character 7 - 90%]
+800BBCF0 01FF
+
+[Venice Beach, Kalifornien - Character 7 - 100%]
+800BBCF0 03FF
+
+[Venice Beach, Kalifornien - Character 8 - 10 %]
+300BBDD4 0001
+
+[Venice Beach, Kalifornien - Character 8 - 20 %]
+300BBDD4 0003
+
+[Venice Beach, Kalifornien - Character 8 - 30 %]
+300BBDD4 0007
+
+[Venice Beach, Kalifornien - Character 8 - 40%]
+300BBDD4 000F
+
+[Venice Beach, Kalifornien - Character 8 - 50%]
+300BBDD4 001F
+
+[Venice Beach, Kalifornien - Character 8 - 60%]
+300BBDD4 003F
+
+[Venice Beach, Kalifornien - Character 8 - 70%]
+300BBDD4 007F
+
+[Venice Beach, Kalifornien - Character 8 - 80%]
+300BBDD4 00FF
+
+[Venice Beach, Kalifornien - Character 8 - 90%]
+800BBDD4 01FF
+
+[Venice Beach, Kalifornien - Character 8 - 100%]
+800BBDD4 03FF
+
+[Venice Beach, Kalifornien - Character 9 - 10 %]
+300BBEB8 0001
+
+[Venice Beach, Kalifornien - Character 9 - 20 %]
+300BBEB8 0003
+
+[Venice Beach, Kalifornien - Character 9 - 30 %]
+300BBEB8 0007
+
+[Venice Beach, Kalifornien - Character 9 - 40%]
+300BBEB8 000F
+
+[Venice Beach, Kalifornien - Character 9 - 50%]
+300BBEB8 001F
+
+[Venice Beach, Kalifornien - Character 9 - 60%]
+300BBEB8 003F
+
+[Venice Beach, Kalifornien - Character 9 - 70%]
+300BBEB8 007F
+
+[Venice Beach, Kalifornien - Character 9 - 80%]
+300BBEB8 00FF
+
+[Venice Beach, Kalifornien - Character 9 - 90%]
+800BBEB8 01FF
+
+[Venice Beach, Kalifornien - Character 9 - 100%]
+800BBEB8 03FF

@@ -1,0 +1,38 @@
+# BursTrick - Wake Boarding!! (SLES-03338)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/BursTrick%20-%20Wake%20Boarding%21%21%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[BTs - Don't decrease]
+D0012DFC FFFF
+80012E08 0000
+
+[BTs - Increase]
+D0012DFC FFFF
+80012DFC 0001
+
+[Timer - Default (Press Select)]
+D011E36A FFFE
+80066758 00A6
+D011E36A FFFE
+80066754 1023
+
+[Timer - Increases (Press R3)]
+D011E36A FFFB
+30066754 0021
+
+[Timer - Stopped (Press L3)]
+D011E36A FFFD
+30066758 0000
+
+[Trick mode - Get 50.000 points for each trick]
+D006367E 0044
+8006367C 61A8
+D006367E 0044
+8006367E 2442
+D00636AE 0044
+800636AC 61A8
+D00636AE 0044
+800636AE 2442

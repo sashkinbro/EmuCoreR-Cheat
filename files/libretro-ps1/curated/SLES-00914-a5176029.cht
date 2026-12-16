@@ -1,0 +1,38 @@
+# FIFA - Road to World Cup 98 (SLES-00914)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/FIFA%20-%20Road%20to%20World%20Cup%2098%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Away Team scores 0 Goals]
+8004F7B4 0000
+
+[Away Team Scores 20 Goals]
+8004F7B4 0014
+
+[Home Team scores 0 Goals]
+8004F7B0 0000
+
+[Home Team Scores 20 Goals]
+8004F7B0 0014
+
+[Score From Anywhere Goalline]
+800AFC28 1D80
+800AFC2A 0C00
+80007600 8005
+80007602 3C03
+80007604 F432
+80007606 8463
+80007608 1827
+8000760A 0060
+8000760C 1000
+8000760E 3063
+80007610 0002
+80007612 1060
+80007614 DF50
+80007616 8C42
+80007618 0002
+8000761A 3402
+8000761C 0008
+8000761E 03E0

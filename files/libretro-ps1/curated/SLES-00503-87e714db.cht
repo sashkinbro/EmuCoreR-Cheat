@@ -1,0 +1,49 @@
+# Mega Man X3 (SLES-00503)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mega%20Man%20X3%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D003CB78 0001
+8003CB78 0000
+D0089248 0010
+80089248 0000
+D00C269C 0001
+800C269C 0000
+D01484E4 0010
+801484E4 0000
+D0164C60 0001
+80164C60 0000
+
+[Bosses Die Automatically]
+800D9D30 0006
+
+[Get Items From Anywhere]
+800788B6 2400
+
+[Hit Anywhere]
+8003BA26 2400
+
+[Jump in Midair]
+80029CA0 20C0
+80029CA2 0C00
+80008300 0040
+80008302 9485
+80008308 8000
+8000830A 30A5
+8000830C 0002
+8000830E 10A0
+80008314 04C0
+80008316 3402
+80008318 1823
+8000831A 0066
+8000831C 0020
+8000831E A482
+80008320 0008
+80008322 03E0
+
+[Sigma Dies Automatically]
+800D9DA0 0008

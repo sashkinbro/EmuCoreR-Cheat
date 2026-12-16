@@ -1,0 +1,38 @@
+# OverBlood (SLES-00770)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/OverBlood%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Durch Wände gehen - An (Drücke R2 & Links)]
+D0007572 FD7F
+8001C132 1000
+
+[Durch Wände gehen - Aus (Drücke R2 & Rechts)]
+D0007572 FDDF
+8001C132 1840
+
+[Grosser Kopf - An (Drücke R2 & Oben)]
+D0007572 FDEF
+8003603C 0000
+
+[Grosser Kopf - Aus (Drücke R2 & Unten)]
+D0007572 FDBF
+8003603C 0002
+
+[Hypermodus - Doppelte Geschwindigkeit (Drücke L2 & Oben)]
+D0007572 FEEF
+8006E650 0002
+
+[Hypermodus - Dreifache Geschwindigkeit (Drücke L2 & Rechts)]
+D0007572 FEDF
+8006E650 0003
+
+[Hypermodus - Normale Geschwindigkeit (Drücke L2 & X)]
+D0007572 BEFF
+8006E650 0001
+
+[Hypermodus - Vierfache Geschwindigkeit (Drücke L2 & Unten)]
+D0007572 FEBF
+8006E650 0004

@@ -1,0 +1,144 @@
+# WWF Attitude (SLES-01980)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WWF%20Attitude%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit anywhere]
+800202D2 3C00
+
+[Infinite attribute points (Alt)]
+80069948 0000
+
+[Can't Get Counted Out - P1]
+800EB15C 0384
+
+[Can't Get Counted Out - P2]
+800ED7C8 0384
+
+[Can't Get Counted Out - P3]
+800EF5C0 0384
+
+[Can't Get Counted Out - P4]
+800F299C 0384
+
+[Can't Get Pinned - P1]
+800EB1E8 0000
+
+[Can't Get Pinned - P2]
+800ED854 0000
+
+[Can't Get Pinned - P3]
+800EF64C 0000
+
+[Can't Get Pinned - P4]
+800F2928 0000
+
+[Enable Invincibility - P1]
+800EB2BC 0000
+
+[Enable Invincibility - P2]
+800ED928 0000
+
+[Enable Invincibility - P3]
+800EF720 0000
+
+[Enable Invincibility - P4]
+800F29AC 0000
+
+[Enable Mega Power - P1]
+800EB2B8 FFFF
+
+[Enable Mega Power - P2]
+800ED924 FFFF
+
+[Enable Mega Power - P3]
+800EF71C FFFF
+
+[Enable Mega Power - P4]
+800F29A8 FFFF
+
+[Enable Mega Speed - P1]
+800EB2C0 FFFF
+
+[Enable Mega Speed - P2]
+800ED92C FFFF
+
+[Enable Mega Speed - P3]
+800EF724 FFFF
+
+[Enable Mega Speed - P4]
+800F2A00 FFFF
+
+[Gain Health If Hit - P1]
+800EB2BE FFFF
+
+[Gain Health If Hit - P2]
+800ED926 FFFF
+
+[Gain Health If Hit - P3]
+800EF71E FFFF
+
+[Gain Health If Hit - P4]
+800F29AA FFFF
+
+[Health Decreases Quicker - P1]
+800EB2C6 FFFF
+
+[Health Decreases Quicker - P2]
+800ED932 FFFF
+
+[Health Decreases Quicker - P3]
+800E2A04 FFFF
+
+[Health Decreases Quicker - P4]
+800F29A6 FFFF
+
+[Health Increases Quicker - P1]
+800EB2C4 FFFF
+
+[Health Increases Quicker - P2]
+800ED930 FFFF
+
+[Health Increases Quicker - P3]
+800EF728 FFFF
+
+[Health Increases Quicker - P4]
+800F2A04 FFFF
+
+[Infinite Health - P1]
+D0038CF0 1021
+300EB260 0000
+D0038CF0 1021
+300EB262 0000
+
+[Infinite Health - P2]
+D0038CF0 1021
+300ED8CC 0000
+D0038CF0 1021
+300ED8CE 0000
+
+[Infinite Health - P3]
+D0038CF0 1021
+300EF6C4 0000
+D0038CF0 1021
+300EFFC6 0000
+
+[Infinite Health - P4]
+D0038CF0 1021
+300F29A0 0000
+D0038CF0 1021
+300F29A2 0000
+
+[Reverse Controls - P1]
+800EB2C2 FFFF
+
+[Reverse Controls - P2]
+800ED92E FFFF
+
+[Reverse Controls - P3]
+800EF726 FFFF
+
+[Reverse Controls - P4]
+800F2A02 FFFF

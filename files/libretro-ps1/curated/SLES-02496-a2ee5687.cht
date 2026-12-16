@@ -1,0 +1,26 @@
+# Vandal Hearts II (SLES-02496)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vandal%20Hearts%20II%20%28Spain%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Hp Clive]
+801DF2CE 03E7
+801DF2CC 03E7
+
+[Infinite Hp Joshua]
+801DF24E 03E7
+801DF24C 03E7
+
+[Infinite HP Nicola]
+801DF84C 03E7
+801DF84E 03E7
+
+[Infinite Hp Rosaly]
+801DF9CC 03E7
+801DF9CE 03E7
+
+[Infinite Hp Yuri]
+801DF34E 03E7
+801DF34C 03E7

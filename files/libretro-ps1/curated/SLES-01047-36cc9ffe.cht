@@ -1,0 +1,20 @@
+# Men in Black - The Game (SLES-01047)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Men%20in%20Black%20-%20The%20Game%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Health (Player)]
+80007600 800C
+80007602 3C01
+80007604 2BD4
+80007606 8C21
+80007608 0064
+8000760A 2402
+8000760C 0058
+8000760E A022
+80007610 0008
+80007612 03E0
+8002DAC0 1D80
+8002DAC2 0800

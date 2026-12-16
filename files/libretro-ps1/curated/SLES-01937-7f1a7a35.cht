@@ -1,0 +1,41 @@
+# 40 Winks (SLES-01937)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/40%20Winks%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Cheat Menu]
+3007263C 0004
+30072660 0003
+
+[Skip Movies]
+80052D7E 2400
+
+[1-Hit Kill (Castle Boss)]
+D00923F2 0009
+300923F2 0001
+
+[1-Hit Kill (Nightmare Boss)]
+D0090F72 0005
+30090F72 0001
+
+[1-Hit Kill (Nitekap Boss)]
+D0090F72 000F
+30090F72 0001
+
+[1-Hit Kill (Pirate Boss)]
+D00925D2 000A
+300925D2 0001
+
+[1-Hit Kill (Prehistoric Boss)]
+D00908CA 0008
+300908CA 0001
+
+[1-Hit Kill (Space Boss)]
+D0090FD2 0007
+30090FD2 0001
+
+[1-Hit Kill (Underwater Boss)]
+D0093352 0006
+30093352 0001

@@ -1,0 +1,25 @@
+# Streak Hoverboard Racing (SLES-01437)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Streak%20Hoverboard%20Racing%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always condition fine]
+801B5C20 0400
+
+[Have 4999 points Press Select]
+D01BB362 FFFE
+801B5D8C 1387
+
+[Moonjump (on R2)]
+D01BB362 FDFF
+801B52FC FFFF
+
+[Stay in air and have plenty of time to do some marvelous figures]
+D01BB362 FFFE
+80000002 0001
+D01BB362 FFFD
+80000002 0000
+D0000002 0001
+801B52FC 3000

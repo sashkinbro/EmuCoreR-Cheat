@@ -1,0 +1,29 @@
+# Final Fantasy VII (SCES-00868)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20VII%20%28France%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Characters]
+801D3424 0100
+801D3426 0302
+801D3428 0504
+801D342A 0706
+801D342C FF08
+
+[Max AP]
+8009D8F0 86A0
+8009D8F2 0001
+
+[Max EXP]
+8009D8EC 86A0
+8009D8EE 0001
+
+[Max Gold]
+8009D8F4 86A0
+8009D8F6 0001
+
+[Unlimited Items]
+D00E146A FFFF
+800E146A 0000

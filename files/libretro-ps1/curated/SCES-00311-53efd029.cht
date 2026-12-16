@@ -1,0 +1,141 @@
+# MediEvil (SCES-00311)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MediEvil%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always have 7 Pieces of Amber]
+800F828C 0007
+
+[Always have Bust of Mr Shanks]
+800F82AC 0001
+
+[Always have Crucifix]
+800F82A0 0001
+
+[Always have Crucifix Mould]
+800F82A4 0001
+
+[Always have Dragon Armour]
+800F82D0 1000
+
+[Always have Dragon Gem]
+800F82C8 0002
+
+[Always have Safe Key]
+800F82A8 0001
+
+[Always have Sheet Music]
+800F827C 0001
+
+[Always have small sword]
+800F822C 0001
+
+[Axe]
+800F8244 0001
+
+[Broad Sword at 100%]
+800F8230 1000
+
+[Chaos Rune]
+800F8268 0001
+
+[Club at 100%]
+800F8238 1000
+
+[Crossbow]
+800F824C 0064
+
+[Daggers]
+800F8240 0064
+
+[Dragon gem]
+800F82C8 0064
+
+[Drumstick]
+800F8248 0064
+
+[Earth Rune]
+800F826C 0001
+
+[Flame Longbow]
+800F8254 0064
+
+[Full Chalice of Souls]
+800EE9B4 00FF
+
+[Good Lightning]
+800F8264 0001
+800F8284 0001
+
+[Infinite life bottles]
+800F81B0 0960
+800F81B4 0960
+
+[Lightning]
+800F8260 0064
+
+[Longbow]
+800F8250 0064
+
+[Magic Longbow]
+800F8258 0064
+
+[Moon Rune]
+800F8270 0001
+
+[Skull key]
+800F8280 0001
+
+[Spears]
+800F825C 0064
+
+[Time Rune]
+800F8278 0001
+
+[WalkThroughWalls]
+D003EE0C 002B
+8003EE0E 1000
+D003EEBC 0023
+8003EEBE 1000
+D0037450 0002
+80037452 1000
+D0037468 0002
+8003746A 2400
+D0037480 0004
+80037482 2400
+D0037498 0027
+8003749A 2400
+D0036BD0 0065
+80036BD2 2400
+D0036BE0 000F
+80036BE2 2400
+D00449E8 0004
+800449EA 2400
+D0044B20 0094
+80044B22 1000
+D0048694 0019
+80048696 1000
+D00374DC 000E
+800374DE 1000
+D003748C 0008
+8003748E 2400
+
+[Game Won't Start If You Use Codes Below?? - Copper Shield]
+800F82B4 0100
+
+[Game Won't Start If You Use Codes Below?? - Gold Shield]
+800F82CC 0100
+
+[Game Won't Start If You Use Codes Below?? - Shadow Artifact]
+800F8294 1000
+
+[Game Won't Start If You Use Codes Below?? - Silver Shield]
+800F82B8 0100
+
+[Game Won't Start If You Use Codes Below?? - Star rune]
+800F8274 0001
+
+[Game Won't Start If You Use Codes Below?? - Witch Hex]
+800F829C 0100

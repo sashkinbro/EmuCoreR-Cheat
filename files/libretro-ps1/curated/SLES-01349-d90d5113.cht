@@ -1,0 +1,48 @@
+# Mortal Kombat 4 (SLES-01349)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%204%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Ending Movie - Fujin]
+300D9B87 0001
+
+[Unlock Ending Movie - Jarek]
+300D9B85 0001
+
+[Unlock Ending Movie - Jax]
+300D9B82 0001
+
+[Unlock Ending Movie - Johnny Cage]
+300D9B84 0001
+
+[Unlock Ending Movie - Liu Kang]
+300D9B7F 0001
+
+[Unlock Ending Movie - Quan Chi]
+300D9B89 0001
+
+[Unlock Ending Movie - Raiden]
+300D9B7D 0001
+
+[Unlock Ending Movie - Reiko]
+300D9B83 0001
+
+[Unlock Ending Movie - Reptile]
+300D9B80 0001
+
+[Unlock Ending Movie - Scorpion]
+300D9B81 0001
+
+[Unlock Ending Movie - Shinnok]
+300D9B7E 0001
+
+[Unlock Ending Movie - Sonya]
+300D9B8A 0001
+
+[Unlock Ending Movie - Sub Zero]
+300D9B88 0001
+
+[Unlock Ending Movie - Tanya]
+300D9B86 0001

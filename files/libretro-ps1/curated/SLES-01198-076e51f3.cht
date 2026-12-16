@@ -1,0 +1,231 @@
+# Alundra (SLES-01198)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alundra%20%28France%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Hit Kill (Credits To luc-ita For PAL-I Version)]
+D003A3BA 8E54
+8003A3BA AE40
+
+[9 Herbs]
+301EA8D0 0095
+
+[Agathe Crest]
+301EB944 0001
+
+[Ancient Armor]
+301EB88C 0001
+
+[Aqua Cape]
+301EB8E0 0001
+
+[Book Of Elna]
+301EB9A0 0001
+
+[Book Of Runes]
+301EB99C 0001
+
+[Bouquet]
+301EB968 0001
+
+[Broken Armor]
+301EB8C4 0001
+
+[Buy Even Without Money (Credits To luc-ita For PAL-I Version)]
+D0040B3A 1440
+80040B3A 2400
+
+[Charm Boots]
+301EB8B0 0001
+
+[Curious Key]
+301EB9A4 0001
+
+[Diamond Crest]
+301EB950 0001
+
+[Earth Book]
+301EB8F0 0001
+
+[Earth Scroll]
+301EB8EC 0001
+
+[Elevator Key]
+301EB930 0001
+
+[Emerald Crest]
+301EB94C 0001
+
+[Fiend Blade]
+301EB84C 0001
+
+[Fire Book]
+301EB900 0001
+
+[Fire Scroll]
+301EB8FC 0001
+
+[Fire Wand]
+301EB880 0001
+
+[Garnet Crest]
+301EB948 0001
+
+[Have 99 Gilded Falcons]
+301EA83A 0063
+
+[Holy Sword]
+301EB850 0001
+
+[Hunter's Bow]
+301EB854 0001
+
+[Ice Wand]
+301EB878 0001
+
+[Infinite And Max HP (Credits To luc-ita For PAL-I Version)]
+80127D44 0032
+80127D48 0032
+
+[Infinite Money (Version 2.2 or Higher Only)]
+D21EAB7C 00FF
+801EB834 270F
+
+[Iron Flail]
+301EB864 0001
+
+[Jess' Letter]
+301EB970 0001
+
+[Jump In Midair (Credits To luc-ita For PAL-I Version)]
+D0031EC6 1040
+80031EC6 2400
+D0031EC6 1040
+80031EC6 2400
+
+[Leather Armor]
+301EB888 0001
+
+[Legendary Sword]
+301EB848 0001
+
+[Legendary Sword (Alt)]
+301EB860 0001
+
+[Long Boots]
+301EB8A8 0001
+
+[Magic Elixir]
+301EB8D8 0001
+
+[Merman Boots]
+301EB8AC 0001
+
+[Navas Charm]
+301EB918 0001
+
+[No Need For Keys To Open Doors (Credits To luc-ita For PAL-I Version)]
+D004E5CE 04A0
+8004E5CE 1000
+
+[Oaks Ring]
+301EB910 0001
+
+[Olgas Ring]
+301EB90C 0001
+
+[Power Glove]
+301EB92C 0001
+
+[Recover Ring]
+301EB91C 0001
+
+[Refresher]
+301EB920 0001
+
+[Ruby Crest]
+301EB938 0001
+
+[Running Instead Of Walking (Credits To luc-ita For PAL-I Version)]
+D0031F3A 2402
+80031F38 0003
+D00320EE AE02
+800320EE 2400
+
+[Sand Cape]
+301EB8C0 0001
+
+[Sapphire Crest]
+301EB93C 0001
+
+[Secret Pass]
+301EB924 0001
+
+[Silver Armor]
+301EB890 0001
+
+[Spirit Wand]
+301EB85C 0001
+
+[Spring Bean]
+301EB8BC 0001
+
+[Steel Flail]
+301EB868 0001
+
+[Strength Elixir]
+301EB8D4 0001
+
+[Strength Tonic]
+301EB8E4 0001
+
+[Super Bracelet]
+301EB914 0001
+
+[The Bomb]
+301EB8CC 0001
+
+[The Bow]
+301EB858 0001
+
+[Topaz Crest]
+301EB940 0001
+
+[Tree Gem]
+301EB974 0001
+
+[Untouchable (Credits To luc-ita For PAL-I Version)]
+80127EFC 0078
+D00385F6 104D
+800385F6 2400
+D00389EA 1080
+800389EA 1000
+
+[Water Book]
+301EB8F8 0001
+
+[Water Scroll]
+301EB8F4 0001
+
+[Wind Book]
+301EB908 0001
+
+[Wind Scroll]
+301EB904 0001
+
+[Wonder Essence]
+301EB8DC 0001
+
+[Zolist's Stone]
+301EB978 0001
+
+[(Arme Non Utilisée) Unusable Flail]
+301EB86C 0001
+
+[(Arme Non Utilisée) Unusable Flail 2]
+301EB870 0001
+
+[(Arme Non Utilisée) Unusable Wand]
+301EB87C 0001

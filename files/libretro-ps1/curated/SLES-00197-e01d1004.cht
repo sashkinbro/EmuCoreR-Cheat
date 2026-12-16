@@ -1,0 +1,56 @@
+# Galaxy Fight (SLES-00197)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Galaxy%20Fight%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Camera modifier - Default camera (Press Select & Triangle Pad 2) (ROM-Version 2.2 or higher required)]
+D0046894 EFFE
+80061A54 0B00
+
+[Camera modifier - Pan camera (Press Select & Up/Down Pad 2) (ROM-Version 2.2 or higher required)]
+D0046894 FFEE
+11061A54 0100
+D0046894 FFBE
+10061A54 0100
+
+[Freeze stopwatch - Off (Press Select & R2) (ROM-Version 2.0 or higher required)]
+D0046872 FDFE
+8005BA54 FFF2
+
+[Freeze stopwatch - On (Press Select & R1) (ROM-Version 2.0 or higher required)]
+D0046872 F7FE
+8005BA54 0000
+
+[HyperMode background - Off (Press Select & L2 Pad 2) (ROM-Version 2.0 or higher required)]
+D0046894 FEFE
+3005A718 0023
+
+[HyperMode background - On (Press Select & L1 Pad 2) (ROM-Version 2.0 or higher required)]
+D0046894 FBFE
+3005A718 0021
+
+[HyperMode game - Off (Press Select & L2) (ROM-Version 2.0 or higher required)]
+D0046872 FEFE
+3001C70C 0005
+
+[HyperMode game - On (Press Select & L1) (ROM-Version 2.0 or higher required)]
+D0046872 FBFE
+3001C70C 0000
+
+[MoonJump - Off (Press Select & Right) (ROM-Version 2.0 or higher required)]
+D0046872 FFDE
+30053704 0003
+
+[MoonJump - On (Press Select & Left) (ROM-Version 2.0 or higher required)]
+D0046872 FF7E
+30053704 0000
+
+[SlowMotion - Off (Press Select & Right Pad 2) (ROM-Version 2.0 or higher required)]
+D0046894 FFDE
+8001AF44 FFFF
+
+[SlowMotion - On (Press Select & Left Pad 2) (ROM-Version 2.0 or higher required)]
+D0046894 FF7E
+8001AF44 0000

@@ -1,0 +1,22 @@
+# Galerians (SLES-02330)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Galerians%20%28Germany%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hyper Modus - An (Drücke R1 Pad2)]
+D01E2E26 F7FF
+30175160 0000
+
+[Hyper Modus - Aus (Druecke R2 Pad2)]
+D01E2E26 FDFF
+30175160 0005
+
+[Slow Motion - An (Druecke L1 Pad2)]
+D01E2E26 FBFF
+8017DD64 0000
+
+[Slow Motion - Aus (Drücke L2 Pad2)]
+D01E2E26 FEFF
+8017DD64 FFFF

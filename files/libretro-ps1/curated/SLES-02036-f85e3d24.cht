@@ -1,0 +1,138 @@
+# Star Wars - Episode I - Die dunkle Bedrohung (SLES-02036)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Episode%20I%20-%20Die%20dunkle%20Bedrohung%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Captain Panaka - Habe Blastergewehr mit Unendlich Munition]
+300B8A80 0064
+
+[Captain Panaka - Habe Laserschwert]
+300B8A7C 0001
+
+[Captain Panaka - Habe leichten Repetierblaster mit Unendlich Munition]
+300B8A84 0064
+
+[Captain Panaka - Habe Naboo Blastergewehr mit Unendlich Munition]
+300B8AA4 0064
+
+[Captain Panaka - Habe Protonenraketenwerfer mit Unendlich Munition]
+300B8A88 0064
+
+[Captain Panaka - Habe schweren Blaster R-65 mit Unendlich Munition]
+300B8AA0 0064
+
+[Captain Panaka - Habe Unendlich Blitzgranaten]
+300B8A94 0064
+
+[Captain Panaka - Habe Unendlich Droidenparalysator-Energie]
+300B8A9C 0001
+
+[Captain Panaka - Habe Unendlich Gunganische Energiekugeln]
+300B8A90 0064
+
+[Captain Panaka - Habe Unendlich Thermaldetonatoren]
+300B8A8C 0064
+
+[Captain Panaka - Unendlich Lebensenergie]
+300B8A68 0064
+
+[Königin Amidala - Habe Blastergewehr mit Unendlich Munition]
+300B8ACC 0064
+
+[Königin Amidala - Habe Laserschwert]
+300B8AC8 0001
+
+[Königin Amidala - Habe leichten Repetierblaster mit Unendlich Munition]
+300B8AD0 0064
+
+[Königin Amidala - Habe Naboo-Blaster mit Unendlich Munition]
+300B8AF0 0064
+
+[Königin Amidala - Habe Protonenraketenwerfer mit Unendlich Munition]
+300B8AD4 0064
+
+[Königin Amidala - Habe schweren Blaster R-65 mit Unendlich Munition]
+300B8AEC 0064
+
+[Königin Amidala - Habe Unendlich Blitzgranaten]
+300B8AE0 0064
+
+[Königin Amidala - Habe Unendlich Droidenparalysator-Energie]
+300B8AE8 0001
+
+[Königin Amidala - Habe Unendlich Gunganische Energiekugeln]
+300B8ADC 0064
+
+[Königin Amidala - Habe Unendlich Thermaldetonatoren]
+300B8AD8 0064
+
+[Königin Amidala - Unendlich Lebensenergie]
+300B8AB4 0064
+
+[Obi-Wan Kenobi - Habe Blastergewehr mit Unendlich Munition]
+300B89E8 0064
+
+[Obi-Wan Kenobi - Habe Laserschwert]
+300B89E4 0001
+
+[Obi-Wan Kenobi - Habe leichten Repetierblaster mit Unendlich Munition]
+300B89EC 0064
+
+[Obi-Wan Kenobi - Habe Naboo-Blaster mit Unendlich Munition]
+300B8A0C 0064
+
+[Obi-Wan Kenobi - Habe Protonenraketenwerfer mit Unendlich Munition]
+300B89F0 0064
+
+[Obi-Wan Kenobi - Habe schweren Blaster R-65 mit Unendlich Munition]
+300B8A08 0064
+
+[Obi-Wan Kenobi - Habe Unendlich Blitzgranaten]
+300B89FC 0064
+
+[Obi-Wan Kenobi - Habe Unendlich Droidenparalysator-Energie]
+300B8A04 0001
+
+[Obi-Wan Kenobi - Habe Unendlich Gunganische Energiekugeln]
+300B89F8 0064
+
+[Obi-Wan Kenobi - Habe Unendlich Thermaldetonatoren]
+300B89F4 0064
+
+[Obi-Wan Kenobi - Unendlich Lebensenergie]
+300B89D0 0064
+
+[Qui-Gon Jinn - Habe Blastergewehr mit Unendlich Munition]
+300B8A34 0064
+
+[Qui-Gon Jinn - Habe Laserschwert]
+300B8A30 0001
+
+[Qui-Gon Jinn - Habe leichten Repetierblaster mit Unendlich Munition]
+300B8A38 0064
+
+[Qui-Gon Jinn - Habe Naboo-Blaster mit Unendlich Munition]
+300B8A58 0064
+
+[Qui-Gon Jinn - Habe Protonenraketenwerfer mit Unendlich Munition]
+300B8A3C 0064
+
+[Qui-Gon Jinn - Habe schweren Blaster R-65 mit Unendlich Munition]
+300B8A54 0064
+
+[Qui-Gon Jinn - Habe Unendlich Blitzgranaten]
+300B8A48 0064
+
+[Qui-Gon Jinn - Habe Unendlich Droidenparalysator-Energie]
+300B8A50 0001
+
+[Qui-Gon Jinn - Habe Unendlich Gunganische Energiekugeln]
+300B8A44 0064
+
+[Qui-Gon Jinn - Habe Unendlich Thermaldetonatoren]
+300B8A40 0064
+
+[Qui-Gon Jinn - Unendlich Lebensenergie]
+300B8A1C 0064

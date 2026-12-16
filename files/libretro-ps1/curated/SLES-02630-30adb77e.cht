@@ -1,0 +1,21 @@
+# Army Men - Sarge's Heroes (SLES-02630)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Army%20Men%20-%20Sarge%27s%20Heroes%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite ammo (Boot Camp)]
+80142FD6 03E7
+80142E76 03E7
+80143086 03E7
+80142F26 03E7
+80143136 03E7
+80153296 270F
+
+[Army Men Air Attack Demo - Infinite bombs]
+30196AF4 0064
+
+[Army Men Air Attack Demo - Infinite missiles]
+30196B24 0064
+30196B54 0064

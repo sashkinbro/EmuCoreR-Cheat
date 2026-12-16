@@ -1,0 +1,54 @@
+# ECW Hardcore Revolution (SLES-02535)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/ECW%20Hardcore%20Revolution%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Player 1 - Can't be pinned]
+D0039258 01A0
+800E0E74 0000
+
+[Player 1 - Infinite health]
+D0039258 01A0
+800E0EEE 0000
+
+[Player 1 - Infinite time out of ring]
+D0039258 01A0
+800E0DE4 03C0
+
+[Player 1 - No health]
+D0039258 01A0
+800E0EEE 00FF
+
+[Player 1 - Quick Countout on P2 (Press Select)]
+D00C7148 0100
+800E2C5C 0000
+
+[Player 1 - Quick Pin on P2 (Press X)]
+D00C7148 0040
+800E2CEC 0086
+
+[Player 2 - Can't be pinned]
+D0039258 01A0
+800E2CEC 0000
+
+[Player 2 - Infinite health]
+D0039258 01A0
+800E2D66 0000
+
+[Player 2 - Infinite time out of ring]
+D0039258 01A0
+800E2C5C 03C0
+
+[Player 2 - No health]
+D0039258 01A0
+800E2D66 00FF
+
+[Player 2 - Quick Countout on P1 (Press Select)]
+D00C7154 0100
+800E0DE4 0000
+
+[Player 2 - Quick Pin on P1 (Press X)]
+D00C7154 0040
+800E0E74 0086

@@ -1,0 +1,60 @@
+# LEGO Rock Raiders (SLES-01690)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/LEGO%20Rock%20Raiders%20%28Europe%29%20%28Rev%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Invulnerable - on foot]
+8003C8FE 1000
+8003D762 1000
+
+[Jump energy always full]
+800370A2 2400
+
+[Jump in mid-air]
+80036FBA 2400
+
+[On pick up each object has maximum quantity - on foot]
+800617BE 2400
+8006180E 2400
+8006185E 2400
+80061A46 2400
+80061772 2400
+8006172E 2400
+800616EA 2400
+800619D2 2402
+800619D0 03E7
+800619C2 2402
+800619C0 03E7
+80061976 2402
+80061974 03E7
+80061986 2402
+80061984 03E7
+800365D2 2402
+800365D0 03E7
+800365E2 2402
+800365E0 03E7
+80061A08 2402
+80061A08 03E7
+80061A1A 2402
+80061A18 03E7
+
+[Rapid Fire - press repeatedly]
+8004CE7E 2400
+
+[Shoot even without ammo]
+8004CB1A 2400
+
+[Skip warning, DDI logo and intro video]
+800525CE 1000
+8005280A 2400
+800527F2 2400
+8001006C 1000
+
+[Timer stopped]
+80026ED6 2400
+
+[You don't need stones to build]
+800668EA 2400

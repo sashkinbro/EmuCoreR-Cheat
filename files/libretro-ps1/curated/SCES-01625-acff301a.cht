@@ -1,0 +1,57 @@
+# G-Police - Weapons of Justice (SCES-01625)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/G-Police%20-%20Weapons%20of%20Justice%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Open all database]
+80040174 03FF
+8004017C 00FF
+80040184 7FFF
+8004018C FFFF
+8004018E 0003
+80040194 FFFF
+80040196 0003
+8004019C FFFF
+8004019E 0003
+800401A4 FFFF
+800401A6 0003
+800401AC FFFF
+800401AE 0003
+
+[Armoured Vehicle Car - Infinite ammo]
+80117410 0063
+8011740C 0063
+
+[Infinite - Ammo]
+800B51A0 0063
+800B51A4 0063
+800B51A8 0063
+800B51AC 0063
+800B51B0 0063
+800B51B4 0063
+800B51B8 0063
+800B51BC 0063
+800B51C4 0063
+800B51DC 0063
+800B51E0 0063
+800B51F4 0063
+800B51F8 0063
+800B51FC 0063
+800B51E4 0063
+800B51E8 0063
+
+[Infinite - Ammo (Alt)]
+80125610 0009
+80125618 0009
+80125614 0063
+8012560C 0063
+
+[Infinite - Ammo (Alt 2)]
+800E7140 001E
+800E7134 001E
+800E7138 001E
+800E7144 0009
+800E7130 0064
+800E713C 0009

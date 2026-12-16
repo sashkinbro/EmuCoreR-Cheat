@@ -1,0 +1,14 @@
+# In Cold Blood (SCES-02149)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/In%20Cold%20Blood%20%28Europe%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Dumb Enemies - Off (Press Select & L1 Pad 2) (ROM-Version 2.0 or higher required)]
+D01D5252 FEFE
+80045E06 0C01
+
+[Dumb Enemies - On (Press Select & L2 Pad 2) (ROM-Version 2.0 or higher required)]
+D01D5252 FBFE
+80045E06 3400

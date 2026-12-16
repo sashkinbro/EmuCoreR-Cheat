@@ -1,0 +1,26 @@
+# Ghoul Panic (SCES-02543)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ghoul%20Panic%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D01D4B04 0010
+801D4B04 0000
+D01EB44C 0001
+801EB44C 0000
+
+[Inf. Ammo (P1)]
+801F19FA 00FF
+
+[Inf. Ammo (P2)]
+801F1A50 00FF
+
+[Inf. HP (P2)]
+801F1A22 00B4
+
+[Infinite Hearts Player 1 & 2 In Adventure Mode]
+801F19CE 00B4
+801F1A22 00B4

@@ -1,0 +1,52 @@
+# Legacy of Kain - Soul Reaver (SLES-02027)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Legacy%20of%20Kain%20-%20Soul%20Reaver%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All abilities cost zero]
+8007B34E 2403
+8007AFE6 A080
+8007BCF2 A780
+
+[Almost always being able to shift realm]
+800A4A16 2400
+800A4A2E 2400
+
+[Always full of energy]
+800A4F52 1000
+800A5232 1000
+800A5276 1000
+800A4C92 1000
+800A5046 2400
+800A505E 1000
+800A740E 1000
+
+[Don't lose altitude when gliding]
+800AD64C FFFF
+
+[Have all abilities]
+800D04D8 FFBF
+
+[Have all glyphs]
+800D04DA 03FF
+
+[Have maximum power bar]
+300D5DA4 0004
+
+[Infinite magic]
+800D5DBC 03E7
+
+[Low gravity when jumping]
+800ABFF4 FFFC
+800ABF38 FFFC
+800A18A8 FFFC
+
+[Super jump]
+800ABFFC 0134
+800ABF40 0134
+800A18B8 0134
+
+[Take weapons anywhere/from a long distance]
+800A3BB2 2400

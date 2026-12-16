@@ -1,0 +1,140 @@
+# Speed Freaks (SCES-01763)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Speed%20Freaks%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D001AFC8 0010
+8001AFC8 FFF0
+D0064780 0001
+80064780 0000
+
+[Auto drive]
+D0073202 1451
+80073202 2400
+D0072EDE 2405
+80072EDC 0008
+
+[No need of energy to use turbo]
+D008E6D2 1040
+8008E6D2 2400
+D008EB0A 0441
+8008EB0A 1000
+
+[Only one lap to finish each race (visually the total laps to do does not change)]
+D0071EF4 6422
+80071EF4 0001
+D0071EF6 0C00
+80071EF6 2402
+
+[Opponents don't move]
+D00D7C7E AE82
+800D7C7E AE80
+
+[Opponents don't move (Alternate code - Read notes)]
+D0072F66 2405
+80072F64 0000
+
+[Take items anywhere and hit anywhere - player and NPC]
+D00AD1F6 1040
+800AD1F6 2400
+
+[Camera Distance Modifier - Change distance (Press Select & Up / Down) (ROM-Version 2.2 or higher required)]
+D00EDC42 FFEE
+110B2F40 0400
+D00EDC42 FFBE
+100B2F40 0400
+
+[Camera Distance Modifier - Default (Press Select & Circle)]
+D00EDC42 DFFE
+800B2F40 0400
+
+[Drive Through Walls - Off (Press Select & Right)]
+D00EDC42 FFDE
+800910CA 0C00
+
+[Drive Through Walls - On (Press Select & Left)]
+D00EDC42 FF7E
+800910CA 3400
+
+[Slow Motion - Off (Press Select & L2)]
+D00EDC42 FEFE
+80031C90 0001
+
+[Slow Motion - On (Press Select & L1)]
+D00EDC42 FBFE
+80031C90 0000
+
+[Time Attack - Balloons & hang gliders frozen]
+D00199B8 1021
+800199B8 0021
+
+[Time Attack - Timer 00:00]
+D009324C 0001
+8009324C 0000
+
+[Time Trial-League 1 - Track 1 - Infinite Boost]
+80150D74 1000
+80151CF8 1000
+
+[Time Trial-League 1 - Track 2 - Infinite Boost]
+80155F54 1000
+80156ED8 1000
+
+[Time Trial-League 1 - Track 3 - Infinite Boost]
+8015BA34 1000
+8015C9B8 1000
+
+[Time Trial-League 1 - Track 4 - Infinite Boost]
+80161200 1000
+80162184 1000
+
+[Time Trial-League 2 - Track 1 - Infinite Boost]
+8016EED8 1000
+8016FE5C 1000
+
+[Time Trial-League 2 - Track 2 - Infinite Boost]
+80155C68 1000
+80156BEC 1000
+
+[Time Trial-League 2 - Track 3 - Infinite Boost]
+80159360 1000
+8015A2E4 1000
+
+[Tournament-League 1 - Track 1 - Infinite Boost]
+801505B8 1000
+8015153C 1000
+
+[Tournament-League 1 - Track 1 - Start On Last Lap]
+80150594 0005
+
+[Tournament-League 1 - Track 2 - Infinite Boost]
+80155798 1000
+8015671C 1000
+
+[Tournament-League 1 - Track 2 - Start On Last Lap]
+80155774 0005
+
+[Tournament-League 1 - Track 3 - Infinite Boost]
+8015B278 1000
+8015C1FC 1000
+
+[Tournament-League 1 - Track 3 - Start On Last Lap]
+8015B254 0005
+
+[Tournament-League 1 - Track 4 - Infinite Boost]
+80160A44 1000
+801619C8 1000
+
+[Tournament-League 1 - Track 4 - Start On Last Lap]
+80160A20 0005
+
+[Tournament-League 2 - Track 1 - Infinite Boost]
+8016E71C 1000
+8016F6A0 1000
+
+[Tournament-League 2 - Track 1 - Start On Last Lap]
+8016E6F8 0005

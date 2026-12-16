@@ -1,0 +1,44 @@
+# Mortal Kombat Trilogy (SLES-02509)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%20Trilogy%20%28Europe%29%20%28Midway%20Classics%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Collision Boxes]
+8003C7A4 0001
+
+[Enable/Disable Fatality Darkness]
+D00BA594 1100
+800327EC FF80
+D00BA594 4100
+800327EC 0000
+
+[Level Select Enabled]
+8003C97C 0001
+
+[Player 1 Free Movement]
+D0032138 06E0
+80032138 0758
+
+[Player 2 Free Movement]
+D00322B0 06E0
+800322B0 0758
+
+[Select: Disable Hyper Mode (Both Players) Select+L1: Enable Hyper Mode (Both Players) Select+R1: Enable Hyper Mode 2 (Both Players)]
+D00BA594 0100
+80053C40 000C
+D00BA594 0104
+80053C40 0000
+D00BA594 0108
+80053C40 0008
+
+[Walk Through Each Other]
+D00BA594 2000
+80032424 0030
+D00BA596 2000
+80032424 0030
+D00BA594 8000
+80032424 0030
+D00BA596 8000
+80032424 0030

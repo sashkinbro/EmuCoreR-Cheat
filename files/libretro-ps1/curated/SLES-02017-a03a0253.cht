@@ -1,0 +1,45 @@
+# 4x4 World Trophy (SLES-02017)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/4x4%20World%20Trophy%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Checkpoint Time]
+800330EC 0000
+800330EE 0000
+
+[Extreme Speed Mode]
+30014B6E 0042
+
+[Hide All HUD]
+80039074 1000
+
+[Hide Minimap]
+8003905E 1000
+
+[Invisible Opponent Vehicles]
+800240FA 1000
+
+[Invisible Player Vehicle]
+80023976 1000
+
+[Opponents Don't Move]
+800130BE 1000
+
+[Play With 'CHNZ' Leftover Texture]
+3007ED24 0001
+
+[Player 2 Controlled By CPU]
+3007DE60 0000
+
+[Press L1+X To Win The Race]
+E0094450 0044
+E009425C 0000
+3007EB20 0001
+E0094450 0044
+E009425C 0000
+3007E230 0001
+
+[Stupid AI]
+80037BC2 2400

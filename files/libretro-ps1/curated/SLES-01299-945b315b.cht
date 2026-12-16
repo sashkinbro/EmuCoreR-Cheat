@@ -1,0 +1,140 @@
+# Gex - Deep Cover Gecko (SLES-01299)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gex%20-%20Deep%20Cover%20Gecko%20%28Europe%29%20%28En%2CEs%2CIt%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite lives]
+800A2ACE 0005
+
+[Infinite health]
+800AB0B0 0005
+
+[English - Debug menu]
+D00A15FE FFFE
+800A497E 0008
+
+[English - Every butterfly gives a life]
+800467A2 2400
+800467B2 2400
+
+[English - GodMode]
+80073F02 1000
+
+[English - Jump in midair]
+8007D370 0200
+
+[English - Moonjump]
+80080210 FFFF
+80080212 3C02
+80080214 FFFF
+80080216 3442
+
+[English - Skip EIDOS logo]
+D00971CC 455C
+800971CC 0000
+
+[English - Skip intro video]
+D0097214 495C
+80097214 0000
+
+[English - Take bonus coins and paw coins anywhere]
+8005DFA8 7833
+8005DFAA 0801
+8005D3A6 2400
+8005D490 2000
+8005D492 0800
+8005D494 1140
+8005D496 0002
+80008000 102A
+80008002 0047
+80008004 013C
+80008006 96FB
+80008008 8300
+8000800A 3B61
+8000800C 0003
+8000800E 1020
+80008010 0000
+80008012 0000
+80008014 7526
+80008016 0801
+80008018 0000
+8000801A 0000
+8000801C 7528
+8000801E 0801
+80008020 102B
+80008022 0083
+
+[English - Take butterflies anywhere]
+8004672E 2400
+8004676A 2400
+80046736 2400
+8004674A 2400
+
+[English - You don't need remotes to play levels]
+80066DDE 2400
+
+[Italian & Spanish - Debug menu]
+D00A18AA FFFE
+800A4BBE 0008
+
+[Italian & Spanish - Every butterfly gives a life]
+8004679A 2400
+800467AA 2400
+
+[Italian & Spanish - GodMode]
+80073EFA 1000
+
+[Italian & Spanish - Jump in midair]
+8007D368 0200
+
+[Italian & Spanish - Moonjump]
+80080208 FFFF
+8008020A 3C02
+8008020C FFFF
+8008020E 3442
+
+[Italian & Spanish - Skip EIDOS logo]
+D00971C4 455C
+800971C4 0000
+
+[Italian & Spanish - Skip intro video]
+D009720C 495C
+8009720C 0000
+
+[Italian & Spanish - Take bonus coins and paw coins anywhere]
+8005DFA0 7833
+8005DFA2 0801
+8005D39E 2400
+8005D488 2000
+8005D48A 0800
+8005D48C 1140
+8005D48E 0002
+80008000 102A
+80008002 0047
+80008004 013C
+80008006 96FB
+80008008 8300
+8000800A 3B61
+8000800C 0003
+8000800E 1020
+80008010 0000
+80008012 0000
+80008014 7524
+80008016 0801
+80008018 0000
+8000801A 0000
+8000801C 7526
+8000801E 0801
+80008020 102B
+80008022 0083
+
+[Italian & Spanish - Take butterflies anywhere]
+80046726 2400
+80046762 2400
+8004672E 2400
+80046742 2400
+
+[Italian & Spanish - You don't need remotes to play levels]
+80066DD6 2400

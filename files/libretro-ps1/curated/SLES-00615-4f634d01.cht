@@ -1,0 +1,13 @@
+# Lifeforce Tenka (SLES-00615)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Lifeforce%20Tenka%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite - Ammo]
+80059A64 0063
+80059A68 0063
+80059A72 0009
+80059A70 0007
+80059A6E 0007

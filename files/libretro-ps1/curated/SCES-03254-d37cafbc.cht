@@ -1,0 +1,22 @@
+# Liberogrande International (SCES-03254)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Liberogrande%20International%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Extra Players ROM-Version 2.2 or higher required]
+50000502 0000
+800E4B08 0101
+
+[Unlock all Challenges ROM-Version 2.2 or higher required]
+5000031A 0000
+800C4850 03FF
+
+[P1 - Scores 99 goals]
+800BAA18 0063
+800BA9F8 0063
+
+[P2 - Scores 99 goals]
+800BAA60 0063
+800BAA40 0063

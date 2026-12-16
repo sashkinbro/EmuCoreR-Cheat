@@ -1,0 +1,64 @@
+# 007 Racing (SLES-03357)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/007%20Racing%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Munition nimmt zu (Note 1)]
+D00C1CA0 1023
+300C1CA0 0020
+
+[Schilde nehmen zu (Note 1)]
+D00C1C34 1023
+300C1C34 0020
+
+[Ausbruch - Mission & Video freigeschaltet]
+3003DA95 0001
+
+[Überfall - Mission & Video freigeschaltet]
+3003DA90 0001
+
+[Download - Mehr Zeit]
+D00EA5F8 0008
+300EA5F8 0000
+
+[Download - Mission & Video freigeschaltet]
+3003DA97 0001
+
+[Dschungel - Mehr Zeit]
+D00DA848 000A
+300DA848 0000
+
+[Dschungel - Mission & Video freigeschaltet]
+3003DA92 0001
+
+[Flucht - Mission & Video freigeschaltet]
+3003DA94 0001
+
+[Flussrennen - Mission & Video freigeschaltet]
+3003DA96 0001
+
+[Hindernis - Mission & Video freigeschaltet]
+3003DA91 0001
+
+[Hindernis - Unendlich Laser]
+D005E9C4 0070
+3005E9C4 0078
+
+[Kraftprobe - Mission & Video freigeschaltet]
+3003DA99 0001
+
+[Luftangriff - Mehr Zeit]
+D000D778 00BC
+3000D778 0000
+
+[Luftangriff - Mission & Video freigeschaltet]
+3003DA93 0001
+
+[Untertauchen - Mehr Zeit (Drücke L2)]
+D003C20A FEFF
+30061E5C 00FF
+
+[Untertauchen - Mission & Video freigeschaltet]
+3003DA98 0001

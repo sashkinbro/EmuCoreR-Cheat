@@ -1,0 +1,26 @@
+# Shrek Treasure Hunt (SLES-03996)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Shrek%20Treasure%20Hunt%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always invulnerable]
+D00365CE 1040
+800365CE 2400
+D00366A8 FFFF
+800366A8 0095
+D00366AA 2442
+800366AA 2402
+
+[Jump higher]
+D0033F90 002A
+80033F90 004A
+80033FC4 002A
+80033FC4 004A
+
+[Take collectibles anywhere]
+D002D23C 0054
+8002D23C 0022
+D002D23E 0440
+8002D23E 1000

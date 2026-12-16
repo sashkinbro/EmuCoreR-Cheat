@@ -1,0 +1,1541 @@
+# Worms Armageddon (SLES-02331)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Worms%20Armageddon%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ausbildung - SuddenDeath-Timer eingefroren]
+8019D020 2312
+
+[PAL2NTSC]
+D0030B44 0008
+80030B42 0040
+
+[Unendlich Energie alle Spieler]
+D004C516 AC87
+8004C514 0000
+
+[Unendlich Missionszeit]
+D0086EA0 0015
+80086E9C 000D
+
+[Unendlich Zeit für P1 / Zeitraffer für Gegner]
+D01506AC 0000
+80086E48 000D
+D01506AC 0001
+80086E48 FF00
+
+[Y-Fix]
+8003197C 0000
+
+[Habe Waffe & unendlich Munition - Alte Frau]
+3014BCBC 000B
+
+[Habe Waffe & unendlich Munition - Alte Frau (Alt)]
+3014BED4 000B
+
+[Habe Waffe & unendlich Munition - Alte Frau (Alt 2)]
+3014C0EC 000B
+
+[Habe Waffe & unendlich Munition - Aquaschaf]
+3014BC58 000B
+
+[Habe Waffe & unendlich Munition - Aquaschaf (Alt)]
+3014BE70 000B
+
+[Habe Waffe & unendlich Munition - Aquaschaf (Alt 2)]
+3014C088 000B
+
+[Habe Waffe & unendlich Munition - Armageddon]
+3014BCC8 000B
+
+[Habe Waffe & unendlich Munition - Armageddon (Alt)]
+3014BEE0 000B
+
+[Habe Waffe & unendlich Munition - Armageddon (Alt 2)]
+3014C0F8 000B
+
+[Habe Waffe & unendlich Munition - Atomtest]
+3014BCC4 000B
+
+[Habe Waffe & unendlich Munition - Atomtest (Alt)]
+3014BEDC 000B
+
+[Habe Waffe & unendlich Munition - Atomtest (Alt 2)]
+3014C0F4 000B
+
+[Habe Waffe & unendlich Munition - Aufgabe]
+3014BCD0 000B
+
+[Habe Waffe & unendlich Munition - Aufgabe (Alt)]
+3014BEE8 000B
+
+[Habe Waffe & unendlich Munition - Aufgabe (Alt 2)]
+3014C100 000B
+
+[Habe Waffe & unendlich Munition - Banane]
+3014BC18 000B
+
+[Habe Waffe & unendlich Munition - Banane (Alt)]
+3014C048 000B
+
+[Habe Waffe & unendlich Munition - Bazooka]
+3014BD08 000B
+
+[Habe Waffe & unendlich Munition - Bazooka (Alt)]
+3014BF20 000B
+
+[Habe Waffe & unendlich Munition - Bazooka (Alt 2)]
+3014C138 000B
+
+[Habe Waffe & unendlich Munition - BEnane]
+3014BE30 000B
+
+[Habe Waffe & unendlich Munition - Bohrer]
+3014BC74 000B
+
+[Habe Waffe & unendlich Munition - Bohrer (Alt)]
+3014BE8C 000B
+
+[Habe Waffe & unendlich Munition - Bohrer (Alt 2)]
+3014C0A4 000B
+
+[Habe Waffe & unendlich Munition - Bombenteppich]
+3014BCB4 000B
+
+[Habe Waffe & unendlich Munition - Bombenteppich (Alt)]
+3014BECC 000B
+
+[Habe Waffe & unendlich Munition - Bombenteppich (Alt 2)]
+3014C0E4 000B
+
+[Habe Waffe & unendlich Munition - Briefbombe]
+3014BC64 000B
+
+[Habe Waffe & unendlich Munition - Briefbombe (Alt)]
+3014BE7C 000B
+
+[Habe Waffe & unendlich Munition - Briefbombe (Alt 2)]
+3014C094 000B
+
+[Habe Waffe & unendlich Munition - Bungee]
+3014BC88 000B
+
+[Habe Waffe & unendlich Munition - Bungee (Alt)]
+3014BEA0 000B
+
+[Habe Waffe & unendlich Munition - Bungee (Alt 2)]
+3014C0B8 000B
+
+[Habe Waffe & unendlich Munition - Cluster-Bombe]
+3014BC14 000B
+
+[Habe Waffe & unendlich Munition - Cluster-Bombe (Alt)]
+3014BE2C 000B
+
+[Habe Waffe & unendlich Munition - Cluster-Bombe (Alt 2)]
+3014C044 000B
+
+[Habe Waffe & unendlich Munition - Drachenball]
+3014BC38 000B
+
+[Habe Waffe & unendlich Munition - Drachenball (Alt)]
+3014C068 000B
+
+[Habe Waffe & unendlich Munition - DrachenBEll]
+3014BE50 000B
+
+[Habe Waffe & unendlich Munition - Dynamit]
+3014BC48 000B
+
+[Habe Waffe & unendlich Munition - Dynamit (Alt)]
+3014BE60 000B
+
+[Habe Waffe & unendlich Munition - Dynamit (Alt 2)]
+3014C078 000B
+
+[Habe Waffe & unendlich Munition - Einfrieren]
+3014BCD8 000B
+
+[Habe Waffe & unendlich Munition - Einfrieren (Alt)]
+3014BEF0 000B
+
+[Habe Waffe & unendlich Munition - Einfrieren (Alt 2)]
+3014C108 000B
+
+[Habe Waffe & unendlich Munition - Erdbeben]
+3014BC20 000B
+
+[Habe Waffe & unendlich Munition - Erdbeben (Alt)]
+3014BE38 000B
+
+[Habe Waffe & unendlich Munition - Erdbeben (Alt 2)]
+3014C050 000B
+
+[Habe Waffe & unendlich Munition - Esel]
+3014BCC0 000B
+
+[Habe Waffe & unendlich Munition - Esel (Alt)]
+3014BED8 000B
+
+[Habe Waffe & unendlich Munition - Esel (Alt 2)]
+3014C0F0 000B
+
+[Habe Waffe & unendlich Munition - Fallschirm]
+3014BC8C 000B
+
+[Habe Waffe & unendlich Munition - Fallschirm (Alt)]
+3014BEA4 000B
+
+[Habe Waffe & unendlich Munition - Fallschirm (Alt 2)]
+3014C0BC 000B
+
+[Habe Waffe & unendlich Munition - Flammenfaust]
+3014BC34 000B
+
+[Habe Waffe & unendlich Munition - Flammenfaust (Alt)]
+3014C064 000B
+
+[Habe Waffe & unendlich Munition - Gewehr]
+3014BC24 000B
+
+[Habe Waffe & unendlich Munition - Gewehr (Alt)]
+3014BE4C 000B
+
+[Habe Waffe & unendlich Munition - Gewehr (Alt 2)]
+3014C054 000B
+
+[Habe Waffe & unendlich Munition - Granate]
+3014BD1C 000B
+
+[Habe Waffe & unendlich Munition - Granate (Alt)]
+3014BF34 000B
+
+[Habe Waffe & unendlich Munition - Granate (Alt 2)]
+3014C14C 000B
+
+[Habe Waffe & unendlich Munition - Heilige Granate]
+3014BC9C 000B
+
+[Habe Waffe & unendlich Munition - Heilige Granate (Alt)]
+3014BEB4 000B
+
+[Habe Waffe & unendlich Munition - Heilige Granate (Alt 2)]
+3014C0CC 000B
+
+[Habe Waffe & unendlich Munition - Heilsarmee]
+3014BCA0 000B
+
+[Habe Waffe & unendlich Munition - Heilsarmee (Alt)]
+3014BEB8 000B
+
+[Habe Waffe & unendlich Munition - Heilsarmee (Alt 2)]
+3014C0D0 000B
+
+[Habe Waffe & unendlich Munition - Jetpack]
+3014BCE0 000B
+
+[Habe Waffe & unendlich Munition - Jetpack (Alt)]
+3014BEF8 000B
+
+[Habe Waffe & unendlich Munition - Jetpack (Alt 2)]
+3014C110 000B
+
+[Habe Waffe & unendlich Munition - Kamikaze]
+3014BC3C 000B
+
+[Habe Waffe & unendlich Munition - Kamikaze (Alt)]
+3014BE54 000B
+
+[Habe Waffe & unendlich Munition - Kamikaze (Alt 2)]
+3014C06C 000B
+
+[Habe Waffe & unendlich Munition - Kamikaze-Bomber]
+3014BC40 000B
+
+[Habe Waffe & unendlich Munition - Kamikaze-Bomber (Alt)]
+3014BE58 000B
+
+[Habe Waffe & unendlich Munition - Kamikaze-Bomber (Alt 2)]
+3014C070 000B
+
+[Habe Waffe & unendlich Munition - Lötlampe]
+3014BC70 000B
+
+[Habe Waffe & unendlich Munition - Lötlampe (Alt)]
+3014BE88 000B
+
+[Habe Waffe & unendlich Munition - Lötlampe (Alt 2)]
+3014C0A0 000B
+
+[Habe Waffe & unendlich Munition - Laserzielvisier]
+3014BCEC 000B
+
+[Habe Waffe & unendlich Munition - Laserzielvisier (Alt)]
+3014BF04 000B
+
+[Habe Waffe & unendlich Munition - Laserzielvisier (Alt 2)]
+3014C11C 000B
+
+[Habe Waffe & unendlich Munition - Luftangriff]
+3014BC60 000B
+
+[Habe Waffe & unendlich Munition - Luftangriff (Alt)]
+3014BE78 000B
+
+[Habe Waffe & unendlich Munition - Luftangriff (Alt 2)]
+3014C090 000B
+
+[Habe Waffe & unendlich Munition - Mörser]
+3014BD10 000B
+
+[Habe Waffe & unendlich Munition - Mörser (Alt)]
+3014BF28 000B
+
+[Habe Waffe & unendlich Munition - Mörser (Alt 2)]
+3014C140 000B
+
+[Habe Waffe & unendlich Munition - Maulwurfsbataillon]
+3014BC6C 000B
+
+[Habe Waffe & unendlich Munition - Maulwurfsbataillon (Alt)]
+3014C09C 000B
+
+[Habe Waffe & unendlich Munition - MaulwurfsBEtaillon]
+3014BE84 000B
+
+[Habe Waffe & unendlich Munition - Maulwurfsbombe]
+3014BC5C 000B
+
+[Habe Waffe & unendlich Munition - Maulwurfsbombe (Alt)]
+3014BE74 000B
+
+[Habe Waffe & unendlich Munition - Maulwurfsbombe (Alt 2)]
+3014C08C 000B
+
+[Habe Waffe & unendlich Munition - MB-Bombe]
+3014BCA4 000B
+
+[Habe Waffe & unendlich Munition - MB-Bombe (Alt)]
+3014BEBC 000B
+
+[Habe Waffe & unendlich Munition - MB-Bombe (Alt 2)]
+3014C0D4 000B
+
+[Habe Waffe & unendlich Munition - Mine]
+3014BC4C 000B
+
+[Habe Waffe & unendlich Munition - Mine (Alt)]
+3014BE64 000B
+
+[Habe Waffe & unendlich Munition - Mine (Alt 2)]
+3014C07C 000B
+
+[Habe Waffe & unendlich Munition - Minenangriff]
+3014BC68 000B
+
+[Habe Waffe & unendlich Munition - Minenangriff (Alt)]
+3014BE80 000B
+
+[Habe Waffe & unendlich Munition - Minenangriff (Alt 2)]
+3014C098 000B
+
+[Habe Waffe & unendlich Munition - Ming-Vase]
+3014BCAC 000B
+
+[Habe Waffe & unendlich Munition - Ming-Vase (Alt)]
+3014BEC4 000B
+
+[Habe Waffe & unendlich Munition - Ming-Vase (Alt 2)]
+3014C0DC 000B
+
+[Habe Waffe & unendlich Munition - Mini-Gewehr]
+3014BC30 000B
+
+[Habe Waffe & unendlich Munition - Mini-Gewehr (Alt)]
+3014BE48 000B
+
+[Habe Waffe & unendlich Munition - Mini-Gewehr (Alt 2)]
+3014C060 000B
+
+[Habe Waffe & unendlich Munition - Niedr. Schwerkraft]
+3014BCE4 000B
+
+[Habe Waffe & unendlich Munition - Niedr. Schwerkraft (Alt)]
+3014BEFC 000B
+
+[Habe Waffe & unendlich Munition - Niedr. Schwerkraft (Alt 2)]
+3014C114 000B
+
+[Habe Waffe & unendlich Munition - Ninja-Seil]
+3014BC84 000B
+
+[Habe Waffe & unendlich Munition - Ninja-Seil (Alt)]
+3014BE9C 000B
+
+[Habe Waffe & unendlich Munition - Ninja-Seil (Alt 2)]
+3014C0B4 000B
+
+[Habe Waffe & unendlich Munition - Pistole]
+3014BC28 000B
+
+[Habe Waffe & unendlich Munition - Pistole (Alt)]
+3014BE40 000B
+
+[Habe Waffe & unendlich Munition - Pistole (Alt 2)]
+3014C058 000B
+
+[Habe Waffe & unendlich Munition - Rakete]
+3014BD0C 000B
+
+[Habe Waffe & unendlich Munition - Rakete (Alt)]
+3014BF24 000B
+
+[Habe Waffe & unendlich Munition - Rakete (Alt 2)]
+3014C13C 000B
+
+[Habe Waffe & unendlich Munition - Rind]
+3014BCB8 000B
+
+[Habe Waffe & unendlich Munition - Rind (Alt)]
+3014BED0 000B
+
+[Habe Waffe & unendlich Munition - Rind (Alt 2)]
+3014C0E8 000B
+
+[Habe Waffe & unendlich Munition - Schaf]
+3014BC50 000B
+
+[Habe Waffe & unendlich Munition - Schaf (Alt)]
+3014BE68 000B
+
+[Habe Waffe & unendlich Munition - Schaf (Alt 2)]
+3014C080 000B
+
+[Habe Waffe & unendlich Munition - Schafangriff]
+3014BCB0 000B
+
+[Habe Waffe & unendlich Munition - Schafangriff (Alt)]
+3014BEC8 000B
+
+[Habe Waffe & unendlich Munition - Schafangriff (Alt 2)]
+3014C0E0 000B
+
+[Habe Waffe & unendlich Munition - Schafwerfen]
+3014BD18 000B
+
+[Habe Waffe & unendlich Munition - Schafwerfen (Alt)]
+3014BF30 000B
+
+[Habe Waffe & unendlich Munition - Schafwerfen (Alt 2)]
+3014C148 000B
+
+[Habe Waffe & unendlich Munition - Schlaeger]
+3014BC7C 000B
+
+[Habe Waffe & unendlich Munition - Schlaeger (Alt)]
+3014BE94 000B
+
+[Habe Waffe & unendlich Munition - Schlaeger (Alt 2)]
+3014C0AC 000B
+
+[Habe Waffe & unendlich Munition - Schneller Gang]
+3014BCE8 000B
+
+[Habe Waffe & unendlich Munition - Schneller Gang (Alt)]
+3014BF00 000B
+
+[Habe Waffe & unendlich Munition - Schneller Gang (Alt 2)]
+3014C118 000B
+
+[Habe Waffe & unendlich Munition - Sprung]
+3014BCCC 000B
+
+[Habe Waffe & unendlich Munition - Sprung (Alt)]
+3014BEE4 000B
+
+[Habe Waffe & unendlich Munition - Sprung (Alt 2)]
+3014C0FC 000B
+
+[Habe Waffe & unendlich Munition - Stinktier]
+3014BCA8 000B
+
+[Habe Waffe & unendlich Munition - Stinktier (Alt)]
+3014BEC0 000B
+
+[Habe Waffe & unendlich Munition - Stinktier (Alt 2)]
+3014C0D8 000B
+
+[Habe Waffe & unendlich Munition - Stoss]
+3014BC44 000B
+
+[Habe Waffe & unendlich Munition - Stoss (Alt)]
+3014BE5C 000B
+
+[Habe Waffe & unendlich Munition - Stoss (Alt 2)]
+3014C074 000B
+
+[Habe Waffe & unendlich Munition - Streitaxt]
+3014BC1C 000B
+
+[Habe Waffe & unendlich Munition - Streitaxt (Alt)]
+3014BE34 000B
+
+[Habe Waffe & unendlich Munition - Streitaxt (Alt 2)]
+3014C04C 000B
+
+[Habe Waffe & unendlich Munition - Super-Banane]
+3014BC98 000B
+
+[Habe Waffe & unendlich Munition - Super-Banane (Alt)]
+3014C0C8 000B
+
+[Habe Waffe & unendlich Munition - Super-BEnane]
+3014BEB0 000B
+
+[Habe Waffe & unendlich Munition - Superschaf]
+3014BC54 000B
+
+[Habe Waffe & unendlich Munition - Superschaf (Alt)]
+3014BE6C 000B
+
+[Habe Waffe & unendlich Munition - Superschaf (Alt 2)]
+3014C084 000B
+
+[Habe Waffe & unendlich Munition - Taube]
+3014BD14 000B
+
+[Habe Waffe & unendlich Munition - Taube (Alt)]
+3014BF2C 000B
+
+[Habe Waffe & unendlich Munition - Taube (Alt 2)]
+3014C144 000B
+
+[Habe Waffe & unendlich Munition - Teleporter]
+3014BC90 000B
+
+[Habe Waffe & unendlich Munition - Teleporter (Alt)]
+3014BEA8 000B
+
+[Habe Waffe & unendlich Munition - Teleporter (Alt 2)]
+3014C0C0 000B
+
+[Habe Waffe & unendlich Munition - Träger]
+3014BC78 000B
+
+[Habe Waffe & unendlich Munition - Träger (Alt)]
+3014BE90 000B
+
+[Habe Waffe & unendlich Munition - Träger (Alt 2)]
+3014C0A8 000B
+
+[Habe Waffe & unendlich Munition - Trägerpack]
+3014BC80 000B
+
+[Habe Waffe & unendlich Munition - Trägerpack (Alt)]
+3014BE98 000B
+
+[Habe Waffe & unendlich Munition - Trägerpack (Alt 2)]
+3014C0B0 000B
+
+[Habe Waffe & unendlich Munition - Unsichtbarkeit]
+3014BCF0 000B
+
+[Habe Waffe & unendlich Munition - Unsichtbarkeit (Alt)]
+3014BF08 000B
+
+[Habe Waffe & unendlich Munition - Unsichtbarkeit (Alt 2)]
+3014C120 000B
+
+[Habe Waffe & unendlich Munition - UZI]
+3014BC2C 000B
+
+[Habe Waffe & unendlich Munition - UZI (Alt)]
+3014BE44 000B
+
+[Habe Waffe & unendlich Munition - UZI (Alt 2)]
+3014C05C 000B
+
+[Habe Waffe & unendlich Munition - Würmerwahl]
+3014BCD4 000B
+
+[Habe Waffe & unendlich Munition - Würmerwahl (Alt)]
+3014BEEC 000B
+
+[Habe Waffe & unendlich Munition - Würmerwahl (Alt 2)]
+3014C104 000B
+
+[Habe Waffe & unendlich Munition - Waage der Justitia]
+3014BC94 000B
+
+[Habe Waffe & unendlich Munition - Waage der Justitia (Alt)]
+3014BEAC 000B
+
+[Habe Waffe & unendlich Munition - Waage der Justitia (Alt 2)]
+3014C0C4 000B
+
+[Habe Waffe & unendlich Munition - Zauberkugel]
+3014BCDC 000B
+
+[Habe Waffe & unendlich Munition - Zauberkugel (Alt)]
+3014BEF4 000B
+
+[Habe Waffe & unendlich Munition - Zauberkugel (Alt 2)]
+3014C10C 000B
+
+[Habe Waffe & unendlich Munition P1 - Alte Frau]
+3014BAA4 000B
+
+[Habe Waffe & unendlich Munition P1 - Aquaschaf]
+3014BA40 000B
+
+[Habe Waffe & unendlich Munition P1 - Armageddon]
+3014BAB0 000B
+
+[Habe Waffe & unendlich Munition P1 - Atomtest]
+3014BAAC 000B
+
+[Habe Waffe & unendlich Munition P1 - Aufgabe]
+3014BAB8 000B
+
+[Habe Waffe & unendlich Munition P1 - Banane]
+3014BA00 000B
+
+[Habe Waffe & unendlich Munition P1 - Bazooka]
+3014BAF0 000B
+
+[Habe Waffe & unendlich Munition P1 - Bohrer]
+3014BA5C 000B
+
+[Habe Waffe & unendlich Munition P1 - Bombenteppich]
+3014BA9C 000B
+
+[Habe Waffe & unendlich Munition P1 - Briefbombe]
+3014BA4C 000B
+
+[Habe Waffe & unendlich Munition P1 - Bungee]
+3014BA70 000B
+
+[Habe Waffe & unendlich Munition P1 - Cluster-Bombe]
+3014B9FC 000B
+
+[Habe Waffe & unendlich Munition P1 - Drachenball]
+3014BA20 000B
+
+[Habe Waffe & unendlich Munition P1 - Dynamit]
+3014BA30 000B
+
+[Habe Waffe & unendlich Munition P1 - Einfrieren]
+3014BAC0 000B
+
+[Habe Waffe & unendlich Munition P1 - Erdbeben]
+3014BA08 000B
+
+[Habe Waffe & unendlich Munition P1 - Esel]
+3014BAA8 000B
+
+[Habe Waffe & unendlich Munition P1 - Fallschirm]
+3014BA74 000B
+
+[Habe Waffe & unendlich Munition P1 - Flammenfaust]
+3014BA1C 000B
+
+[Habe Waffe & unendlich Munition P1 - Gewehr]
+3014BA0C 000B
+
+[Habe Waffe & unendlich Munition P1 - Granate]
+3014BB04 000B
+
+[Habe Waffe & unendlich Munition P1 - Heilige Granate]
+3014BA84 000B
+
+[Habe Waffe & unendlich Munition P1 - Heilsarmee]
+3014BA88 000B
+
+[Habe Waffe & unendlich Munition P1 - Jetpack]
+3014BAC8 000B
+
+[Habe Waffe & unendlich Munition P1 - Kamikaze]
+3014BA24 000B
+
+[Habe Waffe & unendlich Munition P1 - Kamikaze-Bomber]
+3014BA28 000B
+
+[Habe Waffe & unendlich Munition P1 - Lötlampe]
+3014BA58 000B
+
+[Habe Waffe & unendlich Munition P1 - Laserzielvisier]
+3014BAD4 000B
+
+[Habe Waffe & unendlich Munition P1 - Luftangriff]
+3014BA48 000B
+
+[Habe Waffe & unendlich Munition P1 - Mörser]
+3014BAF8 000B
+
+[Habe Waffe & unendlich Munition P1 - Maulwurfsbataillon]
+3014BA54 000B
+
+[Habe Waffe & unendlich Munition P1 - Maulwurfsbombe]
+3014BA44 000B
+
+[Habe Waffe & unendlich Munition P1 - MB-Bombe]
+3014BA8C 000B
+
+[Habe Waffe & unendlich Munition P1 - Mine]
+3014BA34 000B
+
+[Habe Waffe & unendlich Munition P1 - Minenangriff]
+3014BA50 000B
+
+[Habe Waffe & unendlich Munition P1 - Ming-Vase]
+3014BA94 000B
+
+[Habe Waffe & unendlich Munition P1 - Mini-Gewehr]
+3014BA18 000B
+
+[Habe Waffe & unendlich Munition P1 - Niedr. Schwerkraft]
+3014BACC 000B
+
+[Habe Waffe & unendlich Munition P1 - Ninja-Seil]
+3014BA6C 000B
+
+[Habe Waffe & unendlich Munition P1 - Pistole]
+3014BA10 000B
+
+[Habe Waffe & unendlich Munition P1 - Rakete]
+3014BAF4 000B
+
+[Habe Waffe & unendlich Munition P1 - Rind]
+3014BAA0 000B
+
+[Habe Waffe & unendlich Munition P1 - Schaf]
+3014BA38 000B
+
+[Habe Waffe & unendlich Munition P1 - Schafangriff]
+3014BA98 000B
+
+[Habe Waffe & unendlich Munition P1 - Schafwerfen]
+3014BB00 000B
+
+[Habe Waffe & unendlich Munition P1 - Schläger]
+3014BA64 000B
+
+[Habe Waffe & unendlich Munition P1 - Schneller Gang]
+3014BAD0 000B
+
+[Habe Waffe & unendlich Munition P1 - Sprung]
+3014BAB4 000B
+
+[Habe Waffe & unendlich Munition P1 - Stinktier]
+3014BA90 000B
+
+[Habe Waffe & unendlich Munition P1 - Stoss]
+3014BA2C 000B
+
+[Habe Waffe & unendlich Munition P1 - Streitaxt]
+3014BA04 000B
+
+[Habe Waffe & unendlich Munition P1 - Super-Banane]
+3014BA80 000B
+
+[Habe Waffe & unendlich Munition P1 - Superschaf]
+3014BA3C 000B
+
+[Habe Waffe & unendlich Munition P1 - Taube]
+3014BAFC 000B
+
+[Habe Waffe & unendlich Munition P1 - Teleporter]
+3014BA78 000B
+
+[Habe Waffe & unendlich Munition P1 - Träger]
+3014BA60 000B
+
+[Habe Waffe & unendlich Munition P1 - Trägerpack]
+3014BA68 000B
+
+[Habe Waffe & unendlich Munition P1 - Unsichtbarkeit]
+3014BAD8 000B
+
+[Habe Waffe & unendlich Munition P1 - UZI]
+3014BA14 000B
+
+[Habe Waffe & unendlich Munition P1 - Würmerwahl]
+3014BABC 000B
+
+[Habe Waffe & unendlich Munition P1 - Waage der Justitia]
+3014BA7C 000B
+
+[Habe Waffe & unendlich Munition P1 - Zauberkugel]
+3014BAC4 000B
+
+[P1 - SuddenDeath alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt)]
+D01E5DC8 FBFE
+5000049C 0000
+8014AFA0 0000
+
+[P1 - SuddenDeath alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt) (Alt)]
+D0041AC4 FBFE
+5000049C 0000
+8014AFA0 0000
+
+[P1 - SuddenDeath alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt) (Alt 2)]
+D0041ACC FBFE
+5000049C 0000
+8014AFA0 0000
+
+[P1 - SuddenDeath alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt) (Alt 3)]
+D0041AD4 FBFE
+5000049C 0000
+8014AFA0 0000
+
+[P1 - SuddenDeath Wurm 1 (Drücke Select & L1)]
+D01E5DC8 FBFE
+3014AFA0 0000
+
+[P1 - SuddenDeath Wurm 1 (Drücke Select & L1) (Alt)]
+D0041AC4 FBFE
+3014AFA0 0000
+
+[P1 - SuddenDeath Wurm 1 (Drücke Select & L1) (Alt 2)]
+D0041ACC FBFE
+3014AFA0 0000
+
+[P1 - SuddenDeath Wurm 1 (Drücke Select & L1) (Alt 3)]
+D0041AD4 FBFE
+3014AFA0 0000
+
+[P1 - SuddenDeath Wurm 2 (Drücke Select & L1)]
+D01E5DC8 FBFE
+3014B03C 0000
+
+[P1 - SuddenDeath Wurm 2 (Drücke Select & L1) (Alt)]
+D0041AC4 FBFE
+3014B03C 0000
+
+[P1 - SuddenDeath Wurm 2 (Drücke Select & L1) (Alt 2)]
+D0041ACC FBFE
+3014B03C 0000
+
+[P1 - SuddenDeath Wurm 2 (Drücke Select & L1) (Alt 3)]
+D0041AD4 FBFE
+3014B03C 0000
+
+[P1 - SuddenDeath Wurm 3 (Drücke Select & L1)]
+D01E5DC8 FBFE
+3014B0D8 0000
+
+[P1 - SuddenDeath Wurm 3 (Drücke Select & L1) (Alt)]
+D0041AC4 FBFE
+3014B0D8 0000
+
+[P1 - SuddenDeath Wurm 3 (Drücke Select & L1) (Alt 2)]
+D0041ACC FBFE
+3014B0D8 0000
+
+[P1 - SuddenDeath Wurm 3 (Drücke Select & L1) (Alt 3)]
+D0041AD4 FBFE
+3014B0D8 0000
+
+[P1 - SuddenDeath Wurm 4 (Drücke Select & L1)]
+D01E5DC8 FBFE
+3014B174 0000
+
+[P1 - SuddenDeath Wurm 4 (Drücke Select & L1) (Alt)]
+D0041AC4 FBFE
+3014B174 0000
+
+[P1 - SuddenDeath Wurm 4 (Drücke Select & L1) (Alt 2)]
+D0041ACC FBFE
+3014B174 0000
+
+[P1 - SuddenDeath Wurm 4 (Drücke Select & L1) (Alt 3)]
+D0041AD4 FBFE
+3014B174 0000
+
+[P2 - #P3 SuddenDeath Wurm 1]
+D0041AD4 F7FE
+3014B4F8 0000
+
+[P2 - #P4 SuddenDeath Wurm 1]
+D0041ACC FDFE
+3014B7A4 0000
+
+[P2 - Alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt)]
+D01E5DA6 FBFE
+5000049C 0000
+8014B24C 0000
+
+[P2 - Alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt) (Alt)]
+D0041ABC FBFE
+5000049C 0000
+8014B24C 0000
+
+[P2 - Alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt) (Alt 2)]
+D0041ACC FBFE
+5000049C 0000
+8014B24C 0000
+
+[P2 - Alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt) (Alt 3)]
+D0041AD4 FBFE
+5000049C 0000
+8014B24C 0000
+
+[P2 - SuddenDeath alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt)]
+D0041ACC FBFE
+5000049C 0000
+8014B7A4 0000
+
+[P2 - SuddenDeath alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt) (Alt)]
+D0041AD4 FBFE
+5000049C 0000
+8014B4F8 0000
+
+[P2 - SuddenDeath Wurm 2 (Drücke Select & R1)]
+D0041AD4 F7FE
+3014B594 0000
+
+[P2 - SuddenDeath Wurm 2 (Drücke Select & R2)]
+D0041ACC FDFE
+3014B840 0000
+
+[P2 - SuddenDeath Wurm 3 (Drücke Select & R1)]
+D0041AD4 F7FE
+3014B630 0000
+
+[P2 - SuddenDeath Wurm 3 (Drücke Select & R2)]
+D0041ACC FDFE
+3014B8DC 0000
+
+[P2 - SuddenDeath Wurm 4 (Drücke Select & R1)]
+D0041AD4 F7FE
+3014B6CC 0000
+
+[P2 - SuddenDeath Wurm 4 (Drücke Select & R2)]
+D0041ACC FDFE
+3014B978 0000
+
+[P2 - Wurm 1 (Drücke Select & L2)]
+D01E5DA6 FEFE
+3014B24C 0000
+
+[P2 - Wurm 2 (Drücke Select & L2)]
+D01E5DA6 FEFE
+3014B2E8 0000
+
+[P2 - Wurm 2 (Drücke Select & L2) (Alt 2)]
+D0041ACC FEFE
+3014B2E8 0000
+
+[P2 - Wurm 2 (Drücke Select & L2) (Alt 3)]
+D0041AD4 FEFE
+3014B2E8 0000
+
+[P2 - Wurm 3 (Drücke Select & L2)]
+D01E5DA6 FEFE
+3014B384 0000
+
+[P2 - Wurm 3 (Drücke Select & L2) (Alt 2)]
+D0041ACC FEFE
+3014B384 0000
+
+[P2 - Wurm 3 (Drücke Select & L2) (Alt 3)]
+D0041AD4 FEFE
+3014B384 0000
+
+[P2 - Wurm 4 (Drücke Select & L2)]
+D01E5DA6 FEFE
+3014B420 0000
+
+[P2 - Wurm 4 (Drücke Select & L2) (Alt 2)]
+D0041ACC FEFE
+3014B420 0000
+
+[P2 - Wurm 4 (Drücke Select & L2) (Alt 3)]
+D0041AD4 FEFE
+3014B420 0000
+
+[P3 - #P4 SuddenDeath Wurm 1 (Alt)]
+D0041AC4 FDFE
+3014B7A4 0000
+
+[P3 - SuddenDeath alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt)]
+D0041ABC FBFE
+5000049C 0000
+8014B4F8 0000
+
+[P3 - SuddenDeath alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt) (Alt)]
+D0041ABC FBFE
+5000049C 0000
+8014B7A4 0000
+
+[P3 - SuddenDeath alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt) (Alt 2)]
+D0041AC4 FBFE
+5000049C 0000
+8014B4F8 0000
+
+[P3 - SuddenDeath alle Würmer (Drücke Select & L1) (ROM-Version 2.2 oder höher benötigt) (Alt 3)]
+D0041AC4 FBFE
+5000049C 0000
+8014B7A4 0000
+
+[P3 - SuddenDeath Wurm 1 (Drücke Select & R1) (Alt)]
+D0041AC4 F7FE
+3014B4F8 0000
+
+[P3 - SuddenDeath Wurm 2 (Drücke Select & R1) (Alt)]
+D0041AC4 F7FE
+3014B594 0000
+
+[P3 - SuddenDeath Wurm 2 (Drücke Select & R2) (Alt)]
+D0041AC4 FDFE
+3014B840 0000
+
+[P3 - SuddenDeath Wurm 3 (Drücke Select & R1) (Alt)]
+D0041AC4 F7FE
+3014B630 0000
+
+[P3 - SuddenDeath Wurm 3 (Drücke Select & R2) (Alt)]
+D0041AC4 FDFE
+3014B8DC 0000
+
+[P3 - SuddenDeath Wurm 4 (Drücke Select & R1) (Alt)]
+D0041AC4 F7FE
+3014B6CC 0000
+
+[P3 - SuddenDeath Wurm 4 (Drücke Select & R2) (Alt)]
+D0041AC4 FDFE
+3014B978 0000
+
+[Team 1 - Artillerie-Ausbildung bestanden (Gold)]
+301E243C 0003
+
+[Team 1 - Bestzeit]
+301E23F6 0064
+
+[Team 1 - Bestzeit (Alt)]
+301E23FA 0064
+
+[Team 1 - Bestzeit (Alt 2)]
+301E23FE 0064
+
+[Team 1 - Bestzeit (Alt 3)]
+301E2402 0064
+
+[Team 1 - Bestzeit (Alt 4)]
+801E2404 2312
+
+[Team 1 - Fortgeschrittene Waffenausbildung bestanden (Gold)]
+301E2440 0003
+
+[Team 1 - Grundausbildung bestanden (Gold)]
+301E2408 0003
+
+[Team 1 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E2438 0003
+
+[Team 1 - Schiessausbildung bestanden (Gold)]
+301E2434 0003
+
+[Team 1 - Superschaf-Rennen bestanden (Gold)]
+301E2430 0003
+
+[Team 10 - Artillerie-Ausbildung bestanden (Gold)]
+301E417C 0003
+
+[Team 10 - Bestzeit]
+301E4136 0064
+
+[Team 10 - Bestzeit (Alt)]
+301E413A 0064
+
+[Team 10 - Bestzeit (Alt 2)]
+301E413E 0064
+
+[Team 10 - Bestzeit (Alt 3)]
+301E4142 0064
+
+[Team 10 - Bestzeit (Alt 4)]
+801E4144 2312
+
+[Team 10 - Grundausbildung bestanden (Gold)]
+301E4148 0003
+
+[Team 10 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E4178 0003
+
+[Team 10 - Schiessausbildung bestanden (Gold)]
+301E4174 0003
+
+[Team 10 - Superschaf-Rennen bestanden (Gold)]
+301E4170 0003
+
+[Team 11 - Artillerie-Ausbildung bestanden (Gold)]
+301E44BC 0003
+
+[Team 11 - Bestzeit]
+301E4476 0064
+
+[Team 11 - Bestzeit (Alt)]
+301E447A 0064
+
+[Team 11 - Bestzeit (Alt 2)]
+301E447E 0064
+
+[Team 11 - Bestzeit (Alt 3)]
+301E4482 0064
+
+[Team 11 - Bestzeit (Alt 4)]
+801E4484 2312
+
+[Team 11 - Fortgeschrittene Waffenausbildung bestanden (Gold)]
+301E44C0 0003
+
+[Team 11 - Grundausbildung bestanden (Gold)]
+301E4488 0003
+
+[Team 11 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E44B8 0003
+
+[Team 11 - Schiessausbildung bestanden (Gold)]
+301E44B4 0003
+
+[Team 11 - Superschaf-Rennen bestanden (Gold)]
+301E44B0 0003
+
+[Team 12 - Artillerie-Ausbildung bestanden (Gold)]
+301E47FC 0003
+
+[Team 12 - Bestzeit]
+301E47B6 0064
+
+[Team 12 - Bestzeit (Alt)]
+301E47BA 0064
+
+[Team 12 - Bestzeit (Alt 2)]
+301E47BE 0064
+
+[Team 12 - Bestzeit (Alt 3)]
+301E47C2 0064
+
+[Team 12 - Bestzeit (Alt 4)]
+801E47C4 2312
+
+[Team 12 - Grundausbildung bestanden (Gold)]
+301E47C8 0003
+
+[Team 12 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E47F8 0003
+
+[Team 12 - Schiessausbildung bestanden (Gold)]
+301E47F4 0003
+
+[Team 12 - Superschaf-Rennen bestanden (Gold)]
+301E47F0 0003
+
+[Team 13 - Artillerie-Ausbildung bestanden (Gold)]
+301E4B3C 0003
+
+[Team 13 - Bestzeit]
+301E4AF6 0064
+
+[Team 13 - Bestzeit (Alt)]
+301E4AFA 0064
+
+[Team 13 - Bestzeit (Alt 2)]
+301E4AFE 0064
+
+[Team 13 - Bestzeit (Alt 3)]
+301E4B02 0064
+
+[Team 13 - Bestzeit (Alt 4)]
+801E4B04 2312
+
+[Team 13 - Grundausbildung bestanden (Gold)]
+301E4B08 0003
+
+[Team 13 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E4B38 0003
+
+[Team 13 - Schiessausbildung bestanden (Gold)]
+301E4B34 0003
+
+[Team 13 - Superschaf-Rennen bestanden (Gold)]
+301E4B30 0003
+
+[Team 14 - Artillerie-Ausbildung bestanden (Gold)]
+301E4E7C 0003
+
+[Team 14 - Bestzeit]
+301E4E36 0064
+
+[Team 14 - Bestzeit (Alt)]
+301E4E3A 0064
+
+[Team 14 - Bestzeit (Alt 2)]
+301E4E3E 0064
+
+[Team 14 - Bestzeit (Alt 3)]
+301E4E42 0064
+
+[Team 14 - Bestzeit (Alt 4)]
+801E4E44 2312
+
+[Team 14 - Fortgeschrittene Waffenausbildung bestanden (Gold)]
+301E4E80 0003
+
+[Team 14 - Grundausbildung bestanden (Gold)]
+301E4E48 0003
+
+[Team 14 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E4E78 0003
+
+[Team 14 - Schiessausbildung bestanden (Gold)]
+301E4E74 0003
+
+[Team 14 - Superschaf-Rennen bestanden (Gold)]
+301E4E70 0003
+
+[Team 15 - Artillerie-Ausbildung bestanden (Gold)]
+301E51BC 0003
+
+[Team 15 - Bestzeit]
+301E5176 0064
+
+[Team 15 - Bestzeit (Alt)]
+301E517A 0064
+
+[Team 15 - Bestzeit (Alt 2)]
+301E517E 0064
+
+[Team 15 - Bestzeit (Alt 3)]
+301E5182 0064
+
+[Team 15 - Bestzeit (Alt 4)]
+801E5184 2312
+
+[Team 15 - Fortgeschrittene Waffenausbildung bestanden (Gold)]
+301E51C0 0003
+
+[Team 15 - Grundausbildung bestanden (Gold)]
+301E5188 0003
+
+[Team 15 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E51B8 0003
+
+[Team 15 - Schiessausbildung bestanden (Gold)]
+301E51B4 0003
+
+[Team 15 - Superschaf-Rennen bestanden (Gold)]
+301E51B0 0003
+
+[Team 16 - Artillerie-Ausbildung bestanden (Gold)]
+301E54FC 0003
+
+[Team 16 - Bestzeit]
+301E54B6 0064
+
+[Team 16 - Bestzeit (Alt)]
+301E54BA 0064
+
+[Team 16 - Bestzeit (Alt 2)]
+301E54BE 0064
+
+[Team 16 - Bestzeit (Alt 3)]
+301E54C2 0064
+
+[Team 16 - Bestzeit (Alt 4)]
+801E54C4 2312
+
+[Team 16 - Grundausbildung bestanden (Gold)]
+301E54C8 0003
+
+[Team 16 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E54F8 0003
+
+[Team 16 - Schiessausbildung bestanden (Gold)]
+301E54F4 0003
+
+[Team 16 - Superschaf-Rennen bestanden (Gold)]
+301E54F0 0003
+
+[Team 2 - Artillerie-Ausbildung bestanden (Gold)]
+301E277C 0003
+
+[Team 2 - Bestzeit]
+301E2736 0064
+
+[Team 2 - Bestzeit (Alt)]
+301E273A 0064
+
+[Team 2 - Bestzeit (Alt 2)]
+301E273E 0064
+
+[Team 2 - Bestzeit (Alt 3)]
+301E2742 0064
+
+[Team 2 - Bestzeit (Alt 4)]
+801E2734 2312
+
+[Team 2 - Fortgeschrittene Waffenausbildung bestanden (Gold)]
+301E2780 0003
+
+[Team 2 - Grundausbildung bestanden (Gold)]
+301E2748 0003
+
+[Team 2 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E2778 0003
+
+[Team 2 - Schiessausbildung bestanden (Gold)]
+301E2774 0003
+
+[Team 2 - Superschaf-Rennen bestanden (Gold)]
+301E2770 0003
+
+[Team 3 - Artillerie-Ausbildung bestanden (Gold)]
+301E2ABC 0003
+
+[Team 3 - Bestzeit]
+301E2A76 0064
+
+[Team 3 - Bestzeit (Alt)]
+301E2A7A 0064
+
+[Team 3 - Bestzeit (Alt 2)]
+301E2A7E 0064
+
+[Team 3 - Bestzeit (Alt 3)]
+301E2A82 0064
+
+[Team 3 - Bestzeit (Alt 4)]
+801E2A84 2312
+
+[Team 3 - Fortgeschrittene Waffenausbildung bestanden (Gold)]
+301E2AC0 0003
+
+[Team 3 - Grundausbildung bestanden (Gold)]
+301E2A88 0003
+
+[Team 3 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E2AB8 0003
+
+[Team 3 - Schiessausbildung bestanden (Gold)]
+301E2AB4 0003
+
+[Team 3 - Superschaf-Rennen bestanden (Gold)]
+301E2AB0 0003
+
+[Team 4 - Artillerie-Ausbildung bestanden (Gold)]
+301E2DFC 0003
+
+[Team 4 - Bestzeit]
+301E2DB6 0064
+
+[Team 4 - Bestzeit (Alt)]
+301E2DBA 0064
+
+[Team 4 - Bestzeit (Alt 2)]
+301E2DBE 0064
+
+[Team 4 - Bestzeit (Alt 3)]
+301E2DC2 0064
+
+[Team 4 - Bestzeit (Alt 4)]
+801E2DC4 2312
+
+[Team 4 - Fortgeschrittene Waffenausbildung bestanden (Gold)]
+301E2E00 0003
+
+[Team 4 - Grundausbildung bestanden (Gold)]
+301E2DC8 0003
+
+[Team 4 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E2DF8 0003
+
+[Team 4 - Schiessausbildung bestanden (Gold)]
+301E2DF4 0003
+
+[Team 4 - Superschaf-Rennen bestanden (Gold)]
+301E2DF0 0003
+
+[Team 5 - Artillerie-Ausbildung bestanden (Gold)]
+301E313C 0003
+
+[Team 5 - Bestzeit]
+301E30F6 0064
+
+[Team 5 - Bestzeit (Alt)]
+301E30FA 0064
+
+[Team 5 - Bestzeit (Alt 2)]
+301E30FE 0064
+
+[Team 5 - Bestzeit (Alt 3)]
+301E3102 0064
+
+[Team 5 - Bestzeit (Alt 4)]
+801E3104 2312
+
+[Team 5 - Fortgeschrittene Waffenausbildung bestanden (Gold)]
+301E3140 0003
+
+[Team 5 - Grundausbildung bestanden (Gold)]
+301E3108 0003
+
+[Team 5 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E3138 0003
+
+[Team 5 - Schiessausbildung bestanden (Gold)]
+301E3134 0003
+
+[Team 5 - Superschaf-Rennen bestanden (Gold)]
+301E3130 0003
+
+[Team 6 - Artillerie-Ausbildung bestanden (Gold)]
+301E347C 0003
+
+[Team 6 - Bestzeit]
+301E3436 0064
+
+[Team 6 - Bestzeit (Alt)]
+301E343A 0064
+
+[Team 6 - Bestzeit (Alt 2)]
+301E343E 0064
+
+[Team 6 - Bestzeit (Alt 3)]
+301E3442 0064
+
+[Team 6 - Bestzeit (Alt 4)]
+801E3444 2312
+
+[Team 6 - Fortgeschrittene Waffenausbildung bestanden (Gold)]
+301E3480 0003
+
+[Team 6 - Grundausbildung bestanden (Gold)]
+301E3448 0003
+
+[Team 6 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E3478 0003
+
+[Team 6 - Schiessausbildung bestanden (Gold)]
+301E3474 0003
+
+[Team 6 - Superschaf-Rennen bestanden (Gold)]
+301E3470 0003
+
+[Team 7 - Artillerie-Ausbildung bestanden (Gold)]
+301E37BC 0003
+
+[Team 7 - Bestzeit]
+301E3776 0064
+
+[Team 7 - Bestzeit (Alt)]
+301E377A 0064
+
+[Team 7 - Bestzeit (Alt 2)]
+301E377E 0064
+
+[Team 7 - Bestzeit (Alt 3)]
+301E3782 0064
+
+[Team 7 - Bestzeit (Alt 4)]
+801E3784 2312
+
+[Team 7 - Fortgeschrittene Waffenausbildung bestanden (Gold)]
+301E37C0 0003
+
+[Team 7 - Grundausbildung bestanden (Gold)]
+301E3788 0003
+
+[Team 7 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E37B8 0003
+
+[Team 7 - Schiessausbildung bestanden (Gold)]
+301E37B4 0003
+
+[Team 7 - Superschaf-Rennen bestanden (Gold)]
+301E37B0 0003
+
+[Team 8 - Artillerie-Ausbildung bestanden (Gold)]
+301E3AFC 0003
+
+[Team 8 - Bestzeit]
+301E3AB6 0064
+
+[Team 8 - Bestzeit (Alt)]
+301E3ABA 0064
+
+[Team 8 - Bestzeit (Alt 2)]
+301E3ABE 0064
+
+[Team 8 - Bestzeit (Alt 3)]
+301E3AC2 0064
+
+[Team 8 - Bestzeit (Alt 4)]
+801E3AC4 2312
+
+[Team 8 - Grundausbildung bestanden (Gold)]
+301E3AC8 0003
+
+[Team 8 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E3AF8 0003
+
+[Team 8 - Schiessausbildung bestanden (Gold)]
+301E3AF4 0003
+
+[Team 8 - Superschaf-Rennen bestanden (Gold)]
+301E3AF0 0003
+
+[Team 9 - Artillerie-Ausbildung bestanden (Gold)]
+301E3E3C 0003
+
+[Team 9 - Bestzeit]
+301E3DF6 0064
+
+[Team 9 - Bestzeit (Alt)]
+301E3DFA 0064
+
+[Team 9 - Bestzeit (Alt 2)]
+301E3DFE 0064
+
+[Team 9 - Bestzeit (Alt 3)]
+301E3E02 0064
+
+[Team 9 - Bestzeit (Alt 4)]
+801E3E04 2312
+
+[Team 9 - Grundausbildung bestanden (Gold)]
+301E3E08 0003
+
+[Team 9 - Kirre-Kisten-Ausbildung bestanden (Gold)]
+301E3E38 0003
+
+[Team 9 - Schiessausbildung bestanden (Gold)]
+301E3E34 0003
+
+[Team 9 - Superschaf-Rennen bestanden (Gold)]
+301E3E30 0003
+
+[Unendlich Energie - Alle Würmer (ROM-Version 2.2 oder höher benötigt)]
+5000049C 0000
+8014AFA0 0064
+
+[Unendlich Energie - Alle Würmer (ROM-Version 2.2 oder höher benötigt) (Alt)]
+5000049C 0000
+8014B24C 0064
+
+[Unendlich Energie - Alle Würmer (ROM-Version 2.2 oder höher benötigt) (Alt 2)]
+5000049C 0000
+8014B4F8 0064
+
+[Unendlich Energie - Alle Würmer (ROM-Version 2.2 oder höher benötigt) (Alt 3)]
+5000049C 0000
+8014B7A4 0064
+
+[Waffencodes - Für P1 - Unendlich Munition alle Waffen P1]
+D01506AC 0000
+8004C854 0001
+D01506AC 0001
+8004C854 FFFF

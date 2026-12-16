@@ -1,0 +1,1053 @@
+# Sydney 2000 (SLES-02859)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Sydney%202000%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[9999 Punkte - P2]
+D101640C 0000
+8001640C 270F
+
+[9999 Punkte - P3]
+D1016448 0000
+80016448 270F
+
+[9999 Punkte - P4]
+D1016484 0000
+80016484 270F
+
+[9999 Punkte - P5]
+D10164C0 0000
+800164C0 270F
+
+[9999 Punkte - P6]
+D10164FC 0000
+800164FC 270F
+
+[9999 Punkte - P7]
+D1016538 0000
+80016538 270F
+
+[9999 Punkte - P8]
+D1016574 0000
+80016574 270F
+
+[Finale - Gegner wird gebremst (Drücke R1 & R2) (ROM-Version 2.0 oder höher benötigt)]
+D0091B7E F5FF
+8018C078 0000
+D0091B7E F5FF
+8018C090 0000
+D0091B7E F5FF
+8018C08C 0000
+
+[Finale - Schneller Sieg (Drücke R1 & R2) (ROM-Version 2.0 oder höher benötigt)]
+D0091B7E F5FF
+800BD41A 0000
+
+[Habe Medaille - Bronze]
+30016D74 0004
+
+[Habe Medaille - Bronze (Alt)]
+30016D6C 0004
+
+[Habe Medaille - Bronze (Alt 2)]
+30016D68 0004
+
+[Habe Medaille - Bronze (Alt 3)]
+30016D88 0004
+
+[Habe Medaille - Bronze (Alt 4)]
+30016D90 0004
+
+[Habe Medaille - Bronze (Alt 5)]
+30016D8C 0004
+
+[Habe Medaille - Bronze (Alt 6)]
+30016D64 0004
+
+[Habe Medaille - Bronze (Alt 7)]
+30016D80 0004
+
+[Habe Medaille - Bronze (Alt 8)]
+30016D78 0004
+
+[Habe Medaille - Bronze (Alt 9)]
+30016D7C 0004
+
+[Habe Medaille - Bronze (Alt 10)]
+30016D84 0004
+
+[Habe Medaille - Gold]
+30016D74 0006
+
+[Habe Medaille - Gold (Alt)]
+30016D6C 0006
+
+[Habe Medaille - Gold (Alt 2)]
+30016D68 0006
+
+[Habe Medaille - Gold (Alt 3)]
+30016D88 0006
+
+[Habe Medaille - Gold (Alt 4)]
+30016D90 0006
+
+[Habe Medaille - Gold (Alt 5)]
+30016D8C 0006
+
+[Habe Medaille - Gold (Alt 6)]
+30016D64 0006
+
+[Habe Medaille - Gold (Alt 7)]
+30016D80 0006
+
+[Habe Medaille - Gold (Alt 8)]
+30016D78 0006
+
+[Habe Medaille - Gold (Alt 9)]
+30016D7C 0006
+
+[Habe Medaille - Gold (Alt 10)]
+30016D84 0006
+
+[Habe Medaille - Runde 2]
+50000202 0000
+800165EA 6464
+
+[Habe Medaille - Runde 3]
+50000901 0000
+800165EE 6464
+
+[Habe Medaille - Silber]
+30016D74 0005
+
+[Habe Medaille - Silber (Alt)]
+30016D6C 0005
+
+[Habe Medaille - Silber (Alt 2)]
+30016D68 0005
+
+[Habe Medaille - Silber (Alt 3)]
+30016D88 0005
+
+[Habe Medaille - Silber (Alt 4)]
+30016D90 0005
+
+[Habe Medaille - Silber (Alt 5)]
+30016D8C 0005
+
+[Habe Medaille - Silber (Alt 6)]
+30016D64 0005
+
+[Habe Medaille - Silber (Alt 7)]
+30016D80 0005
+
+[Habe Medaille - Silber (Alt 8)]
+30016D78 0005
+
+[Habe Medaille - Silber (Alt 9)]
+30016D7C 0005
+
+[Habe Medaille - Silber (Alt 10)]
+30016D84 0005
+
+[Habe Medaille - Bronze (Alt 11)]
+30016D70 0004
+
+[Habe Medaille - Gold (Alt 11)]
+30016D70 0006
+
+[Habe Medaille - Silber (Alt 11)]
+30016D70 0005
+
+[Keine Punkte - P1]
+D10163D0 0000
+800163D0 0000
+
+[Keine Punkte - P2]
+D101640C 0000
+8001640C 0000
+
+[Keine Punkte - P3]
+D1016448 0000
+80016448 0000
+
+[Keine Punkte - P4]
+D1016484 0000
+80016484 0000
+
+[Keine Punkte - P5]
+D10164C0 0000
+800164C0 0000
+
+[Keine Punkte - P6]
+D10164FC 0000
+800164FC 0000
+
+[Keine Punkte - P7]
+D1016538 0000
+80016538 0000
+
+[Keine Punkte - P8]
+D1016574 0000
+80016574 0000
+
+[Keine Strafen - Teil 1 (ROM-Version 2.0 oder höher benötigt)]
+D00A76B2 FAFF
+80000002 2312
+D00A76B2 F5FF
+80000002 0000
+
+[Keine Strafen - Teil 2 (ROM-Version 2.0 oder höher benötigt)]
+D0000002 2312
+800D9C4A 0000
+
+[Keine Strafen - Teil 3 (ROM-Version 2.0 oder höher benötigt)]
+D00A76B2 F0FF
+800D9C4A 1717
+
+[Max Geschwindigkeit - Finale]
+D00DD192 FFFF
+300DD19A 000F
+
+[Max Geschwindigkeit - Qualifikation]
+D00DD16A FFFF
+300DD172 000F
+
+[Max Kraft - Finale (ROM-Version 2.0 oder höher benötigt)]
+D00F36E2 FFFF
+300F36E9 0042
+
+[Max Kraft - Finale (Drücke R1) (ROM-Version 2.0 oder höher benötigt)]
+D00A8726 F7FF
+300D4501 0042
+
+[Max Kraft - Halbfinale (ROM-Version 2.0 oder höher benötigt)]
+D00D3652 FFFF
+300D3659 00F8
+D00F3672 FFFF
+300F3679 00F8
+
+[Max Kraft - Halbfinale (Drücke L2) (ROM-Version 2.0 oder höher benötigt)]
+D00A8726 FEFF
+300D4489 003C
+
+[Max Kraft - Qualifikation (ROM-Version 2.0 oder höher benötigt)]
+D00F35C2 FFFF
+300F35C9 00F0
+
+[Max Kraft - Qualifikation (Drücke L1) (ROM-Version 2.0 oder höher benötigt)]
+D00A8726 FBFF
+300D43E1 0036
+
+[Max Punkte - Finale (Drücke L1 & L2 & R1 & R2) (ROM-Version 2.0 oder höher benötigt)]
+D00AC81A F0FF
+300175D2 0050
+
+[Max Punkte - Halbfinale (Drücke R1 & R2) (ROM-Version 2.0 oder höher benötigt)]
+D00AC81A F5FF
+300175D2 0040
+
+[Max Punkte - Qualifikation (Drücke L1 & L2) (ROM-Version 2.0 oder höher benötigt)]
+D00AC81A FAFF
+30017662 0030
+
+[Max Schnelligkeit - Finale]
+D00DB996 FFFF
+800DB99C FFFF
+
+[Max Schnelligkeit - Halbfinale]
+D00DB966 FFFF
+800DB96C FFFF
+
+[Max Schnelligkeit - Qualifikation]
+D00DB876 FFFF
+800DB87C FFFF
+
+[Olympia - 100 Meter Freistil - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165D4 0003
+
+[Olympia - 100 Meter Sprint - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165B8 0003
+
+[Olympia - 110 Meter Hürden - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165BC 0003
+
+[Olympia - Dreisprung - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165C8 0003
+
+[Olympia - Gewichtheben +105 kg - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165DC 0003
+
+[Olympia - Gewichtheben +105 kg - Max Kraft]
+D011D21E FFFF
+3011D22D 000F
+D011D21E FFFF
+3011D235 000F
+
+[Olympia - Hammerwurf - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165C4 0003
+
+[Olympia - Hochsprung - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165CC 0003
+
+[Olympia - Kajak Slalom - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165E4 0003
+
+[Olympia - Olympic Sprint - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165E0 0003
+
+[Olympia - Skeet-Schiessen - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165D0 0003
+
+[Olympia - Skeet-Schiessen - Beginne Wettkampf mit 1000 Punkten (ROM-Version 2.0 oder höher benötigt) (Drücke L1 & L2)]
+D00AECAE FAFF
+300176A9 0080
+D00AECAE FAFF
+300176AA 003E
+
+[Olympia - Speerwurf - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165C0 0003
+
+[Olympia - Wasserspringen 10m-Turm - Alle Runden, Olympiaklasse & -teilnahme freigeschaltet]
+300165D8 0003
+
+[P1 auf Bahn 1 - (Drücke L1)]
+D00A866A FBFF
+800DF25A 0000
+D00A866A FBFF
+800DF63A 0000
+D00A866A FBFF
+800DFA1A 0000
+D00A866A FBFF
+800DFDFA 0000
+D00A866A FBFF
+800E01DA 0000
+D00A866A FBFF
+800E05BA 0000
+D00A866A FBFF
+800E099A 0000
+
+[P1 auf Bahn 1 - Gegner laufen auf der Stelle (Drücke L1) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FBFF
+800D6FEA 0000
+D00A6E82 FBFF
+800D73BA 0000
+D00A6E82 FBFF
+800D778A 0000
+D00A6E82 FBFF
+800D7B5A 0000
+D00A6E82 FBFF
+800D7F2A 0000
+D00A6E82 FBFF
+800D82FA 0000
+D00A6E82 FBFF
+800D86CA 0000
+
+[P1 auf Bahn 1 - Schneller Sieg (Drücke L1) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FBFF
+300D8A9B 000F
+
+[P1 auf Bahn 1 - Gegner bewegen sich nicht (Drücke L1) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FBFF
+800F7AA8 0000
+D00A86CE FBFF
+800F7F28 0000
+D00A86CE FBFF
+800F83A8 0000
+D00A86CE FBFF
+800F8828 0000
+D00A86CE FBFF
+800F8CA8 0000
+D00A86CE FBFF
+800F9128 0000
+D00A86CE FBFF
+800F95A8 0000
+
+[P1 auf Bahn 1 - Gegner schwimmen langsam (Drücke L1) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FBFF
+50000302 0000
+800F7D48 0000
+D00A86CE FBFF
+50000302 0000
+800F81C8 0000
+D00A86CE FBFF
+50000302 0000
+800F8648 0000
+D00A86CE FBFF
+50000302 0000
+800F8AC8 0000
+D00A86CE FBFF
+50000302 0000
+800F8F48 0000
+D00A86CE FBFF
+50000302 0000
+800F93C8 0000
+D00A86CE FBFF
+50000302 0000
+800F9848 0000
+
+[P1 auf Bahn 1 - P1 schwimmt schneller (Drücke L1) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FBFF
+50000302 0000
+800F9CC8 FFFF
+
+[P1 auf Bahn 2 - (Drücke L2)]
+D00A866A FEFF
+800DF25A 0000
+D00A866A FEFF
+800DF63A 0000
+D00A866A FEFF
+800DFA1A 0000
+D00A866A FEFF
+800DFDFA 0000
+D00A866A FEFF
+800E01DA 0000
+D00A866A FEFF
+800E05BA 0000
+D00A866A FEFF
+800E0D7A 0000
+
+[P1 auf Bahn 2 - Gegner laufen auf der Stelle (Drücke L2) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FEFF
+800D6FEA 0000
+D00A6E82 FEFF
+800D73BA 0000
+D00A6E82 FEFF
+800D778A 0000
+D00A6E82 FEFF
+800D7B5A 0000
+D00A6E82 FEFF
+800D7F2A 0000
+D00A6E82 FEFF
+800D82FA 0000
+D00A6E82 FEFF
+800D8A9A 0000
+
+[P1 auf Bahn 2 - Schneller Sieg (Drücke L2) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FEFF
+300D86CB 000F
+
+[P1 auf Bahn 2 - Gegner bewegen sich nicht (Drücke L2) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FEFF
+800F7AA8 0000
+D00A86CE FEFF
+800F7F28 0000
+D00A86CE FEFF
+800F83A8 0000
+D00A86CE FEFF
+800F8828 0000
+D00A86CE FEFF
+800F8CA8 0000
+D00A86CE FEFF
+800F9128 0000
+D00A86CE FEFF
+800F9A28 0000
+
+[P1 auf Bahn 2 - Gegner schwimmen langsam (Drücke L2) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FEFF
+50000302 0000
+800F7D48 0000
+D00A86CE FEFF
+50000302 0000
+800F81C8 0000
+D00A86CE FEFF
+50000302 0000
+800F8648 0000
+D00A86CE FEFF
+50000302 0000
+800F8AC8 0000
+D00A86CE FEFF
+50000302 0000
+800F8F48 0000
+D00A86CE FEFF
+50000302 0000
+800F93C8 0000
+D00A86CE FEFF
+50000302 0000
+800F9CC8 0000
+
+[P1 auf Bahn 2 - P1 schwimmt schneller (Drücke L2) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FEFF
+50000302 0000
+800F9848 FFFF
+
+[P1 auf Bahn 3 - (Drücke R1)]
+D00A866A F7FF
+800DF25A 0000
+D00A866A F7FF
+800DF63A 0000
+D00A866A F7FF
+800DFA1A 0000
+D00A866A F7FF
+800DFDFA 0000
+D00A866A F7FF
+800E01DA 0000
+D00A866A F7FF
+800E099A 0000
+D00A866A F7FF
+800E0D7A 0000
+
+[P1 auf Bahn 3 - Gegner laufen auf der Stelle (Drücke R1) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 F7FF
+800D6FEA 0000
+D00A6E82 F7FF
+800D73BA 0000
+D00A6E82 F7FF
+800D778A 0000
+D00A6E82 F7FF
+800D7B5A 0000
+D00A6E82 F7FF
+800D7F2A 0000
+D00A6E82 F7FF
+800D86CA 0000
+D00A6E82 F7FF
+800D8A9A 0000
+
+[P1 auf Bahn 3 - Schneller Sieg (Drücke R1) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 F7FF
+300D82FB 000F
+
+[P1 auf Bahn 3 - Gegner bewegen sich nicht (Drücke R1) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE F7FF
+800F7AA8 0000
+D00A86CE F7FF
+800F7F28 0000
+D00A86CE F7FF
+800F83A8 0000
+D00A86CE F7FF
+800F8828 0000
+D00A86CE F7FF
+800F8CA8 0000
+D00A86CE F7FF
+800F95A8 0000
+D00A86CE F7FF
+800F9A28 0000
+
+[P1 auf Bahn 3 - Gegner schwimmen langsam (Drücke R1) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE F7FF
+50000302 0000
+800F7D48 0000
+D00A86CE F7FF
+50000302 0000
+800F81C8 0000
+D00A86CE F7FF
+50000302 0000
+800F8648 0000
+D00A86CE F7FF
+50000302 0000
+800F8AC8 0000
+D00A86CE F7FF
+50000302 0000
+800F8F48 0000
+D00A86CE F7FF
+50000302 0000
+800F9848 0000
+D00A86CE F7FF
+50000302 0000
+800F9CC8 0000
+
+[P1 auf Bahn 3 - P1 schwimmt schneller (Drücke R1) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE F7FF
+50000302 0000
+800F93C8 FFFF
+
+[P1 auf Bahn 4 - (Drücke R2)]
+D00A866A FDFF
+800DF25A 0000
+D00A866A FDFF
+800DF63A 0000
+D00A866A FDFF
+800DFA1A 0000
+D00A866A FDFF
+800DFDFA 0000
+D00A866A FDFF
+800E05BA 0000
+D00A866A FDFF
+800E099A 0000
+D00A866A FDFF
+800E0D7A 0000
+
+[P1 auf Bahn 4 - Gegner laufen auf der Stelle (Drücke L2) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FDFF
+800D6FEA 0000
+D00A6E82 FDFF
+800D73BA 0000
+D00A6E82 FDFF
+800D778A 0000
+D00A6E82 FDFF
+800D7B5A 0000
+D00A6E82 FDFF
+800D82FA 0000
+D00A6E82 FDFF
+800D86CA 0000
+D00A6E82 FDFF
+800D8A9A 0000
+
+[P1 auf Bahn 4 - Schneller Sieg (Drücke R2) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FDFF
+300D7F2B 000F
+
+[P1 auf Bahn 4 - Gegner bewegen sich nicht (Drücke R2) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FDFF
+800F7AA8 0000
+D00A86CE FDFF
+800F7F28 0000
+D00A86CE FDFF
+800F83A8 0000
+D00A86CE FDFF
+800F8828 0000
+D00A86CE FDFF
+800F9128 0000
+D00A86CE FDFF
+800F95A8 0000
+D00A86CE FDFF
+800F9A28 0000
+
+[P1 auf Bahn 4 - Gegner schwimmen langsam (Drücke R2) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FDFF
+50000302 0000
+800F7D48 0000
+D00A86CE FDFF
+50000302 0000
+800F81C8 0000
+D00A86CE FDFF
+50000302 0000
+800F8648 0000
+D00A86CE FDFF
+50000302 0000
+800F8AC8 0000
+D00A86CE FDFF
+50000302 0000
+800F93C8 0000
+D00A86CE FDFF
+50000302 0000
+800F9848 0000
+D00A86CE FDFF
+50000302 0000
+800F9CC8 0000
+
+[P1 auf Bahn 4 - P1 schwimmt schneller (Drücke R2) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FDFF
+50000302 0000
+800F8F48 FFFF
+
+[P1 auf Bahn 5 - (Drücke Oben)]
+D00A866A FFEF
+800DF25A 0000
+D00A866A FFEF
+800DF63A 0000
+D00A866A FFEF
+800DFA1A 0000
+D00A866A FFEF
+800E01DA 0000
+D00A866A FFEF
+800E05BA 0000
+D00A866A FFEF
+800E099A 0000
+D00A866A FFEF
+800E0D7A 0000
+
+[P1 auf Bahn 5 - Gegner laufen auf der Stelle (Drücke Oben) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FFEF
+800D6FEA 0000
+D00A6E82 FFEF
+800D73BA 0000
+D00A6E82 FFEF
+800D778A 0000
+D00A6E82 FFEF
+800D7F2A 0000
+D00A6E82 FFEF
+800D82FA 0000
+D00A6E82 FFEF
+800D86CA 0000
+D00A6E82 FFEF
+800D8A9A 0000
+
+[P1 auf Bahn 5 - Schneller Sieg (Drücke Oben) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FFEF
+300D7B5B 000F
+
+[P1 auf Bahn 5 - Gegner bewegen sich nicht (Drücke Oben) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FFEF
+800F7AA8 0000
+D00A86CE FFEF
+800F7F28 0000
+D00A86CE FFEF
+800F83A8 0000
+D00A86CE FFEF
+800F8CA8 0000
+D00A86CE FFEF
+800F9128 0000
+D00A86CE FFEF
+800F95A8 0000
+D00A86CE FFEF
+800F9A28 0000
+
+[P1 auf Bahn 5 - Gegner schwimmen langsam (Drücke Oben) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FFEF
+50000302 0000
+800F7D48 0000
+D00A86CE FFEF
+50000302 0000
+800F81C8 0000
+D00A86CE FFEF
+50000302 0000
+800F8648 0000
+D00A86CE FFEF
+50000302 0000
+800F8F48 0000
+D00A86CE FFEF
+50000302 0000
+800F93C8 0000
+D00A86CE FFEF
+50000302 0000
+800F9848 0000
+D00A86CE FFEF
+50000302 0000
+800F9CC8 0000
+
+[P1 auf Bahn 5 - P1 schwimmt schneller (Drücke Oben) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FFEF
+50000302 0000
+800F8AC8 FFFF
+
+[P1 auf Bahn 6 - (Drücke Rechts)]
+D00A866A FFDF
+800DF25A 0000
+D00A866A FFDF
+800DF63A 0000
+D00A866A FFDF
+800DFDFA 0000
+D00A866A FFDF
+800E01DA 0000
+D00A866A FFDF
+800E05BA 0000
+D00A866A FFDF
+800E099A 0000
+D00A866A FFDF
+800E0D7A 0000
+
+[P1 auf Bahn 6 - Gegner laufen auf der Stelle (Drücke Rechts) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FFDF
+800D6FEA 0000
+D00A6E82 FFDF
+800D73BA 0000
+D00A6E82 FFDF
+800D7B5A 0000
+D00A6E82 FFDF
+800D7F2A 0000
+D00A6E82 FFDF
+800D82FA 0000
+D00A6E82 FFDF
+800D86CA 0000
+D00A6E82 FFDF
+800D8A9A 0000
+
+[P1 auf Bahn 6 - Schneller Sieg (Drücke Rechts) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FFDF
+300D778B 000F
+
+[P1 auf Bahn 6 - Gegner bewegen sich nicht (Drücke Rechts) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FFDF
+800F7AA8 0000
+D00A86CE FFDF
+800F7F28 0000
+D00A86CE FFDF
+800F8828 0000
+D00A86CE FFDF
+800F8CA8 0000
+D00A86CE FFDF
+800F9128 0000
+D00A86CE FFDF
+800F95A8 0000
+D00A86CE FFDF
+800F9A28 0000
+
+[P1 auf Bahn 6 - Gegner schwimmen langsam (Drücke Rechts) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FFDF
+50000302 0000
+800F7D48 0000
+D00A86CE FFDF
+50000302 0000
+800F81C8 0000
+D00A86CE FFDF
+50000302 0000
+800F8AC8 0000
+D00A86CE FFDF
+50000302 0000
+800F8F48 0000
+D00A86CE FFDF
+50000302 0000
+800F93C8 0000
+D00A86CE FFDF
+50000302 0000
+800F9848 0000
+D00A86CE FFDF
+50000302 0000
+800F9CC8 0000
+
+[P1 auf Bahn 6 - P1 schwimmt schneller (Drücke Rechts) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FFDF
+50000302 0000
+800F8648 FFFF
+
+[P1 auf Bahn 7 - (Drücke Unten)]
+D00A866A FFBF
+800DF25A 0000
+D00A866A FFBF
+800DFA1A 0000
+D00A866A FFBF
+800DFDFA 0000
+D00A866A FFBF
+800E01DA 0000
+D00A866A FFBF
+800E05BA 0000
+D00A866A FFBF
+800E099A 0000
+D00A866A FFBF
+800E0D7A 0000
+
+[P1 auf Bahn 7 - Gegner laufen auf der Stelle (Drücke Unten) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FFBF
+800D6FEA 0000
+D00A6E82 FFBF
+800D778A 0000
+D00A6E82 FFBF
+800D7B5A 0000
+D00A6E82 FFBF
+800D7F2A 0000
+D00A6E82 FFBF
+800D82FA 0000
+D00A6E82 FFBF
+800D86CA 0000
+D00A6E82 FFBF
+800D8A9A 0000
+
+[P1 auf Bahn 7 - Schneller Sieg (Drücke Unten) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FFBF
+300D73BB 000F
+
+[P1 auf Bahn 7 - Gegner bewegen sich nicht (Drücke Unten) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FFBF
+800F7AA8 0000
+D00A86CE FFBF
+800F83A8 0000
+D00A86CE FFBF
+800F8828 0000
+D00A86CE FFBF
+800F8CA8 0000
+D00A86CE FFBF
+800F9128 0000
+D00A86CE FFBF
+800F95A8 0000
+D00A86CE FFBF
+800F9A28 0000
+
+[P1 auf Bahn 7 - Gegner schwimmen langsam (Drücke Unten) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FFBF
+50000302 0000
+800F7D48 0000
+D00A86CE FFBF
+50000302 0000
+800F8648 0000
+D00A86CE FFBF
+50000302 0000
+800F8AC8 0000
+D00A86CE FFBF
+50000302 0000
+800F8F48 0000
+D00A86CE FFBF
+50000302 0000
+800F93C8 0000
+D00A86CE FFBF
+50000302 0000
+800F9848 0000
+D00A86CE FFBF
+50000302 0000
+800F9CC8 0000
+
+[P1 auf Bahn 7 - P1 schwimmt schneller (Drücke Unten) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FFBF
+50000302 0000
+800F81C8 FFFF
+
+[P1 auf Bahn 8 - (Drücke Links)]
+D00A866A FF7F
+800DF63A 0000
+D00A866A FF7F
+800DFA1A 0000
+D00A866A FF7F
+800DFDFA 0000
+D00A866A FF7F
+800E01DA 0000
+D00A866A FF7F
+800E05BA 0000
+D00A866A FF7F
+800E099A 0000
+D00A866A FF7F
+800E0D7A 0000
+
+[P1 auf Bahn 8 - Gegner laufen auf der Stelle (Drücke Links) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FF7F
+800D73BA 0000
+D00A6E82 FF7F
+800D778A 0000
+D00A6E82 FF7F
+800D7B5A 0000
+D00A6E82 FF7F
+800D7F2A 0000
+D00A6E82 FF7F
+800D82FA 0000
+D00A6E82 FF7F
+800D86CA 0000
+D00A6E82 FF7F
+800D8A9A 0000
+
+[P1 auf Bahn 8 - Schneller Sieg (Drücke Links) (ROM-Version 2.0 oder höher benötigt)]
+D00A6E82 FF7F
+300D6FEB 000F
+
+[P1 auf Bahn 8 - Gegner bewegen sich nicht (Drücke Links) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FF7F
+800F7F28 0000
+D00A86CE FF7F
+800F83A8 0000
+D00A86CE FF7F
+800F8828 0000
+D00A86CE FF7F
+800F8CA8 0000
+D00A86CE FF7F
+800F9128 0000
+D00A86CE FF7F
+800F95A8 0000
+D00A86CE FF7F
+800F9A28 0000
+
+[P1 auf Bahn 8 - Gegner schwimmen langsam (Drücke Links) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FF7F
+50000302 0000
+800F81C8 0000
+D00A86CE FF7F
+50000302 0000
+800F8648 0000
+D00A86CE FF7F
+50000302 0000
+800F8AC8 0000
+D00A86CE FF7F
+50000302 0000
+800F8F48 0000
+D00A86CE FF7F
+50000302 0000
+800F93C8 0000
+D00A86CE FF7F
+50000302 0000
+800F9848 0000
+D00A86CE FF7F
+50000302 0000
+800F9CC8 0000
+
+[P1 auf Bahn 8 - P1 schwimmt schneller (Drücke Links) (ROM-Version 2.2 oder höher benötigt)]
+D00A86CE FF7F
+50000302 0000
+800F7D48 FFFF
+
+[Qualifikation/Halbfinale - V/max (Drücke L1 & L2) (ROM-Version 2.0 oder höher benötigt)]
+D0091B7E FAFF
+8018C078 FFFF
+D0091B7E FAFF
+8018C090 FFFF
+D0091B7E FAFF
+8018C08C F000
+
+[Training vollständig - Olympiaklasse]
+50000302 0000
+8001668A 6464
+
+[Training vollständig - Runde 1]
+3001667B 0064
+3001667C 0064
+
+[Training vollständig - Alle (ROM-Version 2.2 oder höher benötigt)]
+50000A02 0000
+80016612 6464
+
+[Training vollständig - Alle (ROM-Version 2.2 oder höher benötigt) (Alt)]
+50000A02 0000
+80016690 6464
+
+[Training vollständig - Olympiaklasse (ROM-Version 2.2 oder höher benötigt)]
+50000302 0000
+8001660C 6464
+
+[Training vollständig - Olympiaklasse (ROM-Version 2.2 oder höher benötigt) (Alt)]
+50000302 0000
+800166B4 6464
+
+[Training vollständig - Olympiaklasse (ROM-Version 2.2 oder höher benötigt) (Alt 2)]
+50000302 0000
+800166DE 6464
+
+[Training vollständig - Olympiaklasse (ROM-Version 2.2 oder höher benötigt) (Alt 3)]
+50000302 0000
+80016636 6464
+
+[Training vollständig - Olympiaklasse (ROM-Version 2.2 oder höher benötigt) (Alt 4)]
+50000302 0000
+80016660 6464
+
+[Training vollständig - Runde 1 (ROM-Version 2.2 oder höher benötigt)]
+8001663C 6464
+
+[Training vollständig - Runde 1 (ROM-Version 2.2 oder höher benötigt) (Alt)]
+80016612 6464
+
+[Training vollständig - Runde 1 (ROM-Version 2.2 oder höher benötigt) (Alt 2)]
+300165FD 0064
+300165FE 0064
+
+[Training vollständig - Runde 1 (ROM-Version 2.2 oder höher benötigt) (Alt 3)]
+300166A5 0064
+300166A6 0064
+
+[Training vollständig - Runde 1 (ROM-Version 2.2 oder höher benötigt) (Alt 4)]
+300166CF 0064
+300166D0 0064
+
+[Training vollständig - Runde 1 (ROM-Version 2.2 oder höher benötigt) (Alt 5)]
+800166BA 6464
+
+[Training vollständig - Runde 1 (ROM-Version 2.2 oder höher benötigt) (Alt 6)]
+30016627 0064
+30016620 0064
+
+[Training vollständig - Runde 1 (ROM-Version 2.2 oder höher benötigt) (Alt 7)]
+30016651 0064
+30016652 0064
+
+[Training vollständig - Runde 1 (ROM-Version 2.2 oder höher benötigt) (Alt 8)]
+80016666 6464
+
+[Training vollständig - Runde 1 (ROM-Version 2.2 oder höher benötigt) (Alt 9)]
+80016690 6464
+
+[Training vollständig - Runde 2 (ROM-Version 2.2 oder höher benötigt)]
+50000202 0000
+8001663E 6464
+
+[Training vollständig - Runde 2 (ROM-Version 2.2 oder höher benötigt) (Alt)]
+50000202 0000
+80016614 6464
+
+[Training vollständig - Runde 2 (ROM-Version 2.2 oder höher benötigt) (Alt 2)]
+50000202 0000
+800166BC 6464
+
+[Training vollständig - Runde 2 (ROM-Version 2.2 oder höher benötigt) (Alt 3)]
+50000202 0000
+80016668 6464
+
+[Training vollständig - Runde 2 (ROM-Version 2.2 oder höher benötigt) (Alt 4)]
+50000202 0000
+80016692 6464

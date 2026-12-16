@@ -1,0 +1,42 @@
+# Destrega (SCES-01770)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Destrega%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 75% Energie]
+D00C8D34 00C8
+800C8D34 0096
+
+[P1 50% Energie]
+D00C8D34 00C8
+800C8D34 0064
+
+[P1 25% Energie]
+D00C8D34 00C8
+800C8D34 0032
+
+[P1 1-Hit Death]
+D00C8D34 00C8
+800C8D34 0002
+
+[P2 75% Energie]
+D00C8F0C 00C8
+800C8F0C 0096
+
+[P2 50% Energie]
+D00C8F0C 00C8
+800C8F0C 0064
+
+[P2 25% Energie]
+D00C8F0C 00C8
+800C8F0C 0032
+
+[P1 1-Hit Death (Alt)]
+D00C8F0C 00C8
+800C8F0C 0002
+
+[P1 Starte in letzter Runde]
+D01FEFBC 0000
+801FEFBC 0008

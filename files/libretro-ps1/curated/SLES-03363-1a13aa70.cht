@@ -1,0 +1,60 @@
+# Freestyle Scooter (SLES-03363)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Freestyle%20Scooter%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Level 1 - All wheels collected]
+300955FC 0001
+
+[Level 1 - Bonus seconds clear]
+300955BC 0001
+
+[Level 1 - Combo clear]
+3009557C 0001
+
+[Level 1 - Extreme score clear]
+3009553C 0001
+
+[Level 1 - Grind clear]
+300954FC 0001
+
+[Level 2 - All wheels collected]
+30095600 0001
+
+[Level 2 - Bonus seconds clear]
+300955C0 0001
+
+[Level 2 - Combo clear]
+30095580 0001
+
+[Level 2 - Extreme score clear]
+30095540 0001
+
+[Level 2 - Grind clear]
+30095500 0001
+
+[Time - Default (Press Select)]
+D00AE60A FFFE
+800375C0 0C5C
+D00AE60A FFFE
+300375BC 0023
+
+[Time - Increases (Press R1 & R2)]
+D00AE60A F5FF
+300375BC 0021
+D00AE60A F5FF
+800375C0 0C5C
+
+[Have 20 wheels collected (Press Select & Up)]
+D00AE60A FFEE
+30097F28 0014
+
+[Have 30 wheels collected (Press Select & Left)]
+D00AE60A FF7E
+30097F28 001E
+
+[Have 40 wheels collected (Press Select & Right)]
+D00AE60A FFDE
+30097F28 0028

@@ -1,0 +1,22 @@
+# Need for Speed II (SLES-00658)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Need%20for%20Speed%20II%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Drive through other cars]
+8005FED2 1000
+8005FEBA 2400
+
+[Drive through walls]
+8006A70A 1000
+80055BFE 1000
+8006784E 1000
+
+[Opponents don't move]
+8004431E 2400
+800445A2 2400
+
+[Skip logo, intro and all other videos]
+8008FFB2 1000

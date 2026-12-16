@@ -1,0 +1,14 @@
+# G-Police (SLES-00854)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/G-Police%20%28Germany%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Debugger-Meldung provozieren - An (Drücke Select & L1 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D009885A FBFE
+8003D578 0000
+
+[Debugger-Meldung provozieren - Aus (Drücke Select & L2 Pad 2) GameBuster-Version 2.2 oder höher benötigt]
+D009885A FEFE
+8003D578 FFF6

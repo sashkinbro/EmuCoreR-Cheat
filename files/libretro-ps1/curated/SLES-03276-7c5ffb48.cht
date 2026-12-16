@@ -1,0 +1,38 @@
+# Ford Racing (SLES-03276)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ford%20Racing%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Career Mode - Money doesn't decrease]
+80048298 0000
+8004829A 0000
+
+[Drive Through Walls - Off (Press Select & Down)]
+D0096342 FFBE
+8002CCAA 0C00
+
+[Drive Through Walls - On (Press Select & Up)]
+D0096342 FFEE
+8002CCAA 3400
+
+[Hyper Mode - Default (Press Select & L2)]
+D0096342 FEFE
+80067534 0001
+
+[Hyper Mode - Fast (Press Select & L1)]
+D0096342 FBFE
+80067534 0000
+
+[Hyper Mode - Slow (Press Select & R1)]
+D0096342 F7FE
+80067534 0002
+
+[No Wheels - Off (Press Select & Right)]
+D0096342 FFDE
+8002BCCA 3400
+
+[No Wheels - On (Press Select & Left)]
+D0096342 FF7E
+8002BCCA 0C00

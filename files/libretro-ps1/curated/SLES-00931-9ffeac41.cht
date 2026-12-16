@@ -1,0 +1,32 @@
+# VR Sports Powerboat Racing (SLES-00931)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/VR%20Sports%20Powerboat%20Racing%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Drive anywhere]
+80034B6E 1000
+80036DEE 1000
+
+[Faster game engine]
+800BBF60 0005
+8001C52A 2400
+
+[Opponents don't move]
+8003BFAE 2400
+8003C5C6 2400
+
+[Race alone]
+8003B268 0001
+8003B26A 2403
+
+[Skip warning and logos pictures]
+80011432 2400
+8001C312 2400
+8001C326 2400
+8001C336 2400
+
+[Slow game engine]
+800BBF60 0001
+8001C52A 2400

@@ -1,0 +1,35 @@
+# Crash Bandicoot (SCES-00344)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bandicoot%20%28Europe%2C%20Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always have Aku Aku mask]
+800615D0 0200
+800344E0 1D80
+800344E2 0800
+80007600 8006
+80007602 3C0B
+80007604 15AC
+80007606 8D6B
+80007608 0188
+8000760A 8569
+8000760C 0300
+8000760E 340A
+80007610 0002
+80007612 112A
+80007614 0200
+80007616 340A
+80007618 0188
+8000761A A56A
+8000761C 0008
+8000761E 03E0
+
+[Moon Jump]
+80021F76 2400
+
+[MoonJump]
+8001FF2A 0062
+E005E400 0040
+8001FF2A 2400

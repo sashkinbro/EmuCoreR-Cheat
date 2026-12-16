@@ -1,0 +1,54 @@
+# Star Wars - Dark Forces (SLES-00585)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Dark%20Forces%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[MASTER CODE]
+D0047554 0BAC
+
+[Have - Additional items]
+8009533E FFFF
+80095346 FFFF
+8009534E FFFF
+80095356 FFFF
+8009535E FFFF
+80095366 FFFF
+8009536E FFFF
+80095376 FFFF
+80095378 FFFF
+
+[Have - Coords]
+80094A64 FFFF
+
+[Have - Game won]
+80095018 FFFF
+
+[Have - Inf weapon supercharge]
+80095528 FFFF
+8009552A FFFF
+8009552C FFFF
+8009552E FFFF
+
+[Have - Invincibility]
+800951D6 FFFF
+800951D4 FFFE
+
+[Have - Moon Jump (Press L2 & Triangle)]
+D0095654 1100
+80095276 9000
+
+[Have - Pogo]
+8009508C 0000
+8009508E 0000
+
+[Have - Ponder]
+80095078 FFFF
+
+[Have - Super map]
+80095110 FFFF
+80095112 FFFF
+
+[Infinite - Battery]
+80095F22 0002

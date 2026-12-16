@@ -1,0 +1,20 @@
+# Agent Armstrong (SLES-00474)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Agent%20Armstrong%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D0013390 0010
+80013390 0000
+D0020144 0001
+80020144 0000
+D00B3B30 0010
+800B3B30 FFF0
+D00CEBCC 0001
+800CEBCC 0000
+
+[Mission The Super V2 (Raketenkomplex) - Unendlich MG-Munition]
+8013385A 03E8

@@ -1,0 +1,43 @@
+# Koudelka (SLES-02900)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Koudelka%20%28Italy%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[32767 EXP after each battle]
+8008B27C 7FFF
+8008B27E 2442
+
+[GodMode+1HitKill (Koudelka, Edward and James)]
+80087DB4 1D80
+80087DB6 0800
+80087DBA 2400
+80007600 801C
+80007602 3C08
+80007604 F9B4
+80007606 3508
+80007608 0007
+8000760A 1088
+8000760C 1A00
+8000760E 2508
+80007610 0005
+80007612 1088
+80007614 CC00
+80007616 2508
+80007618 0003
+8000761A 1088
+8000761C 4026
+8000761E 0108
+80007620 1BE5
+80007622 0C02
+80007624 0000
+80007626 0000
+80007628 1F6F
+8000762A 0802
+
+[No ammo consumption during battles]
+8008B3DA 2400
+
+[No random battles]
+8007308A 1000

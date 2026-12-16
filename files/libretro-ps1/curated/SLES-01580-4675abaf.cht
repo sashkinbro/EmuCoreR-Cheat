@@ -1,0 +1,132 @@
+# Small Soldiers (SLES-01580)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Small%20Soldiers%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[One Shot Kill - Creepy Caverns]
+800FCC42 0001
+800F9AB2 0001
+
+[One Shot Kill - Dimension Temple]
+8011FC02 0001
+8011CA72 0001
+
+[One Shot Kill - Garrison Prime]
+800FEB52 0001
+800FB9C2 0001
+
+[One Shot Kill - Hall of Patriots]
+8010AB32 0001
+801079A2 0001
+
+[One Shot Kill - Nuclear Mine]
+80106412 0001
+80103282 0001
+
+[One Shot Kill - Spirit Bog]
+8010EC02 0001
+8010BA72 0001
+
+[All Levels - Fly mode]
+D009ABCC 0000
+8004BC6A AE22
+D009ABCC 0040
+8004BC6A 2400
+
+[All Levels - Infinite ammo]
+D00FBD82 2442
+800FBD82 2400
+
+[All Levels - Infinite lives]
+D0048B4A 2442
+80048B4A 2400
+
+[All Levels - Walk through walls]
+D004C22E 2414
+8004C22E 2400
+
+[Infinite Health & Ammo - Level 1]
+800E11B2 0032
+800E14BC 0063
+800E14BE 0063
+800E14C0 0019
+
+[Infinite Health & Ammo - Level 10]
+800EA272 0032
+800EA57C 0064
+800EA57E 0064
+800EA580 0019
+
+[Infinite Health & Ammo - Level 11]
+800D7A32 0032
+800D7D3C 0064
+800D7D3E 0064
+800D7D40 0019
+
+[Infinite Health & Ammo - Level 12]
+800EABC2 0032
+800EAECC 0064
+800EAECE 0064
+800EAED0 0019
+
+[Infinite Health & Ammo - Level 13]
+800F6282 0032
+800F658C 0064
+800F658E 0064
+800F6590 0019
+
+[Infinite Health & Ammo - Level 14]
+800F9182 0032
+800F948C 0064
+800F948E 0064
+800F9490 0019
+
+[Infinite Health & Ammo - Level 15]
+801465D2 0032
+801468DC 0064
+801468DE 0064
+801468E0 0019
+
+[Infinite Health & Ammo - Level 2]
+800F7692 0032
+800F799C 0064
+800F799E 0064
+800F79A0 0019
+
+[Infinite Health & Ammo - Level 3]
+800E8932 0032
+800E8C3E 0064
+800E8C3C 0064
+800E8C40 0019
+
+[Infinite Health & Ammo - Level 4]
+800E7982 0032
+800E7C8C 0064
+800E7C8E 0064
+800E7C90 0019
+
+[Infinite Health & Ammo - Level 5]
+800EB982 0032
+800EBC8E 0064
+800EBC8C 0064
+800EBC90 0019
+
+[Infinite Health & Ammo - Level 6]
+800EF2A2 0032
+800EF5AC 0064
+800EF5AE 0064
+800EF5B0 0019
+
+[Infinite Health & Ammo - Level 7]
+800FAAE2 0032
+800FADEC 0064
+800FADEE 0064
+800FADF0 0019
+
+[Infinite Health & Ammo - Level 9]
+800E19D2 0032
+800E1CDC 0064
+800E1CDE 0064
+800E1CE0 0019

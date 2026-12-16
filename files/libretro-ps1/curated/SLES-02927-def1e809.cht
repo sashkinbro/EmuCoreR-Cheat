@@ -1,0 +1,34 @@
+# Tiny Toon Adventures - Toonenstein - Geisterstunde! (SLES-02927)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tiny%20Toon%20Adventures%20-%20Toonenstein%20-%20Geisterstunde%21%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alle Stockwerke freigeschaltet (Drücke L2 & R2) (ROM-Version 2.0 oder höher benötigt)]
+D005490A FCFF
+3003FF1A 0004
+
+[Bildschirmmenü Fix]
+3001D078 0000
+
+[LECTR-O-METER immer sichtbar]
+3001755C 0000
+
+[Man muss nur 1 LECTR-O-METER-Lampe sammeln (Drücke L1 & R1) (ROM-Version 2.0 oder höher benötigt)]
+D005490A F3FF
+3003FF18 0005
+
+[PAL2NTSC]
+30032332 0020
+
+[Y-Fix]
+8002AB24 0000
+
+[Hypermodus - An (Drücke L1 & L2) (ROM-Version 2.0 oder höher benötigt)]
+D005490A FAFF
+30031FDC 0002
+
+[Hypermodus - Aus (Drücke R1 & R2) (ROM-Version 2.0 oder höher benötigt)]
+D005490A F5FF
+30031FDC 0001

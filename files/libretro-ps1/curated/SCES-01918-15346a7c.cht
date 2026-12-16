@@ -1,0 +1,81 @@
+# G-Police - Weapons of Justice (SCES-01918)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/G-Police%20-%20Weapons%20of%20Justice%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alle Missionen - Leichter Modus]
+30046778 001E
+
+[Alle Missionen - Normaler Modus]
+30046778 001E
+30046779 001E
+
+[Alle Missionen - Schwerer Modus]
+30046778 001E
+30046779 001E
+3004677A 001E
+
+[Alle Artworks 1]
+8004674C FFFF
+3004674E 0003
+
+[Alle Artworks 2]
+80046754 FFFF
+30046756 0003
+
+[Alle Artworks 3]
+8004675C FFFF
+3004675E 0003
+
+[Alle Artworks 4]
+80046764 FFFF
+30046766 0003
+
+[Alle Artworks 5]
+8004676C FFFF
+3004676E 0003
+
+[Alle Bonus-Einsätze]
+80046744 7FFF
+
+[Alle Filme]
+80046734 03FF
+
+[Alle Musiktitel]
+3004673C 00FF
+
+[Unendlich Munition - Corsair]
+800C6F5C 0000
+800C6F5E 0000
+800C72A0 0000
+800C72A2 0000
+
+[Unendlich Munition - Havoc, Venom, Rhino]
+80119334 0000
+80119336 0000
+80128D8C 0000
+80128D8E 0000
+
+[Unendlich Munition - Raptor]
+80126BC4 0000
+80126BC6 0000
+
+[Unendlich Schutzschild - Corsair]
+800C5818 0000
+800C581A 0000
+800C8600 0000
+800C8602 0000
+
+[Unendlich Schutzschild - Havoc, Venom, Rhino]
+80113BE4 0000
+80113BE6 0000
+8011ADB4 0000
+8011ADB6 0000
+
+[Unendlich Schutzschild - Raptor]
+80129BB0 0000
+80129BB2 0000
+80125128 0000
+8012512A 0000

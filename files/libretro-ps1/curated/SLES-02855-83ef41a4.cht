@@ -1,0 +1,26 @@
+# Army Men - Operation Meltdown (SLES-02855)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Army%20Men%20-%20Operation%20Meltdown%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite all ammo & items]
+D002899C FFFF
+800289A2 0000
+
+[Ammo & items increase]
+D002899C FFFF
+8002899C 0001
+
+[Ultimate GreenCode - Off (Press R3) (ROM-Version 2.0 or higher required)]
+D01583D2 FFFB
+8005B054 6C1E
+D01583D2 FFFB
+8005B056 0801
+
+[Ultimate GreenCode - On (Press L3) (ROM-Version 2.0 or higher required)]
+D01583D2 FFFD
+8005B054 0000
+D01583D2 FFFD
+8005B056 3402

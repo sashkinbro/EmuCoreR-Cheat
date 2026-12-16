@@ -1,0 +1,95 @@
+# Herc's Adventures (SLES-00586)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Herc%27s%20Adventures%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+300A35AE 0020
+
+[Y-Fix]
+800A5858 0000
+
+[Musik aus]
+300679EE 0020
+
+[Max. Gesundheit & Stärke GameBuster-Version 2.2 oder höher benötigt]
+50000402 0000
+800C5234 03E7
+
+[über Wasser & durch Wände laufen - An (Drücke Oben & L1 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 FBEF
+3002825C 0000
+
+[über Wasser & durch Wände laufen - Aus (Drücke Oben & L2 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 FEEF
+3002825C 0003
+
+[Doppelgänger - An (Drücke Select & Links) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAA2 FF7E
+300779EA 0000
+
+[Doppelgänger - Aus (Drücke Select & Rechts) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAA2 FFDE
+300779EA 0040
+
+[Hypermodus - Doppelte Geschwindigkeit (Drücke Select & Kreis) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAA2 DFFE
+300A2904 0000
+
+[Hypermodus - Halbe Geschwindigkeit (Drücke Select & Dreieck) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAA2 EFFE
+300A2904 0002
+
+[Hypermodus - Normale Geschwindigkeit (Drücke Select & Kreuz) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAA2 BFFE
+300A2904 0001
+
+[Laufgeschwindigkeitsmodifizierer - Doppelte Laufgeschwindigkeit (Drücke Unten & R1 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 F7BF
+3007B7A0 0004
+
+[Laufgeschwindigkeitsmodifizierer - Halbe Laufgeschwindigkeit (Drücke Unten & L1 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 FBBF
+3007B7A0 0001
+
+[Laufgeschwindigkeitsmodifizierer - Normale Laufgeschwindigkeit (Drücke Unten & L2 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 FEBF
+3007B7A0 0002
+
+[Laufgeschwindigkeitsmodifizierer - Vierfache Laufgeschwindigkeit (Drücke Unten & R2 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 FDBF
+3007B7A0 0008
+
+[Sausprung - An (Drücke Select & Kreuz Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 BFFE
+3007CB80 0000
+
+[Sausprung - Aus (Drücke Select & Dreieck Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 EFFE
+3007CB80 000B
+
+[Sprungkraftmodifizierer - Doppelte Sprungkraft (Drücke Select & L2 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 FEFE
+3007C35C 0008
+
+[Sprungkraftmodifizierer - Dreifache Sprungkraft (Drücke Select & R1 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 F7FE
+3007C35C 000C
+
+[Sprungkraftmodifizierer - Normale Sprungkraft (Drücke Select & L1 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 FBFE
+3007C35C 0004
+
+[Sprungkraftmodifizierer - Vierfache Sprungkraft (Drücke Select & R2 Pad 2) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAC4 FDFE
+3007C35C 0010
+
+[Sudden Death - An (Drücke Select & Oben) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAA2 FFEE
+30042DCE 0020
+
+[Sudden Death - Aus (Drücke Select & Unten) GameBuster-Version 2.0 oder höher benötigt]
+D00BCAA2 FFBE
+30042DCE 0023

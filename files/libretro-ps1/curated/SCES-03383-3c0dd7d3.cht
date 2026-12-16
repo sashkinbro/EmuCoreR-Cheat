@@ -1,0 +1,30 @@
+# Point Blank 3 (SCES-03383)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Point%20Blank%203%20%28Europe%2C%20Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ammo - Increases]
+D002413C FFFF
+8002413C 0001
+
+[Ammo - Infinite]
+D0024146 A4A3
+80024146 0000
+
+[Hearts - Increase]
+D0032B74 FFFF
+80032B74 0001
+
+[Hearts - Infinite]
+D0032B78 E3C8
+80032B78 0000
+
+[Timer - Default (Press R1 & R2)]
+D00E0312 F5FF
+80023B90 E73C
+
+[Timer - Stopped (Press L1 & L2)]
+D00E0312 FAFF
+80023B90 0000

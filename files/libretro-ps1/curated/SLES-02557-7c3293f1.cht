@@ -1,0 +1,63 @@
+# Psychic Force 2 (SLES-02557)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Psychic%20Force%202%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D0069598 0001
+80069598 0000
+D007073C 0000
+8003EB68 0010
+D007073C 0001
+8003EB68 0000
+
+[P1 - 25% energy]
+D00CDE68 03E8
+800CDE68 00FA
+
+[P1 - 50% energy]
+D00CDE68 03E8
+800CDE68 01F4
+
+[P1 - 75% energy]
+D00CDE68 03E8
+800CDE68 02EE
+
+[Inf. Auto-Guards (P1)]
+300CDE79 0063
+
+[P1 - Infinite PSV]
+800CDE6A 03E8
+
+[P1 - No PSV]
+800CDE6A 0000
+
+[P1 - Sudden Death]
+800CDE68 0000
+
+[P2 - 25% energy]
+D00CDE7A 03E8
+800CDE7A 00FA
+
+[P2 - 50% energy]
+D00CDE7A 03E8
+800CDE7A 01F4
+
+[P2 - 75% energy]
+D00CDE7A 03E8
+800CDE7A 02EE
+
+[Inf. Auto-Guards (P2)]
+300CDE8B 0063
+
+[P2 - Infinite energy]
+800CDE7A 03E8
+
+[P2 - Infinite PSV]
+800CDE7C 03E8
+
+[P2 - No PSV]
+800CDE7C 0000

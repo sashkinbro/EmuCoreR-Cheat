@@ -1,0 +1,30 @@
+# Nickelodeon Rugrats - Studio Tour (SLES-02912)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Nickelodeon%20Rugrats%20-%20Studio%20Tour%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Big head (Only works on some levels)]
+300C7978 0001
+
+[Character walks fast and auto-change of the area]
+D00D1182 FBFF
+800E7CAC 0000
+D00D1182 FBFF
+800E7CAE 0000
+
+[Invisible character]
+D00D1182 FFFE
+300E7CC5 0000
+D00D1182 DFFF
+300E7CC5 0001
+
+[MoonJump - Jump in midair]
+E00D1183 00BF
+800E7D96 FC18
+
+[MoonJump - RAM]
+80058D4A 0043
+E00D1183 00BF
+80058D4A 2400

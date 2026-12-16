@@ -1,0 +1,54 @@
+# Roadsters (SLES-02326)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Roadsters%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Buy cars even without money]
+D0031DB6 1440
+80031DB6 2400
+
+[Buy upgrades even without money]
+D00353AE 1440
+800353AE 2400
+D00355EA 1440
+800355EA 2400
+D0035826 1440
+80035826 2400
+D0035AAA 1440
+80035AAA 2400
+D0036146 1440
+80036146 2400
+D0035CE6 1440
+80035CE6 2400
+D0035F2E 1440
+80035F2E 2400
+D0034C72 1040
+80034C72 2400
+D0035136 1440
+80035136 2400
+
+[Drive anywhere]
+D0044D72 06C1
+80044D72 1000
+D0044FEE 1043
+80044FEE 1000
+D0044C2E 0441
+80044C2E 1000
+
+[Driving against walls doesn't decrease speed]
+D0044106 1062
+80044106 1000
+
+[Have 999999 Money]
+800101E0 423F
+800101E2 000F
+
+[Opponents don't move]
+D0041A7A 1440
+80041A7A 2400
+
+[Race alone]
+D015FFAC 0008
+8015FFAC 0001

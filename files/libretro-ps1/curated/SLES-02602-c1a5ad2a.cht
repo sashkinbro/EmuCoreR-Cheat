@@ -1,0 +1,20 @@
+# Alundra 2 - Der Beginn einer neuen Legende (SLES-02602)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alundra%202%20-%20Der%20Beginn%20einer%20neuen%20Legende%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+8005C16C 0000
+
+[Unendlich Geld]
+8006644C 5276
+3006644E 0004
+
+[Unendlich TP]
+800A32B8 0000
+800A32BA 0000
+
+[Y-Fix]
+800343FC 0000

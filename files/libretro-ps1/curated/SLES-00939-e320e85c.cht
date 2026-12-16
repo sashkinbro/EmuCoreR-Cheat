@@ -1,0 +1,39 @@
+# Street Fighter EX Plus Alpha (SLES-00939)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20EX%20Plus%20Alpha%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D0196780 0010
+80196780 0000
+D01BF96C 0001
+801BF96C 0000
+
+[Full Power Gauge (P1)]
+301D6E0D 0096
+
+[Full Power Gauge (P2)]
+301D8335 0096
+
+[Invincible (P1)]
+301D6E12 0001
+
+[Invincible (P2)]
+301D833A 0001
+
+[Max Score (P1)]
+801D6C34 967F
+801D6C36 0098
+
+[Max Score (P2)]
+801D815C 967F
+801D815E 0098
+
+[Mid-Air Moves (P1)]
+301D6E0B 0000
+
+[Mid-Air Moves (P2)]
+301D8333 0000

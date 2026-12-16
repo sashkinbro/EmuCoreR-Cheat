@@ -1,0 +1,16 @@
+# Space Debris (SCES-02290)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Space%20Debris%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable level select]
+D00F03DA 0000
+800F03DA 0009
+D00F03DC 0000
+800F03DC 0009
+
+[Start with 9,999 score]
+D00F03C0 0000
+800F03C0 270F

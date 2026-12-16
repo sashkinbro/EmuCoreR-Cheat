@@ -1,0 +1,38 @@
+# Renegade Racers (SLES-02274)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Renegade%20Racers%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All characters unlocked]
+30091275 0001
+30091278 0001
+3009127B 0001
+3009127E 0001
+30091281 0001
+30091284 0001
+
+[Auto accelerate]
+80033AAE 2400
+
+[Auto drive]
+80033026 1000
+
+[Drive through walls and opponents]
+8002AAB6 1000
+
+[No HUD]
+8004FE46 1000
+
+[Opponents don't move]
+80033602 2400
+
+[Race alone]
+800DE244 0001
+
+[Select locked characters]
+8003BBE2 2400
+
+[Teleport when off road deactivated]
+80033EEE 1000

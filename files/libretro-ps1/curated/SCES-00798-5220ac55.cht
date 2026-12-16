@@ -1,0 +1,201 @@
+# Broken Sword II - The Smoking Mirror (SCES-00798)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Broken%20Sword%20II%20-%20The%20Smoking%20Mirror%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[George Item - Have Bank Statement]
+30081554 0001
+
+[George Item - Have Beer Bottle]
+3008151C 0001
+
+[George Item - Have Bike Inner Tube]
+30081B6C 0001
+
+[George Item - Have Boat Hook]
+30081514 0001
+
+[George Item - Have Box Of Biscuits]
+30081508 0001
+
+[George Item - Have Brass Key]
+300818D0 0001
+
+[George Item - Have Bronson's Hotel Plans]
+30081B88 0001
+
+[George Item - Have Cat's Toy Ball]
+30082178 0001
+
+[George Item - Have Collar]
+30081B54 0001
+
+[George Item - Have Conch]
+30081E44 0001
+
+[George Item - Have Cone 2]
+3008182C 0001
+
+[George Item - Have Coyote Stone]
+300818C0 0001
+
+[George Item - Have Crucifix]
+30081B58 0001
+
+[George Item - Have Damaged Quill]
+300825C0 0001
+
+[George Item - Have Dart]
+3008152C 0001
+
+[George Item - Have Dead Fish]
+30081B60 0001
+
+[George Item - Have Detonator]
+30081AE4 0001
+
+[George Item - Have File Cabinet]
+30081468 0001
+
+[George Item - Have Fishing Net]
+30081B7C 0001
+
+[George Item - Have Flask Of Absinthe]
+30081530 0001
+
+[George Item - Have Healing Root]
+30081B98 0001
+
+[George Item - Have Hive-like Object]
+30081FA8 0001
+
+[George Item - Have House Key]
+30082068 0001
+
+[George Item - Have Label]
+30081734 0001
+
+[George Item - Have Leg Cuffs]
+30081A94 0001
+
+[George Item - Have Letter]
+30081484 0001
+
+[George Item - Have Lipstick]
+30081538 0001
+
+[George Item - Have Lit Torch]
+300823CC 0001
+
+[George Item - Have Lucky Piece Of Coal]
+3008159C 0001
+
+[George Item - Have Maple Syrup]
+300826D0 0001
+
+[George Item - Have Marker]
+30081B78 0001
+
+[George Item - Have Masking Tape]
+30081A9C 0001
+
+[George Item - Have Metal Cone]
+30081524 0001
+
+[George Item - Have Metal Cylinder With Valve]
+300819E4 0001
+
+[George Item - Have Mirror]
+30081870 0001
+
+[George Item - Have Net With Marker]
+30082248 0001
+
+[George Item - Have Newspaper Clipping]
+30081548 0001
+
+[George Item - Have Nico's Panties]
+30081BA4 0001
+
+[George Item - Have Noose]
+30081B80 0001
+
+[George Item - Have Pancake]
+300826CC 0001
+
+[George Item - Have Pancake With Maple Syrup]
+30082094 0001
+
+[George Item - Have Pot]
+3008148C 0001
+
+[George Item - Have Quill]
+30081B8C 0001
+
+[George Item - Have Reed]
+30081B90 0001
+
+[George Item - Have Reed With Dart]
+30081B94 0001
+
+[George Item - Have Rope]
+30081A10 0001
+
+[George Item - Have Stale Bun]
+30081B48 0001
+
+[George Item - Have Stone Statue]
+30081474 0001
+
+[George Item - Have Theodolite]
+30081B9C 0001
+
+[George Item - Have Vine Rope]
+30081BA0 0001
+
+[George Item - Have Worm]
+300816B0 0001
+
+[Nico Item - Have Ammo]
+30082200 0001
+
+[Nico Item - Have Bag]
+30081B68 0001
+
+[Nico Item - Have Binoculars]
+30081B44 0001
+
+[Nico Item - Have Candy Bar]
+30081B50 0001
+
+[Nico Item - Have Eagle Stone]
+30081AC0 0001
+
+[Nico Item - Have English Penny]
+30081B84 0001
+
+[Nico Item - Have Hair Clip]
+30081B64 0001
+
+[Nico Item - Have Jaguar Stone]
+30081B70 0001
+
+[Nico Item - Have Museum Display Case Key]
+30081B74 0001
+
+[Nico Item - Have Obsidian Dagger]
+30081B5C 0001
+
+[Nico Item - Have Screw Housing]
+30081924 0001
+
+[Nico Item - Have Sunglasses]
+300823C8 0001
+
+[Nico Item - Have Tube Station Card]
+30082350 0001
+
+[Nico Item - Have Underpants]
+300823D8 0001

@@ -1,0 +1,122 @@
+# Alundra (SLES-01256)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alundra%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Hit Kill (Credits To luc-ita For PAL-I Version)]
+D003A3BA 8E54
+8003A3BA AE40
+
+[3 Türen beim Imp Tempel]
+801EB3DC 0400
+801EB3DE 0011
+
+[Alle Schlüssel]
+301EB934 0063
+301EB964 0001
+301EB96C 0001
+
+[Buy Even Without Money (Credits To luc-ita For PAL-I Version)]
+D0040B3A 1440
+80040B3A 2400
+
+[Infinite And Max HP (Credits To luc-ita For PAL-I Version)]
+80127D44 0032
+80127D48 0032
+
+[Jump In Midair (Credits To luc-ita For PAL-I Version)]
+D0031EC6 1040
+80031EC6 2400
+D0031EC6 1040
+80031EC6 2400
+
+[No Need For Keys To Open Doors (Credits To luc-ita For PAL-I Version)]
+D004E5CE 04A0
+8004E5CE 1000
+
+[Running Instead Of Walking (Credits To luc-ita For PAL-I Version)]
+D0031F3A 2402
+80031F38 0003
+D00320EE AE02
+800320EE 2400
+
+[Untouchable (Credits To luc-ita For PAL-I Version)]
+80127EFC 0078
+D00385F6 104D
+800385F6 2400
+D00389EA 1080
+800389EA 1000
+
+[Antike Rüstung]
+301EB88C 0001
+
+[Baum-Edelstein]
+301EB974 0001
+
+[Bombe]
+301EB8CC 0001
+
+[Buch von Elna]
+301EB9A0 0001
+
+[Dämonenklinge]
+301EB84C 0001
+
+[Diamantwappen]
+301EB950 0001
+
+[Feuerstab]
+301EB880 0001
+
+[Frühlingsbohne]
+301EB8BC 0001
+
+[Heiliges Schwert]
+301EB850 0001
+
+[Jägerbogen]
+301EB854 0001
+
+[Lederrüstung]
+301EB888 0001
+
+[Meermann-Stiefel]
+301EB8AC 0001
+
+[Sandumhang]
+301EB8C0 0001
+
+[Schleusenschlüssel]
+301EB964 0001
+
+[Schwert]
+301EB848 0001
+
+[Seltsamer Schlüssel]
+301EB9A4 0001
+
+[Siebenmeilenstiefel]
+301EB8A8 0001
+
+[Silberrüstung]
+301EB890 0001
+
+[Zauberstiefel]
+301EB8B0 0001
+
+[Zerbrochene Rüstung]
+301EB8C4 0001
+
+[Zolists Stein]
+301EB978 0001
+
+[(Unbenutzte Waffe) Unbenutzbare Schlagwaffe]
+301EB86C 0001
+
+[(Unbenutzte Waffe) Unbenutzbare Schlagwaffe 2]
+301EB870 0001
+
+[(Unbenutzte Waffe) Unbenutzbarer Stab]
+301EB87C 0001

@@ -1,0 +1,57 @@
+# Vigilante 8 (SLES-01215)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vigilante%208%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Armi Base + Armi Special Infinite]
+800361FC 0000
+80036CBC 0000
+8003742C 0000
+80037D88 0000
+80038260 0000
+80038C08 0000
+800394FC 0000
+8003A2A4 0000
+8003AC28 0000
+8003B318 0000
+8003BB54 0000
+8003C558 0000
+800322A4 0000
+80033240 0000
+80033908 0000
+80034BF8 0000
+80035944 0000
+
+[Armi base infinite]
+800322A4 0000
+80033240 0000
+80033908 0000
+80034BF8 0000
+80035944 0000
+
+[Armi special Infinite]
+800361FC 0000
+80036CBC 0000
+8003742C 0000
+80037D88 0000
+80038260 0000
+80038C08 0000
+800394FC 0000
+8003A2A4 0000
+8003AC28 0000
+8003B318 0000
+8003BB54 0000
+8003C558 0000
+
+[Invincibilità]
+80065C48 0008
+
+[Sblocca Tutto]
+80065C98 1F1F
+80065C9A 1F1F
+80065C9C 1F1F
+80065C9E 1F1F
+80065CA0 1F1F
+80065CA2 1F1F

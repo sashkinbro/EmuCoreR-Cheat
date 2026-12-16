@@ -1,0 +1,22 @@
+# Rushdown (SLES-01080)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rushdown%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Opponent doesn't move]
+D01F59D2 FFFF
+801F59D0 0000
+
+[Skip logos, initial movie and credits]
+D0033DA2 27BD
+80033DA2 03E0
+D0033DA0 FFA0
+80033DA0 0008
+D0033DA6 AFB0
+80033DA6 2400
+
+[Timer stopped]
+D0034F32 AE22
+80034F32 AE20

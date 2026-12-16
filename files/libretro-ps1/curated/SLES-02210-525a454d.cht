@@ -1,0 +1,96 @@
+# Dino Crisis (SLES-02210)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dino%20Crisis%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Energia Infinita]
+800B152C 04B0
+800B9588 FFFF
+800B958A FFFF
+
+[Tutte le mappe]
+800B958C FFFF
+800B958E FFFF
+800B9590 FFFF
+800B9592 FFFF
+
+[Tutte le Armi (Regina)]
+800B9560 FFFF
+800B955C FFFF
+800B955E FFFF
+800B9564 FFFF
+800B9566 FFFF
+800B9568 FFFF
+
+[Tutti gli oggetti (Regina)]
+800B956A FFFF
+800B956C FFFF
+800B956E FFFF
+800B9570 FFFF
+800B9572 FFFF
+800B9574 FFFF
+
+[Abilita cambio costume]
+800B9CAC 000F
+D00BFBFA 0003
+800BFBFA 0503
+
+[1HitKill]
+80039BB4 0118
+80039BB6 A620
+
+[Always invulnerable/enemies don't attack]
+80012950 0080
+80012952 2402
+80012958 011E
+8001295A A242
+
+[Codici Vari - Fuoco Rapido]
+D004965C 0007
+8004965C 0001
+
+[Codici Vari - Fuoco Rapido (L1 + R1 On - - L2 + R2 Off)]
+D00A93D0 000C
+8004965C 0001
+D00A93D0 0003
+8004965C 0007
+
+[Codici Vari - Munizioni ed oggetti infiniti]
+D00B9CAC 0000
+8006303E 3C00
+
+[Codici Vari - Munizioni Infinite + Mai Ricaricare]
+800B165A 0611
+800B1658 0105
+800BE260 004E
+800B165C 0803
+
+[Codici Vari - Tempo totale 00:00:00]
+800B947C 0000
+800B947E 0000
+
+[Codici Vari - Vedere il primo Finale (premere Select)]
+D00A93D0 0100
+800AFA00 000A
+D00A93D0 0100
+300AFA13 0000
+
+[Codici Vari - Vedere il secondo Finale (premere Select)]
+D00A93D0 0100
+800AFA00 000A
+D00A93D0 0100
+300AFA13 0001
+
+[Codici Vari - Vedere il terzo Finale (premere Select)]
+D00A93D0 0100
+800AFA00 000A
+D00A93D0 0100
+300AFA13 0002
+
+[Codici Vari - Zero Continue]
+300B9482 0005
+
+[Codici Vari - Zero Salvataggi]
+300B947B 0000

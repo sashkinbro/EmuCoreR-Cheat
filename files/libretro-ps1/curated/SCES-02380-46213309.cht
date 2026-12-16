@@ -1,0 +1,1744 @@
+# Gran Turismo 2 (SCES-02380)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gran%20Turismo%202%20%28Europe%29%20%28Disc%201%29%20%28Arcade%20Mode%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always display rear view mirror]
+D0029556 1080
+80029556 2400
+
+[Aspect ratio Widescreen]
+D0010000 FFE8
+8007B3E0 0155
+D0010000 FFD0
+8007B3E0 0370
+D0010000 FFE0
+8007B3E0 01AC
+8007B3E2 3402
+
+[Change Music in Race (Arcade) Press (Select)]
+D0029B80 02E9
+80029B80 3FA8
+D0029B82 9202
+80029B82 0800
+8000FEA4 801C
+8000FEA6 3C16
+8000FEA8 97DA
+8000FEAA 36D6
+8000FEAE 92D7
+8000FEB0 00FE
+8000FEB2 3416
+8000FEB4 0003
+8000FEB6 12F6
+8000FEBC 3FBC
+8000FEBE 0800
+8000FEC4 801F
+8000FEC6 3C16
+8000FEC8 FBAE
+8000FECA 36D6
+8000FECE 92D7
+8000FED0 0015
+8000FED2 3402
+8000FED4 0001
+8000FED6 26F7
+8000FED8 0003
+8000FEDA 12E2
+8000FEE0 3FBB
+8000FEE2 0800
+8000FEEA 3417
+8000FEEE A2D7
+8000FEF2 3402
+8000FEF6 3416
+8000FEFA 3417
+8000FEFC A6E1
+8000FEFE 0800
+
+[Race alone]
+E00AF261 0006
+300AF261 0001
+
+[2-Player - Dirt Event]
+D00F3990 0004
+300F3920 0007
+
+[2-Player - Road Race]
+D00F3990 0003
+300F3920 0016
+
+[4WD Challenge - Laguna Seca Raceway]
+301C9A29 0001
+
+[4WD Challenge - Seattle Full Course]
+301C9A28 0010
+
+[4WD Challenge - Seattle Short Course]
+301C9A28 0001
+
+[80's Sports Car Cup - Deep Forest Raceway]
+301C9A2B 0010
+
+[80's Sports Car Cup - Seattle Full Course]
+301C9A2C 0001
+
+[80's Sports Car Cup - Special Stage Route 5]
+301C9A2B 0001
+
+[80's Sports Car Cup - Tahiti Road]
+301C9A2C 0010
+
+[80's Sports Car Cup - Trial Mountain]
+301C9A2A 0010
+
+[A-Licence - All (ROM-Version 2.2 or higher required)]
+D01F0CEC FAFF
+50000AA4 0000
+801CC6C8 0400
+
+[A-Licence - Test 1]
+D01F0CEC FAFF
+301CC6C9 0004
+
+[A-Licence - Test 2]
+D01F0CEC FAFF
+301CC76D 0004
+
+[A-Licence - Test 3]
+D01F0CEC FAFF
+301CC811 0004
+
+[A-Licence - Test 4]
+D01F0CEC FAFF
+301CC8B5 0004
+
+[A-Licence - Test 5]
+D01F0CEC FAFF
+301CC959 0004
+
+[A-Licence - Test 6]
+D01F0CEC FAFF
+301CC9FD 0004
+
+[A-Licence - Test 7]
+D01F0CEC FAFF
+301CCAA1 0004
+
+[A-Licence - Test 8]
+D01F0CEC FAFF
+301CCB45 0004
+
+[A-Licence - Test 9]
+D01F0CEC FAFF
+301CCBE9 0004
+
+[A-Licence - Test 10]
+D01F0CEC FAFF
+301CCC8D 0004
+
+[Alfa Romeo 155 & 156 race - Normal style]
+301C9A77 0010
+
+[Alfa Romeo 155 & 156 race - Racing style]
+301C9A78 0001
+
+[All Cars Float In Air - Off (Press X & R2)]
+D01C97DA BDFF
+80044342 02A0
+
+[All Cars Float In Air - On (Press X & L2)]
+D01C97DA BEFF
+80044342 2A00
+
+[Arcade Mode - Miscellaneous - Music modifier (Press L2 button) (ROM-Version 2.2 or higher required)]
+D01C97DA FEFF
+201FFBAE 0001
+E31FFBAE 0014
+301FFBAE 0000
+D01C97DA FEFF
+801C97DA FFFF
+
+[Arcade Mode - Miscellaneous - Only one lap to race (Press L1 & R1 & Select)]
+D01C97DA F3FE
+301D589A 0001
+
+[Arcade Mode - Miscellaneous - Only one lap to race / have race won]
+D00A9CEC 0001
+300A9CEC 0002
+
+[Arcade Mode - Miscellaneous - Start at second lap / have race won]
+D00A9CEC 0000
+300A9CEC 0002
+
+[Arcade Mode - Miscellaneous - Stupid opponents (Press L1 & L2 & R1 & R2)]
+D01C97DA F0FF
+301C85A8 00FF
+
+[Arcade Mode - Miscellaneous - Unlock one half of the reversed tracks (use the have race won-codes for the other half) (ROM-Version 2.2 or higher required)]
+800F3994 0001
+50000A20 0000
+80050B8C 0001
+
+[Aston Martin DB-7 Trophy - Normal style]
+301C9A29 0010
+
+[Aston Martin DB-7 Trophy - Racing style]
+301C9A2A 0001
+
+[Audi TT Challenge - Normal style]
+301C9A57 0010
+
+[Audi TT Challenge - Racing style]
+301C9A58 0001
+
+[B-Licence - All (ROM-Version 2.2 or higher required)]
+D01F0CEC FAFF
+50000AA4 0000
+801CCD30 0400
+
+[B-Licence - Test 1]
+D01F0CEC FAFF
+301CCD31 0004
+
+[B-Licence - Test 2]
+D01F0CEC FAFF
+301CCDD5 0004
+
+[B-Licence - Test 3]
+D01F0CEC FAFF
+301CCE79 0004
+
+[B-Licence - Test 4]
+D01F0CEC FAFF
+301CCF1D 0004
+
+[B-Licence - Test 5]
+D01F0CEC FAFF
+301CCFC1 0004
+
+[B-Licence - Test 6]
+D01F0CEC FAFF
+301CD065 0004
+
+[B-Licence - Test 7]
+D01F0CEC FAFF
+301CD109 0004
+
+[B-Licence - Test 8]
+D01F0CEC FAFF
+301CD1AD 0004
+
+[B-Licence - Test 9]
+D01F0CEC FAFF
+301CD251 0004
+
+[B-Licence - Test 10]
+D01F0CEC FAFF
+301CD2F5 0004
+
+[Change Camera Views - ChaseCam (Press R2 & Down)]
+D01C97DA FDBF
+301FFA92 0053
+
+[Change Camera Views - ChaseCam (Press R2 & Down) (Alt)]
+D01F0CCA FDBF
+301FFA8A 0053
+
+[Change Camera Views - Cockpit (Press R2 & Left)]
+D01C97DA FD7F
+301FFA92 0016
+
+[Change Camera Views - Cockpit (Press R2 & Left) (Alt)]
+D01F0CCA FD7F
+301FFA8A 001C
+
+[Change Camera Views - SkyCam (Press R2 & Up)]
+D01C97DA FDEF
+301FFA92 0003
+
+[Change Camera Views - SkyCam (Press R2 & Up) (Alt)]
+D01F0CCA FDEF
+301FFA8A 0003
+
+[Chevrolet Corvette Meeting - Normal style]
+301C9A34 0010
+
+[Chevrolet Corvette Meeting - Racing style]
+301C9A35 0001
+
+[Citroen Saxo Challenge - Normal style]
+301C9A4B 0010
+
+[Citroen Saxo Challenge - Racing style]
+301C9A4C 0001
+
+[Clubman Cup - Grindelwald]
+301C9A33 0010
+
+[Clubman Cup - Rome Circuit Full Course]
+301C9A34 0001
+
+[Clubman Cup - Rome Short Course]
+301C9A33 0001
+
+[Copperfield-Mode - Part I]
+D01C97DA FCFE
+80000002 2312
+D01C97DA FAFE
+80000002 0000
+
+[Copperfield-Mode - Part I (Alt)]
+D01F0CCA FCFE
+80000002 2312
+D01F0CCA FAFE
+80000002 0000
+
+[Copperfield-Mode - Part II]
+D0000002 2312
+800A9D60 56CE
+
+[Daihatsu Cuore Challenge - Normal style]
+301C9A8C 0010
+
+[Daihatsu Cuore Challenge - Racing style]
+301C9A8D 0001
+
+[Daihatsu Midget Contest - Normal style]
+301C9A8C 0001
+
+[Daihatsu Sirion Challenge - Normal style]
+301C9A8D 0010
+
+[Daihatsu Sirion Challenge - Racing style]
+301C9A8E 0001
+
+[Dirt Tracks - Always first (Press L1 & L2 & R1 & R2)]
+D01F0CCA F0FF
+30046F26 0000
+
+[Dirt Tracks - Stupid opponents (Arcade)]
+D01B3A7E 001B
+80093BC8 0000
+
+[Dodge Neon Trophy - Normal style]
+301C9A35 0010
+
+[Dodge Neon Trophy - Racing style]
+301C9A36 0001
+
+[Dodge Viper Festival - Normal style]
+301C9A44 0001
+
+[Dodge Viper Festival - Racing style]
+301C9A44 0010
+
+[Endurance - 2 Hours Rome Circuit Full Course]
+301C9A49 0010
+
+[Endurance - 30 lap Trial Mountain]
+301C9A4B 0001
+
+[Endurance - 100 Miles Seattle Full Course]
+301C9A4A 0010
+
+[Endurance - 200 Miles Laguna Seca Raceway]
+301C9A47 0001
+
+[Endurance - 200 km Apricot Hill Speedway]
+301C9A49 0001
+301C9A49 0001
+
+[Endurance - 300 km Grand Valley Speedway]
+301C9A46 0010
+
+[Endurance - Special Stage Route 5 50 laps Nightrace]
+301C9A4A 0001
+
+[European League - Apricot Hill Speedway]
+301C9A47 0010
+
+[European League - Grand Valley Speedway]
+301C9A48 0001
+
+[European League - Rome Circuit Full Course]
+301C9A48 0010
+
+[Event Synthesizer - Easy]
+301C9A54 0001
+
+[Event Synthesizer - Expert]
+301C9A51 0010
+
+[Event Synthesizer - Hard]
+301C9A55 0001
+
+[Event Synthesizer - Normal]
+301C9A54 0010
+
+[FF Challenge - Midfield Raceway]
+301C9A4D 0001
+
+[FF Challenge - Tahiti Road]
+301C9A4C 0010
+
+[FF Challenge - Trial Mountain]
+301C9A4D 0010
+
+[Fiat 500 Meeting - Normal style]
+301C9A78 0010
+
+[Fiat 500 Meeting - Racing style]
+301C9A79 0001
+
+[Ford Focus Challenge - Normal style]
+301C9A45 0001
+
+[Ford Ka Challenge - Normal style]
+301C9A45 0010
+
+[Ford Ka Challenge - Racing style]
+301C9A46 0001
+
+[FR Challenge - Clubman Stage Route 5]
+301C9A50 0001
+
+[FR Challenge - Midfield Raceway]
+301C9A51 0001
+
+[FR Challenge - Special Stage Route 5]
+301C9A50 0010
+
+[France - Tahiti Road I]
+301C9A5C 0001
+
+[France - Tahiti Road II]
+301C9A5C 0010
+
+[Germany - Deep Forest I]
+301C9A5D 0001
+
+[Germany - Deep Forest II]
+301C9A5D 0010
+
+[Germany - Deep Forest III]
+301C9A5E 0001
+
+[Getting Paid For Buying Cars - Off (Press Select & Circle Pad2)]
+D01F0CEC DFFE
+80017A84 1823
+
+[Getting Paid For Buying Cars - On (Press Select & Square Pad2)]
+D01F0CEC 7FFE
+80017A84 1821
+
+[Getting Paid For Buying Parts - Off (Press Select & Circle Pad2)]
+D01F0CEC DFFE
+80017D8C 1823
+
+[Getting Paid For Buying Parts - On (Press Select & Square Pad2)]
+D01F0CEC 7FFE
+80017D8C 1821
+
+[Global Compact Car Cup - Autumn Ring]
+301C9A5B 0010
+
+[Global Compact Car Cup - Rome Short Circuit]
+301C9A5A 0010
+
+[Global Compact Car Cup - Seattle Short Course]
+301C9A5B 0001
+
+[Gran Turismo - Garage Miscellaneous - 100 garage slots]
+301CD584 0064
+
+[Gran Turismo - Garage Miscellaneous - Price : 1 Cr]
+800B9624 0001
+
+[Gran Turismo - Miscellaneous - A lot of money]
+D01D1598 2710
+801D1598 D02C
+D01D159A 0000
+801D159A 0160
+
+[Gran Turismo - Miscellaneous - Always pole (ROM-Version 2.2 or higher required)]
+E01D5974 0001
+301D5975 0000
+
+[Gran Turismo - Miscellaneous - Begin with a lot of money]
+800107A2 3C02
+800107A0 05F5
+
+[Gran Turismo - Miscellaneous - Can drive cars in demos and replays]
+D01F0CEC FABF
+801D5976 0003
+D01F0CEC FABF
+800A954C 0000
+D01F0CEC FABF
+801D5896 0502
+
+[Gran Turismo - Miscellaneous - HyperMode]
+D01C97DA FFFE
+801D58E6 0001
+8007D2C6 2A00
+
+[Gran Turismo - Miscellaneous - Only one lap to race (Press L1 & R1 & Select Pad 2)]
+D01F0CEC F3FE
+301D589A 0001
+
+[Gran Turismo - Miscellaneous - P1 <-]
+D01F0CEC F0FF
+801D5976 0001
+D01F0CEC F0FF
+801D5A46 0003
+
+[Gran Turismo - Miscellaneous - Set timer back (Press L2 & X)]
+D01F0CCA BEFF
+30046F44 0000
+D01F0CCA BEFF
+30046F46 0000
+
+[Gran Turismo - Miscellaneous - Shuttle-Code]
+D01F0CEC F0FF
+800A9AC8 0655
+D01F0CEC F0FF
+800A9ACA 0A55
+D01F0CEC F0FF
+800A9AD0 06C2
+D01F0CEC F0FF
+800A9AD2 0AC2
+D01F0CEC F0FF
+800A9E7C F073
+D01F0CEC F0FF
+800A9E84 F073
+D01F0CEC F0FF
+800A9E8C 0F8D
+D01F0CEC F0FF
+800A9E94 0F8D
+D01F0CEC F0FF
+800A9E9C F05F
+D01F0CEC F0FF
+800A9EA4 F05F
+D01F0CEC F0FF
+800A9EAC 0FA1
+D01F0CEC F0FF
+800A9EB4 0FA1
+
+[Gran Turismo - Miscellaneous - Stupid ghosts]
+D01F0CEC F5EF
+801D5A46 0002
+D01F0CEC F5EF
+801D5B16 0002
+D01F0CEC F5EF
+801D5BE6 0002
+D01F0CEC F5EF
+801D5CB6 0002
+D01F0CEC F5EF
+801D5D86 0002
+
+[Gran Turismo - Miscellaneous - Turbo boost (Press Up & X)]
+D01C97DA BFEF
+800A9D1A 0040
+
+[Gran Turismo - Track Modifiers - Apricot Hill Speedway Reverse (Press Square & L1 & Select Pad 2)]
+D01F0CEC 7BFE
+801D58CC EF80
+D01F0CEC 7BFE
+801D58CE A101
+
+[Gran Turismo - Track Modifiers - Autumn Ring (Press Square & L2 Pad 2)]
+D01F0CEC 7EFF
+801D58CC 6BC6
+D01F0CEC 7EFF
+801D58CE B6D7
+
+[Gran Turismo - Track Modifiers - Autumn Ring Mini (Press X & Right Pad 2)]
+D01F0CEC BFDF
+801D58CC ABE9
+D01F0CEC BFDF
+801D58CE 01BA
+
+[Gran Turismo - Track Modifiers - Autumn Ring Mini Reverse (Press X & Right & Select Pad 2)]
+D01F0CEC BFDE
+801D58CC 7A56
+D01F0CEC BFDE
+801D58CE E0BC
+
+[Gran Turismo - Track Modifiers - Autumn Ring Reverse (Press Square & L2 & Select Pad 2)]
+D01F0CEC 7EFE
+801D58CC 49B6
+D01F0CEC 7EFE
+801D58CE D3BE
+
+[Gran Turismo - Track Modifiers - Clubman Stage Route 5 (Press Square & R1 Pad 2)]
+D01F0CEC 77FF
+801D58CC 5B55
+D01F0CEC 77FF
+801D58CE 33D9
+
+[Gran Turismo - Track Modifiers - Clubman Stage Route 5 Reverse (Press Square & R1 & Select Pad 2)]
+D01F0CEC 77FE
+801D58CC 5B55
+D01F0CEC 77FE
+801D58CE 342B
+
+[Gran Turismo - Track Modifiers - Deep Forest raceway (Press Square & R2 Pad 2)]
+D01F0CEC 7DFF
+801D58CC 821F
+D01F0CEC 7DFF
+801D58CE 3584
+
+[Gran Turismo - Track Modifiers - Deep Forest raceway Reverse (Press Square & R2 & Select Pad 2)]
+D01F0CEC 7DFE
+801D58CC 83ED
+D01F0CEC 7DFE
+801D58CE A363
+
+[Gran Turismo - Track Modifiers - Grand Valley East Section (Press Triangle & L1 Pad 2)]
+D01F0CEC EBFF
+801D58CC 0CF4
+D01F0CEC EBFF
+801D58CE 74A7
+
+[Gran Turismo - Track Modifiers - Grand Valley East Section Reverse (Press Triangle & L1 & Select Pad 2)]
+D01F0CEC EBFE
+801D58CC A86C
+D01F0CEC EBFE
+801D58CE 351A
+
+[Gran Turismo - Track Modifiers - Grand Valley Speedway (Press Triangle & L2 Pad 2)]
+D01F0CEC EEFF
+801D58CC 70FE
+D01F0CEC EEFF
+801D58CE B393
+
+[Gran Turismo - Track Modifiers - Grand Valley Speedway Reverse (Press Triangle & L2 & Select Pad 2)]
+D01F0CEC EEFE
+801D58CC ED05
+D01F0CEC EEFE
+801D58CE ED4A
+
+[Gran Turismo - Track Modifiers - Green Forest raceway (Press Triangle & R1 Pad 2)]
+D01F0CEC E7FF
+801D58CC 15FC
+D01F0CEC E7FF
+801D58CE 6B3F
+
+[Gran Turismo - Track Modifiers - Grindelwald (Press Triangle & R2 Pad 2)]
+D01F0CEC EDFF
+801D58CC 6038
+D01F0CEC EDFF
+801D58CE EABE
+
+[Gran Turismo - Track Modifiers - Grindelwald Reverse (Press Triangle & R2 & Select Pad 2)]
+D01F0CEC EDFE
+801D58CC 445E
+D01F0CEC EDFE
+801D58CE B79B
+
+[Gran Turismo - Track Modifiers - High Speed Ring (Press Circle & L1 Pad 2)]
+D01F0CEC DBFF
+801D58CC 8252
+D01F0CEC DBFF
+801D58CE 35B8
+
+[Gran Turismo - Track Modifiers - High Speed Ring Reverse (Press Circle & L1 & Select Pad 2)]
+D01F0CEC DBFE
+801D58CC 8420
+D01F0CEC DBFE
+801D58CE A397
+
+[Gran Turismo - Track Modifiers - Laguna Seca raceway (Press Circle & L2 Pad 2)]
+D01F0CEC DEFF
+801D58CC 6BFC
+D01F0CEC DEFF
+801D58CE 62A3
+
+[Gran Turismo - Track Modifiers - Midfield raceway (Press Circle & R1 Pad 2)]
+D01F0CEC D7FF
+801D58CC 3BA1
+D01F0CEC D7FF
+801D58CE 718B
+
+[Gran Turismo - Track Modifiers - Midfield raceway Reverse (Press Circle & R1 & Select Pad 2)]
+D01F0CEC D7FE
+801D58CC C4F1
+D01F0CEC D7FE
+801D58CE A2F4
+
+[Gran Turismo - Track Modifiers - Motorsportsland (Press Circle & Down Pad 2)]
+D01F0CEC DFBF
+801D58CC 2CF4
+D01F0CEC DFBF
+801D58CE 0192
+
+[Gran Turismo - Track Modifiers - Pikes Peak Downhill (Press Circle & R2 Pad 2)]
+D01F0CEC DDFF
+801D58CC E47F
+D01F0CEC DDFF
+801D58CE B4F4
+
+[Gran Turismo - Track Modifiers - Pikes Peak Hill Climb (Press X & L1 Pad 2)]
+D01F0CEC BBFF
+801D58CC C9B3
+D01F0CEC BBFF
+801D58CE 71AA
+
+[Gran Turismo - Track Modifiers - Red Rock Valley Speedway (Press X & L2 Pad 2)]
+D01F0CEC BEFF
+801D58CC 047E
+D01F0CEC BEFF
+801D58CE 73AB
+
+[Gran Turismo - Track Modifiers - Red Rock Valley Speedway Reverse (Press X & L2 & Select Pad 2)]
+D01F0CEC BEFE
+801D58CC 8085
+D01F0CEC BEFE
+801D58CE AD62
+
+[Gran Turismo - Track Modifiers - Rome Circuit Full Course (Press X & R1 Pad 2)]
+D01F0CEC B7FF
+801D58CC 0BA1
+D01F0CEC B7FF
+801D58CE 01CF
+
+[Gran Turismo - Track Modifiers - Rome Circuit Full Course Reverse (Press X & R1 & Select Pad 2)]
+D01F0CEC B7FE
+801D58CC DA0E
+D01F0CEC B7FE
+801D58CE E0D0
+
+[Gran Turismo - Track Modifiers - Rome Night (Press X & Left Pad 2)]
+D01F0CEC BF7F
+801D58CC 449C
+D01F0CEC BF7F
+801D58CE 4C9B
+
+[Gran Turismo - Track Modifiers - Rome Night Reverse (Press X & Left & Select Pad 2)]
+D01F0CEC BF7E
+801D58CC 2B7A
+D01F0CEC BF7E
+801D58CE 3CB8
+
+[Gran Turismo - Track Modifiers - Rome Short Course (Press X & R2 Pad 2)]
+D01F0CEC BDFF
+801D58CC C71C
+D01F0CEC BDFF
+801D58CE 5197
+
+[Gran Turismo - Track Modifiers - Rome Short Course Reverse (Press X & R2 & Select Pad 2)]
+D01F0CEC BDFE
+801D58CC ADFA
+D01F0CEC BDFE
+801D58CE 41B4
+
+[Gran Turismo - Track Modifiers - Seattle Circuit Full Course (Press Square & Right Pad 2)]
+D01F0CEC 7FDF
+801D58CC 62AE
+D01F0CEC 7FDF
+801D58CE A2D7
+
+[Gran Turismo - Track Modifiers - Seattle Circuit Full Course Reverse (Press Square & Right & Select Pad 2)]
+D01F0CEC 7FDE
+801D58CC 025F
+D01F0CEC 7FDE
+801D58CE 762B
+
+[Gran Turismo - Track Modifiers - Seattle Short Course (Press Square & Up Pad 2)]
+D01F0CEC 7FEF
+801D58CC 5F7C
+D01F0CEC 7FEF
+801D58CE A2D7
+
+[Gran Turismo - Track Modifiers - Seattle Short Course Reverse (Press Square & Up & Select Pad 2)]
+D01F0CEC 7FEE
+801D58CC E25F
+D01F0CEC 7FEE
+801D58CE 75F7
+
+[Gran Turismo - Track Modifiers - Smokey Mountain North (Press Square & Left Pad 2)]
+D01F0CEC 7F7F
+801D58CC 399C
+D01F0CEC 7F7F
+801D58CE A8C6
+
+[Gran Turismo - Track Modifiers - Smokey Mountain North Reverse Course (Press Triangle & Up Pad 2)]
+D01F0CEC EFEF
+801D58CC FFEF
+D01F0CEC EFEF
+801D58CE 9E2B
+
+[Gran Turismo - Track Modifiers - Smokey Mountain South (Press Square & Down Pad 2)]
+D01F0CEC 7FBF
+801D58CC 15FB
+D01F0CEC 7FBF
+801D58CE 6B3F
+
+[Gran Turismo - Track Modifiers - Special Stage Route 5 (Press Triangle & Right Pad 2)]
+D01F0CEC EFDF
+801D58CC 8F53
+D01F0CEC EFDF
+801D58CE A8A7
+
+[Gran Turismo - Track Modifiers - Special Stage Route 5 Reverse (Press Triangle & Right & Select Pad 2)]
+D01F0CEC EFDE
+801D58CC D753
+D01F0CEC EFDE
+801D58CE A8A8
+
+[Gran Turismo - Track Modifiers - Super Speedway (Press Triangle & Down Pad 2)]
+D01F0CEC EFBF
+801D58CC 70EC
+D01F0CEC EFBF
+801D58CE 34C6
+
+[Gran Turismo - Track Modifiers - Tahiti Dirt Route 3 (Press Triangle & Left Pad 2)]
+D01F0CEC EF7F
+801D58CC D235
+D01F0CEC EF7F
+801D58CE 4FED
+
+[Gran Turismo - Track Modifiers - Tahiti Dirt Route 3 Reverse Course (Press Circle & Up Pad 2)]
+D01F0CEC DFEF
+801D58CC 2788
+D01F0CEC DFEF
+801D58CE 36D3
+
+[Gran Turismo - Track Modifiers - Tahiti Maze (Press Circle & Right Pad 2)]
+D01F0CEC DFDF
+801D58CC 25B5
+D01F0CEC DFDF
+801D58CE 6006
+
+[Gran Turismo - Track Modifiers - Tahiti Road (Press Circle & Down Pad 2)]
+D01F0CEC DFBF
+801D58CC 7E5E
+D01F0CEC DFBF
+801D58CE 6AD8
+
+[Gran Turismo - Track Modifiers - Tahiti Road Reverse (Press Circle & Down & Select Pad 2)]
+D01F0CEC DFBE
+801D58CC 1234
+D01F0CEC DFBE
+801D58CE 5FEE
+
+[Gran Turismo - Track Modifiers - Test Course (Press Circle & Left Pad 2)]
+D01F0CEC DF7F
+801D58CC 69A4
+D01F0CEC DF7F
+801D58CE 74C6
+
+[Gran Turismo - Track Modifiers - Trial Mountain Circuit (Press X & Up Pad 2)]
+D01F0CEC BFEF
+801D58CC E5BB
+D01F0CEC BFEF
+801D58CE AFD7
+
+[Gran Turismo - Track Modifiers - Trial Mountain Circuit Reverse (Press X & Up & Select Pad 2)]
+D01F0CEC BFEE
+801D58CC E78A
+D01F0CEC BFEE
+801D58CE 1DB6
+
+[Gran Turismo All Stars - Laguna Seca Raceway]
+301C9A6A 0010
+
+[Gran Turismo All Stars - Red Rock Valley Speedway]
+301C9A69 0010
+
+[Gran Turismo All Stars - Rome Circuit Full Course]
+301C9A6A 0001
+
+[Gran Turismo All Stars - Special Stage Route 5]
+301C9A69 0001
+
+[Gran Turismo All Stars - Super Speedway]
+301C9A68 0010
+
+[Gran Turismo World League - Laguna Seca Raceway]
+301C9A6C 0010
+
+[Grand Touring Car Trophy - Grand Valley Speedway]
+301C9A6B 0010
+
+[Grand Touring Car Trophy - Midfield Raceway]
+301C9A6C 0001
+
+[Grand Touring Car Trophy - Red Rock Valley Speedway]
+301C9A6B 0001
+
+[Green Forest Roadway - 1st race]
+301C9A39 0001
+
+[Green Forest Roadway - 2nd race]
+301C9A38 0010
+
+[Green Forest Roadway - 3rd race]
+301C9A38 0001
+
+[Historic Car Cup - Grindelwald]
+301C9A77 0001
+
+[Historic Car Cup - Rome Circuit Full Course]
+301C9A76 0010
+
+[Historic Car Cup - Tahiti Road]
+301C9A76 0001
+
+[Honda Beat-Racing style - Normal style]
+301C9A73 0010
+
+[Honda Civic-Racing style - Normal style]
+301C9A74 0001
+
+[Honda Civic-Racing style - Racing style]
+301C9A74 0010
+
+[Honda NSX Trophy - Normal style]
+301C9A75 0001
+
+[Honda Type-R Meeting - Normal style]
+301C9A75 0010
+
+[Honda-S2000 Challenge - Normal style]
+301C9A72 0010
+
+[Honda-S2000 Challenge - Racing style]
+301C9A73 0001
+
+[Hop To - Back to own car (Press Select & Circle)]
+D01F0CCA DFFE
+301FFA88 0000
+
+[Hop To - Opponent No.1 (Press Select & Left)]
+D01F0CCA FF7E
+301FFA88 0001
+
+[Hop To - Opponent No.2 (Press Select & Right)]
+D01F0CCA FFDE
+301FFA88 0002
+
+[Hop To - Opponent No.3 (Press Select & Up)]
+D01F0CCA FFEE
+301FFA88 0003
+
+[Hop To - Opponent No.4 (Press Select & Down)]
+D01F0CCA FFBE
+301FFA88 0004
+
+[Hop To - Opponent No.5 (Press Select & X)]
+D01F0CCA BFFE
+301FFA88 0005
+
+[Hop To Opponent - Back to own car (Press Select & Circle)]
+D01C97DA DFFE
+301FFA90 0000
+
+[Hop To Opponent - No.1 (Press Select & Left)]
+D01C97DA FF7E
+301FFA90 0001
+
+[Hop To Opponent - No.2 (Press Select & Right)]
+D01C97DA FFDE
+301FFA90 0002
+
+[Hop To Opponent - No.3 (Press Select & Up)]
+D01C97DA FFEE
+301FFA90 0003
+
+[Hop To Opponent - No.4 (Press Select & Down)]
+D01C97DA FFBE
+301FFA90 0004
+
+[Hop To Opponent - No.5 (Press Select & X)]
+D01C97DA BFFE
+301FFA90 0005
+
+[I-A-Licence - All (ROM-Version 2.2 or higher required)]
+D01F0CEC FAFF
+50000AA4 0000
+801CB390 0400
+
+[I-A-Licence - Test 1]
+D01F0CEC FAFF
+301CB391 0004
+
+[I-A-Licence - Test 2]
+D01F0CEC FAFF
+301CB435 0004
+
+[I-A-Licence - Test 3]
+D01F0CEC FAFF
+301CB4D9 0004
+
+[I-A-Licence - Test 4]
+D01F0CEC FAFF
+301CB57D 0004
+
+[I-A-Licence - Test 5]
+D01F0CEC FAFF
+301CB621 0004
+
+[I-A-Licence - Test 6]
+D01F0CEC FAFF
+301CB6C5 0004
+
+[I-A-Licence - Test 7]
+D01F0CEC FAFF
+301CB769 0004
+
+[I-A-Licence - Test 8]
+D01F0CEC FAFF
+301CB80D 0004
+
+[I-A-Licence - Test 9]
+D01F0CEC FAFF
+301CB8B1 0004
+
+[I-A-Licence - Test 10]
+D01F0CEC FAFF
+301CB955 0004
+
+[I-B-Licence - All (ROM-Version 2.2 or higher required)]
+D01F0CEC FAFF
+50000AA4 0000
+801CB9F8 0400
+
+[I-B-Licence - Test 1]
+D01F0CEC FAFF
+301CB9F9 0004
+
+[I-B-Licence - Test 2]
+D01F0CEC FAFF
+301CBA9D 0004
+
+[I-B-Licence - Test 3]
+D01F0CEC FAFF
+301CBB41 0004
+
+[I-B-Licence - Test 4]
+D01F0CEC FAFF
+301CBBE5 0004
+
+[I-B-Licence - Test 5]
+D01F0CEC FAFF
+301CBC89 0004
+
+[I-B-Licence - Test 6]
+D01F0CEC FAFF
+301CBD2D 0004
+
+[I-B-Licence - Test 7]
+D01F0CEC FAFF
+301CBDD1 0004
+
+[I-B-Licence - Test 8]
+D01F0CEC FAFF
+301CBE75 0004
+
+[I-B-Licence - Test 9]
+D01F0CEC FAFF
+301CBF19 0004
+
+[I-B-Licence - Test 10]
+D01F0CEC FAFF
+301CBFBD 0004
+
+[I-C-Licence - All (ROM-Version 2.2 or higher required)]
+D01F0CEC FAFF
+50000AA4 0000
+801CC060 0400
+
+[I-C-Licence - Test 1]
+D01F0CEC FAFF
+301CC061 0004
+
+[I-C-Licence - Test 2]
+D01F0CEC FAFF
+301CC105 0004
+
+[I-C-Licence - Test 3]
+D01F0CEC FAFF
+301CC1A9 0004
+
+[I-C-Licence - Test 4]
+D01F0CEC FAFF
+301CC24D 0004
+
+[I-C-Licence - Test 5]
+D01F0CEC FAFF
+301CC2F1 0004
+
+[I-C-Licence - Test 6]
+D01F0CEC FAFF
+301CC395 0004
+
+[I-C-Licence - Test 7]
+D01F0CEC FAFF
+301CC439 0004
+
+[I-C-Licence - Test 8]
+D01F0CEC FAFF
+301CC4DD 0004
+
+[I-C-Licence - Test 9]
+D01F0CEC FAFF
+301CC581 0004
+
+[I-C-Licence - Test 10]
+D01F0CEC FAFF
+301CC625 0004
+
+[Italy - Rome Circuit Full Course]
+301C9A5F 0001
+
+[Italy - Short Course Rome]
+301C9A5E 0010
+
+[Japan - Midfield I]
+301C9A5F 0010
+
+[Japan - Midfield II]
+301C9A60 0001
+
+[Japan - Midfield III]
+301C9A60 0010
+
+[Lancia Delta Cup - Normal style]
+301C9A79 0010
+
+[Lancia Delta Cup - Racing style]
+301C9A7A 0001
+
+[Laps Modifier - Default (Press Select & Triangle Pad2)]
+D01F0CEC EFFE
+8003CC78 0001
+
+[Lightweigt 'K'-Cup - Rome Short Course]
+301C9A9F 0001
+
+[Lightweigt 'K'-Cup - Seattle Short Course]
+301C9A9F 0010
+
+[Lightweigt 'K'-Cup - Tahiti Road]
+301C9AA0 0001
+
+[Lotus Elan Trophy - Normal style]
+301C9A7A 0010
+
+[Lotus Elan Trophy - Racing style]
+301C9A7C 0001
+
+[Lotus Elise Trophy - Normal style]
+301C9A7B 0001
+
+[Luxury 4-Door Cup - High Speed Ring]
+301C9A91 0001
+
+[Luxury 4-Door Cup - Rome Full Course]
+301C9A90 0001
+
+[Luxury 4-Door Cup - Special Stage Route 5]
+301C9A90 0010
+
+[Mazda AZ-1 Challenge - Normal style]
+301C9A2D 0001
+
+[Mazda Demio-Racing style - Normal style]
+301C9A2E 0001
+
+[Mazda Demio-Racing style - Racing style]
+301C9A2E 0010
+
+[Mazda MX-5 Trophy - Normal style]
+301C9A2F 0001
+
+[Mazda MX-5 Trophy - Racing style]
+301C9A2F 0010
+
+[Mazda RX-7 Meeting - Normal style]
+301C9A2D 0010
+
+[Mercedes-Benz SLK Trophy - Normal style]
+301C9A61 0010
+
+[Mercedes-Benz SLK Trophy - Racing style]
+301C9A62 0001
+
+[MGF Challenge - Normal style]
+301C9A30 0001
+
+[MGF Challenge - Racing style]
+301C9A30 0010
+
+[Midship Challenge - Grand Valley East]
+301C9A82 0001
+
+[Midship Challenge - High Speed Ring]
+301C9A82 0010
+
+[Midship Challenge - Red Rock Valley Speedway]
+301C9A83 0001
+
+[Mini Challenge - Normal style]
+301C9A31 0001
+
+[Mitsubishi Cuore Cup - Normal style]
+301C9A81 0001
+
+[Mitsubishi Cuore Cup - Racing style]
+301C9ABB 0010
+
+[Mitsubishi Evolution Meeting - Normal style]
+301C9A80 0010
+
+[Muscle Car Cup - Laguna Seca Raceway]
+301C9A84 0010
+
+[Muscle Car Cup - Seattle Full Course]
+301C9A84 0001
+
+[Muscle Car Cup - Seattle Short Circuit]
+301C9A83 0010
+
+[Nissan Almera Cup - Normal style]
+301C9A88 0001
+
+[Nissan GT-R Meeting - Normal style]
+301C9A86 0001
+
+[Nissan GT-R Meeting - Racing style]
+301C9A86 0010
+
+[Nissan Micra Trophy - Normal style]
+301C9A87 0001
+
+[Nissan Micra Trophy - Racing style]
+301C9A87 0010
+
+[Nissan Silvia & 200SX Club - Normal style]
+301C9A85 0001
+
+[Nissan Silvia & 200SX Club - Racing style]
+301C9A85 0010
+
+[Nissan Skyline-R34 Challenge - Normal style]
+301C9A88 0010
+
+[Opel Tigra Cup - Normal style]
+301C9A62 0010
+
+[Opel Tigra Cup - Racing style]
+301C9A63 0001
+
+[Pacific League - Laguna Seca Raceway]
+301C9A8A 0001
+
+[Pacific League - Midfield Raceway]
+301C9A89 0001
+
+[Pacific League - Seattle Circuit Full Course]
+301C9A89 0010
+
+[Peugeot 106 Challenge - Normal style]
+301C9A4E 0010
+
+[Peugeot 106 Challenge - Racing style]
+301C9A4F 0001
+
+[Pikes Peak Downhill - 1st race]
+301C9A40 0010
+
+[Pikes Peak Downhill - 2nd race]
+301C9A40 0001
+
+[Pikes Peak Downhill - 3rd race]
+301C9A3F 0010
+
+[Pikes Peak Hill Climb - 1st race]
+301C9A3C 0001
+
+[Pikes Peak Hill Climb - 2nd race]
+301C9A3B 0010
+
+[Pikes Peak Hill Climb - 3rd race]
+301C9A3B 0001
+
+[Pure Sports Car Cup - Deep Forest Raceway]
+301C9A8B 0001
+
+[Pure Sports Car Cup - Laguna Seca Raceway]
+301C9A8A 0010
+
+[Pure Sports Car Cup - Trial Mountain]
+301C9A8B 0010
+
+[Quick Win - 2 hours race (Press L2 & Up Pad 2)]
+D01F0CEC FEEF
+300A9CEC 0063
+
+[Quick Win - 2 lap races (Press L2 & Down Pad 2)]
+D01F0CEC FEBF
+300A9CEC 0002
+
+[Quick Win - 3 lap races (Press L2 & Left Pad 2)]
+D01F0CEC FEBF
+300A9CEC 0003
+
+[Quick Win - 5 lap races (Press R2 & Right Pad 2)]
+D01F0CEC FDDF
+300A9CEC 0005
+
+[Quick Win - 30 lap races (Press L2 & Right Pad 2)]
+D01F0CEC FEDF
+300A9CEC 001E
+
+[Quick Win - 50 lap Nightrace (Press L1 & Right Pad 2)]
+D01F0CEC FBDF
+300A9CEC 0032
+
+[Quick Win - 100 Miles race (Press L1 & Down Pad 2)]
+D01F0CEC FBBF
+300A9CEC 0028
+
+[Quick Win - 200 Miles race (Press L1 & Left Pad 2)]
+D01F0CEC FB7F
+300A9CEC 005A
+
+[Quick Win - 200 km race (Press R2 & Left Pad 2)]
+D01F0CEC FD7F
+300A9CEC 0028
+
+[Quick Win - 300 km race (Press L1 & Up Pad 2)]
+D01F0CEC FBEF
+300A9CEC 003C
+
+[Quick Win - All races (ROM-Version 2.8 or higher required)]
+C01C96DC 0001
+D00A9CEC 0000
+800A9CEC 0002
+801D589A 0200
+
+[Race - Against 1 opponent (Press L2 & R2 & Right Pad 2)]
+D01F0CEC FCDF
+801FFE7C 0002
+
+[Race - Against 2 opponents (Press L2 & R2 & Down Pad 2)]
+D01F0CEC FCBF
+801FFE7C 0003
+
+[Race - Against 3 opponents (Press L2 & R2 & Left Pad 2)]
+D01F0CEC FC7F
+801FFE7C 0004
+
+[Race - Against 4 opponents (Press L2 & R2 & Triangle Pad 2)]
+D01F0CEC ECFF
+801FFE7C 0005
+
+[Race - Against 5 opponents (Press L2 & R2 & X Pad 2)]
+D01F0CEC BCFF
+801FFE7C 0006
+
+[Race - Alone (Press L2 & R2 & Up Pad 2)]
+D01F0CEC FCEF
+801FFE7C 0001
+
+[Race As - A-License]
+D01F0CEC FCFF
+801CD614 02D8
+D01F0CEC FCFF
+801CD616 1178
+
+[Race As - B-License]
+D01F0CEC FCFF
+801CD614 0318
+D01F0CEC FCFF
+801CD616 1178
+
+[Race As - GT-Icon I]
+D01F0CEC FCFF
+801CD614 6318
+D01F0CEC FCFF
+801CD616 1179
+
+[Race As - GT-Icon II]
+D01F0CEC FCFF
+801CD614 6758
+D01F0CEC FCFF
+801CD616 1179
+
+[Race As - GT-Trophy]
+D01F0CEC FCFF
+801CD614 A724
+D01F0CEC FCFF
+801CD616 1179
+
+[Race As - I-B-License]
+D01F0CEC FCFF
+801CD614 3318
+D01F0CEC FCFF
+801CD616 1179
+
+[Race As - Smiley]
+D01F0CEC FCFF
+801CD614 8558
+D01F0CEC FCFF
+801CD616 1179
+
+[Race As - Wheels/A-License]
+D01F0CEC FCFF
+801CD614 000B
+D01F0CEC FCFF
+801CD616 1178
+
+[Renault Clio Cup - Normal style]
+301C9A55 0010
+
+[Renault Clio Cup - Racing style]
+301C9A56 0001
+
+[Single Player - Dirt Event]
+D00F3990 0002
+300F3920 0027
+
+[Single Player - Road Race]
+D00F3990 0000
+300F3920 0082
+
+[Single Player - Time Attack]
+D00F3990 0001
+300F3920 0017
+
+[Smokey Mountain North - 1st race]
+301C9A3D 0010
+
+[Smokey Mountain North - 2nd race]
+301C9A3D 0001
+
+[Smokey Mountain North - 3rd race]
+301C9A3C 0010
+
+[Smokey Mountain North II - 1st race]
+301C9A42 0001
+
+[Smokey Mountain North II - 2nd race]
+301C9A41 0010
+
+[Smokey Mountain North II - 3rd race]
+301C9A41 0001
+
+[Smokey Mountain South - 1st race]
+301C9A37 0010
+
+[Smokey Mountain South - 2nd race]
+301C9A37 0001
+
+[Smokey Mountain South - 3rd race]
+301C9A36 0010
+
+[Subaru Impreza Challenge - Normal style]
+301C9A8F 0010
+
+[Subaru SVX Challenge - Normal style]
+301C9A8E 0010
+
+[Subaru SVX Challenge - Racing style]
+301C9A8F 0001
+
+[Sunday Cup - High Speed Ring]
+301C9A92 0001
+
+[Sunday Cup - Red Rock Valley Speedway]
+301C9A92 0010
+
+[Sunday Cup - Tahiti Road]
+301C9A91 0010
+
+[Super-Licence - All (ROM-Version 2.2 or higher required)]
+D01F0CEC FAFF
+50000AA4 0000
+801CAD28 0400
+
+[Super-Licence - Test 1]
+D01F0CEC FAFF
+301CAD29 0004
+
+[Super-Licence - Test 2]
+D01F0CEC FAFF
+301CADCD 0004
+
+[Super-Licence - Test 3]
+D01F0CEC FAFF
+301CAE71 0004
+
+[Super-Licence - Test 4]
+D01F0CEC FAFF
+301CAF15 0004
+
+[Super-Licence - Test 5]
+D01F0CEC FAFF
+301CAFB9 0004
+
+[Super-Licence - Test 6]
+D01F0CEC FAFF
+301CB05D 0004
+
+[Super-Licence - Test 7]
+D01F0CEC FAFF
+301CB101 0004
+
+[Super-Licence - Test 8]
+D01F0CEC FAFF
+301CB1A5 0004
+
+[Super-Licence - Test 9]
+D01F0CEC FAFF
+301CB249 0004
+
+[Super-Licence - Test 10]
+D01F0CEC FAFF
+301CB2ED 0004
+
+[Super-Touring Trophy - Apricot Hill Speedway]
+301C9A93 0001
+
+[Super-Touring Trophy - Deep Forest Raceway]
+301C9A94 0010
+
+[Super-Touring Trophy - GT 300 Car Championship]
+301C9A63 0010
+
+[Super-Touring Trophy - GT 500 Car Championship]
+301C9A66 0001
+
+[Super-Touring Trophy - Laguna Seca Raceway]
+301C9A94 0001
+
+[Super-Touring Trophy - Rome Circuit Full Course]
+301C9A95 0001
+
+[Super-Touring Trophy - Trial Mountain Circuit]
+301C9A93 0010
+
+[Suzuki Alto Works Cup - Normal style]
+301C9AA2 0001
+
+[Suzuki Alto Works Cup - Racing style]
+301C9AA2 0010
+
+[Suzuki Cappuccino Cup - Normal style]
+301C9AA3 0001
+
+[Suzuki Cappuccino Cup - Racing style]
+301C9AA3 0010
+
+[Tahiti Dirt Route 3 - 1st race]
+301C9A3F 0001
+
+[Tahiti Dirt Route 3 - 2nd race]
+301C9A3E 0010
+
+[Tahiti Dirt Route 3 - 3rd race]
+301C9A3E 0001
+
+[Tahiti Dirt Route 3/II - 1st race]
+301C9A43 0010
+
+[Tahiti Dirt Route 3/II - 2nd race]
+301C9A43 0001
+
+[Tahiti Dirt Route 3/II - 3rd race]
+301C9A42 0010
+
+[Tahiti Maze - 1st race]
+301C9A3A 0010
+
+[Tahiti Maze - 2nd race]
+301C9A3A 0001
+
+[Tahiti Maze - 3rd race]
+301C9A39 0010
+
+[Timer Modificator (For 2 Hours Race) - Default (Press L2 & Triangle Pad 2)]
+D01F0CEC EEFF
+8003D1C0 0078
+
+[Timer Modificator (For 2 Hours Race) - Timer boosted up (1 min= 1 sec) (Press L2 & Circle Pad 2)]
+D01F0CEC DEFF
+8003D1C0 0F78
+
+[Timer Modificator (For 2 Hours Race) - Timer counting backward (Press L2 & Square Pad 2)]
+D01F0CEC 7EFF
+8003D1C0 FFD0
+
+[Timer Modificator (For 2 Hours Race) - Timer stopped (Press L2 & X Pad 2)]
+D01F0CEC BEFF
+8003D1C0 0000
+
+[Tommykaira ZZ Challenge - Normal style]
+301C9A7C 0010
+
+[Tommykaira ZZ Challenge - Racing style]
+301C9A7D 0001
+
+[Toyota Celica Meeting - Normal style]
+301C9A99 0010
+
+[Toyota Celica Meeting - Racing style]
+301C9A9A 0001
+
+[Toyota IS Lexus Cup - Normal style]
+301C9A95 0010
+
+[Toyota IS Lexus Cup - Racing style]
+301C9A96 0001
+
+[Toyota MR 2-Spider Trophy - Normal style]
+301C9A9A 0010
+
+[Toyota Starlet Meeting - Normal style]
+301C9A9B 0001
+
+[Toyota Yaris Trophy - Normal style]
+301C9A9B 0010
+
+[Toyota Yaris Trophy - Racing style]
+301C9A9C 0001
+
+[Track Beaten (Hard-Mode) - All tracks (ROM-Version 2.2 or higher required)]
+50000B02 0000
+801C99C8 0F0F
+
+[Track Beaten (Hard-Mode) - Apricot Hill Speedway]
+301C99D0 000F
+
+[Track Beaten (Hard-Mode) - Autumn Ring]
+301C99D4 000F
+
+[Track Beaten (Hard-Mode) - Clubman Stage Route 5]
+301C99DA 000F
+
+[Track Beaten (Hard-Mode) - Deep Forest Raceway]
+301C99D6 000F
+
+[Track Beaten (Hard-Mode) - Grand Valley East Section]
+301C99D8 000F
+
+[Track Beaten (Hard-Mode) - Grand Valley Speedway]
+301C99D7 000F
+
+[Track Beaten (Hard-Mode) - Grindelwald]
+301C99DB 000F
+
+[Track Beaten (Hard-Mode) - Highspeed Ring]
+301C99D3 000F
+
+[Track Beaten (Hard-Mode) - Laguna Seca Raceway]
+301C99CE 000F
+
+[Track Beaten (Hard-Mode) - Midfield Raceway]
+301C99CF 000F
+
+[Track Beaten (Hard-Mode) - Red Rock Valley Speedway]
+301C99D1 000F
+
+[Track Beaten (Hard-Mode) - Rome Circuit]
+301C99C8 000F
+
+[Track Beaten (Hard-Mode) - Rome Night]
+301C99CA 000F
+
+[Track Beaten (Hard-Mode) - Rome Short Course]
+301C99C9 000F
+
+[Track Beaten (Hard-Mode) - Seattle Circuit]
+301C99CB 000F
+
+[Track Beaten (Hard-Mode) - Seattle Short Course]
+301C99CC 000F
+
+[Track Beaten (Hard-Mode) - Special Stage Route 5]
+301C99D9 000F
+
+[Track Beaten (Hard-Mode) - Super Speedway]
+301C99CD 000F
+
+[Track Beaten (Hard-Mode) - Tahiti Road]
+301C99D2 000F
+
+[Track Beaten (Hard-Mode) - Test Course]
+301C99DC 000F
+
+[Track Beaten (Hard-Mode) - Trial Mountain Circuit]
+301C99D5 000F
+
+[Tuned NA Car No.1 Cup - Autumn Ring]
+301C9A96 0010
+
+[Tuned NA Car No.1 Cup - Grindelwald]
+301C9A97 0001
+
+[Tuned NA Car No.1 Cup - Laguna Seca Raceway]
+301C9A97 0010
+
+[Tuned Turbo Car No.1 Cup - Deep Forest Raceway]
+301C9A99 0001
+
+[Tuned Turbo Car No.1 Cup - Special Stage Route 5]
+301C9A98 0001
+
+[Tuned Turbo Car No.1 Cup - Test Course]
+301C9A98 0010
+
+[TVR Tuscan Speed Cup - Normal style]
+301C9A9C 0010
+
+[TVR Tuscan Speed Cup - Racing style]
+301C9A9D 0001
+
+[UK - Trial Mountain I]
+301C9A58 0010
+
+[UK - Trial Mountain II]
+301C9A59 0001
+
+[UK - Trial Mountain III]
+301C9A59 0010
+
+[USA - Laguna Seca I]
+301C9A6F 0001
+
+[USA - Laguna Seca II]
+301C9A6F 0010
+
+[USA - Laguna Seca III]
+301C9A70 0001
+
+[Volkswagen Golf Cup - Normal style]
+301C9A71 0001
+
+[Volkswagen Golf Cup - Racing style]
+301C9A71 0010
+
+[Volkswagen New Beetle Challenge - Normal style]
+301C9A70 0010
+
+[Volkswagen New Beetle Challenge - Racing style]
+301C9A72 0001
+
+[Wagon Cup - Rome Short Circuit]
+301C9A9D 0010
+
+[Wagon Cup - Special Stage Route 5]
+301C9A9E 0010
+
+[Wagon Cup - Super Speedway]
+301C9A9E 0001
+
+[World Open Car Cup - Grindelwald]
+301C9AA1 0001
+
+[World Open Car Cup - Tahiti Road]
+301C9AA0 0010
+
+[World Open Car Cup - Trial Mountain]
+301C9AA1 0010

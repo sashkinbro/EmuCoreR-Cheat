@@ -1,0 +1,22 @@
+# Vanishing Point (SLES-02534)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vanishing%20Point%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto drive]
+D0078F3E 1040
+80078F3E 2400
+
+[Opponents don't drive]
+D0078F3E 1040
+80078F3E 1000
+
+[Opponents don't move]
+D0078F46 0C02
+80078F46 2400
+
+[Opponents don't move and can drive through them]
+D0079036 17C0
+80079036 2400

@@ -1,0 +1,133 @@
+# Alien Resurrection (SLES-02913)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alien%20Resurrection%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D0089F4C 0008
+80089F4A 2402
+
+[Y-Fix]
+D00847C4 0010
+800847C4 0000
+
+[Have Ammo - Electric gun]
+D011BE88 FFFF
+3011BE80 0064
+
+[Have Ammo - Flame thrower]
+D011BE88 FFFF
+3011BE7E 0064
+
+[Have Ammo - Grenade launcher]
+D011BE88 FFFF
+3011BE82 0006
+
+[Have Ammo - Laser]
+D011BE88 FFFF
+3011BE84 0028
+
+[Have Ammo - Pulse rifle]
+D011BE88 FFFF
+3011BE7C 003C
+
+[Have Ammo - Rocket launcher]
+D011BE88 FFFF
+3011BE86 0004
+
+[Have Ammo - Shotgun]
+D011BE88 FFFF
+3011BE7A 0004
+
+[Have Max - Battery]
+D011BE88 FFFF
+8011BEB4 03E7
+
+[Have Max - Detonator]
+D011BE88 FFFF
+3011BEAE 0064
+
+[Have Max - Fire extinguisher]
+D011BE88 FFFF
+8011BEAC 03E7
+
+[Have Max - Large medikits]
+D011BE88 FFFF
+8011BE9C 03E7
+
+[Have Max - Medium medikits]
+D011BE88 FFFF
+8011BE9A 03E7
+
+[Have Max - Portable Autodoc]
+D011BE88 FFFF
+8011BEB6 03E7
+
+[Have Max - Small medikits]
+D011BE88 FFFF
+8011BE98 03E7
+
+[Have rounds - Electric gun]
+D011BE88 FFFF
+3011BE90 00FF
+
+[Have rounds - Flame thrower]
+D011BE88 FFFF
+3011BE8E 00FF
+
+[Have rounds - Grenade launcher]
+D011BE88 FFFF
+3011BE92 00FF
+
+[Have rounds - Laser]
+D011BE88 FFFF
+3011BE94 00FF
+
+[Have rounds - Pulse rifle]
+D011BE88 FFFF
+3011BE8C 00FF
+
+[Have rounds - Rocket launcher]
+D011BE88 FFFF
+3011BE96 00FF
+
+[Have rounds - Shotgun]
+D011BE88 FFFF
+3011BE8A 00FF
+
+[Hyper Mode - Off (Press Select & R2)]
+D00BDD46 FDFE
+8001FCE0 0004
+D00BDD46 FDFE
+8001FCE2 1C40
+
+[Hyper Mode - On (Press Select & L2)]
+D00BDD46 FEFE
+8001FCE2 0800
+D00BDD46 FEFE
+8001FCE0 7F3C
+
+[Have eternal flashlight]
+D00BDD46 DFFF
+8011BEB0 5DD0
+
+[Items never decrease]
+D005271A A482
+8005271A 0000
+
+[Items unlocked]
+8011BE72 FF0F
+
+[Ammo Increases/Rapid Fire]
+D0062BFA 0045
+30062BF8 0020
+
+[Have All Weapons]
+D011BE88 FFFF
+3011BE70 00FF
+
+[No Reload/Rapid Fire]
+D0062BFA 0045
+80062BFE 0000

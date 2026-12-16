@@ -1,0 +1,176 @@
+# Final Fantasy Origins - Final Fantasy II (SLES-14034)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20Origins%20-%20Final%20Fantasy%20II%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Gil]
+800AF7DC E0FF
+800AF7DE 05F5
+
+[1HitKill during battles]
+D015EA52 A622
+8015EA52 A620
+
+[GodMode during battles]
+D015815C FFE0
+8015815C 0008
+D015815E 27BD
+8015815E 03E0
+D0158162 AFBF
+80158162 2400
+
+[No random battles]
+D003F1D2 0C00
+8003F1D2 2400
+
+[Statistics - Firion - Infinite HP]
+800AF60A 270F
+
+[Statistics - Firion - Infinite MP]
+800AF60E 03E7
+
+[Statistics - Firion - Max Agility]
+300AF613 0063
+
+[Statistics - Firion - Max Endurance]
+300AF614 0063
+
+[Statistics - Firion - Max HP]
+800AF60C 270F
+
+[Statistics - Firion - Max Intelligence]
+300AF615 0063
+
+[Statistics - Firion - Max MP]
+800AF610 03E7
+
+[Statistics - Firion - Max Magic]
+300AF617 0063
+
+[Statistics - Firion - Max Spirit]
+300AF616 0063
+
+[Statistics - Firion - Max Strength]
+300AF612 0063
+
+[Statistics - Gareth - Infinite HP]
+800AFDA2 270F
+
+[Statistics - Gareth - Infinite MP]
+800AFDA6 03E7
+
+[Statistics - Gareth - Max Agility]
+300AFDAB 0063
+
+[Statistics - Gareth - Max Endurance]
+300AFDAC 0063
+
+[Statistics - Gareth - Max HP]
+800AFDA4 270F
+
+[Statistics - Gareth - Max Intelligence]
+300AFDAD 0063
+
+[Statistics - Gareth - Max MP]
+800AFDA8 03E7
+
+[Statistics - Gareth - Max Magic]
+300AFDAF 0063
+
+[Statistics - Gareth - Max Spirit]
+300AFDAE 0063
+
+[Statistics - Gareth - Max Strength]
+300AFDAA 0063
+
+[Statistics - Josef - Infinite HP]
+800AFC40 270F
+
+[Statistics - Josef - Infinite MP]
+800AFC44 03E7
+
+[Statistics - Josef - Max Agility]
+300AFC49 0063
+
+[Statistics - Josef - Max Endurance]
+300AFC4A 0063
+
+[Statistics - Josef - Max HP]
+800AFC42 270F
+
+[Statistics - Josef - Max Intelligence]
+300AFC4B 0063
+
+[Statistics - Josef - Max MP]
+800AFC46 03E7
+
+[Statistics - Josef - Max Magic]
+300AFC4D 0063
+
+[Statistics - Josef - Max Spirit]
+300AFC4C 0063
+
+[Statistics - Josef - Max Strength]
+300AFC48 0063
+
+[Statistics - Leila - Infinite HP]
+800AFD2C 270F
+
+[Statistics - Leila - Infinite MP]
+800AFD30 03E7
+
+[Statistics - Leila - Max Agility]
+300AFD35 0063
+
+[Statistics - Leila - Max Endurance]
+300AFD36 0063
+
+[Statistics - Leila - Max HP]
+800AFD2E 270F
+
+[Statistics - Leila - Max Intelligence]
+300AFD37 0063
+
+[Statistics - Leila - Max MP]
+800AFD32 03E7
+
+[Statistics - Leila - Max Magic]
+300AFD39 0063
+
+[Statistics - Leila - Max Spirit]
+300AFD38 0063
+
+[Statistics - Leila - Max Strength]
+300AFD34 0063
+
+[Statistics - Mindu - Infinite HP]
+800AFBCA 270F
+
+[Statistics - Mindu - Infinite MP]
+800AFBCE 03E7
+
+[Statistics - Mindu - Max Agility]
+300AFBD3 0063
+
+[Statistics - Mindu - Max Endurance]
+300AFBD4 0063
+
+[Statistics - Mindu - Max HP]
+800AFBCC 270F
+
+[Statistics - Mindu - Max Intelligence]
+300AFBD5 0063
+
+[Statistics - Mindu - Max MP]
+800AFBD0 03E7
+
+[Statistics - Mindu - Max Magic]
+300AFBD7 0063
+
+[Statistics - Mindu - Max Spirit]
+300AFBD6 0063
+
+[Statistics - Mindu - Max Strength]
+300AFBD2 0063

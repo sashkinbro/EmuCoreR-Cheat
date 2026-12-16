@@ -1,0 +1,63 @@
+# Street Skater 2 (SLES-02703)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Skater%202%20%28Europe%29%20%28En%2CFr%2CDe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Move screen with Select & Up / Down (ROM-Version 2.2 or higher required)]
+E00388C1 0041
+20099784 0001
+E00388C1 0011
+21099784 0001
+
+[PAL2NTSC]
+8009E05A 3C00
+
+[Hypermode 3D-Engine - Off (Press Select & L2)]
+D0012382 FEFE
+80040964 0007
+
+[Hypermode 3D-Engine - On (Press Select & L1)]
+D0012382 FBFE
+80040964 0000
+
+[Hypermode System - Default (Press Select & Up)]
+D0012382 FFEE
+8009DCFC 0001
+
+[Hypermode System - Fast (Press Select & Right)]
+D0012382 FFDE
+8009DCFC 0002
+
+[Hypermode System - Slow (Press Select & Left)]
+D0012382 FF7E
+8009DCFC 0000
+
+[Skate Through Rails - Off (Press Select & R2)]
+D0012382 FDFE
+8005818C 0004
+
+[Skate Through Rails - On (Press Select & R1)]
+D0012382 F7FE
+8005818C 0000
+
+[Skate Through Rails & Walls - Off (Press Select & R2)]
+D0012382 FDFE
+800548B6 8443
+
+[Skate Through Rails & Walls - On (Press Select & R1)]
+D0012382 F7FE
+800548B6 8440
+
+[Skate Through Walls - Off (Press Select & R2)]
+D0012382 FDFE
+8002703A 0C01
+
+[Skate Through Walls - On (Press Select & R1)]
+D0012382 F7FE
+8002703A 3400
+
+[Unlocked - All boards]
+8008D404 FFFF
+8008D406 FFFF

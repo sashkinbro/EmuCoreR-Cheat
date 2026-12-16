@@ -1,0 +1,38 @@
+# Dynasty Warriors (SLES-00885)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dynasty%20Warriors%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[25% Energy P1]
+D00B2920 00C8
+800B2920 0032
+
+[50% Energy P1]
+D00B2920 00C8
+800B2920 0064
+
+[75% Energy P1]
+D00B2920 00C8
+800B2920 0096
+
+[1-Hit Death P1]
+D00B2920 00C8
+800B2920 0001
+
+[25% Energy P2]
+D00B3290 00C8
+800B3290 0032
+
+[50% Energy P2]
+D00B3290 00C8
+800B3290 0064
+
+[75% Energy P2]
+D00B3290 00C8
+800B3290 0096
+
+[1-Hit Death P2]
+D00B3290 00C8
+800B3290 0001

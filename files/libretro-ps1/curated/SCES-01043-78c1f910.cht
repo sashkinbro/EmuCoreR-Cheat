@@ -1,0 +1,63 @@
+# Cardinal Syn (SCES-01043)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Cardinal%20Syn%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Energy P1 + P2]
+801946AA 3C00
+
+[P2 no rounds won]
+801EE9B4 0000
+
+[P1 Automatically Loses]
+801EE980 0000
+
+[P1 Start with 25% Life]
+801EE980 0064
+
+[P1 Start with 50% Life]
+801EE980 00C8
+
+[P1 Start with 75% Life]
+801EE980 012C
+
+[P2 Start with 25% Life]
+801EE9B8 0064
+
+[P2 Start with 50% Life]
+801EE9B8 00C8
+
+[P2 Start with 75% Life]
+801EE9B8 012C
+
+[P1 Infinite Health]
+80194698 0008
+8019469A 3201
+801946A0 0002
+801946A2 1020
+
+[P2 Infinite Health]
+80194698 0008
+8019469A 3201
+801946A0 0002
+801946A2 1420
+
+[P1 One-Hit Death]
+8019469C 0008
+8019469E 3201
+801946A0 0002
+801946A2 1420
+
+[P2 One-Hit Death]
+8019469C 0008
+8019469E 3201
+801946A0 0002
+801946A2 1020
+
+[Something with the camera]
+80025AAC 0711
+
+[PAL2NTSC]
+801BC2E6 3C00

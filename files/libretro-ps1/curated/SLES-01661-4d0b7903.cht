@@ -1,0 +1,35 @@
+# Retro Force (SLES-01661)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Retro%20Force%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D001B51C 0010
+8001B51C 0000
+D00B9F3C 0001
+800B9F3C 0000
+D0153760 0010
+80153760 0000
+D015C618 0001
+8015C618 0000
+
+[Infinites Bombs Player 1 Level 1 Only]
+801F7EC4 0009
+
+[Infinites Bombs Player 2 Level 1 Only]
+801F8078 0009
+
+[Infinites lives player 1 - Rest of the Levels]
+801EAB0C 0063
+
+[Infinites lives player 2 - Rest of the Levels]
+801EACC0 0063
+
+[Infinites Lives Player 1 Level 1 Only]
+801F7E20 0009
+
+[Infinites Lives Player 2 Level 1 Only]
+801F7FD4 0009

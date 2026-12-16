@@ -1,0 +1,19 @@
+# 40 Winks (SLES-01941)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/40%20Winks%20%28Spain%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Duendes Rescatados]
+800B4BB6 0002
+800B4BCC 0002
+
+[Engranajes Infinitos]
+800B4BC0 0063
+
+[Infinitas Lunas]
+800B4BBE 0063
+
+[Skip Movies]
+80052D7E 2400

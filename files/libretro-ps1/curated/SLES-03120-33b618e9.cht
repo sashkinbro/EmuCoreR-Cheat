@@ -1,0 +1,20 @@
+# 3, 2, 1, Smurf! My First Racing Game (SLES-03120)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/3%2C%202%2C%201%2C%20Smurf%21%20My%20First%20Racing%20Game%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto drive]
+E00FAB74 0008
+300FAB74 000A
+
+[Opponents don't move]
+8002280A 1000
+
+[Skip intro logos]
+800129BC 0015
+800129BE 1000
+
+[Skip intro video]
+800131BE 2400

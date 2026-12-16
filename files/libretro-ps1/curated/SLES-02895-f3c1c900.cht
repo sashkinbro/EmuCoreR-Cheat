@@ -1,0 +1,81 @@
+# Sheep, Dog 'n' Wolf (SLES-02895)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Sheep%2C%20Dog%20%27n%27%20Wolf%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Bull gets alarmed but does not attack - Level 4]
+C00C5DDE EFFE
+D008CF2C 0001
+8008CF2C 0000
+D008BA70 0001
+8008BA70 0000
+
+[Bull gets alarmed then disappear - Level 4]
+C00C5DDE EFFE
+D008B968 0001
+8008B968 0009
+
+[Bull gets alarmed then goes back to sleep - Level 4]
+C00C5DDE EFFE
+D008B968 0001
+8008B968 0000
+
+[Bull when alarmed appears as crushed - Level 4]
+C00C5DDE EFFE
+D008B968 0001
+8008B968 0005
+
+[Disable change of gravity - Level 15]
+C01D7D56 0000
+D003F83A AE42
+8003F83A 2400
+
+[Not seen by Sam - Levels from 1 to 14]
+D00B1316 7FF7
+80068572 AC80
+D00C5DDE 7FF7
+8006BD96 AC80
+D00B8B96 7FF7
+8006ABA2 AC80
+D00A8D46 7FF7
+800641FA AC80
+D00BA386 7FF7
+80068512 AC80
+D00B4B36 7FF7
+80065E4A AC80
+D00B35A6 7FF7
+80066CEE AC80
+D00B2E86 7FF7
+800620EA AC80
+D00BAFB6 7FF7
+800662C6 AC80
+D00C1696 7FF7
+80069F7A AC80
+D00B0916 7FF7
+800672EE AC80
+D00B0916 7FF7
+80067156 AC80
+
+[Play without bull - Level 4]
+C00C5DDE EFFE
+D008B1CA 0000
+8008B1CA 2411
+D008B1C8 0000
+8008B1C8 0009
+
+[Take one battery to be able to catch ghosts - Level 12]
+D00BAFB6 BFFE
+8009EAB4 0005
+
+[Timed mines are off - Level 9]
+C00B4B36 DFF7
+D007FA30 F809
+8007FA30 0002
+D007FA32 0320
+8007FA32 2405
+D007FA34 0002
+8007FA34 00A6
+D007FA36 2405
+8007FA36 A080

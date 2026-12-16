@@ -1,0 +1,227 @@
+# Twisted Metal - World Tour (SCES-00567)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Twisted%20Metal%20-%20World%20Tour%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[DriveThroughWalls]
+8011E22A 2400
+
+[Extra lives]
+8012C134 0001
+
+[Infinite turbo P1 & P2]
+800DDCEE 2400
+
+[PAL2NTSC]
+8017E018 0000
+
+[Rapid fire (All)]
+801042AA 2400
+
+[Level Select - ???]
+D01646C4 0001
+301646C4 0009
+
+[Level Select - Amazonia]
+D01646C4 0001
+301646C4 0004
+
+[Level Select - Antarctic]
+D01646C4 0001
+301646C4 0006
+
+[Level Select - Cyburbia]
+D01646C4 0001
+301646C4 000B
+
+[Level Select - Hong Kong]
+D01646C4 0001
+301646C4 0008
+
+[Level Select - Jet Moto Course]
+D01646C4 0001
+301646C4 000A
+
+[Level Select - Los Angeles]
+D01646C4 0001
+301646C4 0001
+
+[Level Select - Moscow]
+D01646C4 0001
+301646C4 0002
+
+[Level Select - Netherlands]
+D01646C4 0001
+301646C4 0007
+
+[Level Select - New York]
+D01646C4 0001
+301646C4 0005
+
+[Level Select - Paris]
+D01646C4 0001
+301646C4 0003
+
+[Level Select - Rooftop]
+D01646C4 0001
+301646C4 000C
+
+[P1 - 25% health]
+D0187C30 0078
+30187C30 001E
+
+[P1 - 50% health]
+D0187C30 0078
+30187C30 003C
+
+[P1 - 75% health]
+D0187C30 0078
+30187C30 005A
+
+[P1 - Got only gun]
+80188214 0F0F
+
+[P1 - Homing napalm & mega Guns]
+80188210 0101
+
+[P1 - Infinite weapons and turbo]
+8018820A 0F0F
+
+[P1 - No health]
+30187C30 0000
+
+[P1 - No turbo]
+3018823A 0000
+
+[P1 - Rapid fire]
+8018820E 0000
+
+[P1 - SuddenDeath]
+D0187C30 0078
+30187C30 0001
+
+[P1 - V/max always 300 km/h (Press Square & Up)]
+D0180C7C 1080
+80187C38 012C
+
+[P2 - 25% health]
+D0188444 005F
+30188444 001E
+
+[P2 - 50% health]
+D0188444 005F
+30188444 003C
+
+[P2 - 75% health]
+D0188444 005F
+30188444 005A
+
+[P2 - Advanced attack energy]
+80188A4C 0400
+
+[P2 - Got only gun]
+80188A28 0F0F
+
+[P2 - Infinite lives]
+80164ED4 FF0A
+
+[P2 - Infinite specials]
+30188A2A 0009
+
+[P2 - Infinite weapons and turbo]
+80188A1E 0F0F
+
+[P2 - No health]
+30188444 0000
+
+[P2 - No turbo]
+30188A4E 0000
+
+[P2 - Rapid fire]
+80188A42 0000
+
+[P2 - SuddenDeath]
+D0188444 005F
+30188444 0001
+
+[P2 - V/max always 300 km/h (Press Square & Up)]
+D0180C7E 1080
+8018844C 012C
+
+[Play Always Level - ???]
+301646C4 0009
+
+[Play Always Level - Amazonia]
+301646C4 0004
+
+[Play Always Level - Antarctic]
+301646C4 0006
+
+[Play Always Level - Cyburbia]
+301646C4 000B
+
+[Play Always Level - Hong Kong]
+301646C4 0008
+
+[Play Always Level - Jet Moto Course]
+301646C4 000A
+
+[Play Always Level - Los Angeles]
+301646C4 0001
+
+[Play Always Level - Moscow]
+301646C4 0002
+
+[Play Always Level - Netherlands]
+301646C4 0007
+
+[Play Always Level - New York]
+301646C4 0005
+
+[Play Always Level - Paris]
+301646C4 0003
+
+[Play Always Level - Rooftop]
+301646C4 000C
+
+[Sudden Death - All enemies]
+800E5AF0 0000
+800E5AF2 2402
+
+[Sudden Death - Enemy No.1 (Press Select & L2)]
+D0180C7C 0101
+3018902C 0000
+
+[Sudden Death - Enemy No.2 (Press Select & R2)]
+D0180C7C 0102
+30189880 0000
+
+[Sudden Death - Enemy No.3 (Press Select & L1)]
+D0180C7C 0104
+3018A0D4 0000
+
+[Sudden Death - Enemy No.4 (Press Select & R1)]
+D0180C7C 0108
+3018A928 0000
+
+[Sudden Death - Enemy No.5 (Press Select & Triangle)]
+D0180C7C 0110
+3018B17C 0000
+
+[Sudden Death - Enemy No.6 (Press Select & Circle)]
+D0180C7C 0120
+3018B9D0 0000
+
+[Sudden Death - Enemy No.7 (Press Select & X)]
+D0180C7C 0140
+3018C224 0000
+
+[Sudden Death - Enemy No.8 (Press Select & Square)]
+D0180C7C 0180
+3018CA78 0000
+
+[Sudden Death - Enemy No.9 (Press Select & Up)]
+D0180C7C 1100
+3018D2CC 0000

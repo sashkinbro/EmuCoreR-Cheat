@@ -1,0 +1,150 @@
+# Formula One 99 (SCES-01979)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Formula%20One%2099%20%28Europe%29%20%28En%2CFr%2CDe%2CIt%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alexander Wurz - Giancarlo Fisichella]
+D00A3C5E 0001
+30010E6E 0096
+
+[Always Pole - Part 1]
+D00E4702 FAFF
+80000002 2312
+D00E4702 F5FF
+80000002 0000
+
+[Always Pole - Part 2]
+D0000002 2312
+800CCF78 0000
+D0000002 2312
+800CCF7A 0000
+
+[Change Mode - Championship]
+D00A3C5E 0006
+300A3C6E 0002
+
+[Change Mode - High speed]
+D00A3C5E 0006
+300A3C6E 0006
+
+[Change Mode - Low speed]
+D00A3C5E 0006
+300A3C6E 0004
+
+[Change Mode - Medium speed]
+D00A3C5E 0006
+300A3C6E 0005
+
+[Change Mode - Pace-Car-Race]
+D00E4702 F0FF
+300A3C6E 0005
+
+[Change Mode - Quick Race]
+D00A3C5E 0006
+300A3C6E 0000
+
+[Change Mode - Quick race +]
+D00A3C5E 0006
+300A3C6E 0007
+
+[Change Mode - Race]
+D00A3C5E 0006
+300A3C6E 0001
+
+[Change Mode - Testing]
+D00A3C5E 0006
+300A3C6E 0003
+
+[Drive Through Walls - Off (Press Select & Right) (ROM-Version 2.2 Or Higher Required)]
+D00E4702 FFDE
+800A8D12 1040
+
+[Drive Through Walls - On (Press Select & Left) (ROM-Version 2.2 Or Higher Required)]
+D00E4702 FF7E
+800A8D12 1000
+
+[Pedro Diniz - Jean Alesi]
+D00A3C5E 0001
+30010E72 0096
+
+[Slow Motion - Off (Press Select & L2) (ROM-Version 2.2 Or Higher Required)]
+D00E4702 FEFE
+800BE38C FFFF
+
+[Slow Motion - On (Press Select & L1) (ROM-Version 2.2 Or Higher Required)]
+D00E4702 FBFE
+800BE38C 0000
+
+[Team Arrows - Pedro de la Rosa]
+D00A3C5E 0001
+30010E74 0096
+
+[Team Benetton - Giancarlo Fisichella]
+D00A3C5E 0001
+30010E6C 0096
+
+[Team British American Racing - Jacques Villeneuve]
+D00A3C5E 0001
+30010E84 0096
+
+[Team British American Racing - Ricardo Zonta]
+D00A3C5E 0001
+30010E86 0096
+
+[Team Ferrari - Eddie Irvine]
+D00A3C5E 0001
+30010E62 0096
+
+[Team Jordan - Damon Hill]
+D00A3C5E 0001
+30010E68 0096
+
+[Team Jordan - Heinz-Harald Frentzen]
+D00A3C5E 0001
+30010E6A 0096
+
+[Team McLaren - David Coulthard]
+D00A3C5E 0001
+30010E5E 0096
+
+[Team Minardi - Luca Badoer]
+D00A3C5E 0001
+30010E80 0096
+
+[Team Minardi - Marc Gene]
+D00A3C5E 0001
+30010E82 0096
+
+[Team Prost - Jarno Trulli]
+D00A3C5E 0001
+30010E7E 0096
+
+[Team Prost - Olivier Panis]
+D00A3C5E 0001
+30010E7C 0096
+
+[Team Sauber - Jean Alesi]
+D00A3C5E 0001
+30010E70 0096
+
+[Team Stewart - Johnny Herbert]
+D00A3C5E 0001
+30010E7A 0096
+
+[Team Stewart - Rubens Barrichello]
+D00A3C5E 0001
+30010E78 0096
+
+[Team Williams - Alessandro Zanardi]
+D00A3C5E 0001
+30010E64 0096
+
+[Team Williams - Ralf Schumacher]
+D00A3C5E 0001
+30010E66 0096
+
+[Toranosuke Takagi - Pedro de la Rosa]
+D00A3C5E 0001
+30010E76 0096

@@ -1,0 +1,24 @@
+# Action Bass (SLES-03105)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Action%20Bass%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock - All areas and extra option]
+3006F493 0001
+
+[Unlock - BuzzBait]
+3006F48F 0001
+
+[Unlock - Crank Bait]
+3006F48E 0001
+
+[Unlock - Lucky Usachan]
+3006F492 0001
+
+[Unlock - Noisy]
+3006F491 0001
+
+[Unlock - Rubber Jig]
+3006F490 0001

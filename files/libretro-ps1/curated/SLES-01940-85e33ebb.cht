@@ -1,0 +1,105 @@
+# 40 Winks (SLES-01940)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/40%20Winks%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill (Read notes)]
+8002DB86 2400
+
+[1HitKill all bosses]
+D0095536 0005
+30095536 0001
+D0097916 0006
+30097916 0001
+D0095596 0007
+30095596 0001
+D00960A6 0008
+300960A6 0001
+D00969B6 0009
+300969B6 0001
+D0096B96 000A
+30096B96 0001
+D0095536 000F
+30095536 0001
+
+[9999 ZzZz]
+800B4B54 270F
+800B4B6A 270F
+
+[All the dreams keys]
+80094A44 FFFF
+
+[Enable Cheat Menu]
+8001EB5A 2400
+
+[GodMode]
+8001316A 1000
+8002FA3E 1000
+8002A89E 1000
+8003193A 2400
+
+[Hit enemies anywhere]
+8002F1D6 2400
+8002F22E 2400
+8002F2CA 2400
+
+[Hold X button to levitate]
+8002B4B0 0000
+8002B53E 2400
+8002AFBE 2400
+
+[In races, opponents don't move]
+D00BBF3A 1462
+800BBF3A 2400
+D00BBF4E 0441
+800BBF4E 2400
+
+[Infinite moons]
+800327F6 1000
+
+[Jump in midair]
+8002A88C 0000
+
+[No collision with fire and enemies immune to the moons]
+8002FFF6 1000
+
+[Open doors, winks cages and lifts without the need for gears]
+80027E36 1000
+800255FE 2400
+
+[Open the final boss' door without needing the 40 winks and defeating the bosses]
+80027D4A 2400
+80027D5E 1000
+
+[Powers/clothes without timer]
+8002C3FE 1000
+
+[Skip videos]
+80052D82 2400
+
+[Take 1 gear to get 9999]
+8002F5E4 270F
+8004ED34 270F
+
+[Take 1 moon to get 9999]
+8002F59C 270F
+8004ED34 270F
+
+[Take 1 ZzZz for 9999]
+8002F640 270F
+8004ED34 270F
+
+[Take objects anywhere]
+8002E922 2400
+8002E946 2400
+
+[Take winks anywhere (even inside the cages)]
+8001C3F2 2400
+
+[Underwater without oxygen]
+8002B8A2 1000
+
+[You do not fall from the holes/walk in the void]
+8002E3EA 1000

@@ -1,0 +1,26 @@
+# Chicken Run (SLES-03188)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Chicken%20Run%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D008D36C 0008
+3008D36A 0040
+
+[Y-Fix]
+D00876C4 0010
+800876C4 0000
+
+[Rosenkohl nimmt zu]
+D0069BF0 FFFF
+80069BF0 0001
+
+[Habe 99 Eier (Drücke L1 & L2)]
+D00B94EA FAFF
+300D25E0 0063
+
+[Habe alle Kartenteile (ROM-Version 2.2 oder höher benötigt)]
+50000E01 0000
+300ADCCA 0001

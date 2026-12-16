@@ -1,0 +1,247 @@
+# Die Hard Trilogy 2 - Viva Las Vegas (SLES-02748)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Die%20Hard%20Trilogy%202%20-%20Viva%20Las%20Vegas%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Annäherungsminen nehmen zu]
+D008CDF0 0001
+800DEA00 0001
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Granaten nehmen zu]
+D008CDF0 0001
+800DE7FC 0001
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Habe alle Granaten]
+D008CDF0 0001
+50000504 0000
+801027A0 00FF
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Habe alle Waffen]
+E008CD7D 0001
+80102810 00FF
+D008CDF0 0001
+50000604 0000
+80102788 00FF
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Kameraperspektive normal (Drücke L1 & Rechts Pad 2)]
+D008CDF0 0001
+D008CE74 FBDF
+3010268E 0000
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Kameraperspektive statisch (Drücke L1 & Links Pad 2)]
+D008CDF0 0001
+D008CE74 FB7F
+3010268E 000C
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Raketen normal (Drücke R2 & Rechts Pad 2)]
+D008CDF0 0001
+D008CE74 FDDF
+3008C250 0000
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Raketen verlangsamen (Drücke R2 & Links Pad 2)]
+D008CDF0 0001
+D008CE74 FD7F
+3008C250 0001
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Unendlich alle Granaten]
+D008CDF0 0001
+800DE800 0000
+D008CDF0 0001
+800DE802 0000
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Unendlich Annäherungsminen]
+D008CDF0 0001
+800DEA04 0000
+D008CDF0 0001
+800DEA06 0000
+
+[3. PERSON-ACTION/ADVENTURE MODUS - Unendlich Munition alle Waffen]
+D008CDF0 0001
+800DE464 0000
+D008CDF0 0001
+800DE466 0000
+
+[ACTION-FAHR-MODUS - Karosserie (Drücke Start & L2 Pad 2)]
+D008CDF0 0003
+D008CE74 FEF7
+300FADC8 0000
+
+[ACTION-FAHR-MODUS - Keine Karosserie (Drücke Start & L1 Pad 2)]
+D008CDF0 0003
+D008CE74 FBF7
+300FADC8 0001
+
+[Auto Reload - An (Drücke Select & Links Pad 2)]
+D008CDF0 0002
+D008CE74 FF7E
+300EE470 0001
+
+[Auto Reload - Aus (Drücke Select & Rechts Pad 2)]
+D008CDF0 0002
+D008CE74 FFDE
+300EE470 0000
+
+[Dickschädel-Modus - Aus (Drücke L1 & Unten Pad 2)]
+D008CDF0 0001
+D008CE74 FBBF
+30103080 0000
+
+[Dickschädel-Modus - Ein (Drücke L1 & Oben Pad 2)]
+D008CDF0 0001
+D008CE74 FBEF
+30103080 0001
+
+[Energetic-Modus - Aus (Drücke L2 & Rechts Pad 2)]
+D008CDF0 0001
+D008CE74 FEDF
+300F52D4 0000
+
+[Energetic-Modus - Ein (Drücke L2 & Links Pad 2)]
+D008CDF0 0001
+D008CE74 FE7F
+300F52D4 0001
+
+[HyperModus - Doppelte Geschwindigkeit (Drücke Select & L2)]
+D008CE52 FEFE
+3006EE0C 0002
+
+[HyperModus - Dreifache Geschwindigkeit (Drücke Select & R1)]
+D008CE52 F7FE
+3006EE0C 0003
+
+[HyperModus - Normale Geschwindigkeit (Drücke Select & L1)]
+D008CE52 FBFE
+3006EE0C 0001
+
+[HyperModus - Vierfache Geschwindigkeit (Drücke Select & R2)]
+D008CE52 FDFE
+3006EE0C 0004
+
+[Laserpointer - Aus (Drücke R2 & Oben Pad 2)]
+D008CDF0 0001
+D008CE74 FDEF
+300F52CC 0001
+
+[Laserpointer - Ein (Drücke R2 & Unten Pad 2)]
+D008CDF0 0001
+D008CE74 FDBF
+300F52CC 0000
+
+[Ooops!-Modus - Aus (Drücke L2 & Unten Pad 2)]
+D008CDF0 0001
+D008CE74 FEBF
+30103078 0000
+
+[Ooops!-Modus - Ein (Drücke L2 & Oben Pad 2)]
+D008CDF0 0001
+D008CE74 FEEF
+30103078 0001
+
+[Regen - An (Drücke Start & R1 Pad 2)]
+D008CDF0 0003
+D008CE74 F7F7
+3008E0F0 0001
+
+[Regen - Aus (Drücke Start & R2 Pad 2)]
+D008CDF0 0003
+D008CE74 FDF7
+3008E0F0 0000
+
+[SCHARFSCHüTZEN-MODUS - Flammenwerfer (Drücke R1 Pad 2)]
+D008CE74 F7FF
+D008CDF0 0002
+300EE400 0007
+
+[SCHARFSCHüTZEN-MODUS - Habe alle Waffen]
+E008CD7D 0002
+800EE38C 00FF
+D008CDF0 0002
+50000704 0000
+800EE3C8 0002
+
+[SCHARFSCHüTZEN-MODUS - Habe Shock Rifle (Drücke L1 Pad 2)]
+D008CE74 FBFF
+D008CDF0 0002
+300EE400 0006
+
+[SCHARFSCHüTZEN-MODUS - Munition nimmt zu]
+D008CDF0 0002
+800D8234 0001
+D008CDF0 0002
+800D821C 0000
+D008CDF0 0002
+800D821E 0000
+
+[Skelett-Modus - Aus (Drücke R1 & Unten Pad 2)]
+D008CDF0 0001
+D008CE74 F7BF
+801F8B64 0C20
+D008CDF0 0001
+D008CE74 F7BF
+301F8B66 0003
+D008CDF0 0001
+D008CE74 F7BF
+300F52C4 0000
+
+[Skelett-Modus - Ein (Drücke R1 & Oben Pad 2)]
+D008CDF0 0001
+D008CE74 F7EF
+801F8B64 FFFF
+D008CDF0 0001
+D008CE74 F7EF
+301F8B66 0003
+D008CDF0 0001
+D008CE74 F7EF
+300F52C4 0001
+
+[Unbesiegbar - Scharfschützen-Modus - An (Drücke Select & Oben Pad 2)]
+D008CDF0 0002
+D008CE74 FFEE
+300ECA18 0001
+
+[Unbesiegbar - Action-Fahr-Modus - An (Drücke Select & Oben Pad 2)]
+D008CDF0 0003
+D008CE74 FFEE
+300FADAC 0001
+
+[Unbesiegbar - 3. Person-Action/Adventure-Modus - Aus (Drücke Select & Unten Pad 2)]
+D008CDF0 0001
+D008CE74 FFBE
+300F52A4 0000
+
+[Unbesiegbar - Scharfschützen-Modus - Aus (Drücke Select & Unten Pad 2)]
+D008CDF0 0002
+D008CE74 FFBE
+300ECA18 0000
+
+[Unbesiegbar - Action-Fahr-Modus - Aus (Drücke Select & Unten Pad 2)]
+D008CDF0 0003
+D008CE74 FFBE
+300FADAC 0000
+
+[Unbesiegbar - 3. Person-Action/Adventure-Modus - An (Drücke Select & Oben Pad 2)]
+D008CDF0 0001
+D008CE74 FFEE
+300F52A4 0001
+
+[Unendlich Zeit - An (Drücke Start & Oben Pad 2)]
+D008CDF0 0003
+D008CE74 FFE7
+300FCB18 0001
+
+[Unendlich Zeit - Aus (Drücke Start & Unten Pad 2)]
+D008CDF0 0003
+D008CE74 FFB7
+300FCB18 0000
+
+[Zeitlupe - An (Drücke Start & Oben Pad 2)]
+D008CDF0 0002
+D008CE74 FFE7
+300EC958 0001
+
+[Zeitlupe - Aus (Drücke Start & Unten Pad 2)]
+D008CDF0 0002
+D008CE74 FFB7
+300EC958 0000

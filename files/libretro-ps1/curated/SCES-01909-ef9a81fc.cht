@@ -1,0 +1,72 @@
+# Wip3out (SCES-01909)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wip3out%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 - Infinite Auto-Pilot]
+801F611E 0101
+
+[P1 - Infinite Cloak]
+801F611E 0201
+
+[P1 - Infinite Energy Drain]
+801F611E 0301
+
+[P1 - Infinite Force Wall]
+801F611E 0401
+
+[P1 - Infinite Gravity Shield]
+801F611E 0501
+
+[P1 - Infinite Mines]
+801F611E 0601
+
+[P1 - Infinite Multi-Missiles]
+801F611E 0701
+
+[P1 - Infinite Plasma Bolt]
+801F611E 0801
+
+[P1 - Infinite Quake Disrupter]
+801F611E 0A01
+
+[P1 - Infinite Reflector]
+801F611E 0B01
+
+[P1 - Infinite Rocket]
+801F611E 0C01
+
+[P2 - Infinite Auto-Pilot]
+801F628A 0101
+
+[P2 - Infinite Cloak]
+801F628A 0201
+
+[P2 - Infinite Energy Drain]
+801F628A 0301
+
+[P2 - Infinite Force Wall]
+801F628A 0401
+
+[P2 - Infinite Gravity Shield]
+801F628A 0501
+
+[P2 - Infinite Mines]
+801F628A 0601
+
+[P2 - Infinite Multi-Missiles]
+801F628A 0701
+
+[P2 - Infinite Plasma Bolt]
+801F628A 0801
+
+[P2 - Infinite Quake Disrupter]
+801F628A 0A01
+
+[P2 - Infinite Reflector]
+801F628A 0B01
+
+[P2 - Infinite Rockets]
+801F628A 0C01

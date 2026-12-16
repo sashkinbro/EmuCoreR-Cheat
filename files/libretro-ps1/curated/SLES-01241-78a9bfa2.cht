@@ -1,0 +1,156 @@
+# Gekido - Urban Fighters (SLES-01241)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gekido%20-%20Urban%20Fighters%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Y-Fix (InGame) (Press L1 & L2 & R1 & R2) (Alt)]
+D00AC7BC F0FF
+80088920 0000
+
+[Player 1 - Infinite lives]
+800BB4FC 0009
+
+[Player 1 - Max rage]
+800CAD4A 3000
+
+[Player 1 - Max wipeout]
+800CAD4E 0400
+
+[Player 2 - Infinite lives]
+800BB69C 0009
+
+[Player 2 - Max rage]
+800CAE9A 3000
+
+[Player 2 - Max wipeout]
+800CAE9E 0400
+
+[Player 3 - Infinite health]
+800BB81E 0666
+800BB820 0666
+
+[Player 3 - Max rage]
+800CAFEA 3000
+
+[Player 3 - Max wipeout]
+800CAFEE 0400
+
+[Player 4 - Infinite health]
+800BB9BE 0666
+800BB9C0 0666
+
+[Player 4 - Max rage]
+800CB13A 3000
+
+[Player 4 - Max wipeout]
+800CB13E 0400
+
+[Sudden Death - P1 (Press L1 & L3)]
+D00B40FA FBFD
+800BB4DE 0000
+D00B40FA FBFD
+800BB4E0 0000
+
+[Sudden Death - P1 (Press L1 & L3) (Alt)]
+D00AC7C4 FBFD
+800BB4DE 0000
+D00AC7C4 FBFD
+800BB4E0 0000
+
+[Sudden Death - P1 (Press L1 & L3) (Alt 2)]
+D00AC7CC FBFD
+800BB4DE 0000
+D00AC7CC FBFD
+800BB4E0 0000
+
+[Sudden Death - P1 (Press L1 & L3) (Alt 3)]
+D00AC7D4 FBFD
+800BB4DE 0000
+D00AC7D4 FBFD
+800BB4E0 0000
+
+[Sudden Death - P2 (Press L1 & L3)]
+D00AC7BA FBFD
+800BB67E 0000
+D00AC7BA FBFD
+800BB680 0000
+
+[Sudden Death - P2 (Press L1 & L3) (Alt)]
+D00AC7BC FBFD
+800BB67E 0000
+D00AC7BC FBFD
+800BB680 0000
+
+[Sudden Death - P2 (Press L2 & L3)]
+D00AC7CC FEFD
+800BB67E 0000
+D00AC7CC FEFD
+800BB680 0000
+
+[Sudden Death - P2 (Press L2 & L3) (Alt)]
+D00AC7D4 FEFD
+800BB67E 0000
+D00AC7D4 FEFD
+800BB680 0000
+
+[Sudden Death - P3 (Press L2 & L3)]
+D00AC7BA FEFD
+800BB81E 0000
+D00AC7BA FEFD
+800BB820 0000
+
+[Sudden Death - P3 (Press L2 & L3) (Alt)]
+D00B40FA FEFD
+800BB81E 0000
+D00B40FA FEFD
+800BB820 0000
+
+[Sudden Death - P3 (Press L2 & L3) (Alt 2)]
+D00AC7BC FEFD
+800BB81E 0000
+D00AC7BC FEFD
+800BB820 0000
+
+[Sudden Death - P3 (Press R1 & L3)]
+D00AC7D4 F7FD
+800BB81E 0000
+D00AC7D4 F7FD
+800BB820 0000
+
+[Sudden Death - P4 (Press R1 & L3)]
+D00AC7BA F7FD
+800BB9BE 0000
+D00AC7BA F7FD
+800BB9C0 0000
+
+[Sudden Death - P4 (Press R1 & L3) (Alt)]
+D00B40FA F7FD
+800BB9BE 0000
+D00B40FA F7FD
+800BB9C0 0000
+
+[Sudden Death - P4 (Press R1 & L3) (Alt 2)]
+D00AC7BC F7FD
+800BB9BE 0000
+D00AC7BC F7FD
+800BB9C0 0000
+
+[Sudden Death - P4 (Press R1 & L3) (Alt 3)]
+D00AC7CC F7FD
+800BB9BE 0000
+D00AC7CC F7FD
+800BB9C0 0000
+
+[Sudden Death P3 - (Press L2 & L3)]
+D00AC7C4 FEFD
+800BB81E 0000
+D00AC7C4 FEFD
+800BB820 0000
+
+[Sudden Death P4 - (Press R1 & L3)]
+D00AC7C4 F7FD
+800BB9BE 0000
+D00AC7C4 F7FD
+800BB9C0 0000

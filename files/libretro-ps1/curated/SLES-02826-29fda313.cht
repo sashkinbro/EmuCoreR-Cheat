@@ -1,0 +1,18 @@
+# Mille Miglia (SLES-02826)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mille%20Miglia%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Instant Win - 3-Laps-race (Press Select) (ROM-Version 2.2 or higher required)]
+D016EB5A FFFE
+301F4DFC 0003
+
+[Instant Win - 5-Laps-race (Press R2) (ROM-Version 2.2 or higher required)]
+D016EB5A FDFF
+301F4DFC 0005
+
+[Instant Win - 7-Laps-race (Press Circle) (ROM-Version 2.2 or higher required)]
+D016EB5A DFFF
+301F4DFC 0007

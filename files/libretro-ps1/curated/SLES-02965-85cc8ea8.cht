@@ -1,0 +1,1625 @@
+# Final Fantasy IX (SLES-02965)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20IX%20%28Europe%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable code]
+D0022850 1FFC
+80022856 2400
+D002286A 3C02
+8002286A 3C00
+D002286C 3800
+8002286E 2400
+
+[All Heroes - Max ATS meter]
+D00EAD34 1E03
+800EAD38 2000
+D00EAD34 1E03
+800EAD3A 2402
+
+[Blank / Amarant - All abilities active (ROM-Version 2.2 or higher required)]
+50000B02 0000
+8008B6F6 FFFF
+
+[Blank / Amarant - All abilities unlocked]
+3008B686 00FF
+
+[Blank / Amarant - Have best weapon equipped]
+3008B6B5 0032
+
+[Blank / Amarant - Infinite HP]
+8008B68C 270F
+
+[Blank / Amarant - Infinite MP]
+8008B68E 03E7
+
+[Blank / Amarant - Infinite magic stones]
+3008B693 0063
+
+[Blank / Amarant - Max EXP]
+8008B688 967F
+8008B68A 0098
+
+[Blank / Amarant - Max HP]
+8008B694 270F
+
+[Blank / Amarant - Max HP-enhancement]
+8008B6A8 FFFF
+
+[Blank / Amarant - Max LV]
+3008B687 0063
+
+[Blank / Amarant - Max MP]
+8008B696 03E7
+
+[Blank / Amarant - Max MP-enhancement]
+8008B6AA FFFF
+
+[Blank / Amarant - Max defense]
+3008B6A4 0063
+
+[Blank / Amarant - Max evade]
+3008B6A5 0063
+
+[Blank / Amarant - Max magic]
+3008B6A2 0063
+
+[Blank / Amarant - Max magic defense]
+3008B6A6 0063
+
+[Blank / Amarant - Max magic evade]
+3008B6A7 0063
+
+[Blank / Amarant - Max magic stones]
+3008B69B 0063
+
+[Blank / Amarant - Max speed]
+3008B6A0 0063
+
+[Blank / Amarant - Max spirit]
+3008B6A3 0063
+
+[Blank / Amarant - Max status-enhancement]
+8008B6AC 6363
+8008B6AE 6363
+
+[Blank / Amarant - Max strength]
+3008B6A1 0063
+
+[Blank / Amarant - Status : normal]
+3008B6B4 0000
+
+[Blank / Amarant - Trance meter at max (if active)]
+3008B69C 00FF
+
+[Cinna / Quina - All abilities active (ROM-Version 2.2 or higher required)]
+50000B02 0000
+8008B5D6 FFFF
+
+[Cinna / Quina - All abilities unlocked]
+3008B566 00FF
+
+[Cinna / Quina - Have best weapon equipped]
+3008B595 0054
+
+[Cinna / Quina - Infinite HP]
+8008B56C 270F
+
+[Cinna / Quina - Infinite MP]
+8008B56E 03E7
+
+[Cinna / Quina - Infinite magic stones]
+3008B573 0063
+
+[Cinna / Quina - Max EXP]
+8008B568 967F
+8008B56A 0098
+
+[Cinna / Quina - Max HP]
+8008B574 270F
+
+[Cinna / Quina - Max HP-enhancement]
+8008B588 FFFF
+
+[Cinna / Quina - Max LV]
+3008B567 0063
+
+[Cinna / Quina - Max MP]
+8008B576 03E7
+
+[Cinna / Quina - Max MP-enhancement]
+8008B58A FFFF
+
+[Cinna / Quina - Max defense]
+3008B584 0063
+
+[Cinna / Quina - Max evade]
+3008B585 0063
+
+[Cinna / Quina - Max magic]
+3008B582 0063
+
+[Cinna / Quina - Max magic defense]
+3008B586 0063
+
+[Cinna / Quina - Max magic evade]
+3008B587 0063
+
+[Cinna / Quina - Max magic stones]
+3008B57B 0063
+
+[Cinna / Quina - Max speed]
+3008B580 0063
+
+[Cinna / Quina - Max spirit]
+3008B583 0063
+
+[Cinna / Quina - Max status-enhancement]
+8008B58C 6363
+8008B58E 6363
+
+[Cinna / Quina - Max strength]
+3008B581 0063
+
+[Cinna / Quina - Status : normal]
+3008B594 0000
+
+[Cinna / Quina - Trance meter at max (if active)]
+3008B57C 00FF
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 1]
+3008B7C5 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 2]
+3008B7C7 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 3]
+3008B7C9 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 4]
+3008B7CB 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 5]
+3008B7CD 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 6]
+3008B7CF 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 7]
+3008B7D1 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 8]
+3008B7D3 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 9]
+3008B7D5 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 10]
+3008B7D7 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 11]
+3008B7D9 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 12]
+3008B7DB 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 13]
+3008B7DD 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 14]
+3008B7DF 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 15]
+3008B7E1 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 16]
+3008B7E3 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 17]
+3008B7E5 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 18]
+3008B7E7 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 19]
+3008B7E9 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 20]
+3008B7EB 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 21]
+3008B7ED 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 22]
+3008B7EF 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 23]
+3008B7F1 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 24]
+3008B7F3 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 25]
+3008B7F5 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 26]
+3008B7F7 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 27]
+3008B7F9 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 28]
+3008B7FB 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 29]
+3008B7FD 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 30]
+3008B7FF 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 31]
+3008B801 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 32]
+3008B803 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 33]
+3008B805 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 34]
+3008B807 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 35]
+3008B809 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 36]
+3008B80B 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 37]
+3008B80D 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 38]
+3008B80F 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 39]
+3008B811 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 40]
+3008B813 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 41]
+3008B815 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 42]
+3008B817 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 43]
+3008B819 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 44]
+3008B81B 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 45]
+3008B81D 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 46]
+3008B81F 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 47]
+3008B821 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 48]
+3008B823 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 49]
+3008B825 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 50]
+3008B827 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 51]
+3008B829 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 52]
+3008B82B 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 53]
+3008B82D 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 54]
+3008B82F 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 55]
+3008B831 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 56]
+3008B833 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 57]
+3008B835 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 58]
+3008B837 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 59]
+3008B839 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 60]
+3008B83B 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 61]
+3008B83D 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 62]
+3008B83F 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 63]
+3008B841 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 64]
+3008B843 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 65]
+3008B845 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 66]
+3008B847 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 67]
+3008B849 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 68]
+3008B84B 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 69]
+3008B84D 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 70]
+3008B84F 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 71]
+3008B851 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 72]
+3008B853 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 73]
+3008B855 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 74]
+3008B857 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 75]
+3008B859 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 76]
+3008B85B 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 77]
+3008B85D 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 78]
+3008B85F 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 79]
+3008B861 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 80]
+3008B863 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 81]
+3008B865 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 82]
+3008B867 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 83]
+3008B869 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 84]
+3008B86B 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 85]
+3008B86D 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 86]
+3008B86F 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 87]
+3008B871 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 88]
+3008B873 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 89]
+3008B875 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 90]
+3008B877 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 91]
+3008B879 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 92]
+3008B87B 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 93]
+3008B87D 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 94]
+3008B87F 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 95]
+3008B881 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 96]
+3008B883 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 97]
+3008B885 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 98]
+3008B887 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 99]
+3008B889 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 100]
+3008B88B 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 101]
+3008B88D 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 102]
+3008B88F 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 103]
+3008B891 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 104]
+3008B893 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 105]
+3008B895 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 106]
+3008B897 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 107]
+3008B899 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 108]
+3008B89B 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 109]
+3008B89D 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 110]
+3008B89F 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 111]
+3008B8A1 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 112]
+3008B8A3 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 113]
+3008B8A5 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 114]
+3008B8A7 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 115]
+3008B8A9 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 116]
+3008B8AB 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 117]
+3008B8AD 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 118]
+3008B8AF 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 119]
+3008B8B1 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 120]
+3008B8B3 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 121]
+3008B8B5 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 122]
+3008B8B7 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 123]
+3008B8B9 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 124]
+3008B8BB 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 125]
+3008B8BD 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 126]
+3008B8BF 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 127]
+3008B8C1 0063
+
+[Equipment Codes - Maximum Amount (Part 1) - Slot 128]
+3008B8C3 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 129]
+3008B8C5 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 130]
+3008B8C7 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 131]
+3008B8C9 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 132]
+3008B8CB 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 133]
+3008B8CD 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 134]
+3008B8CF 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 135]
+3008B8D1 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 136]
+3008B8D3 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 137]
+3008B8D5 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 138]
+3008B8D7 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 139]
+3008B8D9 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 140]
+3008B8DB 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 141]
+3008B8DD 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 142]
+3008B8DF 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 143]
+3008B8E1 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 144]
+3008B8E3 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 145]
+3008B8E5 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 146]
+3008B8E7 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 147]
+3008B8E9 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 148]
+3008B8EB 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 149]
+3008B8ED 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 150]
+3008B8EF 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 151]
+3008B8F1 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 152]
+3008B8F3 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 153]
+3008B8F5 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 154]
+3008B8F7 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 155]
+3008B8F9 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 156]
+3008B8FB 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 157]
+3008B8FD 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 158]
+3008B8FF 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 159]
+3008B901 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 160]
+3008B903 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 161]
+3008B905 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 162]
+3008B907 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 163]
+3008B909 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 164]
+3008B90B 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 165]
+3008B90D 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 166]
+3008B90F 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 167]
+3008B911 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 168]
+3008B913 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 169]
+3008B915 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 170]
+3008B917 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 171]
+3008B919 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 172]
+3008B91B 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 173]
+3008B91D 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 174]
+3008B91F 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 175]
+3008B921 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 176]
+3008B923 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 177]
+3008B925 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 178]
+3008B927 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 179]
+3008B929 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 180]
+3008B92B 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 181]
+3008B92D 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 182]
+3008B92F 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 183]
+3008B931 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 184]
+3008B933 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 185]
+3008B935 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 186]
+3008B937 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 187]
+3008B939 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 188]
+3008B93B 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 189]
+3008B93D 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 190]
+3008B93F 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 191]
+3008B941 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 192]
+3008B943 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 193]
+3008B945 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 194]
+3008B947 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 195]
+3008B949 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 196]
+3008B94B 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 197]
+3008B94D 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 198]
+3008B94F 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 199]
+3008B951 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 200]
+3008B953 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 201]
+3008B955 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 202]
+3008B957 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 203]
+3008B959 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 204]
+3008B95B 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 205]
+3008B95D 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 206]
+3008B95F 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 207]
+3008B961 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 208]
+3008B963 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 209]
+3008B965 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 210]
+3008B967 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 211]
+3008B969 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 212]
+3008B96B 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 213]
+3008B96D 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 214]
+3008B96F 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 215]
+3008B971 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 216]
+3008B973 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 217]
+3008B975 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 218]
+3008B977 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 219]
+3008B979 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 220]
+3008B97B 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 221]
+3008B97D 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 222]
+3008B97F 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 223]
+3008B981 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 224]
+3008B983 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 225]
+3008B985 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 226]
+3008B987 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 227]
+3008B989 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 228]
+3008B98B 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 229]
+3008B98D 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 230]
+3008B98F 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 231]
+3008B991 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 232]
+3008B993 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 233]
+3008B995 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 234]
+3008B997 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 235]
+3008B999 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 236]
+3008B99B 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 237]
+3008B99D 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 238]
+3008B99F 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 239]
+3008B9A1 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 240]
+3008B9A3 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 241]
+3008B9A5 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 242]
+3008B9A7 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 243]
+3008B9A9 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 244]
+3008B9AB 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 245]
+3008B9AD 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 246]
+3008B9AF 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 247]
+3008B9B1 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 248]
+3008B9B3 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 249]
+3008B9B5 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 250]
+3008B9B7 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 251]
+3008B9B9 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 252]
+3008B9BB 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 253]
+3008B9BD 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 254]
+3008B9BF 0063
+
+[Equipment Codes - Maximum Amount (Part 2) - Slot 255]
+3008B9C1 0063
+
+[Freya - All abilities active (ROM-Version 2.2 or higher required)]
+50000B02 0000
+8008B546 FFFF
+
+[Freya - All abilities unlocked]
+3008B4D6 00FF
+
+[Freya - Have best weapon equipped]
+3008B505 0027
+
+[Freya - Infinite HP]
+8008B4DC 270F
+
+[Freya - Infinite MP]
+8008B4DE 03E7
+
+[Freya - Infinite magic stones]
+3008B4E3 0063
+
+[Freya - Max EXP]
+8008B4D8 967F
+8008B4DA 0098
+
+[Freya - Max HP]
+8008B4E4 270F
+
+[Freya - Max HP-enhancement]
+8008B4F8 FFFF
+
+[Freya - Max LV]
+3008B4D7 0063
+
+[Freya - Max MP]
+8008B4E6 03E7
+
+[Freya - Max MP-enhancement]
+8008B4FA FFFF
+
+[Freya - Max defense]
+3008B4F4 0063
+
+[Freya - Max evade]
+3008B4F5 0063
+
+[Freya - Max magic]
+3008B4F2 0063
+
+[Freya - Max magic defense]
+3008B4F6 0063
+
+[Freya - Max magic evade]
+3008B4F7 0063
+
+[Freya - Max magic stones]
+3008B4EB 0063
+
+[Freya - Max speed]
+3008B4F0 0063
+
+[Freya - Max spirit]
+3008B4F3 0063
+
+[Freya - Max status-enhancement]
+8008B4FC 6363
+8008B4FE 6363
+
+[Freya - Max strength]
+3008B4F1 0063
+
+[Freya - Status : normal]
+3008B504 0000
+
+[Freya - Trance meter at max (if active)]
+3008B4EC 00FF
+
+[In Battle - Bypass Max HP check]
+D00BD988 102B
+800BD98E 1000
+
+[Marcus / Eiko - All abilities active (ROM-Version 2.2 or higher required)]
+50000B02 0000
+8008B666 FFFF
+
+[Marcus / Eiko - All abilities unlocked]
+3008B5F6 00FF
+
+[Marcus / Eiko - Have best weapon equipped]
+3008B625 0045
+
+[Marcus / Eiko - Infinite HP]
+8008B5FC 270F
+
+[Marcus / Eiko - Infinite MP]
+8008B5FE 03E7
+
+[Marcus / Eiko - Infinite magic stones]
+3008B603 0063
+
+[Marcus / Eiko - Max EXP]
+8008B5F8 967F
+8008B5FA 0098
+
+[Marcus / Eiko - Max HP]
+8008B604 270F
+
+[Marcus / Eiko - Max HP-enhancement]
+8008B618 FFFF
+
+[Marcus / Eiko - Max LV]
+3008B5F7 0063
+
+[Marcus / Eiko - Max MP]
+8008B606 03E7
+
+[Marcus / Eiko - Max MP-enhancement]
+8008B61A FFFF
+
+[Marcus / Eiko - Max defense]
+3008B614 0063
+
+[Marcus / Eiko - Max evade]
+3008B615 0063
+
+[Marcus / Eiko - Max magic]
+3008B612 0063
+
+[Marcus / Eiko - Max magic defense]
+3008B616 0063
+
+[Marcus / Eiko - Max magic evade]
+3008B617 0063
+
+[Marcus / Eiko - Max magic stones]
+3008B60B 0063
+
+[Marcus / Eiko - Max speed]
+3008B610 0063
+
+[Marcus / Eiko - Max spirit]
+3008B613 0063
+
+[Marcus / Eiko - Max status-enhancement]
+8008B61C 6363
+8008B61E 6363
+
+[Marcus / Eiko - Max strength]
+3008B611 0063
+
+[Marcus / Eiko - Status : normal]
+3008B624 0000
+
+[Marcus / Eiko - Trance meter at max (if active)]
+3008B60C 00FF
+
+[Game time is 00:00:00]
+D0024748 7190
+8002473E AC60
+
+[Infinite item usage (All positions)]
+800283FE 2400
+
+[Infinite magic stones]
+D01EFFE8 0017
+801EFFEA 2400
+
+[Max HP all characters]
+800C8884 270F
+800C8886 240D
+800C88AE A64D
+800C899C 270F
+800C899E 240D
+800C89A2 A64D
+
+[Max hunting points]
+8007C1DC 00FF
+
+[PAL2NTSC]
+D0067F48 0001
+80067F48 0000
+
+[Save anywhere]
+D0036414 EB60
+80036AA8 3E00
+D0036414 EB60
+80036AAA 0C00
+D00366B0 F809
+80036698 3E06
+D00366B0 F809
+8003669A 0C00
+D00366B0 F809
+8003677C 3E06
+D00366B0 F809
+8003677E 0C00
+D00366B0 F809
+8003684C 3E0D
+D00366B0 F809
+8003684E 0C00
+D00361B0 2821
+80036550 0008
+D006EB60 93D4
+8006EB3E 0084
+D00361B0 2821
+80036998 0084
+D00C832C B188
+800C8304 0007
+D00C832C B188
+800C8330 0007
+D00CB648 5448
+800CB64C 0007
+D00CB648 5448
+800CB620 0007
+8000F800 0007
+8000F802 9202
+8000F804 0008
+8000F806 2405
+8000F808 0002
+8000F80A 14A2
+8000F80C 0039
+8000F80E 2405
+8000F810 000C
+8000F812 27FF
+8000F814 0008
+8000F816 03E0
+8000F818 0008
+8000F81A 2401
+8000F81C 0002
+8000F81E 9202
+8000F820 8006
+8000F822 3C04
+8000F824 FFFB
+8000F826 1422
+8000F828 0000
+8000F82A 0000
+8000F82C 0008
+8000F82E 03E0
+8000F830 CFB4
+8000F832 3483
+8000F834 001C
+8000F836 8E03
+8000F838 FFFC
+8000F83A 27FF
+8000F83C 0000
+8000F83E 2622
+8000F840 FFF7
+8000F842 1000
+8000F844 0008
+8000F846 2401
+
+[Skip logo and intro videos]
+3008B00B 00FF
+D00A720A 0C02
+800A720A 2400
+
+[Skip published Square / EA logo]
+D00A7208 AAB7
+800A720A 2400
+
+[Super item modifier]
+D01F28AC 9821
+801F28B0 1D80
+D01F28AC 9821
+801F28B2 0C00
+80007600 7FFF
+80007602 27E3
+80007604 02DE
+80007606 9063
+80007608 0002
+8000760A 2402
+8000760C 0024
+8000760E 1443
+80007612 2400
+80007614 76AC
+80007616 9410
+80007618 8007
+8000761A 3C01
+8000761C 0110
+8000761E 2E02
+80007620 001E
+80007622 1440
+80007624 0001
+80007626 2610
+80007628 3F60
+8000762A 9422
+8000762C 8008
+8000762E 3C11
+80007630 8300
+80007632 3042
+80007634 0018
+80007636 1040
+80007638 B7C4
+8000763A 3631
+8000763C 8020
+8000763E 3C12
+80007640 ABA5
+80007642 8243
+80007644 ABA6
+80007646 8254
+80007648 ABA7
+8000764A 8255
+8000764C 1821
+8000764E 0074
+80007650 1880
+80007652 0003
+80007654 A840
+80007656 0015
+80007658 1821
+8000765A 0075
+8000765C 8821
+8000765E 0223
+80007660 8000
+80007662 3052
+80007664 0002
+80007666 1240
+80007668 0300
+8000766A 3052
+8000766C 0001
+8000766E 2631
+80007670 0000
+80007672 9223
+80007676 2400
+80007678 0007
+8000767A 1240
+8000767C 0200
+8000767E 3052
+80007680 0003
+80007682 1240
+80007686 2400
+80007688 0002
+8000768A 1000
+8000768C 0001
+8000768E 2463
+80007690 FFFF
+80007692 2463
+80007694 0000
+80007696 A223
+80007698 0000
+8000769A 2410
+8000769C 76AC
+8000769E A410
+800076A0 0001
+800076A2 9262
+800076A4 0008
+800076A6 03E0
+800076AA 2400
+
+[Y-Fix]
+D0013B40 0010
+80013B40 0000
+
+[No Random Battles - Everywhere else (Press L1 & L2 & R1 & R2)]
+D00741CA F0FF
+800393F2 1000
+
+[Princess Garnet - All abilities active (ROM-Version 2.2 or higher required)]
+50000B02 0000
+8008B426 FFFF
+
+[Princess Garnet - All abilities unlocked]
+3008B3B6 00FF
+
+[Princess Garnet - Have best weapon equipped]
+3008B3E5 003F
+
+[Princess Garnet - Infinite HP]
+8008B3BC 270F
+
+[Princess Garnet - Infinite MP]
+8008B3BE 03E7
+
+[Princess Garnet - Infinite magic stones]
+3008B3C3 0063
+
+[Princess Garnet - Max EXP]
+8008B3B8 967F
+8008B3BA 0098
+
+[Princess Garnet - Max HP]
+8008B3C4 270F
+
+[Princess Garnet - Max HP-enhancement]
+8008B3D8 FFFF
+
+[Princess Garnet - Max LV]
+3008B3B7 0063
+
+[Princess Garnet - Max MP]
+8008B3C6 03E7
+
+[Princess Garnet - Max MP-enhancement]
+8008B3DA FFFF
+
+[Princess Garnet - Max defense]
+3008B3D4 0063
+
+[Princess Garnet - Max evade]
+3008B3D5 0063
+
+[Princess Garnet - Max magic]
+3008B3D2 0063
+
+[Princess Garnet - Max magic defense]
+3008B3D6 0063
+
+[Princess Garnet - Max magic evade]
+3008B3D7 0063
+
+[Princess Garnet - Max magic stones]
+3008B3CB 0063
+
+[Princess Garnet - Max speed]
+3008B3D0 0063
+
+[Princess Garnet - Max spirit]
+3008B3D3 0063
+
+[Princess Garnet - Max status-enhancement]
+8008B3DC 6363
+8008B3DE 6363
+
+[Princess Garnet - Max strength]
+3008B3D1 0063
+
+[Princess Garnet - Status : normal]
+3008B3E4 0000
+
+[Princess Garnet - Trance meter at max (if active)]
+3008B3CC 00FF
+
+[Steiner - All abilities active (ROM-Version 2.2 or higher required)]
+50000B02 0000
+8008B4B6 FFFF
+
+[Steiner - All abilities unlocked]
+3008B446 00FF
+
+[Steiner - Have best weapon equipped]
+3008B475 001E
+
+[Steiner - Infinite HP]
+8008B44C 270F
+
+[Steiner - Infinite MP]
+8008B44E 03E7
+
+[Steiner - Infinite magic stones]
+3008B453 0063
+
+[Steiner - Max EXP]
+8008B448 967F
+8008B44A 0098
+
+[Steiner - Max HP]
+8008B454 270F
+
+[Steiner - Max HP-enhancement]
+8008B468 FFFF
+
+[Steiner - Max LV]
+3008B447 0063
+
+[Steiner - Max MP]
+8008B456 03E7
+
+[Steiner - Max MP-enhancement]
+8008B46A FFFF
+
+[Steiner - Max defense]
+3008B464 0063
+
+[Steiner - Max evade]
+3008B465 0063
+
+[Steiner - Max magic]
+3008B462 0063
+
+[Steiner - Max magic defense]
+3008B466 0063
+
+[Steiner - Max magic evade]
+3008B467 0063
+
+[Steiner - Max magic stones]
+3008B45B 0063
+
+[Steiner - Max speed]
+3008B460 0063
+
+[Steiner - Max spirit]
+3008B463 0063
+
+[Steiner - Max status-enhancement]
+8008B46C 6363
+8008B46E 6363
+
+[Steiner - Max strength]
+3008B461 0063
+
+[Steiner - Status : normal]
+3008B474 0000
+
+[Steiner - Trance meter at max (if active)]
+3008B45C 00FF
+
+[Tetra Master - Always win at card games]
+80008000 A021
+80008002 0200
+80008006 2415
+80008008 0014
+8000800A AC40
+8000800C 0001
+8000800E 9053
+80008014 0008
+80008016 03E0
+D00ABF0A 9053
+800ABF0A 2800
+D00ABF0A 2800
+800ABF02 2800
+D00ABF0A 2800
+800ABF04 2000
+D00ABF0A 2800
+800ABF06 0C00
+
+[Tetra Master - Max wins]
+80083878 7FFF
+
+[Tetra Master - Zero draws]
+8008387C 0000
+
+[Tetra Master - Zero losses]
+8008387A 0000
+
+[Vivi - All abilities active (ROM-Version 2.2 or higher required)]
+50000B02 0000
+8008B396 FFFF
+
+[Vivi - All abilities unlocked]
+3008B326 00FF
+
+[Vivi - Have best weapon equipped]
+3008B355 004E
+
+[Vivi - Infinite HP]
+8008B32C 270F
+
+[Vivi - Infinite MP]
+8008B32E 03E7
+
+[Vivi - Infinite magic stones]
+3008B333 0063
+
+[Vivi - Max EXP]
+8008B328 967F
+8008B32A 0098
+
+[Vivi - Max HP]
+8008B334 270F
+
+[Vivi - Max HP-enhancement]
+8008B348 FFFF
+
+[Vivi - Max LV]
+3008B327 0063
+
+[Vivi - Max MP]
+8008B336 03E7
+
+[Vivi - Max MP-enhancement]
+8008B34A FFFF
+
+[Vivi - Max defense]
+3008B344 0063
+
+[Vivi - Max evade]
+3008B345 0063
+
+[Vivi - Max magic]
+3008B342 0063
+
+[Vivi - Max magic defense]
+3008B346 0063
+
+[Vivi - Max magic evade]
+3008B347 0063
+
+[Vivi - Max magic stones]
+3008B33B 0063
+
+[Vivi - Max speed]
+3008B340 0063
+
+[Vivi - Max spirit]
+3008B343 0063
+
+[Vivi - Max status-enhancement]
+8008B3AC 6363
+8008B3AE 6363
+
+[Vivi - Max strength]
+3008B341 0063
+
+[Vivi - Status : normal]
+3008B354 0000
+
+[Vivi - Trance meter at max (if active)]
+3008B33C 00FF
+
+[Walk Through Walls - Everywhere else]
+D00C378C 3021
+800C3792 1000
+D00C378C 3021
+800C389A 1000
+
+[Walk Through Walls - Overworld map]
+D00B0F08 A021
+800B0F12 2400
+D00B0F08 A021
+800B0FCE 2400
+
+[Zidane - All abilities active (ROM-Version 2.2 or higher required)]
+50000B02 0000
+8008B306 FFFF
+
+[Zidane - All abilities unlocked]
+3008B296 00FF
+
+[Zidane - Have best weapon equipped]
+3008B2C5 000F
+
+[Zidane - Infinite HP]
+8008B29C 270F
+
+[Zidane - Infinite MP]
+8008B29E 03E7
+
+[Zidane - Max EXP]
+8008B298 967F
+8008B29A 0098
+
+[Zidane - Max HP]
+8008B2A4 270F
+
+[Zidane - Max HP-enhancement]
+8008B2B8 FFFF
+
+[Zidane - Max LV]
+3008B297 0063
+
+[Zidane - Max MP]
+8008B2A6 03E7
+
+[Zidane - Max MP-enhancement]
+8008B2BA FFFF
+
+[Zidane - Max defense]
+3008B2B4 0063
+
+[Zidane - Max evade]
+3008B2B5 0063
+
+[Zidane - Max magic]
+3008B2B2 0063
+
+[Zidane - Max magic defense]
+3008B2B6 0063
+
+[Zidane - Max magic evade]
+3008B2B7 0063
+
+[Zidane - Max magic stones]
+3008B2AB 0063
+
+[Zidane - Max speed]
+3008B2B0 0063
+
+[Zidane - Max spirit]
+3008B2B3 0063
+
+[Zidane - Max status-enhancement]
+8008B2BC 6363
+8008B2BE 6363
+
+[Zidane - Max strength]
+3008B2B1 0063
+
+[Zidane - Status : normal]
+3008B2C4 0000
+
+[Zidane - Trance meter at max (if active)]
+3008B2AC 00FF

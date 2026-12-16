@@ -1,0 +1,108 @@
+# Sports Car GT (SLES-01916)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Sports%20Car%20GT%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Kaufpreis = $ 0 GT1 - Panoz GTR-1 Blau (#62)]
+801FE1E4 0000
+801FE1E6 0000
+
+[Kaufpreis = $ 0 GT1 - Panoz GTR-1 Grün (#48)]
+801FE200 0000
+801FE202 0000
+
+[Kaufpreis = $ 0 GT1 - Porsche 911 GT1 Gelb (#01)]
+801FE350 0000
+801FE352 0000
+
+[Kaufpreis: $ 0 GT2 - Callaway C12 (#73)]
+801FDF7C 0000
+801FDF7E 0000
+
+[Kaufpreis: $ 0 GT2 - Callaway C7 (#72)]
+801FDF28 0000
+801FDF2A 0000
+
+[Kaufpreis: $ 0 GT2 - Callaway C7 (#74)]
+801FDF44 0000
+801FDF46 0000
+
+[Kaufpreis: $ 0 GT2 - Lister Storm Blau (#43)]
+801FDFEC 0000
+801FDFEE 0000
+
+[Kaufpreis: $ 0 GT2 - Lister Storm Weiß (#42)]
+801FDFD0 0000
+801FDFD2 0000
+
+[Kaufpreis: $ 0 GT2 - Mosler Raptor Gold (#19)]
+801FE0B0 0000
+801FE0B2 0000
+
+[Kaufpreis: $ 0 GT2 - Mosler Raptor Rosa (#41)]
+801FE0CC 0000
+801FE0CE 0000
+
+[Kaufpreis: $ 0 GT2 - Vector M-12 Gelb (#90)]
+801FE468 0000
+801FE46A 0000
+
+[Kaufpreis: $ 0 GT2 - Vector M-12 Violett (#12)]
+801FE484 0000
+801FE486 0000
+
+[Kaufpreis: $ 0 GT3 - BMW M3 Blau (#16)]
+801FDED4 0000
+
+[Kaufpreis: $ 0 GT3 - BMW M3 Rot (#18)]
+801FDEB8 0000
+
+[Kaufpreis: $ 0 GT3 - Porsche 911 Blau (#44)]
+801FE2C4 0000
+801FE2C6 0000
+
+[Kaufpreis: $ 0 GT3 - Porsche 911 Grün (#03)]
+801FE2A8 0000
+801FE2AA 0000
+
+[Kaufpreis: $ 0 GT3 - Saleen SR Gelb (#76)]
+801FE3DC 0000
+
+[Kaufpreis: $ 0 GT3 - Saleen SR Weiß (#29)]
+801FE3F8 0000
+
+[Kaufpreis: $ 0 GT3 - Vector M-12 (# 7)]
+801FE44C 0000
+801FE44E 0000
+
+[Kaufpreis: $ 0 GT3 - Vector M-12 (#14)]
+801FE430 0000
+801FE432 0000
+
+[Kaufpreis: $ 0 GTQ - BMW M3 Gelb (#17)]
+801FDE9C 0000
+
+[Kaufpreis: $ 0 GTQ - BMW M3 Weiß (#11)]
+801FDE80 0000
+
+[Kaufpreis: $ 0 GTQ - Panoz Esperante Grün (#24)]
+801FE1C8 0000
+801FE1CA 0000
+
+[Kaufpreis: $ 0 GTQ - Panoz Esperante Violett (#22)]
+801FE1AC 0000
+801FE1AE 0000
+
+[Kaufpreis: $ 0 GTQ - Porsche 911 Gelb (#23)]
+801FE270 0000
+
+[Kaufpreis: $ 0 GTQ - Porsche 911 Rot (#20)]
+801FE28C 0000
+
+[Kaufpreis: $ 0 GTQ - Saleen S281 Blau (#12)]
+801FE3C0 0000
+
+[Kaufpreis: $ 0 GTQ - Saleen S281 Rot (#37)]
+801FE3A4 0000

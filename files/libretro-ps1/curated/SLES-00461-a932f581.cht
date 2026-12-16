@@ -1,0 +1,24 @@
+# Heart of Darkness (SLES-00461)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Heart%20of%20Darkness%20%28Europe%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Skip to Level 2]
+80088650 0001
+
+[Skip to Level 3]
+80088650 0002
+
+[Skip to Level 4]
+80088650 0003
+
+[Skip to Level 5]
+80088650 0004
+
+[Skip to Level 6]
+80088650 0005
+
+[Skip to Level 7]
+80088650 0006

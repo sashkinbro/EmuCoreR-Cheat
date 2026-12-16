@@ -1,0 +1,40 @@
+# Alfred Chicken (SCES-03817)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alfred%20Chicken%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alfred Has No Eyes]
+8003C6C2 1000
+
+[Faster Game]
+8008A6E0 1000
+
+[Infinite Lives (Alt)]
+80108F7C 0009
+
+[Mekachicken Phase 1 - 1 Hit Kill]
+D011566C 0003
+3011566C 0001
+
+[Mekachicken Phase 2 - 1 Hit Kill]
+D01159B8 0004
+301159B8 0001
+
+[Mekachicken Phase 3 - 1 Hit Kill]
+D0115D54 0006
+30115D54 0001
+
+[Press/Hold Triangle To Jump High]
+E00B47CD 0010
+3003D418 00D8
+E00B47CD 0010
+3003D430 00F8
+E10B47CD 0010
+3003D418 00C8
+E10B47CD 0010
+3003D430 00C8
+
+[You Can't Collect Diamonds]
+80034976 2400

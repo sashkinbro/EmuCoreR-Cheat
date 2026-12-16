@@ -1,0 +1,144 @@
+# Overboard! (SLES-00865)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Overboard%21%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Region Five-Level Four - Infinite Ammo]
+801EDEFC 03E7
+
+[Region Five-Level Four - Infinite Health]
+800CC816 3FC0
+
+[Region Five-Level One - All Treasure found]
+801EE6D0 0012
+
+[Region Five-Level One - Infinite Ammo]
+801EE728 03E7
+
+[Region Five-Level One - Infinite Health]
+800CFF56 3FC0
+
+[Region Five-Level Three - All Treasure found]
+801EE6D0 000E
+
+[Region Five-Level Three - Infinite Health]
+800D0A4E 3FC0
+
+[Region Five-Level Two - All Treasure found]
+801E9518 0015
+
+[Region Five-Level Two - Infinite Ammo]
+801E9570 03E7
+
+[Region Five-Level Two - Infinite Health]
+800D17B6 3FC0
+
+[Region Four-Level Four - Infinite Ammo]
+801EB620 03E7
+
+[Region Four-Level One - All Treasure found]
+801EDEA4 0020
+
+[Region Four-Level One - Infinite Health]
+800D126E 3FC0
+
+[Region Four-Level Three - All Treasure found]
+801E84C0 0019
+
+[Region Four-Level Three - Infinite Ammo]
+801E8518 03E7
+
+[Region Four-Level Three - Infinite Health]
+800D2C06 3FC0
+
+[Region Four-Level Two - All Treasure found]
+801EAD9C 0018
+
+[Region Four-Level Two - Infinite Ammo]
+801EADF4 03E7
+
+[Region Four-Level Two - Infinite Health]
+800D015E 3FC0
+
+[Region One-Level Four - Infinite Ammo]
+801EEF54 03E7
+
+[Region One-Level Four - Infinite Health]
+800CC1FE 3FC0
+
+[Region One-Level One - All Treasure found]
+801EFF54 0009
+
+[Region One-Level One - Infinite Ammo]
+801EFFAC 03E7
+
+[Region One-Level One - Infinite Health]
+800CD2A6 3FC0
+
+[Region One-Level Three - All Treasure found]
+801EBDF4 000A
+
+[Region One-Level Three - Infinite Ammo]
+801EBE4C 03E7
+
+[Region One-Level Three - Infinite Health]
+800CFFBE 3FC0
+
+[Region One-Level Two - All Treasure found]
+801EE6D0 0008
+
+[Region One-Level Two - Infinite Health]
+800CFE1E 3FC0
+
+[Region Three-Level Four - Infinite Health]
+800CCCF6 3FC0
+
+[Region Three-Level One - All Treasure found]
+801ED678 000C
+
+[Region Three-Level One - Infinite Ammo]
+801ED6D0 03E7
+
+[Region Three-Level One - Infinite Health]
+800CF5FE 3FC0
+
+[Region Three-Level Three - All Treasure found]
+801EDEA4 0013
+
+[Region Three-Level Three - Infinite Health]
+800D08AE 3FC0
+
+[Region Three-Level Two - All Treasure found]
+801F0780 000A
+
+[Region Three-Level Two - Infinite Ammo]
+801F07D8 03E7
+
+[Region Three-Level Two - Infinite Health]
+800CDE06 3FC0
+
+[Region Two-Level Four - Infinite Ammo]
+801ED894 03E7
+
+[Region Two-Level One - All Treasure found]
+801E3B34 0010
+
+[Region Two-Level One - Infinite Ammo]
+801E3B8C 03E7
+
+[Region Two-Level One - Infinite Health]
+800D1C2E 3FC0
+
+[Region Two-Level Three - All Treasure found]
+801E53B8 0006
+
+[Region Two-Level Three - Infinite Ammo]
+801E5410 03E7
+
+[Region Two-Level Two - All Treasure found]
+801ED678 0017
+
+[Region Two-Level Two - Infinite Health]
+800D167E 3FC0

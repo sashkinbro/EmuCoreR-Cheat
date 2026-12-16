@@ -1,0 +1,78 @@
+# Metal Gear Solid (SLED-01400)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Metal%20Gear%20Solid%20%28Europe%29%20%28Demo%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have All These Items At The Beginning of The Demo - Binding]
+800B5318 0003
+
+[Have All These Items At The Beginning of The Demo - Body Armor]
+800B5308 0003
+
+[Have All These Items At The Beginning of The Demo - Camera]
+800B5310 0003
+
+[Have All These Items At The Beginning of The Demo - Cardboard Box]
+800B5300 0003
+
+[Have All These Items At The Beginning of The Demo - Diazepam]
+800B531A 0003
+
+[Have All These Items At The Beginning of The Demo - Disk]
+800B5324 0003
+
+[Have All These Items At The Beginning of The Demo - Dog Food]
+800B5314 0003
+
+[Have All These Items At The Beginning of The Demo - Fin]
+800B530E 0003
+
+[Have All These Items At The Beginning of The Demo - Gasmask]
+800B5306 0003
+
+[Have All These Items At The Beginning of The Demo - Ketchup]
+800B530A 0003
+
+[Have All These Items At The Beginning of The Demo - LV.3 Card]
+800B531E 0003
+
+[Have All These Items At The Beginning of The Demo - Medicine]
+800B5316 0003
+
+[Have All These Items At The Beginning of The Demo - Mine D.]
+800B5322 0003
+
+[Have All These Items At The Beginning of The Demo - Night Vision Goggles]
+800B5302 0003
+
+[Have All These Items At The Beginning of The Demo - PAL Key]
+800B531C 0003
+
+[Have All These Items At The Beginning of The Demo - PSGI Gun with infinite Bullets]
+800B52E0 000C
+
+[Have All These Items At The Beginning of The Demo - Ration]
+800B5312 0003
+
+[Have All These Items At The Beginning of The Demo - Rope]
+800B5326 0003
+
+[Have All These Items At The Beginning of The Demo - Scarf]
+800B5328 0003
+
+[Have All These Items At The Beginning of The Demo - Socom gun with infinite Bullets]
+800B52CE 000C
+
+[Have All These Items At The Beginning of The Demo - Stealth]
+800B530C 0003
+
+[Have All These Items At The Beginning of The Demo - Suppr]
+800B532A 0003
+
+[Have All These Items At The Beginning of The Demo - Thermal Goggles]
+800B5304 0003
+
+[Have All These Items At The Beginning of The Demo - Timer Bomb]
+800B5320 0003

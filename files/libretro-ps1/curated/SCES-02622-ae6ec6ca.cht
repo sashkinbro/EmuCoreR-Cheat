@@ -1,0 +1,59 @@
+# Colony Wars - Red Sun (SCES-02622)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Colony%20Wars%20-%20Red%20Sun%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+8008BAD6 3C00
+
+[Unendlich Credits]
+8004264A 0098
+
+[Max Teile möglich]
+8004263C 0009
+
+[Max Anzahl Platz H1]
+8004261A 0063
+
+[Max Anzahl Platz H2]
+8004261E 0063
+
+[Max Anzahl Platz H3]
+80042622 0063
+
+[Max Anzahl Platz H4]
+80042626 0063
+
+[Max Anzahl Platz H5]
+8004262A 0063
+
+[Max Anzahl Platz H6]
+8004262E 0063
+
+[Max Anzahl Platz H7]
+80042632 0063
+
+[Max Anzahl Platz H8]
+80042636 0063
+
+[Max Anzahl Platz H9]
+8004263A 0063
+
+[Max Abschüsse]
+8004263E 0063
+80042640 0063
+80042642 0063
+
+[Unendlich Schilde (GameBuster 2.2 oder höher nötig)]
+D204D4A4 0D00
+1004D4A4 0200
+
+[Unendlich Rumpf (GameBuster 2.2 oder höher nötig)]
+D204D4A8 0A00
+1004D4A8 0200
+
+[Keine Panzer und durch Berge fliegen (2. Mission)]
+D00F4CE2 0C00
+800F4CE2 3C00

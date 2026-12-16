@@ -1,0 +1,36 @@
+# Land Maker (SLES-02682)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Land%20Maker%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Area Unlocked - Bang-Ceng]
+80068DBE 11FF
+
+[Area Unlocked - Blackwood]
+80068DBE 13FF
+
+[Area Unlocked - Le Hikat]
+80068DBE 1FFF
+
+[Area Unlocked - Riverfront]
+30068DBE 007F
+
+[Area Unlocked - Shach]
+30068DBE 00FF
+
+[Area Unlocked - Shing-Shee]
+80068DBE 17FF
+
+[Battle Mode - 1 building for 100 coins P1 (Press Select)]
+D0068C8A FFFE
+801B5984 0063
+D0068C8A FFFE
+801FBF9C 6363
+
+[Battle Mode - 1 building for 100 coins P2 (Press Select)]
+D0068CBA FFFE
+801B75DC 0063
+D0068CBA FFFE
+801C2334 6363

@@ -1,0 +1,37 @@
+# Strider 2 (SLES-02867)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Strider%202%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Boost Items]
+300ABDB8 0002
+
+[Infinite Boost Items (ASM)]
+8002C1CE 2400
+
+[Infinite Boost Meter]
+800ABDA8 0129
+
+[Infinite Boost Meter (ASM)]
+8002C122 2400
+
+[Infinite Double Jumps]
+D00ABB3E 0003
+800ABB3E 0001
+
+[Infinite Double Jumps (ASM)]
+8002FC9C 0001
+
+[Infinite HP]
+300ABCB2 0008
+
+[Infinite Time]
+300DA083 003B
+
+[Infinite Time (ASM)]
+8001CCBA 2400
+
+[Max HP]
+300ABCB0 0008

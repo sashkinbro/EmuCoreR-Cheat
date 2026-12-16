@@ -1,0 +1,144 @@
+# NHL Rock the Rink (SLES-02794)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NHL%20Rock%20the%20Rink%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Anaheim - Unlocked]
+300913D0 0001
+
+[Atlanta - Unlocked]
+300913E0 0001
+
+[Blue Player - Bonus is always at max]
+8009008C 03E8
+
+[Blue Player - Bonuses at 99]
+30090088 0063
+
+[Blue Player - Face-Offs won at 99]
+30090080 0063
+
+[Blue Player - Hits at 99]
+30090074 0063
+
+[Blue Player - No Bonus]
+8009008C 0000
+
+[Blue Player - One-Timers at 99]
+30090068 0063
+
+[Blue Player - One-Timers goals at 5]
+3009006C 0063
+
+[Blue Player - Passes at 99]
+30090084 0063
+
+[Blue Player - Shots at 99]
+30090064 0063
+
+[Boston - Unlocked]
+300913F0 0001
+
+[Buffalo - Unlocked]
+30091400 0001
+
+[Calgary - Unlocked]
+30091410 0001
+
+[Carolina - Unlocked]
+30091420 0001
+
+[Chicago - Unlocked]
+30091430 0001
+
+[Colorado - Unlocked]
+30091440 0001
+
+[Dallas - Unlocked]
+30091450 0001
+
+[Detroit - Unlocked]
+30091460 0001
+
+[Edmonton - Unlocked]
+30091700 0001
+
+[Florida - Unlocked]
+30091480 0001
+
+[Los Angeles - Unlocked]
+30091490 0001
+
+[Montreal - Unlocked]
+300914A0 0001
+
+[Nashville - Unlocked]
+300914B0 0001
+
+[New Jersey - Unlocked]
+300914C0 0001
+
+[North America - Unlocked]
+30091590 0001
+
+[NY Islanders - Unlocked]
+300914D0 0001
+
+[NY Rangers - Unlocked]
+300914E0 0001
+
+[Ottawa - Unlocked]
+300914F0 0001
+
+[Philadelphia - Unlocked]
+30091500 0001
+
+[Phoenix - Unlocked]
+30091510 0001
+
+[Pittsburgh - Unlocked]
+30091520 0001
+
+[Red Player - Bonus is always at max]
+80090040 03E8
+
+[Red Player - Bonuses at 99]
+3009003C 0063
+
+[Red Player - Face-Offs won at 99]
+30090034 0063
+
+[Red Player - Hits at 99]
+30090028 0063
+
+[Red Player - No Bonus]
+80090040 0000
+
+[Red Player - One-Timers at 99]
+3009001C 0063
+
+[Red Player - One-Timers goals at 5]
+30090020 0005
+
+[Red Player - Passes at 99]
+30090038 0063
+
+[Red Player - Shots at 99]
+30090018 0063
+
+[San Jose - Unlocked]
+30091540 0001
+
+[St. Louis - Unlocked]
+30091530 0001
+
+[Tampa Bay - Unlocked]
+30091550 0001
+
+[Toronto - Unlocked]
+30091560 0001
+
+[Washington - Unlocked]
+30091580 0001

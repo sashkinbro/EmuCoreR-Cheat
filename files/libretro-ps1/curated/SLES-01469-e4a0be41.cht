@@ -1,0 +1,17 @@
+# Asteroids (SLES-01469)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Asteroids%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[74 Level Ohne Gegner]
+800E32BC 0003
+
+[Classic Asteroids - Unzerstörbar P1]
+80114468 0000
+8011446A 0000
+
+[Classic Asteroids - Unzerstörbar P2]
+8011446C 0000
+8011446E 0000

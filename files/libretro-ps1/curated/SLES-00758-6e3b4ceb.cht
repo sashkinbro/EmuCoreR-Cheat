@@ -1,0 +1,93 @@
+# Ninja - Shadow of Darkness (SLES-00758)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ninja%20-%20Shadow%20of%20Darkness%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Blut Modus (ROM-Version 2.0 oder höher benötigt)]
+3006A324 0001
+
+[Flammen Verstärker]
+D002E584 0007
+3002E584 0001
+
+[Level beenden (Drücke Select & Kreuz Pad 2) (ROM-Version 2.0 oder höher benötigt)]
+D006D5C6 BFFE
+3006A334 0001
+
+[Magie Verstärker]
+D002DFF0 0007
+3002DFF0 0001
+
+[PAL2NTSC]
+D0013256 8C42
+30013256 0040
+D005B416 8C42
+3005B416 0040
+
+[SuddenDeath Endgegner (Drücke Select & Viereck) (ROM-Version 2.0 oder höher benötigt)]
+D006D5A2 7FFE
+3006C296 0000
+
+[Y-Fix]
+D0015100 0010
+80015100 0000
+D0058318 0010
+80058318 0000
+
+[Dumme Gegner - An (Drücke Select & L1)]
+D006D5A2 FBFE
+80025C98 FFFF
+
+[Dumme Gegner - Aus (Drücke Select & R1)]
+D006D5A2 F7FE
+80025C98 2000
+
+[Durch Wände gehen - An (Drücke Select & Links)]
+D006D5A2 FF7E
+800464C0 FFFF
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts)]
+D006D5A2 FFDE
+800464C0 2000
+
+[Fliegen - An (Drücke Select & X)]
+D006D5A2 BFFE
+30046550 0000
+
+[Fliegen - Aus (Drücke Select & Kreis)]
+D006D5A2 DFFE
+30046550 0020
+
+[HyperModus - An (Drücke Select & Oben)]
+D006D5A2 FFEE
+3005ADD0 0000
+
+[HyperModus - Aus (Drücke Select & Unten)]
+D006D5A2 FFBE
+3005ADD0 0005
+
+[Riesen Modus - An (Drücke Select & Links Pad 2)]
+D006D5C6 FF7E
+3006A328 0001
+
+[Riesen Modus - Aus (Drücke Select & Rechts Pad 2)]
+D006D5C6 FFDE
+3006A328 0000
+
+[Skelett Modus - An (Drücke Select & Oben Pad 2)]
+D006D5C6 FFEE
+3006A32C 0001
+
+[Skelett Modus - Aus (Drücke Select & Oben Pad 2)]
+D006D5C6 FFBE
+3006A32C 0000
+
+[Unsichtbarer Ninja - An (Drücke Select & R2 Pad 2)]
+D006D5C6 FDFE
+8003453E 1000
+
+[Unsichtbarer Ninja - Aus (Drücke Select & R1 Pad 2)]
+D006D5C6 F7FE
+8003453E 1440

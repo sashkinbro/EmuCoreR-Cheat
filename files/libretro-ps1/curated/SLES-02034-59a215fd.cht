@@ -1,0 +1,12 @@
+# Star Wars - Episode I - The Phantom Menace (SLES-02034)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Episode%20I%20-%20The%20Phantom%20Menace%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Press L1 under platform to rise up to it]
+D4000000 0004
+100B83A0 0045
+D4000000 0004
+100B83A8 0045

@@ -1,0 +1,41 @@
+# Extreme Ghostbusters - The Ultimate Invasion (SLES-03990)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Extreme%20Ghostbusters%20-%20The%20Ultimate%20Invasion%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+800214EE 2400
+80029DB2 2400
+80021C72 2402
+80021C86 1000
+80029CB6 2400
+8002122E 2402
+
+[Ammo always reloaded]
+8002ADEE 2400
+
+[Ammo does not drop when you shoot]
+8002ABD6 2400
+
+[Hit anywhere]
+8001E2A2 2400
+8001E4A2 2400
+8001E54E 2400
+8001E57E 2400
+8001E452 2400
+8001E46E 2400
+8001E566 2400
+8001E1EE 2400
+8001E48A 2400
+8001E6E6 2400
+
+[Invulnerable]
+8002AFFE 1000
+
+[Shoot even without ammo]
+8002ABC2 2400
+
+[Timer stopped]
+8001FFEE 2400

@@ -1,0 +1,38 @@
+# Army Men - Team Assault (SLES-03633)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Army%20Men%20-%20Team%20Assault%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Health-Character 1]
+80072B64 CC9E
+80072B66 0801
+
+[Infinite Health-Character 2]
+80072B80 CC9E
+80072B82 0801
+
+[Infinite Rifle]
+30110A4C 00C8
+
+[Infinite Grenades]
+30110A4D 000A
+
+[Infinite Mortar]
+30110A4E 000A
+
+[Infinite Rockets]
+30110A4F 000A
+
+[Infinite Ammo Assualt Rifle]
+30110A50 00C8
+
+[Infinite FlameThrower]
+30110A51 00C8
+
+[Infinite Dynamite]
+30110A52 0009
+
+[Infinite Mines]
+30110A53 0009

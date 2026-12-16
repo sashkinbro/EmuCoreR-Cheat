@@ -1,0 +1,46 @@
+# Driver 2 - Back on the Streets (SLES-02997)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Driver%202%20-%20Back%20on%20the%20Streets%20%28Spain%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[DAY / NIGHT (L1 + UP / DOWN / LEFT ...)]
+D00D92EA FBEF
+300AA754 0000
+D00D92EA FBBF
+300AA754 0001
+D00D92EA FBDF
+300AA754 0002
+D00D92EA FB7F
+300AA754 0003
+
+[Dithering Off ASM]
+8008DE74 0000
+
+[Higher speed all cars ASM]
+80056024 2000
+
+[RAIN ON / OFF (L1 + L2 / R2)]
+D00D92EA FAFF
+300AA758 0001
+D00D92EA F9FF
+300AA758 0000
+
+[TIME + 3 MINUTES (L1 + R1)]
+D00D92EA F3FF
+800D7CA6 0008
+
+[Unlock absolutely everything]
+D00AA5B4 0000
+800AA5B4 0028
+D01C6B0C 0000
+301C6B0C 0001
+D01C6B10 0000
+301C6B10 0001
+D01C6B38 0000
+301C6B38 0001
+D01C6B60 0000
+301C6B60 0001
+D01C6B88 0000
+301C6B88 0001

@@ -1,0 +1,15 @@
+# Need for Speed III - Hot Pursuit (SLES-01154)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Need%20for%20Speed%20III%20-%20Hot%20Pursuit%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Drive through other cars]
+80080AC2 1000
+
+[Opponents don't move]
+8005495A 1000
+
+[Skip logos, intro and all other videos]
+8003E62E 2400

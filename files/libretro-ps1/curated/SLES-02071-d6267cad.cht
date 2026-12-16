@@ -1,0 +1,35 @@
+# Urban Chaos (SLES-02071)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Urban%20Chaos%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Add ammo]
+D005AF00 FFFF
+8005AF00 0001
+D005AE2C FFFF
+8005AE2C 0001
+
+[Don't lose health from high falls]
+80025F26 3C00
+
+[Don't need ammo to fire guns & have max ammo]
+8005AEFE 3C00
+8005AF26 3C00
+8005AE2A 3C00
+8006AE6A 3C00
+
+[Gangaland / Auto-Destruct Stop Time]
+8019350C 0122
+8019B2A8 1E23
+
+[PAL2NTSC]
+D00AFD6C 5D2C
+800AFD74 0001
+D00AFD6C 5D2C
+800AFD76 2402
+
+[Rat Catch - SuddenDeath]
+D01960A8 00C8
+801960A8 0000

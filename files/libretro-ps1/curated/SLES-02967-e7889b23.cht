@@ -1,0 +1,2486 @@
+# Final Fantasy IX (SLES-02967)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20IX%20%28Germany%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Blank / Amarant - Alle Fähigkeiten freigeschaltet]
+3008B686 00FF
+
+[Blank / Amarant - Alle Fähigkeiten aktiv (ROM-Version 2.2 oder höher benötigt)]
+50000B02 0000
+8008B6F6 FFFF
+
+[Blank / Amarant - Status : normal]
+3008B6B4 0000
+
+[Blank / Amarant - Habe beste Waffe]
+3008B6B5 0032
+
+[Blank / Amarant - Tranceanzeige auf max (wenn vorhanden)]
+3008B69C 00FF
+
+[Blank / Amarant - Max HP-Zunahme]
+8008B6A8 FFFF
+
+[Blank / Amarant - Max MP-Zunahme]
+8008B6AA FFFF
+
+[Blank / Amarant - Max Status-Zunahme]
+8008B6AC 6363
+8008B6AE 6363
+
+[Blank / Amarant - Max EXP]
+8008B688 967F
+8008B68A 0098
+
+[Blank / Amarant - Max LV]
+3008B687 0063
+
+[Blank / Amarant - Unendlich HP]
+8008B68C 270F
+
+[Blank / Amarant - Max HP]
+8008B694 270F
+
+[Blank / Amarant - Unendlich MP]
+8008B68E 03E7
+
+[Blank / Amarant - Max MP]
+8008B696 03E7
+
+[Blank / Amarant - Max Gewandheit]
+3008B6A0 0063
+
+[Blank / Amarant - Max Stärke]
+3008B6A1 0063
+
+[Blank / Amarant - Max Zauber]
+3008B6A2 0063
+
+[Blank / Amarant - Max Wille]
+3008B6A3 0063
+
+[Blank / Amarant - Max Abwehr]
+3008B6A4 0063
+
+[Blank / Amarant - Max Reflex]
+3008B6A5 0063
+
+[Blank / Amarant - Max Z-Abwehr]
+3008B6A6 0063
+
+[Blank / Amarant - Max Z-Reflex]
+3008B6A7 0063
+
+[Blank / Amarant - Unendlich Magiesteine]
+3008B693 0063
+
+[Blank / Amarant - Max Magiesteine]
+3008B69B 0063
+
+[Cinna / Quina - Alle Fähigkeiten freigeschaltet]
+3008B566 00FF
+
+[Cinna / Quina - Alle Fähigkeiten aktiv (ROM-Version 2.2 oder höher benötigt)]
+50000B02 0000
+8008B5D6 FFFF
+
+[Cinna / Quina - Status : normal]
+3008B594 0000
+
+[Cinna / Quina - Habe beste Waffe]
+3008B595 0054
+
+[Cinna / Quina - Tranceanzeige auf max (wenn vorhanden)]
+3008B57C 00FF
+
+[Cinna / Quina - Max HP-Zunahme]
+8008B588 FFFF
+
+[Cinna / Quina - Max MP-Zunahme]
+8008B58A FFFF
+
+[Cinna / Quina - Max Status-Zunahme]
+8008B58C 6363
+8008B58E 6363
+
+[Cinna / Quina - Max EXP]
+8008B568 967F
+8008B56A 0098
+
+[Cinna / Quina - Max LV]
+3008B567 0063
+
+[Cinna / Quina - Unendlich HP]
+8008B56C 270F
+
+[Cinna / Quina - Max HP]
+8008B574 270F
+
+[Cinna / Quina - Unendlich MP]
+8008B56E 03E7
+
+[Cinna / Quina - Max MP]
+8008B576 03E7
+
+[Cinna / Quina - Max Gewandheit]
+3008B580 0063
+
+[Cinna / Quina - Max Stärke]
+3008B581 0063
+
+[Cinna / Quina - Max Zauber]
+3008B582 0063
+
+[Cinna / Quina - Max Wille]
+3008B583 0063
+
+[Cinna / Quina - Max Abwehr]
+3008B584 0063
+
+[Cinna / Quina - Max Reflex]
+3008B585 0063
+
+[Cinna / Quina - Max Z-Abwehr]
+3008B586 0063
+
+[Cinna / Quina - Max Z-Reflex]
+3008B587 0063
+
+[Cinna / Quina - Unendlich Magiesteine]
+3008B573 0063
+
+[Cinna / Quina - Max Magiesteine]
+3008B57B 0063
+
+[1. Charakter - ATS-Anzeige voll (Drücke R2 & Oben)]
+D00740FA FDEF
+80108F28 1720
+
+[1. Charakter - Immer im Trancemodus (Drücke R2 & Oben)]
+D00740FA FDEF
+80108F38 4000
+D00740FA FDEF
+80108F74 21FF
+
+[1. Charakter - Super Status (Drücke R2 & Oben)]
+D00740FA FDEF
+80108F36 20EC
+D00740FA FDEF
+80108F38 4000
+
+[1. Charakter - Unendlich HP (Drücke R2 & Oben)]
+D00740FA FDEF
+80108F24 270F
+D00740FA FDEF
+80098668 270F
+
+[1. Charakter - Unendlich MP (Drücke R2 & Oben)]
+D00740FA FDEF
+80108F26 270F
+D00740FA FDEF
+8009866E 270F
+
+[1. Gegner - Anfällig für alle Elemente]
+D0105708 0100
+801092AE FFFF
+
+[1. Gegner - Keine MP]
+D0105708 0100
+80109266 0000
+
+[1. Gegner - Sudden Death (Drücke Select Pad 2)]
+D007411E FFFE
+80109264 0000
+
+[2. Charakter - ATS-Anzeige voll (Drücke R2 & Oben)]
+D00740FA FDEF
+80108FF8 19A0
+
+[2. Charakter - Immer im Trancemodus (Drücke R2 & Oben)]
+D00740FA FDEF
+80109008 4000
+D00740FA FDEF
+80109044 21FF
+
+[2. Charakter - Super Status (Drücke R2 & Oben)]
+D00740FA FDEF
+80109006 20EC
+D00740FA FDEF
+80109008 4000
+
+[2. Charakter - Unendlich HP (Drücke R2 & Oben)]
+D00740FA FDEF
+80108FF4 270F
+D00740FA FDEF
+80098B10 270F
+
+[2. Charakter - Unendlich MP (Drücke R2 & Oben)]
+D00740FA FDEF
+80108FF6 270F
+D00740FA FDEF
+80098B16 270F
+
+[2. Gegner - Anfällig für alle Elemente]
+D0105708 0100
+8010937E FFFF
+
+[2. Gegner - Keine MP]
+D0105708 0100
+80109336 0000
+
+[2. Gegner - Sudden Death (Drücke Select Pad 2)]
+D007411E FFFE
+80109334 0000
+
+[3. Charakter - ATS-Anzeige voll (Drücke R2 & Oben)]
+D00740FA FDEF
+801090C8 1900
+
+[3. Charakter - Immer im Trancemodus (Drücke R2 & Oben)]
+D00740FA FDEF
+801090D8 4000
+D00740FA FDEF
+80109114 21FF
+
+[3. Charakter - Super Status (Drücke R2 & Oben)]
+D00740FA FDEF
+801090D6 20EC
+D00740FA FDEF
+801090D8 4000
+
+[3. Charakter - Unendlich HP (Drücke R2 & Oben)]
+D00740FA FDEF
+801090C4 270F
+D00740FA FDEF
+80098FB8 270F
+
+[3. Charakter - Unendlich MP (Drücke R2 & Oben)]
+D00740FA FDEF
+801090C6 270F
+D00740FA FDEF
+80098FBE 270F
+
+[3. Gegner - Anfällig für alle Elemente]
+D0105708 0100
+8010944E FFFF
+
+[3. Gegner - Keine MP]
+D0105708 0100
+80109406 0000
+
+[3. Gegner - Sudden Death (Drücke Select Pad 2)]
+D007411E FFFE
+80109404 0000
+
+[4. Charakter - ATS-Anzeige voll (Drücke R2 & Oben)]
+D00740FA FDEF
+80109198 1720
+
+[4. Charakter - Immer im Trancemodus (Drücke R2 & Oben)]
+D00740FA FDEF
+801091A8 4000
+D00740FA FDEF
+801091E4 21FF
+
+[4. Charakter - Super Status (Drücke R2 & Oben)]
+D00740FA FDEF
+801091A6 20EC
+D00740FA FDEF
+801091A8 4000
+
+[4. Charakter - Unendlich HP (Drücke R2 & Oben)]
+D00740FA FDEF
+80109194 270F
+D00740FA FDEF
+80099460 270F
+
+[4. Charakter - Unendlich MP (Drücke R2 & Oben)]
+D00740FA FDEF
+80109196 270F
+D00740FA FDEF
+80099466 270F
+
+[Alle Charaktere - ATS-Anzeige bleibt voll]
+D00B2A58 002C
+800B2A58 0000
+D00B2A5A A600
+800B2A5A 0000
+
+[Alle Charaktere - HP nimmt nicht ab]
+D00BDBE0 0028
+800BDBE0 0000
+D00BDBE0 0000
+800BDBE2 0000
+D00F3478 0004
+800F347A 0000
+
+[Alle Charaktere - MP nimmt nicht ab]
+D00B95D0 002A
+800B95D2 0000
+D00BD8FC 0002
+800BD8FE 0000
+D00BDA44 002A
+800BDA46 0000
+
+[Alle Leute einfrieren - An (Drücke Select & Viereck Pad 2)]
+D007411E 7FFE
+80049926 8C40
+
+[Alle Leute einfrieren - Aus (Drücke Select & Kreis Pad 2)]
+D007411E DFFE
+80049926 8C44
+
+[Bekomme nach jedem Kampf - 999 AP]
+D01F0C4C C317
+801F0C60 03E7
+D01F0C4C C317
+801F0C62 3403
+
+[Bekomme nach jedem Kampf - 65535 EXP]
+D01F0C4C C317
+801F0C48 FFFF
+D01F0C4C C317
+801F0C4A 3404
+
+[Bild nach oben / unten schieben (Drücke Select & Oben / Unten Pad 2) (ROM-Version 2.2 oder höher benötigt)]
+80013C74 0000
+D007411E FFEE
+11013C7C 0001
+D007411E FFBE
+10013C7C 0001
+
+[Charaktere haben keinen Schatten]
+800AB92C 0000
+800AB92E 0000
+
+[Charaktere sind unsichtbar]
+800AB8B0 0000
+800AB8B2 0000
+
+[GIL nimmt zu]
+D01F5FDC 1023
+301F5FDC 0021
+
+[Habe 9.999.999 GIL (ROM-Version 2.2 oder höher benötigt)]
+50000202 6A19
+8008B7B0 967F
+
+[Kann jederzeit auf 'Anlegen'-Menü zugreifen]
+D01FE0D0 0001
+301FED01 0001
+
+[Keine zufälligen Kämpfe (Im Spiel)]
+D003952C 0079
+8003952E 1000
+
+[Magische Steine nehmen nicht ab]
+D01F0098 0017
+301F0098 0000
+
+[Magische Steine nehmen zu]
+D01F0088 1023
+301F0098 0021
+
+[PAL2NTSC]
+30016AD2 0040
+
+[Uhr 00:00:00]
+8002487A AC60
+
+[Y-Fix]
+80013C7C 0000
+
+[Y-Fix 2]
+80013E28 0000
+80013E2C 0000
+
+[Zeit läuft rückwärts]
+D0024874 1021
+30024874 0023
+
+[Durch Wände gehen - An (Drücke Select & Links Pad 2)]
+D007411E FF7E
+80049A44 0000
+
+[Durch Wände gehen - Aus (Drücke Select & Rechts Pad 2)]
+D007411E FFDE
+80049A44 0001
+
+[Freya - Alle Fähigkeiten aktiv (ROM-Version 2.2 oder höher benötigt)]
+50000B02 0000
+8008B546 FFFF
+
+[Freya - Alle Fähigkeiten freigeschaltet]
+3008B4D6 00FF
+
+[Freya - Habe beste Waffe]
+3008B505 0027
+
+[Freya - Max Abwehr]
+3008B4F4 0063
+
+[Freya - Max EXP]
+8008B4D8 967F
+8008B4DA 0098
+
+[Freya - Max Gewandheit]
+3008B4F0 0063
+
+[Freya - Max HP]
+8008B4E4 270F
+
+[Freya - Max HP-Zunahme]
+8008B4F8 FFFF
+
+[Freya - Max LV]
+3008B4D7 0063
+
+[Freya - Max MP]
+8008B4E6 03E7
+
+[Freya - Max MP-Zunahme]
+8008B4FA FFFF
+
+[Freya - Max Magiesteine]
+3008B4EB 0063
+
+[Freya - Max Reflex]
+3008B4F5 0063
+
+[Freya - Max Status-Zunahme]
+8008B4FC 6363
+8008B4FE 6363
+
+[Freya - Max Stärke]
+3008B4F1 0063
+
+[Freya - Max Wille]
+3008B4F3 0063
+
+[Freya - Max Z-Abwehr]
+3008B4F6 0063
+
+[Freya - Max Z-Reflex]
+3008B4F7 0063
+
+[Freya - Max Zauber]
+3008B4F2 0063
+
+[Freya - Status : normal]
+3008B504 0000
+
+[Freya - Tranceanzeige auf max (wenn vorhanden)]
+3008B4EC 00FF
+
+[Freya - Unendlich HP]
+8008B4DC 270F
+
+[Freya - Unendlich MP]
+8008B4DE 03E7
+
+[Freya - Unendlich Magiesteine]
+3008B4E3 0063
+
+[Gegenstände - Nehmen nicht ab]
+D002853A A0C2
+8002853A 0000
+
+[Gegenstände - Nehmen zu]
+D0028534 1023
+30028534 0021
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 1]
+3008B7C5 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 2]
+3008B7C7 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 3]
+3008B7C9 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 4]
+3008B7CB 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 5]
+3008B7CD 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 6]
+3008B7CF 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 7]
+3008B7D1 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 8]
+3008B7D3 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 9]
+3008B7D5 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 10]
+3008B7D7 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 11]
+3008B7D9 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 12]
+3008B7DB 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 13]
+3008B7DD 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 14]
+3008B7DF 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 15]
+3008B7E1 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 16]
+3008B7E3 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 17]
+3008B7E5 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 18]
+3008B7E7 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 19]
+3008B7E9 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 20]
+3008B7EB 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 21]
+3008B7ED 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 22]
+3008B7EF 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 23]
+3008B7F1 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 24]
+3008B7F3 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 25]
+3008B7F5 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 26]
+3008B7F7 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 27]
+3008B7F9 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 28]
+3008B7FB 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 29]
+3008B7FD 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 30]
+3008B7FF 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 31]
+3008B801 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 32]
+3008B803 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 33]
+3008B805 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 34]
+3008B807 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 35]
+3008B809 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 36]
+3008B80B 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 37]
+3008B80D 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 38]
+3008B80F 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 39]
+3008B811 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 40]
+3008B813 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 41]
+3008B815 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 42]
+3008B817 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 43]
+3008B819 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 44]
+3008B81B 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 45]
+3008B81D 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 46]
+3008B81F 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 47]
+3008B821 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 48]
+3008B823 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 49]
+3008B825 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 50]
+3008B827 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 51]
+3008B829 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 52]
+3008B82B 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 53]
+3008B82D 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 54]
+3008B82F 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 55]
+3008B831 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 56]
+3008B833 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 57]
+3008B835 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 58]
+3008B837 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 59]
+3008B839 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 60]
+3008B83B 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 61]
+3008B83D 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 62]
+3008B83F 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 63]
+3008B841 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 64]
+3008B843 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 65]
+3008B845 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 66]
+3008B847 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 67]
+3008B849 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 68]
+3008B84B 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 69]
+3008B84D 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 70]
+3008B84F 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 71]
+3008B851 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 72]
+3008B853 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 73]
+3008B855 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 74]
+3008B857 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 75]
+3008B859 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 76]
+3008B85B 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 77]
+3008B85D 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 78]
+3008B85F 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 79]
+3008B861 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 80]
+3008B863 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 81]
+3008B865 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 82]
+3008B867 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 83]
+3008B869 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 84]
+3008B86B 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 85]
+3008B86D 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 86]
+3008B86F 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 87]
+3008B871 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 88]
+3008B873 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 89]
+3008B875 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 90]
+3008B877 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 91]
+3008B879 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 92]
+3008B87B 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 93]
+3008B87D 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 94]
+3008B87F 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 95]
+3008B881 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 96]
+3008B883 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 97]
+3008B885 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 98]
+3008B887 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 99]
+3008B889 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 100]
+3008B88B 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 101]
+3008B88D 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 102]
+3008B88F 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 103]
+3008B891 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 104]
+3008B893 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 105]
+3008B895 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 106]
+3008B897 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 107]
+3008B899 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 108]
+3008B89B 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 109]
+3008B89D 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 110]
+3008B89F 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 111]
+3008B8A1 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 112]
+3008B8A3 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 113]
+3008B8A5 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 114]
+3008B8A7 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 115]
+3008B8A9 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 116]
+3008B8AB 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 117]
+3008B8AD 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 118]
+3008B8AF 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 119]
+3008B8B1 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 120]
+3008B8B3 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 121]
+3008B8B5 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 122]
+3008B8B7 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 123]
+3008B8B9 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 124]
+3008B8BB 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 125]
+3008B8BD 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 126]
+3008B8BF 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 127]
+3008B8C1 0063
+
+[Gegenstände Codes - Maximale Anzahl (Teil 1) - Platz 128]
+3008B8C3 0063
+
+[Hypermodus - Langsam (Drücke Select & R1 Pad 2)]
+D007411E F7FE
+80015E60 0002
+
+[Hypermodus - Normal (Drücke Select & L2 Pad 2)]
+D007411E FEFE
+80015E60 0001
+
+[Hypermodus - Schnell (Drücke Select & L1 Pad 2)]
+D007411E FBFE
+80015E60 0000
+
+[Markus / Eiko - Alle Fähigkeiten aktiv (ROM-Version 2.2 oder höher benötigt)]
+50000B02 0000
+8008B666 FFFF
+
+[Markus / Eiko - Alle Fähigkeiten freigeschaltet]
+3008B5F6 00FF
+
+[Markus / Eiko - Habe beste Waffe]
+3008B625 0045
+
+[Markus / Eiko - Max Abwehr]
+3008B614 0063
+
+[Markus / Eiko - Max EXP]
+8008B5F8 967F
+8008B5FA 0098
+
+[Markus / Eiko - Max Gewandheit]
+3008B610 0063
+
+[Markus / Eiko - Max HP]
+8008B604 270F
+
+[Markus / Eiko - Max HP-Zunahme]
+8008B618 FFFF
+
+[Markus / Eiko - Max LV]
+3008B5F7 0063
+
+[Markus / Eiko - Max MP]
+8008B606 03E7
+
+[Markus / Eiko - Max MP-Zunahme]
+8008B61A FFFF
+
+[Markus / Eiko - Max Magiesteine]
+3008B60B 0063
+
+[Markus / Eiko - Max Reflex]
+3008B615 0063
+
+[Markus / Eiko - Max Status-Zunahme]
+8008B61C 6363
+8008B61E 6363
+
+[Markus / Eiko - Max Stärke]
+3008B611 0063
+
+[Markus / Eiko - Max Wille]
+3008B613 0063
+
+[Markus / Eiko - Max Z-Abwehr]
+3008B616 0063
+
+[Markus / Eiko - Max Z-Reflex]
+3008B617 0063
+
+[Markus / Eiko - Max Zauber]
+3008B612 0063
+
+[Markus / Eiko - Status : normal]
+3008B624 0000
+
+[Markus / Eiko - Tranceanzeige auf max (wenn vorhanden)]
+3008B60C 00FF
+
+[Markus / Eiko - Unendlich HP]
+8008B5FC 270F
+
+[Markus / Eiko - Unendlich MP]
+8008B5FE 03E7
+
+[Markus / Eiko - Unendlich Magiesteine]
+3008B603 0063
+
+[Prinzessin Garnet - Alle Fähigkeiten aktiv (ROM-Version 2.2 oder höher benötigt)]
+50000B02 0000
+8008B426 FFFF
+
+[Prinzessin Garnet - Alle Fähigkeiten freigeschaltet]
+3008B3B6 00FF
+
+[Prinzessin Garnet - Habe beste Waffe]
+3008B3E5 003F
+
+[Prinzessin Garnet - Max Abwehr]
+3008B3D4 0063
+
+[Prinzessin Garnet - Max EXP]
+8008B3B8 967F
+8008B3BA 0098
+
+[Prinzessin Garnet - Max Gewandheit]
+3008B3D0 0063
+
+[Prinzessin Garnet - Max HP]
+8008B3C4 270F
+
+[Prinzessin Garnet - Max HP-Zunahme]
+8008B3D8 FFFF
+
+[Prinzessin Garnet - Max LV]
+3008B3B7 0063
+
+[Prinzessin Garnet - Max MP]
+8008B3C6 03E7
+
+[Prinzessin Garnet - Max MP-Zunahme]
+8008B3DA FFFF
+
+[Prinzessin Garnet - Max Magiesteine]
+3008B3CB 0063
+
+[Prinzessin Garnet - Max Reflex]
+3008B3D5 0063
+
+[Prinzessin Garnet - Max Status-Zunahme]
+8008B3DC 6363
+8008B3DE 6363
+
+[Prinzessin Garnet - Max Stärke]
+3008B3D1 0063
+
+[Prinzessin Garnet - Max Wille]
+3008B3D3 0063
+
+[Prinzessin Garnet - Max Z-Abwehr]
+3008B3D6 0063
+
+[Prinzessin Garnet - Max Z-Reflex]
+3008B3D7 0063
+
+[Prinzessin Garnet - Max Zauber]
+3008B3D2 0063
+
+[Prinzessin Garnet - Status : normal]
+3008B3E4 0000
+
+[Prinzessin Garnet - Tranceanzeige auf max (wenn vorhanden)]
+3008B3CC 00FF
+
+[Prinzessin Garnet - Unendlich HP]
+8008B3BC 270F
+
+[Prinzessin Garnet - Unendlich MP]
+8008B3BE 03E7
+
+[Prinzessin Garnet - Unendlich Magiesteine]
+3008B3C3 0063
+
+[Slide & Glide - An (Drücke Select & X Pad 2)]
+D007411E BFFE
+800498CC 0000
+
+[Slide & Glide - Aus (Drücke Select & Dreieck Pad 2)]
+D007411E EFFE
+800498CC 0001
+
+[Steiner - Alle Fähigkeiten aktiv (ROM-Version 2.2 oder höher benötigt)]
+50000B02 0000
+8008B4B6 FFFF
+
+[Steiner - Alle Fähigkeiten freigeschaltet]
+3008B446 00FF
+
+[Steiner - Habe beste Waffe]
+3008B475 001E
+
+[Steiner - Max Abwehr]
+3008B464 0063
+
+[Steiner - Max EXP]
+8008B448 967F
+8008B44A 0098
+
+[Steiner - Max Gewandheit]
+3008B460 0063
+
+[Steiner - Max HP]
+8008B454 270F
+
+[Steiner - Max HP-Zunahme]
+8008B468 FFFF
+
+[Steiner - Max LV]
+3008B447 0063
+
+[Steiner - Max MP]
+8008B456 03E7
+
+[Steiner - Max MP-Zunahme]
+8008B46A FFFF
+
+[Steiner - Max Magiesteine]
+3008B45B 0063
+
+[Steiner - Max Reflex]
+3008B465 0063
+
+[Steiner - Max Status-Zunahme]
+8008B46C 6363
+8008B46E 6363
+
+[Steiner - Max Stärke]
+3008B461 0063
+
+[Steiner - Max Wille]
+3008B463 0063
+
+[Steiner - Max Z-Abwehr]
+3008B466 0063
+
+[Steiner - Max Z-Reflex]
+3008B467 0063
+
+[Steiner - Max Zauber]
+3008B462 0063
+
+[Steiner - Status : normal]
+3008B474 0000
+
+[Steiner - Tranceanzeige auf max (wenn vorhanden)]
+3008B45C 00FF
+
+[Steiner - Unendlich HP]
+8008B44C 270F
+
+[Steiner - Unendlich MP]
+8008B44E 03E7
+
+[Steiner - Unendlich Magiesteine]
+3008B453 0063
+
+[Tetra Master - Diverse - Gewinne immer]
+D00AFCB0 0002
+300AFCB0 0000
+D00AFC84 0001
+300AFC84 0000
+
+[Tetra Master - Diverse - Keine Niederlagen]
+D0083A02 0001
+30083A02 0000
+
+[Tetra Master - Diverse - Keine Unentschieden]
+D0083A04 0001
+30083A04 0000
+
+[Tetra Master - Diverse - Max Siege]
+80083A02 270F
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 1]
+30083A0D 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 2]
+30083A13 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 3]
+30083A19 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 4]
+30083A1F 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 5]
+30083A25 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 6]
+30083A2B 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 7]
+30083A31 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 8]
+30083A37 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 9]
+30083A3D 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 10]
+30083A43 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 11]
+30083A49 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 12]
+30083A4F 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 13]
+30083A55 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 14]
+30083A5B 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 15]
+30083A61 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 16]
+30083A67 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 17]
+30083A6D 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 18]
+30083A73 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 19]
+30083A79 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 20]
+30083A7F 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 21]
+30083A85 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 22]
+30083A8B 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 23]
+30083A91 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 24]
+30083A97 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 25]
+30083A9D 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 26]
+30083AA3 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 27]
+30083AA9 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 28]
+30083AAF 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 29]
+30083AB5 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 30]
+30083ABB 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 31]
+30083AC1 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 32]
+30083AC7 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 33]
+30083ACD 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 34]
+30083AD3 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 35]
+30083AD9 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 36]
+30083ADF 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 37]
+30083AE5 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 38]
+30083AEB 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 39]
+30083AF1 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 40]
+30083AF7 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 41]
+30083AFD 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 42]
+30083B03 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 43]
+30083B09 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 44]
+30083B0F 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 45]
+30083B15 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 46]
+30083B1B 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 47]
+30083B21 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 48]
+30083B27 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 49]
+30083B2D 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 50]
+30083B33 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 51]
+30083B39 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 52]
+30083B3F 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 53]
+30083B45 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 54]
+30083B4B 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 55]
+30083B51 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 56]
+30083B57 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 57]
+30083B5D 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 58]
+30083B63 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 59]
+30083B69 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 60]
+30083B6F 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 61]
+30083B75 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 62]
+30083B7B 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 63]
+30083B81 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 64]
+30083B87 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 65]
+30083B8D 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 66]
+30083B93 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 67]
+30083B99 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 68]
+30083B9F 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 69]
+30083BA5 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 70]
+30083BAB 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 71]
+30083BB1 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 72]
+30083BB7 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 73]
+30083BBD 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 74]
+30083BC3 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 75]
+30083BC9 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 76]
+30083BCF 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 77]
+30083BD5 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 78]
+30083BDB 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 79]
+30083BE1 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 80]
+30083BE7 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 81]
+30083BED 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 82]
+30083BF3 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 83]
+30083BF9 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 84]
+30083BFF 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 85]
+30083C05 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 86]
+30083C0B 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 87]
+30083C11 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 88]
+30083C17 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 89]
+30083C1D 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 90]
+30083C23 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 91]
+30083C29 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 92]
+30083C2F 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 93]
+30083C35 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 94]
+30083C3B 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 95]
+30083C41 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 96]
+30083C47 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 97]
+30083C4D 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 98]
+30083C53 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 99]
+30083C59 00FF
+
+[Tetra Master - Habe Dreiecke an allen Seiten - Karte 100]
+30083C5F 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 1]
+30083A11 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 2]
+30083A17 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 3]
+30083A1D 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 4]
+30083A23 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 5]
+30083A29 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 6]
+30083A2F 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 7]
+30083A35 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 8]
+30083A3B 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 9]
+30083A41 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 10]
+30083A47 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 11]
+30083A4D 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 12]
+30083A53 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 13]
+30083A59 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 14]
+30083A5F 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 15]
+30083A65 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 16]
+30083A6B 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 17]
+30083A71 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 18]
+30083A77 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 19]
+30083A7D 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 20]
+30083A83 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 21]
+30083A89 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 22]
+30083A8F 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 23]
+30083A95 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 24]
+30083A9B 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 25]
+30083AA1 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 26]
+30083AA7 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 27]
+30083AAD 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 28]
+30083AB3 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 29]
+30083AB9 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 30]
+30083ABF 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 31]
+30083AC5 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 32]
+30083ACB 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 33]
+30083AD1 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 34]
+30083AD7 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 35]
+30083ADD 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 36]
+30083AE3 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 37]
+30083AE9 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 38]
+30083AEF 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 39]
+30083AF5 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 40]
+30083AFB 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 41]
+30083B01 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 42]
+30083B07 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 43]
+30083B0D 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 44]
+30083B13 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 45]
+30083B19 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 46]
+30083B1F 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 47]
+30083B25 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 48]
+30083B2B 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 49]
+30083B31 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 50]
+30083B37 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 51]
+30083B3D 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 52]
+30083B43 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 53]
+30083B49 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 54]
+30083B4F 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 55]
+30083B55 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 56]
+30083B5B 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 57]
+30083B61 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 58]
+30083B67 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 59]
+30083B6D 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 60]
+30083B73 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 61]
+30083B79 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 62]
+30083B7F 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 63]
+30083B85 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 64]
+30083B8B 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 65]
+30083B91 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 66]
+30083B97 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 67]
+30083B9D 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 68]
+30083BA3 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 69]
+30083BA9 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 70]
+30083BAF 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 71]
+30083BB5 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 72]
+30083BBB 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 73]
+30083BC1 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 74]
+30083BC7 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 75]
+30083BCD 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 76]
+30083BD3 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 77]
+30083BD9 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 78]
+30083BDF 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 79]
+30083BE5 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 80]
+30083BEB 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 81]
+30083BF1 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 82]
+30083BF7 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 83]
+30083BFD 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 84]
+30083C03 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 85]
+30083C09 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 86]
+30083C0F 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 87]
+30083C15 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 88]
+30083C1B 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 89]
+30083C21 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 90]
+30083C27 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 91]
+30083C2D 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 92]
+30083C33 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 93]
+30083C39 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 94]
+30083C3F 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 95]
+30083C45 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 96]
+30083C4B 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 97]
+30083C51 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 98]
+30083C57 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 99]
+30083C5D 00FF
+
+[Tetra Master - Maximale Abwehr (Magie) - Karte 100]
+30083C63 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 1]
+30083A10 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 2]
+30083A16 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 3]
+30083A1C 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 4]
+30083A22 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 5]
+30083A28 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 6]
+30083A2E 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 7]
+30083A34 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 8]
+30083A3A 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 9]
+30083A40 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 10]
+30083A46 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 11]
+30083A4C 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 12]
+30083A52 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 13]
+30083A58 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 14]
+30083A5E 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 15]
+30083A64 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 16]
+30083A6A 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 17]
+30083A70 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 18]
+30083A76 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 19]
+30083A7C 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 20]
+30083A82 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 21]
+30083A88 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 22]
+30083A8E 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 23]
+30083A94 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 24]
+30083A9A 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 25]
+30083AA0 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 26]
+30083AA6 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 27]
+30083AAC 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 28]
+30083AB2 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 29]
+30083AB8 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 30]
+30083ABE 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 31]
+30083AC4 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 32]
+30083ACA 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 33]
+30083AD0 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 34]
+30083AD6 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 35]
+30083ADC 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 36]
+30083AE2 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 37]
+30083AE8 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 38]
+30083AEE 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 39]
+30083AF4 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 40]
+30083AFA 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 41]
+30083B00 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 42]
+30083B06 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 43]
+30083B0C 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 44]
+30083B12 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 45]
+30083B18 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 46]
+30083B1E 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 47]
+30083B24 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 48]
+30083B2A 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 49]
+30083B30 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 50]
+30083B36 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 51]
+30083B3C 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 52]
+30083B42 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 53]
+30083B48 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 54]
+30083B4E 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 55]
+30083B54 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 56]
+30083B5A 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 57]
+30083B60 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 58]
+30083B66 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 59]
+30083B6C 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 60]
+30083B72 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 61]
+30083B78 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 62]
+30083B7E 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 63]
+30083B84 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 64]
+30083B8A 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 65]
+30083B90 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 66]
+30083B96 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 67]
+30083B9C 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 68]
+30083BA2 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 69]
+30083BA8 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 70]
+30083BAE 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 71]
+30083BB4 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 72]
+30083BBA 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 73]
+30083BC0 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 74]
+30083BC6 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 75]
+30083BCC 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 76]
+30083BD2 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 77]
+30083BD8 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 78]
+30083BDE 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 79]
+30083BE4 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 80]
+30083BEA 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 81]
+30083BF0 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 82]
+30083BF6 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 83]
+30083BFC 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 84]
+30083C02 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 85]
+30083C08 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 86]
+30083C0E 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 87]
+30083C14 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 88]
+30083C1A 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 89]
+30083C20 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 90]
+30083C26 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 91]
+30083C2C 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 92]
+30083C32 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 93]
+30083C38 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 94]
+30083C3E 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 95]
+30083C44 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 96]
+30083C4A 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 97]
+30083C50 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 98]
+30083C56 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 99]
+30083C5C 00FF
+
+[Tetra Master - Maximale Abwehr (Physisch) - Karte 100]
+30083C62 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 1]
+30083A0E 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 2]
+30083A14 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 3]
+30083A1A 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 4]
+30083A20 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 5]
+30083A26 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 6]
+30083A2C 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 7]
+30083A32 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 8]
+30083A38 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 9]
+30083A3E 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 10]
+30083A44 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 11]
+30083A4A 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 12]
+30083A50 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 13]
+30083A56 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 14]
+30083A5C 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 15]
+30083A62 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 16]
+30083A68 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 17]
+30083A6E 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 18]
+30083A74 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 19]
+30083A7A 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 20]
+30083A80 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 21]
+30083A86 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 22]
+30083A8C 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 23]
+30083A92 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 24]
+30083A98 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 25]
+30083A9E 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 26]
+30083AA4 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 27]
+30083AAA 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 28]
+30083AB0 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 29]
+30083AB6 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 30]
+30083ABC 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 31]
+30083AC2 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 32]
+30083AC8 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 33]
+30083ACE 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 34]
+30083AD4 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 35]
+30083ADA 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 36]
+30083AE0 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 37]
+30083AE6 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 38]
+30083AEC 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 39]
+30083AF2 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 40]
+30083AF8 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 41]
+30083AFE 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 42]
+30083B04 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 43]
+30083B0A 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 44]
+30083B10 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 45]
+30083B16 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 46]
+30083B1C 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 47]
+30083B22 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 48]
+30083B28 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 49]
+30083B2E 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 50]
+30083B34 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 51]
+30083B3A 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 52]
+30083B40 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 53]
+30083B46 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 54]
+30083B4C 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 55]
+30083B52 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 56]
+30083B58 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 57]
+30083B5E 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 58]
+30083B64 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 59]
+30083B6A 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 60]
+30083B70 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 61]
+30083B76 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 62]
+30083B7C 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 63]
+30083B82 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 64]
+30083B88 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 65]
+30083B8E 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 66]
+30083B94 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 67]
+30083B9A 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 68]
+30083BA0 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 69]
+30083BA6 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 70]
+30083BAC 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 71]
+30083BB2 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 72]
+30083BB8 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 73]
+30083BBE 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 74]
+30083BC4 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 75]
+30083BCA 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 76]
+30083BD0 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 77]
+30083BD6 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 78]
+30083BDC 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 79]
+30083BE2 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 80]
+30083BE8 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 81]
+30083BEE 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 82]
+30083BF4 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 83]
+30083BFA 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 84]
+30083C00 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 85]
+30083C06 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 86]
+30083C0C 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 87]
+30083C12 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 88]
+30083C18 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 89]
+30083C1E 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 90]
+30083C24 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 91]
+30083C2A 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 92]
+30083C30 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 93]
+30083C36 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 94]
+30083C3C 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 95]
+30083C42 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 96]
+30083C48 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 97]
+30083C4E 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 98]
+30083C54 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 99]
+30083C5A 00FF
+
+[Tetra Master - Maximale Angriffskraft - Karte 100]
+30083C60 00FF
+
+[Vivi - Alle Fähigkeiten aktiv (ROM-Version 2.2 oder höher benötigt)]
+50000B02 0000
+8008B396 FFFF
+
+[Vivi - Alle Fähigkeiten freigeschaltet]
+3008B326 00FF
+
+[Vivi - Habe beste Waffe]
+3008B355 004E
+
+[Vivi - Max Abwehr]
+3008B344 0063
+
+[Vivi - Max EXP]
+8008B328 967F
+8008B32A 0098
+
+[Vivi - Max Gewandheit]
+3008B340 0063
+
+[Vivi - Max HP]
+8008B334 270F
+
+[Vivi - Max HP-Zunahme]
+8008B348 FFFF
+
+[Vivi - Max LV]
+3008B327 0063
+
+[Vivi - Max MP]
+8008B336 03E7
+
+[Vivi - Max MP-Zunahme]
+8008B34A FFFF
+
+[Vivi - Max Magiesteine]
+3008B33B 0063
+
+[Vivi - Max Reflex]
+3008B345 0063
+
+[Vivi - Max Status-Zunahme]
+8008B3AC 6363
+8008B3AE 6363
+
+[Vivi - Max Stärke]
+3008B341 0063
+
+[Vivi - Max Wille]
+3008B343 0063
+
+[Vivi - Max Z-Abwehr]
+3008B346 0063
+
+[Vivi - Max Z-Reflex]
+3008B347 0063
+
+[Vivi - Max Zauber]
+3008B342 0063
+
+[Vivi - Status : normal]
+3008B354 0000
+
+[Vivi - Tranceanzeige auf max (wenn vorhanden)]
+3008B33C 00FF
+
+[Vivi - Unendlich HP]
+8008B32C 270F
+
+[Vivi - Unendlich MP]
+8008B32E 03E7
+
+[Vivi - Unendlich Magiesteine]
+3008B333 0063
+
+[Zidane - Alle Fähigkeiten aktiv (ROM-Version 2.2 oder höher benötigt)]
+50000B02 0000
+8008B306 FFFF
+
+[Zidane - Alle Fähigkeiten freigeschaltet]
+3008B296 00FF
+
+[Zidane - Habe beste Waffe]
+3008B2C5 000F
+
+[Zidane - Max Abwehr]
+3008B2B4 0063
+
+[Zidane - Max EXP]
+8008B298 967F
+8008B29A 0098
+
+[Zidane - Max Gewandheit]
+3008B2B0 0063
+
+[Zidane - Max HP]
+8008B2A4 270F
+
+[Zidane - Max HP-Zunahme]
+8008B2B8 FFFF
+
+[Zidane - Max LV]
+3008B297 0063
+
+[Zidane - Max MP]
+8008B2A6 03E7
+
+[Zidane - Max MP-Zunahme]
+8008B2BA FFFF
+
+[Zidane - Max Magiesteine]
+3008B2AB 0063
+
+[Zidane - Max Reflex]
+3008B2B5 0063
+
+[Zidane - Max Status-Zunahme]
+8008B2BC 6363
+8008B2BE 6363
+
+[Zidane - Max Stärke]
+3008B2B1 0063
+
+[Zidane - Max Wille]
+3008B2B3 0063
+
+[Zidane - Max Z-Abwehr]
+3008B2B6 0063
+
+[Zidane - Max Z-Reflex]
+3008B2B7 0063
+
+[Zidane - Max Zauber]
+3008B2B2 0063
+
+[Zidane - Status : normal]
+3008B2C4 0000
+
+[Zidane - Tranceanzeige auf max (wenn vorhanden)]
+3008B2AC 00FF
+
+[Zidane - Unendlich HP]
+8008B29C 270F
+
+[Zidane - Unendlich MP]
+8008B29E 03E7

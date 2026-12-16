@@ -1,0 +1,38 @@
+# Silent Bomber (SLES-02991)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Silent%20Bomber%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always have 8 bombs]
+300D7136 0008
+
+[Jump higher]
+300A2006 0001
+
+[Levitate in the air]
+8005A07E 0083
+E00B90F8 0040
+8005A07E 2400
+
+[No damage]
+8005C3EA 1000
+
+[No damage and no reaction to hits]
+80035EFC 0008
+80035EFE 03E0
+80035F02 2400
+80036670 0008
+80036672 03E0
+80036676 2400
+8005C3B4 0008
+8005C3B6 03E0
+8005C3BA 2400
+
+[Take objects anywhere]
+8006FEDA 2400
+8006FEFA 2400
+
+[Unlimited ammo]
+8005C782 2400

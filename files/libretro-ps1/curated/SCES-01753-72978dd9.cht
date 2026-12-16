@@ -1,0 +1,29 @@
+# Um Jammer Lammy (SCES-01753)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Um%20Jammer%20Lammy%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code]
+E01DCD59 0002
+E01D813B 0092
+301D813B 00A2
+
+[Change Y-Screen with Select+Up/Select+Down]
+E0078677 0011
+20036EF0 0001
+E0078677 0041
+21036EF0 0001
+
+[P1 Max Score (1P-Mode)]
+8007847A 270F
+
+[P1 Max Score (2P-Mode)]
+801A2C7C 270F
+
+[P2 Max Score (2P-Mode)]
+801A2950 270F
+
+[PAL2NTSC]
+800360BA 3C00

@@ -1,0 +1,73 @@
+# Star Wars - Masters of Teras Kasi (SLES-01111)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Masters%20of%20Teras%20Kasi%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Death Attack For P1]
+D00B4A54 1000
+800B4A54 0001
+
+[1-Hit Death Attack For P2]
+D00B4A3C 1000
+800B4A3C 0001
+
+[25% Energy P1]
+D00B4A3C 1000
+800B4A3C 0400
+
+[25% Energy P2]
+D00B4A54 1000
+800B4A54 0400
+
+[50% Energy P1]
+D00B4A3C 1000
+800B4A3C 0800
+
+[50% Energy P2]
+D00B4A54 1000
+800B4A54 0800
+
+[75% Energy P1]
+D00B4A3C 1000
+800B4A3C 0C00
+
+[75% Energy P2]
+D00B4A54 1000
+800B4A54 0C00
+
+[All Actors]
+800C7726 00FF
+
+[Always Stunned P2]
+80088DC0 1800
+
+[Gold Power P1]
+800B4A40 FFFF
+
+[Gold Power P2]
+800B4A58 FFFF
+
+[Infinite Energy P2]
+800B4A54 1000
+
+[Low Health P2]
+800B4A54 0000
+
+[Never Stunned P1]
+8008C97C 0014
+8008C98C 0014
+8008C9A4 0014
+8008C9B4 0014
+8008C9C4 0014
+8008C9D4 0014
+
+[No Super Bar P1]
+800B4A40 0000
+
+[No Super Bar P2]
+800B4A58 0000
+
+[PAL2NTSC]
+800760D2 3C00

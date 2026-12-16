@@ -1,0 +1,62 @@
+# Street Fighter Collection 2 (SLES-01721)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20Collection%202%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit-Death P2]
+D016C3B8 0090
+8016C3B8 0001
+D016C3BA 0090
+8016C3BA 0001
+
+[Infinite Health P1]
+8016C0B0 0090
+8016C0B2 0090
+
+[Infinite Health P2]
+8016C3B8 0090
+8016C3BA 0090
+
+[P1 can do most moves in mid-air]
+8016C18C 0000
+
+[P2 can do most moves in mid-air]
+8016C494 0000
+
+[Hyper Fighting Turbo - P1 Easy Moves - Chun-Li - Hyakuretsu Kyaku]
+E016C311 0005
+3016C29C 0004
+E016C311 0005
+3016C29E 0004
+E016C311 0005
+3016C2A0 0004
+
+[Hyper Fighting Turbo - P1 Easy Moves - Chun-Li - Kikou Ken]
+E016C311 0005
+8016C2B4 0605
+
+[Hyper Fighting Turbo - P1 Easy Moves - Chun-Li - Spinning Bird Kick]
+E016C311 0005
+3016C280 0004
+E016C311 0005
+3016C283 0001
+
+[Hyper Fighting Turbo - P2 Easy Moves - Chun-Li - Hyakuretsu Kyaku]
+E016C619 0005
+3016C5A4 0004
+E016C619 0005
+3016C5A6 0004
+E016C619 0005
+3016C5A8 0004
+
+[Hyper Fighting Turbo - P2 Easy Moves - Chun-Li - Kikou Ken]
+E016C619 0005
+8016C5BC 0605
+
+[Hyper Fighting Turbo - P2 Easy Moves - Chun-Li - Spinning Bird Kick]
+E016C619 0005
+3016C588 0004
+E016C619 0005
+3016C58B 0001

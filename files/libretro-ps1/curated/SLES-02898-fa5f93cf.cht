@@ -1,0 +1,22 @@
+# Koudelka (SLES-02898)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Koudelka%20%28France%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[No Random Battles - Off (Press L2)]
+D00B709A FEFF
+80072FF2 2A00
+
+[Walk Through Walls - Off (Press Select & L2)]
+D00B709A FDFE
+800C0BB6 8FB4
+D00C0BB6 8FB4
+800C0BB4 0020
+
+[Walk Through Walls - On (Press Select & L2)]
+D00B709A FEFE
+800C0BB6 2414
+D00C0BB6 2414
+800C0BB4 0000

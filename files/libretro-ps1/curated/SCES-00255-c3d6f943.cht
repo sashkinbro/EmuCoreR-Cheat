@@ -1,0 +1,54 @@
+# Tekken 2 (SCES-00255)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tekken%202%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Choose Player]
+800A3E28 FFFF
+800A3E2A 00FF
+
+[CPU don't move]
+800A4184 0000
+
+[Every Blow Floors Oppponent (Yhet Remain Invincible)]
+800AAE72 0001
+
+[Freeze Speed Timer]
+800AFA7C 0000
+
+[Freeze Time]
+800ADB94 07C8
+
+[Hit anywhere]
+80063026 3C00
+
+[Infinite time]
+800606C6 3C00
+
+[Infinite Time (Force Mode)]
+800ADB94 99F9
+
+[Infinite Time To Select Fighter]
+801ED29C 26CC
+
+[Player 1 can't be hit]
+800D0AC6 008C
+
+[Player 1 Infinite energy]
+800A3742 006E
+800A3744 00C8
+800A3746 00C8
+800A3748 00C8
+800D0AC6 006E
+
+[Player 2 can't be hit]
+800D1CCE 008C
+
+[Player 2 Invincible]
+800D0934 008C
+
+[Select all 25 characters]
+800A370C FFFF
+800A370E 00FF

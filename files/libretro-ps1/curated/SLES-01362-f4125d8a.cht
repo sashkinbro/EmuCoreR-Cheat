@@ -1,0 +1,281 @@
+# Le Mans 24 Hours (SLES-01362)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Le%20Mans%2024%20Hours%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Agusta - Jump]
+D00CE600 4800
+80048E88 0A00
+
+[Agusta - Turbo]
+D00CE600 4000
+80049828 8000
+
+[Have Won - All (ROM-Version 2.2 or higher required)]
+50001502 0000
+80026FFA 0101
+
+[Have Won - Amateur Le Mans GT1]
+30027011 0001
+
+[Have Won - Amateur Le Mans GT2]
+3002700F 0001
+
+[Have Won - Amateur Le Mans Prototype]
+30027010 0001
+
+[Have Won - Amateur-Championship GT1]
+3002700E 0001
+
+[Have Won - Amateur-Championship GT2]
+3002700C 0001
+
+[Have Won - Amateur-Championship Prototype]
+3002700D 0001
+
+[Have Won - GT1-Amateur-Cup]
+30026FFC 0001
+
+[Have Won - GT1-Amateur-Cup (Alt)]
+30027005 0001
+
+[Have Won - GT1-Cup (reverse)]
+3002700B 0001
+
+[Have Won - GT1-Pro-Cup]
+30026FFF 0001
+
+[Have Won - GT1-Pro-Cup (Alt)]
+30027008 0001
+
+[Have Won - GT2-Amateur-Cup]
+30026FFA 0001
+
+[Have Won - GT2-Amateur-Cup (Alt)]
+30027003 0001
+
+[Have Won - GT2-Cup (reverse)]
+30027000 0001
+
+[Have Won - GT2-Cup (reverse) (Alt)]
+30027009 0001
+
+[Have Won - GT2-Pro-Cup]
+30026FFD 0001
+
+[Have Won - GT2-Pro-Cup (Alt)]
+30027006 0001
+
+[Have Won - Le Mans Winner]
+30027012 0001
+
+[Have Won - Le Mans Winner (Alt)]
+30027019 0001
+
+[Have Won - Pro Le Mans GT1]
+30027018 0001
+
+[Have Won - Pro Le Mans GT2]
+30027016 0001
+
+[Have Won - Pro Le Mans Prototype]
+30027017 0001
+
+[Have Won - Pro-Championship GT1]
+30027015 0001
+
+[Have Won - Pro-Championship GT2]
+30027013 0001
+
+[Have Won - Pro-Championship Prototype]
+30027014 0001
+
+[Have Won - Prototype-Amateur-Cup]
+30026FFB 0001
+
+[Have Won - Prototype-Amateur-Cup (Alt)]
+30027004 0001
+
+[Have Won - Prototype-Cup (reverse)]
+30027001 0001
+
+[Have Won - Prototype-Cup (reverse) (Alt)]
+3002700A 0001
+
+[Have Won - Prototype-Pro-Cup]
+30026FFE 0001
+
+[Have Won - Prototype-Pro-Cup (Alt)]
+30027007 0001
+
+[Kremer/Pilot - Jump]
+D00CE600 4800
+8004A648 0A00
+
+[Kremer/Pilot - Turbo]
+D00CE600 4000
+8004AFE8 8000
+
+[Lister/Roock - Jump]
+D00CE600 4800
+8004D5C8 0A00
+
+[Lister/Roock - Turbo]
+D00CE600 4000
+8004DF68 8000
+
+[Marcos - Jump]
+D00CE600 4800
+800476C8 0A00
+
+[Marcos - Turbo]
+D00CE600 4000
+80048068 8000
+
+[Player 1 - Jump]
+D00CE600 4800
+800482A8 0A00
+
+[Player 1 - Jump (Alt)]
+D00CE600 4800
+80049A68 0A00
+
+[Player 1 - Turbo]
+D00CE600 4000
+80048C48 8000
+
+[Player 1 - Turbo (Alt)]
+D00CE600 4000
+8004A408 8000
+
+[Player 2 - Jump]
+D00CE604 4800
+800482A8 0A00
+
+[Player 2 - Jump (Alt)]
+D00CE604 4800
+80048E88 0A00
+
+[Player 2 - Jump (Alt 2)]
+D00CE604 4800
+80049A68 0A00
+
+[Player 2 - Jump (Alt 3)]
+D00CE604 4800
+8004A648 0A00
+
+[Player 2 - Jump (Alt 4)]
+D00CE604 4800
+8004B228 0A00
+
+[Player 2 - Turbo]
+D00CE604 4000
+80048C48 8000
+
+[Player 2 - Turbo (Alt)]
+D00CE604 4000
+80049828 8000
+
+[Player 2 - Turbo (Alt 2)]
+D00CE604 4000
+8004A408 8000
+
+[Player 2 - Turbo (Alt 3)]
+D00CE604 4000
+8004AFE8 8000
+
+[Player 2 - Turbo (Alt 4)]
+D00CE604 4000
+8004BBC8 8000
+
+[Start At Third Lap - Version 1 (Press Select & Left)]
+D002622A FF7E
+30048098 0003
+D002622A FF7E
+3004809C 0003
+
+[Start At Third Lap - Version 2 (Press Select & Right)]
+D002622A FFDE
+30049858 0003
+D002622A FFDE
+3004985C 0003
+
+[Start At Third Lap - Version 3 (Press Select & Down)]
+D002622A FFBE
+3004A438 0003
+D002622A FFBE
+3004A43C 0003
+
+[Time Modifiers - Freeze time in garage]
+D00296DC 4000
+8007AC88 0000
+D00296DC 0001
+8007AC88 0001
+
+[Time Modifiers - Lap time = 0]
+8006B304 0000
+
+[Time Modifiers - Race time 23.59 (Press R1 & Select)]
+D002622A F7FE
+80026F18 EA00
+D002622A F7FE
+80026F1A 0041
+
+[Time Modifiers - Total time = 0 while qualifying]
+80078280 0000
+
+[Unlocked - BMW Motorsports Prototype]
+30026FAD 0001
+
+[Unlocked - Chamberlain Viper GT 2]
+30026FA0 0001
+
+[Unlocked - Chrysler Viper Oreca GT 2]
+30026FA4 0001
+
+[Unlocked - Cirtek GT 2]
+30026FA2 0001
+
+[Unlocked - Courage Competition Prototype]
+30026FAA 0001
+
+[Unlocked - CTC Competition GT 1]
+30026FB2 0001
+
+[Unlocked - J B Giesse Team GT 1]
+30026FB0 0001
+
+[Unlocked - J B Giesse Team Prototype]
+30026FAB 0001
+
+[Unlocked - Joest Racing Prototype]
+30026FAC 0001
+
+[Unlocked - Konrad Motorsports GT 2]
+30026FA1 0001
+
+[Unlocked - La Filiere Prototype]
+30026FA9 0001
+
+[Unlocked - Larbre Competition GT 2]
+30026FA5 0001
+
+[Unlocked - Nissan Motorsports GT 1]
+30026FB4 0001
+
+[Unlocked - Panoz Motorsports GT 1]
+30026FB1 0001
+
+[Unlocked - Panoz Motorsports GT 1 (Alt)]
+30026FB3 0001
+
+[Unlocked - Philippe Gache Motorsports Prototype]
+30026FA8 0001
+
+[Unlocked - Roock Racing GT 2]
+30026FA3 0001
+
+[Unlocked - Toyota Motorsports GT 1]
+30026FB5 0001

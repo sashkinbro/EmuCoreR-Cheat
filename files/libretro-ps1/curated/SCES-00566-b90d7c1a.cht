@@ -1,0 +1,24 @@
+# Jet Rider (SCES-00566)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jet%20Rider%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Disable falling off the vehicle]
+801254D2 2400
+
+[Drive through opponents]
+80121AE6 2400
+
+[Infinite grapple]
+8013434E 2400
+
+[Opponents don't move]
+8012D076 2400
+
+[Turbo effect always on]
+8010137A 2400
+
+[Use turbo even when it's finished]
+80101316 2400

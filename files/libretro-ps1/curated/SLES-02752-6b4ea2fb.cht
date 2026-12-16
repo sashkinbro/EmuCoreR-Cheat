@@ -1,0 +1,93 @@
+# Test Drive 6 (SLES-02752)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Test%20Drive%206%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Bumping into walls doesn't reduce speed]
+80032D2A 1000
+
+[Buy even without money]
+D00F2CDA 1060
+800F2CDA 1000
+D00E7C72 1440
+800E7C72 2400
+D0066196 1440
+80066196 2400
+
+[Controllable AI Bomber Cars (DS/GS Pro Only)]
+8009AA14 0006
+D3098729 0102
+1000C000 0001
+D3098729 0102
+E000C000 0020
+80030D5E 1400
+D3098729 0102
+E000C000 0021
+80030D5E 1462
+E300C000 0022
+3000C000 0000
+D2098729 0102
+3000C000 0000
+
+[Drive through all other cars]
+80035906 1000
+
+[Drive Through Walls (L3/R3 On/Off)]
+E00C1DAA 00FD
+8003321A 1000
+E00C1DAA 00FB
+8003321A 0621
+E00C1DAA 00FD
+80033636 1000
+E00C1DAA 00FB
+80033636 0601
+E00C1DAA 00FD
+800333BA 1000
+E00C1DAA 00FB
+800333BA 0621
+
+[Enable Handbrake Light For Player 'Like CPU' (ASM)]
+8004CAB6 2400
+
+[Extreme Speed & acceleration 'Hold R1+X' (ASM)]
+E0098081 0048
+8002BB34 0001
+E0098081 0048
+8002BB36 3402
+E1098081 0048
+8002BB34 0301
+E1098081 0048
+8002BB36 9242
+
+[No skid marks (ASM)]
+8004D7E8 0000
+8004D7EA 3402
+
+[No tire smoke (ASM)]
+80049ADC 0000
+
+[Opponents don't move]
+8002EEF6 2400
+
+[Race and bet even without money]
+D00E0822 1040
+800E0822 1000
+D00EB94A 1040
+800EB94A 1000
+D00EC00A 1040
+800EC00A 1000
+
+[Remove CPU's (ASM)]
+8005CA4C 0000
+8005CA4E 3407
+
+[Scroll beyond intended menu options (ASM)]
+800E1DD6 2400
+
+[Skip intro video and logos]
+800240CA 2400
+
+[Top Cam]
+800981AE 0016

@@ -1,0 +1,19 @@
+# Marvel Super Heroes vs. Street Fighter (SLES-01792)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Marvel%20Super%20Heroes%20vs.%20Street%20Fighter%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Training Mode - Combo Damage is 999/999]
+8006FD78 03E7
+8006FD7C 03E7
+
+[Training Mode - Combo Hits is 999]
+8006FD74 03E7
+
+[Training Mode - P1 Have 255 Damage]
+8006FD7C 00FF
+
+[Training Mode - Total Damage is 9999]
+8006FD70 270F

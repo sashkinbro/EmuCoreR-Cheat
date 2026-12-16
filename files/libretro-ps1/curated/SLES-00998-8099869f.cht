@@ -1,0 +1,138 @@
+# Street Fighter Collection (SLES-00998)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20Collection%20%28Europe%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Energy Player 1]
+80175134 0080
+80175136 0080
+
+[Infinite Energy Player 2]
+801754A0 0080
+
+[Player 2 Does Not Defend Itself]
+801754A2 007B
+
+[All attacks hurt P1]
+80139140 8019
+80139142 3C10
+80139148 7610
+8013914A 3610
+
+[P1 - Always super bar]
+80175342 3000
+80175344 0030
+
+[P1 - Attacks fast]
+80197648 0001
+
+[P1 - Can do moves in air]
+8019880C 0000
+
+[P1 - Can do moves in mid air]
+8017520C 0000
+
+[P1 - Can do moves/specials in mid air]
+80175320 0000
+
+[P1 - Can do multiple projectiles]
+80197850 0000
+
+[P1 - Can do specials in mid air]
+80197654 0000
+
+[P1 - Has infinite taunts]
+80197786 0100
+
+[P1 - Infinite health]
+80175134 0090
+80175136 0090
+
+[P1 one win advantage]
+D01753E8 0000
+201753E8 0001
+
+[P1 - Play as Cammy in Vs-Mode]
+D01976D2 0100
+801976B6 1E00
+
+[P1 - Right after throwing a fireball throw another one! (Press L1)]
+E017707A 0004
+8017521C 0001
+
+[P1 - Super combo bar is on level 3 (max)]
+801976D6 0090
+
+[P1 - Zangief can do S.P.D. & S.B.C.from anywhere]
+801D6CDE 1000
+801D7C3E 2400
+
+[P1 - Zangief can do S.P.D. from anywhere]
+801D563E 1000
+
+[All attacks hurt P2]
+80139140 8019
+80139142 3C10
+80139148 7A0C
+8013914A 3610
+
+[P2 - Can do moves in mid air]
+80175578 0000
+
+[P2 - Can do moves/specials in mid air]
+8017588C 0000
+
+[P2 - Can do moves/specials in mid air (Alt)]
+8017568C 0000
+
+[P2 - Can do specials in mid air]
+80197A50 0000
+
+[P2 - Infinite health]
+801754A0 0090
+801754A2 0090
+
+[P2 - Infinite health (Alt)]
+80197A68 0090
+
+[P2 - Invincible]
+80197C70 0001
+80197C94 0001
+
+[P2 - Is Akuma]
+80175784 0100
+
+[P2 - Is fast]
+8017548A 0001
+
+[P2 one win advantage]
+D0175754 0000
+20175754 0001
+
+[P2 - Right after throwing a fireball throw another one! (Press L1)]
+E0177088 0004
+80175588 0001
+
+[P2 - Zangief can do S.P.D. & S.B.C. from anywhere]
+801EBCDE 1000
+801ECC3E 2400
+
+[P2 - Zangief can do S.P.D. from anywhere]
+801EA63E 1000
+
+[Super Street Fighter II - Both players can do specials in mid air]
+801A7DE6 3C00
+
+[Super Street Fighter II - Hit anywhere]
+801A2242 3C00
+
+[Super Street Fighter II - Infinite health both players]
+80198BAA 3C00
+
+[Super Street Fighter II - Infinite time]
+801C1350 0063
+
+[Super Street Fighter II - Infinite time (Alternate)]
+8018F1D2 3C00

@@ -1,0 +1,29 @@
+# Rollcage Stage II (SCES-01922)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rollcage%20Stage%20II%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto drive]
+D0069EB6 2402
+80069EB4 0008
+
+[Opponents don't drive]
+D0097B2A 1460
+80097B2A 2400
+
+[Opponents don't move]
+D006814A 1440
+8006814A 1220
+D00681BE 1040
+800681BE 2400
+D0068202 1040
+80068202 2400
+
+[Opponents don't move (Alt)]
+D0069EBA A243
+80069EBA A240
+
+[Race alone]
+30019C69 0001

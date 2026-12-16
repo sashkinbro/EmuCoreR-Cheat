@@ -1,0 +1,59 @@
+# C-12 - Final Resistance (SCES-03366)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/C-12%20-%20Final%20Resistance%20%28Europe%29%20%28Es%2CIt%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Munizioni Infinite (Tutte le armi)]
+50000602 0000
+800F3630 03E7
+
+[Scudo Infinito]
+800F3628 03E8
+800F3644 0063
+
+[Tutte le armi]
+800F3640 0001
+800F3678 0001
+800F367C 0001
+800F3680 0001
+800F3684 0001
+
+[Tutti gli attacchi secondari sbloccati]
+800F3642 FFFF
+800F367A FFFF
+800F367E FFFF
+800F3682 FFFF
+800F3686 FFFF
+
+[Tutti gli obiettvi completati]
+50002304 0000
+800F3880 00FF
+50000E04 0000
+800F392C 00FF
+800F3980 00FF
+800F3984 00FF
+
+[Tutti gli Oggetti]
+50000C04 0000
+800F3648 0063
+50000304 0000
+800F36AC 0063
+50000E04 0000
+800F36D8 0063
+800F3718 0063
+50000504 0000
+800F3720 0063
+50000704 0000
+800F3744 0063
+800F3784 0063
+800F378C 0063
+
+[Tutti le comunicazioni]
+50000D04 0000
+800F3790 FF00
+50001404 0000
+800F37F4 FF00
+50000610 0000
+800F37B2 FF00

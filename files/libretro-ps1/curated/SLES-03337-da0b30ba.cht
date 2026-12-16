@@ -1,0 +1,12 @@
+# Tiger Woods USA Tour 2001 (SLES-03337)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tiger%20Woods%20USA%20Tour%202001%20%28Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P2 - Cash = 9999]
+8004BA3A 270F
+
+[P2 - Hole in one]
+8004B1F2 0001

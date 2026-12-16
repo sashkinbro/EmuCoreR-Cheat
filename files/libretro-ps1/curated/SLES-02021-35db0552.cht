@@ -1,0 +1,117 @@
+# Rampage 2 - Universal Tour (SLES-02021)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rampage%202%20-%20Universal%20Tour%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Boris - Always Have Special Attack]
+801E185A 0044
+
+[Boris - Infinite Lives]
+801E184C 0005
+
+[Boris - Invincible]
+801E1988 0001
+
+[Boris - Start With High Score]
+D01E1880 0000
+801E1880 86A0
+D01E1882 0000
+801E1882 0001
+
+[Boris - Super Punch]
+801E198A 0001
+
+[Curtis - Always Have Special Attack]
+801E163A 0044
+
+[Curtis - Infinite Lives]
+801E162C 0005
+
+[Curtis - Invincible]
+801E1768 0001
+
+[Curtis - Start With High Score]
+D01E1660 0000
+801E1660 86A0
+D01E1662 0000
+801E1662 0001
+
+[Curtis - Super Punch]
+801E176A 0001
+
+[George - Always Have Special Attack]
+801E1C9A 0044
+
+[George - Invincible]
+801E1DC8 0001
+
+[George - Start With High Score]
+D01E1CC0 0000
+801E1CC0 86A0
+D01E1CC2 0000
+801E1CC2 0001
+
+[George - Super Punch]
+801E1DCA 0001
+
+[Lizzie - Invincible]
+801E1FE8 0001
+
+[Lizzie - Start With High Score]
+D01E1EE0 0000
+801E1EE0 86A0
+D01E1EE2 0000
+801E1EE2 0001
+
+[Lizzie - Super Punch]
+801E1FEA 0001
+
+[Myukus & Neebus - Always Have Special Attack]
+801E22FA 0044
+
+[Myukus & Neebus - Invincible]
+801E2428 0001
+
+[Myukus & Neebus - Start With High Score]
+D01E2320 0000
+801E2320 86A0
+D01E2322 0000
+801E2322 0001
+
+[Myukus & Neebus - Super Punch]
+801E242A 0001
+
+[Ralph - Always Have Special Attack]
+801E20DA 0044
+
+[Ralph - Invincible]
+801E2208 0001
+
+[Ralph - Start With High Score]
+D01E2100 0000
+801E2100 86A0
+D01E2102 0000
+801E2102 0001
+
+[Ralph - Super Punch]
+801E220A 0001
+
+[Ruby - Always Have Special Attack]
+801E1A7A 0044
+
+[Ruby - Infinite Lives]
+801E1A6C 0005
+
+[Ruby - Invincible]
+801E1BA8 0001
+
+[Ruby - Start With High Score]
+D01E1AA0 0000
+801E1AA0 86A0
+D01E1AA2 0000
+801E1AA2 0001
+
+[Ruby - Super Punch]
+801E1BAA 0001

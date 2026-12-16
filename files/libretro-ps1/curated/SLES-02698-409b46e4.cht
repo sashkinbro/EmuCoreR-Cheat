@@ -1,0 +1,18 @@
+# Resident Evil 3 - Nemesis (SLES-02698)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Resident%20Evil%203%20-%20Nemesis%20%28Ireland%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinitas Cintas De Maquina]
+300D42E1 0063
+
+[Municion Infinita Escopeta]
+300D42E5 0063
+
+[Municion Infinita Rifle De Asalto]
+300D42DD 0063
+
+[Tiempo Infinito]
+800D4130 00C8

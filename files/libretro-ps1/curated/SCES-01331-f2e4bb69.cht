@@ -1,0 +1,23 @@
+# Tombi! (SCES-01331)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tombi%21%20%28Europe%29%20%28En%2CEs%2CPt%2CSv%2CDa%29%20%28Rev%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Experience]
+8009C8C0 0009
+8009C8C4 003C
+
+[Infinite Health]
+D00A5C08 0003
+800A5C08 0004
+
+[Infinite lives]
+D009C4A8 0103
+8009C4A8 010F
+
+[Moon jump]
+D009D198 4000
+800A5C88 0005

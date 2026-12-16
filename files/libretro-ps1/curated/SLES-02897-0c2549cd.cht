@@ -1,0 +1,420 @@
+# Koudelka (SLES-02897)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Koudelka%20%28Europe%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[99 - Edward - AGL]
+301CF9E2 0063
+
+[99 - Edward - DEX]
+301CF9E3 0063
+
+[99 - Edward - INT]
+301CF9E6 0063
+
+[99 - Edward - LUC]
+301CF9E7 0063
+
+[99 - Edward - MND]
+301CF9E5 0063
+
+[99 - Edward - PIE]
+301CF9E4 0063
+
+[99 - Edward - STR]
+301CF9E0 0063
+
+[99 - Edward - VIT]
+301CF9E1 0063
+
+[99 - James - AGL]
+301CDFE2 0063
+
+[99 - James - DEX]
+301CDFE3 0063
+
+[99 - James - INT]
+301CDFE6 0063
+
+[99 - James - LUC]
+301CDFE7 0063
+
+[99 - James - MND]
+301CDFE5 0063
+
+[99 - James - PIE]
+301CDFE4 0063
+
+[99 - James - STR]
+301CDFE0 0063
+
+[99 - James - VIT]
+301CDFE1 0063
+
+[99 - Koudelka - AGL]
+301D13E2 0063
+
+[99 - Koudelka - DEX]
+301D13E3 0063
+
+[99 - Koudelka - INT]
+301D13E6 0063
+
+[99 - Koudelka - LUC]
+301D13E7 0063
+
+[99 - Koudelka - MND]
+301D13E5 0063
+
+[99 - Koudelka - PIE]
+301D13E4 0063
+
+[99 - Koudelka - STR]
+301D13E0 0063
+
+[99 - Koudelka - VIT]
+301D13E1 0063
+
+[Edward - Level 99]
+301CFA2B 0063
+
+[James - Level 99]
+301CE02B 0063
+
+[Koudelka - Level 99]
+301D142B 0063
+
+[Max - MP]
+801D13D6 270F
+
+[Max - Edward - AGL]
+301CF9DA 0063
+
+[Max - Edward - DEX]
+301CF9DB 0063
+
+[Max - Edward - Experience level]
+801CFB00 E0FF
+801CFB02 05F5
+
+[Max - Edward - INT]
+301CF9DE 0063
+
+[Max - Edward - LUC]
+301CF9DF 0063
+
+[Max - Edward - MND]
+301CF9DD 0063
+
+[Max - Edward - PIE]
+301CF9DC 0063
+
+[Max - Edward - STR]
+301CF9D8 0063
+
+[Max - Edward - VIT]
+301CF9D9 0063
+
+[Max - James - AGL]
+301CDFDA 0063
+
+[Max - James - DEX]
+301CDFDB 0063
+
+[Max - James - Experience level]
+801CE100 E0FF
+801CE102 05F5
+
+[Max - James - INT]
+301CDFDE 0063
+
+[Max - James - LUC]
+301CDFDF 0063
+
+[Max - James - MND]
+301CDFDD 0063
+
+[Max - James - PIE]
+301CDFDC 0063
+
+[Max - James - STR]
+301CDFD8 0063
+
+[Max - James - VIT]
+301CDFD9 0063
+
+[Max - Koudelka - AGL]
+301D13DA 0063
+
+[Max - Koudelka - DEX]
+301D13DB 0063
+
+[Max - Koudelka - Experience level]
+801D1500 E0FF
+801D1502 05F5
+
+[Max - Koudelka - INT]
+301D13DE 0063
+
+[Max - Koudelka - LUC]
+301D13DF 0063
+
+[Max - Koudelka - MND]
+301D13DD 0063
+
+[Max - Koudelka - PIE]
+301D13DC 0063
+
+[Max - Koudelka - STR]
+301D13D8 0063
+
+[Max - Koudelka - VIT]
+301D13D9 0063
+
+[Max Exp - 2-handed sword]
+801D151C 03E7
+
+[Max Exp - Edward - 2 - handed sword]
+801CFB1C 03E7
+
+[Max Exp - Edward - Axe]
+801CFB1E 03E7
+
+[Max Exp - Edward - Bowgun]
+801CFB22 03E7
+
+[Max Exp - Edward - Club]
+801CFB16 03E7
+
+[Max Exp - Edward - Fist]
+801CFB14 03E7
+
+[Max Exp - Edward - Hand gun]
+801CFB26 03E7
+
+[Max Exp - Edward - Knife]
+801CFB18 03E7
+
+[Max Exp - Edward - Magic Slot 1 (Flare)]
+801CFB40 03E7
+
+[Max Exp - Edward - Magic Slot 2 (Heal)]
+801CFB2C 03E7
+
+[Max Exp - Edward - Magic Slot 3 (Geyser)]
+801CFB42 03E7
+
+[Max Exp - Edward - Magic Slot 4 (Revive)]
+801CFB3E 03E7
+
+[Max Exp - Edward - Magic Slot 5 (Tornado)]
+801CFB44 03E7
+
+[Max Exp - Edward - Magic Slot 6 (??)]
+801CFB48 03E7
+
+[Max Exp - Edward - Magic Slot 7 (Megalith)]
+801CFB46 03E7
+
+[Max Exp - Edward - Rifle]
+801CFB24 03E7
+
+[Max Exp - Edward - Saber]
+801CFB1A 03E7
+
+[Max Exp - Edward - Spear]
+801CFB20 03E7
+
+[Max Exp - James - 2 - handed sword]
+801CE11C 03E7
+
+[Max Exp - James - Axe]
+801CE11E 03E7
+
+[Max Exp - James - Bowgun]
+801CE122 03E7
+
+[Max Exp - James - Club]
+801CE116 03E7
+
+[Max Exp - James - Fist]
+801CE114 03E7
+
+[Max Exp - James - Hand gun]
+801CE126 03E7
+
+[Max Exp - James - Knife]
+801CE118 03E7
+
+[Max Exp - James - Magic Slot 1 (Flare)]
+801CE140 03E7
+
+[Max Exp - James - Magic Slot 2 (Heal)]
+801CE12C 03E7
+
+[Max Exp - James - Magic Slot 3 (Geyser)]
+801CE142 03E7
+
+[Max Exp - James - Magic Slot 4 (Revive)]
+801CE13E 03E7
+
+[Max Exp - James - Magic Slot 5 (Tornado)]
+801CE144 03E7
+
+[Max Exp - James - Magic Slot 6 (??)]
+801CE148 03E7
+
+[Max Exp - James - Magic Slot 7 (Megalith)]
+801CE146 03E7
+
+[Max Exp - James - Rifle]
+801CE124 03E7
+
+[Max Exp - James - Saber]
+801CE11A 03E7
+
+[Max Exp - James - Spear]
+801CE120 03E7
+
+[Max Exp - Koudelka - Axe]
+801D151E 03E7
+
+[Max Exp - Koudelka - Bowgun]
+801D1522 03E7
+
+[Max Exp - Koudelka - Club]
+801D1516 03E7
+
+[Max Exp - Koudelka - Fist]
+801D1514 03E7
+
+[Max Exp - Koudelka - Hand gun]
+801D1526 03E7
+
+[Max Exp - Koudelka - Knife]
+801D1518 03E7
+
+[Max Exp - Koudelka - Magic Slot 1 (Flare)]
+801D1540 03E7
+
+[Max Exp - Koudelka - Magic Slot 2 (Heal)]
+801D152C 03E7
+
+[Max Exp - Koudelka - Magic Slot 3 (Geyser)]
+801D1542 03E7
+
+[Max Exp - Koudelka - Magic Slot 4 (Revive)]
+801D153E 03E7
+
+[Max Exp - Koudelka - Magic Slot 5 (Tornado)]
+801D1544 03E7
+
+[Max Exp - Koudelka - Magic Slot 6 (??)]
+801D1548 03E7
+
+[Max Exp - Koudelka - Magic Slot 7 (Megalith)]
+801D1546 03E7
+
+[Max Exp - Koudelka - Rifle]
+801D1524 03E7
+
+[Max Exp - Koudelka - Saber]
+801D151A 03E7
+
+[Max Exp - Koudelka - Spear]
+801D1520 03E7
+
+[Max Exp - Fortify - Edward - AGL]
+801CFB32 03E7
+
+[Max Exp - Fortify - Edward - DEX]
+801CFB34 03E7
+
+[Max Exp - Fortify - Edward - INT]
+801CFB3A 03E7
+
+[Max Exp - Fortify - Edward - LUC]
+801CFB3C 03E7
+
+[Max Exp - Fortify - Edward - MND]
+801CFB38 03E7
+
+[Max Exp - Fortify - Edward - PIE]
+801CFB36 03E7
+
+[Max Exp - Fortify - Edward - STR]
+801CFB2E 03E7
+
+[Max Exp - Fortify - Edward - VIT]
+801CFB30 03E7
+
+[Max Exp - Fortify - James - AGL]
+801CE132 03E7
+
+[Max Exp - Fortify - James - DEX]
+801CE134 03E7
+
+[Max Exp - Fortify - James - INT]
+801CE13A 03E7
+
+[Max Exp - Fortify - James - LUC]
+801CE13C 03E7
+
+[Max Exp - Fortify - James - MND]
+801CE138 03E7
+
+[Max Exp - Fortify - James - PIE]
+801CE136 03E7
+
+[Max Exp - Fortify - James - STR]
+801CE12E 03E7
+
+[Max Exp - Fortify - James - VIT]
+801CE130 03E7
+
+[Max Exp-Fortify - AGL]
+801D1532 03E7
+
+[Max Exp-Fortify - DEX]
+801D1534 03E7
+
+[Max Exp-Fortify - INT]
+801D153A 03E7
+
+[Max Exp-Fortify - LUC]
+801D153C 03E7
+
+[Max Exp-Fortify - MND]
+801D1538 03E7
+
+[Max Exp-Fortify - PIE]
+801D1536 03E7
+
+[Max Exp-Fortify - STR]
+801D152E 03E7
+
+[Max Exp-Fortify - VIT]
+801D1530 03E7
+
+[Infinite shots for SA pistol]
+301D9610 0005
+
+[Max shots for SA pistol]
+301D9611 0006
+
+[Stop game timer]
+800624FE 2400
+
+[SuddenDeath]
+D0087084 0010
+80087086 A480
+
+[Time always 0:00:00]
+801D9490 0000
+801D9492 0000
+
+[No random battles - Off (Press L1)]
+D00B712A FEFF
+80073072 2A00

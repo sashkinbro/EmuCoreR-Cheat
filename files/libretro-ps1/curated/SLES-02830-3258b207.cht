@@ -1,0 +1,18 @@
+# MoHo (SLES-02830)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MoHo%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Freeze Stopwatch - Off (Press Select & Down) (ROM-Version 2.0 or higher required)]
+D0102FE2 FFBE
+30033FF4 0001
+
+[Infinite Health - Off (Press Select & R2) (ROM-Version 2.0 or higher required)]
+D0102FE2 FDFE
+30020631 0010
+
+[Phantom Mode - Off (Press Select & L2) (ROM-Version 2.0 or higher required)]
+D0102FE2 FEFE
+30057B53 000C

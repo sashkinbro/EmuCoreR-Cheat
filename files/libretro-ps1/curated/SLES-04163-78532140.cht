@@ -1,0 +1,22 @@
+# Dancing Stage Fusion (SLES-04163)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dancing%20Stage%20Fusion%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Perfect Stage Results (P1)]
+800BA390 270F
+50000404 0000
+800BA394 0000
+800BA3A8 270F
+800BA3AC 270F
+800BA3B0 0001
+
+[Perfect Stage Results (P2)]
+800BB5F4 270F
+50000404 0000
+800BB5F8 0000
+800BB60C 270F
+800BB610 270F
+800BB614 0001

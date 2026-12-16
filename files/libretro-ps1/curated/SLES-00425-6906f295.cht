@@ -1,0 +1,9 @@
+# Strikepoint - The Hex Missions (SLES-00425)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Strikepoint%20-%20The%20Hex%20Missions%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite missiles]
+3011B8B3 0009

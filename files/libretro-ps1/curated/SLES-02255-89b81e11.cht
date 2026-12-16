@@ -1,0 +1,57 @@
+# WWF Attitude (SLES-02255)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WWF%20Attitude%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alle Cheats (GameBuster-Version 2.2 oder höher benötigt)]
+50000402 0000
+800CB250 FFFF
+
+[PAL2NTSC]
+300AAF12 0040
+
+[HyperModus - An (Drücke L1 & L2 & Dreieck)]
+D00D0A58 0015
+300AA260 0000
+
+[HyperModus - Aus (Drücke R1 & R2 & Dreieck)]
+D00D0A58 001A
+300AA260 0005
+
+[Unsichtbare Halle - An (Drücke L1 & L2 & Kreuz)]
+D00D0A58 0045
+8009691C 0000
+
+[Unsichtbare Halle - Aus (Drücke R1 & R2 & Kreuz)]
+D00D0A58 004A
+8009691C 0005
+
+[Unsichtbare Wrestler - An (Drücke L1 & L2 & Kreis)]
+D00D0A58 0025
+80096994 0000
+
+[Unsichtbare Wrestler - Aus (Drücke R1 & R2 & Kreis)]
+D00D0A58 002A
+80096994 0006
+
+[Von ueberall treffen - An (Drücke L1 & L2 & Viereck)]
+D00D0A58 0085
+300202D0 0000
+D00D0A5C 0085
+300202D0 0000
+D00D0A60 0085
+300202D0 0000
+D00D0A64 0085
+300202D0 0000
+
+[Von ueberall treffen - Aus (Drücke R1 & R2 & Viereck)]
+D00D0A58 008A
+300202D0 00E1
+D00D0A5C 008A
+300202D0 00E1
+D00D0A60 008A
+300202D0 00E1
+D00D0A64 008A
+300202D0 00E1

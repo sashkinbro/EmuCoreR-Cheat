@@ -1,0 +1,194 @@
+# Army Men - Omega Soldier (SLES-03431)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Army%20Men%20-%20Omega%20Soldier%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alpine Air - All medals]
+300EDF1E 0003
+
+[Alpine Air - Max score]
+800EDEE0 FFFF
+
+[Beach Front - All medals]
+300EDF18 0003
+
+[Beach Front - Invincible]
+D01952A2 1C80
+301952A2 0087
+
+[Beach Front - Max score]
+800EDED4 FFFF
+
+[Coyote Canyons - All medals]
+300EDF1C 0003
+
+[Coyote Canyons - Max score]
+800EDEDC FFFF
+
+[Enemy Base - All medals]
+300EDF26 0003
+
+[Enemy Base - Invincible]
+D019F12A 1C80
+3019F12A 0087
+
+[Enemy Base - Max score]
+800EDEF0 FFFF
+
+[Entangled - All medals]
+300EDF21 0003
+
+[Entangled - Invincible]
+D0193402 1C80
+30193402 0087
+
+[Entangled - Max score]
+800EDEE6 FFFF
+
+[Going To Town - All medals]
+300EDF24 0003
+
+[Going To Town - Invincible]
+D01956D2 1C80
+301956D2 0087
+
+[Going To Town - Max score]
+800EDEEC FFFF
+
+[Green Ridge - All medals]
+300EDF25 0003
+
+[Green Ridge - Invincible]
+D0191FAA 1C80
+30191FAA 0087
+
+[Green Ridge - Max score]
+800EDEEE FFFF
+
+[High Noon - All medals]
+300EDF1D 0003
+
+[High Noon - Max score]
+800EDEDE FFFF
+
+[Infinite health - Off (Press R2)]
+D010BB66 FDFF
+8005BE6A AE22
+
+[Infinite health - On (Press L2)]
+D010BB66 FEFF
+8005BE6A 0000
+
+[Jungle Fever - All medals]
+300EDF1A 0003
+
+[Jungle Fever - Invincible]
+D0198BD2 1C80
+30198BD2 0087
+
+[Jungle Fever - Max score]
+800EDED8 FFFF
+
+[Start with high score]
+D00EDF3A 0000
+800EDF3A 8760
+800EDF3C 0000
+300EDF3A 0003
+
+[Six Swamps - All medals]
+300EDF22 0003
+
+[Six Swamps - Invincible]
+D019CFF2 1C80
+3019CFF2 0087
+
+[Six Swamps - Max score]
+800EDEE8 FFFF
+
+[Sub Hunt - All medals]
+300EDF1B 0007
+
+[Sub Hunt - Invincible]
+D0193B9A 1C80
+30193B9A 0087
+
+[Sub Hunt - Max score]
+800EDEDA FFFF
+
+[Tanihilation - All medals]
+300EDF27 0023
+
+[Tanihilation - Invincible]
+D0196336 1C80
+30196336 0087
+
+[Tanihilation - Max score]
+800EDEF2 FFFF
+
+[The Lost Jungle - All medals]
+300EDF20 0003
+
+[The Lost Jungle - Invincible]
+D0199A2A 1C80
+30199A2A 0087
+
+[The Lost Jungle - Max score]
+800EDEE4 FFFF
+
+[Trollo Mountain - All medals]
+300EDF1F 000B
+
+[Trollo Mountain - Invincible]
+D019F78A 1C80
+3019F78A 0087
+
+[Trollo Mountain - Max score]
+800EDEE2 FFFF
+
+[Tropical Dunes - All medals]
+300EDF19 0003
+
+[Tropical Dunes - Invincible]
+D0195B4E 1C80
+30195B4E 0087
+
+[Tropical Dunes - Max score]
+800EDED6 FFFF
+
+[Twista Mire - All medals]
+300EDF23 0013
+
+[Twista Mire - Invincible]
+D019A0AE 1C80
+3019A0AE 0087
+
+[Twista Mire - Max score]
+800EDEEA FFFF
+
+[Bio-attack never decreases]
+D0024BEA 0800
+30024BEC 0000
+D0024BEA 0800
+80024BEE 0000
+
+[Grenade upgraded to 3]
+300EE269 0003
+
+[Gun upgraded to 3]
+300EE268 0003
+
+[Have all weapons & upgraded to 3 (ROM-Version 2.2 or higher required)]
+50000202 0000
+800EE268 0303
+
+[Have bazooka & upgraded to 3]
+300EE26A 0003
+
+[Have flame thrower & upgraded to 3]
+300EE26B 0003
+
+[Have max bio-attack (Press L1 & R1)]
+D010BB66 F3FF
+300EE26C 0006

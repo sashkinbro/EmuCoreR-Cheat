@@ -1,0 +1,18 @@
+# Legend of Legaia (SCES-01947)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Legend%20of%20Legaia%20%28Spain%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite HP Gala]
+80085E04 270F
+80085E06 270F
+
+[Infinite HP Noa]
+800859F0 270F
+800859F2 270F
+
+[Infinite HP Vahn]
+800855DC 270F
+800855DE 270F

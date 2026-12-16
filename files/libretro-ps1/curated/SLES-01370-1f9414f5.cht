@@ -1,0 +1,32 @@
+# Metal Gear Solid (SLES-01370)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Metal%20Gear%20Solid%20%28Europe%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D00617DC 0010
+800617DC 0000
+D0068328 0001
+80068328 0000
+D00916CC 0010
+800916CC 0000
+D00AC21C 0001
+800AC21C 0000
+
+[Infinite Ammo Socom]
+800B5F4A 0063
+
+[Infinite Assault Rifle Ammo]
+800B5F4C 0064
+
+[Infinite C4 Ammo]
+800B5F56 0063
+
+[Infinite Chaff Grenades]
+800B5F5A 0063
+
+[Infinite Stun Grenades]
+800B5F58 0063

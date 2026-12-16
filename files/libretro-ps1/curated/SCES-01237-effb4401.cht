@@ -1,0 +1,57 @@
+# Tekken 3 (SCES-01237)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tekken%203%20%28Europe%2C%20Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Death P1]
+D00A95E6 008C
+800A95E6 0001
+
+[1-Hit Death P2]
+D00AAE72 008C
+800AAE72 0001
+
+[25% Health P1]
+D00A95E6 008C
+800A95E6 0023
+
+[25% Health P2]
+D00AAE72 008C
+800AAE72 0023
+
+[50% Health P1]
+D00A95E6 008C
+800A95E6 0046
+
+[50% Health P2]
+D00AAE72 008C
+800AAE72 0046
+
+[75% Health P1]
+D00A95E6 008C
+800A95E6 0069
+
+[75% Health P2]
+D00AAE72 008C
+800AAE72 0069
+
+[CPU don't move]
+8009543C 0000
+
+[Enable All Characters]
+80097EB8 FFFF
+80097EBA FFFF
+80097EBC FFFF
+
+[Enable All Movies In Theatre]
+80097EC0 FFFF
+80097EC2 FFFF
+80097EC4 FFFF
+
+[PAL2NTSC]
+8008671A 3C00
+
+[Uh! Gettin' Sick Background Code]
+300ADBE1 0000

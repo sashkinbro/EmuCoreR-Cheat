@@ -1,0 +1,49 @@
+# Rayman (SLES-00049)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rayman%20%28Europe%29%20%28EDC%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Death Bosses/Enemies]
+8014E4CC 0001
+8014E4CE 2402
+8019F5BC 0000
+8019F5BE 2403
+8017AF34 0000
+8017AF36 2402
+80182DA4 0000
+80182DA6 2402
+80152890 0000
+80152892 2402
+801971F0 0000
+801971F2 2402
+
+[Debug Mode? (Select+Triangle)]
+D01FAB92 EFFE
+301D6D68 0001
+
+[Disable Death Animation (Rayman)]
+3018D964 0000
+
+[Levitation (X+O)]
+D01FAB92 9FFF
+301F8E7F 00FF
+
+[Pause For 5 Lives]
+8013A302 2400
+
+[Pause For PIP Mode]
+8013A232 2400
+
+[PIP Mode (Select+Up: Enable; Select+Down: Disable)]
+D01FAB92 FFEE
+301CE5EE 0001
+D01FAB92 FFBE
+301CE5EE 0000
+
+[Slow Motion (Triangle+Up: Enable; Triangle+Down: Normal)]
+D01FAB92 EFEF
+301CE5EF 0001
+D01FAB92 EFBF
+301CE5EF 0000

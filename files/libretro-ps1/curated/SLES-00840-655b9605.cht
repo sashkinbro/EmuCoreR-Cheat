@@ -1,0 +1,36 @@
+# Oddworld - Abe's Oddysee (SLES-00840)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Oddworld%20-%20Abe%27s%20Oddysee%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Guarda Filmati (R1 + Destra)]
+D008EC66 F7DF
+800823F8 0001
+
+[Invincibilita']
+800823E2 0001
+D008EC66 FFEF
+301F55E2 0000
+
+[Mudokon Evasi 99]
+800823CC 0063
+
+[Nessun Mudokon Deceduto]
+800823CA 0000
+
+[Possesso Istantaneo]
+80082398 FFFF
+
+[Possesso Istantaneo (L1 + L2)]
+D008EC66 FAFF
+80082398 FFFF
+
+[Puoi raccogliere piu' bombe]
+8008B388 0000
+8008B38A 0000
+
+[Seleziona Livello (R1 + Sinistra)]
+D008EC66 F77F
+800804CC 000B

@@ -1,0 +1,18 @@
+# Army Men - Air Attack 2 (SLES-03228)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Army%20Men%20-%20Air%20Attack%202%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Nimmt zu - Copilot]
+D007FB6C 007A
+3007FB6C 0000
+
+[Nimmt zu - Heli]
+D00803C0 FFFF
+300803C8 0000
+
+[Unendlich - Heli]
+D00803C0 FFFF
+800803C0 9000

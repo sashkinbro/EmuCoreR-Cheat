@@ -1,0 +1,29 @@
+# X-Men - Children of the Atom (SLES-00198)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-Men%20-%20Children%20of%20the%20Atom%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D00BB400 0010
+800BB400 0000
+D00BE0E6 8C42
+800BE0E4 0000
+D00BE0E6 8C42
+800BE0E6 2402
+D00F2FF0 0010
+800F2FF0 0000
+D00F7472 8C42
+800F7470 0000
+D00F7472 8C42
+800F7472 2402
+
+[Max Score (P1)]
+8003B6DC 9999
+8003B6DE 0999
+
+[Max Score (P2)]
+8003BADC 9999
+8003BADE 0999

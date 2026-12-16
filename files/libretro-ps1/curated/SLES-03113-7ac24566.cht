@@ -1,0 +1,51 @@
+# Casper - Friends Around the World (SLES-03113)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Casper%20-%20Friends%20Around%20the%20World%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D001667C 0008
+3001667A 0040
+
+[Y-Fix]
+D0011004 0010
+80011004 0000
+
+[All levels unlocked]
+300DE44D 000A
+
+[Infinite health]
+D20DE480 000A
+300DE480 000A
+
+[Infinite ghostly power]
+D005A8AA AF82
+8005A8A8 0000
+
+[Infinite continues]
+D0071EE0 FFFF
+80071EE8 0000
+
+[Continues increase]
+D0071EE0 FFFF
+80071EE0 0001
+
+[Infinite lives]
+D0053F0C FFFF
+80053F14 0000
+
+[Lives increase]
+D0053F0C FFFF
+80053F0C 0001
+
+[Start with 40 crystals]
+D00DE452 0000
+300DE452 0028
+
+[Have 255 Crystals]
+800DE452 00FF
+
+[Infinite Lives (Alt)]
+800DE452 0009

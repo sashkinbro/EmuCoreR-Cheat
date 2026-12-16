@@ -1,0 +1,20 @@
+# Star Wars - Demolition (SLES-03275)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Demolition%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Beginne mit vielen Punkten]
+D006BC50 03E8
+8006BC50 8760
+D006BC52 0000
+3006BC52 0003
+
+[PAL2NTSC]
+D0056524 0008
+30056522 0040
+
+[Y-Fix]
+D005D44C 0010
+8005D44C 0000

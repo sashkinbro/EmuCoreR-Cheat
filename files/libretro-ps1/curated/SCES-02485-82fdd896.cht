@@ -1,0 +1,469 @@
+# Muppet RaceMania (SCES-02485)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Muppet%20RaceMania%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Boost always useable]
+800646C6 2400
+
+[Disable size check]
+80062BE2 1000
+80062BAE 1000
+
+[Drive through other opponents]
+80042002 1000
+
+[Drive through walls]
+8004025A 1000
+
+[Each race has only one lap]
+300B084A 0001
+
+[Everyone is half the size]
+8005E87C 0500
+
+[Everyone is twice the size]
+8005E87C 2000
+
+[Force Chicken Chase!]
+300B023E 0040
+
+[Jump higher]
+80063978 0FFF
+
+[Jump in midair]
+800638C6 2400
+
+[Jump much higher]
+80063974 0800
+80063976 2463
+
+[Mega-boost always useable]
+800631FE 2400
+
+[Opponents don't move]
+800788F4 E2B1
+
+[Opponents don't move (Alternate code)]
+8008DCF8 0000
+
+[Race alone]
+300B08A6 0001
+
+[Stop Timer]
+800B052C 0000
+
+[Take a fruit/vegetable to fill the ampoule]
+8007B2A2 2400
+
+[Take objects anywhere]
+800807DE 2400
+80080816 1000
+
+[Unlock All Cars]
+50006402 0000
+800E0648 FFFF
+
+[Unlock All Characters]
+800E0644 FFFF
+800E0646 FFFF
+
+[Unlock Arches]
+D00E05B6 0160
+800E05B6 0101
+
+[Unlock Disco]
+D00E05C6 0160
+800E05C6 0101
+
+[Unlock Fraggle Rock]
+D00E05BE 0160
+800E05BE 0101
+
+[Unlock Random Race League]
+800E0626 2103
+
+[Unlock Studio]
+D00E05AE 0160
+800E05AE 0101
+
+[Adventure - Collect 1 Fruit To Complete Fruit Collection]
+C20B04EA 0001
+800C303E 0000
+110C303E 0001
+
+[Adventure - Collect 1 Star To Complete Stars Collection]
+800B0604 0001
+
+[Adventure - Collect 1 Token To Complete Tokens Collection]
+E10B023E 0040
+800C303C 0001
+
+[Adventure - Get 100% On Every Course]
+50001C08 0000
+800E04EE 01FF
+
+[Adventure - Get Star On Battle League]
+800E0618 2199
+800E061E 0003
+
+[Adventure - Get Star On League A]
+800E0608 2199
+800E060E 0003
+
+[Adventure - Get Star On League B]
+800E0610 2199
+800E0616 0003
+
+[Battles/Battle Races - Battle As Boss Against 1 Muppet With Split Screen View!]
+D00B0A70 0005
+300B022A 0001
+D30B0A70 000C
+D20B0A70 000F
+300B022A 0001
+D30B0A70 0012
+D20B0A70 0016
+300B022A 0001
+D00B0A70 0005
+300B023E 0020
+D30B0A70 000C
+D20B0A70 000F
+300B023E 0020
+D30B0A70 0012
+D20B0A70 0016
+300B023E 0020
+
+[Battles/Battle Races - Battle VS 1 Muppet]
+800C3770 03E8
+800C3772 03E8
+800C3D0C 03E8
+800C3D0E 03E8
+800C42A8 03E8
+800C42AA 03E8
+800C4844 03E8
+800C4846 03E8
+
+[Battles/Battle Races - Battle VS 2 Muppets]
+800C3D0C 03E8
+800C3D0E 03E8
+800C42A8 03E8
+800C42AA 03E8
+800C4844 03E8
+800C4846 03E8
+
+[Battles/Battle Races - Battle VS 3 Muppets]
+800C42A8 03E8
+800C42AA 03E8
+800C4844 03E8
+800C4846 03E8
+
+[Battles/Battle Races - Battle VS 4 Muppets]
+800C4844 03E8
+800C4846 03E8
+
+[Battles/Battle Races - Instant Win]
+800C31D4 03E8
+800C31D6 03E8
+800C3770 03E8
+800C3772 03E8
+800C3D0C 03E8
+800C3D0E 03E8
+800C42A8 03E8
+800C42AA 03E8
+800C4844 03E8
+800C4846 03E8
+
+[Battles/Battle Races - Player 1 - Hardcore Mode (1 HP)]
+D20C2BAE FCFF
+800C2C38 03E7
+D20C2BAE FCFF
+800C2C3A 03E7
+
+[Battles/Battle Races - Player 1 - Infinite Health]
+800C2C38 0000
+800C2C3A 0000
+
+[Battles/Battle Races - Player 2 - Hardcore Mode (1 HP)]
+C00B022A 0001
+D20C2BAE FCFF
+800C31D4 03E7
+D20C2BAE FCFF
+800C31D6 03E7
+
+[Battles/Battle Races - Player 2 - Infinite Health]
+C00B022A 0001
+800C31D4 0000
+800C31D6 0000
+
+[Battles/Battle Races - Special Moves Kill Everyone]
+E20B07F4 00FE
+800C31D4 03E8
+E20B07F4 00FE
+800C31D6 03E8
+E20B07F4 00FE
+800C3770 03E8
+E20B07F4 00FE
+800C3772 03E8
+E20B07F4 00FE
+800C3D0C 03E8
+E20B07F4 00FE
+800C3D0E 03E8
+E20B07F4 00FE
+800C42A8 03E8
+E20B07F4 00FE
+800C42AA 03E8
+E20B07F4 00FE
+800C4844 03E8
+E20B07F4 00FE
+800C4846 03E8
+
+[Battles/Battle Races - Special Moves Restore Both Players Health]
+E20B0250 00FE
+800C2C38 0000
+E20B0250 00FE
+800C2C3A 0000
+E00B022A 0001
+E20B0250 00FE
+800C31D4 0000
+E00B022A 0001
+E20B0250 00FE
+800C31D6 0000
+
+[Battles/Battle Races - Use Boss Car With Any Muppet]
+D00B0A70 0005
+300B06B8 0013
+D00B0A70 0013
+300B06B8 0014
+D00B0A70 0014
+300B06B8 0018
+D00B0A70 000D
+300B06B8 0015
+D00B0A70 0015
+300B06B8 0016
+D00B0A70 000E
+300B06B8 0017
+
+[Battles/Battle Races - Use Boss Muppet With Any Car]
+D00B0A70 0005
+300B05CA 0020
+D00B0A70 0013
+300B05CA 0021
+D00B0A70 0014
+E00B05CA 0008
+300B05CA 0022
+D00B0A70 0014
+E30B0B28 0007
+E00B05CA 0013
+300B05CA 0023
+D00B0A70 0014
+E30B0B28 0012
+E00B05CA 0019
+300B05CA 0024
+D00B0A70 000D
+E00B05CA 0008
+300B05CA 0025
+D00B0A70 000D
+E30B0B28 0007
+E00B05CA 0019
+300B05CA 0026
+D00B0A70 0015
+300B05CA 0027
+D00B0A70 000E
+300B05CA 0028
+
+[Graphics - Force Full Screen In 2 Players Mode]
+300B0746 0000
+
+[Graphics - Freeze Fruit, Stars & Weapons]
+300B0834 0050
+
+[Leagues - Opponents Don't Gain Points]
+E00B0248 0001
+300C18E9 0000
+300C18EA 0000
+300C18EB 0000
+300C18EC 0000
+300C18ED 0000
+
+[Opponent Modifiers - Opponent #1 - Cannot Use Boost]
+E00B022A 0000
+800C35D6 0000
+
+[Opponent Modifiers - Opponent #1 - Cannot Use Weapons]
+E00B022A 0000
+800C363C 0404
+E00B022A 0000
+800C363E 0404
+
+[Opponent Modifiers - Opponent #2 - Cannot Use Boost]
+800C3AF2 0000
+
+[Opponent Modifiers - Opponent #2 - Cannot Use Weapons]
+800C3BD8 0404
+800C3BDA 0404
+
+[Opponent Modifiers - Opponent #3 - Cannot Use Boost]
+800C400E 0000
+
+[Opponent Modifiers - Opponent #3 - Cannot Use Weapons]
+800C4174 0404
+800C4176 0404
+
+[Opponent Modifiers - Opponent #4 - Cannot Use Boost]
+800C452A 0000
+
+[Opponent Modifiers - Opponent #4 - Cannot Use Weapons]
+800C4710 0404
+800C4712 0404
+
+[Opponent Modifiers - Opponent #5 - Cannot Use Boost]
+800C4A46 0000
+
+[Opponent Modifiers - Opponent #5 - Cannot Use Weapons]
+800C4CAC 0404
+800C4CAE 0404
+
+[Opponent Modifiers - Opponents Cannot Use Boost]
+E00B022A 0000
+800C35D6 0000
+800C3AF2 0000
+800C400E 0000
+800C452A 0000
+800C4A46 0000
+
+[Opponent Modifiers - Opponents Cannot Use Weapons]
+E00B022A 0000
+800C363C 0404
+E00B022A 0000
+800C363E 0404
+800C3BD8 0404
+800C3BDA 0404
+800C4174 0404
+800C4176 0404
+800C4710 0404
+800C4712 0404
+800C4CAC 0404
+800C4CAE 0404
+
+[Opponent Modifiers - Opponents Only Use Bombs]
+E00B022A 0000
+800C363C 0000
+E00B022A 0000
+800C363E 0000
+800C3BD8 0000
+800C3BDA 0000
+800C4174 0000
+800C4176 0000
+800C4710 0000
+800C4712 0000
+800C4CAC 0000
+800C4CAE 0000
+
+[Opponent Modifiers - Opponents Only Use Chickens]
+E00B022A 0000
+800C363C 0202
+E00B022A 0000
+800C363E 0202
+800C3BD8 0202
+800C3BDA 0202
+800C4174 0202
+800C4176 0202
+800C4710 0202
+800C4712 0202
+800C4CAC 0202
+800C4CAE 0202
+
+[Opponent Modifiers - Opponents Only Use Fishes]
+E00B022A 0000
+800C363C 0101
+E00B022A 0000
+800C363E 0101
+800C3BD8 0101
+800C3BDA 0101
+800C4174 0101
+800C4176 0101
+800C4710 0101
+800C4712 0101
+800C4CAC 0101
+800C4CAE 0101
+
+[Opponent Modifiers - Opponents Only Use Penguins]
+E00B022A 0000
+800C363C 0303
+E00B022A 0000
+800C363E 0303
+800C3BD8 0303
+800C3BDA 0303
+800C4174 0303
+800C4176 0303
+800C4710 0303
+800C4712 0303
+800C4CAC 0303
+800C4CAE 0303
+
+[Players Modifiers - Player 1 - Infinite Max Boost]
+E00C30A6 0000
+800C303A 015E
+
+[Players Modifiers - Player 1 - Infinite Normal Boost]
+800C303A 015D
+
+[Players Modifiers - Player 1 - Weapon Slot Machine]
+100C30A0 0101
+D30C30A0 0303
+800C30A0 FEFF
+100C30A2 0101
+D30C30A2 0303
+800C30A2 FEFF
+
+[Players Modifiers - Player 2 - Infinite Max Boost]
+E00B022A 0001
+E00C35DD 0000
+800C35D6 015E
+
+[Players Modifiers - Player 2 - Infinite Normal Boost]
+E00B022A 0001
+800C35D6 015D
+
+[Players Modifiers - Player 2 - Weapon Slot Machine]
+E00B022A 0001
+100C363C 0101
+D30C363C 0303
+800C363C FEFF
+E00B022A 0001
+100C363E 0101
+D30C363E 0303
+800C363E FEFF
+
+[Races - 3 Laps Easy Win]
+300C3021 0002
+D30B052C 0020
+E00C309C 0001
+300C3021 0003
+D30B052C 0020
+E00C309C 0001
+300C3051 0001
+
+[Races - Opponents 0 Starting Boost]
+E00B022A 0000
+800C3656 0000
+800C3BF2 0000
+800C418E 0000
+800C472A 0000
+800C4CC6 0000
+
+[Races - Player 1 - Autopilot Boost]
+800C303A 015E
+
+[Races - Player 1 - Infinite Starting Boost]
+800C30BA 8000
+
+[Races - Player 2 - Autopilot Boost]
+E00B022A 0001
+800C35D6 015E
+
+[Races - Player 2 - Infinite Starting Boost]
+E00B022A 0001
+800C3656 8000

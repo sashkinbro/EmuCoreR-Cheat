@@ -1,0 +1,70 @@
+# Syphon Filter 2 (SCES-02286)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Syphon%20Filter%202%20%28France%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Illumination]
+80016856 2A00
+
+[Infinite health]
+8008BA16 2A00
+
+[Main character has double speed]
+80068606 2A00
+
+[Mega-Jump (ROM-Version 2.2 or higher required)]
+D0122FFA FFFB
+800683F6 8FA2
+D0122FFA FFFF
+800683F6 2A00
+
+[MegaJump (alternate)]
+80067C3A 0000
+
+[PAL2NTSC]
+8011CD98 0000
+
+[Play as a 2D character]
+80010FFE 2A00
+
+[Slow motion (ROM-Version 2.2 or higher required)]
+D0122FFA FEFF
+80000002 0001
+D0122FFA FDFF
+80000002 0000
+D1000002 0000
+10000002 0001
+D3000002 0010
+80000002 0001
+D0000002 0002
+800214D2 2A00
+
+[Unlock menu cheat]
+8011F4D0 FFFF
+8011F4D2 FFFF
+
+[Being Invisible - Off (Press R2) (ROM-Version 2.2 or higher required)]
+D0122FFA FDFF
+8001B26E ADF4
+
+[Being Invisible - On (Press L2) (ROM-Version 2.2 or higher required)]
+D0122FFA FEFF
+8001B26E 2A00
+
+[Look Through Walls - Off (Press R2) (ROM-Version 2.2 or higher required)]
+D0122FFA FDFF
+8001E992 AD13
+D0122FFA FDFF
+8001E812 AD13
+
+[Look Through Walls - On (Press L2) (ROM-Version 2.2 or higher required)]
+D0122FFA FEFF
+8001E992 2A00
+D0122FFA FEFF
+8001E812 2A00
+
+[Mission Never Fails - Off (Press R2) (ROM-Version 2.2 or higher required)]
+D0122FFA FDFF
+80025D6E 8C62

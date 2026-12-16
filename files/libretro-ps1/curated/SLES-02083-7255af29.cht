@@ -1,0 +1,779 @@
+# Final Fantasy VIII (SLES-02083)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20VIII%20%28Italy%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+D00A58FC 800F
+800A58FC 2000
+D00A58FE 3C10
+800A58FE 0800
+D00A5900 DE0C
+800A5900 0028
+D00A5902 2610
+800A5902 AE00
+80008000 800F
+80008002 3C10
+80008004 DE0C
+80008006 2610
+80008008 9641
+8000800A 0802
+
+[Enemies don't attack]
+D00A590E 0C02
+800A590E 2400
+D00A5956 0C02
+800A5956 2400
+
+[Alexander - HP Infinito]
+80079280 270F
+
+[Alexander - Livello 99]
+80079288 0063
+
+[Alexander - Max EXP]
+80079284 E0FF
+80079286 05F5
+
+[Alexander - Max HP]
+80079282 270F
+
+[Alexander - Sbloccare il G.F.]
+30077B50 0001
+
+[Bahamut - HP Infinito]
+80079298 270F
+
+[Bahamut - Livello 99]
+800792A0 0063
+
+[Bahamut - Max EXP]
+8007929C E0FF
+8007929E 05F5
+
+[Bahamut - Max HP]
+8007929A 270F
+
+[Bahamut - Sbloccare il G.F.]
+30077BD8 0001
+
+[Brothers - HP Infinito]
+80079238 270F
+
+[Brothers - Livello 99]
+80079240 0063
+
+[Brothers - Max EXP]
+8007923C E0FF
+8007923E 05F5
+
+[Brothers - Max HP]
+8007923A 270F
+
+[Brothers - Sbloccare il G.F.]
+300779B9 0001
+
+[Carattere Codes - 'Edea' - HP al massimo]
+80078100 270F
+
+[Carattere Codes - 'Edea' - Massima conoscenza]
+8007810C FFFF
+
+[Carattere Codes - 'Edea' - Massima fortuna]
+8007810E FFFF
+
+[Carattere Codes - 'Edea' - Massima resistenza]
+8007810A FFFF
+
+[Carattere Codes - 'Irvine' - HP al massimo]
+80077E08 270F
+
+[Carattere Codes - 'Irvine' - Massima conoscenza]
+80077E14 FFFF
+
+[Carattere Codes - 'Irvine' - Massima fortuna]
+80077E16 FFFF
+
+[Carattere Codes - 'Irvine' - Massima resistenza]
+80077E12 FFFF
+
+[Carattere Codes - 'Quistis' - HP al massimo]
+80077EA0 270F
+
+[Carattere Codes - 'Quistis' - Massima conoscenza]
+80077EAC FFFF
+
+[Carattere Codes - 'Quistis' - Massima fortuna]
+80077EAE FFFF
+
+[Carattere Codes - 'Quistis' - Massima resistenza]
+80077EAA FFFF
+
+[Carattere Codes - 'Rinoa' - HP al massimo]
+80077F38 270F
+
+[Carattere Codes - 'Rinoa' - Massima conoscenza]
+80077F44 FFFF
+
+[Carattere Codes - 'Rinoa' - Massima fortuna]
+80077F46 FFFF
+
+[Carattere Codes - 'Rinoa' - Massima resistenza]
+80077F42 FFFF
+
+[Carattere Codes - 'Seifer' - HP al massimo]
+80078068 270F
+
+[Carattere Codes - 'Seifer' - Massima conoscenza]
+80078074 FFFF
+
+[Carattere Codes - 'Seifer' - Massima fortuna]
+80078076 FFFF
+
+[Carattere Codes - 'Seifer' - Massima resistenza]
+80078072 FFFF
+
+[Carattere Codes - 'Selphie and Irvine' - HP al massimo]
+80077FD0 270F
+
+[Carattere Codes - 'Selphie and Irvine' - HP infinito]
+80077FD2 270F
+
+[Carattere Codes - 'Selphie and Irvine' - Massima conoscenza]
+80077FDC FFFF
+
+[Carattere Codes - 'Selphie and Irvine' - Massima fortuna]
+80077FDE FFFF
+
+[Carattere Codes - 'Selphie and Irvine' - Massima resistenza]
+80077FDA FFFF
+
+[Carattere Codes - 'Squall and Laguna' - HP al massimo]
+80077CD8 270F
+
+[Carattere Codes - 'Squall and Laguna' - Massima conoscenza]
+80077CE4 FFFF
+
+[Carattere Codes - 'Squall and Laguna' - Massima fortuna]
+80077CE6 FFFF
+
+[Carattere Codes - 'Squall and Laguna' - Massima resistenza]
+80077CE2 FFFF
+
+[Carattere Codes - 'Zell' - HP al massimo]
+80077D70 270F
+
+[Carattere Codes - 'Zell' - Massima conoscenza]
+80077D7C FFFF
+
+[Carattere Codes - 'Zell' - Massima fortuna]
+80077D7E FFFF
+
+[Carattere Codes - 'Zell' - Massima resistenza]
+80077D7A FFFF
+
+[Carbuncle - HP Infinito]
+80079250 270F
+
+[Carbuncle - Livello 99]
+80079258 0063
+
+[Carbuncle - Max EXP]
+80079254 E0FF
+80079256 05F5
+
+[Carbuncle - Max HP]
+80079252 270F
+
+[Carbuncle - Sbloccare il G.F.]
+30077A41 0001
+
+[Cerberus - HP Infinito]
+80079274 270F
+
+[Cerberus - Livello 99]
+8007927C 0063
+
+[Cerberus - Max EXP]
+80079278 E0FF
+8007927A 05F5
+
+[Cerberus - Max HP]
+80079276 270F
+
+[Cerberus - Sbloccare il G.F.]
+30077B0D 0001
+
+[Diablos - HP Infinito]
+80079244 270F
+
+[Diablos - Livello 99]
+8007924C 0063
+
+[Diablos - Max EXP]
+80079248 E0FF
+8007924A 05F5
+
+[Diablos - Max HP]
+80079246 270F
+
+[Diablos - Sbloccare il G.F.]
+300779FD 0001
+
+[Eden - HP Infinito]
+800792BC 270F
+
+[Eden - Livello 99]
+800792C4 0063
+
+[Eden - Max EXP]
+800792C0 E0FF
+800792C2 05F5
+
+[Eden - Max HP]
+800792BE 270F
+
+[Eden - Sbloccare il G.F.]
+30077CA4 0001
+
+[Generici - Game enable]
+D0099216 0000
+80099216 2402
+
+[Generici - Seed livello A]
+800785B8 0C1C
+
+[Generici - Super Chocobo]
+8009B548 0000
+8009B54A 0401
+
+[Generici - Tutte le acquisizioni di Ifrid e Shiva (ROM-Version 2.2 or higher required)]
+800778AC FFFF
+800778AE FFFF
+50000502 0000
+800778B0 FFFF
+800778BA 00FF
+50000702 0000
+800778F0 FFFF
+800778FE 00FF
+
+[Ifrid - HP Infinito]
+80079220 270F
+
+[Ifrid - Livello 99]
+80079228 0063
+
+[Ifrid - Max EXP]
+80079224 E0FF
+80079226 05F5
+
+[Ifrid - Max HP]
+80079222 270F
+
+[Ifrid - Sbloccare il G.F.]
+30077931 0001
+
+[Kharonte - HP Infinito]
+8007928C 270F
+
+[Kharonte - Livello 99]
+80079294 0063
+
+[Kharonte - Max EXP]
+80079290 E0FF
+80079292 05F5
+
+[Kharonte - Max HP]
+8007928E 270F
+
+[Kharonte - Sbloccare il G.F.]
+30077B94 0001
+
+[Kyactus - HP Infinito]
+800792A4 270F
+
+[Kyactus - Livello 99]
+800792AC 0063
+
+[Kyactus - Max EXP]
+800792A8 E0FF
+800792AA 05F5
+
+[Kyactus - Max HP]
+800792A6 270F
+
+[Kyactus - Sbloccare il G.F.]
+30077C1C 0001
+
+[Leviathan - HP Infinito]
+8007925C 270F
+
+[Leviathan - Livello 99]
+80079262 0063
+
+[Leviathan - Max EXP]
+8007925E E0FF
+80079260 05F5
+
+[Leviathan - Sbloccare il G.F.]
+30077A85 0001
+
+[Massima compatibilità con G.F. - Character 1 - Alexander]
+80077D5C 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Bahamut]
+80077D60 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Brothers]
+80077D50 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Cactuar]
+80077D62 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Carbuncle]
+80077D54 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Cerberus]
+80077D5A 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Diablos]
+80077D52 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Doomtrain]
+80077D5E 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Eden]
+80077D66 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Ifrit]
+80077D4C 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Leviathan]
+80077D56 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Pandemona]
+80077D58 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Quezal]
+80077D48 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Shiva]
+80077D4A 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Siren]
+80077D4E 03E8
+
+[Massima compatibilità con G.F. - Character 1 - Tonberry]
+80077D64 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Alexander]
+80077E1C 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Bahamut]
+80077E20 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Brothers]
+80077E10 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Cactuar]
+80077E22 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Carbuncle]
+80077E14 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Cerberus]
+80077E1A 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Diablos]
+80077E12 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Doomtrain]
+80077E1E 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Eden]
+80077E26 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Ifrit]
+80077E0C 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Leviathan]
+80077E16 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Pandemona]
+80077E18 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Quezal]
+80077E08 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Shiva]
+80077E0A 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Siren]
+80077E0E 03E8
+
+[Massima compatibilità con G.F. - Character 2 - Tonberry]
+80077E24 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Alexander]
+80077E8A 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Bahamut]
+80077E8E 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Brothers]
+80077E7E 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Cactuar]
+80077E90 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Carbuncle]
+80077E82 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Cerberus]
+80077E88 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Diablos]
+80077E80 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Doomtrain]
+80077E8C 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Eden]
+80077E94 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Ifrit]
+80077E7A 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Leviathan]
+80077E84 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Pandemona]
+80077E86 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Quezal]
+80077E76 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Shiva]
+80077E78 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Siren]
+80077E7C 03E8
+
+[Massima compatibilità con G.F. - Character 3 - Tonberry]
+80077E92 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Alexander]
+80077F22 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Bahamut]
+80077F26 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Brothers]
+80077F16 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Cactuar]
+80077F28 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Carbuncle]
+80077F1A 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Cerberus]
+80077F20 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Diablos]
+80077F18 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Doomtrain]
+80077F24 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Eden]
+80077F2C 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Ifrit]
+80077F12 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Leviathan]
+80077F1C 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Pandemona]
+80077F1E 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Quezal]
+80077F0E 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Shiva]
+80077F10 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Siren]
+80077F14 03E8
+
+[Massima compatibilità con G.F. - Character 4 - Tonberry]
+80077F2A 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Alexander]
+80077FBA 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Bahamut]
+80077FBE 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Brothers]
+80077FAE 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Cactuar]
+80077FC0 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Carbuncle]
+80077FB2 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Cerberus]
+80077FB8 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Diablos]
+80077FB0 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Doomtrain]
+80077FBC 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Eden]
+80077FC4 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Ifrit]
+80077FAA 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Leviathan]
+80077FB4 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Pandemona]
+80077FB6 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Quezal]
+80077FA6 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Shiva]
+80078040 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Siren]
+80077FAC 03E8
+
+[Massima compatibilità con G.F. - Character 5 - Tonberry]
+80077FC2 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Alexander]
+80078052 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Bahamut]
+80078056 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Brothers]
+80078046 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Cactuar]
+80078058 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Carbuncle]
+8007804A 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Cerberus]
+80078050 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Diablos]
+80078048 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Doomtrain]
+80078054 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Eden]
+8007805C 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Ifrit]
+80078042 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Leviathan]
+8007804C 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Pandemona]
+8007804E 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Quezal]
+8007803E 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Shiva]
+80078170 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Siren]
+80078044 03E8
+
+[Massima compatibilità con G.F. - Character 6 - Tonberry]
+8007805A 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Alexander]
+800780EA 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Bahamut]
+800780EE 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Brothers]
+800780DE 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Cactuar]
+800780F0 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Carbuncle]
+800780E2 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Cerberus]
+800780E8 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Diablos]
+800780E0 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Doomtrain]
+800780EC 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Eden]
+800780F4 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Ifrit]
+800780DA 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Leviathan]
+800780E4 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Pandemona]
+800780E6 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Quezal]
+800780D6 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Siren]
+800780DC 03E8
+
+[Massima compatibilità con G.F. - Character 7 - Tonberry]
+800780F2 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Alexander]
+80078182 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Bahamut]
+80078186 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Brothers]
+80078176 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Cactuar]
+80078188 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Carbuncle]
+8007817A 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Cerberus]
+80078180 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Diablos]
+80078178 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Doomtrain]
+80078184 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Eden]
+8007818C 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Ifrit]
+80078172 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Leviathan]
+8007817C 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Pandemona]
+8007817E 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Quezal]
+8007816E 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Siren]
+80078174 03E8
+
+[Massima compatibilità con G.F. - Character 8 - Tonberry]
+8007818A 03E8
+
+[Pandemon - HP Infinito]
+80079268 270F
+
+[Pandemon - Livello 99]
+80079272 0063
+
+[Pandemon - Max EXP]
+8007926E E0FF
+80079270 05F5
+
+[Pandemon - Max HP]
+8007926A 270F
+
+[Pandemon - Sbloccare il G.F.]
+30077AC9 0001
+
+[Quetzal - HP Infinito]
+80079208 270F
+
+[Quetzal - Livello 99]
+80079210 0063
+
+[Quetzal - Max EXP]
+8007920C E0FF
+8007920E 05F5
+
+[Quetzal - Max HP]
+8007920A 270F
+
+[Quetzal - Sbloccare il G.F.]
+300778A9 0001
+
+[Shiva - HP Infinito]
+80079214 270F
+
+[Shiva - Livello 99]
+8007921C 0063
+
+[Shiva - Max EXP]
+80079218 E0FF
+8007921A 05F5
+
+[Shiva - Max HP]
+80079216 270F
+
+[Shiva - Sbloccare il G.F.]
+300778ED 0001
+
+[Siren - HP Infinito]
+8007922C 270F
+
+[Siren - Livello 99]
+80079234 0063
+
+[Siren - Max EXP]
+80079230 E0FF
+80079232 05F5
+
+[Siren - Max HP]
+8007922E 270F
+
+[Siren - Sbloccare il G.F.]
+30077975 0001
+
+[Tomberry - HP Infinito]
+800792B0 270F
+
+[Tomberry - Livello 99]
+800792B8 0063
+
+[Tomberry - Max EXP]
+800792B4 E0FF
+800792B6 05F5
+
+[Tomberry - Max HP]
+800792B2 270F
+
+[Tomberry - Sbloccare il G.F.]
+30077C60 0001

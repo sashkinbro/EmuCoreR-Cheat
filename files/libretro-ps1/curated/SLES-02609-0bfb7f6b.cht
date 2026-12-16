@@ -1,0 +1,54 @@
+# Star Wars - Episode I - Jedi Power Battles (SLES-02609)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Episode%20I%20-%20Jedi%20Power%20Battles%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+800A7BC8 0000
+
+[Unendlich Credits]
+80028180 0000
+80028182 0000
+
+[Unendlich Spezial-Gegenstände]
+800279C0 0000
+800279C2 0000
+
+[Versteckte Charaktere anwählbar (Drücke L1 & L2 & R1 & R2) (GameBuster-Version 2.2 oder höher benötigt)]
+D00B27B6 F0FF
+300B2904 0001
+
+[Y-Fix]
+8006BC8C 0000
+
+[Captain Panaka - Habe alle Fähigkeiten (ROM-Version 2.2 oder höher benötigt)]
+50000602 0000
+8008C818 0404
+
+[Captain Panaka - Level 1 - 10 freigeschaltet (ROM-Version 2.2 oder höher benötigt)]
+50000502 0000
+800B231A 0101
+
+[Darth Maul - Habe alle Fähigkeiten (ROM-Version 2.2 oder höher benötigt)]
+50000602 0000
+8008C7F4 0404
+
+[Darth Maul - Level 1 - 10 freigeschaltet (ROM-Version 2.2 oder höher benötigt)]
+50000502 0000
+800B22DC 0101
+
+[P1 - 999.999 Punkte]
+800B2050 423F
+800B2052 000F
+
+[P1 - Spiele als Pilot (?)]
+300B1ECC 0007
+
+[P1 - Spiele als Zofe (?)]
+300B1ECC 0006
+
+[P2 - 999.999 Punkte]
+800B206C 423F
+800B206E 000F

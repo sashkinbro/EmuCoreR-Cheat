@@ -1,0 +1,35 @@
+# Dragon Valor (SCES-02567)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dragon%20Valor%20%28Italy%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+80041278 2000
+8004127A 0800
+80008000 00CE
+80008002 8602
+80008004 0002
+80008006 2C41
+80008008 0002
+8000800A 1420
+8000800C 0001
+8000800E 2402
+80008010 00CE
+80008012 A602
+80008014 04A0
+80008016 0801
+
+[Untouchable]
+80042E52 1000
+
+[Weird jump in mid-air]
+E008A81C 00C7
+3008A81C 00C3
+D00A3242 BFFF
+3008A8A6 0002
+D00A3242 BFDF
+3008A8A6 0002
+D00A3242 BF7F
+3008A8A6 0002

@@ -1,0 +1,145 @@
+# Metal Gear Solid (SLES-01508)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Metal%20Gear%20Solid%20%28Italy%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Bandana]
+800B5EB8 0001
+
+[Camera]
+800B5EBA 0001
+
+[Cerca Mine]
+800B5EC8 0001
+
+[Chiave codice pal]
+800B5EC2 0001
+
+[Chiave codice pal Calda (R1 + Destra)]
+D00C252A F7DF
+800B5EDA 0001
+
+[Chiave codice pal Fredda (R1 + Sinistra)]
+D00C252A F77F
+800B5EDA 0002
+
+[Chiave codice pal Normale (R1 + Su)]
+D00C252A F7EF
+800B5EDA 0000
+
+[Claymore Infinite]
+800B5E84 0063
+
+[Corazza]
+800B5EB2 0001
+
+[Corda]
+800B5ECC 0001
+
+[Disco MO]
+800B5ECA 0001
+
+[Energia Infinita]
+800B5E6E 0600
+
+[Equipaggia o rimuovi il silenziatore (R2 + Sinistra Togli - R2 + Destra Equipaggia)]
+D00C252A FD7F
+800B5ED0 FFFF
+D00C252A FDDF
+800B5ED0 0000
+
+[Fazzoletto]
+800B5ECE 0001
+
+[Invulnerabilita']
+800ACB12 0080
+
+[Ketchup]
+800B5EB4 0001
+
+[Lente d'ingrandimento]
+800B5EA4 0001
+
+[Mai Ricaricare]
+800ACAAC 000D
+
+[Maschera antigas]
+800B5EB0 0001
+
+[Medicine Infinite]
+800B5EBE 0063
+
+[Nessun Disturbo radar]
+800BF052 FFFF
+
+[Nessun Disturbo radar (Premere L1)]
+D00C252A FBFF
+800BF052 FFFF
+
+[Occhiali termici]
+800B5EAE 0001
+
+[Ossigeno Infinito]
+800ACAF4 0400
+
+[Scatola di cartone A]
+800B5EA6 0001
+
+[Scatola di cartone B]
+800B5EA8 0001
+
+[Scatola di cartone C]
+800B5EAA 0001
+
+[Scheda Lv 1]
+800B5EC4 0001
+
+[Scheda Lv 2]
+800B5EC4 0002
+
+[Scheda Lv 3]
+800B5EC4 0003
+
+[Scheda Lv 4]
+800B5EC4 0004
+
+[Scheda Lv 5]
+800B5EC4 0005
+
+[Scheda Lv 6]
+800B5EC4 0006
+
+[Scheda Lv 7]
+800B5EC4 0007
+
+[Sigarette]
+800B5EA2 0001
+
+[Silenziatore]
+800B5ED0 0001
+
+[Stealth]
+800B5EB6 0001
+
+[Timer B. (?)]
+800B5EC6 0001
+
+[Tutte le Armi + Munizioni infinite]
+800B5E7A 0063
+800B5E7C 0063
+800B5E7E 0063
+800B5E80 0063
+800B5E82 0063
+800B5E84 0063
+800B5E86 0063
+800B5E88 0063
+800B5E8A 0063
+800B5E8C 0063
+
+[Visore notturno]
+800B5EAC 0001
+
+[Vita Massima]
+800B5E70 0600

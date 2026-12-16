@@ -1,0 +1,31 @@
+# Area 51 (SLES-00578)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Area%2051%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always have bombs]
+80022156 1000
+8001AB02 2400
+
+[Hit enemies anywhere]
+8001AF52 1000
+
+[Infinite lives]
+8001C360 0000
+
+[Infinite shots]
+8001BA6C 0000
+
+[Start a new game with 10 lives]
+8006D8D2 000A
+
+[Start a new game with 20 shots]
+8001CC38 0014
+
+[Unlimited bombs]
+8001AB50 0000
+
+[Untouchable]
+8002CF16 2400

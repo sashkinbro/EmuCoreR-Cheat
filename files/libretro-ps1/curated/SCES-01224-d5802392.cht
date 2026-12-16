@@ -1,0 +1,27 @@
+# Blasto (SCES-01224)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Blasto%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+D0047456 1C40
+80047456 2400
+
+[Invincible]
+301F160C 0001
+
+[Jump in midair]
+D004052A 1440
+8004052A 1000
+D0040566 1840
+80040566 2400
+D0040576 1440
+80040576 2400
+
+[Moonjump]
+D00438AA 2442
+800438A8 0000
+D0043D1E 2442
+80043D1C 0000

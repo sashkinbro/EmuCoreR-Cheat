@@ -1,0 +1,35 @@
+# Formula 1 97 (SLES-00859)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Formula%201%2097%20%28Europe%29%20%28Rev%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[DRIVERONE to JACQUES]
+800127BA 414A
+800127BC 5143
+800127BE 4555
+800127C0 0053
+800127C2 0000
+
+[WILLIAMS to VILLENEUVE]
+800127AC 4956
+800127AE 4C4C
+800127B0 4E45
+800127B2 5545
+800127B4 4556
+
+[Arcade Mode Only - Always First Place]
+800CB998 0101
+800552C0 0000
+800552C2 0000
+800552C4 0000
+800552C6 0000
+
+[Grand Prix Mode Only - Always First Place]
+800D5D40 0101
+8005EEC8 0000
+8005EECA 0000
+8005EECC 0000
+8005EECE 0000

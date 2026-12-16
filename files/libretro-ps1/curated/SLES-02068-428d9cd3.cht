@@ -1,0 +1,66 @@
+# Star Trek - Invasion (SLES-02068)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Trek%20-%20Invasion%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All missions complete]
+8005BE34 FFFF
+8005BE36 3FFF
+
+[All multiplayer complete]
+3005BE36 001F
+
+[All secondary weapons]
+8011B138 0009
+8011B190 0009
+8011B1E8 0009
+8011B1BC 0009
+8011B164 0009
+8011B214 0009
+
+[Infinate decoy craft]
+8011B298 0001
+
+[Infinite 1st secondary weapon]
+8011B0E0 0063
+
+[Infinite 2nd secondary weapon]
+8011B10C 0063
+
+[Infinite 3rd secondary weapon]
+80116138 0063
+
+[Infinite hull]
+8005FE84 00F5
+
+[Infinite hull II]
+8006015C 03E8
+
+[Infinite hull missions 10a, 13c and 14a]
+8005FD18 7530
+
+[Infinite propulsion power]
+8005BF94 1320
+
+[Infinite shield Typhon (Deadspace, The bigger they are: Part 2)]
+801E2A22 FFFF
+
+[Infinite stun missiles]
+8011B26C 0001
+8011B240 0001
+
+[Infinite weapon power]
+8005BF98 FF00
+
+[Max score and rank : Elite Pilot]
+8005BDB0 E0FF
+8005BDB2 05FF
+
+[No overheating Typhon]
+8011E5FE 0000
+
+[Unlock all missions]
+8005BE30 FFFF
+8005BE32 3FFF

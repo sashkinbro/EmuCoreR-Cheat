@@ -1,0 +1,119 @@
+# X-Men - Mutant Academy (SLES-02865)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-Men%20-%20Mutant%20Academy%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Everythings unlocked]
+50000302 0000
+800BCCE4 FFFF
+
+[Hit anywhere (both players)]
+80018F0E 1000
+
+[Infinite counter attacks (both players)]
+80017828 0000
+
+[Infinite time]
+D009DA60 005A
+8009DA60 0063
+
+[Hyper Mode - Off (Press Select)]
+D00956AC 0001
+800657AE 2A00
+
+[Hyper Mode - On (Press L2)]
+D00956AC 0100
+800657AE 8F82
+
+[P1 - 25% health]
+D009FDD4 B400
+8009FDD4 2D00
+
+[P1 - 50% health]
+D009FDD4 B400
+8009FDD4 5A00
+
+[P1 - 75% health]
+D009FDD4 B400
+8009FDD4 8700
+
+[P1 - Infinite health (ROM-Version 2.2 or higher required)]
+50000202 0000
+8009FDD4 BB80
+
+[P1 - Infinite stringed super meter]
+8009FEB2 1E00
+
+[P1 - Infinite super meter]
+8009FEB0 1400
+
+[P1 - Infinite X-treme super meter]
+8009FEB4 2A00
+
+[P1 - Never loses]
+800A0474 0000
+
+[P1 - No counter-attacks]
+3009FEB8 0003
+
+[P1 - No stringed super meter]
+8009FEB2 0000
+
+[P1 - No super meter]
+8009FEB0 0000
+
+[P1 - No X-treme super meter]
+8009FEB4 0000
+
+[P1 - Sudden Death]
+D109FDD4 B400
+8009FDD4 0000
+
+[P2 - 25% health]
+D00A03A8 B400
+800A03A8 2D00
+
+[P2 - 50% health]
+D00A03A8 B400
+800A03A8 5A00
+
+[P2 - 75% health]
+D00A03A8 B400
+800A03A8 8700
+
+[P2 - Infinite counter-attacks]
+300A048C 0000
+
+[P2 - Infinite health (ROM-Version 2.2 or higher required)]
+50000202 0000
+800A03A8 BB80
+
+[P2 - Infinite stringed super meter]
+800A0486 1E00
+
+[P2 - Infinite super meter]
+800A0484 1400
+
+[P2 - Infinite X-treme super meter]
+800A0488 2A00
+
+[P2 - Never loses]
+8009FEA0 0000
+
+[P2 - No counter-attacks]
+300A048C 0003
+
+[P2 - No stringed super meter]
+800A0486 0000
+
+[P2 - No super meter]
+800A0484 0000
+
+[P2 - No X-treme super meter]
+800A0488 0000
+
+[P2 - Only needs 1 win]
+D00A0474 0000
+300A0474 0001

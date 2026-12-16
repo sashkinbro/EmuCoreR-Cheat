@@ -1,0 +1,24 @@
+# Parasite Eve II (SLES-02561, SLES-12561)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Parasite%20Eve%20II%20%28Spain%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite 5'56 mm Rifle Ammo (Disc 1)]
+30073B79 0063
+
+[Infinite 5'56 mm Rifle Ammo (Disc 2)]
+30073BA1 0063
+
+[Infinite 9mm Ammo (Disc 1)]
+30073BE9 0063
+
+[Infinite 9mm Hydra Ammo (Disc 1)]
+30073B09 0063
+
+[Infinite 9mm Hydra Ammo (Disc 2)]
+30073B11 0063
+
+[Infinite Granadas Ammo]
+30073B51 0063

@@ -1,0 +1,145 @@
+# Forsaken (SLES-01087)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Forsaken%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[15 Kristalle]
+300CD141 000F
+
+[45 Groups]
+800CD13C FFFF
+
+[Goldene Powerpacks]
+800869B8 7FF0
+
+[One shot to destroy enemies (Set 1)]
+800EF854 0000
+800EF856 0000
+800EF988 0000
+800EF98A 0000
+800EFABC 0000
+800EFABE 0000
+800EFBF0 0000
+800EFBF2 0000
+800EFD24 0000
+800EFD26 0000
+800EFE58 0000
+800EFE5A 0000
+800EFF8C 0000
+800EFF8E 0000
+
+[One shot to destroy enemies (Set 2)]
+800F00C0 0000
+800F00C2 0000
+800F01F4 0000
+800F01F6 0000
+800F0328 0000
+800F032A 0000
+800F045C 0000
+800F045E 0000
+800F0590 0000
+800F0592 0000
+800F06C4 0000
+800F06C6 0000
+800F07F8 0000
+800F07FA 0000
+
+[One shot to destroy enemies (Set 3)]
+800F0928 0000
+800F092C 0000
+800F0A60 0000
+800F0A62 0000
+800F0B94 0000
+800F0B96 0000
+800F0CC8 0000
+800F0CCA 0000
+800F0DFC 0000
+800F0DFE 0000
+800F0F30 0000
+800F0F32 0000
+800F1064 0000
+800F1066 0000
+
+[One shot to destroy enemies (Set 4)]
+800F1198 0000
+800F119A 0000
+800F12CC 0000
+800F12CE 0000
+800F1400 0000
+800F1402 0000
+800F1534 0000
+800F1536 0000
+800F166C 0000
+800F166E 0000
+800F179C 0000
+800F179E 0000
+800F18D0 0000
+800F18D2 0000
+
+[One shot to destroy enemies (Set 5)]
+800F1A04 0000
+800F1A06 0000
+800F1B38 0000
+800F1B3A 0000
+800F1C6C 0000
+800F1C6E 0000
+800F1DA0 0000
+800F1DA2 0000
+800F1ED4 0000
+800F1ED6 0000
+800F2008 0000
+800F200A 0000
+
+[Kanonen Codes - Beamlaser]
+800869D4 0001
+80086992 0000
+
+[Kanonen Codes - Orbit Pulsar]
+800869BE 0001
+
+[Kanonen Codes - Pulsar]
+8008698C 8000
+
+[Kanonen Codes - Pyrolite]
+300869D3 0001
+8008698E 8000
+
+[Kanonen Codes - Susskanone]
+80086990 8000
+
+[Kanonen Codes - Tranpulse]
+300869D1 0001
+8008698C 8000
+
+[Kanonen Codes - Trojax]
+300869D2 0001
+8008698C 8000
+
+[Raketen Codes - Gravgon]
+300869DC 000F
+
+[Raketen Codes - MRW]
+300869DD 000F
+
+[Raketen Codes - Mug]
+800869D6 0F07
+
+[Raketen Codes - Quantum-M]
+300869E1 000F
+
+[Raketen Codes - Raketen-M]
+300869E0 000F
+
+[Raketen Codes - Scatter]
+300869DA 000F
+
+[Raketen Codes - Schwebe-M]
+800869DE 000F
+
+[Raketen Codes - Solaris]
+800869D8 000F
+
+[Raketen Codes - Titan]
+300869DB 000F

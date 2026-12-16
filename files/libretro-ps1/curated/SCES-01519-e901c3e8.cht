@@ -1,0 +1,14 @@
+# Disney Tarzan (SCES-01519)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%20Tarzan%20%28Spain%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Energia Infinita]
+800A6638 0120
+800A675A 0120
+801FC800 0160
+801FC818 0160
+801FDC18 0160
+801FDC30 0160

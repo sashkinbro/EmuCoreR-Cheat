@@ -1,0 +1,56 @@
+# Walt Disney World Quest - Magical Racing Tour (SLES-02733)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Walt%20Disney%20World%20Quest%20-%20Magical%20Racing%20Tour%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Driving against walls or objects doesn't decrease speed]
+8005FA16 1000
+8005FC66 2400
+8006000A 1000
+
+[Jump in midair]
+8005CFEA 2400
+
+[One lap to finish the race]
+8004E1C8 0001
+
+[Opponents don't move]
+8003AC2C 2000
+8003AC2E 0800
+80008000 0130
+80008002 8E04
+80008004 8009
+80008006 3C1B
+80008008 E270
+8000800A 277B
+8000800C 0002
+8000800E 109B
+80008014 0000
+80008016 2404
+80008018 EB0D
+8000801A 0800
+
+[PAL2NTSC]
+8007BB00 0000
+
+[Press Select for debug menu - alternative code]
+8001AA0A 1000
+
+[Press Select for debug menu - Ported from Punk7890's code]
+8001AA1E 2400
+
+[Skip intro videos]
+50001202 0000
+80077040 0000
+
+[Skip logos]
+30076F79 0000
+30076FA1 0000
+30076FC9 0000
+30076FF1 0000
+30077019 0000
+
+[Y-Fix]
+800683A4 0000

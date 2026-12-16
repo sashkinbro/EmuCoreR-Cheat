@@ -1,0 +1,95 @@
+# Silent Bomber (SLES-02990)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Silent%20Bomber%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alle Partikel nehmen zu]
+D005C224 FFFF
+8005C224 0001
+
+[Habe E-Chips (Drücke L1 & L2 & R1 & R2) (GameBuster-Version 2.0 oder höher benötigt)]
+D00DB0A2 F0FF
+300DAD1D 0063
+
+[Habe Napalm-Partikel (Drücke L1 & L2 & R1 & R2) (GameBuster-Version 2.0 oder höher benötigt)]
+D00DB0A2 F0FF
+300DAD1A 0021
+
+[Habe Paralyse-Partikel (Drücke L1 & L2 & R1 & R2) (GameBuster-Version 2.0 oder höher benötigt)]
+D00DB0A2 F0FF
+300DAD1C 0021
+
+[Habe Schwerkraft-Partikel (Drücke L1 & L2 & R1 & R2) (GameBuster-Version 2.0 oder höher benötigt)]
+D00DB0A2 F0FF
+300DAD1B 0021
+
+[PAL2NTSC]
+800B7CF4 0000
+
+[Spielzeit eingefroren]
+D10DAC08 0000
+30074ECE 0000
+
+[Stoppuhr eingefroren (Mission 13)]
+D00B8B3E 000E
+800EBF34 0000
+D00B8B3E 000E
+800EBF36 0000
+
+[Unendlich Schild]
+D00E7EEE A4E3
+300E7EEC 0000
+
+[Y-Fix]
+800844C8 0000
+
+[Charaktere freigeschaltet - Benoit]
+800DAC18 07FF
+
+[Charaktere freigeschaltet - Blue Mist]
+300DAC18 007F
+
+[Charaktere freigeschaltet - Clod]
+300DAC18 0003
+
+[Charaktere freigeschaltet - Fire OX]
+300DAC18 0007
+
+[Charaktere freigeschaltet - Gunner]
+300DAC18 000F
+
+[Charaktere freigeschaltet - John]
+800DAC18 01FF
+
+[Charaktere freigeschaltet - Mercury]
+800DAC18 03FF
+
+[Charaktere freigeschaltet - Neko Tank]
+800DAC18 0FFF
+
+[Charaktere freigeschaltet - PL 2313]
+300DAC18 00FF
+
+[Charaktere freigeschaltet - Samurai]
+300DAC18 003F
+
+[Charaktere freigeschaltet - Solid Hunter]
+300DAC18 001F
+
+[Max Tuning - Bomben]
+D0023A38 0001
+30023A38 0006
+
+[Max Tuning - Reichweite]
+D0023B0C 0001
+30023B0C 0006
+
+[Max Tuning - Schild]
+D0023BE0 0001
+30023BE0 0006
+
+[VR Arena - Unendlich Vitalität P1]
+801DEC40 0000
+801DEC42 0000

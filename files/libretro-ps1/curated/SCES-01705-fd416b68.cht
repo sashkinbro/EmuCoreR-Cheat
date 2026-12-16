@@ -1,0 +1,24 @@
+# Dragon Valor (SCES-01705)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dragon%20Valor%20%28Europe%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite HP]
+8008A8CE 0064
+8008A8D0 0064
+
+[Infinite MP]
+80029C10 0000
+80029C12 0000
+
+[Max STR]
+8008A8D6 03E7
+
+[Max DEF]
+8008A8D8 03E7
+
+[Max VAL]
+D00A30F0 0001
+800A30F0 270F

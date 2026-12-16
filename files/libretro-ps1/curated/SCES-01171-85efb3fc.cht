@@ -1,0 +1,102 @@
+# Wild Arms (SCES-01171)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wild%20Arms%20%28France%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[00:00 Time]
+800DE7B8 0000
+800DE7BA 0000
+
+[Always In Water]
+8010FE94 0012
+
+[Always Leave Footprints]
+800D31DC 0052
+
+[Autoskip Dialogues]
+D011E320 0003
+E111E3CC 0000
+800DE5EA FFFF
+
+[Buy Even Without Gella (Credits To luc-ita For PAL-I Version)]
+800A9066 2400
+800A91E6 1000
+8005119A 1000
+
+[Enable 'Map' Option Under Config]
+3005F348 0001
+
+[Have All Items (Infinite)]
+C0000CF2 3C02
+5000FF01 0001
+300DE92C 0000
+5000FF01 0000
+300DEA2C 00FF
+
+[Hitting Walls Makes You Fly Away]
+80110088 0033
+D30DE8A8 0000
+D20DE8A8 EDDD
+30110084 0002
+
+[Infinite Gella]
+800DEBBC FFFF
+800DEBBE 7FFF
+
+[Instantly Catch Gem In Heaven Corridor]
+C00DE7BE 003E
+80113D84 07FC
+80113E24 08FC
+80113EC4 09FC
+
+[No Bounce Back When Hitting Walls]
+E0110084 0001
+30110084 0002
+
+[No Random Battles (Credits To luc-ita For PAL-I Version)]
+80064D36 2400
+80064D3E 2400
+
+[Turn While Running]
+E0110068 0001
+80110068 FF00
+
+[Unlimited Bombs In Each Screen]
+800D31E0 0000
+
+[Walk Faster (Credits To luc-ita For PAL-I Version)]
+300D31B7 0004
+
+[Walk Much Faster (Credits To luc-ita For PAL-I Version)]
+300D31B7 0008
+
+[In-Battle - 1 Hit Kill (Disintegration Effect)]
+80084F16 2400
+
+[In-Battle - Cecilia - Force Meter Always Full]
+D10D3456 FFFF
+8016632C 0064
+
+[In-Battle - Dummy Doll Always Active]
+8008236E 2400
+
+[In-Battle - Jack - Force Meter Always Full]
+D10D3456 FFFF
+80166154 0064
+
+[In-Battle - Kill An Enemy To Get Max EXP (Credits To luc-ita For PAL-I Version)]
+80045B7E 2400
+
+[In-Battle - Kill An Enemy To Get Max Gella (Credits To luc-ita For PAL-I Version)]
+8007449E 2400
+
+[In-Battle - No Damage & 1 Hit Kill (Credits To luc-ita For PAL-I Version)]
+80085482 2400
+80080232 1000
+80073906 2400
+
+[In-Battle - Rudy - Force Meter Always Full]
+D10D3456 FFFF
+80165F7C 0064

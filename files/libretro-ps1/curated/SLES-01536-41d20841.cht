@@ -1,0 +1,34 @@
+# Poy Poy 2 (SLES-01536)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Poy%20Poy%202%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D0052CD0 0010
+80052CD0 FFFC
+D0067F3C 0001
+80067F3C 0000
+
+[Inf. Play Time]
+800A9C08 750F
+
+[Max Speed P1]
+800AC894 00FF
+
+[Max Speed P2]
+800AC8AC 00FF
+
+[Max Speed P3]
+800AC8C4 00FF
+
+[Max Speed P4]
+800AC8DC 00FF
+
+[Unlimited Energy P3]
+800AC8C0 03E7
+
+[Unlimited Energy P4]
+800AC8D8 03E7

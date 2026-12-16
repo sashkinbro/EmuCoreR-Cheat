@@ -1,0 +1,410 @@
+# Street Fighter EX2 Plus (SLES-02598)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20EX2%20Plus%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 fight won (Press L1 & L2 & Select)]
+D01EF3E2 FAFE
+301E6F26 0001
+
+[1 fight won (Press L1 & L2 & Select) (Alt)]
+D01EF404 FAFE
+301E6F27 0001
+
+[All attacks hurt P1]
+801AA77C 801E
+801AA77E 3C10
+801AA784 8878
+801AA786 3610
+
+[All attacks hurt P2]
+801AA77C 801E
+801AA77E 3C10
+801AA784 A0F4
+801AA786 3610
+
+[All moves complete (Training Mode)]
+50001802 0000
+801F5778 FFFF
+50001802 0000
+80128046 FFFF
+
+[Decrease battle time (Press L1 & L2 & R1 & R2)]
+D01EF3E2 F0FF
+30103FB0 0001
+
+[Everything unlocked]
+801F57B6 FFFF
+801F57B8 FFFF
+801F57BC FFFF
+
+[Excel Break & Satellite Fall unlocked]
+301EF3C9 0001
+
+[Fading Sonic Booms]
+80031C9E 2400
+
+[Full SuperCombo-gauge]
+301EA025 0096
+
+[Full SuperCombo-gauge (Alt)]
+301EB8A1 0096
+
+[Garuda, Shadow Geist, Kairi & Hayate unlocked]
+801F57B0 FFFF
+301F57B3 00F0
+
+[Guile has different Sonic Booms]
+80031ABE 2400
+
+[Health decreases over time]
+D0104060 000C
+80104064 200A
+D0104060 000C
+80104066 0C00
+80008028 A024
+8000802A 928D
+80008030 FFFC
+80008032 25AD
+80008034 0002
+80008036 05A1
+80008038 A024
+8000803A A28D
+8000803C A024
+8000803E A280
+80008040 0008
+80008042 03E0
+80008046 2000
+
+[Hit anywhere]
+80142146 3C00
+
+[HyperMode]
+D019EDAC 002A
+8019EDAE 3C00
+
+[Infinite battle time]
+80103FAC 0000
+80103FAE 0000
+
+[Infinite Excel-time (alternate)]
+D019EA7C 17E6
+8019EA7E 3C00
+
+[Infinite Excel-time (Press R1 & R2 & Select)]
+D01EF3E2 F5FE
+801F38D0 0000
+D01EF3E2 F5FE
+801F38D2 0000
+
+[Infinite health P1 & P2]
+801AACF8 0000
+801AACFA 0000
+
+[Infinite time to select character]
+D00B0036 0682
+300B0037 0007
+
+[Invincible (Except throws)]
+801EA152 0000
+
+[Invincible (Except throws) (Alt)]
+801E88D6 0000
+
+[Invincible and players can walk through each other]
+801EB8A6 0101
+
+[Kairi can do Shouki-Hatsudou more than one time in a round (Always has 'flamed' hands)]
+801E9F90 0000
+
+[Kairi can do Shouki-Hatsudou more than one time in a round (Always has 'flamed' hands) (Alt)]
+801EB80C 0000
+
+[Kairi can't do Shouki-Hatsudou (Never has 'flamed'hands)]
+801E9F90 0001
+
+[Kairi can't do Shouki-Hatsudou (Never has 'flamed'hands) (Alt)]
+801EB80C 0001
+
+[Maniac mode unlocked]
+301EF3C8 0001
+
+[Max score]
+801E9E3C 967F
+801E9E3E 0098
+
+[Never won]
+301E6F26 0000
+
+[Never won (Alt)]
+301E6F27 0000
+
+[No charge needed for special moves]
+801A5D16 2400
+
+[No SuperCombo-gauge]
+301EA025 0000
+
+[No SuperCombo-gauge (Alt)]
+301EB8A1 0000
+
+[P1's wins count for P2]
+80108B74 0007
+80108B76 1000
+
+[P2's wins count for P1]
+80108B74 0001
+80108B76 1000
+
+[PAL2NTSC]
+801E5008 0000
+
+[Players can do all moves in mid air]
+801AE412 2400
+801AE492 2400
+801AE512 2400
+
+[Sharon always has bullet loaded]
+801E9F78 0001
+
+[Special 1 (Press R1 & Up)]
+D01F5AC4 1008
+801EA022 0013
+D01F5AC4 1008
+801EA026 0000
+
+[Special 1 (Press R1 & Up) (Alt)]
+D01F5AC6 1008
+801EB89E 0013
+D01F5AC6 1008
+801EB8A2 0000
+
+[Special 10 (Press R1 & R2 & Right)]
+D01F5AC4 200A
+801EA022 0013
+D01F5AC4 200A
+801EA026 0900
+
+[Special 10 (Press R1 & R2 & Right) (Alt)]
+D01F5AC6 200A
+801EB89E 0013
+D01F5AC6 200A
+801EB8A2 0900
+
+[Special 11 (Press R1 & R2 & Down)]
+D01F5AC4 400A
+801EA022 0013
+D01F5AC4 400A
+801EA026 0A00
+
+[Special 11 (Press R1 & R2 & Down) (Alt)]
+D01F5AC6 400A
+801EB89E 0013
+D01F5AC6 400A
+801EB8A2 0A00
+
+[Special 12 (Press R1 & R2 & Left)]
+D01F5AC4 800A
+801EA022 0013
+D01F5AC4 800A
+801EA026 0B00
+
+[Special 12 (Press R1 & R2 & Left) (Alt)]
+D01F5AC6 800A
+801EB89E 0013
+D01F5AC6 800A
+801EB8A2 0B00
+
+[Special 13 (Press R1 & R2 & L1)]
+D01F5AC4 000E
+801EA022 0013
+D01F5AC4 000E
+801EA026 0C00
+
+[Special 13 (Press R1 & R2 & L1) (Alt)]
+D01F5AC6 000E
+801EB89E 0013
+D01F5AC6 000E
+801EB8A2 0C00
+
+[Special 14 (Press R1 & R2 & L1 & Up)]
+D01F5AC4 100E
+801EA022 0013
+D01F5AC4 100E
+801EA026 0D00
+
+[Special 14 (Press R1 & R2 & L1 & Up) (Alt)]
+D01F5AC6 100E
+801EB89E 0013
+D01F5AC6 100E
+801EB8A2 0D00
+
+[Special 15 (Press R1 & R2 & L1 & Right)]
+D01F5AC4 200E
+801EA022 0013
+D01F5AC4 200E
+801EA026 0E00
+
+[Special 15 (Press R1 & R2 & L1 & Right) (Alt)]
+D01F5AC6 200E
+801EB89E 0013
+D01F5AC6 200E
+801EB8A2 0E00
+
+[Special 2 (Press R1 & Right)]
+D01F5AC4 2008
+801EA022 0013
+D01F5AC4 2008
+801EA026 0100
+
+[Special 2 (Press R1 & Right) (Alt)]
+D01F5AC6 2008
+801EB89E 0013
+D01F5AC6 2008
+801EB8A2 0100
+
+[Special 3 (Press R1 Down)]
+D01F5AC4 4008
+801EA022 0013
+D01F5AC4 4008
+801EA026 0200
+
+[Special 3 (Press R1 Down) (Alt)]
+D01F5AC6 4008
+801EB89E 0013
+D01F5AC6 4008
+801EB8A2 0200
+
+[Special 4 (Press R1 & Left)]
+D01F5AC4 8008
+801EA022 0013
+D01F5AC4 8008
+801EA026 0300
+
+[Special 4 (Press R1 & Left) (Alt)]
+D01F5AC6 8008
+801EB89E 0013
+D01F5AC6 8008
+801EB8A2 0300
+
+[Special 5 (Press R2 & Up)]
+D01F5AC4 1002
+801EA022 0013
+D01F5AC4 1002
+801EA026 0400
+
+[Special 5 (Press R2 & Up) (Alt)]
+D01F5AC6 1002
+801EB89E 0013
+D01F5AC6 1002
+801EB8A2 0400
+
+[Special 6 (Press R2 & Right)]
+D01F5AC4 2002
+801EA022 0013
+D01F5AC4 2002
+801EA026 0500
+
+[Special 6 (Press R2 & Right) (Alt)]
+D01F5AC6 2002
+801EB89E 0013
+D01F5AC6 2002
+801EB8A2 0500
+
+[Special 7 (Press R2 & Down)]
+D01F5AC4 4002
+801EA022 0013
+D01F5AC4 4002
+801EA026 0600
+
+[Special 7 (Press R2 & Down) (Alt)]
+D01F5AC6 4002
+801EB89E 0013
+D01F5AC6 4002
+801EB8A2 0600
+
+[Special 8 (Press R2 & Left)]
+D01F5AC4 8002
+801EA022 0013
+D01F5AC4 8002
+801EA026 0700
+
+[Special 8 (Press R2 & Left) (Alt)]
+D01F5AC6 8002
+801EB89E 0013
+D01F5AC6 8002
+801EB8A2 0700
+
+[Special 9 (Press R1 & R2 & Up)]
+D01F5AC4 100A
+801EA022 0013
+D01F5AC4 100A
+801EA026 0800
+
+[Special 9 (Press R1 & R2 & Up) (Alt)]
+D01F5AC6 100A
+801EB89E 0013
+D01F5AC6 100A
+801EB8A2 0800
+
+[Start on last stage]
+D01E6F2E 0000
+801E6F2E 0006
+
+[SuddenDeath]
+301EA024 0000
+
+[Toggle between PAL / NTSC mode (Press Select)]
+D0130B20 F444
+80130B24 1D7C
+D0130B20 F444
+80130B26 0C00
+800075F0 0010
+800075F2 901A
+800075F8 0010
+800075FA 1740
+800075FC FFFF
+800075FE 275A
+80007600 801E
+80007602 3C08
+80007604 0001
+80007606 2402
+80007608 5008
+8000760A 8102
+8000760C 0100
+8000760E 30C6
+80007610 0009
+80007612 10C0
+80007618 0004
+8000761A 1040
+8000761E 2400
+80007620 1021
+80007622 0000
+80007624 0004
+80007626 1000
+80007628 5008
+8000762A A102
+8000762C 0002
+8000762E 10C0
+80007630 0001
+80007632 2404
+80007634 5008
+80007636 A104
+80007638 0007
+8000763A 341A
+8000763C 0010
+8000763E A01A
+80007640 0008
+80007642 03E0
+80007646 2400
+
+[Typhoon Affect Spark Sonic Booms]
+80031042 2400
+
+[VS Bison II unlocked]
+301EF3CA 0001
+
+[Y-Fix]
+801C37AC 0000

@@ -1,0 +1,26 @@
+# World Championship Snooker (SLES-02196)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/World%20Championship%20Snooker%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always score a 147 break every shot]
+8013732C 0093
+
+[Enable easy win P1]
+D013597E 0000
+8013597E 00C8
+
+[Enable easy win P2]
+D0135980 0000
+80135980 00C8
+
+[P1 has minimum shot power]
+80135EF6 0016
+
+[P2 has minimum shot power]
+80135EFA 0016
+
+[The referee calls the points for each in idual ball that's potted during a break]
+8013732C 0000

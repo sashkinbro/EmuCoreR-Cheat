@@ -1,0 +1,84 @@
+# Croc - Legend of the Gobbos (SLES-00593)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Croc%20-%20Legend%20of%20the%20Gobbos%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Credits Option (Main Menu)]
+30074B40 0001
+
+[Each Gobbo also gives 1 diamond and 1 life]
+80044866 2400
+8004486E 2400
+80044876 2400
+8004487E 2400
+8004488A 2400
+80044892 2400
+800448AA 2400
+800448C2 2400
+800448E2 2400
+
+[Level Select Option (Main Menu)]
+30074B40 0002
+
+[Moonjump]
+8002D8FA AC82
+D0074B56 0080
+8002D8FA 2400
+D0074B56 0081
+8002D8FA 2400
+D0074B56 0082
+8002D8FA 2400
+D0074B56 0084
+8002D8FA 2400
+D0074B56 0088
+8002D8FA 2400
+
+[Move in mid-air]
+D0074B56 0040
+8002D982 1440
+D0074B56 0040
+8002D996 1040
+D0074B56 0080
+8002D982 2400
+D0074B56 0080
+8002D996 1000
+
+[Music Player Option (Audio Options)]
+30075318 0001
+
+[No crystal loss when hit]
+8004494A 1000
+8002C102 1000
+
+[Skip warning image and logos]
+D0100D78 15A6
+80100D78 0372
+D0100D7A 0C04
+80100D7A 0804
+D0100000 575C
+80100000 0000
+
+[Take gems, crystals, Gobbos and hit enemies anywhere]
+80044BAA 2400
+80010BCC 8000
+80010BCE 8000
+80008000 0174
+80008002 8E02
+80008004 8008
+80008006 3C01
+80008008 C300
+8000800A 2421
+8000800C 0008
+8000800E 8E1B
+80008010 0003
+80008012 1761
+80008014 0000
+80008016 0000
+80008018 B37D
+8000801A 0800
+8000801C 0000
+8000801E 0000
+80008020 B385
+80008022 0800

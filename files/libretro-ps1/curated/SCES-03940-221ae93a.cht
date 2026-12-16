@@ -1,0 +1,67 @@
+# Disney Il Pianeta del Tesoro (SCES-03940)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%20Il%20Pianeta%20del%20Tesoro%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 lap to complete the race - race 1]
+E00EE4C4 0001
+300EE4C4 0006
+
+[255 Pieces of the treasure]
+300C49A0 00FF
+
+[Invincible]
+8007D03A 1000
+
+[Jump in midair]
+80041DC0 0000
+80041DF4 0000
+80041C0C 0000
+8004217C 0000
+
+[Jump in midair with overboard - race 1]
+D00DFD8A A603
+800DFD8A A600
+
+[Open the gate without the need of coins - level 1]
+D00E9F1A 1040
+800E9F1A 1000
+
+[Open the gate without the need of coins - level 3]
+D00ECE32 1040
+800ECE32 1000
+
+[Skip Disney logo]
+D00D98E6 0C01
+800D98E6 2400
+
+[Skip initial movie]
+D00D994A 0C01
+800D994A 2400
+
+[Skip Magenta logo]
+D00D98FE 0C01
+800D98FE 2400
+
+[Skip Sony logo]
+D00D9802 0C03
+800D9802 2400
+
+[Skip the game-starting movie and all intermediate movies]
+8001B42E 2400
+
+[Skip title logo after the other logos]
+D00D992A 0C03
+800D992A 2400
+
+[Stop timer - race 1]
+D00E377C FFFF
+800E377C 0000
+
+[Take objects anywhere]
+80078B6A 2400
+80078B56 2400
+8007A1EA 2400
+8007A126 1000

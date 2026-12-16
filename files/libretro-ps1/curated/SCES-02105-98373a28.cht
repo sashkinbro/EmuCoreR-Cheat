@@ -1,0 +1,119 @@
+# CTR - Crash Team Racing (SCES-02105)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/CTR%20-%20Crash%20Team%20Racing%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto drive]
+D0058FBC 0018
+80058FBA 27BD
+D0058FBC 0018
+80058FB8 FFE0
+D0096E8A BFFE
+80058FBA 0800
+D0096E8A BFFE
+80058FB8 5C60
+
+[Enter the Spyro 2 demo as soon as you choose a language]
+D00AD30A 1440
+800AD30A 2400
+D00AD31A 1040
+800AD31A 2400
+D00AD382 0480
+800AD382 1000
+
+[One lap to finish races]
+30098C13 0001
+
+[Opponents don't move]
+D001409A 1464
+8001409A 1000
+D00140B6 1840
+800140B6 2400
+
+[Press L1+X To Finish The Match]
+D0096E8A BBFF
+E0096EDA 0040
+E1096EDB 0040
+30096EDA 0060
+D0096E8A BBFF
+E0096EDA 0008
+E1096EDB 0040
+30096EDA 0028
+D0096E8A BBFF
+E0096EDA 0000
+E1096EDB 0040
+30096EDA 0020
+D0096E8A BBFF
+E0096EDA 0002
+E1096EDB 0040
+30096EDA 0022
+D0096E8A BBFF
+30099458 0092
+
+[Race alone]
+8003B49E 1000
+
+[Race time always zero]
+D0035416 AEA2
+80035416 AEA0
+
+[Spyro 2 Demo - Flying power lasts much longer - Magma Cone]
+D0076E86 8E44
+80076E86 3C04
+
+[Spyro 2 Demo - Invulnerable]
+D0028432 1040
+80028432 1000
+D0027F3A 1082
+80027F3A 1000
+
+[Spyro 2 Demo - Jump higher]
+D00321B4 1080
+800321B4 2080
+
+[Spyro 2 Demo - Jump much higher]
+D00321B4 1080
+800321B4 2480
+
+[Spyro 2 Demo - Kill a Lava Monster to complete the mission - Magma Cone]
+D0079B46 AC23
+80079B46 AC20
+
+[Spyro 2 Demo - Pay Moneybags even without having gems]
+D0036FC2 1040
+80036FC2 1000
+D00372EE 1440
+800372EE 2400
+
+[Spyro 2 Demo - Sparx gets gems anywhere - Colossus]
+D006F90A 1040
+8006F90A 2400
+D006F936 1040
+8006F936 2400
+D006F9AA 1040
+8006F9AA 2400
+D006F262 1040
+8006F262 2400
+
+[Spyro 2 Demo - Sparx gets gems anywhere - Magma Cone]
+D007003E 1040
+8007003E 2400
+D00706A2 1462
+800706A2 2400
+D00706BE 1040
+800706BE 2400
+D00706EA 1040
+800706EA 2400
+D0070706 0441
+80070706 2400
+D0070716 1040
+80070716 2400
+D007073A 144E
+8007073A 2400
+D007078A 1040
+8007078A 2400
+
+[Coco-Park - Alle Zeit-Kisten]
+301AFCAE 0028

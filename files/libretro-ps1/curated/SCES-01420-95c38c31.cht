@@ -1,0 +1,96 @@
+# Crash Bandicoot 3 - Warped (SCES-01420)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bandicoot%203%20-%20Warped%20%28Europe%2C%20Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always have Aku Aku mask]
+8006910C 0200
+8003ACE0 1D80
+8003ACE2 0800
+80007600 8007
+80007602 3C01
+80007604 90E8
+80007606 8C21
+80007608 019C
+8000760A 8422
+8000760C 0300
+8000760E 3403
+80007610 0002
+80007612 1043
+80007614 0200
+80007616 3403
+80007618 019C
+8000761A A423
+8000761C 0008
+8000761E 03E0
+
+[Have All Platinum Relics]
+80069364 FF00
+80069366 FFFF
+80069368 00FF
+8006936C FF00
+8006936E FFFF
+80069370 00FF
+
+[MoonJump]
+8001FA62 0064
+E0065D54 0040
+8001FA62 2400
+
+[Race 1 Hog Ride the enemies go a little ahead then don't move]
+D0065D2E EBFF
+8013B992 AEC2
+
+[Race 2 Road Crash the enemies go a little ahead then don't move]
+D0065D2E EBFF
+8015B552 AEC2
+
+[Race 3 Orange Asphalt the enemies go a little ahead then don't move]
+D0065D2E EBFF
+801D6BCE AEC2
+
+[Race 4 Area 51? (bonus) the enemies go a little ahead then don't move]
+D0065D2E EBFF
+801FCF66 AEC2
+
+[Start the game to access the Spyro demo]
+D00107F4 6918
+800107F4 6B68
+
+[Stop Timer (Time Trial Mode)]
+80038E54 1D5E
+80038E56 0800
+80007578 8007
+8000757A 3C01
+8000757C 9394
+8000757E 8C21
+80007580 0174
+80007582 A423
+80007584 0008
+80007586 03E0
+
+[SPYRO DEMO CODES** - Moonjump]
+D003C8AC FEEC
+8003C8AC FFFF
+
+[SPYRO DEMO CODES** - Take gems anywhere]
+D007C83E 9263
+8007C83E 2403
+D007C83C 0049
+8007C83C 0003
+D007ED6E 9263
+8007ED6E 2403
+D007ED6C 0049
+8007ED6C 0003
+
+[SPYRO DEMO CODES** - Walking on water, lava, etc.]
+D0054C84 0400
+80054C84 0000
+
+[Rings Of Power (Bonuslevel 30) - Place 1st]
+D00B45E4 0001
+800B45E4 001E
+D00B45E4 001E
+800B2430 1000

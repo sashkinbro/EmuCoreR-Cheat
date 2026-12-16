@@ -1,0 +1,46 @@
+# Firo & Klawd (SLES-00094)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Firo%20%26%20Klawd%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Firo - All weapons (ROM-Version 2.2 or higher required)]
+50000402 0000
+800D9316 3232
+
+[Firo - Bulletproof waistcoat]
+300D9364 0001
+
+[Firo - Tripleshots]
+300D9342 0032
+
+[Hyper Mode - Default (Press Select & R1 Pad 2)]
+D00D0898 F7FE
+800468CC 0001
+
+[Hyper Mode - Faster (Press Select & L1 Pad 2)]
+D00D0898 FBFE
+800468CC 0002
+
+[Hyper Mode - Much faster (Press Select & L2 Pad 2)]
+D00D0898 FEFE
+800468CC 0003
+
+[Klawd - All weapons (ROM-Version 2.2 or higher required)]
+50000402 0000
+800BE2D8 3232
+
+[Klawd - Bulletproof waistcoat]
+300BE324 0001
+
+[Klawd - Tripleshots]
+300BE302 0032
+
+[Walk Through Walls - Off (Press Select & Right Pad 2)]
+D00D0898 FFDE
+8004815E 0C01
+
+[Walk Through Walls - On (Press Select & Left Pad 2)]
+D00D0898 FF7E
+8004815E 3400

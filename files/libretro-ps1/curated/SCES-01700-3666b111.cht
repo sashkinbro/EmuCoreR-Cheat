@@ -1,0 +1,18 @@
+# This Is Football (SCES-01700)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/This%20Is%20Football%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Away team wins (Press L2 & R2 & R1)]
+D000E340 000B
+3010FC74 0000
+D000E340 000B
+3010FC76 0009
+
+[Home team wins (Press L2 & R2 & L1)]
+D000E340 0007
+3010FC74 0009
+D000E340 0007
+3010FC76 0000

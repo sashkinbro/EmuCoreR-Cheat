@@ -1,0 +1,48 @@
+# Disney Pippo Giochi Pazzi (SLES-03640)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%20Pippo%20Giochi%20Pazzi%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[A lot of time in the level with the car]
+D01EDF20 079E
+801EDF20 FFFF
+
+[A lot of time in the level with the dog]
+D00AD7AC 0384
+800AD7AC 270F
+
+[Have all of the objects to put in the paintings]
+80079664 0000
+80079666 0000
+80079668 0007
+8007966A 1447
+D01CBC5A F3FF
+80079664 0003
+D01CBC5A F3FF
+80079666 3402
+D01CBC5A F3FF
+80079668 0078
+D01CBC5A F3FF
+8007966A A4A2
+D01CBC5A FBFF
+80079664 0000
+D01CBC5A FBFF
+80079666 3402
+D01CBC5A FBFF
+80079668 0078
+D01CBC5A FBFF
+8007966A A4A2
+
+[MoonJump]
+E01CBC5B 00BF
+801F2872 0078
+
+[Skip video logos and initial movie]
+D004FBFE 0C01
+8004FBFE 2400
+
+[Stop timer level take the mole]
+D0067BC8 FFFF
+80067BC8 0000

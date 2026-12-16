@@ -1,0 +1,163 @@
+# Breakout - A Story of Bat Meets Ball...! (SLES-02854)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Breakout%20-%20A%20Story%20of%20Bat%20Meets%20Ball...%21%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D00E742C 0008
+800E7428 0000
+D00E742C 0008
+800E742A 0000
+
+[Y-Fix]
+D00DE420 0010
+300DE420 0000
+
+[Castle Area - Activate area icon]
+301EA680 0001
+
+[Castle Area - All levels completed & area character unlocked]
+301EA684 0001
+
+[Castle Area - Level 1 ranking - Superstar]
+301EA6A0 0001
+301EA6AC 0000
+
+[Castle Area - Level 2 ranking - Superstar]
+301EA6B4 0001
+301EA6C0 0000
+
+[Castle Area - Level 3 ranking - Superstar]
+301EA6C8 0001
+301EA6D4 0000
+
+[Castle Area - Level 4 ranking - Superstar]
+301EA6DC 0001
+301EA6E8 0000
+
+[Castle Area - Unlock all levels on map]
+301EA67C 0004
+
+[Factory Area - Activate area icon]
+301EA71C 0001
+
+[Factory Area - All levels completed & area character unlocked]
+301EA720 0001
+
+[Factory Area - Level 1 ranking - Superstar]
+301EA73C 0001
+301EA748 0000
+
+[Factory Area - Level 2 ranking - Superstar]
+301EA750 0001
+301EA75C 0000
+
+[Factory Area - Level 3 ranking - Superstar]
+301EA764 0001
+301EA770 0000
+
+[Factory Area - Level 4 ranking - Superstar]
+301EA778 0001
+301EA784 0000
+
+[Factory Area - Unlock all levels on map]
+301EA718 0004
+
+[Farm Area - Activate area icon]
+301EA5E4 0001
+
+[Farm Area - All levels completed & area character unlocked]
+301EA5E8 0001
+
+[Farm Area - Level 1 ranking - Superstar]
+301EA604 0001
+301EA610 0000
+
+[Farm Area - Level 2 ranking - Superstar]
+301EA618 0001
+301EA624 0000
+
+[Farm Area - Level 3 ranking - Superstar]
+301EA62C 0001
+301EA638 0000
+
+[Farm Area - Level 4 ranking - Superstar]
+301EA640 0001
+301EA64C 0000
+
+[Farm Area - Unlock all levels on map]
+301EA5E0 0004
+
+[Prison Area - All levels completed]
+301EA4B0 0001
+
+[Prison Area - Level 1 ranking - Superstar]
+301EA4CC 0001
+301EA4D8 0000
+
+[Prison Area - Level 2 ranking - Superstar]
+301EA4E0 0001
+301EA4EC 0000
+
+[Prison Area - Level 3 ranking - Superstar]
+301EA4F4 0001
+301EA500 0000
+
+[Prison Area - Level 4 ranking - Superstar]
+301EA508 0001
+301EA514 0000
+
+[Prison Area - Unlock all levels on map & art viewer]
+301EA4A8 0005
+
+[Pyramid Area - Activate area icon]
+301EA548 0001
+
+[Pyramid Area - All levels completed & area character unlocked]
+301EA54C 0001
+
+[Pyramid Area - Level 1 ranking - Superstar]
+301EA568 0001
+301EA574 0000
+
+[Pyramid Area - Level 2 ranking - Superstar]
+301EA57C 0001
+301EA588 0000
+
+[Pyramid Area - Level 3 ranking - Superstar]
+301EA590 0001
+301EA59C 0000
+
+[Pyramid Area - Level 4 ranking - Superstar]
+301EA5A4 0001
+301EA5B0 0000
+
+[Pyramid Area - Unlock all levels on map]
+301EA544 0004
+
+[Space Area - Activate area icon]
+301EA7B8 0001
+
+[Space Area - All levels completed & area character unlocked]
+301EA7BC 0001
+
+[Space Area - Level 1 ranking - Superstar]
+301EA7D8 0001
+301EA7E4 0000
+
+[Space Area - Level 2 ranking - Superstar]
+301EA7EC 0001
+301EA7F8 0000
+
+[Space Area - Level 3 ranking - Superstar]
+301EA800 0001
+301EA80C 0000
+
+[Space Area - Level 4 ranking - Superstar]
+301EA814 0001
+301EA820 0000
+
+[Space Area - Unlock all levels on map]
+301EA7B4 0004

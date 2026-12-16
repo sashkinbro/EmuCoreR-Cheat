@@ -1,0 +1,162 @@
+# Raiden Project, The (SLES-00051)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Raiden%20Project%2C%20The%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Raiden - Bonus At Max P1]
+8012F814 0063
+
+[Raiden - Bonus At Max P2]
+8012F844 0063
+
+[Raiden - Infinite Homing Missiles P1 (Press L2 & Left)]
+D012DE64 8001
+8012F810 0004
+
+[Raiden - Infinite Homing Missiles P2 (Press L2 & Left)]
+D012DEEC 8001
+8012F840 0004
+
+[Raiden - Infinite Nuclear Missiles P1 (Press L2 & R2)]
+D012DE64 0003
+8012F80E 0004
+
+[Raiden - Infinite Nuclear Missiles P2 (Press L2 & R2)]
+D012DEEC 0003
+8012F83E 0004
+
+[Raiden - Infinite Thermonukes P1 (Press R2 & Right)]
+D012DE64 2002
+8012F812 0009
+
+[Raiden - Infinite Thermonukes P2 (Press R2 & Right)]
+D012DEEC 2002
+8012F842 0009
+
+[Raiden - Max Laser P1 (Press R2 & Up)]
+D012DE64 1002
+8012F80C 0008
+
+[Raiden - Max Laser P2 (Press R2 & Up)]
+D012DEEC 1002
+8012F83C 0008
+
+[Raiden - Max Vulcan Cannon P1 (Press L2 & Up)]
+D012DE64 1001
+8012F80A 0008
+
+[Raiden - Max Vulcan Cannon P2 (Press L2 & Up)]
+D012DEEC 1001
+8012F83A 0008
+
+[Raiden - Never Continued P1]
+8013C5A4 0000
+
+[Raiden - Never Continued P2]
+8013C5AC 0000
+
+[Raiden - No Bombs Used P1]
+8013C560 0000
+
+[Raiden - No Bombs Used P2]
+8013C568 0000
+
+[Raiden - Start with High-Score P1]
+D012F820 0000
+8012F820 C350
+
+[Raiden - Start with High-Score P2]
+D012F850 0000
+8012F850 C350
+
+[Raiden II - Bonus At Max P1]
+800ECFA6 0063
+
+[Raiden II - Bonus At Max P2]
+800ECFE6 0063
+
+[Raiden II - Infinite Clusterbombs P1 (Press L2 & Down)]
+D00DFDE0 4001
+800ECF9C 0202
+
+[Raiden II - Infinite Clusterbombs P2 (Press L2 & Down)]
+D00F836C 4001
+800ECFDC 0202
+
+[Raiden II - Infinite Homing Missiles P1 (Press L2 & Left)]
+D00DFDE0 8001
+800ECF96 0004
+
+[Raiden II - Infinite Homing Missiles P2 (Press L2 & Left)]
+D00F836C 8001
+800ECFD6 0004
+
+[Raiden II - Infinite Nuclear Missiles P1 (Press R2 & Down)]
+D00DFDE0 4002
+800ECF94 0004
+
+[Raiden II - Infinite Nuclear Missiles P2 (Press R2 & Down)]
+D00F836C 4002
+800ECFD4 0004
+
+[Raiden II - Infinite Nuke Bombs P1 (Press L2 & R2 & Down)]
+D00DFDE0 4003
+800ECFA0 0003
+
+[Raiden II - Infinite Thermonukes P1 (Press R2 & Right)]
+D00DFDE0 2002
+800ECF9C 0101
+
+[Raiden II - Infinite Thermonukes P2 (Press R2 & Right)]
+D00F836C 2002
+800ECFDC 0101
+
+[Raiden II - Max Laser P1 (Press R2 & Up)]
+D00DFDE0 1002
+800ECF8E 0008
+
+[Raiden II - Max Laser P2 (Press R2 & Up)]
+D00F836C 1002
+800ECFCE 0008
+
+[Raiden II - Max PlasmaLaser P1 (Press L2 & R2)]
+D00DFDE0 0003
+800ECF90 0008
+
+[Raiden II - Max PlasmaLaser P2 (Press L2 & R2)]
+D00F836C 0003
+800ECFD0 0008
+
+[Raiden II - Max Vulcan Cannon P1 (Press L2 & Up)]
+D00DFDE0 1001
+800ECF8C 0008
+
+[Raiden II - Max Vulcan Cannon P2 (Press L2 & Up)]
+D00F836C 1001
+800ECFCC 0008
+
+[Raiden II - Never Continued P1]
+800ED25C 0000
+
+[Raiden II - Never Continued P2]
+800ED264 0000
+
+[Raiden II - No Bombs Used P1]
+800FF9C4 0000
+
+[Raiden II - No Bombs Used P2]
+800FF9CC 0000
+
+[Raiden II - P2 Infinite Nuke Bombs (Press L2 & R2 & Down)]
+D00F836C 4003
+800ECFE0 0003
+
+[Raiden II - Start with High-Score]
+D00ECFAC 0000
+800ECFAC C350
+
+[Raiden II - Start with High-Score P2]
+D00ECFEC 0000
+800ECFEC C350

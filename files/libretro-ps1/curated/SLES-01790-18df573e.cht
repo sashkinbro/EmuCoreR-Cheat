@@ -1,0 +1,38 @@
+# Need for Speed - Road Challenge (SLES-01790)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Need%20for%20Speed%20-%20Road%20Challenge%20%28Europe%29%20%28En%2CEs%2CIt%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Car repair cost always zero]
+D003303E AE22
+8003303E AE20
+D003304E AE42
+8003304E AE40
+
+[Decativate teleport when you go off the road]
+8008717A 1000
+80087178 001F
+
+[Drive through other cars]
+8009280A 1000
+
+[Drive through walls]
+80092786 1000
+8009244E 1000
+
+[MAX Money]
+80115DD0 C9FF
+80115DD2 3B9A
+
+[No need for money to buy and upgrade cars, participate in special events]
+D002D6DE 1440
+8002D6DE 2400
+D002D836 1440
+8002D836 2400
+D002D292 1040
+8002D292 1000
+
+[Skip logos, intro video and deactivate all other videos]
+8004D2A6 2400

@@ -1,0 +1,17 @@
+# Cool Boarders 2 (SCES-00992)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Cool%20Boarders%202%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+3003CB12 0040
+
+[Shift screen up/down (Press Select & Up/Down Pad 2) (ROM-Version 2.2 or higher required)]
+50000234 0000
+8002A2B8 A8BC
+D0058EBC FFEE
+1102A2F4 0001
+D0058EBC FFBE
+1002A2F4 0001

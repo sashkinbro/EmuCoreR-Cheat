@@ -1,0 +1,26 @@
+# Bust-A-Move 2 - Arcade Edition (SLES-00278)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bust-A-Move%202%20-%20Arcade%20Edition%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Turns On Line]
+80153238 0001
+
+[P1 Puzzle Mode - Infinite Credits]
+800F40A8 0009
+
+[P1 & P2 Time Attack - Infinite Time]
+80142518 0000
+
+[P2 - Keep Player 2's Score at 10 Points]
+800F40F4 000A
+
+[P1 - 1 Million Points in all Modes]
+800F40F0 4240
+800F40F2 000F
+
+[P2 - 1 Million Points in all Modes]
+800F40F4 4240
+800F40F6 000F

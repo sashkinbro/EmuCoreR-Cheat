@@ -1,0 +1,59 @@
+# Star Wars - Episode I - Jedi Power Battles (SLES-02607)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Episode%20I%20-%20Jedi%20Power%20Battles%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Levels Open For - Adi Gallia]
+800B213E 0101
+800B2140 0101
+800B2142 0101
+800B2144 0101
+800B2146 0101
+
+[All Levels Open For - Mace Windu]
+800B211E 0100
+800B2120 0101
+800B2122 0101
+800B2124 0101
+800B2126 0101
+800B2128 0001
+
+[All Levels Open For - Obi-Wan Kenobi]
+800B20E0 0100
+800B20E2 0101
+800B20E4 0101
+800B20E6 0101
+800B20E8 0101
+800B20EA 0001
+
+[All Levels Open For - Plo Koon]
+800B215C 0100
+800B215E 0101
+800B2160 0101
+800B2162 0101
+800B2164 0101
+800B2166 0001
+
+[All Levels Open For - Qui-Gon Jin]
+800B2100 0101
+800B2102 0101
+800B2104 0101
+800B2106 0101
+800B2108 0101
+
+[P1 - Many points]
+800B1EF0 FFFF
+
+[P1 - Play as Droidekas (no attacks)]
+800B1D6C 001A
+
+[P1 - Play as Jar Jar Binks (no attacks)]
+800B1D6C 000A
+
+[P1 - Unlimited Jedi-jumps]
+8009CB6C 0004
+
+[P2 - Many points]
+800B1F0C FFFF

@@ -1,0 +1,77 @@
+# TOCA 2 Touring Cars (SLES-01542)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/TOCA%202%20Touring%20Cars%20%28Europe%29%20%28En%2CFr%2CDe%29%20%28Rev%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Always good grip]
+D00541D2 A046
+800541D2 A040
+
+[Infinite checkpoint time (Press Select & L1 & R1)]
+D00E033E F3FE
+8008FA3E 1000
+
+[PAL2NTSC (60fps)]
+D00399FC 0001
+800399FC 0000
+D00C60CC 0001
+800C60CC 0000
+D00D5264 0001
+800D5264 0000
+D0162A34 0001
+80162A34 0000
+D01DF5B8 0001
+801DF5B8 0000
+
+[Stopwatch frozen (Press Select & L2 & R2)]
+D00E033E FCFE
+8009D05E 1000
+
+[Y-Fix]
+D00243F4 0010
+800243F4 0000
+D00AC6F4 0010
+800AC6F4 0000
+D00B7E70 0010
+800B7E70 0000
+D014941C 0010
+8014941C 0000
+D01E7DF0 0010
+801E7DF0 0000
+
+[Drive Through Walls - Off (Press Select & Right)]
+D00E033E FFDE
+80059632 0620
+
+[Drive Through Walls - On (Press Select & Left)]
+D00E033E FF7E
+80059632 1000
+
+[Lap Type - Bisect (Press Select & Up)]
+D00E033E FFEE
+80029544 0002
+
+[Lap Type - Default (Press Select & Down)]
+D00E033E FFBE
+80029544 0001
+
+[Support Team Mode - Always first]
+800E79A4 000F
+
+[Support Team Mode - Lots of points]
+800DB890 0FFF
+
+[Unlock Cheats - Enable Battle Mode]
+30010171 00FF
+
+[Unlock Cheats - Low Gravity Cheat]
+30010177 0001
+
+[Unlock Cheats - Quicker Damage Cheat]
+30010175 0001
+
+[Unlock Cheats - Unlock All Difficulty Settings]
+3001017C 0001

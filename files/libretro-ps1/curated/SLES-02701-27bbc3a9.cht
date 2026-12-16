@@ -1,0 +1,58 @@
+# Ballistic (SLES-02701)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ballistic%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Modify balls' motion - Enable code]
+D00DD19A FFFD
+80000002 2312
+D00DD19A FFFB
+80000002 1964
+D00DD19A FFFE
+80000002 0000
+
+[Determine colour of next ball - Blue (Press R1)]
+D00DD19A F7FF
+300BCCEC 0004
+
+[Determine colour of next ball - Green (Press Circle)]
+D00DD19A DFFF
+300BCCEC 0007
+
+[Determine colour of next ball - Grey (Press Down)]
+D00DD19A FFBF
+300BCCEC 0002
+
+[Determine colour of next ball - Lightblue (Press R2)]
+D00DD19A FDFF
+300BCCEC 0005
+
+[Determine colour of next ball - Orange (Press Up)]
+D00DD19A FFEF
+300BCCEC 0001
+
+[Determine colour of next ball - Purple (Press L2)]
+D00DD19A FEFF
+300BCCEC 0003
+
+[Determine colour of next ball - Red (Press L1)]
+D00DD19A FBFF
+300BCCEC 0000
+
+[Determine colour of next ball - Yellow (Press Triangle)]
+D00DD19A EFFF
+300BCCEC 0006
+
+[Modify balls' motion - Moving (Press R3)]
+D0000002 0000
+3009A638 0000
+
+[Modify balls' motion - Slow motion (Press Select)]
+D0000002 1964
+3009A638 0001
+
+[Modify balls' motion - Total halt (Press L3)]
+D0000002 2312
+3009A638 0002

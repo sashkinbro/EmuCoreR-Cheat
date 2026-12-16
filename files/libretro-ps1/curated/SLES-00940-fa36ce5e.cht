@@ -1,0 +1,22 @@
+# Felony 11-79 (SLES-00940)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Felony%2011-79%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Drive Through Cars - Off (Press Select & R2 Pad 2)]
+D00B2C68 FDFE
+800580BE 0C01
+
+[Drive Through Cars - On (Press Select & R1 Pad 2)]
+D00B2C68 F7FE
+800580BE 3400
+
+[Drive Through Walls - Off (Press Select & L2 Pad 2)]
+D00B2C68 FEFE
+80058166 1040
+
+[Drive Through Walls - On (Press Select & L1 Pad 2)]
+D00B2C68 FBFE
+80058166 1000

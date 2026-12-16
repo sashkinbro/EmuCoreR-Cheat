@@ -1,0 +1,37 @@
+# Soul Blade (SCES-00577)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Soul%20Blade%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D0012B70 0010
+80012B70 FFF0
+D00238A8 0001
+800238A8 0000
+
+[Play As Hidden Characters - P1 ONLY - Play As A Diver]
+800BFD14 0010
+
+[Play As Hidden Characters - P1 ONLY - Play As Belti (Ghost Pirate)]
+800BFD14 0018
+
+[Play As Hidden Characters - P1 ONLY - Play As Chie]
+800BFD14 0012
+
+[Play As Hidden Characters - P1 ONLY - Play As Hage Sieg]
+800BFD14 0014
+
+[Play As Hidden Characters - P1 ONLY - Play As Mabo Chie (Ghost Chie)]
+800BFD14 0019
+
+[Play As Hidden Characters - P1 ONLY - Play As Monkasei]
+800BFD14 0011
+
+[Play As Hidden Characters - P1 ONLY - Play As Nugi Taki]
+800BFD14 0016
+
+[Play As Hidden Characters - P1 ONLY - Play As Tappou-Hai]
+800BFD14 0015

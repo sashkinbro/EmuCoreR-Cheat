@@ -1,0 +1,17 @@
+# Darklight Conflict (SLES-00663)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Darklight%20Conflict%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+800719CC 0000
+
+[Shift screen up/down (Press Select & Up/Down Pad 2) (ROM-Version 2.2 or higher required)]
+50000230 0000
+8005E9F0 0000
+D0086E0C FFEE
+1105EA28 0001
+D0086E0C FFBE
+1005EA28 0001

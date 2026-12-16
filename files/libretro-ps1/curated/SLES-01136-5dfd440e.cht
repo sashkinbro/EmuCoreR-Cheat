@@ -1,0 +1,179 @@
+# Tom Clancy's Rainbow Six (SLES-01136)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tom%20Clancy%27s%20Rainbow%20Six%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Agent 3 (Green) - Slot 2]
+300AEC90 0063
+
+[Agent 3 (Green) - Slot 3]
+300AED40 0063
+
+[Agent 3 (Green) - Slot 4]
+300AEDF0 0063
+
+[DeBug - Off (Press L2 & R2 & Select Pad 2)]
+D008090E FCFE
+3007D3F8 0000
+
+[DeBug - On (Press L2 & R2 Pad 2)]
+D008090E FCFF
+3007D3F8 0001
+
+[Have - Benelli M1 (Press L1 & Left Pad 2)]
+D008090E FB7F
+300AE564 0000
+
+[Have - Benelli M1 (Press L1 & Left Pad 2) (Alt)]
+D008090E FB7F
+300AE898 0000
+
+[Have - Benelli M1 (Press L1 & Left Pad 2) (Alt 2)]
+D008090E FB7F
+300AEBCC 0000
+
+[Have - Beretta 92FSSD (Press L1 & Right Pad 2)]
+D008090E FBDF
+300AE614 0007
+
+[Have - Beretta 92FSSD (Press L1 & Right Pad 2) (Alt)]
+D008090E FBDF
+300AE948 0007
+
+[Have - Beretta 92FSSD (Press L1 & Right Pad 2) (Alt 2)]
+D008090E FBDF
+300AEC7C 0007
+
+[Have - CAR-15 (Press Circle & Up Pad 2)]
+D008090E DFEF
+300AE564 0001
+
+[Have - CAR-15 (Press Circle & Up Pad 2) (Alt)]
+D008090E DFEF
+300AE898 0001
+
+[Have - CAR-15 (Press Circle & Up Pad 2) (Alt 2)]
+D008090E DFEF
+300AEBCC 0001
+
+[Have - Doorcrusher (Press Circle & L1 & Up Pad 2)]
+D008090E DBEF
+300AE774 000D
+
+[Have - Doorcrusher (Press Circle & L1 & Up Pad 2) (Alt)]
+D008090E DBEF
+300AE9F8 000D
+
+[Have - Doorcrusher (Press Circle & L1 & Up Pad 2) (Alt 2)]
+D008090E DBEF
+300AED2C 000D
+
+[Have - Fragment grenade (Press Circle & L1 & Left Pad 2)]
+D008090E DB7F
+300AE774 000C
+
+[Have - Fragment grenade (Press Circle & L1 & Left Pad 2) (Alt)]
+D008090E DB7F
+300AE9F8 000C
+
+[Have - Fragment grenade (Press Circle & L1 & Left Pad 2) (Alt 2)]
+D008090E DB7F
+300AED2C 000C
+
+[Have - HK .40 USPSD (Press L1 & Up Pad 2)]
+D008090E FBEF
+300AE614 0009
+
+[Have - HK .40 USPSD (Press L1 & Up Pad 2) (Alt)]
+D008090E FBEF
+300AE948 0009
+
+[Have - HK .40 USPSD (Press L1 & Up Pad 2) (Alt 2)]
+D008090E FBEF
+300AEC7C 0009
+
+[Have - HK .45 Mark23SD (Press L1 & Down Pad 2)]
+D008090E FBBF
+300AE614 000B
+
+[Have - HK .45 Mark23SD (Press L1 & Down Pad 2) (Alt)]
+D008090E FBBF
+300AE948 000B
+
+[Have - HK .45 Mark23SD (Press L1 & Down Pad 2) (Alt 2)]
+D008090E FBBF
+300AEC7C 000B
+
+[Have - HK MP5K-PDW (Press Circle & Right Pad 2)]
+D008090E DFDF
+300AE564 0003
+
+[Have - HK MP5K-PDW (Press Circle & Right Pad 2) (Alt)]
+D008090E DFDF
+300AE898 0003
+
+[Have - HK MP5K-PDW (Press Circle & Right Pad 2) (Alt 2)]
+D008090E DFDF
+300AEBCC 0003
+
+[Have - HK MP5SD5 (Press Circle & Left Pad 2)]
+D008090E DF7F
+300AE564 0005
+
+[Have - HK MP5SD5 (Press Circle & Left Pad 2) (Alt)]
+D008090E DF7F
+300AE898 0005
+
+[Have - HK MP5SD5 (Press Circle & Left Pad 2) (Alt 2)]
+D008090E DF7F
+300AEBCC 0005
+
+[Have - M-16A2 (Press Circle & Down Pad 2)]
+D008090E DFBF
+300AE564 0002
+
+[Have - M-16A2 (Press Circle & Down Pad 2) (Alt)]
+D008090E DFBF
+300AE898 0002
+
+[Have - M-16A2 (Press Circle & Down Pad 2) (Alt 2)]
+D008090E DFBF
+300AEBCC 0002
+
+[Have - Stun grenade (Press Circle & L1 & Right Pad 2)]
+D008090E DBDF
+300AE774 000F
+
+[Have - Stun grenade (Press Circle & L1 & Right Pad 2) (Alt)]
+D008090E DBDF
+300AE9F8 000F
+
+[Have - Stun grenade (Press Circle & L1 & Right Pad 2) (Alt 2)]
+D008090E DBDF
+300AED2C 000F
+
+[Infinite Rounds - Slot 1]
+300AE578 0063
+
+[Infinite Rounds - Slot 1 (Alt)]
+300AE8AC 0063
+
+[Infinite Rounds - Slot 2]
+300AE628 0063
+
+[Infinite Rounds - Slot 2 (Alt)]
+300AE95C 0063
+
+[Infinite Rounds - Slot 3]
+300AE788 0063
+
+[Infinite Rounds - Slot 3 (Alt)]
+300AEA0C 0063
+
+[Infinite Rounds - Slot 4]
+300AE6D8 0063
+
+[Infinite Rounds - Slot 4 (Alt)]
+300AEABC 0063

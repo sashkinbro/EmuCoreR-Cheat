@@ -1,0 +1,27 @@
+# Disney-Pixar Buzz Lightyear - Guardianes del Espacio (SLES-03315)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney-Pixar%20Buzz%20Lightyear%20-%20Guardianes%20del%20Espacio%20%28Spain%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[99 Monedas]
+800B2666 0063
+
+[Energia Infinita]
+800AA0D2 0034
+
+[Tiempo infinito]
+800AAA74 0000
+
+[Todos los Amuletos de Pizza Planet (Abrir y completar todos los niveles)]
+800C1A30 1F1F
+800C1A32 1F1F
+800C1A34 1F1F
+800C1A36 1F1F
+800C1A38 1F1F
+800C1A3A 1F1F
+800C1A3C 1F1F
+
+[Vidas Infinitas]
+800B2662 0009

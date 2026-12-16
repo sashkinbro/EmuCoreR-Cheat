@@ -1,0 +1,36 @@
+# Apocalypse (SLES-01463)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Apocalypse%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Abilita Autotest]
+800FF9E4 0001
+
+[Bombe infinite]
+8012A438 0003
+
+[Invincibilità]
+800FF9CC 0001
+
+[Modalita' Debug On]
+800FF9EC 0001
+
+[Sblocca tutte le armi + Bombe e munizioni infinite]
+300FF9C8 0001
+
+[Sblocca tutte le armi + Bombe e munizioni infinite (Alt)]
+800FF9C8 0001
+
+[Seleziona Livello]
+800FF9E0 0001
+
+[Selezione Area]
+800FF9E8 0001
+
+[Vite infinite]
+800FFF24 000F
+
+[Vite infinite (Alt)]
+800FF9D0 0001

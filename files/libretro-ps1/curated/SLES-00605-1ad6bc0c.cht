@@ -1,0 +1,23 @@
+# Super Puzzle Fighter II Turbo (SLES-00605)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Super%20Puzzle%20Fighter%20II%20Turbo%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D0023820 0010
+80023820 FFF0
+D003ED6C 0001
+8003ED6C 0000
+D0170FBC 0010
+80170FBC FFF0
+D019C514 0001
+8019C514 0000
+
+[Unlock All Extras]
+50000504 0000
+8017C5F8 07FF
+50000901 0000
+3017C60C 0001

@@ -1,0 +1,26 @@
+# Ridge Racer Type 4 (SCES-01706)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ridge%20Racer%20Type%204%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto acceleration and always full speed]
+80023F5E 2400
+
+[Drive through other cars]
+80038722 1000
+
+[No loss of speed if you go against walls]
+80038016 1000
+
+[Opponents don't move]
+800492DA AD40
+80049C4A AE60
+
+[Opponents' AI messed up, can't drive]
+800244E6 1000
+
+[Race alone]
+80037410 0001
+80037424 0001

@@ -1,0 +1,50 @@
+# Final Fantasy VII (SCES-00867)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20VII%20%28Europe%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill during battles]
+D00AD18E AE22
+800AD18E AE20
+D00AD178 002C
+800AD178 0001
+D00AD17A 8E30
+800AD17A 2010
+
+[Events timer stopped]
+800116C4 0000
+
+[GodMode during battles]
+D00AC3F0 B43F
+800AC3F0 1D80
+D00AC3F2 0C02
+800AC3F2 0800
+80007600 0004
+80007602 2A1B
+80007604 0003
+80007606 1760
+80007608 0000
+8000760A 0000
+8000760C B43F
+8000760E 0C02
+80007610 0000
+80007612 0000
+80007614 B0FE
+80007616 0802
+
+[No random battles]
+D00ABBD2 A422
+800ABBD2 A420
+
+[Run twice as fast]
+D00A6C5C 10C0
+800A6C5C 2000
+D00A6C5E 0002
+800A6C5E 2002
+
+[Save anywhere]
+80023B58 0000
+80023B5A 2404
+80023B5E 2400

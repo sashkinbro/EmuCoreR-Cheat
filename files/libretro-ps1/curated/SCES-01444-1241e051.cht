@@ -1,0 +1,15 @@
+# Jackie Chan Stuntmaster (SCES-01444)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jackie%20Chan%20Stuntmaster%20%28Europe%29%20%28Recalled%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Replace Bonus Movie With Victory Movie]
+8002C08C B804
+
+[Skip Dolby Movie]
+800C9E86 2400
+
+[Skip Radical Movie]
+800C9E6A 2400

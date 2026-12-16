@@ -1,0 +1,269 @@
+# Fear Effect 2 - Retro Helix (SLES-03386)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Fear%20Effect%202%20-%20Retro%20Helix%20%28Europe%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Bandage]
+3008BE23 0001
+
+[Have Bandage (Alt)]
+3008C123 0001
+
+[Have Bell]
+3008BE21 0001
+
+[Have Bell (Alt)]
+3008C121 0001
+
+[Have Blasting caps]
+3008BE1E 0001
+
+[Have Blasting caps (Alt)]
+3008C11E 0001
+
+[Have Bridge control card]
+3008C128 0001
+
+[Have Cellular phone]
+3008BE1D 0001
+
+[Have Cellular phone (Alt)]
+3008C11D 0001
+
+[Have DNA disk]
+3008BE20 0001
+
+[Have DNA disk (Alt)]
+3008C120 0001
+
+[Have Drained battery]
+3008BE31 0001
+
+[Have Dress]
+3008C130 0001
+
+[Have Elevator keycard]
+3008C12A 0001
+
+[Have Empty slot]
+3008BE32 0001
+
+[Have Filled glas]
+3008C12C 0001
+
+[Have Fingerprint scanner]
+3008C12D 0001
+
+[Have Fingerprinted empty glas]
+3008C12B 0001
+
+[Have Fixer battery]
+3008BE30 0001
+
+[Have Fixer chip]
+3008BE28 0001
+
+[Have Fixer head key]
+3008BE2B 0001
+
+[Have Fixer piston]
+3008BE2E 0001
+
+[Have Flash disk]
+3008BE1F 0001
+
+[Have Flash disk (Alt)]
+3008C11F 0001
+
+[Have Gold VIP bracelet]
+3008C12E 0001
+
+[Have Green key card]
+3008BE2A 0001
+
+[Have Hacking computer]
+3008BE2C 0001
+
+[Have Hair sample]
+3008C132 0001
+
+[Have Jin's package]
+3008C131 0001
+
+[Have Machine cog]
+3008BE2F 0001
+
+[Have Maintenance keycard]
+3008C129 0001
+
+[Have Metal hook]
+3008BE2D 0001
+
+[Have Mirror]
+3008BE25 0001
+
+[Have Mirror (Alt)]
+3008C125 0001
+
+[Have Mirror segment]
+3008BE22 0001
+
+[Have Mirror segment (Alt)]
+3008C122 0001
+
+[Have Pearl]
+3008BE24 0001
+
+[Have Pearl (Alt)]
+3008C124 0001
+
+[Have Silver VIP bracelet]
+3008C12F 0001
+
+[Have Sniper scope]
+3008BE36 0001
+
+[Have Sniper scope (Alt)]
+3008C133 0001
+
+[Have Video tape A]
+3008BE34 0001
+
+[Have Video tape B]
+3008BE35 0001
+
+[Have Wires]
+3008BE33 0001
+
+[Have Yellow key card]
+3008BE29 0001
+
+[Infinite Ammo - Assault rifle]
+8008BD94 03E7
+
+[Infinite Ammo - Assault rifle (Alt)]
+8008C094 03E7
+
+[Infinite Ammo - Pistol]
+8008BD7C 03E7
+8008BD7E 03E7
+
+[Infinite Ammo - Pistol (Alt)]
+8008C07C 03E7
+8008C07E 03E7
+
+[Infinite Ammo - Shotgun]
+8008BDA4 03E7
+
+[Infinite Ammo - Shotgun (Alt)]
+8008C0A4 03E7
+
+[Infinite Ammo - UZI]
+8008BD84 03E7
+8008BD86 03E7
+
+[Infinite Ammo - UZI (Alt)]
+8008C084 03E7
+
+[Infinite Rounds - Assault rifle]
+8008BE4C 03E7
+
+[Infinite Rounds - Pistol]
+8008BE48 03E7
+
+[Infinite Rounds - Pistol (Alt)]
+8008C148 03E7
+
+[Infinite Rounds - Shotgun]
+8008BE4E 03E7
+
+[Infinite Rounds - Shotgun (Alt)]
+8008C14E 03E7
+
+[Infinite Rounds - UZI]
+8008BE4A 03E7
+
+[Infinite Rounds - UZI (Alt)]
+8008C14A 03E7
+
+[No Fear / Infinite Health - Off (Press L1 & L2 & R1 & R2)]
+D00862D2 F0FF
+30049560 0074
+
+[Playtime - Counting backwards]
+D002A9D4 1021
+3002A9D4 0023
+
+[Playtime - Stopped]
+D002A9DC 0008
+3002A9DC 0000
+
+[Timer Frozen - Bombsearch]
+D00B9018 FFFF
+800B9018 0001
+
+[Deke - 2 pistols]
+8008E158 0002
+8008E15A 6363
+
+[Deke - Assault rifle]
+8008E164 0001
+8008E166 0063
+
+[Deke - HK V assault rifle]
+8008E170 0001
+8008E172 0063
+
+[Deke - Shot pistol]
+8008E160 0002
+8008E162 6363
+
+[Deke - Shotgun]
+8008E16C 0001
+8008E16E 0063
+
+[Hana - 2 pistols]
+8008E050 0002
+8008E052 6363
+
+[Hana - Assault rifle]
+8008E05C 0001
+8008E05E 0063
+
+[Hana - HK V assault rifle]
+8008E068 0001
+8008E06A 0063
+
+[Hana - MP]
+8008E054 0002
+8008E056 6363
+
+[Hana - Shotgun]
+8008E064 0001
+8008E066 0063
+
+[Royce - 2 pistols]
+8008E0D4 0002
+8008E0D6 6363
+
+[Royce - Assault rifle]
+8008E0E0 0001
+8008E0E2 0063
+
+[Royce - HK V assault rifle]
+8008E0EC 0001
+8008E0EE 0063
+
+[Royce - MP]
+8008E0D8 0002
+8008E0DA 6363
+
+[Royce - Shot pistol]
+8008E0DC 0002
+8008E0DE 6363
+
+[Royce - Shotgun]
+8008E0E8 0001
+8008E0EA 0063

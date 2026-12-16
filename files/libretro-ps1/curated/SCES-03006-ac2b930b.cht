@@ -1,0 +1,65 @@
+# Disney Aladdin - La Vendetta di Nasira (SCES-03006)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%20Aladdin%20-%20La%20Vendetta%20di%20Nasira%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Jump in midair]
+80014478 0008
+E007F227 003F
+80014478 1D8C
+8001447A 03E0
+E007F227 003F
+8001447A 0800
+8001447E 27BD
+E007F227 003F
+8001447E 2400
+80007630 8008
+80007632 3C01
+80007634 E3E0
+80007636 8C21
+80007638 00DC
+8000763A 8C21
+8000763C 0190
+8000763E 2402
+80007640 00BC
+80007642 A422
+80007644 0000
+80007646 2402
+80007648 00BE
+8000764A A422
+8000764C 0008
+8000764E 03E0
+80007650 0038
+80007652 27BD
+
+[Skip game-starting movie, credits and movies between levels]
+80013738 0008
+8001373A 03E0
+8001373E 2400
+
+[Skip Sony, Disney and Argonaut logos]
+8001016E 2400
+800101E2 2400
+80010206 2400
+80010186 2400
+
+[Take coins and objects anywhere]
+800487FC 1D80
+800487FE 0800
+80048802 2400
+80007600 00AE
+80007602 9643
+80007604 0002
+80007606 2402
+80007608 00D2
+8000760A 8641
+8000760C 0002
+8000760E 1422
+80007610 00FF
+80007612 2402
+80007614 0001
+80007616 2402
+80007618 2201
+8000761A 0801

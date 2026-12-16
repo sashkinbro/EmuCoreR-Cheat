@@ -1,0 +1,16 @@
+# Need for Speed - Porsche 2000 (SLES-02700)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Need%20for%20Speed%20-%20Porsche%202000%20%28Europe%29%20%28Fr%2CEs%2CIt%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Opponents don't move]
+D00256E2 1464
+800256E2 1640
+
+[Skip legal image, logo and intro videos]
+D00402E6 1040
+800402E6 2400
+D006A6FA 1040
+8006A6FA 1000

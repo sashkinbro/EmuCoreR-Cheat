@@ -1,0 +1,82 @@
+# Dino Crisis (SLES-02211)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dino%20Crisis%20%28Spain%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Objects Found When Using are Infinite Bullets/Medicines/Etc.]
+80062F80 0100
+80062F82 3407
+
+[Best Permanent Weapons Use With Rapid Fire]
+80059620 0013
+80041508 0013
+800416CC 0013
+80041888 0013
+800B9F60 0510
+
+[Best Sound Modification for Shotguns]
+D017A6B0 0010
+8017A6B0 001A
+
+[Emergency Box in the Equipment Menu]
+3005ED54 0005
+
+[GG Custom do Not Reload Complement For The Rapid Fire]
+D017A726 2442
+3017A726 0000
+
+[GG Custom Rapid Fire]
+D0164190 0022
+30164190 0002
+
+[Hand Guns do Not Reload Complement For The Rapid Fire]
+D017A6AA 0045
+3017A6AA 0040
+
+[HG Custom+Sight Rapid Fire Bullets 9mm/40S&W]
+D016177C 001A
+3016177C 0002
+D016482C 001E
+3016482C 0002
+
+[MAIN MENU UNLOCK HACK]
+8006FF24 0004
+8006FF64 0000
+8006FF68 00FF
+800BA6AC FFFF
+
+[Regina Double Life]
+800595F4 0960
+800455D4 0960
+
+[Regina Will Not Bleed]
+80045BA0 0003
+80045BA2 3402
+
+[SG Custom+Stock Rapid Fire]
+D0164394 001E
+30164394 0002
+
+[Shotguns do Not Reload Complement For The Rapid Fire]
+D017A792 0045
+3017A792 0040
+
+[Totally Bright Stages Graphic Hack]
+8006E310 0FFF
+8006E312 3C08
+8006E314 FFFF
+8006E316 3508
+3006E31E 0000
+
+[Well Equipped Emergency Box(All Objects)]
+800B9F9C FF10
+800B9FA0 FF11
+800B9FA4 FF15
+800B9FA8 FF16
+800B9FAC FF17
+800B9FB0 FF18
+800B9FB4 FF19
+800B9FB8 FF1E
+800B9FBC FF1F

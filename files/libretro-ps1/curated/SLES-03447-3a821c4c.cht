@@ -1,0 +1,51 @@
+# Darkstone (SLES-03447)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Darkstone%20%28Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D00C73A8 0008
+300C73A6 0040
+
+[Y-Fix]
+D00C7E60 0010
+800C7E60 0000
+
+[Start with loads of gold]
+D00EBE78 05DC
+800EBE78 D02C
+D00EBE7A 0000
+800EBE7A 0160
+
+[Gold doesn't decrease]
+D0023686 AC62
+80023684 0000
+D00BF80A AD03
+800BF808 0000
+
+[Gold increases]
+D0023680 FFFF
+80023680 0001
+D00BF804 1823
+300BF804 0021
+
+[Get loads of gold for each win]
+D00A3AD4 961C
+800A3AD0 2710
+D00A3AD4 961C
+800A3AD2 2442
+
+[Mana never decreases]
+D00AC9AE A6A2
+800AC9AC 0000
+
+[9999 Gold]
+800EBE78 270F
+
+[Infinity Energy]
+800EBEC4 03E7
+
+[Infinity Special]
+800EBEC6 03E7

@@ -1,0 +1,13 @@
+# Explosive Racing (SLES-00716)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Explosive%20Racing%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Instantly Go 336 KM/H]
+D007273C 0088
+800EA3BA 06FF
+
+[Total race time always 00:00:00]
+30072A9F 0000

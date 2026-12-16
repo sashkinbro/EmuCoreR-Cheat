@@ -1,0 +1,14 @@
+# Disney's Peter Pan - Adventures in Never Land (SCES-03707)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20Peter%20Pan%20-%20Adventures%20in%20Never%20Land%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[GodMode]
+800816D4 0850
+800816D6 0802
+
+[Pick Any Feather To Get 999 Of Them]
+80065698 0000
+8006569A 0000

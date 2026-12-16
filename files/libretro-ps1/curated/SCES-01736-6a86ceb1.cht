@@ -1,0 +1,61 @@
+# NHL FaceOff 99 (SCES-01736)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NHL%20FaceOff%2099%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Mac Aggression]
+D00DAB20 2023
+D21222E8 0063
+801222E8 0063
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Max Checking]
+D00DAB20 2023
+D2122384 0063
+80122384 0063
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Max Endurance]
+D00DAB20 2023
+D212224C 0063
+8012224C 0063
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Max Fighting]
+D00DAB20 2023
+D21224BC 0063
+801224BC 0063
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Max Passing Ability]
+D00DAB20 2023
+D2122114 0063
+80122114 0063
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Max Puck Handling]
+D00DAB20 2023
+D21221B0 0063
+801221B0 0063
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Max Shooting Accuracy]
+D00DAB20 2023
+D2122078 0063
+80122078 0063
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Max Skating]
+D00DAB20 2023
+D2121EA4 0063
+80121EA4 0063
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Max Slapshot Power]
+D00DAB20 2023
+D2121FDC 0063
+80121FDC 0063
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Max Speed]
+D00DAB20 2023
+D2121F40 0063
+80121F40 0063
+
+[Character Creation Codes (Right+L2+R2+O to activate) - Requires GameBuster 2.2 or higher - Max Wrist Shot Power]
+D00DAB20 2023
+D2122420 0063
+80122420 0063

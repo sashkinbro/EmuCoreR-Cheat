@@ -1,0 +1,80 @@
+# Dracula - La Risurrezione (SLES-02761)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dracula%20-%20La%20Risurrezione%20%28Italy%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hide Loading Book Icon]
+8003D8C0 0000
+
+[Always Have All Items]
+50001004 0000
+300A50EC 0001
+50000404 0000
+300A5130 0001
+
+[Always Have Bar With Handles (Barra Con Maniglie)]
+300A5134 0001
+
+[Always Have Bat (Mazza)]
+300A5100 0001
+
+[Always Have Cabinet Key (Chiave Armadietto)]
+300A5120 0001
+
+[Always Have Crowbar (Piede Di Porco)]
+300A5128 0001
+
+[Always Have Dragon Ring (Anello Del Drago)]
+300A50F4 0001
+
+[Always Have Evil Flute (Flauto)]
+300A50F8 0001
+
+[Always Have Grappling Hook (Rampino)]
+300A511C 0001
+
+[Always Have Knife (Coltello)]
+300A5104 0001
+
+[Always Have Knob (Pomello)]
+300A5108 0001
+
+[Always Have Lake House Key (Chiave Casa Sul Lago)]
+300A5114 0001
+
+[Always Have Lantern (Lanterna)]
+300A50EC 0001
+
+[Always Have Large Barrel Key (Chiave Grosso Barile)]
+300A5124 0001
+
+[Always Have Lighter (Accendino)]
+300A5118 0001
+
+[Always Have Mine Lever Hook (Gancio Per Leva Miniera)]
+300A5138 0001
+
+[Always Have Oil Lamp (Lampada Ad Olio)]
+300A513C 0001
+
+[Always Have Pickaxe (Piccone)]
+300A50FC 0001
+
+[Always Have Plank (Asse)]
+300A510C 0000
+300A512C 0001
+
+[Always Have Skeleton Arm (Braccio Scheletro)]
+300A5130 0001
+
+[Always Have Slingshot (Fionda)]
+300A50F0 0001
+
+[Always Have Telescope (Telescopio)]
+300A510C 0001
+300A512C 0000
+
+[Always Have Well Key (Chiave Pozzo)]
+300A5110 0001

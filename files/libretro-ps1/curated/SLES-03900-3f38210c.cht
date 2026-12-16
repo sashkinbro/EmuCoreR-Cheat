@@ -1,0 +1,47 @@
+# Digimon - Digital Card Battle (SLES-03900)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Digimon%20Digital%20Card%20Battle%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Have 9 Cards (ASM)]
+80045458 0009
+8004545A 3402
+80045460 0009
+
+[Easy Player Win]
+300B6704 0002
+
+[Have All Cards]
+50009602 0000
+800CC636 5656
+00000000 0000
+300CC762 0056
+
+[Low Opponent HP]
+800DBABC 0001
+
+[Max Player HP]
+800B66A4 270F
+
+[Max Player O Attack]
+800B66E4 270F
+
+[Max Player T Attack]
+800B66E6 270F
+
+[Max Player X Attack]
+800B66E8 270F
+
+[Opponent O to 0]
+800DBABE 0000
+
+[Opponent T to 0]
+800DBAC0 0000
+
+[Opponent X to 0]
+800DBAC2 0000
+
+[Opponent Zero Wins]
+300DBB1C 0000

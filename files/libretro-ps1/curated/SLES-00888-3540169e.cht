@@ -1,0 +1,70 @@
+# Shadow Master (SLES-00888)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Shadow%20Master%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite - Grenades]
+30083454 00FF
+
+[Infinite - Rail gun ammo]
+300835EE 00FF
+
+[Infinite - Rockets]
+300834EC 00FF
+
+[Infinite - Shield]
+300833E2 0004
+
+[Weaponselect - Blue double laser (Press Square & L1 Pad2)]
+D00DBA4A 7BFF
+30083908 0001
+
+[Weaponselect - Blue quad laser (Press Circle & L1 Pad2)]
+D00DBA4A DBFF
+30083908 0005
+
+[Weaponselect - Blue triple laser (Press Square & R1 Pad2)]
+D00DBA4A 77FF
+30083908 0003
+
+[Weaponselect - Double grenade launcher (Press X & R1 Pad2)]
+D00DBA4A B7FF
+30083908 000E
+
+[Weaponselect - Green double laser (Press Square & L2 Pad2)]
+D00DBA4A 7EFF
+30083908 0002
+
+[Weaponselect - Green quad laser (Press Circle & L2 Pad2)]
+D00DBA4A DEFF
+30083908 0006
+
+[Weaponselect - Green triple laser (Press Square & R2 Pad2)]
+D00DBA4A 7DFF
+30083908 0004
+
+[Weaponselect - Grenade launcher (Press X & L2 Pad2)]
+D00DBA4A BEFF
+30083908 000D
+
+[Weaponselect - Machine gun (Press Circle & R2 Pad2)]
+D00DBA4A DDFF
+30083908 000A
+
+[Weaponselect - Photic Beam gun (Press Circle & R1 Pad2)]
+D00DBA4A D7FF
+30083908 0007
+
+[Weaponselect - Rail gun (Press X & L1 Pad2)]
+D00DBA4A BBFF
+30083908 000C
+
+[Weaponselect - Rocket launcher (Press Triangle & L1 Pad2)]
+D00DBA4A EBFF
+30083908 0010
+
+[Weaponselect - Triple grenade launcher (Press X & R2 Pad2)]
+D00DBA4A BDFF
+30083908 000F

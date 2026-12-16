@@ -1,0 +1,15 @@
+# Armorines - Project S.W.A.R.M. (SLES-02617)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Armorines%20-%20Project%20S.W.A.R.M.%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+80017864 0000
+
+[Y-Fix]
+8002FC24 0000
+
+[P2 - Infinite ammo Electro-Bolt]
+80061CB2 03E7

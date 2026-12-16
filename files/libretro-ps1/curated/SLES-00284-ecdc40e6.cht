@@ -1,0 +1,32 @@
+# Space Jam (SLES-00284)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Space%20Jam%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alien does not move]
+D0083A6A 3C01
+30086DD4 0000
+
+[Always full stamina]
+D00893C2 0441
+800893C2 1000
+D00893C0 000D
+800893C0 000B
+
+[Dog does not attack]
+D0083A6E AC20
+80083A6E 2400
+
+[Never Shot Clock Violation]
+D00142FC FFFF
+800142FC 0000
+
+[Take shoes anywhere]
+D0080E6E 1440
+80080E6E 2400
+D0080E7A 1440
+80080E7A 2400
+D0080E9A 1440
+80080E9A 2400

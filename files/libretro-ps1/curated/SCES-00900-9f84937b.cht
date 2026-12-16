@@ -1,0 +1,22 @@
+# Final Fantasy VII (SCES-00900)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20VII%20%28Spain%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have 999999 Gold]
+8009D328 423F
+8009D32A 000F
+
+[Character - Barret Infinite & Max Hp]
+8009DD64 03E7
+8009DD66 03E7
+
+[Character - Cloud Infinite & Max Hp]
+8009D924 03E7
+8009D926 03E7
+
+[Character - Tifa Infinite & Max Hp]
+8009C934 03E7
+8009C936 03E7

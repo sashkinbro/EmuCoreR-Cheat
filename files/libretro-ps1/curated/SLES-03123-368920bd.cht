@@ -1,0 +1,88 @@
+# Box Champions 2001 (SLES-03123)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Box%20Champions%202001%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auf maximal - Cuts]
+300EE1EE 0064
+
+[Auf maximal - Kampfgeist]
+300EE1F4 0064
+
+[Auf maximal - Kinn]
+300EE1E8 0064
+
+[Auf maximal - Kondition]
+300EE20C 0064
+
+[Auf maximal - Kraft]
+300EE1FE 0064
+
+[Auf maximal - Tempo]
+300EE1F2 0064
+
+[Beide Spieler - Unendlich Kondition]
+D0023570 01D6
+80023572 0000
+D0023590 01D4
+80023592 0000
+
+[Eigenschaftspunkte - Nehmen nicht ab]
+D005247C FFFF
+80052480 0000
+D0052510 FFFF
+80052514 0000
+D0052590 FFFF
+80052594 0000
+D00526A0 FFFF
+800526A4 0000
+
+[Eigenschaftspunkte - Nehmen zu]
+D005247C FFFF
+8005247C 0001
+D0052510 FFFF
+80052510 0001
+D0052590 FFFF
+80052590 0001
+D00526A0 FFFF
+800526A0 0001
+
+[SuddenDeath bei erstem Schlag - An (Drücke L3)]
+D012E32A FFFD
+3003168A 0000
+
+[SuddenDeath bei erstem Schlag - Aus (Drücke R3)]
+D012E32A FFFB
+3003168A 0062
+
+[Unendlich Gesundheit - An (Drücke R3)]
+D012E32A FFFB
+8003166A 0000
+D012E32A FFFB
+8003168E 0000
+
+[Unendlich Gesundheit - Aus (Drücke L3)]
+D012E32A FFFD
+8003166A A662
+D012E32A FFFD
+8003168E A662
+
+[Zeit manipulieren - Angehalten (Drücke Select & L1)]
+D012E32A FBFE
+30078F74 0000
+
+[Zeit manipulieren - Nimmt schnell ab (Drücke Select & R1)]
+D012E32A F7FE
+80078F6C FFF6
+
+[Zeit manipulieren - Nimmt zu (Drücke Select & L2)]
+D012E32A FEFE
+80078F6C 0001
+
+[Zeit manipulieren - Normal (Drücke Select & R2)]
+D012E32A FDFE
+30078F74 0024
+D012E32A FDFE
+80078F6C FFFF

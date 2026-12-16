@@ -1,0 +1,229 @@
+# Breath of Fire III (SLES-01320)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20III%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Garr - 65535 Erfahrung]
+80144AB8 FFFF
+
+[Garr - Max Agilität]
+80144AD4 03E7
+
+[Garr - Max AP]
+80144AC6 03E7
+80144ACE 03E7
+
+[Garr - Max Erfahrung]
+80144ABA 03E7
+
+[Garr - Max HP]
+80144AC4 03E7
+80144ACC 03E7
+
+[Garr - Max Intelligenz]
+80144AD6 03E7
+
+[Garr - Max Level]
+80144AB6 0063
+
+[Garr - Max Stärke]
+80144AD0 03E7
+
+[Garr - Max Verteidigung]
+80144AD2 03E7
+
+[Momo - 65535 Erfahrung]
+80144CA4 FFFF
+
+[Momo - Max Agilität]
+80144CC0 03E7
+
+[Momo - Max AP]
+80144CB2 03E7
+80144CBA 03E7
+
+[Momo - Max Erfahrung]
+80144CA6 03E7
+
+[Momo - Max HP]
+80144CB0 03E7
+80144CB8 03E7
+
+[Momo - Max Intelligenz]
+80144CC2 03E7
+
+[Momo - Max Level]
+80144CA2 0063
+
+[Momo - Max Stärke]
+80144CBC 03E7
+
+[Momo - Max Verteidigung]
+80144CBE 03E7
+
+[Nina - 65535 Erfahrung]
+80144A14 FFFF
+
+[Nina - Max Agilität]
+80144A30 03E7
+
+[Nina - Max AP]
+80144A22 03E7
+80144A2A 03E7
+
+[Nina - Max Erfahrung]
+80144A16 03E7
+
+[Nina - Max HP]
+80144A20 03E7
+80144A28 03E7
+
+[Nina - Max Intelligenz]
+80144A32 03E7
+
+[Nina - Max Level]
+80144A12 0063
+
+[Nina - Max Stärke]
+80144A2C 03E7
+
+[Nina - Max Verteidigung]
+80144A2E 03E7
+
+[Peco - 65535 Erfahrung]
+80144D48 FFFF
+
+[Peco - Max Agilität]
+80144D64 03E7
+
+[Peco - Max Erfahrung]
+80144D4A 03E7
+
+[Peco - Max HP]
+80144D54 03E7
+80144D5C 03E7
+
+[Peco - Max Intelligenz]
+80144D66 03E7
+
+[Peco - Max Level]
+80144D46 0063
+
+[Peco - Max Stärke]
+80144D60 03E7
+
+[Peco - Max Verteidigung]
+80144D62 03E7
+
+[Rei - 65535 Erfahrung]
+80144C00 FFFF
+
+[Rei - Max Agilität]
+80144C1C 03E7
+
+[Rei - Max AP]
+80144C0E 03E7
+80144C16 03E7
+
+[Rei - Max Erfahrung]
+80144C02 03E7
+
+[Rei - Max HP]
+80144C0C 03E7
+80144C14 03E7
+
+[Rei - Max Intelligenz]
+80144C1E 03E7
+
+[Rei - Max Level]
+80144BFE 0063
+
+[Rei - Max Stärke]
+80144C18 03E7
+
+[Rei - Max Verteidigung]
+80144C1A 03E7
+
+[Ryu - 65535 Erfahrung]
+80144970 FFFF
+
+[Ryu - Max Agilität]
+8014498C 03E7
+
+[Ryu - Max AP]
+8014497E 03E7
+80144986 03E7
+
+[Ryu - Max Erfahrung]
+80144972 03E7
+
+[Ryu - Max HP]
+8014497C 03E7
+80144984 03E7
+
+[Ryu - Max Intelligenz]
+8014498E 03E7
+
+[Ryu - Max Level]
+8014496E 0063
+
+[Ryu - Max Stärke]
+80144988 03E7
+
+[Ryu - Max Verteidigung]
+8014498A 03E7
+
+[Teepo - 65535 Erfahrung]
+80144B5C FFFF
+
+[Teepo - Max Agilität]
+80144B78 03E7
+
+[Teepo - Max AP]
+80144B6A 03E7
+80144B72 03E7
+
+[Teepo - Max Erfahrung]
+80144B5E 03E7
+
+[Teepo - Max HP]
+80144B68 03E7
+80144B70 03E7
+
+[Teepo - Max Intelligenz]
+80144B7A 03E7
+
+[Teepo - Max Level]
+80144B5A 0063
+
+[Teepo - Max Stärke]
+80144B74 03E7
+
+[Teepo - Max Verteidigung]
+80144B76 03E7
+
+[Eine Menge Zennies]
+80144F50 4450
+80144F52 00A8
+
+[Habe alle Drachen-Gene]
+80145548 FFFF
+8014554A FFFF
+
+[Unendlich Gegenstände Slot 1 - 128 (ROM-Version 2.2 oder höher benötigt)]
+50008002 0000
+8014524C 6363
+
+[Unendlich Optionen Slot 1 - 128 (ROM-Version 2.2 oder höher benötigt)]
+50008002 0000
+801453CC 6363
+
+[Unendlich Rüstung Slot 1 - 128 (ROM-Version 2.2 oder höher benötigt)]
+50008002 0000
+8014534C 6363
+
+[Unendlich Waffen Slot 1 - 128 (ROM-Version 2.2 oder höher benötigt)]
+50008002 0000
+801452CC 6363

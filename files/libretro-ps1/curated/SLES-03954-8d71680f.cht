@@ -1,0 +1,37 @@
+# Tony Hawk's Pro Skater 4 (SLES-03954)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tony%20Hawk%27s%20Pro%20Skater%204%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Disable HUD]
+800D8B2C 0000
+
+[Fly mode]
+D00C38DE ECFD
+800118AE AE00
+D00C38DE BCFD
+800118AE AE11
+
+[Mirror mode]
+800D8A4C 0001
+
+[Reset the timer]
+D00D7D80 0001
+800D8D30 0000
+D00D7D80 0001
+800D8D32 0000
+
+[Set your time]
+800D8A58 0009
+
+[Skip to restart]
+800D8B38 0001
+
+[Slow motion]
+8003E3F4 0080
+8003E3F6 2404
+
+[Split screen mode]
+800D8B7C 0000

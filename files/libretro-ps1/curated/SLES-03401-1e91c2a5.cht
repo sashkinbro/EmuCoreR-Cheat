@@ -1,0 +1,93 @@
+# Simpsons Wrestling, The (SLES-03401)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Simpsons%20Wrestling%2C%20The%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Death (Both Players)]
+8002EFE2 AC60
+
+[Always max power (Both characters)]
+80037EEA 2400
+80034756 2400
+
+[Hit anywhere (Both characters)]
+8001F966 2400
+
+[Infinite Health (Both Players)]
+8002EFE2 2400
+
+[Infinite Health P1 & 1-Hit Death P2]
+8002EFC8 0DEC
+8002EFCA 2699
+8002EFD0 0004
+8002EFD2 1724
+8002EFE2 AC60
+
+[Infinite Health P1 Only]
+8002EFC8 0DEC
+8002EFCA 2699
+8002EFD0 0004
+8002EFD2 1724
+
+[Infinite Health P2 & 1-Hit Death P1]
+8002EFC8 0DEC
+8002EFCA 2699
+8002EFD0 0004
+8002EFD2 1324
+8002EFE2 AC60
+
+[Infinite Health P2 Only]
+8002EFC8 0DEC
+8002EFCA 2699
+8002EFD0 0004
+8002EFD2 1324
+
+[PAL2NTSC]
+D005D3E4 0008
+3005D3E2 0040
+
+[Taunt bar never decreases (on fill-up)]
+D0035D92 AC60
+80035D90 0000
+
+[Y-Fix]
+D005E4BC 0010
+8005E4BC 0000
+
+[Hypermode - Off (Press Select & R2 Pad 2)]
+D00796D4 FDFE
+80045198 0001
+
+[Hypermode - On (Press Select & R1 Pad 2)]
+D00796D4 F7FE
+80045198 0004
+
+[P1 - Never wins]
+D00735AC 0001
+300735AC 0000
+
+[P1 invincible]
+D00301EA AC43
+800301E8 0000
+
+[P2 - Needs only one win]
+D00735B0 0001
+300735B0 0002
+
+[P2 - Never wins]
+D00735B0 0001
+300735B0 0000
+
+[Sudden Death Both Characters - Off (Press L2 & R2)]
+D00796B2 FCFF
+8002EFDC 1023
+D00796B2 FCFF
+8002EFDE 0051
+
+[Sudden Death Both Characters - On (Press L1 & R1)]
+D00796B2 F3FF
+8002EFDC 0000
+D00796B2 F3FF
+8002EFDE 3402

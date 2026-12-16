@@ -1,0 +1,61 @@
+# Mission - Impossible (SLES-01906)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mission%20-%20Impossible%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Long Jump - Off (Press Up and X)]
+D008F888 0040
+3008FA28 0000
+
+[Long Jump - On (Press Up, then X)]
+D008F888 1040
+3008FA28 0001
+
+[No AI - Off (Press Select & L2 Pad 2) (ROM-Version 2.0 or higher required)]
+D01FADBC FEFE
+3008F8EC 0000
+
+[No AI - On (Press Select & L1 Pad 2) (ROM-Version 2.0 or higher required)]
+D01FADBC FBFE
+3008F8EC 0001
+
+[Paralysed Enemies - Off (Press Select & Down) (ROM-Version 2.0 or higher required)]
+D01FAD9A FFBE
+3006CB38 0004
+
+[Paralysed Enemies - On (Press Select & Up) (ROM-Version 2.0 or higher required)]
+D01FAD9A FFEE
+3006CB38 0000
+
+[Slow Motion - Off (Press L2 & R2 Pad 2) (ROM-Version 2.0 or higher required)]
+D01FADBC FCFF
+8008E808 0001
+D01FADBC FCFF
+8008E80A 0001
+
+[Slow Motion - On (Press L1 & R1 Pad 2) (ROM-Version 2.0 or higher required)]
+D01FADBC F3FF
+50000202 0002
+8008E808 FFFD
+
+[TurboMode - Off (Press Select & R2 Pad 2) (ROM-Version 2.0 or higher required)]
+D01FADBC FDFE
+8008E808 0001
+D01FADBC FDFE
+8008E80A 0001
+
+[TurboMode - On (Press Select & R1 Pad 2) (ROM-Version 2.0 or higher required)]
+D01FADBC F7FE
+8008E808 0002
+D01FADBC F7FE
+8008E80A 0002
+
+[Walk Through Walls - Off (Press Select & Right) (ROM-Version 2.0 or higher required)]
+D01FAD9A FFDE
+80048E4A 1040
+
+[Walk Through Walls - On (Press Select & Left) (ROM-Version 2.0 or higher required)]
+D01FAD9A FF7E
+80048E4A 1000

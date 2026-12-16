@@ -1,0 +1,140 @@
+# Team Buddies (SCES-01923)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Team%20Buddies%20%28Europe%29%20%28En%2CFr%2CDe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Buddie #1 - 1 HP Mode]
+801123BC 0001
+
+[Buddie #1 - Infinite Ammo]
+801123C4 270F
+
+[Buddie #1 - Max Health]
+801123BC 270F
+
+[Buddie #1 - No Damage]
+801123BE 0000
+
+[Buddie #2 - 1 HP Mode]
+80112760 0001
+
+[Buddie #2 - Infinite Ammo]
+80112768 270F
+
+[Buddie #2 - Max Health]
+80112760 270F
+
+[Buddie #2 - No Damage]
+80112762 0000
+
+[Buddie #3 - 1 HP Mode]
+8011324C 0001
+
+[Buddie #3 - Infinite Ammo]
+80113254 270F
+
+[Buddie #3 - Max Health]
+8011324C 270F
+
+[Buddie #3 - No Damage]
+8011324E 0000
+
+[Buddie #4 - 1 HP Mode]
+80113C18 0001
+
+[Buddie #4 - Infinite Ammo]
+8011399C 270F
+
+[Buddie #4 - Max Health]
+80113994 270F
+
+[Buddie #4 - No Damage]
+80113996 0000
+
+[Get Gold Medals In All Levels]
+50000402 0000
+8004CDC4 FFFF
+50000402 0000
+8004D0D0 FFFF
+50000402 0000
+8004D3DC FFFF
+
+[Level - Instant Win In Camel Strain]
+301E996C 0004
+
+[Level - Instant Win In Herdy Birdy]
+301F0C94 0004
+
+[Level - Instant Win In Inflammable Cannibals]
+301EFDAC 0006
+
+[Level - Instant Win In Lava Palaver]
+301EFF80 0005
+
+[Level - Max Points In A-Nile-Ation]
+300BCF90 00FF
+
+[Level - Unlock All Worlds]
+50000202 0000
+8004CDD0 FFFF
+50000202 0000
+8004D0DC FFFF
+50000202 0000
+8004D3E8 FFFF
+
+[Misc. - Challenge - You Can't See How Much Ammo You Have Left]
+800BCABC 1000
+
+[Misc. - Challenge - You Can't See How Much Health You Have Left]
+800BCAFC 1000
+
+[Misc. - Enable Cheats Option]
+E004D727 0000
+3004D727 0010
+
+[Misc. - Enemies Don't Move]
+800542EE 1000
+
+[Misc. - Everyone Walks Faster]
+80057100 2000
+
+[Misc. - Everyone Walks Much Faster]
+80057100 4000
+
+[Misc. - Everyone Walks Slower]
+80057100 0500
+
+[Misc. - Float Instead Of Walking]
+8005DA82 1000
+
+[Misc. - Immune To Lava]
+80054C2E 1000
+
+[Misc. - Infinite Time]
+8004D708 7FFF
+
+[Misc. - Jump In Midair/Hold Jump To Fly]
+30055B98 0000
+
+[Misc. - Nobody Can Jump]
+80055B96 1000
+
+[Misc. - Play As Ghosts - Multi]
+D00D1640 0000
+300D1640 0009
+
+[Misc. - Play As Ghosts - Single]
+D00D1408 0000
+300D1408 0009
+
+[Misc. - Play For The Hidden Grey Team!]
+D00D1408 0000
+300D1408 0003
+
+[Misc. - Skip Movies]
+8001AEB2 2400
+
+[Misc. - Walk Through Objects]
+8005F862 1000

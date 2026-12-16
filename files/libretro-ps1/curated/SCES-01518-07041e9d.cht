@@ -1,0 +1,294 @@
+# Disney Tarzan (SCES-01518)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%20Tarzan%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill Sabor]
+D00D6956 AC62
+800D6956 AC60
+
+[1HitKill with fruits]
+D0099F00 FF80
+80099F00 F7FF
+
+[1HitKill with knife]
+D0099CFC FF60
+80099CFC F7FF
+
+[Always invulnerable]
+D008F574 FFFF
+8008F574 0000
+
+[Arrampicarsi come scimmie 100% Completato]
+3005B8A4 00FF
+
+[Arriva Tartan 100% Completato]
+3005B8B8 00FF
+
+[Avere armi ovunque]
+800A67D4 0010
+
+[Avere il livello/filmato di arrampicarsi come scimmie]
+3005B8A5 00FF
+
+[Avere il livello/filmato di arriva Tartan]
+3005B8B9 00FF
+
+[Avere il livello/filmato di caos nel campo]
+3005B8B3 00FF
+
+[Avere il livello/filmato di entare grande]
+3005B8AB 00FF
+
+[Avere il livello/filmato di fuga]
+3005B8A9 00FF
+
+[Avere il livello/filmato di il campo devastato]
+3005B8B1 00FF
+
+[Avere il livello/filmato di inseguimento dei babbuini]
+3005B8AF 00FF
+
+[Avere il livello/filmato di la barca che oscilla]
+3005B8B7 00FF
+
+[Avere il livello/filmato di la capanna sugli alberi]
+3005B8B5 00FF
+
+[Avere il livello/filmato di lotta contro Clayton]
+3005B8BB 00FF
+
+[Avere il livello/filmato di Sabor attacca]
+3005B8AD 00FF
+
+[Avere il livello/filmato di sfida del pelo di elefante]
+3005B8A7 00FF
+
+[Avere tutti le parti della scritta Tartan]
+8005B86C FFFF
+
+[Benvenuti nella giungla 100% Completato]
+3005B8A2 00FF
+
+[Caos nel campo 100% Completato]
+3005B8B2 00FF
+
+[Each enemy and every object does not move, except Tarzan, and collisions are disabled]
+D008B52A 1040
+8008B52A 1000
+
+[Each hitable enemy is automatically defeated]
+D0099BCE 1080
+80099BCE 2400
+D0099C26 1A80
+80099C26 2400
+D0099C5E 1440
+80099C5E 2400
+D0099C76 1440
+80099C76 2400
+D0099CAE 1440
+80099CAE 2400
+D0099CCE 1440
+80099CCE 2400
+D0099CE6 1440
+80099CE6 2400
+
+[entare grande 100% Completato]
+3005B8AA 00FF
+
+[Frutti blu infiniti]
+D005CA0C 0001
+800A6C32 0063
+
+[Frutti infiniti]
+80098F78 0001
+80098F7A 2442
+
+[Frutti rossi infiniti]
+D005CA0C 0001
+800A6C34 0063
+
+[Frutti viola infiniti]
+D005CA0C 0001
+800A6C36 0063
+
+[Fuga 100% Completato]
+3005B8A8 00FF
+
+[Hit enemies anywhere with fruits - Revisited code]
+D0099DDE 1A80
+80099DDE 1000
+D0099DDC 004F
+80099DDC 0030
+D0099EAE 1040
+80099EAE 2400
+
+[Hit enemies anywhere with the knife - Revisited code]
+D0099C26 1A80
+80099C26 1000
+D0099C24 004A
+80099C24 0031
+
+[Hit Sabor anywhere]
+D00DD542 1040
+800DD542 2400
+
+[Il campo devastato 100% Completato]
+3005B8B0 00FF
+
+[Inseguimento dei babbuini 100% Completato]
+3005B8AE 00FF
+
+[La barca che oscilla 100% Completato]
+3005B8B6 00FF
+
+[La capanna sugli alberi 100% Completato]
+3005B8B4 00FF
+
+[Level 4 - Elephants don't move]
+D00D779E 1220
+800D779E 1000
+
+[Lotta contro Clayton 100% Completato]
+3005B8BA 00FF
+
+[Prendere il massimo]
+8005B89C 03E7
+
+[Sabor attacca 100% Completato]
+3005B8AC 00FF
+
+[Salute al massimo]
+8008E86C 0160
+8008E86E 2405
+
+[Salute Infinita]
+8008F79C 0160
+8008F79E 2402
+
+[Sfida del pelo di elefante 100% Completato]
+3005B8A6 00FF
+
+[Start or load the game with the health bar at the max value]
+D008E86C 0100
+8008E86C 0180
+
+[Stop timer bonus levels]
+D008C3AE AD43
+8008C3AE 2400
+
+[Take bonus timer fruits anywhere]
+D00D8148 0088
+800D8148 0005
+D00D814A 1040
+800D814A 1000
+D0097A80 00FD
+80097A80 0005
+D0097A82 1040
+80097A82 1000
+
+[Take coins anywhere on the water]
+D00D7EDA 1040
+800D7EDA 2400
+D00D7EEA 1040
+800D7EEA 2400
+
+[Tarzan walks through enemies (GodMode)]
+D008F4BE 1440
+8008F4BE 1000
+
+[The 'Trucchi' menu (the one hidden in the main menu) and the 'Menu Trucchi' (at the pause menu during levels) are always activated]
+D008CEAE 1040
+8008CEAE 2400
+D008CEB6 1445
+8008CEB6 2400
+D008CD88 8000
+8008CD88 8001
+
+[Coins & objects codes | Use only one of the codes for coins! Do not use both of them! - Collect coins and all other objects anywhere]
+D0095C5E 1462
+80095C5E 2400
+D0095C7A 1443
+80095C7A 2400
+D0095C8E 1462
+80095C8E 2400
+D0095CAA 1440
+80095CAA 2400
+D0095CBA 1440
+80095CBA 2400
+
+[Coins & objects codes | Use only one of the codes for coins! Do not use both of them! - Collect coins anywhere]
+D00971FA 1040
+800971FA 2400
+
+[Coins & objects codes | Use only one of the codes for coins! Do not use both of them! - Every coin gives you infinite coins]
+D00971BE 1200
+800971BE 2400
+D00971D6 1040
+800971D6 2400
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - MegaJump Jane (hold X button)]
+D00C4CA4 0042
+800C4CA4 0072
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - MegaJump Tarzan (1, 2, 3 levels) (hold X button)]
+D00C55FC 004E
+800C55FC 007E
+D00C5668 004E
+800C5668 007E
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - MegaJump Tarzan (11 and 12 levels) (hold X button)]
+D00CF2E8 0070
+800CF2E8 00A0
+D00CF38C 0070
+800CF38C 00A0
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - MegaJump Tarzan (5, 6, 9, 10, 13 levels) (hold X button)]
+D00C5D5C 006C
+800C5D5C 009C
+D00C5DF8 006C
+800C5DF8 009C
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - MegaJump Tarzan (level 4) (hold X button)]
+D00D60C0 004E
+800D60C0 007E
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - MegaJump Terk (hold X button)]
+D00C5D60 0068
+800C5D60 0098
+D00C5E2C 0068
+800C5E2C 0098
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - Super MegaJump Jane (hold X button)]
+D00C4CA4 0042
+800C4CA4 00E2
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - Super MegaJump Tarzan (1, 2, 3 levels) (hold X button)]
+D00C55FC 004E
+800C55FC 00EE
+D00C5668 004E
+800C5668 00EE
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - Super MegaJump Tarzan (11 and 12 levels) (hold X button)]
+D00CF2E8 0070
+800CF2E8 0110
+D00CF38C 0070
+800CF38C 0110
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - Super MegaJump Tarzan (5, 6, 9, 10, 13 levels) (hold X button)]
+D00C5D5C 006C
+800C5D5C 010C
+D00C5DF8 006C
+800C5DF8 010C
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - Super MegaJump Tarzan (level 4) (hold X button)]
+D00D60C0 004E
+800D60C0 00EE
+
+[Jump codes | Use the MegaJump code or Super MegaJump code! Do not use together! - Super MegaJump Terk (hold X button)]
+D00C5D60 0068
+800C5D60 0108
+D00C5E2C 0068
+800C5E2C 0108

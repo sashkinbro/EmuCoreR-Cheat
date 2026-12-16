@@ -1,0 +1,80 @@
+# Dracula - The Resurrection (SLES-02757)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dracula%20-%20The%20Resurrection%20%28Europe%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hide Loading Book Icon]
+8003D8C0 0000
+
+[Always Have All Items]
+50001004 0000
+300A50A0 0001
+50000404 0000
+300A50E4 0001
+
+[Always Have Bar With Handles]
+300A50E8 0001
+
+[Always Have Bat]
+300A50B4 0001
+
+[Always Have Cabinet Key]
+300A50D4 0001
+
+[Always Have Crowbar]
+300A50DC 0001
+
+[Always Have Dragon Ring]
+300A50A8 0001
+
+[Always Have Evil Flute]
+300A50AC 0001
+
+[Always Have Grappling Hook]
+300A50D0 0001
+
+[Always Have Knife]
+300A50B8 0001
+
+[Always Have Knob]
+300A50BC 0001
+
+[Always Have Lake House Key]
+300A50C8 0001
+
+[Always Have Lantern]
+300A50A0 0001
+
+[Always Have Large Barrel Key]
+300A50D8 0001
+
+[Always Have Lighter]
+300A50CC 0001
+
+[Always Have Mine Lever Hook]
+300A50EC 0001
+
+[Always Have Oil Lamp]
+300A50F0 0001
+
+[Always Have Pickaxe]
+300A50B0 0001
+
+[Always Have Plank]
+300A50C0 0000
+300A50E0 0001
+
+[Always Have Skeleton Arm]
+300A50E4 0001
+
+[Always Have Slingshot]
+300A50A4 0001
+
+[Always Have Telescope]
+300A50E0 0000
+300A50C0 0001
+
+[Always Have Well Key]
+300A50C4 0001

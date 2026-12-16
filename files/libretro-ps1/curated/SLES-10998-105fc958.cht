@@ -1,0 +1,36 @@
+# Street Fighter Collection (SLES-10998)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20Collection%20%28Europe%29%20%28Disc%202%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Cammy in Versus Mode]
+8016D79E 0101
+
+[P1 Infinite health]
+8019766C 0090
+
+[P2 Infinite health]
+80197A68 0090
+
+[Super combo bar is on level 3 (max)]
+801976D6 0090
+
+[Street Fighter Alpha 2 Dash - Both players can do specials in mid air]
+8012A63A 3C00
+
+[Street Fighter Alpha 2 Dash - Hit anywhere]
+8013916A 3C00
+
+[Street Fighter Alpha 2 Dash - Infinite health both players]
+8013A756 3C00
+
+[Street Fighter Alpha 2 Dash - Infinite time]
+8018F750 6302
+
+[Street Fighter Alpha 2 Dash - Zangief can do S.P.D. from anywhere (Both players)]
+D01B2318 0007
+801B231A 1000
+D01B2364 FC7D
+801B2372 1000

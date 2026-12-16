@@ -1,0 +1,50 @@
+# Resident Evil - Director's Cut (SLES-00970)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Resident%20Evil%20-%20Director%27s%20Cut%20%28France%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC]
+C1000000 0000
+D00AE800 0001
+800AE800 0000
+
+[Have All Essential Items in Box]
+800C8724 6302
+800C8726 6303
+50000602 0001
+800C8728 6305
+50001602 0001
+800C8734 001B
+50001002 0001
+800C8760 0033
+
+[Have All Maps And Files]
+300C8714 003F
+800C871C 0FFF
+800C871E FFFF
+300C8721 00CF
+800C8722 FFFF
+
+[Have Radio & Lockpick]
+300C870C 0009
+
+[Inf. Ammo (all guns except Flamethrower)]
+800408D0 0000
+
+[Inf. Ammo (Flamethrower only)]
+80041314 0000
+
+[One Hit Kill Enemies]
+80012326 0000
+
+[Open All Doors]
+50000402 0000
+800C86B4 FFFF
+
+[Press L2+Circle to Open Item Box Anywhere]
+E00CFC04 0021
+800C3000 9000
+E00CFC04 0021
+800C845A 0100

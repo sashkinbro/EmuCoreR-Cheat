@@ -1,0 +1,83 @@
+# X-Bladez - Inline Skater (SLES-03815)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-Bladez%20-%20Inline%20Skater%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Character - All Characters (GS 2.2 Or Higher Needed!)]
+50000302 0000
+80051340 0101
+
+[Unlock Character - Flap-Jax]
+30051345 0001
+
+[Unlock Character - Gage]
+30051343 0001
+
+[Unlock Character - Harlie]
+30051344 0001
+
+[Unlock Character - Kevin]
+30051340 0001
+
+[Unlock Character - Robot]
+30051346 0001
+
+[Unlock Character - Stephanie]
+30051341 0001
+
+[Unlock Character - Tyler]
+30051342 0001
+
+[Unlock Level - All Levels (GS 2.2 Or Higher Needed!)]
+50000902 0000
+80051348 0101
+
+[Unlock Level - Astro Jam-Qualify]
+30051354 0001
+
+[Unlock Level - Astro Jam-Race]
+30051355 0001
+
+[Unlock Level - Curbside Park-Qualify]
+3005134C 0001
+
+[Unlock Level - Curbside Park-Race]
+3005134D 0001
+
+[Unlock Level - Death Valley Heat-Qualify]
+30051350 0001
+
+[Unlock Level - Death Valley Heat-Race]
+30051351 0001
+
+[Unlock Level - Moonlight Bay-Qualify]
+3005134A 0001
+
+[Unlock Level - Moonlight Bay-Race]
+3005134B 0001
+
+[Unlock Level - Pacific Blitz-Qualify]
+30051348 0001
+
+[Unlock Level - Pacific Blitz-Race]
+30051349 0001
+
+[Unlock Level - Park And Grind-Qualify]
+3005134E 0001
+
+[Unlock Level - Park And Grind-Race]
+3005134F 0001
+
+[Unlock Level - Starblaze-Qualify]
+30051356 0001
+
+[Unlock Level - Starblaze-Race]
+30051357 0001
+
+[Unlock Level - The Heat Of The Night-Qualify]
+30051352 0001
+
+[Unlock Level - The Heat Of The Night-Race]
+30051353 0001

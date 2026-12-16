@@ -1,0 +1,15 @@
+# Dancing Stage - Party Edition (SLES-03882)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dancing%20Stage%20-%20Party%20Edition%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC / Beat-Sync (+centering)]
+C1000000 0000
+80027168 0D4F
+8002716A 2402
+D0038BF4 0010
+80038BF4 0000
+D00B108C 0001
+800B108C 0000

@@ -1,0 +1,93 @@
+# Ninja - Shadow of Darkness (SLES-00756)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ninja%20-%20Shadow%20of%20Darkness%20%28Europe%29%20%28Es%2CIt%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+D0021046 1C60
+80021046 2400
+D0020BE4 0088
+80020BE4 0000
+D0020BE6 8E63
+80020BE6 2403
+
+[1HitKill bosses]
+8006C39A 0001
+
+[Activate only the skeleton skin]
+D003478A 1062
+8003478A 2400
+
+[Buy even without money]
+D0103C06 3842
+80103C06 2402
+
+[Don't die jumping too high]
+D002BBFA 1440
+8002BBFA 1000
+D002BC36 1040
+8002BC36 1000
+
+[Invulnerability, all items and infinite lives without skeleton skin]
+D001AF22 1040
+8001AF22 2400
+D003478A 1062
+8003478A 1000
+
+[Jump higher]
+D002CA96 3C02
+8002CA94 FFE4
+
+[Jump in mid-air]
+D004681E 1840
+8004681E 1000
+
+[Jump much higher]
+D002CA96 3C02
+8002CA94 FFD7
+
+[Level select]
+D0129652 1040
+80129652 2400
+
+[No damage]
+D002B78C FFA8
+8002B78C 0008
+D002B78E 27BD
+8002B78E 03E0
+D016D5BA 1040
+8016D5BA 1000
+
+[Open gates/doors even without keys]
+D0043D3E 1840
+80043D3E 2400
+D0043C92 1840
+80043C92 2400
+
+[Press Select+triangle to skip to the next level]
+D006D4A0 EFFE
+3006A438 0001
+
+[Skeleton skin, invulnerability, all items and infinite lives]
+D001AF22 1040
+8001AF22 2400
+
+[Skip logo and intro video]
+D0032ED8 465C
+80032ED8 0000
+
+[Take almost all objects anywhere]
+D004092E 1450
+8004092E 2400
+D003FEE2 1450
+8003FEE2 2400
+D003F50E 1450
+8003F50E 2400
+D004051E 1450
+8004051E 2400
+D003FFEE 1450
+8003FFEE 2400
+D00405DA 1450
+800405DA 2400

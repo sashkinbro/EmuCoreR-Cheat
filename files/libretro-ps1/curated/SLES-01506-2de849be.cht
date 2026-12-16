@@ -1,0 +1,46 @@
+# Metal Gear Solid (SLES-01506)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Metal%20Gear%20Solid%20%28France%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Munitions Infinies]
+80067D70 0000
+80067D72 0000
+
+[Tous les Objets]
+800B63CE 0001
+800B63D0 0001
+800B63D2 0001
+800B63D4 0001
+800B63D6 0001
+800B63D8 0001
+800B63DA 0001
+800B63DC 0001
+800B63DE 0001
+800B63E0 0001
+800B63E2 0001
+800B63E4 0005
+800B63E6 0001
+800B63E8 0001
+800B63EA 0001
+800B63EC 0007
+800B63EE 03E7
+800B63F0 0001
+800B63F2 0001
+800B63F4 0001
+800B63F6 0001
+800B63F8 0001
+
+[Toutes les Armes]
+800B63A2 03E7
+800B63A4 03E7
+800B63A6 0063
+800B63A8 0063
+800B63AA 0063
+800B63AC 0063
+800B63AE 0063
+800B63B0 0063
+800B63B2 0063
+800B63B4 0063

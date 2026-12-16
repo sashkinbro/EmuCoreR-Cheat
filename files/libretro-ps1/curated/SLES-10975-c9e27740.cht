@@ -1,0 +1,154 @@
+# Resident Evil 2 (SLES-10975)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Resident%20Evil%202%20%28Italy%29%20%28Disc%202%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Energia infinita]
+800C6F4A 00C8
+
+[Salvataggi infiniti]
+800CBC40 051E
+
+[2th Scenario (Iniziare una nuova partita)]
+300C6D7F 00C0
+
+[4th Survivor Mode (da Usare nel Menù Principale)]
+800C6D5C 0048
+
+[Armadietto vestiti sbloccato]
+800CBA0E 0001
+
+[Borsa 10 Slot]
+800CBA64 0001
+
+[Cassa Ovunque (L2 + O)]
+D00C54E4 0021
+800CCD50 0001
+
+[Colpi multipli da un colpo]
+800C6F88 0001
+
+[Energia infinita (Alt)]
+800C6EF2 00C8
+
+[Ferma timer scontro boss finale]
+800CBC0E 012C
+
+[Fuoco Rapido (Tutte le Armi)]
+D00C54E4 0048
+800C6EE8 000B
+
+[Immunita' al Veleno]
+800C6FB4 0000
+
+[Munizioni infinite]
+8006505E 3C00
+
+[Salva Ovunque (L1 + X)]
+D00C54E4 0044
+800CB640 E8A8
+D00C54E4 0044
+800CB642 8004
+
+[Salvare senza nastro]
+3004E8E2 2400
+
+[Salvataggi infiniti (Alt)]
+800CBBE8 071E
+
+[Sblocca tutte le porte della hall nella stazione di polizia]
+800CBA02 0200
+
+[Scorciatoia per la stazione di polizia]
+D00CB9C2 0002
+300CB9C2 001D
+
+[Tofu Survivor Mode (da Usare nel Menù Principale)]
+800C6D5C 0049
+
+[Uccisione facile]
+8003EB52 2400
+800443D6 2400
+
+[Zero Salvataggi]
+800CB868 0000
+
+[Oggetti Infiniti Slot 1]
+300CBBE1 0064
+
+[Oggetti Infiniti Slot 10]
+300CBC05 0064
+
+[Oggetti Infiniti Slot 2]
+300CBBE5 0064
+
+[Oggetti Infiniti Slot 3]
+300CBBE9 0064
+
+[Oggetti Infiniti Slot 4]
+300CBBED 0064
+
+[Oggetti Infiniti Slot 5]
+300CBBF1 0064
+
+[Oggetti Infiniti Slot 6]
+300CBBF5 0064
+
+[Oggetti Infiniti Slot 7]
+300CBBF9 0064
+
+[Oggetti Infiniti Slot 8]
+300CBCFD 0064
+
+[Oggetti Infiniti Slot 9]
+300CBC01 0064
+
+[Tutte le armi hanno munizioni infinite - Balestra]
+800CBBE0 FF0C
+
+[Tutte le armi hanno munizioni infinite - Colt S.A.A.]
+800CBBE0 FF0D
+
+[Tutte le armi hanno munizioni infinite - Fucile]
+800CBC38 0507
+
+[Tutte le armi hanno munizioni infinite - Fucile modificato]
+800CBC38 0508
+
+[Tutte le armi hanno munizioni infinite - Lanciafiamme]
+800CBC38 6410
+
+[Tutte le armi hanno munizioni infinite - Lanciagranate (acide)]
+800CBBE0 FF0B
+
+[Tutte le armi hanno munizioni infinite - Lanciagranate (esplosive)]
+800CBBE0 FF09
+
+[Tutte le armi hanno munizioni infinite - Lanciagranate (incendiarie)]
+800CBBE0 FF0A
+
+[Tutte le armi hanno munizioni infinite - Lanciarazzi]
+800CBC38 0511
+
+[Tutte le armi hanno munizioni infinite - Lanciarazzi (Alt)]
+800CBBE0 FF11
+
+[Tutte le armi hanno munizioni infinite - Magnum]
+800CBC38 0505
+
+[Tutte le armi hanno munizioni infinite - Magnum modificata]
+800CBC38 0506
+
+[Tutte le armi hanno munizioni infinite - Mitra]
+800CBBE0 FF0F
+
+[Tutte le armi hanno munizioni infinite - Rotellone]
+800CBC38 0512
+
+[Tutte le armi hanno munizioni infinite - Rotellone (Alt)]
+800CBBE0 FF12
+
+[Tutte le armi hanno munizioni infinite - Taser]
+800CBBE0 FF0E

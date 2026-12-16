@@ -1,0 +1,22 @@
+# R-C Stunt Copter (SLES-01459)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/R-C%20Stunt%20Copter%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max score]
+800CD5EC FFFF
+800CD5EE 4FFF
+
+[PAL2NTSC]
+D0013714 4DC9
+80088324 0000
+D0013714 4DC9
+80088326 3402
+
+[Skip all intro FMV's]
+D00112D0 1A45
+8001129C 000A
+D00112D0 1A45
+8001129E 1000

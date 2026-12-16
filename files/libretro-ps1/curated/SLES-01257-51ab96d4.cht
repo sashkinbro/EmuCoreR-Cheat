@@ -1,0 +1,239 @@
+# Alundra (SLES-01257)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alundra%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill (Read notes)]
+D003A3BA 8E54
+8003A3BA AE40
+
+[Buy even without money]
+D0040B3A 1440
+80040B3A 2400
+
+[Infinite and max HP]
+80127D44 0032
+80127D48 0032
+
+[Infinite Gilded Falcons]
+301EB83A 0063
+
+[Infinite Keys]
+301EB934 0063
+
+[Infinite Money]
+801EB834 270F
+
+[Jump in mid-air]
+D0031EC6 1040
+80031EC6 2400
+D0031EC6 1040
+80031EC6 2400
+
+[No need for keys to open doors]
+D004E5CE 04A0
+8004E5CE 1000
+
+[Running instead of walking]
+D0031F3A 2402
+80031F38 0003
+D00320EE AE02
+800320EE 2400
+
+[Untouchable]
+80127EFC 0078
+D00385F6 104D
+800385F6 2400
+D00389EA 1080
+800389EA 1000
+
+[Have Ancient Armor (Antica Corazza)]
+301EB88C 0001
+
+[Have Charm Boots (Stivali Magici)]
+301EB8B0 0001
+
+[Have Fiend Blade (Lama Fiend)]
+301EB84C 0001
+
+[Have Fire Wand (Bastone Fuoco)]
+301EB880 0001
+
+[Have Holy Sword (Spada Sacra)]
+301EB850 0001
+
+[Have Hunter's Bow (Arco Da Caccia)]
+301EB854 0001
+
+[Have Ice Wand (Bastone Ghiaccio)]
+301EB878 0001
+
+[Have Iron Flail (Frusta Di Ferro)]
+301EB864 0001
+
+[Have Leather Armor (Corazza Pelle)]
+301EB888 0001
+
+[Have Legendary Sword (Spada Leggenda)]
+301EB860 0001
+
+[Have Long Boots (Stivali 7 Leghe)]
+301EB8A8 0001
+
+[Have Merman Boots (Stivali Merman)]
+301EB8AC 0001
+
+[Have Silver Armor (Corazza D'Argento)]
+301EB890 0001
+
+[Have Spirit Wand (Bastone Spirito)]
+301EB85C 0001
+
+[Have Steel Flail (Frusta Acciaio)]
+301EB868 0001
+
+[Have Sword (Spada)]
+301EB848 0001
+
+[Have Willow Bow (Arco Di Salice)]
+301EB858 0001
+
+[(Arma Non Utilizzata) Have Unusable Flail (Frusta Non Utilizzabile)]
+301EB86C 0001
+
+[(Arma Non Utilizzata) Have Unusable Flail 2 (Frusta Non Utilizzabile 2)]
+301EB870 0001
+
+[(Arma Non Utilizzata) Have Unusable Wand (Bastone Non Utilizzabile)]
+301EB87C 0001
+
+[Have Agathe Crest (Cresta Di Agata)]
+301EB944 0001
+
+[Have Aqua Cape]
+301EB8E0 0001
+
+[Have Bomb (Bomba)]
+301EB8CC 0001
+
+[Have Book Of Elna (Libro Di Elna)]
+301EB9A0 0001
+
+[Have Book Of Runes (Libro Rune)]
+301EB99C 0001
+
+[Have Bouquet (Mazzo Di Fiori)]
+301EB968 0001
+
+[Have Broken Armor (Corazza Rotta)]
+301EB8C4 0001
+
+[Have Curious Key (Strana Chiave)]
+301EB9A4 0001
+
+[Have Diamond Crest (Cresta Diamante)]
+301EB950 0001
+
+[Have Earth Book (Libro Terra)]
+301EB8F0 0001
+
+[Have Earth Scroll (Pergamena Terra)]
+301EB8EC 0001
+
+[Have Elevator Key (Chiave Ascensore)]
+301EB930 0001
+
+[Have Emerald Crest (Cresta Smeraldo)]
+301EB94C 0001
+
+[Have Fire Book (Libro Del Fuoco)]
+301EB900 0001
+
+[Have Fire Scroll (Pergamena Fuoco)]
+301EB8FC 0001
+
+[Have Garnet Crest (Cresta Granato)]
+301EB948 0001
+
+[Have Herbs (Erbe Medicinali)]
+301EB8D0 0009
+
+[Have Jess' Letter (Lettera Di Jess)]
+301EB970 0001
+
+[Have Magic Elixir (Elisir Magico)]
+301EB8D8 0001
+
+[Have Nava's Charm (Charm Di Nava)]
+301EB918 0001
+
+[Have Oak's Ring (Anello Di Oak)]
+301EB910 0001
+
+[Have Olga's Ring (Anello Di Olga)]
+301EB90C 0001
+
+[Have Power Glove (Guanto Potere)]
+301EB92C 0001
+
+[Have Recovery Ring (Anello Guarigione)]
+301EB91C 0001
+
+[Have Refresher (Rinfrescante)]
+301EB920 0001
+
+[Have Ruby Crest (Cresta Rubino)]
+301EB938 0001
+
+[Have Sand Cape]
+301EB8C0 0001
+
+[Have Sapphire Crest (Cresta Zaffiro)]
+301EB93C 0001
+
+[Have Secret Pass (Passaggio)]
+301EB924 0001
+
+[Have Silver Armlet (Bracciale Argento)]
+301EB914 0001
+
+[Have Sluice Key (Chiave Sluice)]
+301EB964 0001
+
+[Have Small Key (Piccola Chiave)]
+301EB96C 0001
+
+[Have Spring Bean]
+301EB8BC 0001
+
+[Have Strength Elixir (Elisir Di Forza)]
+301EB8D4 0001
+
+[Have Strength Tonic (Tonico Forza)]
+301EB8E4 0001
+
+[Have Topaz Crest (Cresta Topazio)]
+301EB940 0001
+
+[Have Tree Gem (Gemma Dell'Albero)]
+301EB974 0001
+
+[Have Water Book (Libro Acqua)]
+301EB8F8 0001
+
+[Have Water Scroll (Pergamena Acqua)]
+301EB8F4 0001
+
+[Have Wind Book (Libro Del Vento)]
+301EB908 0001
+
+[Have Wind Scroll (Pergamena Vento)]
+301EB904 0001
+
+[Have Wonder Essence (Essenza Divina)]
+301EB8DC 0001
+
+[Have Zolist's Stone (Pietra Di Zolist)]
+301EB978 0001

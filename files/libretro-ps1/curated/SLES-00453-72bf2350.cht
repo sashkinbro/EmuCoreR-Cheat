@@ -1,0 +1,50 @@
+# Floating Runner (SLES-00453)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Floating%20Runner%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+301284EE 0020
+
+[Interlace fix]
+8011C90C 0000
+8011C90E 0000
+
+[Music low]
+30146878 0000
+
+[Infinite time]
+801081C8 0000
+801081CA 0000
+
+[Phantom mode]
+8010B4E2 1000
+
+[Fly (Hold Up & X) ROM-Version 2.2 or higher required]
+D0007572 BFEF
+80158544 0000
+D0007572 BFEF
+80158546 0000
+
+[MoonJump (Hold Up & X) ROM-Version 2.2 or higher required]
+D0007572 BFEF
+80158544 F000
+
+[Hyper-Mode Enemies - Off (Press Select & L2) (ROM-Version 2.2 or higher required)]
+D0007572 FEFE
+80146876 0000
+
+[Hyper-Mode Enemies - On (Press Select & Square) (ROM-Version 2.2 or higher required)]
+D0007572 7FFE
+80146876 0001
+
+[Hyper-Mode Pause - Off (Press Select & R2) (ROM-Version 2.2 or higher required)]
+D0007572 FDFE
+80107754 FFFB
+
+[Hyper-Mode Pause - On (Press Select & Triangle) (ROM-Version 2.2 or higher required)]
+3010774C 0000
+D0007572 EFFE
+80107754 F8FB

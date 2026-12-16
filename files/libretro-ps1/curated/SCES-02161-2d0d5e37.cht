@@ -1,0 +1,48 @@
+# Star Ocean - The Second Story (SCES-02161)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Ocean%20-%20The%20Second%20Story%20%28Germany%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D0020B98 0008
+80020B96 3C00
+
+[Y-Bildschirm justieren mit Select & Hoch/Runter (GameBuster Version 2.2 oder höher benötigt)]
+E002B6CD 0011
+100219CC 0001
+E002B6CD 0041
+110219CC 0001
+
+[Hypermodus Menü - An (Drücke Select & L1 Pad 2) (GameBuster Version 2.2 oder höher benötigt)]
+D002B728 FBFE
+3001FF44 0000
+
+[Hypermodus Spiel - Doppelte Geschwindigkeit (Drücke Select & R1 Pad 2) (GameBuster Version 2.2 oder höher benötigt)]
+D002B728 F7FE
+3005221C 0002
+
+[Hypermodus Spiel - Normale Geschwindigkeit (Drücke Select & Start Pad 2) (GameBuster Version 2.2 oder höher benötigt)]
+D002B728 FFF6
+3005221C 0001
+
+[Spielfiguren farbnegativ - An (Drücke Select & Viereck Pad 2)]
+D002B728 7FFE
+30080344 0023
+
+[Spielfiguren stehen Kopf - An (Drücke Start & L1 Pad 2)]
+D002B728 FBF7
+3007FF44 0000
+
+[Spielfiguren transparent - An (Drücke Select & Dreieck Pad 2)]
+D002B728 EFFE
+3008015C 0000
+
+[Spielfigurengrösse - Doppelt gross (Drücke Start & R1 Pad 2)]
+D002B728 F7F7
+3007FAE4 0000
+
+[Spielfigurengrösse - Normal gross (Drücke Start & R2 Pad 2)]
+D002B728 FDF7
+3007FAE4 000E

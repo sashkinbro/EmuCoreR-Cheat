@@ -1,0 +1,25 @@
+# Silent Hill (SLES-01514)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Silent%20Hill%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Finish Game With Time Set To 0]
+800BC274 0000
+800BC276 0000
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D0018F00 0010
+80018F00 FFF8
+D0023114 0001
+80023114 0000
+
+[Never Tired]
+800B96F8 0000
+800B96FA 0000
+
+[Start New Game at Cafe]
+800BC18C FFFF
+800BC18E FFFF

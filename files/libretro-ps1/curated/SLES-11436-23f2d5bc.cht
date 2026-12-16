@@ -1,0 +1,213 @@
+# Rival Schools - United by Fate (SLES-11436)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rival%20Schools%20-%20United%20by%20Fate%20%28Europe%29%20%28Disc%202%29%20%28Arcade%20Disc%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Both Discs - 1 Hit Kill P1]
+801EFA02 0000
+
+[Both Discs - 1 Hit Kill P2]
+801EFE02 0000
+
+[Both Discs - 1 Round Win P1]
+800953BA 0002
+800953BC 0404
+
+[Both Discs - 9999999 Score P1]
+801F64A4 967F
+801F64A6 0098
+
+[Both Discs - Camera is behind Player on left]
+801F6290 000C
+
+[Both Discs - Chunky Looking Fighters]
+801F6120 3000
+
+[Both Discs - Infinite energy P1]
+801EFA02 00C8
+
+[Both Discs - Infinite energy P1+P2]
+8002E0FE 3C00
+
+[Both Discs - Infinite energy P2]
+801EFE02 00C8
+
+[Both Discs - Max Burning Vigor Bar P1]
+801EFC18 0949
+
+[Both Discs - Max Burning Vigor Bar P2]
+801F0018 0949
+
+[Both Discs - No Display of Health Bars etc/Players cant attack]
+801F6300 0000
+
+[Both Discs - No Display or SFX]
+801F6304 0000
+
+[Both Discs - One Match For Best Ending]
+801F64C0 0007
+
+[Both Discs - Over Head Rotating Camera View]
+801F6200 0202
+801F6202 0101
+801F6204 0001
+
+[Both Discs - P1 Max Power]
+801EFC18 0900
+
+[Both Discs - P2 Max Power]
+801F0018 0900
+
+[Both Discs - Players are slightly darker]
+801F61A4 0000
+
+[Both Discs - Unlock All (Cheat Device 2.2 or Higher Needed!)]
+50000802 0000
+801F65D0 FFFF
+
+[Both Discs - Unlock Characters,Modes & Extras]
+801F65D0 FFFF
+801F65D4 FFFF
+801F65D8 FFFF
+801F65DA FFFF
+801F65DC FFFF
+801F65DE FFFF
+
+[Both Discs - Very Chunky/Close View]
+801F6120 8000
+
+[No BV Blackouts (Disc 1)]
+801F64B2 0001
+
+[No Health Bars (Disc 1)]
+301F64B1 0000
+
+[No Music (Disc 1)]
+801F63A0 0000
+
+[Home Run Mode - 999 Hi Score]
+801F1F3C 03E7
+
+[Home Run Mode - Always Hit Homerun]
+801F1F0E 00C8
+
+[Home Run Mode - Infinite Balls]
+801F1F0C 0000
+
+[Lesson Mode - 100 Accuracy]
+801F1F1E 0064
+
+[Lesson Mode - 100 Agility]
+801F1F20 0064
+
+[Lesson Mode - 100 Energy]
+801F1F1C 0064
+
+[Lesson Mode - All lessons completed (ROM-Version 2.2 or higher required)]
+50001102 0000
+801F5B04 0606
+
+[Lesson Mode - Always Get An A]
+801F1F22 011E
+
+[Lesson Mode - Lesson 1 completed]
+801F5B04 0606
+801F5B06 0606
+301F5B08 0006
+
+[Lesson Mode - Lesson 2 completed]
+301F5B09 0006
+801F5B0A 0606
+801F5B0C 0606
+
+[Lesson Mode - Lesson 3 completed]
+801F5B0E 0606
+801F5B10 0606
+301F5B12 0006
+
+[Lesson Mode - Lesson 4 completed]
+301F5B13 0006
+801F5B14 0606
+801F5B16 0606
+
+[Lesson Mode - Lesson 5 completed]
+801F5B18 0606
+801F5B1A 0606
+301F5B1C 0006
+
+[Lesson Mode - Lesson 6 completed]
+301F5B1D 0006
+801F5B1E 0606
+801F5B20 0606
+
+[Lesson Mode - Only 1 move to complete lesson]
+801F1F14 0A00
+
+[Lesson Mode - S Total]
+801F1F22 012F
+
+[1 Hit To Pass Hayato's Challenge]
+801F1F4C 1D00
+
+[2-Player Modes Always Open (Without 2nd Controller Attached)]
+801F6334 0201
+801F6336 0101
+
+[Blocking Disabled]
+8003771A 0000
+
+[Faster BV]
+801EFB0E 0000
+801EFF0E 0000
+
+[Hit Anywhere (Arcade Disc) (Both Players)]
+8003B48A 1000
+
+[Hit Anywhere (Evolution Disc) (Both Players)]
+8003E3F6 1000
+
+[Invincible Fight]
+8002BF22 3C00
+
+[P1 Invincible (Except From Powerful Attacks)]
+801EFE38 0400
+
+[P1 Press Select To Do Moves In Air]
+D01F5E10 0100
+801EFA28 0000
+
+[P1 Press Select To Levitate]
+D01F5E10 0100
+801EFA42 FFD0
+
+[P2 Invincible (Except From Powerful Attacks)]
+801EFA38 0400
+
+[P2 Press Select To Do Moves In Air]
+D01F5E12 0100
+801EFE28 0000
+
+[P2 Press Select To Levitate]
+D01F5E12 0100
+801EFE42 FFD0
+
+[Quick Load]
+801F6380 0204
+
+[Reject Mode P1!]
+801E8B14 FEF0
+
+[Winner Plays On]
+801F6484 0000
+
+[Robert's Soccer Mode - Infinite Balls]
+801F1F64 0006
+
+[Service Mode - 99999 Hi Score]
+801F1F1C 869F
+801F1F1E 0001
+
+[Target Mode - 9999 Hi Score]
+801F1F66 270F

@@ -1,0 +1,66 @@
+# Gauntlet Legends (SLES-02932)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gauntlet%20Legends%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 - Level 99]
+80096CCC 0063
+
+[P1 - Max Erfahrung]
+80096CD4 270F
+
+[P1 - Max Geschwindigkeit]
+80096CE0 270F
+
+[P1 - Max Gesundheit]
+80096CC8 270F
+
+[P1 - Max Kampfkraft]
+80096CE8 270F
+
+[P1 - Max Magie]
+80096CE4 270F
+
+[P1 - Max Rüstung]
+80096CDC 270F
+
+[P1 - Max Schiesskraft]
+80096CF0 270F
+
+[P1 - Unendlich Elixier]
+30096D2C 0063
+
+[P1 - Unendlich Gold]
+80096CD0 FFFF
+
+[P2 - Level 99]
+80097548 0063
+
+[P2 - Max Erfahrung]
+80097550 270F
+
+[P2 - Max Geschwindigkeit]
+8009755C 270F
+
+[P2 - Max Gesundheit]
+80097544 270F
+
+[P2 - Max Kampfkraft]
+80097564 270F
+
+[P2 - Max Magie]
+80097560 270F
+
+[P2 - Max Rüstung]
+80097558 270F
+
+[P2 - Max Schiesskraft]
+8009756C 270F
+
+[P2 - Unendlich Elixier]
+300975A8 0063
+
+[P2 - Unendlich Gold]
+8009754C FFFF

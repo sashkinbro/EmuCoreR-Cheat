@@ -1,0 +1,152 @@
+# Disney's 102 Dalmatians - Puppies to the Rescue (SLES-03189)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20102%20Dalmatians%20-%20Puppies%20to%20the%20Rescue%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 bone gives the figurine, one life, restores 1 point of life]
+8002D6BE 2400
+8002D6DE 2400
+8002D6FA 2400
+8002D702 2400
+8002D712 2400
+8002D736 2400
+8002D746 2400
+8002D75A 2400
+8002D76E 2400
+8002D776 2400
+8002D77E 2400
+8002D792 2400
+
+[99 bones during level]
+D007F4AC 0000
+8007F4AC 0099
+
+[All levels unlocked]
+3007F868 0014
+
+[All puppies and bones taken in all levels]
+50000801 0000
+8007F870 3F3F
+50000801 0000
+8007F890 0064
+
+[GodMode]
+D00ADC3A FDEF
+8001E33A 2400
+D00ADC3A FDBF
+8001E33A 1040
+
+[Have All Puppies Found]
+8007F41C 0006
+800E2D78 0006
+
+[Infinite Energy]
+8007DD8E 0004
+8012E89C 0004
+
+[Infinite Energy Level 2]
+80148A4C 0004
+
+[Infinite Energy Level 3]
+80140AFC 0004
+
+[Infinite Energy Level 4]
+80143398 0004
+
+[Infinite Energy Level 5]
+800EC74C 0004
+
+[Infinite Lives]
+8012E99A 0003
+
+[No need to take bones and puppies]
+8002B03A 1000
+
+[NPCs don't move (main game and mini-games)]
+D00ADC3A FEEF
+8002595E 1000
+D00ADC3A FEBF
+8002595E 1062
+
+[Take objects anywhere]
+E007DDC2 000C
+8003BED2 2400
+E007DDC2 000C
+8003BEE2 2400
+E007DDC2 000C
+8003BEFE 2400
+E007DDC2 000C
+8003BF76 2400
+E007DDC2 000C
+8003BF96 2400
+E007DDC2 000C
+8003BFB6 2400
+E007DDC2 000C
+8003C006 2400
+E007DDC2 000C
+8003A916 1000
+E007DDC2 000C
+8003AAE6 2400
+
+[Unlock All Levels & Mini-Games]
+8007F420 001F
+
+[Boss levels - Boss Cruella 1 - 1 hit kill]
+D011C410 0005
+8011C410 0000
+
+[Boss levels - Boss Cruella 2 - 1 hit kill]
+D00E45E8 0000
+800E45E8 0004
+
+[Boss levels - Boss Cruella 3 - defeated instantly]
+D01223EC 0000
+801223EC 0003
+
+[Boss levels - Boss Cruella 4]
+D012D128 0000
+8012D128 0007
+D012D158 0000
+8012D158 0005
+D012D15C 0000
+8012D15C 0002
+
+[Mini-games - Dig - time freezed]
+D00ADC3A DFFF
+800DE4BC 0000
+D00ADC3A DFFF
+800DE4C0 0000
+D00ADC3A DFFF
+800DE4C4 0000
+
+[Mini-games - Golf - 1 shot]
+D00ADC3A DFFF
+30169D18 0001
+
+[Mini-games - Golf - 1 total shots]
+D00ADC3A DFFF
+30169CB4 0001
+
+[Mini-games - Labyrinth - time freezed]
+D00ADC3A DFFF
+800E9AD4 0000
+
+[MoonJump v1]
+8003FB1E 1040
+E00ADC3B 00BF
+8003FB1E 2400
+
+[MoonJump v2]
+8001D044 0004
+8001D046 3482
+
+[No video logos - No CRYLOGO logo]
+300B4FED 0000
+
+[No video logos - No DISLOGO logo]
+30010356 00BF
+
+[No video logos - No EIDLOGO logo]
+300B4FFC 0000

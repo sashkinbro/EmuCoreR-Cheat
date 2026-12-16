@@ -1,0 +1,49 @@
+# Ape Escape (SCES-02030)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ape%20Escape%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Apes will ignore you]
+800419BA 1000
+8004105A 1000
+800410E6 1000
+8003FD46 1000
+8003FD32 2400
+
+[Buzz will not move during runs]
+8003290A 1000
+
+[Each gold triangle gives you 99 lives]
+80078272 2400
+80078292 2400
+
+[Have all gadgets]
+300F4904 00FF
+
+[Infinite ammo - Slingback Shooter]
+300F4901 0063
+300F4902 0063
+
+[Infinite oxygen (Alt 2)]
+80060AB6 2400
+80060AC6 2400
+
+[Invulnerable]
+800667B6 2400
+8005DDDE 1000
+
+[Once hit apes will not recover (Easy catch)]
+800410CE 1000
+
+[Only one ape to finish levels]
+80097316 1000
+
+[Unock all levels]
+D013683E 1040
+8013683E 2400
+D0138186 1040
+80138186 2400
+D01381C6 1040
+801381C6 2400

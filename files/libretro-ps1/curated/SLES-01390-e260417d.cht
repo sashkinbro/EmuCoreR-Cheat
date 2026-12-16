@@ -1,0 +1,17 @@
+# Tail Concerto (SLES-01390)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tail%20Concerto%20%28France%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Total Time = 00:00]
+800D1A04 0000
+800D1A06 0000
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D0070054 0010
+80070054 FFF8
+D00B1504 0001
+800B1504 0000

@@ -1,0 +1,30 @@
+# Rayman 2 - The Great Escape (SLES-02905)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rayman%202%20-%20The%20Great%20Escape%20%28Europe%29%20%28Fr%2CDe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Das Gefangenenschiff - Unverwundbar]
+D0026CC0 0018
+80026CC0 0000
+D0026958 0018
+80026958 0000
+D0026958 0018
+8002695A 0000
+D0026920 0018
+80026920 0000
+D0026920 0018
+80026922 0000
+
+[Das Krähennest - Unverwundbar (1. Kampf)]
+D0027150 0018
+80027150 0000
+D0027150 0018
+80027152 0000
+
+[Das Krähennest - Widerstandsfähiger (2. Kampf)]
+D00271CC 0018
+800271CC 0000
+D00271CC 0018
+800271CE 0000

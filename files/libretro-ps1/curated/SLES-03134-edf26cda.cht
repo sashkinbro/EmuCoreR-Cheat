@@ -1,0 +1,36 @@
+# 007 - The World Is Not Enough (SLES-03134)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/007%20-%20The%20World%20Is%20Not%20Enough%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Mission 1 - Infinite ammo]
+D0038EE0 FFFF
+80038EE0 0000
+D0039358 FFFE
+80039358 0000
+
+[Mission 1 - Infinite cell phone stunner (Alt)]
+D007CB34 FFFF
+8007CB34 0000
+
+[Mission 1 - Infinite satchel charges]
+D0079E54 FFFF
+80079E54 0000
+
+[Mission 2 - Infinite ammo]
+D0039020 FFFF
+80039020 0000
+
+[Mission 3 - Infinite ammo]
+D00385CC FFFF
+800385CC 0000
+
+[Mission 4 - Max infinite money (Black Jack)]
+8009DCE0 967F
+8009DCE2 0098
+
+[Mission 5 - Infinite ammo]
+D00389F8 FFFF
+800389F8 0000

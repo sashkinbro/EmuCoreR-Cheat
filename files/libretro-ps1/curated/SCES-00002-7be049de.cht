@@ -1,0 +1,250 @@
+# Battle Arena Toshinden (SCES-00002)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Battle%20Arena%20Toshinden%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 25% Health]
+D01BC2BC 0000
+801BC2BC 0288
+
+[P1 50% Health]
+D01BC2BC 0000
+801BC2BC 01C0
+
+[P1 75% Health]
+D01BC2BC 0000
+801BC2BC 00F6
+
+[P1 Automatically Wins]
+801BC31C 0000
+
+[P1 Can Do Desperation Moves at Any Time]
+801BC2BE 000A
+801B8404 00FE
+
+[P1 Can Do Some Special Moves in Mid-Air]
+801BC290 0000
+
+[P1 Can Fight Before the Match Starts]
+801BC308 0000
+
+[P1 Can't Be Knocked Down]
+801BC2C0 0000
+
+[P1 Can't Hurt P2 in Some Ways]
+801BC2CA 0000
+
+[P1 does Everything P2 does, Mirror Match]
+801BC24C 0000
+
+[P1 Falls and Dies before the Match]
+801BC2BC 0E20
+
+[P1 Has Multi-Jumps]
+801BC292 0000
+
+[P1 Has No Arms]
+801BC250 000A
+
+[P1 Has No Arms and Right Leg and is Missing Half of Left Leg]
+801BC250 0006
+
+[P1 Has No Arms or Legs]
+801BC250 0005
+
+[P1 Has No Arms, and Has Half of a Right Leg]
+801BC250 0009
+
+[P1 has No Arms, Legs, or Torso]
+801BC250 0003
+
+[P1 has No right Arm]
+801BC250 000E
+
+[P1 Has No Right Arm, and is Missing 1/3 of Left Arm]
+801BC250 000D
+
+[P1 Has No Right Arm, and is Missing 2/3 of Left Arm]
+801BC250 000C
+
+[P1 is a Punching Bag (Can't Move)]
+801BC2A4 0000
+
+[P1 is Always His Normal Color]
+801BC288 0002
+
+[P1 is Automatically Controlled and Defending]
+801BC24C 0150
+
+[P1 is Aways His Alternate Color]
+801BC288 0003
+
+[P1 is Completely Weaponless]
+801BC250 001A
+
+[P1 is Controlled and Usually Wins]
+801BC24A 002F
+
+[P1 is In SLOW-MO]
+801BC2A6 0000
+
+[P1 is Invisible]
+801BC250 0000
+
+[P1 is Missing 1/3 of Right Arm]
+801BC250 0016
+
+[P1 is Missing 2/3 of Right Arm]
+801BC250 0015
+
+[P1 is Only A Head]
+801BC250 0001
+
+[P1 is Suspended in Air, Switch Off to Make Him Die]
+801BC248 0001
+
+[P1 No Health]
+801BC2BE 0001
+
+[P1 or Computer is Spastic]
+801BC28E 0001
+
+[P1 Tiny Jump]
+801BC2F4 0550
+
+[P1 Turning Around]
+801BC2F8 0000
+
+[P1's Head Is In The Middle of the Arena Floor]
+801BC252 0003
+
+[P1's Left Hand has No Weapon]
+801BC250 001C
+
+[P1's Right Hand has No Weapon]
+801BC250 0017
+
+[When P1 Jumps, He Doesn't Stop Going Up]
+801BC2FC 0050
+
+[P2 50% Health]
+D01BC390 0000
+801BC390 0288
+
+[P2 75% Health]
+D01BC390 0000
+801BC390 01C0
+
+[P2 Automaticlly Wins]
+801BC3F0 0000
+
+[P2 Can Do Desperation Moves at Any time]
+801BC392 000A
+801B8406 00FE
+
+[P2 can Do Some Moves In MID-AIR]
+801BC364 0000
+
+[P2 can Fight Before the Match Starts]
+801BC3DC 0000
+
+[P2 can't be Knocked Down]
+801BC366 0000
+
+[P2 can't hurt P1 In Some Ways]
+801BC2CC 0000
+
+[P2 Does Everything P1 Does; Mirror Match]
+801BC320 0000
+
+[P2 falls and Dies Before the match Starts]
+801BC390 0E20
+
+[P2 Has No Arms]
+801BC324 000A
+
+[P2 Has No Arms and Right Leg and is Missing Half of Left Leg]
+801BC324 0006
+
+[P2 Has No Arms or Legs]
+801BC324 0005
+
+[P2 Has No Arms, and Has Half of a Right Leg]
+801BC324 0009
+
+[P2 Has No Arms, Legs, and Torso]
+801BC324 0003
+
+[P2 Has No Right Arm]
+801BC324 000E
+
+[P2 Has No Right Arm, and is Missing 1/3 of Left Arm]
+801BC324 000D
+
+[P2 Has No Right Arm, and is Missing 2/3 of Left Arm]
+801BC324 000C
+
+[P2 Infinite Health]
+801BC390 0000
+
+[P2 is A Punching Bag (cant move)]
+801BC378 0000
+
+[P2 is Automatic and Defending]
+801BC320 0150
+
+[P2 is Automatic and Usally Wins]
+801BC31E 002F
+
+[P2 is Characters Alternate Color]
+801BC35C 0003
+
+[P2 is Characters Normal Color]
+801BC35C 0002
+
+[P2 is Completly Weaponless]
+801BC324 001A
+
+[P2 is In SLOW-MO]
+801BC37A 0000
+
+[P2 is Invisible]
+801BC324 0000
+
+[P2 is Missing 1/3 of Right Arm]
+801BC324 0016
+
+[P2 is Missing 2/3 of Right Arm]
+801BC324 0015
+
+[P2 is Only A Head]
+801BC324 0001
+
+[P2 is Suspended in MID-AIR (switch off to make die)]
+801BC31C 0001
+
+[P2 No Health]
+801BC25E 0001
+
+[P2 or Computer is Spastic]
+801BC362 0001
+
+[P2 Tiny Jump]
+801BC3C8 0550
+
+[P2 Turning Around]
+801BC3CC 0000
+
+[P2's Head is in the Middle of the Arena Floor]
+801BC126 0003
+
+[P2's Left Hand Has No Weapon]
+801BC324 001C
+
+[P2's Right Hand Has No Weapon]
+801BC324 0017
+
+[When P2 Jumps, He Doesn't Stop Going Up]
+801BC3CA 0050

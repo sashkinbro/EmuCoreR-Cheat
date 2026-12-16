@@ -1,0 +1,36 @@
+# Blood Lines (SCES-01443)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Blood%20Lines%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Clawedfist Cheat Enabled]
+300DEE94 0001
+
+[Clownsrfun Cheat Enabled (Unknown Effect)]
+300E945C 0008
+
+[Domination Cheat Enabled]
+300DEE98 0001
+
+[Jujofevry1 Cheat Enabled]
+300DEE9C 0001
+
+[Leonardo Cheat Enabled]
+300DEEA0 0001
+
+[Losbastion Cheat Enabled]
+300DEEB0 0001
+
+[Skupastyle Cheat Enabled]
+300DEEA8 0001
+
+[Tonguebath Cheat Enabled]
+300DEEA4 0001
+
+[Turniptalk Cheat Enabled]
+300DEEAC 0001
+
+[Unmasked Cheat Enabled]
+300DEE90 0001

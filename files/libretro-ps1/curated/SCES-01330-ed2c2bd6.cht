@@ -1,0 +1,173 @@
+# Tombi! (SCES-01330)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tombi%21%20%28Europe%29%20%28En%2CFr%2CDe%2CIt%2CNl%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Energy]
+8009C488 0004
+800A58F8 0004
+800A5BFA 0004
+800B0F88 0004
+800B0F8A 0004
+800B0F8C 0004
+801FE264 0004
+
+[Infinites Lives]
+8009C498 000A
+
+[Hacks for the dutch language* - 9999999 APs]
+8009C484 967F
+8009C486 0098
+800B0F74 0900
+800B0F76 0909
+800B0F78 0909
+800B0F7A 0909
+
+[Hacks for the dutch language* - All inventory slots]
+3009CDBC 008F
+
+[Hacks for the dutch language* - Tombi can walk where he normally would jump back and would receive damage]
+D010123A 0C03
+8010123A 2400
+
+[Hacks for the dutch language* - Tombi untouchable to enemies]
+D0102008 FFFF
+80102008 00FF
+D010200A 2462
+8010200A 3462
+D0101FC2 1840
+80101FC2 2400
+
+[Hacks for the english language* - 9999999 APs]
+8009C45C 967F
+8009C45E 0098
+800B0F4C 0900
+800B0F4E 0909
+800B0F50 0909
+800B0F52 0909
+
+[Hacks for the english language* - All inventory slots]
+3009CD94 008F
+
+[Hacks for the english language* - Tombi can walk where he normally would jump back and would receive damage]
+D0101212 0C03
+80101212 2400
+
+[Hacks for the english language* - Tombi untouchable to enemies]
+D0101FE0 FFFF
+80101FE0 00FF
+D0101FE2 2462
+80101FE2 3462
+D0101F9A 1840
+80101F9A 2400
+
+[Hacks for the french language* - 9999999 APs]
+8009C474 967F
+8009C476 0098
+800B0F64 0900
+800B0F66 0909
+800B0F68 0909
+800B0F6A 0909
+
+[Hacks for the french language* - All inventory slots]
+3009CDAC 008F
+
+[Hacks for the french language* - Tombi can walk where he normally would jump back and would receive damage]
+D010122A 0C03
+8010122A 2400
+
+[Hacks for the french language* - Tombi untouchable to enemies]
+D0101FF8 FFFF
+80101FF8 00FF
+D0101FFA 2462
+80101FFA 3462
+D0101FB2 1840
+80101FB2 2400
+
+[Hacks for the german language* - 9999999 APs]
+8009C494 967F
+8009C496 0098
+800B0F84 0900
+800B0F86 0909
+800B0F88 0909
+800B0F8A 0909
+
+[Hacks for the german language* - All inventory slots]
+3009CDCC 008F
+
+[Hacks for the german language* - Tombi can walk where he normally would jump back and would receive damage]
+D010124A 0C03
+8010124A 2400
+
+[Hacks for the german language* - Tombi untouchable to enemies]
+D0102018 FFFF
+80102018 00FF
+D010201A 2462
+8010201A 3462
+D0101FD2 1840
+80101FD2 2400
+
+[Hacks for the italian language* - 9999999 APs]
+8009C48C 967F
+8009C48E 0098
+800B0F7C 0900
+800B0F7E 0909
+800B0F80 0909
+800B0F82 0909
+
+[Hacks for the italian language* - All inventory slots]
+3009CDC4 008F
+
+[Hacks for the italian language* - Tombi can walk where he normally would jump back and would receive damage]
+D0101242 0C03
+80101242 2400
+
+[Hacks for the italian language* - Tombi untouchable to enemies]
+D0102010 FFFF
+80102010 00FF
+D0102012 2462
+80102012 3462
+D0101FCA 1840
+80101FCA 2400
+
+[Universal hacks/works with all languages* - All items in the inventory]
+50005002 0000
+8009CBC4 6363
+
+[Universal hacks/works with all languages* - Faster animations for Tombi and NPCs]
+D001FED6 1440
+8001FED6 2400
+
+[Universal hacks/works with all languages* - Most of the obstacles...disappear]
+D0020392 0C00
+80020392 2400
+
+[Universal hacks/works with all languages* - No damage]
+D004262A 1040
+8004262A 1000
+
+[Universal hacks/works with all languages* - NPCs and some objects...disappear]
+D0020372 0C00
+80020372 2400
+
+[Universal hacks/works with all languages* - Start, or load, the game to have life at the MAX]
+D0017928 0004
+80017928 0010
+
+[Universal hacks/works with all languages* - Tombi walks through various objects that causes damage]
+D0047826 0C04
+80047826 2400
+D0047742 0C04
+80047742 2400
+D0047ECA 0C04
+80047ECA 2400
+D004702A 0C04
+8004702A 2400
+D004793E 0C04
+8004793E 2400
+D0047756 0C04
+80047756 2400
+D0047766 0C04
+80047766 2400

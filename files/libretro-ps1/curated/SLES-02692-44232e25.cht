@@ -1,0 +1,58 @@
+# Crusaders of Might and Magic (SLES-02692)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crusaders%20of%20Might%20and%20Magic%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+8006E530 0001
+8006E532 2401
+8006E53C 0004
+8006E53E AC41
+
+[Auto fire throwing weapons]
+800FAC1C 18D8
+800FAC1E 8015
+
+[Each defeated enemy will level you up]
+8007EAD6 2400
+
+[Enemies will die automatically]
+8006E530 0000
+8006E532 2401
+8006E53C 0004
+8006E53E AC41
+
+[Have all objects/talismans]
+80080880 0063
+80080882 2402
+80080884 004A
+80080886 A462
+
+[Have all shields]
+800805E8 0001
+800805EA 2401
+800805F0 004A
+800805F2 A441
+
+[Have all spells (also two unused slots)]
+80080204 0001
+80080206 2401
+8008020C 0558
+8008020E A041
+
+[Have all weapons]
+80080388 0001
+8008038A 2402
+80080390 004A
+80080392 A462
+
+[Infinite ammo throwing weapons]
+8008058E 2400
+
+[Infinite health]
+800F1FAC 7FFF
+
+[Infinite mana]
+30105664 0064

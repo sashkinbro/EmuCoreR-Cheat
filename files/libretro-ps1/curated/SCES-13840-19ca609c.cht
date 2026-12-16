@@ -1,0 +1,30 @@
+# Final Fantasy Anthology - European Edition - Final Fantasy V (SCES-13840)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20Anthology%20-%20European%20Edition%20-%20Final%20Fantasy%20V%20%28Europe%2C%20Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enemies are defeated when the battle begins]
+D00FA762 0C01
+800FA762 2400
+
+[GodMode during battles]
+D00F29DC 0003
+800F29DC 0006
+
+[No random battles]
+D0104D9E 1440
+80104D9E 1000
+D010537E 0C01
+8010537E 2400
+D010532E 0C01
+8010532E 2400
+D01055A2 0C01
+801055A2 2400
+
+[Save anywhere]
+D00D187C 1025
+800D187C 0080
+D00D187E 0043
+800D187E 2402

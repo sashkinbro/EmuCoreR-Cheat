@@ -1,0 +1,67 @@
+# Driver 2 - Back on the Streets (SLES-02996)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Driver%202%20-%20Back%20on%20the%20Streets%20%28Italy%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Aggiungi tempo extra L2 + R2]
+D00D94A2 FCFF
+800D7E5E 0009
+
+[Completa Missione L1 + R1]
+D00AACCC 000C
+80138488 0002
+D00AACCC 000C
+801384C8 0002
+D00AACCC 000C
+80138508 0002
+D00AACCC 000C
+80138548 0002
+D00AACCC 000C
+80138588 0002
+D00AACCC 000C
+801385C8 0002
+D00AACCC 000C
+80138608 0002
+D00AACCC 000C
+80138648 0002
+D00AACCC 000C
+80138688 0002
+D00AACCC 000C
+801386C8 0002
+D00AACCC 000C
+80138708 0002
+D00AACCC 000C
+80138748 0002
+D00AACCC 000C
+80138788 0002
+D00AACCC 000C
+801387C8 0002
+D00AACCC 000C
+80138808 0002
+D00AACCC 000C
+80138848 0002
+
+[Immunità (No Polizia)]
+800AA84C 0001
+
+[Invincibilità (Nessun Danno)]
+800AA848 0001
+
+[Nessun Crimine - Macchina Iniziale]
+800D1726 0000
+
+[Nessun Danno]
+D001CF9C 0009
+8001CF9E 1043
+
+[Nessun Danno - Macchina Iniziale]
+800D172E 0000
+
+[Sblocca tutto]
+800AA780 0028
+800AB0AC FFFF
+
+[Tempo Infinito]
+800D7E5C 5F90

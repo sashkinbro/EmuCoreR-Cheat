@@ -1,0 +1,85 @@
+# TOCA 2 Touring Cars (SLES-01542)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/TOCA%202%20Touring%20Cars%20%28Europe%29%20%28En%2CFr%2CDe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always good grip]
+D00541A2 A046
+800541A2 A040
+
+[Have all bonus tracks]
+80010160 FFFF
+80010162 FFFF
+
+[PAL2NTSC]
+D0039A10 0001
+80039A10 0000
+D00C5ED8 0001
+800C5ED8 0000
+D00D5070 0001
+800D5070 0000
+D0162844 0001
+80162844 0000
+D01DF3C8 0001
+801DF3C8 0000
+
+[Y-Fix]
+D00243DC 0010
+800243DC 0000
+D00AC500 0010
+800AC500 0000
+D00B7C7C 0010
+800B7C7C 0000
+D0149400 0010
+80149400 0000
+D01C3B64 0010
+801C3B64 0000
+
+[Drive Through Walls - Off (Press Select & Right)]
+D00E014E FFDE
+80059602 0620
+
+[Drive Through Walls - On (Press Select & Left)]
+D00E014E FF7E
+80059602 1000
+
+[Unlock Cheats - 40 lap race]
+3001016C 0001
+
+[Unlock Cheats - All difficulty modes]
+3001017E 0001
+
+[Unlock Cheats - Battlemode (Challenge)]
+30010171 0001
+
+[Unlock Cheats - Cushioned barriers]
+30010173 0001
+
+[Unlock Cheats - Display framerate (Qualification)]
+30010172 0001
+
+[Unlock Cheats - Ford Mondeo]
+3001017D 0001
+
+[Unlock Cheats - Funny tyres]
+30010179 0001
+
+[Unlock Cheats - Hazy horizon]
+30010178 0001
+
+[Unlock Cheats - More damage]
+30010174 0001
+
+[Unlock Cheats - Oulton Park Island track]
+3001017B 0001
+
+[Unlock Cheats - Overhead view]
+30010170 0001
+
+[Unlock Cheats - Race speeded up]
+3001017A 0001
+
+[Unlock Cheats - Trackheight increased]
+30010176 0001

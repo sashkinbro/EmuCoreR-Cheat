@@ -1,0 +1,139 @@
+# Spyro 2 - Gateway to Glimmer (SCES-02104)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Spyro%202%20-%20Gateway%20to%20Glimmer%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Aquaria - All gems]
+8006EB3C 0190
+
+[Aquaria - Have Magic shell]
+3006229D 0001
+
+[Autumnfield - All gems]
+8006EB4C 0190
+
+[Broken Hill - All gems]
+8006EB70 0190
+
+[Broken Hill - Have Bronze-Flute]
+300622AA 0001
+
+[Canon-Ring - All gems]
+8006EB88 0190
+
+[Crystal-Glacier - All gems]
+8006EB54 0190
+
+[Crystal-Glacier - Have Icecrystal]
+300622A3 0001
+
+[Glimmer - All gems]
+8006EB2C 0190
+
+[Glimmer - Have magic axe]
+30072299 0001
+
+[Glowing Fire - All gems]
+8006EB64 0190
+
+[Glowing Fire - Have Smaragd-Scarab]
+300622A7 0001
+
+[Hurrikos - All gems]
+8006EB38 0190
+
+[Hurrikos - Have Gearwheel of the night]
+3006229C 0001
+
+[Icering - All gems]
+8006EB74 0190
+
+[Icering - Great time]
+3006EB74 0012
+
+[Idolstream - All gems]
+8006EB30 0190
+
+[Idolstream - Have Jade-Idol]
+3006229A 0001
+
+[Kolossus - All gems]
+8006EB34 0190
+
+[Kolossus - Have golden Statue]
+3006229B 0001
+
+[Magic Swamp - All gems]
+8006EB80 0190
+
+[Magmacone - All gems]
+8006EB6C 0190
+
+[Magmacone - Have Vulcane-Idol]
+300622A9 0001
+
+[Metro-Ring - All gems]
+8006EB60 0190
+
+[Metropolis - All gems]
+8006EB90 0190
+
+[Ocean-Ring - All gems]
+8006EB44 0190
+
+[Ocean-Ring - Infinite time]
+8006CD98 0578
+
+[Popcorn-Hunt - Hunter has never Popcorn]
+D006C7BC 0001
+3006C7BC 0000
+
+[Popcorn-Hunt - Spyro always wins]
+D006C7BC 0001
+3006C738 000A
+D006C7BC 0002
+3006C738 000F
+
+[Robotika-Yard - All gems]
+8006EB8C 0190
+
+[Shady Oasis - All gems]
+8006EB68 0190
+
+[Shady Oasis - Have Mystic Lamp]
+300622A8 0001
+
+[Skelos Wilderness - All gems]
+8006EB50 0190
+
+[Skelos Wilderness - Have old bones]
+300622A2 0001
+
+[Summer Forest - All gems]
+8006EB28 0190
+
+[Sunbeach - All gems]
+8006EB40 0190
+
+[Sunbeach - Have Turtlemedaillon]
+3006229E 0001
+
+[Temple In The Sky - All gems]
+8006EB84 0190
+
+[Windharbour - All gems]
+8006EB58 0190
+
+[Windharbour - Have Glasanchor]
+300622A4 0001
+
+[Winter-Tundra - All gems]
+8006EB7C 0190
+
+[Zephyr - All gems]
+8006EB5C 0190
+
+[Zephyr - Have Rubin-Bomb]
+300622A5 0001

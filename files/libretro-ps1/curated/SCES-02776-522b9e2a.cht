@@ -1,0 +1,28 @@
+# Time Crisis - Project Titan (SCES-02776)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Time%20Crisis%20-%20Project%20Titan%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D00631F0 0010
+800631F0 0000
+D006FBFC 0001
+8006FBFC 0000
+
+[Infinite Credits]
+8002C546 2400
+
+[Infinite Health]
+8001E83E 2400
+
+[Infinite Time]
+80022BDA 2400
+
+[No Reload]
+8001E516 2400
+
+[Overall Time Is 0:00:00]
+80022C76 2400

@@ -1,0 +1,168 @@
+# Broken Sword - The Shadow of the Templars (SCES-00468)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Broken%20Sword%20-%20The%20Shadow%20of%20the%20Templars%20%28Italy%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[A bit of chalk]
+80066E60 0001
+
+[Alamut Club Flames]
+80066E54 0001
+
+[Ancient broken statuette]
+80066E3C 0001
+
+[Ancient coin]
+80066ECC 0001
+
+[Ancient manuscript]
+80066E50 0001
+
+[Bathroom club key]
+80066E74 0001
+
+[Blood pressure measuring instrument]
+80066E64 0001
+
+[Blue gem]
+80066E38 0001
+
+[Broken statuette]
+80066E1C 0001
+
+[Broken stick]
+80066E40 0001
+
+[Burnt paper tissue]
+80066EA8 0001
+
+[Chalice]
+80066E24 0001
+
+[Clown nose]
+80066E20 0001
+
+[Club Alamut cut towels]
+80066EA0 0001
+
+[Club Alamut gray towel piece]
+80066E90 0001
+
+[Cog handle]
+80066EC8 0001
+
+[Copy of chalk key excavations]
+80066EAC 0001
+
+[Copy of chalk key excavations painted]
+80066EB0 0001
+
+[Excavation key]
+80066E44 0001
+
+[Fifty dollars]
+80066E28 0001
+
+[Flashlight]
+80066E30 0001
+
+[Green towel]
+80066E10 0001
+
+[Gruber electronic card]
+80066E48 0001
+
+[Inspector Rosso business card]
+80066E70 0001
+
+[Key ring excavations]
+80066EB4 0001
+
+[Klausner Body Lens]
+80066E98 0001
+
+[Large cog]
+80066EC0 0001
+
+[London Stirling return tickets]
+80066E68 0001
+
+[Mausoleum chalice]
+80066E80 0001
+
+[Metal staff]
+80066E4C 0001
+
+[Metal wire]
+80066E34 0001
+
+[Mirror]
+80066E9C 0001
+
+[Newspaper]
+80066E08 0001
+
+[Nico photo]
+80066E2C 0001
+
+[Old pipe]
+80066ED4 0001
+
+[Piece of Club Alamut chain]
+80066E8C 0001
+
+[Piece of green cloth]
+80066E58 0001
+
+[Piece of smooth stone]
+80066E7C 0001
+
+[Plastic pen cap]
+80066ED0 0001
+
+[Red ball]
+80066E18 0001
+
+[Shake 'n Shock buzzer]
+80066E6C 0001
+
+[Short-handled brush]
+80066E88 0001
+
+[Skip intro video]
+80031FDA 2400
+
+[Skip legal warning screen]
+80011292 1000
+
+[Small cog]
+80066EC4 0001
+
+[Soap bar]
+80066E78 0001
+
+[Soap bar with imprint]
+80066EB8 0001
+
+[Soap bar with imprint filled with chalk]
+80066EBC 0001
+
+[Spanish Bible]
+80066EA4 0001
+
+[Stick towel]
+80066E5C 0001
+
+[Tripod]
+80066E94 0001
+
+[Ubu hotel key]
+80066E14 0001
+
+[Wet paper tissue]
+80066E84 0001
+
+[Y-shaped hazel twig]
+80066E0C 0001

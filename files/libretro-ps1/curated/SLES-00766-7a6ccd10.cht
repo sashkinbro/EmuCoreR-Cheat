@@ -1,0 +1,21 @@
+# Mega Man - Battle & Chase (SLES-00766)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mega%20Man%20-%20Battle%20%26%20Chase%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Start on lap 4]
+D0163B82 0000
+80163B82 0003
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D00148E0 0010
+800148E0 0000
+D0039168 0001
+80039168 0000
+D0089488 0010
+80089488 0000
+D00B98B0 0001
+800B98B0 0000

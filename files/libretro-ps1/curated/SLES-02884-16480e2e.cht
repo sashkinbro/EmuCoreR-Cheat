@@ -1,0 +1,262 @@
+# Star Trek - Invasion (SLES-02884)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Trek%20-%20Invasion%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+800514F8 0000
+
+[Sekundärwaffen nehmen zu]
+D007B6C8 FFFF
+8007B6C8 0001
+
+[Starte als Elite Pilot]
+D005C038 0000
+8005C038 1A80
+D005C03A 0000
+3005C03A 0006
+
+[Unendlich Energie]
+D0077F68 0120
+80077F68 0000
+D0077F68 0120
+80077F6A 0000
+D0077FDC 0120
+80077FDC 0000
+D0077FDC 0120
+80077FDE 0000
+
+[Y-Fix]
+80011DB4 0000
+
+[Mission 1 - Rekruten: Teil 1 - Abgeschlossen]
+3005C0BC 0001
+
+[Mission 1 - Rekruten: Teil 1 - Stoppuhr angehalten]
+D008BF60 0054
+8008BF60 0000
+D008BF60 0054
+8008BF62 0000
+
+[Mission 1 - Rekruten: Teil 1 - Stoppuhr läuft rückwaerts]
+D008BF54 FFFF
+8008BF54 0001
+
+[Mission 10 - Die Brutstätte - Abgeschlossen]
+8005C0BC FFFF
+3005C0BE 0003
+
+[Mission 10 - Die Brutstätte - Freigeschaltet]
+8005C0B8 FFFF
+3005C0BA 0003
+
+[Mission 10a - Stilles Inventar - Abgeschlossen]
+8005C0BC FFFF
+3005C0BE 0007
+
+[Mission 10a - Stilles Inventar - Freigeschaltet]
+8005C0B8 FFFF
+3005C0BA 0007
+
+[Mission 10b - David und Goliath - Abgeschlossen]
+8005C0BC FFFF
+3005C0BE 000F
+
+[Mission 10b - David und Goliath - Freigeschaltet]
+8005C0B8 FFFF
+3005C0BA 000F
+
+[Mission 11 - Zeitvertreib - Abgeschlossen]
+8005C0BC FFFF
+3005C0BE 001F
+
+[Mission 11 - Zeitvertreib - Freigeschaltet]
+8005C0B8 FFFF
+3005C0BA 001F
+
+[Mission 12 - Himmel und Hölle - Abgeschlossen]
+8005C0BC FFFF
+3005C0BE 003F
+
+[Mission 12 - Himmel und Hölle - Freigeschaltet]
+8005C0B8 FFFF
+3005C0BA 003F
+
+[Mission 13 - Hochmut kommt vor dem Fall: Teil 1 - Abgeschlossen]
+8005C0BC FFFF
+3005C0BE 007F
+
+[Mission 13 - Hochmut kommt vor dem Fall: Teil 1 - Freigeschaltet]
+8005C0B8 FFFF
+3005C0BA 007F
+
+[Mission 13a - Hochmut kommt vor dem Fall: Teil 2 - Abgeschlossen]
+8005C0BC FFFF
+3005C0BE 00FF
+
+[Mission 13a - Hochmut kommt vor dem Fall: Teil 2 - Freigeschaltet]
+8005C0B8 FFFF
+3005C0BA 00FF
+
+[Mission 13b - Todesformen - Abgeschlossen]
+8005C0BC FFFF
+8005C0BE 01FF
+
+[Mission 13b - Todesformen - Freigeschaltet]
+8005C0B8 FFFF
+8005C0BA 01FF
+
+[Mission 13c - Toter Raum - Abgeschlossen]
+8005C0BC FFFF
+8005C0BE 03FF
+
+[Mission 13c - Toter Raum - Freigeschaltet]
+8005C0B8 FFFF
+8005C0BA 03FF
+
+[Mission 14 - Niemandsland: Teil 1 - Abgeschlossen]
+8005C0BC FFFF
+8005C0BE 07FF
+
+[Mission 14 - Niemandsland: Teil 1 - Freigeschaltet]
+8005C0B8 FFFF
+8005C0BA 07FF
+
+[Mission 14a - Niemandsland: Teil 2 - Abgeschlossen]
+8005C0BC FFFF
+8005C0BE 0FFF
+
+[Mission 14a - Niemandsland: Teil 2 - Freigeschaltet]
+8005C0B8 FFFF
+8005C0BA 0FFF
+
+[Mission 15 - Der Wächter kehrt zurueck - Abgeschlossen]
+8005C0BC FFFF
+8005C0BE 1FFF
+
+[Mission 15 - Der Wächter kehrt zurueck - Freigeschaltet]
+8005C0B8 FFFF
+8005C0BA 1FFF
+
+[Mission 16 - Ende der Ewigkeit - Abgeschlossen]
+8005C0BC FFFF
+8005C0BE 3FFF
+
+[Mission 16 - Ende der Ewigkeit - Freigeschaltet]
+8005C0B8 FFFF
+8005C0BA 3FFF
+
+[Mission 1a - Rekruten: Teil 2 - Abgeschlossen]
+3005C0BC 0003
+
+[Mission 1a - Rekruten: Teil 2 - Freigeschaltet]
+3005C0B8 0003
+
+[Mission 1b - Suchen und Zerstören - Abgeschlossen]
+3005C0BC 0007
+
+[Mission 1b - Suchen und Zerstören - Freigeschaltet]
+3005C0B8 0007
+
+[Mission 2 - Unübliche Verdächtige - Abgeschlossen]
+3005C0BC 000F
+
+[Mission 2 - Unübliche Verdächtige - Freigeschaltet]
+3005C0B8 000F
+
+[Mission 2a - Ohne Befehl - Abgeschlossen]
+3005C0BC 001F
+
+[Mission 2a - Ohne Befehl - Freigeschaltet]
+3005C0B8 001F
+
+[Mission 3 - Rechtmässige Herren - Abgeschlossen]
+3005C0BC 003F
+
+[Mission 3 - Rechtmässige Herren - Freigeschaltet]
+3005C0B8 003F
+
+[Mission 4 - Schwindelnde Höhen - Abgeschlossen]
+3005C0BC 007F
+
+[Mission 4 - Schwindelnde Höhen - Freigeschaltet]
+3005C0B8 007F
+
+[Mission 4a - Eskorte - Abgeschlossen]
+3005C0BC 00FF
+
+[Mission 4a - Eskorte - Freigeschaltet]
+3005C0B8 00FF
+
+[Mission 5 - Fremdartige Chroniken - Abgeschlossen]
+8005C0BC 01FF
+
+[Mission 5 - Fremdartige Chroniken - Freigeschaltet]
+8005C0B8 01FF
+
+[Mission 5a - Die Infernomaschine - Abgeschlossen]
+8005C0BC 03FF
+
+[Mission 5a - Die Infernomaschine - Freigeschaltet]
+8005C0B8 03FF
+
+[Mission 5b - Der Gastgeber - Abgeschlossen]
+8005C0BC 07FF
+
+[Mission 5b - Der Gastgeber - Freigeschaltet]
+8005C0B8 07FF
+
+[Mission 6 - In Gefahr - Abgeschlossen]
+8005C0BC 0FFF
+
+[Mission 6 - In Gefahr - Freigeschaltet]
+8005C0B8 0FFF
+
+[Mission 6a - Stechende Argumente - Abgeschlossen]
+8005C0BC 1FFF
+
+[Mission 6a - Stechende Argumente - Freigeschaltet]
+8005C0B8 1FFF
+
+[Mission 7 - Sonnenuntergang - Abgeschlossen]
+8005C0BC 3FFF
+
+[Mission 7 - Sonnenuntergang - Freigeschaltet]
+8005C0B8 3FFF
+
+[Mission 8 - Am Abgrund - Abgeschlossen]
+8005C0BC 7FFF
+
+[Mission 8 - Am Abgrund - Freigeschaltet]
+8005C0B8 7FFF
+
+[Mission 8a - Der Beste aller Feinde - Abgeschlossen]
+8005C0BC FFFF
+
+[Mission 8a - Der Beste aller Feinde - Freigeschaltet]
+8005C0B8 FFFF
+
+[Mission 9 - In Ketten - Abgeschlossen]
+8005C0BC FFFF
+3005C0BE 0001
+
+[Mission 9 - In Ketten - Freigeschaltet]
+8005C0B8 FFFF
+3005C0BA 0001
+
+[Zweispieler: abgeschlossen - 1 - Doppelter Boden]
+3005C0C0 0001
+
+[Zweispieler: abgeschlossen - 2 - Bombardement]
+3005C0C0 0003
+
+[Zweispieler: abgeschlossen - 3 - Gleichgewicht der Kräfte]
+3005C0C0 0007
+
+[Zweispieler: abgeschlossen - 4 - Duell]
+3005C0C0 000F
+
+[Zweispieler: abgeschlossen - 5 - Raubtiere]
+3005C0C0 001F

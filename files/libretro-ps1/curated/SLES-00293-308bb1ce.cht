@@ -1,0 +1,42 @@
+# StarFighter 3000 (SLES-00293)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/StarFighter%203000%20%28Europe%29%20%28En%2CFr%2CDe%2CEs%2CIt%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[ENABLE CODE (MUST BE ON)]
+8008B114 3031
+
+[Control Upgrade]
+80166B70 0011
+
+[Infinite Air to Air Missiles]
+80166B74 000A
+
+[Infinite Air to Ground Missiles]
+80166B80 000A
+
+[Infinite Armor]
+801051DC 0080
+
+[Infinite Beam Lasers (Alt)]
+80166B88 000A
+
+[Infinite ECM's]
+80166B94 0065
+
+[Infinite Energy (Alt)]
+80104F38 0040
+
+[Infinite Energy (Alt 2)]
+80166B78 000A
+
+[Infinite Mines]
+80166B90 000A
+
+[Infinite Multi-Missiles]
+80166B8C 000A
+
+[Thruster Upgrade]
+80166B6C 0022

@@ -1,0 +1,19 @@
+# RC Revenge (SLES-02824)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/RC%20Revenge%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto drive]
+D01417CC 593C
+801417CC 6684
+
+[One lap to finish races]
+800BDFF0 0001
+
+[Opponents don't move]
+80092112 2400
+
+[Opponents don't move - alternate code]
+80038056 2400

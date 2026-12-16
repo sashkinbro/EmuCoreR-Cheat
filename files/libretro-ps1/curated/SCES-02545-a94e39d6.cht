@@ -1,0 +1,30 @@
+# MediEvil 2 (SCES-02545)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MediEvil%202%20%28Europe%29%20%28Es%2CIt%2CPt%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Livello 14 blocco possessione parassiti]
+D00EEBE4 D0E8
+800EEBE4 0000
+D00EEBE6 801E
+800EEBE6 0000
+D00EFAA0 0026
+800EFAA0 0000
+
+[Livello 15 componenti macchina del tempo]
+800F1218 0001
+800F1220 0001
+800F121C 0001
+
+[Livello 18 e 19 dodici anime salvate]
+800F11EC 000C
+
+[Livello 19 e livello 4 blocca cronometro]
+D00F35CC 003C
+8007936C 0000
+
+[Livello 6 e 7 parassita non tenta possessione]
+D00EFAA0 0001
+800EFAA0 0000

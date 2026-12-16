@@ -1,0 +1,67 @@
+# Duke Nukem - Time to Kill (SLES-01515)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Duke%20Nukem%20-%20Time%20to%20Kill%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1HitKill]
+80095592 A660
+
+[Enable all weapons]
+800D749C 0001
+800D74A0 0001
+800D74A4 0001
+800D74A8 0001
+800D74AC 0001
+800D74B0 0001
+800D74B4 0001
+800D74B8 0001
+800D74BC 0001
+800D74C0 0001
+800D74C4 0001
+800D74C8 0001
+800D74CC 0001
+800D74D0 0001
+800D74D4 0001
+
+[Jump higher]
+800C2842 FE09
+800C2812 FE36
+800C2832 FE47
+800C283A FE47
+800C282A FE42
+800C2822 FE42
+800C281A FE36
+
+[Max ammo all weapons]
+800D749E 270F
+800D74A2 270F
+800D74A6 270F
+800D74AA 270F
+800D74AE 270F
+800D74B2 270F
+800D74B6 270F
+800D74BA 270F
+800D74BE 270F
+800D74C2 270F
+800D74C6 270F
+800D74CA 270F
+800D74CE 270F
+800D74D2 270F
+800D74D6 270F
+
+[Moonjump]
+D00D14C0 FFFF
+800D73D0 D60C
+D00D14C0 FFFF
+800D73D2 FFFF
+
+[NoDamage]
+800A412E 1000
+
+[Rapid fire all weapons]
+8004F66A 2400
+8004E71E 2400
+8004F96E 2400
+8003CB16 2400

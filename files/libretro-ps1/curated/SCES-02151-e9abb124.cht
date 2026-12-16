@@ -1,0 +1,36 @@
+# Cold Blood (SCES-02151)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Cold%20Blood%20%28Germany%29%20%28Disc%201%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+801D8468 0000
+
+[Y-Fix]
+8007DC18 0000
+
+[Unendlich Munition MP]
+80020F4C 0000
+80020F4E 0000
+
+[Unendlich Magazine]
+80020F7C 0000
+80020F7E 0000
+
+[9 Magazine (Drücke L1 & L2) (GameBuster-Version 2.0 oder höher benötigt)]
+D01D522E FAFF
+30198B70 0009
+
+[Unendlich Medizin]
+80020FB4 0000
+80020FB6 0000
+
+[9 x Medizin (Drücke R1 & R2) (GameBuster-Version 2.0 oder höher benötigt)]
+D01D522E F5FF
+30198B74 0009
+
+[Unendlich Gesundheit]
+800490E0 0000
+800490E2 0000

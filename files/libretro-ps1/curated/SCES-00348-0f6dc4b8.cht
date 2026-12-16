@@ -1,0 +1,30 @@
+# Baphomets Fluch (SCES-00348)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Baphomets%20Fluch%20%28Germany%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Mauszeiger beschleunigen - Doppelt (ROM-Version 2.2 oder höher benötigt)]
+5000041C 0000
+80031014 000C
+5000041C 0000
+80031016 3410
+
+[Mauszeiger beschleunigen - Dreifach (ROM-Version 2.2 oder höher benötigt)]
+5000041C 0000
+80031014 0012
+5000041C 0000
+80031016 3410
+
+[Mauszeiger beschleunigen - Fünffach (ROM-Version 2.2 oder höher benötigt)]
+5000041C 0000
+80031014 001E
+5000041C 0000
+80031016 3410
+
+[Mauszeiger beschleunigen - Vierfach (ROM-Version 2.2 oder höher benötigt)]
+5000041C 0000
+80031014 0018
+5000041C 0000
+80031016 3410

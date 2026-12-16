@@ -1,0 +1,74 @@
+# Bloody Roar - Hyper Beast Duel (SLES-01010)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bloody%20Roar%20-%20Hyper%20Beast%20Duel%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite health P1 & P2 (When not blocking)]
+8016B3F2 2400
+
+[Infinite health P1 & P2 (When blocking)]
+8016B302 2400
+
+[Hit anywhere (Both players)]
+801408DE 2400
+
+[Infinite time]
+80149302 2400
+
+[P1 - All attacks hurt P2 (When Blocking)]
+8016B2DC 0000
+8016B2DE 3621
+8016B2E4 01E0
+8016B2E6 3611
+8016B308 0000
+8016B30A 3431
+
+[P1 - All attacks hurt P2 (When not blocking)]
+8016B3CC 0000
+8016B3CE 3621
+8016B3D4 01E0
+8016B3D6 3611
+8016B3F8 0000
+8016B3FA 3431
+
+[P1 - Infinite health (When blocking)]
+8016B2F0 0100
+8016B2F2 3221
+8016B2F8 0002
+8016B2FA 1020
+
+[P1 - Infinite health (When not blocking)]
+8016B3E0 0100
+8016B3E2 3221
+8016B3E8 0002
+8016B3EA 1020
+
+[P2 - All attacks hurt P1 (When Blocking)]
+8016B2DC 0000
+8016B2DE 3621
+8016B2E4 00F4
+8016B2E6 3611
+8016B308 0000
+8016B30A 3431
+
+[P2 - All attacks hurt P1 (When not blocking)]
+8016B3CC 0000
+8016B3CE 3621
+8016B3D4 00F4
+8016B3D6 3611
+8016B3F8 0000
+8016B3FA 3431
+
+[P2 - Infinite health (When blocking)]
+8016B2F0 0100
+8016B2F2 3221
+8016B2F8 0002
+8016B2FA 1420
+
+[P2 - Infinite health (When not blocking)]
+8016B3E0 0100
+8016B3E2 3221
+8016B3E8 0002
+8016B3EA 1420

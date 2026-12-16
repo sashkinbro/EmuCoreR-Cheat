@@ -1,0 +1,33 @@
+# Re-Loaded (SLES-00537)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Re-Loaded%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D002C2F0 0010
+8002C2F0 0000
+D003AF28 0001
+8003AF28 0000
+
+[Inf. Lives (P1)]
+D00ADDE2 0000
+800ADDEA 005A
+
+[Inf. Lives (P2)]
+D00ADE6E 0000
+800ADE76 005A
+
+[Max Weapon (P1)]
+D00ADDE2 0000
+800ADDE4 7FFF
+
+[Max Weapon (P2)]
+D00ADE6E 0000
+800ADE70 7FFF
+
+[Unlock All Extras]
+300565E4 00FF
+300A57C0 00FF

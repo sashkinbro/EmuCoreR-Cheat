@@ -1,0 +1,21 @@
+# Grinch, The (SLES-02974)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Grinch%2C%20The%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto-refill rotten eggs]
+80060E96 1440
+D2010058 00C8
+80060E96 2400
+
+[Have maximum life]
+300100ED 0004
+
+[Max the dog always available]
+300100A1 0000
+
+[MoonJump]
+E0097CCB 00BB
+300FAEFB 00F9

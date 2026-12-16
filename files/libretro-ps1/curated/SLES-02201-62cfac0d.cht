@@ -1,0 +1,164 @@
+# Jade Cocoon - Story of the Tamamayu (SLES-02201)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jade%20Cocoon%20-%20Story%20of%20the%20Tamamayu%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite items all positions]
+800AD378 0063
+800AD37A 2402
+800AD37E A042
+
+[Levant - Full minion list / a lot of captures (ROM-Version 2.2 or higher required)]
+50000E02 0000
+8008BD14 FFFF
+
+[Levant - Infinite HP]
+8008BCD0 03E7
+8008BCD2 03E7
+
+[Levant - Max attack]
+3008BCF4 00FF
+
+[Levant - Max defense]
+3008BCF5 00FF
+
+[Levant - Max magic A.]
+3008BCF6 00FF
+
+[Levant - Max magic D.]
+3008BCF7 00FF
+
+[Levant - Max speed]
+3008BCF8 00FF
+
+[Max Items - Slot 1]
+3008B529 0063
+
+[Max Items - Slot 2]
+3008B52B 0063
+
+[Max Items - Slot 3]
+3008B52D 0063
+
+[Max Items - Slot 4]
+3008B52F 0063
+
+[Max Items - Slot 5]
+3008B531 0063
+
+[Max Items - Slot 6]
+3008B533 0063
+
+[Max Items - Slot 7]
+3008B535 0063
+
+[Max Items - Slot 8]
+3008B537 0063
+
+[Max Items - Slot 9]
+3008B539 0063
+
+[Max Items - Slot 10]
+3008B53B 0063
+
+[Max Items - Slot 11]
+3008B53D 0063
+
+[Max Items - Slot 12]
+3008B53F 0063
+
+[Max Items - Slot 13]
+3008B541 0063
+
+[Max Items - Slot 14]
+3008B543 0063
+
+[Minion 1 - Infinite HP & MP]
+8008BF14 03E7
+8008BF16 03E7
+8008BF18 03E7
+8008BF1A 03E7
+
+[Minion 1 - Max attack]
+3008BF38 00FF
+
+[Minion 1 - Max defense]
+3008BF39 00FF
+
+[Minion 1 - Max experience]
+8008BF14 FFFF
+
+[Minion 1 - Max magic A.]
+3008BF3A 00FF
+
+[Minion 1 - Max magic D.]
+3008BF3B 00FF
+
+[Minion 1 - Max speed]
+3008BF3C 00FF
+
+[Minion 2 - Infinite HP & MP]
+8008C00C 03E7
+8008C00E 03E7
+8008C010 03E7
+8008C012 03E7
+
+[Minion 2 - Max Deffense]
+3008C031 00FF
+
+[Minion 2 - Max attack]
+3008C030 00FF
+
+[Minion 2 - Max experience]
+8008C00A FFFF
+
+[Minion 2 - Max magic A.]
+3008C032 00FF
+
+[Minion 2 - Max magic D.]
+3008C033 00FF
+
+[Minion 2 - Max speed]
+3008C034 00FF
+
+[Minion 3 - Infinite HP & MP]
+8008C104 03E7
+8008C106 03E7
+8008C108 03E7
+8008C10A 03E7
+
+[Minion 3 - Max attack]
+3008C128 00FF
+
+[Minion 3 - Max defense]
+3008C129 00FF
+
+[Minion 3 - Max experience]
+8008C102 FFFF
+
+[Minion 3 - Max magic A.]
+3008C12A 00FF
+
+[Minion 3 - Max magic D.]
+3008C12B 00FF
+
+[Minion 3 - Max speed]
+3008C12C 00FF
+
+[Special Attribute Modifiers - Minion 1 - Have all magic]
+8008BF7C FFFF
+8008BF7E 01FF
+
+[Special Attribute Modifiers - Minion 2 - Have all magic]
+8008C074 FFFF
+8008C076 01FF
+
+[Walk Through Walls - Off (Press Select & R2)]
+D0091858 0102
+800AA04E 1440
+
+[Walk Through Walls - On (Press Select & R1)]
+D0091858 0108
+800AA04E 1000

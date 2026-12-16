@@ -20,6 +20,8 @@ installed for a game instead of overwriting them.
 - `scripts/ps1_titles.json` - PlayStation serial to title index used to map
   imported files to the exact regional serials.
 - `scripts/validate_catalog.py` - dependency-free catalog validator.
+- `scripts/validate_app_contract.py` - mirrors EmuCoreR's catalog parser; `--remote` also downloads every linked file, `--catalog-url` parses published copies.
+- `scripts/curate_libretro_batch.py` - reproducible curated batch from a pinned libretro-database revision.
 - `scripts/validate_audits.py` - verifies pinned batches and content-hash deduplication.
 - `scripts/verify_audit_live.py` - downloads and strictly checks every external file in an audit.
 - `audits` - immutable source, size and SHA-256 records for curated batches.
@@ -72,6 +74,7 @@ format. The catalog itself never ships PNACH files.
 python scripts/import_ps1_collection.py
 python scripts/validate_catalog.py
 python scripts/validate_audits.py
+python scripts/validate_app_contract.py --remote
 python scripts/verify_audit_live.py --batch-id batch-NNN
 ```
 

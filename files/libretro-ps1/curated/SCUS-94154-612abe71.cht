@@ -1,0 +1,529 @@
+# Crash Bandicoot 2 - Cortex Strikes Back (SCUS-94154)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bandicoot%202%20-%20Cortex%20Strikes%20Back%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[100%]
+8006CBDC F7C8
+8006CBDE EF6F
+8006CC28 F7FE
+8006CC2A EFEF
+3006CC2C 00FF
+3006CC2F 007E
+3006CDA5 00F4
+8006CDA6 EFEF
+3006CDA8 005F
+3006CDC8 003F
+
+[Break Boxes from Anywhere 'Hold L1/LB' (ASM)]
+D0069922 FFFF
+8002B962 0C00
+D0069922 FBFF
+8002B962 2400
+
+[Have All Crates]
+8001BEC0 1DB0
+8001BEC2 0C00
+800076C0 8007
+800076C2 3C05
+800076C4 CDC0
+800076C6 84A6
+800076C8 CC68
+800076CA A4A6
+800076CC CC2F
+800076CE 80A6
+800076D0 0020
+800076D2 34C6
+800076D4 CC2F
+800076D6 A0A6
+800076D8 0008
+800076DA 03E0
+800076DC FFEC
+800076DE 8C63
+
+[Invincibility (ASM)]
+8001CE36 1000
+
+[Moon Jump]
+8001E3D4 1D92
+8001E3D6 0800
+80007648 8007
+8000764A 3C01
+8000764C 9948
+8000764E 8421
+80007650 0040
+80007652 3021
+80007654 0004
+80007656 1001
+80007658 8006
+8000765A 3C01
+8000765C F38C
+8000765E 8C21
+80007660 0009
+80007662 2403
+80007664 008A
+80007666 A423
+80007668 0008
+8000766A 03E0
+
+[Moon Jump 'alt' (ASM)]
+D0069922 FFFF
+8001E286 1040
+D0069922 BFFF
+8001E286 1000
+
+[Moon Jump (ASM)]
+8001E2D0 2000
+8001E2D2 0800
+8001E2D6 2400
+80008000 8006
+80008002 3C14
+80008004 9922
+80008006 3694
+8000800A 9693
+80008010 9B82
+80008012 0013
+80008018 0001
+8000801A 3273
+80008020 0005
+80008022 1660
+80008028 FFFF
+8000802A 3063
+8000802C 000C
+8000802E 3C14
+80008030 1825
+80008032 0074
+80008038 0088
+8000803A AE23
+8000803C 78B6
+8000803E 0800
+80008040 182A
+80008042 0065
+
+[Slow Motion]
+8003BEA4 0000
+
+[Turbo Mode]
+8003BEA4 FFFF
+
+[Air Crash - Infinite Lives]
+800AD7A8 0400
+
+[Air Crash - Infinite Masks (On Pickup)]
+800A0EBC 0200
+
+[Air Crash - Moon Jump]
+D0069948 0040
+800AD6EE 0009
+
+[Air Crash - Push L1 For 99 Fruit]
+D0069948 0004
+800AD7A4 6300
+
+[Air Crash - Super Jump]
+800AD6EC FFFF
+
+[Air Crash - Ultra Jump]
+800AD6C8 FFFF
+
+[Bear Down - Infinite Lives]
+800AD740 0400
+
+[Bear It - Infinite Lives]
+800AD650 0400
+
+[Bear It - Moon Jump]
+D0069948 0040
+800AD596 0009
+
+[Bear It - Push L1 For 99 Fruit]
+D0069948 0004
+800AD64C 6300
+
+[Bear It - Super Jump]
+800AD594 FFFF
+
+[Bear It - Ultra Jump]
+800AD570 FFFF
+
+[Bee-Having - Infinite Lives]
+800AD9A8 0400
+
+[Bee-Having - Infinite Masks (On Pickup)]
+800A10BC 0200
+
+[Bee-Having - Moon Jump]
+D0069948 0040
+800AD8EE 0009
+
+[Bee-Having - Super Jump]
+800AD8EC FFFF
+
+[Bee-Having - Ultra Jump]
+800AD8C8 FFFF
+
+[Cold Hard Crash - Infinite Lives]
+800AD9F0 0400
+
+[Cold Hard Crash - Infinite Masks (On Pickup)]
+800A1104 0200
+
+[Cold Hard Crash - Moon Jump]
+D0069948 0040
+800AD836 0009
+
+[Cold Hard Crash - Super Jump]
+800AD834 FFFF
+
+[Cold Hard Crash - Ultra Jump]
+800AD810 FFFF
+
+[Crash Crush - Infinite Lives]
+800AD524 0400
+
+[Crash Crush - Moon Jump]
+D0069948 0040
+800AD46A 0009
+
+[Crash Crush - Push L1 For 99 Fruit]
+D0069948 0004
+800AD520 6300
+
+[Crash Crush - Super Jump]
+800AD468 FFFF
+
+[Crash Crush - Ultra Jump]
+800AD444 FFFF
+
+[Crash Dash - Infinite Lives]
+800AD3C8 0400
+
+[Crash Dash - Moon Jump]
+D0069948 0040
+800AD30E 0009
+
+[Crash Dash - Push L1 For 99 Fruit]
+D0069948 0004
+800AD3C4 6300
+
+[Crash Dash - Super Jump]
+800AD30C FFFF
+
+[Crash Dash - Ultra Jump]
+800AD2E8 FFFF
+
+[Diggin' It - Infinite Lives]
+800AD9FC 0400
+
+[Diggin' It - Infinite Masks (On Pickup)]
+800A1110 0200
+
+[Diggin' It - Moon Jump]
+D0069948 0040
+800AD842 0009
+
+[Diggin' It - Push L1 For 99 Fruit]
+D0069948 0004
+800AD9F8 6300
+
+[Diggin' It - Super Jump]
+800AD840 FFFF
+
+[Diggin' It - Ultra Jump]
+800AD81C FFFF
+
+[Eel Deal - Infinite Lives]
+800AD68C 0400
+
+[Eel Deal - Infinite Masks (On Pickup)]
+800A0DA0 0200
+
+[Eel Deal - Moon Jump]
+D0069948 0040
+800AD5D2 0009
+
+[Eel Deal - Push L1 For 99 Fruit]
+D0069948 0004
+800AD688 6300
+
+[Eel Deal - Super Jump]
+800AD5D0 FFFF
+
+[Eel Deal - Ultra Jump]
+800AD5AC FFFF
+
+[Hang Eight - Infinite Lives]
+800AD61C 0400
+
+[Hang Eight - Infinite Masks (On Pickup)]
+800A0D30 0200
+
+[Hang Eight - Moon Jump]
+D0069948 0040
+800AD658 0009
+
+[Hang Eight - Push L1 For 99 Fruit]
+D0069948 0004
+800AD618 6300
+
+[Hang Eight - Super Jump]
+800AD560 FFFF
+
+[Hang Eight - Ultra Jump]
+800AD53C FFFF
+
+[Hangin' Out - Infinite Lives]
+800AD5A4 0400
+
+[Hangin' Out - Infinite Masks (On Pickup)]
+800A0CB8 0200
+
+[Hangin' Out - Moon Jump]
+D0069948 0040
+800AD4EA 0009
+
+[Hangin' Out - Push L1 For 99 Fruit]
+D0069948 0004
+800AD5A0 6300
+
+[Hangin' Out - Super Jump]
+800AD4E8 FFFF
+
+[Hangin' Out - Ultra Jump]
+800AD4C4 FFFF
+
+[K. Brothers Boss - Infinite Masks (On Pickup)]
+800A0B9C 0200
+
+[Have All Crystals]
+8006CDA4 FFFF
+8006CDA6 FFFF
+8006CDA8 FFFF
+
+[Have All Silver and Colored Gems]
+8006CC28 FFFF
+8006CC2A FFFF
+8006CC2C FFFF
+8006CC2E FFFF
+
+[N. Cortex - Infinite Lives]
+800ACFC0 0400
+
+[N. Gin Boss - Infinite Lives]
+800AD104 0400
+
+[Night Fight - Infinite Lives]
+800AD6C4 0400
+
+[Pack Attack - Infinite Lives]
+800AD4E8 0400
+
+[Piston It Away - Infinite Lives]
+800AD760 0400
+
+[Piston It Away - Infinite Masks (On Pickup)]
+800A19A0 0200
+
+[Piston It Away - Moon Jump]
+D0069948 0040
+800AD6A6 0009
+
+[Piston It Away - Super Jump]
+800AD6A4 FFFF
+
+[Piston It Away - Ultra Jump]
+800AD680 FFFF
+
+[Plant Food - Infinite Lives]
+800AD4F8 0400
+
+[Plant Food - Infinite Masks (On Pickup)]
+800A0C0C 0200
+
+[Plant Food - Moon Jump]
+D0069948 0040
+800AD43E 0009
+
+[Plant Food - Push L1 For 99 Fruit]
+D0069948 0004
+800AD4F4 6300
+
+[Plant Food - Super Jump]
+800AD43C FFFF
+
+[Plant Food - Ultra Jump]
+800AD418 FFFF
+
+[Ripper Roo Boss - Infinite Lives]
+800AD0C0 0400
+
+[Road to Ruin - Infinite Lives]
+800AD6AC 0400
+
+[Road to Ruin - Infinite Masks (On Pickup)]
+800A0DC0 0200
+
+[Road to Ruin - Moon Jump]
+D0069948 0040
+800AD5F2 0009
+
+[Road to Ruin - Push L1 For 99 Fruit]
+D0069948 0004
+800AD6A8 6300
+
+[Road to Ruin - Super Jump]
+800AD5F0 FFFF
+
+[Road to Ruin - Ultra Jump]
+800AD5CC FFFF
+
+[Rock It - Infinite Lives]
+800AD4EC 0400
+
+[Ruination - Infinite Lives]
+800AD830 0400
+
+[Ruination - Infinite Masks (On Pickup)]
+800A0F44 0200
+
+[Ruination - Moon Jump]
+D0069948 0040
+800AD776 0009
+
+[Ruination - Super Jump]
+800AD774 FFFF
+
+[Ruination - Ultra Jump]
+800AD750 FFFF
+
+[Sewer or Later - Infinite Lives]
+800AD504 0400
+
+[Sewer or Later - Moon Jump]
+D0069948 0040
+800AD44A 0009
+
+[Sewer or Later - Push L1 For 99 Fruit]
+D0069948 0004
+800AD500 6300
+
+[Sewer or Later - Super Jump]
+800AD448 FFFF
+
+[Sewer or Later - Ultra Jump]
+800AD424 FFFF
+
+[Snow Biz - Infinite Lives]
+800AD900 0400
+
+[Snow Biz - Infinite Masks (On Pickup)]
+800A1014 0200
+
+[Snow Biz - Moon Jump]
+D0069948 0040
+800AD846 0009
+
+[Snow Biz - Push L1 For 99 Fruit]
+D0069948 0004
+800AD8FC 6300
+
+[Snow Biz - Super Jump]
+800AD844 FFFF
+
+[Snow Biz - Ultra Jump]
+800AD820 FFFF
+
+[Snow Go - Infinite Lives]
+800AD6DC 0400
+
+[Snow Go - Infinite Masks (On Pickup)]
+800A0DF0 0200
+
+[Snow Go - Moon Jump]
+D0069948 0040
+800AD622 0009
+
+[Snow Go - Push L1 For 99 Fruit]
+D0069948 0004
+800AD6D8 6300
+
+[Snow Go - Super Jump]
+800AD620 FFFF
+
+[Snow Go - Ultra Jump]
+800AD5FC FFFF
+
+[Spaced Out - Infinite Lives]
+800AD6D0 0400
+
+[Spaced Out - Infinite Masks (On Pickup)]
+800A0DE4 0200
+
+[Spaced Out - Moon Jump]
+D0069948 0040
+800AD616 0009
+
+[Spaced Out - Super Jump]
+800AD614 FFFF
+
+[The Pits - Infinite Lives]
+800AD7A4 0400
+
+[The Pits - Infinite Masks (On Pickup)]
+800A0EB8 0200
+
+[The Pits - Moon Jump]
+D0069948 0040
+800AD6EA 0009
+
+[The Pits - Push L1 For 99 Fruit]
+D0069948 0004
+800AD7A0 6300
+
+[The Pits - Super Jump]
+800AD6E8 FFFF
+
+[The Pits - Ultra Jump]
+800AD6C4 FFFF
+
+[Tiny Boss - Infinite Lives]
+800ACF64 0400
+
+[Turtle Woods - Infinite Lives]
+800AD648 0400
+
+[Turtle Woods - Infinite Masks (On Pick-up)]
+800A0D5C 0200
+
+[Turtle Woods - Moon Jump]
+D0069948 0040
+800AD58E 0009
+
+[Turtle Woods - Push L1 For 99 Fruit]
+D0069948 0004
+800AD644 6300
+
+[Turtle Woods - Super Jump]
+800AD58C FFFF
+
+[Turtle Woods - Ultra Jump]
+800AD568 FFFF
+
+[Un-Bearable - Infinite Lives]
+800AD9D8 0400
+
+[Un-Bearable - Moon Jump]
+D0069948 0040
+800AD91E 0009
+
+[Un-Bearable - Push L1 For 99 Fruit]
+D0079948 0004
+800AD9D4 6300
+
+[Un-Bearable - Super Jump]
+800AD91C FFFF
+
+[Un-Bearable - Ultra Jump]
+800AD8F8 FFFF

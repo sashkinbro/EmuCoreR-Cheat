@@ -1,0 +1,143 @@
+# Tekken 3 (SLPS-01300, SCPS-45213, SCPS-45215)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tekken%203%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1P Infinite HP]
+801C56B8 007D
+
+[2P Infinite HP]
+801C5748 007D
+
+[P1 Massive Damage]
+800BA268 FFFF
+
+[P1 One Hit Kill]
+D00AC342 008C
+800AC342 0001
+
+[P1 Press Select To Refill Life]
+D00AA0E0 0100
+800AAAB6 008C
+
+[P2 Massive Damage]
+800BA24C FFFF
+
+[P2 One Hit Kill]
+D00AAAB6 008C
+800AAAB6 0001
+
+[P2 Press Select To Refill Life]
+D0008514 0100
+800AC342 008C
+
+[Stop Timer]
+800AF064 0DDE
+
+[Arcade Select - Enable All Characters Including Alternate Costumes]
+800992C8 FFFF
+800992CA 001F
+800992CC 0382
+800992CE 0005
+
+[Arcade Select - Enable All Movies in Theater Mode]
+800992D0 FFFF
+800992D2 FFFF
+800992D4 FFFF
+
+[Arcade Select - Enable Secret Character - Tiger]
+800992CC 0382
+
+[Arcade Select - Enable Tekken Ball Mode]
+300992FF 0003
+
+[Arcade Select - Enable Theater Mode]
+300992FE 0003
+
+[Arcade Select - Infinite Time to Choose Character]
+80119D0C 0713
+
+[Instant Win]
+D00AA0E0 0100
+300AC342 0000
+
+[Invisible Life Bar]
+300AF698 0000
+
+[No Black BGS For True Ogre Fights]
+300B0F38 0000
+
+[Player 1 - 25% Health]
+D00AAAB6 00C8
+800AAAB6 0023
+
+[Player 1 - 50% Health]
+D00AAAB6 00C8
+800AAAB6 0046
+
+[Player 1 - 75% Health]
+D00AAAB6 00C8
+800AAAB6 0069
+
+[Enable Freeze Signal P1]
+800AF400 0001
+800AF402 00FA
+
+[Player 1 - Infinite Health]
+800AAAB6 00C8
+
+[Player 1 - Low Health]
+D00AAAB6 00C8
+800AAAB6 0001
+
+[Player 1 - No Health]
+800AAAB6 0000
+
+[P1 Powered Up]
+800AA7E2 0070
+
+[Player 2 - 25% Health]
+D00AC342 00C8
+800AC342 0023
+
+[Player 2 - 50% Health]
+D00AC342 00C8
+800AC342 0046
+
+[Player 2 - 75% Health]
+D00AC342 00C8
+800AC342 0069
+
+[Enable Freeze Signal P2]
+800AF404 0001
+800AF406 00FA
+
+[Player 2 - Infinite Health]
+800AC342 00C8
+
+[Player 2 - Low Health]
+800AC342 0001
+
+[Player 2 - No Health]
+800AC342 0000
+
+[P2 Powered Up]
+800AC06E 0070
+
+[Tekken Force Mode - Infinite HP]
+801FB68C 007D
+
+[Tekken Force Mode - Have All Keys]
+800992F0 0103
+
+[Tekken Force Mode - Infinite Time]
+800AF064 1734
+
+[Tekken Force Mode - Low Health]
+800AAAB6 0001
+
+[Tekken Force Mode - No Health Enemies]
+800AC342 0000
+800ADBCE 0000

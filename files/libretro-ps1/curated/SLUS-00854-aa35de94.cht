@@ -1,0 +1,1033 @@
+# Jade Cocoon - Story of the Tamamayu (SLUS-00854)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jade%20Cocoon%20-%20Story%20of%20the%20Tamamayu%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All enemies At 0 HP - 1st PosItion]
+800B1314 0000
+
+[Infinite Health]
+8008BD40 0064
+
+[Infinite Yan]
+80088898 FFFF
+8008B594 FFFF
+
+[Infinite items all positions]
+800AD1A8 0063
+800AD1AA 2402
+800AD1AE A042
+
+[Cocoon Master - Full Minion List/Alot of Captures]
+8008BD84 FFFF
+8008BD86 FFFF
+8008BD88 FFFF
+8008BD8A FFFF
+8008BD8C FFFF
+8008BD8E FFFF
+8008BD90 FFFF
+8008BD92 FFFF
+8008BD94 FFFF
+8008BD96 FFFF
+8008BD98 FFFF
+8008BD9A FFFF
+8008BD9C FFFF
+8008BD9E FFFF
+
+[Cocoon Master - Have All Valuables]
+8008B81C FFFF
+8008B81E FFFF
+8008B820 FFFF
+
+[Cocoon Master - Infinite Empties]
+8008B818 FFFF
+
+[Cocoon Master - Infinite HP (In Battle)]
+8008BD40 03E7
+
+[Cocoon Master - Max Attack]
+3008BD64 00FF
+
+[Cocoon Master - Max Capture Lvl/Rank]
+3008BD7C 00FF
+
+[Cocoon Master - Max Defense]
+3008BD65 00FF
+
+[Cocoon Master - Max Empties]
+8008B818 869F
+8008B81A 0001
+
+[Cocoon Master - Max Exp]
+8008BD3E FFFF
+
+[Cocoon Master - Max HP]
+8008BD40 03E7
+8008BD42 03E7
+
+[Cocoon Master - Max Magic A.]
+3008BD66 00FF
+
+[Cocoon Master - Max Magic D.]
+3008BD67 00FF
+
+[Cocoon Master - Max Speed]
+3008BD68 00FF
+
+[Max Amount Armor Slot - Slot 1]
+3008B699 00FF
+
+[Max Amount Armor Slot - Slot 2]
+3008B69B 00FF
+
+[Max Amount Armor Slot - Slot 3]
+3008B69D 00FF
+
+[Max Amount Armor Slot - Slot 4]
+3008B69F 00FF
+
+[Max Amount Armor Slot - Slot 5]
+3008B6A1 00FF
+
+[Max Amount Armor Slot - Slot 6]
+3008B6A3 00FF
+
+[Max Amount Armor Slot - Slot 7]
+3008B6A5 00FF
+
+[Max Amount Armor Slot - Slot 8]
+3008B6A7 00FF
+
+[Max Amount Armor Slot - Slot 9]
+3008B6A9 00FF
+
+[Max Amount Armor Slot - Slot 10]
+3008B6AB 00FF
+
+[Max Amount Armor Slot - Slot 11]
+3008B6AD 00FF
+
+[Max Amount Armor Slot - Slot 12]
+3008B6AF 00FF
+
+[Max Amount Armor Slot - Slot 13]
+3008B6B1 00FF
+
+[Max Amount Armor Slot - Slot 14]
+3008B6B3 00FF
+
+[Max Amount Armor Slot - Slot 15]
+3008B6B5 00FF
+
+[Max Amount Armor Slot - Slot 16]
+3008B6B7 00FF
+
+[Max Amount Armor Slot - Slot 17]
+3008B6B9 00FF
+
+[Max Amount Armor Slot - Slot 18]
+3008B6BB 00FF
+
+[Max Amount Armor Slot - Slot 19]
+3008B6BD 00FF
+
+[Max Amount Armor Slot - Slot 20]
+3008B6BF 00FF
+
+[Max Amount Armor Slot - Slot 21]
+3008B6C1 00FF
+
+[Max Amount Armor Slot - Slot 22]
+3008B6C3 00FF
+
+[Max Amount Armor Slot - Slot 23]
+3008B6C5 00FF
+
+[Max Amount Armor Slot - Slot 24]
+3008B6C7 00FF
+
+[Max Amount Armor Slot - Slot 25]
+3008B6C9 00FF
+
+[Max Amount Armor Slot - Slot 26]
+3008B6CB 00FF
+
+[Max Amount Armor Slot - Slot 27]
+3008B6CD 00FF
+
+[Max Amount Armor Slot - Slot 28]
+3008B6CF 00FF
+
+[Max Amount Armor Slot - Slot 29]
+3008B6D1 00FF
+
+[Max Amount Armor Slot - Slot 30]
+3008B6D3 00FF
+
+[Max Amount Armor Slot - Slot 31]
+3008B6D5 00FF
+
+[Max Amount Armor Slot - Slot 32]
+3008B6D7 00FF
+
+[Max Amount Armor Slot - Slot 33]
+3008B6D9 00FF
+
+[Max Amount Armor Slot - Slot 34]
+3008B6DB 00FF
+
+[Max Amount Armor Slot - Slot 35]
+3008B6DD 00FF
+
+[Max Amount Armor Slot - Slot 36]
+3008B6DF 00FF
+
+[Max Amount Armor Slot - Slot 37]
+3008B6E1 00FF
+
+[Max Amount Armor Slot - Slot 38]
+3008B6E3 00FF
+
+[Max Amount Armor Slot - Slot 39]
+3008B6E5 00FF
+
+[Max Amount Armor Slot - Slot 40]
+3008B6E7 00FF
+
+[Max Amount Armor Slot - Slot 41]
+3008B6E9 00FF
+
+[Max Amount Armor Slot - Slot 42]
+3008B6EB 00FF
+
+[Max Amount Armor Slot - Slot 43]
+3008B6ED 00FF
+
+[Max Amount Armor Slot - Slot 44]
+3008B6EF 00FF
+
+[Max Amount Armor Slot - Slot 45]
+3008B6F1 00FF
+
+[Max Amount Armor Slot - Slot 46]
+3008B6F3 00FF
+
+[Max Amount Armor Slot - Slot 47]
+3008B6F5 00FF
+
+[Max Amount Armor Slot - Slot 48]
+3008B6F7 00FF
+
+[Max Amount Armor Slot - Slot 49]
+3008B6F9 00FF
+
+[Max Amount Armor Slot - Slot 50]
+3008B6FB 00FF
+
+[Max Amount Armor Slot - Slot 51]
+3008B6FD 00FF
+
+[Max Amount Armor Slot - Slot 52]
+3008B6FF 00FF
+
+[Max Amount Armor Slot - Slot 53]
+3008B701 00FF
+
+[Max Amount Armor Slot - Slot 54]
+3008B703 00FF
+
+[Max Amount Armor Slot - Slot 55]
+3008B705 00FF
+
+[Max Amount Armor Slot - Slot 56]
+3008B707 00FF
+
+[Max Amount Armor Slot - Slot 57]
+3008B709 00FF
+
+[Max Amount Armor Slot - Slot 58]
+3008B70B 00FF
+
+[Max Amount Armor Slot - Slot 59]
+3008B70D 00FF
+
+[Max Amount Armor Slot - Slot 60]
+3008B70F 00FF
+
+[Max Amount Armor Slot - Slot 61]
+3008B711 00FF
+
+[Max Amount Armor Slot - Slot 62]
+3008B713 00FF
+
+[Max Amount Armor Slot - Slot 63]
+3008B715 00FF
+
+[Max Amount Armor Slot - Slot 64]
+3008B717 00FF
+
+[Max Amount Item Slot - Slot 1]
+3008B599 00FF
+
+[Max Amount Item Slot - Slot 2]
+3008B59B 00FF
+
+[Max Amount Item Slot - Slot 3]
+3008B59D 00FF
+
+[Max Amount Item Slot - Slot 4]
+3008B59F 00FF
+
+[Max Amount Item Slot - Slot 5]
+3008B5A1 00FF
+
+[Max Amount Item Slot - Slot 6]
+3008B5A3 00FF
+
+[Max Amount Item Slot - Slot 7]
+3008B5A5 00FF
+
+[Max Amount Item Slot - Slot 8]
+3008B5A7 00FF
+
+[Max Amount Item Slot - Slot 9]
+3008B5A9 00FF
+
+[Max Amount Item Slot - Slot 10]
+3008B5AB 00FF
+
+[Max Amount Item Slot - Slot 11]
+3008B5AD 00FF
+
+[Max Amount Item Slot - Slot 12]
+3008B5AF 00FF
+
+[Max Amount Item Slot - Slot 13]
+3008B5B1 00FF
+
+[Max Amount Item Slot - Slot 14]
+3008B5B3 00FF
+
+[Max Amount Item Slot - Slot 15]
+3008B5B5 00FF
+
+[Max Amount Item Slot - Slot 16]
+3008B5B7 00FF
+
+[Max Amount Item Slot - Slot 17]
+3008B5B9 00FF
+
+[Max Amount Item Slot - Slot 18]
+3008B5BB 00FF
+
+[Max Amount Item Slot - Slot 19]
+3008B5BD 00FF
+
+[Max Amount Item Slot - Slot 20]
+3008B5BF 00FF
+
+[Max Amount Item Slot - Slot 21]
+3008B5C1 00FF
+
+[Max Amount Item Slot - Slot 22]
+3008B5C3 00FF
+
+[Max Amount Item Slot - Slot 23]
+3008B5C5 00FF
+
+[Max Amount Item Slot - Slot 24]
+3008B5C7 00FF
+
+[Max Amount Item Slot - Slot 25]
+3008B5C9 00FF
+
+[Max Amount Item Slot - Slot 26]
+3008B5CB 00FF
+
+[Max Amount Item Slot - Slot 27]
+3008B5CD 00FF
+
+[Max Amount Item Slot - Slot 28]
+3008B5CF 00FF
+
+[Max Amount Item Slot - Slot 29]
+3008B5D1 00FF
+
+[Max Amount Item Slot - Slot 30]
+3008B5D3 00FF
+
+[Max Amount Item Slot - Slot 31]
+3008B5D5 00FF
+
+[Max Amount Item Slot - Slot 32]
+3008B5D7 00FF
+
+[Max Amount Item Slot - Slot 33]
+3008B5D9 00FF
+
+[Max Amount Item Slot - Slot 34]
+3008B5DB 00FF
+
+[Max Amount Item Slot - Slot 35]
+3008B5DD 00FF
+
+[Max Amount Item Slot - Slot 36]
+3008B5DF 00FF
+
+[Max Amount Item Slot - Slot 37]
+3008B5E1 00FF
+
+[Max Amount Item Slot - Slot 38]
+3008B5E3 00FF
+
+[Max Amount Item Slot - Slot 39]
+3008B5E5 00FF
+
+[Max Amount Item Slot - Slot 40]
+3008B5E7 00FF
+
+[Max Amount Item Slot - Slot 41]
+3008B5E9 00FF
+
+[Max Amount Item Slot - Slot 42]
+3008B5EB 00FF
+
+[Max Amount Item Slot - Slot 43]
+3008B5ED 00FF
+
+[Max Amount Item Slot - Slot 44]
+3008B5EF 00FF
+
+[Max Amount Item Slot - Slot 45]
+3008B5F1 00FF
+
+[Max Amount Item Slot - Slot 46]
+3008B5F3 00FF
+
+[Max Amount Item Slot - Slot 47]
+3008B5F5 00FF
+
+[Max Amount Item Slot - Slot 48]
+3008B5F7 00FF
+
+[Max Amount Item Slot - Slot 49]
+3008B5F9 00FF
+
+[Max Amount Item Slot - Slot 50]
+3008B5FB 00FF
+
+[Max Amount Item Slot - Slot 51]
+3008B5FD 00FF
+
+[Max Amount Item Slot - Slot 52]
+3008B5FF 00FF
+
+[Max Amount Item Slot - Slot 53]
+3008B601 00FF
+
+[Max Amount Item Slot - Slot 54]
+3008B603 00FF
+
+[Max Amount Item Slot - Slot 55]
+3008B605 00FF
+
+[Max Amount Item Slot - Slot 56]
+3008B607 00FF
+
+[Max Amount Item Slot - Slot 57]
+3008B609 00FF
+
+[Max Amount Item Slot - Slot 58]
+3008B60B 00FF
+
+[Max Amount Item Slot - Slot 59]
+3008B60D 00FF
+
+[Max Amount Item Slot - Slot 60]
+3008B60F 00FF
+
+[Max Amount Item Slot - Slot 61]
+3008B611 00FF
+
+[Max Amount Item Slot - Slot 62]
+3008B613 00FF
+
+[Max Amount Item Slot - Slot 63]
+3008B615 00FF
+
+[Max Amount Item Slot - Slot 64]
+3008B617 00FF
+
+[Max Amount Other Slot - Slot 1]
+3008B719 00FF
+
+[Max Amount Other Slot - Slot 2]
+3008B71B 00FF
+
+[Max Amount Other Slot - Slot 3]
+3008B71D 00FF
+
+[Max Amount Other Slot - Slot 4]
+3008B71F 00FF
+
+[Max Amount Other Slot - Slot 5]
+3008B721 00FF
+
+[Max Amount Other Slot - Slot 6]
+3008B723 00FF
+
+[Max Amount Other Slot - Slot 7]
+3008B725 00FF
+
+[Max Amount Other Slot - Slot 8]
+3008B727 00FF
+
+[Max Amount Other Slot - Slot 9]
+3008B729 00FF
+
+[Max Amount Other Slot - Slot 10]
+3008B72B 00FF
+
+[Max Amount Other Slot - Slot 11]
+3008B72D 00FF
+
+[Max Amount Other Slot - Slot 12]
+3008B72F 00FF
+
+[Max Amount Other Slot - Slot 13]
+3008B731 00FF
+
+[Max Amount Other Slot - Slot 14]
+3008B733 00FF
+
+[Max Amount Other Slot - Slot 15]
+3008B735 00FF
+
+[Max Amount Other Slot - Slot 16]
+3008B737 00FF
+
+[Max Amount Other Slot - Slot 17]
+3008B739 00FF
+
+[Max Amount Other Slot - Slot 18]
+3008B73B 00FF
+
+[Max Amount Other Slot - Slot 19]
+3008B73D 00FF
+
+[Max Amount Other Slot - Slot 20]
+3008B73F 00FF
+
+[Max Amount Other Slot - Slot 21]
+3008B741 00FF
+
+[Max Amount Other Slot - Slot 22]
+3008B743 00FF
+
+[Max Amount Other Slot - Slot 23]
+3008B745 00FF
+
+[Max Amount Other Slot - Slot 24]
+3008B747 00FF
+
+[Max Amount Other Slot - Slot 25]
+3008B749 00FF
+
+[Max Amount Other Slot - Slot 26]
+3008B74B 00FF
+
+[Max Amount Other Slot - Slot 27]
+3008B74D 00FF
+
+[Max Amount Other Slot - Slot 28]
+3008B74F 00FF
+
+[Max Amount Other Slot - Slot 29]
+3008B751 00FF
+
+[Max Amount Other Slot - Slot 30]
+3008B753 00FF
+
+[Max Amount Other Slot - Slot 31]
+3008B755 00FF
+
+[Max Amount Other Slot - Slot 32]
+3008B757 00FF
+
+[Max Amount Other Slot - Slot 33]
+3008B759 00FF
+
+[Max Amount Other Slot - Slot 34]
+3008B75B 00FF
+
+[Max Amount Other Slot - Slot 35]
+3008B75D 00FF
+
+[Max Amount Other Slot - Slot 36]
+3008B75F 00FF
+
+[Max Amount Other Slot - Slot 37]
+3008B761 00FF
+
+[Max Amount Other Slot - Slot 38]
+3008B763 00FF
+
+[Max Amount Other Slot - Slot 39]
+3008B765 00FF
+
+[Max Amount Other Slot - Slot 40]
+3008B767 00FF
+
+[Max Amount Other Slot - Slot 41]
+3008B769 00FF
+
+[Max Amount Other Slot - Slot 42]
+3008B76B 00FF
+
+[Max Amount Other Slot - Slot 43]
+3008B76D 00FF
+
+[Max Amount Other Slot - Slot 44]
+3008B76F 00FF
+
+[Max Amount Other Slot - Slot 45]
+3008B771 00FF
+
+[Max Amount Other Slot - Slot 46]
+3008B773 00FF
+
+[Max Amount Other Slot - Slot 47]
+3008B775 00FF
+
+[Max Amount Other Slot - Slot 48]
+3008B777 00FF
+
+[Max Amount Other Slot - Slot 49]
+3008B779 00FF
+
+[Max Amount Other Slot - Slot 50]
+3008B77B 00FF
+
+[Max Amount Other Slot - Slot 51]
+3008B77D 00FF
+
+[Max Amount Other Slot - Slot 52]
+3008B77F 00FF
+
+[Max Amount Other Slot - Slot 53]
+3008B781 00FF
+
+[Max Amount Other Slot - Slot 54]
+3008B783 00FF
+
+[Max Amount Other Slot - Slot 55]
+3008B785 00FF
+
+[Max Amount Other Slot - Slot 56]
+3008B787 00FF
+
+[Max Amount Other Slot - Slot 57]
+3008B789 00FF
+
+[Max Amount Other Slot - Slot 58]
+3008B78B 00FF
+
+[Max Amount Other Slot - Slot 59]
+3008B78D 00FF
+
+[Max Amount Other Slot - Slot 60]
+3008B78F 00FF
+
+[Max Amount Other Slot - Slot 61]
+3008B791 00FF
+
+[Max Amount Other Slot - Slot 62]
+3008B793 00FF
+
+[Max Amount Other Slot - Slot 63]
+3008B795 00FF
+
+[Max Amount Other Slot - Slot 64]
+3008B797 00FF
+
+[Max Amount Weapon Slot - Slot 1]
+3008B619 00FF
+
+[Max Amount Weapon Slot - Slot 2]
+3008B61B 00FF
+
+[Max Amount Weapon Slot - Slot 3]
+3008B61D 00FF
+
+[Max Amount Weapon Slot - Slot 4]
+3008B61F 00FF
+
+[Max Amount Weapon Slot - Slot 5]
+3008B621 00FF
+
+[Max Amount Weapon Slot - Slot 6]
+3008B623 00FF
+
+[Max Amount Weapon Slot - Slot 7]
+3008B625 00FF
+
+[Max Amount Weapon Slot - Slot 8]
+3008B627 00FF
+
+[Max Amount Weapon Slot - Slot 9]
+3008B629 00FF
+
+[Max Amount Weapon Slot - Slot 10]
+3008B62B 00FF
+
+[Max Amount Weapon Slot - Slot 11]
+3008B62D 00FF
+
+[Max Amount Weapon Slot - Slot 12]
+3008B62F 00FF
+
+[Max Amount Weapon Slot - Slot 13]
+3008B631 00FF
+
+[Max Amount Weapon Slot - Slot 14]
+3008B633 00FF
+
+[Max Amount Weapon Slot - Slot 15]
+3008B635 00FF
+
+[Max Amount Weapon Slot - Slot 16]
+3008B637 00FF
+
+[Max Amount Weapon Slot - Slot 17]
+3008B639 00FF
+
+[Max Amount Weapon Slot - Slot 18]
+3008B63B 00FF
+
+[Max Amount Weapon Slot - Slot 19]
+3008B63D 00FF
+
+[Max Amount Weapon Slot - Slot 20]
+3008B63F 00FF
+
+[Max Amount Weapon Slot - Slot 21]
+3008B641 00FF
+
+[Max Amount Weapon Slot - Slot 22]
+3008B643 00FF
+
+[Max Amount Weapon Slot - Slot 23]
+3008B645 00FF
+
+[Max Amount Weapon Slot - Slot 24]
+3008B647 00FF
+
+[Max Amount Weapon Slot - Slot 25]
+3008B649 00FF
+
+[Max Amount Weapon Slot - Slot 26]
+3008B64B 00FF
+
+[Max Amount Weapon Slot - Slot 27]
+3008B64D 00FF
+
+[Max Amount Weapon Slot - Slot 28]
+3008B64F 00FF
+
+[Max Amount Weapon Slot - Slot 29]
+3008B651 00FF
+
+[Max Amount Weapon Slot - Slot 30]
+3008B653 00FF
+
+[Max Amount Weapon Slot - Slot 31]
+3008B655 00FF
+
+[Max Amount Weapon Slot - Slot 32]
+3008B657 00FF
+
+[Max Amount Weapon Slot - Slot 33]
+3008B659 00FF
+
+[Max Amount Weapon Slot - Slot 34]
+3008B65B 00FF
+
+[Max Amount Weapon Slot - Slot 35]
+3008B65D 00FF
+
+[Max Amount Weapon Slot - Slot 36]
+3008B65F 00FF
+
+[Max Amount Weapon Slot - Slot 37]
+3008B661 00FF
+
+[Max Amount Weapon Slot - Slot 38]
+3008B663 00FF
+
+[Max Amount Weapon Slot - Slot 39]
+3008B665 00FF
+
+[Max Amount Weapon Slot - Slot 40]
+3008B667 00FF
+
+[Max Amount Weapon Slot - Slot 41]
+3008B669 00FF
+
+[Max Amount Weapon Slot - Slot 42]
+3008B66B 00FF
+
+[Max Amount Weapon Slot - Slot 43]
+3008B66D 00FF
+
+[Max Amount Weapon Slot - Slot 44]
+3008B66F 00FF
+
+[Max Amount Weapon Slot - Slot 45]
+3008B671 00FF
+
+[Max Amount Weapon Slot - Slot 46]
+3008B673 00FF
+
+[Max Amount Weapon Slot - Slot 47]
+3008B675 00FF
+
+[Max Amount Weapon Slot - Slot 48]
+3008B677 00FF
+
+[Max Amount Weapon Slot - Slot 49]
+3008B679 00FF
+
+[Max Amount Weapon Slot - Slot 50]
+3008B67B 00FF
+
+[Max Amount Weapon Slot - Slot 51]
+3008B67D 00FF
+
+[Max Amount Weapon Slot - Slot 52]
+3008B67F 00FF
+
+[Max Amount Weapon Slot - Slot 53]
+3008B681 00FF
+
+[Max Amount Weapon Slot - Slot 54]
+3008B683 00FF
+
+[Max Amount Weapon Slot - Slot 55]
+3008B685 00FF
+
+[Max Amount Weapon Slot - Slot 56]
+3008B687 00FF
+
+[Max Amount Weapon Slot - Slot 57]
+3008B689 00FF
+
+[Max Amount Weapon Slot - Slot 58]
+3008B68B 00FF
+
+[Max Amount Weapon Slot - Slot 59]
+3008B68D 00FF
+
+[Max Amount Weapon Slot - Slot 60]
+3008B68F 00FF
+
+[Max Amount Weapon Slot - Slot 61]
+3008B691 00FF
+
+[Max Amount Weapon Slot - Slot 62]
+3008B693 00FF
+
+[Max Amount Weapon Slot - Slot 63]
+3008B695 00FF
+
+[Max Amount Weapon Slot - Slot 64]
+3008B697 00FF
+
+[Minion 1 - Have Air Element]
+3008BFBB 0020
+
+[Minion 1 - Have All Element Usage]
+3008BFBE 000F
+
+[Minion 1 - Have Earth Element]
+3008BFBC 0020
+
+[Minion 1 - Have Fire Element]
+3008BFBA 0020
+
+[Minion 1 - Have Wind Element]
+3008BFBD 0020
+
+[Minion 1 - Infinite HP (In Battle)]
+8008BF84 03E7
+
+[Minion 1 - Infinite Mana (In Battle)]
+8008BF88 03E7
+
+[Minion 1 - Level 255]
+3008BFC0 00FF
+
+[Minion 1 - Max Attack]
+3008BFA8 00FF
+
+[Minion 1 - Max Defense]
+3008BFA9 00FF
+
+[Minion 1 - Max Exp]
+8008BF82 FFFF
+
+[Minion 1 - Max HP]
+8008BF84 03E7
+8008BF86 03E7
+
+[Minion 1 - Max Magic A.]
+3008BFAA 00FF
+
+[Minion 1 - Max Magic D.]
+3008BFAB 00FF
+
+[Minion 1 - Max Mana]
+8008BF88 03E7
+8008BF8A 03E7
+
+[Minion 1 - Max Speed]
+3008BFAC 00FF
+
+[Minion 2 - Have Air Element]
+3008C0B3 0020
+
+[Minion 2 - Have All Element Usage]
+3008C0B6 000F
+
+[Minion 2 - Have Earth Element]
+3008C0B4 0020
+
+[Minion 2 - Have Fire Element]
+3008C0B2 0020
+
+[Minion 2 - Have Wind Element]
+3008C0B5 0020
+
+[Minion 2 - Infinite HP (In Battle)]
+8008C07C 03E7
+
+[Minion 2 - Infinite Mana (In Battle)]
+8008C080 03E7
+
+[Minion 2 - Level 255]
+3008C0B8 00FF
+
+[Minion 2 - Max Attack]
+3008C0A0 00FF
+
+[Minion 2 - Max Defense]
+3008C0A1 00FF
+
+[Minion 2 - Max Exp]
+8008C07A FFFF
+
+[Minion 2 - Max HP]
+8008C07C 03E7
+8008C07E 03E7
+
+[Minion 2 - Max Magic A.]
+3008C0A2 00FF
+
+[Minion 2 - Max Magic D.]
+3008C0A3 00FF
+
+[Minion 2 - Max Mana]
+8008C080 03E7
+8008C082 03E7
+
+[Minion 2 - Max Speed]
+3008C0A4 00FF
+
+[Minion 3 - Have Air Element]
+3008C1AB 0020
+
+[Minion 3 - Have All Element Usage]
+3008C1AE 000F
+
+[Minion 3 - Have Earth Element]
+3008C1AC 0020
+
+[Minion 3 - Have Fire Element]
+3008C1AA 0020
+
+[Minion 3 - Have Wind Element]
+3008C1AD 0020
+
+[Minion 3 - Infinite HP (In Battle)]
+8008C174 03E7
+
+[Minion 3 - Infinite Mana (In Battle)]
+8008C178 03E7
+
+[Minion 3 - Level 255]
+3008C1B0 00FF
+
+[Minion 3 - Max Attack]
+3008C198 00FF
+
+[Minion 3 - Max Defense]
+3008C199 00FF
+
+[Minion 3 - Max Exp]
+8008C172 FFFF
+
+[Minion 3 - Max HP]
+8008C174 03E7
+8008C176 03E7
+
+[Minion 3 - Max Magic A.]
+3008C19A 00FF
+
+[Minion 3 - Max Magic D.]
+3008C19B 00FF
+
+[Minion 3 - Max Mana]
+8008C178 03E7
+8008C17A 03E7
+
+[Minion 3 - Max Speed]
+3008C19C 00FF
+
+[Enemies Have 1 HP 1st Position]
+800B1314 0001
+
+[Enemies Have 1 HP 2nd Position]
+800B139C 0001
+
+[Enemies Have 1 HP 3rd Position]
+800B1424 0001
+
+[Infinite Usage All Items]
+800AD22A 2400
+
+[Max Yan]
+8008B594 967F
+8008B596 0098
+
+[Start With All Minion Skins]
+8008B798 0300
+8008B79A 0301
+8008B79C 0302
+8008B79E 0303
+8008B7A0 0304
+8008B7A2 0305
+8008B7A4 0306
+8008B7A6 0307
+
+[Special Attributes Modifier - Minion 1 - Have All Magic]
+8008BFEC FFFF
+8008BFEE 01FF
+
+[Special Attributes Modifier - Minion 2 - Have All Magic]
+8008C0E4 FFFF
+8008C0E6 01FF
+
+[Special Attributes Modifier - Minion 3 - Have All Magic]
+8008C1DC FFFF
+8008C1DE 01FF

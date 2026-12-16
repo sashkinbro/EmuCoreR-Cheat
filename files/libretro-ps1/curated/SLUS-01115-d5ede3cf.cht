@@ -1,0 +1,260 @@
+# Harvest Moon - Back to Nature (SLUS-01115)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Harvest%20Moon%20-%20Back%20to%20Nature%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max RuckSack]
+30071A1E 0002
+30071A20 0008
+
+[Never get tired by]
+80128C6C 0000
+80071A12 03E7
+
+[Max Equipped Item - Slot 1]
+80071A94 0063
+
+[Max Equipped Item - Slot 2]
+80071A9A 0063
+
+[Max Equipped Item - Slot 3]
+80071AA0 0063
+
+[Max Equipped Item - Slot 4]
+80071AA6 0063
+
+[Max Equipped Item - Slot 5]
+80071AAC 0063
+
+[Max Equipped Item - Slot 6]
+80071AB2 0063
+
+[Max Equipped Item - Slot 7]
+80071AB8 0063
+
+[Max Equipped Item - Slot 8]
+80071ABE 0063
+
+[Max Equipped Item - Usable Item Slot]
+80071A88 0063
+
+[Max RuckSack Item - Item in Hand Slot]
+80071A8E 0063
+
+[Max RuckSack Item - Slot 1]
+80071AC4 0063
+
+[Max RuckSack Item - Slot 2]
+80071ACA 0063
+
+[Max RuckSack Item - Slot 3]
+80071AD0 0063
+
+[Max RuckSack Item - Slot 4]
+80071AD6 0063
+
+[Max RuckSack Item - Slot 5]
+80071ADC 0063
+
+[Max RuckSack Item - Slot 6]
+80071AE2 0063
+
+[Max RuckSack Item - Slot 7]
+80071AE8 0063
+
+[Max RuckSack Item - Slot 8]
+80071AEE 0063
+
+[Toolbox 1 Max Item - Slot 1]
+80070EC6 0063
+
+[Toolbox 1 Max Item - Slot 2]
+80070ECC 0063
+
+[Toolbox 1 Max Item - Slot 3]
+80070ED2 0063
+
+[Toolbox 1 Max Item - Slot 4]
+80070ED8 0063
+
+[Toolbox 1 Max Item - Slot 5]
+80070EDE 0063
+
+[Toolbox 1 Max Item - Slot 6]
+80070EE4 0063
+
+[Toolbox 1 Max Item - Slot 7]
+80070EEA 0063
+
+[Toolbox 1 Max Item - Slot 8]
+80070EF0 0063
+
+[Toolbox 2 Max Item - Slot 1]
+80070EF6 0063
+
+[Toolbox 2 Max Item - Slot 2]
+80070EFC 0063
+
+[Toolbox 2 Max Item - Slot 3]
+80070F02 0063
+
+[Toolbox 2 Max Item - Slot 4]
+80070F08 0063
+
+[Toolbox 2 Max Item - Slot 5]
+80070F0E 0063
+
+[Toolbox 2 Max Item - Slot 6]
+80070F14 0063
+
+[Toolbox 2 Max Item - Slot 7]
+80070F1A 0063
+
+[Toolbox 2 Max Item - Slot 8]
+80070F20 0063
+
+[Toolbox 3 Max Item - Slot 1]
+80070F26 0063
+
+[Toolbox 3 Max Item - Slot 2]
+80070F2C 0063
+
+[Toolbox 3 Max Item - Slot 3]
+80070F32 0063
+
+[Toolbox 3 Max Item - Slot 4]
+80070F38 0063
+
+[Toolbox 3 Max Item - Slot 5]
+80070F3E 0063
+
+[Toolbox 3 Max Item - Slot 6]
+80070F44 0063
+
+[Toolbox 3 Max Item - Slot 7]
+80070F4A 0063
+
+[Toolbox 3 Max Item - Slot 8]
+80070F50 0063
+
+[Toolbox 4 Max Item - Slot 1]
+80070F56 0063
+
+[Toolbox 4 Max Item - Slot 2]
+80070F5C 0063
+
+[Toolbox 4 Max Item - Slot 3]
+80070F62 0063
+
+[Toolbox 4 Max Item - Slot 4]
+80070F68 0063
+
+[Toolbox 4 Max Item - Slot 5]
+80070F6E 0063
+
+[Toolbox 4 Max Item - Slot 6]
+80070F74 0063
+
+[Toolbox 4 Max Item - Slot 7]
+80070F7A 0063
+
+[Toolbox 4 Max Item - Slot 8]
+80070F80 0063
+
+[Toolbox 5 Max Item - Slot 1]
+80070F86 0063
+
+[Toolbox 5 Max Item - Slot 2]
+80070F8C 0063
+
+[Toolbox 5 Max Item - Slot 3]
+80070F92 0063
+
+[Toolbox 5 Max Item - Slot 4]
+80070F98 0063
+
+[Toolbox 5 Max Item - Slot 5]
+80070F9E 0063
+
+[Toolbox 5 Max Item - Slot 6]
+80070FA4 0063
+
+[Toolbox 5 Max Item - Slot 7]
+80070FAA 0063
+
+[Toolbox 5 Max Item - Slot 8]
+80070FB0 0063
+
+[Toolbox 6 Max Item - Slot 1]
+80070FB6 0063
+
+[Toolbox 6 Max Item - Slot 2]
+80070FBC 0063
+
+[Toolbox 6 Max Item - Slot 3]
+80070FC2 0063
+
+[Toolbox 6 Max Item - Slot 4]
+80070FC8 0063
+
+[Toolbox 6 Max Item - Slot 5]
+80070FCE 0063
+
+[Toolbox 6 Max Item - Slot 6]
+80070FD4 0063
+
+[Toolbox 6 Max Item - Slot 7]
+80070FDA 0063
+
+[Toolbox 6 Max Item - Slot 8]
+80070FE0 0063
+
+[Toolbox 7 Max Item - Slot 1]
+80070FE6 0063
+
+[Toolbox 7 Max Item - Slot 2]
+80070FEC 0063
+
+[Toolbox 7 Max Item - Slot 3]
+80070FF2 0063
+
+[Toolbox 7 Max Item - Slot 4]
+80070FF8 0063
+
+[Toolbox 7 Max Item - Slot 5]
+80070FFE 0063
+
+[Toolbox 7 Max Item - Slot 6]
+80071004 0063
+
+[Toolbox 7 Max Item - Slot 7]
+8007100A 0063
+
+[Toolbox 7 Max Item - Slot 8]
+80071010 0063
+
+[Toolbox 8 Max Item - Slot 1]
+80071016 0063
+
+[Toolbox 8 Max Item - Slot 2]
+8007101C 0063
+
+[Toolbox 8 Max Item - Slot 3]
+80071022 0063
+
+[Toolbox 8 Max Item - Slot 4]
+80071028 0063
+
+[Toolbox 8 Max Item - Slot 5]
+8007102E 0063
+
+[Toolbox 8 Max Item - Slot 6]
+80071034 0063
+
+[Toolbox 8 Max Item - Slot 7]
+8007103A 0063
+
+[Toolbox 8 Max Item - Slot 8]
+80071040 0063

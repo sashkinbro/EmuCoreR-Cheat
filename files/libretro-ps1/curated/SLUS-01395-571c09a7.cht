@@ -1,0 +1,384 @@
+# Mega Man X6 (SLUS-01395)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mega%20Man%20X6%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[All Bosses Defeated In Rematch (In Last Section of Sigma Level]
+50000402 0000
+801721EE 0202
+
+[Bosses Have Zero Energy]
+8008EFA4 0000
+
+[Can Walk Off Any Surface Without Falling]
+8014192E FF00
+
+[Dash Much Faster]
+E00970C2 0006
+300970C2 000A
+D6000000 0002
+E00970C2 FFFB
+800970C2 FFF4
+
+[Debug Fly Mode (L2=On/Select=Off)]
+D00CF922 FEFF
+80034E1C 800E
+80034E1E 3C02
+D00CF922 FFFE
+80034E1C 800C
+80034E1E 3C02
+
+[Disable Acid Rain In Rainy Turtleoid Stage]
+800EB344 0000
+800EB346 2442
+
+[Disable Light Dimming Effect In Stages]
+800EF690 2400
+
+[Easy Black Armor Zero Cheat]
+8001CED0 0004
+
+[Easy Ultimate Armor Cheat]
+8001CDC0 0004
+
+[Fill Up Both Energy Sub-Tanks]
+D0166C08 1001
+8017221C A0A0
+
+[Fill Up Weapon Energy Tank]
+D0166C08 4001
+3017221E 0020
+
+[For Diagonal Movement And Attacking While Moving (Optional)]
+D00C456C 9000
+800970C4 8600
+D00C456C 9000
+800970C6 0002
+D00C456C 3000
+800970C4 8600
+D00C456C 3000
+800970C6 0002
+D00C456C C000
+800970C4 B200
+D00C456C C000
+800970C6 FFFD
+D00C456C 6000
+800970C4 B200
+D00C456C 6000
+800970C6 FFFD
+D00C456C 1080
+800970C4 8600
+D00C456C 1080
+800970C6 0002
+D00C456C 9080
+800970C4 8600
+D00C456C 9080
+800970C6 0002
+D00C456C 3080
+800970C4 8600
+D00C456C 3080
+800970C6 0002
+D00C456C C080
+800970C4 B200
+D00C456C C080
+800970C6 FFFD
+D00C456C 6080
+800970C4 B200
+D00C456C 6080
+800970C6 FFFD
+D00C456C 4080
+800970C4 B200
+D00C456C 4080
+800970C6 FFFD
+
+[Get Items From Anywhere]
+8004096E 2400
+8004E2D2 2400
+
+[Have All Sub-Tanks, Weapon Energy Tank, and Spare Life Tank]
+3017221B 00FF
+
+[Hit Anywhere]
+80031522 2400
+
+[Hyper Mode]
+D0166C08 0021
+800E4DE8 0000
+D0166C08 0022
+800E4DE8 0005
+
+[Infinite Double Jumps (Zero)]
+801EC300 2400
+
+[Jump in Midair]
+80008300 0080
+80008302 9503
+80008308 0080
+8000830A 3063
+8000830C 0003
+8000830E 1060
+80008314 0005
+80008316 3C02
+80008318 3000
+8000831A 3442
+8000831C 002C
+8000831E 8D03
+80008320 B42A
+80008322 0800
+8002D0A4 20C0
+8002D0A6 0800
+8003F2AA 2400
+
+[One Hit Kills]
+800318F4 005C
+800318F6 9104
+
+[Play as Black Zero in Intro Stage]
+300CCF08 0001
+300CCF2F 0031
+
+[Play as Normal Zero in Intro Stage]
+300CCF08 0001
+
+[Press Select For Suicide]
+D00C456C 0100
+800970FC 0000
+D00C456C 0100
+800970A4 0002
+
+[Quick Charge]
+8003EF98 0005
+8003EF9A 2444
+80040054 0005
+80040056 2444
+
+[Replace Normal X's Charge Shot With The Plasma Shot]
+8003F854 0011
+8003F856 2442
+
+[Rescue Reploids From Anywhere]
+8004EF2A 2400
+
+[X/Zero Can Fly]
+D00C456C 1000
+800970C4 FFFF
+D00C456C 0000
+800970C6 FFFF
+D00C456C 1000
+800970C4 8600
+D00C456C 1000
+800970C6 0002
+D00C456C 4000
+800970C4 B200
+D00C456C 4000
+800970C6 FFFD
+
+[Enable Codes For Weapons and Misc In Menu Screen - 1st Sub-Tank]
+301754C0 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - 2nd Sub-Tank]
+301754C1 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Aiming Laser/Shippuuga]
+301754BD 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Double Cyclone]
+301754BE 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Escape Level Option]
+301754C3 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - EX]
+301754C5 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Frost Tower/Hienkyaku]
+301754B9 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Ground Hunter/Hyouretsuzan]
+301754BC 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Lightning Web/Raijingeki]
+301754B8 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Nova Strike/Kuuenbu]
+301754B7 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Options]
+301754C4 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Rising Fire/Tenkuuha]
+301754BB 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Soul Body/Ryuenjin]
+301754BA 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Twin Slasher]
+301754BF 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - Weapons Energy Tank]
+301754C2 0001
+
+[Enable Codes For Weapons and Misc In Menu Screen - X-Buster/Rakuhouha]
+301754B6 0001
+
+[Get All of A Stage's Reploids - Press L2+Circle: Metal Shark Player]
+D00C456C 0021
+800CCFC0 2222
+D00C456C 0021
+800CCFC2 2222
+D00C456C 0021
+800CCFC4 2222
+D00C456C 0021
+800CCFC4 2222
+
+[Get All of A Stage's Reploids - Press L2+Down: Shield Sheldon]
+D00C456C 4001
+800CCFD8 2222
+D00C456C 4001
+800CCFDA 2222
+D00C456C 4001
+800CCFDC 2222
+D00C456C 4001
+800CCFDE 2222
+
+[Get All of A Stage's Reploids - Press L2+Left: Ground Scaravich]
+D00C456C 8001
+800CCFC8 2222
+D00C456C 8001
+800CCFCA 2222
+D00C456C 8001
+800CCFCC 2222
+D00C456C 8001
+800CCFCE 2222
+
+[Get All of A Stage's Reploids - Press L2+Right: Rainy Turtloid]
+D00C456C 2001
+800CCFD0 2222
+D00C456C 2001
+800CCFD2 2222
+D00C456C 2001
+800CCFD4 2222
+D00C456C 2001
+800CCFD6 2222
+
+[Get All of A Stage's Reploids - Press L2+Square: Blizzard Wolfang]
+D00C456C 0081
+800CCFB0 2222
+D00C456C 0081
+800CCFB2 2222
+D00C456C 0081
+800CCFB4 2222
+D00C456C 0081
+800CCFB6 2222
+
+[Get All of A Stage's Reploids - Press L2+Triangle: Blaze Heatnix]
+D00C456C 0011
+800CCFB8 2222
+D00C456C 0011
+800CCFBA 2222
+D00C456C 0011
+800CCFBC 2222
+D00C456C 0011
+800CCFBE 2222
+
+[Get All of A Stage's Reploids - Press L2+Up: Commander Yammark]
+D00C456C 1001
+800CCFA8 2222
+D00C456C 1001
+800CCFAA 2222
+D00C456C 1001
+800CCFAC 2222
+D00C456C 1001
+800CCFAE 2222
+
+[Get All of A Stage's Reploids - Press L2+X: Infinity Mijinion]
+D00C456C 0041
+800CCFE0 2222
+D00C456C 0041
+800CCFE2 2222
+D00C456C 0041
+800CCFE4 2222
+D00C456C 0041
+800CCFE6 2222
+
+[Ride Armor Has Infinite Energy]
+80030FEC 2400
+
+[Ride Armor Is Invincible]
+800F23D8 2400
+
+[Walking/Moving - Move Normally On Conveyor Belts]
+800EDB9C 2400
+
+[Walking/Moving - Never Slip On Ice]
+800ED610 2400
+800EDC94 2400
+800F14A0 2400
+
+[Walking/Moving - Walk Through Walls And Objects]
+8002E3BC 2400
+8002F520 2400
+8002F554 2400
+8002FD24 2400
+80030610 2400
+8003061C 2400
+80032264 2400
+800323A0 2400
+800323B0 2400
+80039284 2400
+8003939C 2400
+
+[Walking/Moving - Walk Through Walls And Objects (L2=On/Select=Off)]
+D00CF922 FEFF
+8002E3BC 2400
+D00CF922 FEFF
+8002F520 2400
+D00CF922 FEFF
+8002F554 2400
+D00CF922 FEFF
+8002FD24 2400
+D00CF922 FEFF
+80030610 2400
+D00CF922 FEFF
+8003061C 2400
+D00CF922 FEFF
+80032264 2400
+D00CF922 FEFF
+800323A0 2400
+D00CF922 FEFF
+800323B0 2400
+D00CF922 FEFF
+80039284 2400
+D00CF922 FEFF
+8003939C 2400
+D00CF922 FFFE
+8002E3BC 1025
+D00CF922 FFFE
+8002F520 0002
+D00CF922 FFFE
+8002F554 0001
+D00CF922 FFFE
+8002FD24 000A
+D00CF922 FFFE
+80030610 000C
+D00CF922 FFFE
+8003061C 000A
+D00CF922 FFFE
+80032264 0071
+D00CF922 FFFE
+800323A0 000A
+D00CF922 FFFE
+800323B0 000E
+D00CF922 FFFE
+80039284 005C
+D00CF922 FFFE
+8003939C 0080
+
+[Zero Nightmare - Level = 2]
+300CCF5F 0001
+
+[Zero Nightmare - Max Lifebar]
+300CCF5C 007F

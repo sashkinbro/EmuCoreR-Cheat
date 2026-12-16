@@ -1,0 +1,277 @@
+# Monster Rancher 2 (SLUS-00917)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Monster%20Rancher%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Breeder - Max Purse]
+80098FC8 E0FF
+80098FCA 05F5
+
+[In-Battle - R2+SEL Opponent Guts Drain]
+D00938AE 0102
+801FFC7C 0000
+
+[In-Battle - R2+START Opponent Life Drain]
+D00938AE 0802
+801FFC5C 0000
+
+[Item Modifier - Max Guts In-Battle (Press R2)]
+D00938AE 0002
+801FFCFC 00FF
+
+[Item Modifier - Never Tired]
+30097A37 0000
+
+[Item Modifier - Quick Status Up After Training Or Battle (For Cheat Device v2.2+ Only)]
+50000604 0000
+80093888 0063
+
+[Activation Code For All Techniques (Must Be On)]
+80097BD0 0600
+80097BD2 120C
+
+[Approach (All Techniques Acquired)]
+80097B98 0001
+80097B9A 0001
+80097B9C 0001
+80097B9E 0001
+80097BA0 0001
+80097BA2 0001
+
+[Long Range (All Techniques Acquired)]
+80097BBC 0001
+80097BBE 0001
+80097BC0 0001
+80097BC2 0001
+80097BC4 0001
+80097BC6 0001
+
+[Medium Range (All Techniques Acquired)]
+80097BB0 0001
+80097BB2 0001
+80097BB4 0001
+80097BB6 0001
+80097BB8 0001
+80097BBA 0001
+
+[Short Attacks (All Techniques Acquired)]
+80097BA4 0001
+80097BA6 0001
+80097BA8 0001
+80097BAA 0001
+80097BAC 0001
+80097BAE 0001
+
+[Monster - All Emblems Won]
+80097A80 0001
+80097A84 0001
+80097A88 0001
+80097A8C 0001
+80097A90 0001
+
+[Monster - Max Defense]
+80097A24 03E7
+
+[Monster - Max Fame]
+80097A38 0064
+
+[Monster - Max Intelligence]
+80097A2A 03E7
+
+[Monster - Max Life]
+80097A20 03E7
+
+[Monster - Max Power]
+80097A22 03E7
+
+[Monster - Max Purse]
+80097A5C E0FF
+80097A5E 05F5
+
+[Monster - Max Skill]
+80097A26 03E7
+
+[Monster - Max Speed]
+80097A28 03E7
+
+[Slot 1 - Max Def.]
+80097DBC 03E7
+
+[Slot 1 - Max Int.]
+80097DC2 03E7
+
+[Slot 1 - Max Life]
+80097DB8 03E7
+
+[Slot 1 - Max Pow.]
+80097DBA 03E7
+
+[Slot 1 - Max Ski.]
+80097DBE 03E7
+
+[Slot 1 - Max Spd.]
+80097DC0 03E7
+
+[Slot 10 - Max Def.]
+80098DE8 03E7
+
+[Slot 10 - Max Int.]
+80098DEE 03E7
+
+[Slot 10 - Max Life]
+80098DE4 03E7
+
+[Slot 10 - Max Pow.]
+80098DE6 03E7
+
+[Slot 10 - Max Ski.]
+80098DEA 03E7
+
+[Slot 10 - Max Spd.]
+80098DEC 03E7
+
+[Slot 2 - Max Def.]
+80097F88 03E7
+
+[Slot 2 - Max Int.]
+80097F8E 03E7
+
+[Slot 2 - Max Life]
+80097F84 03E7
+
+[Slot 2 - Max Pow.]
+80097F86 03E7
+
+[Slot 2 - Max Ski.]
+80097F8A 03E7
+
+[Slot 2 - Max Spd.]
+80097F8C 03E7
+
+[Slot 3 - Max Def.]
+80098154 03E7
+
+[Slot 3 - Max Int.]
+8009815A 03E7
+
+[Slot 3 - Max Life]
+80098150 03E7
+
+[Slot 3 - Max Pow.]
+80098152 03E7
+
+[Slot 3 - Max Ski.]
+80098156 03E7
+
+[Slot 3 - Max Spd.]
+80098158 03E7
+
+[Slot 4 - Max Def.]
+80098320 03E7
+
+[Slot 4 - Max Int.]
+80098326 03E7
+
+[Slot 4 - Max Life]
+8009831C 03E7
+
+[Slot 4 - Max Pow.]
+8009831E 03E7
+
+[Slot 4 - Max Ski.]
+80098322 03E7
+
+[Slot 4 - Max Spd.]
+80098324 03E7
+
+[Slot 5 - Max Def.]
+800984EC 03E7
+
+[Slot 5 - Max Int.]
+800984F2 03E7
+
+[Slot 5 - Max Life]
+800984E8 03E7
+
+[Slot 5 - Max Pow.]
+800984EA 03E7
+
+[Slot 5 - Max Ski.]
+800984EE 03E7
+
+[Slot 5 - Max Spd.]
+800984F0 03E7
+
+[Slot 6 - Max Def.]
+800986B8 03E7
+
+[Slot 6 - Max Int.]
+800986BE 03E7
+
+[Slot 6 - Max Life]
+800986B4 03E7
+
+[Slot 6 - Max Pow.]
+800986B6 03E7
+
+[Slot 6 - Max Ski.]
+800986BA 03E7
+
+[Slot 6 - Max Spd.]
+800986BC 03E7
+
+[Slot 7 - Max Def.]
+80098884 03E7
+
+[Slot 7 - Max Int.]
+8009888A 03E7
+
+[Slot 7 - Max Life]
+80098880 03E7
+
+[Slot 7 - Max Pow.]
+80098882 03E7
+
+[Slot 7 - Max Ski.]
+80098886 03E7
+
+[Slot 7 - Max Spd.]
+80098888 03E7
+
+[Slot 8 - Max Def.]
+80098A50 03E7
+
+[Slot 8 - Max Int.]
+80098A56 03E7
+
+[Slot 8 - Max Life]
+80098A4C 03E7
+
+[Slot 8 - Max Pow.]
+80098A4E 03E7
+
+[Slot 8 - Max Ski.]
+80098A52 03E7
+
+[Slot 8 - Max Spd.]
+80098A54 03E7
+
+[Slot 9 - Max Def.]
+80098C1C 03E7
+
+[Slot 9 - Max Int.]
+80098C22 03E7
+
+[Slot 9 - Max Life]
+80098C18 03E7
+
+[Slot 9 - Max Pow.]
+80098C1A 03E7
+
+[Slot 9 - Max Ski.]
+80098C1E 03E7
+
+[Slot 9 - Max Spd.]
+80098C20 03E7

@@ -1,0 +1,219 @@
+# Mortal Kombat 4 (SLUS-00605)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%204%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Round To Win]
+800D88A0 0001
+
+[Able To Perform Fatalities On Goro]
+800236AA 2400
+
+[All Attacks Hurt P1]
+80062194 0004
+80062196 3402
+
+[All Attacks Hurt P2]
+80062194 0000
+80062196 3402
+
+[All Characters available in Practice Mode]
+8006EAD4 0011
+8006EB14 0012
+8006EAFC 0011
+8006EB38 0012
+
+[All Stages Available in Practice Menu]
+8006EC88 000A
+8006ECA0 000B
+
+[Always Fight Shinnok (Last Match)]
+800AA990 0007
+
+[Decrease Time Before Load]
+D010DA38 0041
+800BFB5C 0000
+
+[Disable Big Head Mode]
+800D81CA 0000
+
+[Disable Quick Ending]
+800D81D0 0000
+
+[Disable Quick Fatality I]
+800D81D4 0000
+
+[Disable Quick Fatality II]
+800D81D8 0000
+
+[Disable Quick Stage Fatality]
+800D81DC 0000
+
+[Enable Big Head Mode]
+800D81CA 0100
+
+[Enable Quick Ending]
+800D81D0 0001
+
+[Enable Quick Fatality I]
+800D81D4 0001
+
+[Enable Quick Fatality II]
+800D81D8 0001
+
+[Enable Quick Stage Fatality]
+800D81DC 0001
+
+[Enable Restart Match Option In 1 Player Arcade]
+800D8878 0002
+
+[Fight Thru Walls]
+800AAB5E 0101
+800AAB5C 0101
+
+[Goro can fight on any stage]
+80024A8E 2400
+80024A86 2400
+
+[Have 99 Continues]
+800D88AC 0063
+
+[Hit Anywhere (Both Players)]
+80061F6E 2400
+
+[Hyper Mode]
+8010DA5E 0001
+
+[Increase Time Before Load]
+D010DA38 0011
+800BFB5C 0FFF
+
+[Infinite Character Select Time]
+800BFA6C 0013
+
+[Infinite Fatality Time]
+D00BFA98 0015
+800BFA98 00EB
+
+[Infinite Fatality Time (Alt)]
+80023566 2400
+
+[Magnetic Throw]
+800AABE6 0000
+
+[P1 Infinite Run]
+800AABBA 0001
+
+[P1 Play As Meat]
+800AAC3C 0001
+
+[P2 Infinite Run]
+800AABBE 0001
+
+[P2 Play As Meat]
+800AAC40 0001
+
+[Player 1 Is Invisible (1st Round Only)]
+800AAC2C 0001
+
+[Quick Cheat Select Part 1]
+D00A810C 0030
+800D81D4 0001
+D00A810C 0030
+800D81D8 0000
+D00A810C 0030
+800D81DC 0000
+D00A810C 0060
+800D81D4 0000
+D00A810C 0060
+800D81D8 0001
+
+[Quick Cheat Select Part 2]
+D00A810C 0060
+800D81DC 0000
+D00A810C 0021
+800D81D4 0000
+D00A810C 0021
+800D81D8 0000
+D00A810C 0021
+800D81DC 0001
+
+[Secret Ending Part 1]
+800C9884 6E49
+800C9886 6574
+800C9888 4172
+800C988A 7463
+800C988C 2073
+800C98C0 4854
+800C98C2 2045
+800C98C4 5347
+800C98C6 4343
+800C98C8 2043
+
+[Secret Ending Part 2]
+800C98CA 2020
+800C98CC 0020
+800C98A0 4854
+800C98A2 4E55
+800C98A4 4544
+800C98A6 3252
+800C98A8 2020
+800C98AA 2020
+
+[Stop the character selection timer]
+8007A6EA 2400
+
+[Walk Through Enemies (GS)]
+8005E1AE 1000
+
+[Walk Through Stage Boundaries]
+8005E3B6 1000
+8005E62A 2400
+8005E686 1000
+
+[Unlock Ending Movie - Fujin]
+300D9867 0001
+
+[Unlock Ending Movie - Jarek]
+300D9865 0001
+
+[Unlock Ending Movie - Jax]
+300D9862 0001
+
+[Unlock Ending Movie - Johnny Cage]
+300D9864 0001
+
+[Unlock Ending Movie - Kai]
+300D985C 0001
+
+[Unlock Ending Movie - Liu Kang]
+300D985F 0001
+
+[Unlock Ending Movie - Quan Chi]
+300D9869 0001
+
+[Unlock Ending Movie - Raiden]
+300D985D 0001
+
+[Unlock Ending Movie - Reiko]
+300D9863 0001
+
+[Unlock Ending Movie - Reptile]
+300D9860 0001
+
+[Unlock Ending Movie - Scorpion]
+300D9861 0001
+
+[Unlock Ending Movie - Shinnok]
+300D985E 0001
+
+[Unlock Ending Movie - Sonya]
+300D986A 0001
+
+[Unlock Ending Movie - Sub-Zero]
+300D9868 0001
+
+[Unlock Ending Movie - Tanya]
+300D9866 0001

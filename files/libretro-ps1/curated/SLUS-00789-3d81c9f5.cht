@@ -1,0 +1,98 @@
+# Grand Theft Auto 2 (SLUS-00789)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Grand%20Theft%20Auto%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Weapon - Flame Thrower (Kill Frenzy Ammo)]
+D0164EAC 0000
+80164EAC FFFF
+
+[Have Weapon - Flame Thrower Max Ammo]
+D0164EAC 0000
+80164EAC 03E7
+
+[Have Weapon - Grenades (Kill Frenzy Ammo)]
+D0164E34 0000
+80164E34 FFFF
+
+[Have Weapon - Grenades Max Ammo]
+D0164E34 0000
+80164E34 03E7
+
+[Have Weapon - Molotav Cocktail (Kill Frenzy Ammo)]
+D0164E0C 0000
+80164E0C FFFF
+
+[Have Weapon - Molotav Cocktail Max Ammo]
+D0164E0C 0000
+80164E0C 03E7
+
+[Have Weapon - Open All Bonus Areas]
+D0024F1C 0000
+80024F1C 0001
+80024F28 0009
+
+[Have Weapon - Rocket Launcher (Kill Frenzy Ammo)]
+D0164DBC 0000
+80164DBC FFFF
+
+[Have Weapon - Rocket Launcher Max Ammo]
+D0164DBC 0000
+80164DBC 03E7
+
+[Have Weapon - S-Uzi Machine Gun (Kill Frenzy Ammo)]
+D0164D94 0000
+80164D94 FFFF
+
+[Have Weapon - S-Uzi Machine Gun Max Ammo]
+D0164D94 0000
+80164D94 03E7
+
+[Have Weapon - Shotgun (Kill Frenzy Ammo)]
+D0164E5C 0000
+80164E5C FFFF
+
+[Have Weapon - Shotgun Max Ammo]
+D0164E5C 0000
+80164E5C 03E7
+
+[Have Weapon - Silenced S-Uzi (Kill Frenzy Ammo)]
+D0164ED4 0000
+80164ED4 FFFF
+
+[Have Weapon - Silenced S-Uzi Max Ammo]
+D0164ED4 0000
+80164ED4 03E7
+
+[Have Weapon - Tazer (Kill Frenzy Ammo)]
+D0164E84 0000
+80164E84 FFFF
+
+[Have Weapon - Tazer Max Ammo]
+D0164E84 0000
+80164E84 03E7
+
+[Have Weapon - Zapper (Kill Frenzy Ammo)]
+D0164DE4 0000
+80164DE4 FFFF
+
+[Have Weapon - Zapper Max Ammo]
+D0164DE4 0000
+80164DE4 03E7
+
+[In-Game Cheats - Blood Mode]
+30026351 0001
+
+[In-Game Cheats - Debug Basic Scripts]
+3002634D 0001
+
+[In-Game Cheats - Display X&Y Coordinates]
+30026350 0001
+
+[In-Game Cheats - Level Select Cheat]
+80024E86 5449
+80024E88 4153
+80024E8A 4C4C
+80024E8C 5055

@@ -1,0 +1,4228 @@
+# Tony Hawk's Pro Skater 2 (SLES-02908)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tony%20Hawk%27s%20Pro%20Skater%202%20%28Europe%2C%20Australia%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Dsable HUD]
+800D6750 0000
+
+[Fly mode]
+D00C0F26 ECFD
+8001173A AE00
+D00C0F26 BCFD
+8001173A AE11
+
+[Mirror mode]
+800D6670 0001
+
+[Set your time]
+800D667C 0009
+
+[Skip to restart]
+800D675C 0001
+
+[Slow motion]
+8003AF08 0080
+8003AF0A 2404
+
+[Split screen mode]
+800D679C 0000
+
+[Stop the timer]
+8003AFCA AF80
+
+[Take objects anywhere]
+8008E3B6 2400
+8008E3BE 2400
+8008E3EA 2400
+8008E3FE 2400
+8008E416 2400
+8008E42A 2400
+8008E442 2400
+8008E456 2400
+8008E4FA 2400
+8008E53E 2400
+8008E612 2400
+800366C2 2400
+
+[Andrew Reynolds - 100%]
+800BB2E4 03FF
+
+[Andrew Reynolds - 100% (Alt)]
+800BB2E6 03FF
+
+[Andrew Reynolds - 100% (Alt 2)]
+800BB2EA 03FF
+
+[Andrew Reynolds - 100% (Alt 3)]
+800BB2EC 03FF
+
+[Andrew Reynolds - 100% (Alt 4)]
+800BB2F0 03FF
+
+[Andrew Reynolds - 20 %]
+300BB2E4 0003
+
+[Andrew Reynolds - 20 % (Alt)]
+300BB2E6 0003
+
+[Andrew Reynolds - 20 % (Alt 2)]
+300BB2EA 0003
+
+[Andrew Reynolds - 20 % (Alt 3)]
+300BB2EC 0003
+
+[Andrew Reynolds - 20 % (Alt 4)]
+300BB2F0 0003
+
+[Andrew Reynolds - 30 %]
+300BB2E4 0007
+
+[Andrew Reynolds - 30 % (Alt)]
+300BB2E6 0007
+
+[Andrew Reynolds - 30 % (Alt 2)]
+300BB2EA 0007
+
+[Andrew Reynolds - 30 % (Alt 3)]
+300BB2EC 0007
+
+[Andrew Reynolds - 30 % (Alt 4)]
+300BB2F0 0007
+
+[Andrew Reynolds - 40%]
+300BB2E4 000F
+
+[Andrew Reynolds - 40% (Alt)]
+300BB2E6 000F
+
+[Andrew Reynolds - 40% (Alt 2)]
+300BB2EA 000F
+
+[Andrew Reynolds - 40% (Alt 3)]
+300BB2EC 000F
+
+[Andrew Reynolds - 40% (Alt 4)]
+300BB2F0 000F
+
+[Andrew Reynolds - 50%]
+300BB2E4 001F
+
+[Andrew Reynolds - 50% (Alt)]
+300BB2E6 001F
+
+[Andrew Reynolds - 50% (Alt 2)]
+300BB2EA 001F
+
+[Andrew Reynolds - 50% (Alt 3)]
+300BB2EC 001F
+
+[Andrew Reynolds - 50% (Alt 4)]
+300BB2F0 001F
+
+[Andrew Reynolds - 60%]
+300BB2E4 003F
+
+[Andrew Reynolds - 60% (Alt)]
+300BB2E6 003F
+
+[Andrew Reynolds - 60% (Alt 2)]
+300BB2EA 003F
+
+[Andrew Reynolds - 60% (Alt 3)]
+300BB2EC 003F
+
+[Andrew Reynolds - 60% (Alt 4)]
+300BB2F0 003F
+
+[Andrew Reynolds - 70%]
+300BB2E4 007F
+
+[Andrew Reynolds - 70% (Alt)]
+300BB2E6 007F
+
+[Andrew Reynolds - 70% (Alt 2)]
+300BB2EA 007F
+
+[Andrew Reynolds - 70% (Alt 3)]
+300BB2EC 007F
+
+[Andrew Reynolds - 70% (Alt 4)]
+300BB2F0 007F
+
+[Andrew Reynolds - 80%]
+300BB2E4 00FF
+
+[Andrew Reynolds - 80% (Alt)]
+300BB2E6 00FF
+
+[Andrew Reynolds - 80% (Alt 2)]
+300BB2EA 00FF
+
+[Andrew Reynolds - 80% (Alt 3)]
+300BB2EC 00FF
+
+[Andrew Reynolds - 80% (Alt 4)]
+300BB2F0 00FF
+
+[Andrew Reynolds - 90%]
+800BB2E4 01FF
+
+[Andrew Reynolds - 90% (Alt)]
+800BB2E6 01FF
+
+[Andrew Reynolds - 90% (Alt 2)]
+800BB2EA 01FF
+
+[Andrew Reynolds - 90% (Alt 3)]
+800BB2EC 01FF
+
+[Andrew Reynolds - 90% (Alt 4)]
+800BB2F0 01FF
+
+[Andrew Reynolds - A lot of career money]
+D00BB2DC 0000
+800BB2DC 8760
+D00BB2DE 0000
+300BB2DE 0003
+
+[Andrew Reynolds - A lot of money]
+D00BB2E0 0000
+800BB2E0 8760
+D00BB2E2 0000
+300BB2E2 0003
+
+[Andrew Reynolds - All max]
+50000502 0000
+800BB308 0A0A
+
+[Andrew Reynolds - Level finished with Hangar, Mullet Falls, MT]
+300BB2E4 0001
+
+[Andrew Reynolds - Manuals]
+300BB311 000A
+
+[Andrew Reynolds - Marseille, France 100% & 1st gold medal]
+300BB2E9 008F
+
+[Andrew Reynolds - Max Air]
+300BB308 000A
+
+[Andrew Reynolds - Max Hang Time]
+300BB309 000A
+
+[Andrew Reynolds - Max Landing]
+300BB30D 000A
+
+[Andrew Reynolds - Max Lip-Balance]
+300BB310 000A
+
+[Andrew Reynolds - Max Ollie]
+300BB30A 000A
+
+[Andrew Reynolds - Max Rail-Balance]
+300BB30F 000A
+
+[Andrew Reynolds - Max Speed]
+300BB30B 000A
+
+[Andrew Reynolds - Max Spin]
+300BB30C 000A
+
+[Andrew Reynolds - Max Switch]
+300BB30E 000A
+
+[Andrew Reynolds - NY-City, New York 10 %]
+300BB2EA 0001
+
+[Andrew Reynolds - Philadelphia, Pennsylvania 10 %]
+300BB2F0 0001
+
+[Andrew Reynolds - School II, South California 10 %]
+300BB2E6 0001
+
+[Andrew Reynolds - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB2EF 008F
+
+[Andrew Reynolds - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB2F3 008F
+
+[Andrew Reynolds - Venice Beach, California 10 %]
+300BB2EC 0001
+
+[Bob Burnquest - 100%]
+800BABC4 03FF
+
+[Bob Burnquest - 100% (Alt)]
+800BABC6 03FF
+
+[Bob Burnquest - 100% (Alt 2)]
+800BABCA 03FF
+
+[Bob Burnquest - 100% (Alt 3)]
+800BABCC 03FF
+
+[Bob Burnquest - 100% (Alt 4)]
+800BABD0 03FF
+
+[Bob Burnquest - 20 %]
+300BABC4 0003
+
+[Bob Burnquest - 20 % (Alt)]
+300BABC6 0003
+
+[Bob Burnquest - 20 % (Alt 2)]
+300BABCA 0003
+
+[Bob Burnquest - 20 % (Alt 3)]
+300BABCC 0003
+
+[Bob Burnquest - 20 % (Alt 4)]
+300BABD0 0003
+
+[Bob Burnquest - 30 %]
+300BABC4 0007
+
+[Bob Burnquest - 30 % (Alt)]
+300BABC6 0007
+
+[Bob Burnquest - 30 % (Alt 2)]
+300BABCA 0007
+
+[Bob Burnquest - 30 % (Alt 3)]
+300BABCC 0007
+
+[Bob Burnquest - 30 % (Alt 4)]
+300BABD0 0007
+
+[Bob Burnquest - 40%]
+300BABC4 000F
+
+[Bob Burnquest - 40% (Alt)]
+300BABC6 000F
+
+[Bob Burnquest - 40% (Alt 2)]
+300BABCA 000F
+
+[Bob Burnquest - 40% (Alt 3)]
+300BABCC 000F
+
+[Bob Burnquest - 40% (Alt 4)]
+300BABD0 000F
+
+[Bob Burnquest - 50%]
+300BABC4 001F
+
+[Bob Burnquest - 50% (Alt)]
+300BABC6 001F
+
+[Bob Burnquest - 50% (Alt 2)]
+300BABCA 001F
+
+[Bob Burnquest - 50% (Alt 3)]
+300BABCC 001F
+
+[Bob Burnquest - 50% (Alt 4)]
+300BABD0 001F
+
+[Bob Burnquest - 60%]
+300BABC4 003F
+
+[Bob Burnquest - 60% (Alt)]
+300BABC6 003F
+
+[Bob Burnquest - 60% (Alt 2)]
+300BABCA 003F
+
+[Bob Burnquest - 60% (Alt 3)]
+300BABCC 003F
+
+[Bob Burnquest - 60% (Alt 4)]
+300BABD0 003F
+
+[Bob Burnquest - 70%]
+300BABC4 007F
+
+[Bob Burnquest - 70% (Alt)]
+300BABC6 007F
+
+[Bob Burnquest - 70% (Alt 2)]
+300BABCA 007F
+
+[Bob Burnquest - 70% (Alt 3)]
+300BABCC 007F
+
+[Bob Burnquest - 70% (Alt 4)]
+300BABD0 007F
+
+[Bob Burnquest - 80%]
+300BABC4 00FF
+
+[Bob Burnquest - 80% (Alt)]
+300BABC6 00FF
+
+[Bob Burnquest - 80% (Alt 2)]
+300BABCA 00FF
+
+[Bob Burnquest - 80% (Alt 3)]
+300BABCC 00FF
+
+[Bob Burnquest - 80% (Alt 4)]
+300BABD0 00FF
+
+[Bob Burnquest - 90%]
+800BABC4 01FF
+
+[Bob Burnquest - 90% (Alt)]
+800BABC6 01FF
+
+[Bob Burnquest - 90% (Alt 2)]
+800BABCA 01FF
+
+[Bob Burnquest - 90% (Alt 3)]
+800BABCC 01FF
+
+[Bob Burnquest - 90% (Alt 4)]
+800BABD0 01FF
+
+[Bob Burnquest - A lot of career money]
+D00BABBC 8000
+800BABBC 8760
+D00BABBE 0000
+800BABBE 0003
+
+[Bob Burnquest - A lot of money]
+D00BABC0 0000
+800BABC0 8760
+D00BABC2 0000
+300BABC2 0003
+
+[Bob Burnquest - All max]
+50000502 0000
+800BABE8 0A0A
+
+[Bob Burnquest - Level finished with Hangar, Mullet Falls, MT]
+300BABC4 0001
+
+[Bob Burnquest - Manuals]
+300BABF1 000A
+
+[Bob Burnquest - Marseille, France 100% & 1st gold medal]
+300BABC9 008F
+
+[Bob Burnquest - Max Air]
+300BABE8 000A
+
+[Bob Burnquest - Max Hang Time]
+300BABE9 000A
+
+[Bob Burnquest - Max Landing]
+300BABED 000A
+
+[Bob Burnquest - Max Lip-Balance]
+300BABF0 000A
+
+[Bob Burnquest - Max Ollie]
+300BABEA 000A
+
+[Bob Burnquest - Max Rail-Balance]
+300BABEF 000A
+
+[Bob Burnquest - Max Speed]
+300BABEB 000A
+
+[Bob Burnquest - Max Spin]
+300BABEC 000A
+
+[Bob Burnquest - Max Switch]
+300BABEE 000A
+
+[Bob Burnquest - NY-City, New York 10 %]
+300BABCA 0001
+
+[Bob Burnquest - Philadelphia, Pennsylvania 10 %]
+300BABD0 0001
+
+[Bob Burnquest - School II, South California 10 %]
+300BABC6 0001
+
+[Bob Burnquest - Skatestreet, Ventura 100% & 2nd gold medal]
+300BABCF 008F
+
+[Bob Burnquest - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BABD3 008F
+
+[Bob Burnquest - Venice Beach, California 10 %]
+300BABCC 0001
+
+[Bucky Lasek - 100%]
+800BB038 03FF
+
+[Bucky Lasek - 100% (Alt)]
+800BB03A 03FF
+
+[Bucky Lasek - 100% (Alt 2)]
+800BB03E 03FF
+
+[Bucky Lasek - 100% (Alt 3)]
+800BB040 03FF
+
+[Bucky Lasek - 100% (Alt 4)]
+800BB044 03FF
+
+[Bucky Lasek - 20 %]
+300BB038 0003
+
+[Bucky Lasek - 20 % (Alt)]
+300BB03A 0003
+
+[Bucky Lasek - 20 % (Alt 2)]
+300BB03E 0003
+
+[Bucky Lasek - 20 % (Alt 3)]
+300BB040 0003
+
+[Bucky Lasek - 20 % (Alt 4)]
+300BB044 0003
+
+[Bucky Lasek - 30 %]
+300BB038 0007
+
+[Bucky Lasek - 30 % (Alt)]
+300BB03A 0007
+
+[Bucky Lasek - 30 % (Alt 2)]
+300BB03E 0007
+
+[Bucky Lasek - 30 % (Alt 3)]
+300BB040 0007
+
+[Bucky Lasek - 30 % (Alt 4)]
+300BB044 0007
+
+[Bucky Lasek - 40%]
+300BB038 000F
+
+[Bucky Lasek - 40% (Alt)]
+300BB03A 000F
+
+[Bucky Lasek - 40% (Alt 2)]
+300BB03E 000F
+
+[Bucky Lasek - 40% (Alt 3)]
+300BB040 000F
+
+[Bucky Lasek - 40% (Alt 4)]
+300BB044 000F
+
+[Bucky Lasek - 50%]
+300BB038 001F
+
+[Bucky Lasek - 50% (Alt)]
+300BB03A 001F
+
+[Bucky Lasek - 50% (Alt 2)]
+300BB03E 001F
+
+[Bucky Lasek - 50% (Alt 3)]
+300BB040 001F
+
+[Bucky Lasek - 50% (Alt 4)]
+300BB044 001F
+
+[Bucky Lasek - 60%]
+300BB038 003F
+
+[Bucky Lasek - 60% (Alt)]
+300BB03A 003F
+
+[Bucky Lasek - 60% (Alt 2)]
+300BB03E 003F
+
+[Bucky Lasek - 60% (Alt 3)]
+300BB040 003F
+
+[Bucky Lasek - 60% (Alt 4)]
+300BB044 003F
+
+[Bucky Lasek - 70%]
+300BB038 007F
+
+[Bucky Lasek - 70% (Alt)]
+300BB03A 007F
+
+[Bucky Lasek - 70% (Alt 2)]
+300BB03E 007F
+
+[Bucky Lasek - 70% (Alt 3)]
+300BB040 007F
+
+[Bucky Lasek - 70% (Alt 4)]
+300BB044 007F
+
+[Bucky Lasek - 80%]
+300BB038 00FF
+
+[Bucky Lasek - 80% (Alt)]
+300BB03A 00FF
+
+[Bucky Lasek - 80% (Alt 2)]
+300BB03E 00FF
+
+[Bucky Lasek - 80% (Alt 3)]
+300BB040 00FF
+
+[Bucky Lasek - 80% (Alt 4)]
+300BB044 00FF
+
+[Bucky Lasek - 90%]
+800BB038 01FF
+
+[Bucky Lasek - 90% (Alt)]
+800BB03A 01FF
+
+[Bucky Lasek - 90% (Alt 2)]
+800BB03E 01FF
+
+[Bucky Lasek - 90% (Alt 3)]
+800BB040 01FF
+
+[Bucky Lasek - 90% (Alt 4)]
+800BB044 01FF
+
+[Bucky Lasek - A lot of career money]
+D00BB030 0000
+800BB030 8760
+D00BB032 0000
+300BB032 0003
+
+[Bucky Lasek - A lot of money]
+D00BB034 0000
+800BB034 8760
+D00BB036 0000
+300BB036 0003
+
+[Bucky Lasek - All max]
+50000502 0000
+800BB05C 0A0A
+
+[Bucky Lasek - Level finished with Hangar, Mullet Falls, MT]
+300BB038 0001
+
+[Bucky Lasek - Manuals]
+300BB065 000A
+
+[Bucky Lasek - Marseille, France 100% & 1st gold medal]
+300BB03D 008F
+
+[Bucky Lasek - Max Air]
+300BB05C 000A
+
+[Bucky Lasek - Max Hang Time]
+300BB05D 000A
+
+[Bucky Lasek - Max Landing]
+300BB061 000A
+
+[Bucky Lasek - Max Lip-Balance]
+300BB064 000A
+
+[Bucky Lasek - Max Ollie]
+300BB05E 000A
+
+[Bucky Lasek - Max Rail-Balance]
+300BB063 000A
+
+[Bucky Lasek - Max Speed]
+300BB05F 000A
+
+[Bucky Lasek - Max Spin]
+300BB060 000A
+
+[Bucky Lasek - Max Switch]
+300BB062 000A
+
+[Bucky Lasek - NY-City, New York 10 %]
+300BB03E 0001
+
+[Bucky Lasek - Philadelphia, Pennsylvania 10 %]
+300BB044 0001
+
+[Bucky Lasek - School II, South California 10 %]
+300BB03A 0001
+
+[Bucky Lasek - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB043 008F
+
+[Bucky Lasek - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB047 008F
+
+[Bucky Lasek - Venice Beach, California 10 %]
+300BB040 0001
+
+[Chad Muska - 100%]
+800BB200 03FF
+
+[Chad Muska - 100% (Alt)]
+800BB202 03FF
+
+[Chad Muska - 100% (Alt 2)]
+800BB206 03FF
+
+[Chad Muska - 100% (Alt 3)]
+800BB208 03FF
+
+[Chad Muska - 100% (Alt 4)]
+800BB20C 03FF
+
+[Chad Muska - 20 %]
+300BB200 0003
+
+[Chad Muska - 20 % (Alt)]
+300BB202 0003
+
+[Chad Muska - 20 % (Alt 2)]
+300BB206 0003
+
+[Chad Muska - 20 % (Alt 3)]
+300BB208 0003
+
+[Chad Muska - 20 % (Alt 4)]
+300BB20C 0003
+
+[Chad Muska - 30 %]
+300BB200 0007
+
+[Chad Muska - 30 % (Alt)]
+300BB202 0007
+
+[Chad Muska - 30 % (Alt 2)]
+300BB206 0007
+
+[Chad Muska - 30 % (Alt 3)]
+300BB208 0007
+
+[Chad Muska - 30 % (Alt 4)]
+300BB20C 0007
+
+[Chad Muska - 40%]
+300BB200 000F
+
+[Chad Muska - 40% (Alt)]
+300BB202 000F
+
+[Chad Muska - 40% (Alt 2)]
+300BB206 000F
+
+[Chad Muska - 40% (Alt 3)]
+300BB208 000F
+
+[Chad Muska - 40% (Alt 4)]
+300BB20C 000F
+
+[Chad Muska - 50%]
+300BB200 001F
+
+[Chad Muska - 50% (Alt)]
+300BB202 001F
+
+[Chad Muska - 50% (Alt 2)]
+300BB206 001F
+
+[Chad Muska - 50% (Alt 3)]
+300BB208 001F
+
+[Chad Muska - 50% (Alt 4)]
+300BB20C 001F
+
+[Chad Muska - 60%]
+300BB200 003F
+
+[Chad Muska - 60% (Alt)]
+300BB202 003F
+
+[Chad Muska - 60% (Alt 2)]
+300BB206 003F
+
+[Chad Muska - 60% (Alt 3)]
+300BB208 003F
+
+[Chad Muska - 60% (Alt 4)]
+300BB20C 003F
+
+[Chad Muska - 70%]
+300BB200 007F
+
+[Chad Muska - 70% (Alt)]
+300BB202 007F
+
+[Chad Muska - 70% (Alt 2)]
+300BB206 007F
+
+[Chad Muska - 70% (Alt 3)]
+300BB208 007F
+
+[Chad Muska - 70% (Alt 4)]
+300BB20C 007F
+
+[Chad Muska - 80%]
+300BB200 00FF
+
+[Chad Muska - 80% (Alt)]
+300BB202 00FF
+
+[Chad Muska - 80% (Alt 2)]
+300BB206 00FF
+
+[Chad Muska - 80% (Alt 3)]
+300BB208 00FF
+
+[Chad Muska - 80% (Alt 4)]
+300BB20C 00FF
+
+[Chad Muska - 90%]
+800BB200 01FF
+
+[Chad Muska - 90% (Alt)]
+800BB202 01FF
+
+[Chad Muska - 90% (Alt 2)]
+800BB206 01FF
+
+[Chad Muska - 90% (Alt 3)]
+800BB208 01FF
+
+[Chad Muska - 90% (Alt 4)]
+800BB20C 01FF
+
+[Chad Muska - A lot of career money]
+D00BB1F8 0000
+800BB1F8 8760
+D00BB1FA 0000
+300BB1FA 0003
+
+[Chad Muska - A lot of money]
+D00BB1FC 0000
+800BB1FC 8760
+D00BB1FE 0000
+300BB1FE 0003
+
+[Chad Muska - All max]
+50000502 0000
+800BB224 0A0A
+
+[Chad Muska - Level finished with Hangar, Mullet Falls, MT]
+300BB200 0001
+
+[Chad Muska - Manuals]
+300BB22D 000A
+
+[Chad Muska - Marseille, France 100% & 1st gold medal]
+300BB205 008F
+
+[Chad Muska - Max Air]
+300BB224 000A
+
+[Chad Muska - Max Hang Time]
+300BB225 000A
+
+[Chad Muska - Max Landing]
+300BB229 000A
+
+[Chad Muska - Max Lip-Balance]
+300BB22C 000A
+
+[Chad Muska - Max Ollie]
+300BB226 000A
+
+[Chad Muska - Max Rail-Balance]
+300BB22B 000A
+
+[Chad Muska - Max Speed]
+300BB227 000A
+
+[Chad Muska - Max Spin]
+300BB228 000A
+
+[Chad Muska - Max Switch]
+300BB22A 000A
+
+[Chad Muska - NY-City, New York 10 %]
+300BB206 0001
+
+[Chad Muska - Philadelphia, Pennsylvania 10 %]
+300BB20C 0001
+
+[Chad Muska - School II, South California 10 %]
+300BB202 0001
+
+[Chad Muska - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB20B 008F
+
+[Chad Muska - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB20F 008F
+
+[Chad Muska - Venice Beach, California 10 %]
+300BB208 0001
+
+[Create-a-Skater - Able to set the skaters age from 0 - 2147483647!]
+D01191AC 0104
+801191AE 2400
+D01191C8 0104
+801191CA 2400
+
+[Create-a-Skater - Able to set the skaters weight from 0 lbs - 1170 lbs]
+D0111BAC 16DF
+80111BAE 2400
+D0111BE8 16DF
+80111BEA 2400
+
+[Elissa Steamer - 100%]
+800BB4AC 03FF
+
+[Elissa Steamer - 100% (Alt)]
+800BB4AE 03FF
+
+[Elissa Steamer - 100% (Alt 2)]
+800BB4B2 03FF
+
+[Elissa Steamer - 100% (Alt 3)]
+800BB4B4 03FF
+
+[Elissa Steamer - 100% (Alt 4)]
+800BB4B8 03FF
+
+[Elissa Steamer - 20 %]
+300BB4AC 0003
+
+[Elissa Steamer - 20 % (Alt)]
+300BB4AE 0003
+
+[Elissa Steamer - 20 % (Alt 2)]
+300BB4B2 0003
+
+[Elissa Steamer - 20 % (Alt 3)]
+300BB4B4 0003
+
+[Elissa Steamer - 20 % (Alt 4)]
+300BB4B8 0003
+
+[Elissa Steamer - 30 %]
+300BB4AC 0007
+
+[Elissa Steamer - 30 % (Alt)]
+300BB4AE 0007
+
+[Elissa Steamer - 30 % (Alt 2)]
+300BB4B2 0007
+
+[Elissa Steamer - 30 % (Alt 3)]
+300BB4B4 0007
+
+[Elissa Steamer - 30 % (Alt 4)]
+300BB4B8 0007
+
+[Elissa Steamer - 40%]
+300BB4AC 000F
+
+[Elissa Steamer - 40% (Alt)]
+300BB4AE 000F
+
+[Elissa Steamer - 40% (Alt 2)]
+300BB4B2 000F
+
+[Elissa Steamer - 40% (Alt 3)]
+300BB4B4 000F
+
+[Elissa Steamer - 40% (Alt 4)]
+300BB4B8 000F
+
+[Elissa Steamer - 50%]
+300BB4AC 001F
+
+[Elissa Steamer - 50% (Alt)]
+300BB4AE 001F
+
+[Elissa Steamer - 50% (Alt 2)]
+300BB4B2 001F
+
+[Elissa Steamer - 50% (Alt 3)]
+300BB4B4 001F
+
+[Elissa Steamer - 50% (Alt 4)]
+300BB4B8 001F
+
+[Elissa Steamer - 60%]
+300BB4AC 003F
+
+[Elissa Steamer - 60% (Alt)]
+300BB4AE 003F
+
+[Elissa Steamer - 60% (Alt 2)]
+300BB4B2 003F
+
+[Elissa Steamer - 60% (Alt 3)]
+300BB4B4 003F
+
+[Elissa Steamer - 60% (Alt 4)]
+300BB4B8 003F
+
+[Elissa Steamer - 70%]
+300BB4AC 007F
+
+[Elissa Steamer - 70% (Alt)]
+300BB4AE 007F
+
+[Elissa Steamer - 70% (Alt 2)]
+300BB4B2 007F
+
+[Elissa Steamer - 70% (Alt 3)]
+300BB4B4 007F
+
+[Elissa Steamer - 70% (Alt 4)]
+300BB4B8 007F
+
+[Elissa Steamer - 80%]
+300BB4AC 00FF
+
+[Elissa Steamer - 80% (Alt)]
+300BB4AE 00FF
+
+[Elissa Steamer - 80% (Alt 2)]
+300BB4B2 00FF
+
+[Elissa Steamer - 80% (Alt 3)]
+300BB4B4 00FF
+
+[Elissa Steamer - 80% (Alt 4)]
+300BB4B8 00FF
+
+[Elissa Steamer - 90%]
+800BB4AC 01FF
+
+[Elissa Steamer - 90% (Alt)]
+800BB4AE 01FF
+
+[Elissa Steamer - 90% (Alt 2)]
+800BB4B2 01FF
+
+[Elissa Steamer - 90% (Alt 3)]
+800BB4B4 01FF
+
+[Elissa Steamer - 90% (Alt 4)]
+800BB4B8 01FF
+
+[Elissa Steamer - A lot of career money]
+D00BB4A4 0000
+800BB4A4 8760
+D00BB4A6 0000
+300BB4A6 0003
+
+[Elissa Steamer - A lot of money]
+D00BB4A8 0000
+800BB4A8 8760
+D00BB4AA 0000
+300BB4AA 0003
+
+[Elissa Steamer - All max]
+50000502 0000
+800BB4D0 0A0A
+
+[Elissa Steamer - Level finished with Hangar, Mullet Falls, MT]
+300BB4AC 0001
+
+[Elissa Steamer - Manuals]
+300BB4D9 000A
+
+[Elissa Steamer - Marseille, France 100% & 1st gold medal]
+300BB4B1 008F
+
+[Elissa Steamer - Max Air]
+300BB4D0 000A
+
+[Elissa Steamer - Max Hang Time]
+300BB4D1 000A
+
+[Elissa Steamer - Max Landing]
+300BB4D5 000A
+
+[Elissa Steamer - Max Lip-Balance]
+300BB4D8 000A
+
+[Elissa Steamer - Max Ollie]
+300BB4D2 000A
+
+[Elissa Steamer - Max Rail-Balance]
+300BB4D7 000A
+
+[Elissa Steamer - Max Speed]
+300BB4D3 000A
+
+[Elissa Steamer - Max Spin]
+300BB4D4 000A
+
+[Elissa Steamer - Max Switch]
+300BB4D6 000A
+
+[Elissa Steamer - NY-City, New York 10 %]
+300BB4B2 0001
+
+[Elissa Steamer - Philadelphia, Pennsylvania 10 %]
+300BB4B8 0001
+
+[Elissa Steamer - School II, South California 10 %]
+300BB4AE 0001
+
+[Elissa Steamer - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB4B7 008F
+
+[Elissa Steamer - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB4BB 008F
+
+[Elissa Steamer - Venice Beach, California 10 %]
+300BB4B4 0001
+
+[Eric Koston - 100%]
+800BAF54 03FF
+
+[Eric Koston - 100% (Alt)]
+800BAF56 03FF
+
+[Eric Koston - 100% (Alt 2)]
+800BAF5A 03FF
+
+[Eric Koston - 100% (Alt 3)]
+800BAF5C 03FF
+
+[Eric Koston - 100% (Alt 4)]
+800BAF60 03FF
+
+[Eric Koston - 20 %]
+300BAF54 0003
+
+[Eric Koston - 20 % (Alt)]
+300BAF56 0003
+
+[Eric Koston - 20 % (Alt 2)]
+300BAF5A 0003
+
+[Eric Koston - 20 % (Alt 3)]
+300BAF5C 0003
+
+[Eric Koston - 20 % (Alt 4)]
+300BAF60 0003
+
+[Eric Koston - 30 %]
+300BAF54 0007
+
+[Eric Koston - 30 % (Alt)]
+300BAF56 0007
+
+[Eric Koston - 30 % (Alt 2)]
+300BAF5A 0007
+
+[Eric Koston - 30 % (Alt 3)]
+300BAF5C 0007
+
+[Eric Koston - 30 % (Alt 4)]
+300BAF60 0007
+
+[Eric Koston - 40%]
+300BAF54 000F
+
+[Eric Koston - 40% (Alt)]
+300BAF56 000F
+
+[Eric Koston - 40% (Alt 2)]
+300BAF5A 000F
+
+[Eric Koston - 40% (Alt 3)]
+300BAF5C 000F
+
+[Eric Koston - 40% (Alt 4)]
+300BAF60 000F
+
+[Eric Koston - 50%]
+300BAF54 001F
+
+[Eric Koston - 50% (Alt)]
+300BAF56 001F
+
+[Eric Koston - 50% (Alt 2)]
+300BAF5A 001F
+
+[Eric Koston - 50% (Alt 3)]
+300BAF5C 001F
+
+[Eric Koston - 50% (Alt 4)]
+300BAF60 001F
+
+[Eric Koston - 60%]
+300BAF54 003F
+
+[Eric Koston - 60% (Alt)]
+300BAF56 003F
+
+[Eric Koston - 60% (Alt 2)]
+300BAF5A 003F
+
+[Eric Koston - 60% (Alt 3)]
+300BAF5C 003F
+
+[Eric Koston - 60% (Alt 4)]
+300BAF60 003F
+
+[Eric Koston - 70%]
+300BAF54 007F
+
+[Eric Koston - 70% (Alt)]
+300BAF56 007F
+
+[Eric Koston - 70% (Alt 2)]
+300BAF5A 007F
+
+[Eric Koston - 70% (Alt 3)]
+300BAF5C 007F
+
+[Eric Koston - 70% (Alt 4)]
+300BAF60 007F
+
+[Eric Koston - 80%]
+300BAF54 00FF
+
+[Eric Koston - 80% (Alt)]
+300BAF56 00FF
+
+[Eric Koston - 80% (Alt 2)]
+300BAF5A 00FF
+
+[Eric Koston - 80% (Alt 3)]
+300BAF5C 00FF
+
+[Eric Koston - 80% (Alt 4)]
+300BAF60 00FF
+
+[Eric Koston - 90%]
+800BAF54 01FF
+
+[Eric Koston - 90% (Alt)]
+800BAF56 01FF
+
+[Eric Koston - 90% (Alt 2)]
+800BAF5A 01FF
+
+[Eric Koston - 90% (Alt 3)]
+800BAF5C 01FF
+
+[Eric Koston - 90% (Alt 4)]
+800BAF60 01FF
+
+[Eric Koston - A lot of career money]
+D00BAF4C 0000
+800BAF4C 8760
+D00BAF4E 0000
+300BAF4E 0003
+
+[Eric Koston - A lot of money]
+D00BAF50 0000
+800BAF50 8760
+D00BAF52 0000
+300BAF52 0003
+
+[Eric Koston - All max]
+50000502 0000
+800BAF78 0A0A
+
+[Eric Koston - Level finished with Hangar, Mullet Falls, MT]
+300BAF54 0001
+
+[Eric Koston - Manuals]
+300BAF81 000A
+
+[Eric Koston - Marseille, France 100% & 1st gold medal]
+300BAF59 008F
+
+[Eric Koston - Max Air]
+300BAF78 000A
+
+[Eric Koston - Max Hang Time]
+300BAF79 000A
+
+[Eric Koston - Max Landing]
+300BAF7D 000A
+
+[Eric Koston - Max Lip-Balance]
+300BAF80 000A
+
+[Eric Koston - Max Ollie]
+300BAF7A 000A
+
+[Eric Koston - Max Rail-Balance]
+300BAF7F 000A
+
+[Eric Koston - Max Spin]
+300BAF7C 000A
+
+[Eric Koston - Max Switch]
+300BAF7E 000A
+
+[Eric Koston - MaxSpeed]
+300BAF7B 000A
+
+[Eric Koston - NY-City, New York 10 %]
+300BAF5A 0001
+
+[Eric Koston - Philadelphia, Pennsylvania 10 %]
+300BAF60 0001
+
+[Eric Koston - School II, South California 10 %]
+300BAF56 0001
+
+[Eric Koston - Skatestreet, Ventura 100% & 2nd gold medal]
+300BAF5F 008F
+
+[Eric Koston - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BAF63 008F
+
+[Eric Koston - Venice Beach, California 10 %]
+300BAF5C 0001
+
+[Geoff Rowley - 100%]
+800BB3C8 03FF
+
+[Geoff Rowley - 100% (Alt)]
+800BB3CA 03FF
+
+[Geoff Rowley - 100% (Alt 2)]
+800BB3CE 03FF
+
+[Geoff Rowley - 100% (Alt 3)]
+800BB3D0 03FF
+
+[Geoff Rowley - 100% (Alt 4)]
+800BB3D4 03FF
+
+[Geoff Rowley - 20 %]
+300BB3C8 0003
+
+[Geoff Rowley - 20 % (Alt)]
+300BB3CA 0003
+
+[Geoff Rowley - 20 % (Alt 2)]
+300BB3CE 0003
+
+[Geoff Rowley - 20 % (Alt 3)]
+300BB3D0 0003
+
+[Geoff Rowley - 20 % (Alt 4)]
+300BB3D4 0003
+
+[Geoff Rowley - 30 %]
+300BB3C8 0007
+
+[Geoff Rowley - 30 % (Alt)]
+300BB3CA 0007
+
+[Geoff Rowley - 30 % (Alt 2)]
+300BB3CE 0007
+
+[Geoff Rowley - 30 % (Alt 3)]
+300BB3D0 0007
+
+[Geoff Rowley - 30 % (Alt 4)]
+300BB3D4 0007
+
+[Geoff Rowley - 40%]
+300BB3C8 000F
+
+[Geoff Rowley - 40% (Alt)]
+300BB3CA 000F
+
+[Geoff Rowley - 40% (Alt 2)]
+300BB3CE 000F
+
+[Geoff Rowley - 40% (Alt 3)]
+300BB3D0 000F
+
+[Geoff Rowley - 40% (Alt 4)]
+300BB3D4 000F
+
+[Geoff Rowley - 50%]
+300BB3C8 001F
+
+[Geoff Rowley - 50% (Alt)]
+300BB3CA 001F
+
+[Geoff Rowley - 50% (Alt 2)]
+300BB3CE 001F
+
+[Geoff Rowley - 50% (Alt 3)]
+300BB3D0 001F
+
+[Geoff Rowley - 50% (Alt 4)]
+300BB3D4 001F
+
+[Geoff Rowley - 60%]
+300BB3C8 003F
+
+[Geoff Rowley - 60% (Alt)]
+300BB3CA 003F
+
+[Geoff Rowley - 60% (Alt 2)]
+300BB3CE 003F
+
+[Geoff Rowley - 60% (Alt 3)]
+300BB3D0 003F
+
+[Geoff Rowley - 60% (Alt 4)]
+300BB3D4 003F
+
+[Geoff Rowley - 70%]
+300BB3C8 007F
+
+[Geoff Rowley - 70% (Alt)]
+300BB3CA 007F
+
+[Geoff Rowley - 70% (Alt 2)]
+300BB3CE 007F
+
+[Geoff Rowley - 70% (Alt 3)]
+300BB3D0 007F
+
+[Geoff Rowley - 70% (Alt 4)]
+300BB3D4 007F
+
+[Geoff Rowley - 80%]
+300BB3C8 00FF
+
+[Geoff Rowley - 80% (Alt)]
+300BB3CA 00FF
+
+[Geoff Rowley - 80% (Alt 2)]
+300BB3CE 00FF
+
+[Geoff Rowley - 80% (Alt 3)]
+300BB3D0 00FF
+
+[Geoff Rowley - 80% (Alt 4)]
+300BB3D4 00FF
+
+[Geoff Rowley - 90%]
+800BB3C8 01FF
+
+[Geoff Rowley - 90% (Alt)]
+800BB3CA 01FF
+
+[Geoff Rowley - 90% (Alt 2)]
+800BB3CE 01FF
+
+[Geoff Rowley - 90% (Alt 3)]
+800BB3D0 01FF
+
+[Geoff Rowley - 90% (Alt 4)]
+800BB3D4 01FF
+
+[Geoff Rowley - A lot of career money]
+D00BB3C0 0000
+800BB3C0 8760
+D00BB3C2 0000
+300BB3C2 0003
+
+[Geoff Rowley - A lot of money]
+D00BB3C4 0000
+800BB3C4 8760
+D00BB3C6 0000
+300BB3C6 0003
+
+[Geoff Rowley - All max]
+50000502 0000
+800BB3EC 0A0A
+
+[Geoff Rowley - Level finished with Hangar, Mullet Falls, MT]
+300BB3C8 0001
+
+[Geoff Rowley - Manuals]
+300BB3F5 000A
+
+[Geoff Rowley - Marseille, France 100% & 1st gold medal]
+300BB3CD 008F
+
+[Geoff Rowley - Max Air]
+300BB3EC 000A
+
+[Geoff Rowley - Max Hang Time]
+300BB3ED 000A
+
+[Geoff Rowley - Max Landing]
+300BB3F1 000A
+
+[Geoff Rowley - Max Lip-Balance]
+300BB3F4 000A
+
+[Geoff Rowley - Max Ollie]
+300BB3EE 000A
+
+[Geoff Rowley - Max Rail-Balance]
+300BB3F3 000A
+
+[Geoff Rowley - Max Speed]
+300BB3EF 000A
+
+[Geoff Rowley - Max Spin]
+300BB3F0 000A
+
+[Geoff Rowley - Max Switch]
+300BB3F2 000A
+
+[Geoff Rowley - NY-City, New York 10 %]
+300BB3CE 0001
+
+[Geoff Rowley - Philadelphia, Pennsylvania 10 %]
+300BB3D4 0001
+
+[Geoff Rowley - School II, South California 10 %]
+300BB3CA 0001
+
+[Geoff Rowley - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB3D3 008F
+
+[Geoff Rowley - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB3D7 008F
+
+[Geoff Rowley - Venice Beach, California 10 %]
+300BB3D0 0001
+
+[Jamie Thomas - 100%]
+800BB590 03FF
+
+[Jamie Thomas - 100% (Alt)]
+800BB592 03FF
+
+[Jamie Thomas - 100% (Alt 2)]
+800BB596 03FF
+
+[Jamie Thomas - 100% (Alt 3)]
+800BB598 03FF
+
+[Jamie Thomas - 100% (Alt 4)]
+800BB59C 03FF
+
+[Jamie Thomas - 20 %]
+300BB590 0003
+
+[Jamie Thomas - 20 % (Alt)]
+300BB592 0003
+
+[Jamie Thomas - 20 % (Alt 2)]
+300BB596 0003
+
+[Jamie Thomas - 20 % (Alt 3)]
+300BB598 0003
+
+[Jamie Thomas - 20 % (Alt 4)]
+300BB59C 0003
+
+[Jamie Thomas - 30 %]
+300BB590 0007
+
+[Jamie Thomas - 30 % (Alt)]
+300BB592 0007
+
+[Jamie Thomas - 30 % (Alt 2)]
+300BB596 0007
+
+[Jamie Thomas - 30 % (Alt 3)]
+300BB598 0007
+
+[Jamie Thomas - 30 % (Alt 4)]
+300BB59C 0007
+
+[Jamie Thomas - 40%]
+300BB590 000F
+
+[Jamie Thomas - 40% (Alt)]
+300BB592 000F
+
+[Jamie Thomas - 40% (Alt 2)]
+300BB596 000F
+
+[Jamie Thomas - 40% (Alt 3)]
+300BB598 000F
+
+[Jamie Thomas - 40% (Alt 4)]
+300BB59C 000F
+
+[Jamie Thomas - 50%]
+300BB590 001F
+
+[Jamie Thomas - 50% (Alt)]
+300BB592 001F
+
+[Jamie Thomas - 50% (Alt 2)]
+300BB596 001F
+
+[Jamie Thomas - 50% (Alt 3)]
+300BB598 001F
+
+[Jamie Thomas - 50% (Alt 4)]
+300BB59C 001F
+
+[Jamie Thomas - 60%]
+300BB590 003F
+
+[Jamie Thomas - 60% (Alt)]
+300BB592 003F
+
+[Jamie Thomas - 60% (Alt 2)]
+300BB596 003F
+
+[Jamie Thomas - 60% (Alt 3)]
+300BB598 003F
+
+[Jamie Thomas - 60% (Alt 4)]
+300BB59C 003F
+
+[Jamie Thomas - 70%]
+300BB590 007F
+
+[Jamie Thomas - 70% (Alt)]
+300BB592 007F
+
+[Jamie Thomas - 70% (Alt 2)]
+300BB596 007F
+
+[Jamie Thomas - 70% (Alt 3)]
+300BB598 007F
+
+[Jamie Thomas - 70% (Alt 4)]
+300BB59C 007F
+
+[Jamie Thomas - 80%]
+300BB590 00FF
+
+[Jamie Thomas - 80% (Alt)]
+300BB592 00FF
+
+[Jamie Thomas - 80% (Alt 2)]
+300BB596 00FF
+
+[Jamie Thomas - 80% (Alt 3)]
+300BB598 00FF
+
+[Jamie Thomas - 80% (Alt 4)]
+300BB59C 00FF
+
+[Jamie Thomas - 90%]
+800BB590 01FF
+
+[Jamie Thomas - 90% (Alt)]
+800BB592 01FF
+
+[Jamie Thomas - 90% (Alt 2)]
+800BB596 01FF
+
+[Jamie Thomas - 90% (Alt 3)]
+800BB598 01FF
+
+[Jamie Thomas - 90% (Alt 4)]
+800BB59C 01FF
+
+[Jamie Thomas - A lot of career money]
+D00BB588 0000
+800BB588 8760
+D00BB58A 0000
+300BB58A 0003
+
+[Jamie Thomas - A lot of money]
+D00BB58C 0000
+800BB58C 8760
+D00BB58E 0000
+300BB58E 0003
+
+[Jamie Thomas - All max]
+50000502 0000
+800BB5B4 0A0A
+
+[Jamie Thomas - Level finished with Hangar, Mullet Falls, MT]
+300BB590 0001
+
+[Jamie Thomas - Manuals]
+300BB5BD 000A
+
+[Jamie Thomas - Marseille, France 100% & 1st gold medal]
+300BB595 008F
+
+[Jamie Thomas - Max Air]
+300BB5B4 000A
+
+[Jamie Thomas - Max Hang Time]
+300BB5B5 000A
+
+[Jamie Thomas - Max Landing]
+300BB5B9 000A
+
+[Jamie Thomas - Max Lip-Balance]
+300BB5BC 000A
+
+[Jamie Thomas - Max Ollie]
+300BB5B6 000A
+
+[Jamie Thomas - Max Rail-Balance]
+300BB5BB 000A
+
+[Jamie Thomas - Max Speed]
+300BB5B7 000A
+
+[Jamie Thomas - Max Spin]
+300BB5B8 000A
+
+[Jamie Thomas - Max Switch]
+300BB5BA 000A
+
+[Jamie Thomas - NY-City, New York 10 %]
+300BB596 0001
+
+[Jamie Thomas - Philadelphia, Pennsylvania 10 %]
+300BB59C 0001
+
+[Jamie Thomas - School II, South California 10 %]
+300BB592 0001
+
+[Jamie Thomas - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB59B 008F
+
+[Jamie Thomas - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB59F 008F
+
+[Jamie Thomas - Venice Beach, California 10 %]
+300BB598 0001
+
+[Kareem Campbell - 100%]
+800BAD8C 03FF
+
+[Kareem Campbell - 100% (Alt)]
+800BAD8E 03FF
+
+[Kareem Campbell - 100% (Alt 2)]
+800BAD92 03FF
+
+[Kareem Campbell - 100% (Alt 3)]
+800BAD94 03FF
+
+[Kareem Campbell - 100% (Alt 4)]
+800BAD98 03FF
+
+[Kareem Campbell - 20 %]
+300BAD8C 0003
+
+[Kareem Campbell - 20 % (Alt)]
+300BAD8E 0003
+
+[Kareem Campbell - 20 % (Alt 2)]
+300BAD92 0003
+
+[Kareem Campbell - 20 % (Alt 3)]
+300BAD94 0003
+
+[Kareem Campbell - 20 % (Alt 4)]
+300BAD98 0003
+
+[Kareem Campbell - 30 %]
+300BAD8C 0007
+
+[Kareem Campbell - 30 % (Alt)]
+300BAD8E 0007
+
+[Kareem Campbell - 30 % (Alt 2)]
+300BAD92 0007
+
+[Kareem Campbell - 30 % (Alt 3)]
+300BAD94 0007
+
+[Kareem Campbell - 30 % (Alt 4)]
+300BAD98 0007
+
+[Kareem Campbell - 40%]
+300BAD8C 000F
+
+[Kareem Campbell - 40% (Alt)]
+300BAD8E 000F
+
+[Kareem Campbell - 40% (Alt 2)]
+300BAD92 000F
+
+[Kareem Campbell - 40% (Alt 3)]
+300BAD94 000F
+
+[Kareem Campbell - 40% (Alt 4)]
+300BAD98 000F
+
+[Kareem Campbell - 50%]
+300BAD8C 001F
+
+[Kareem Campbell - 50% (Alt)]
+300BAD8E 001F
+
+[Kareem Campbell - 50% (Alt 2)]
+300BAD92 001F
+
+[Kareem Campbell - 50% (Alt 3)]
+300BAD94 001F
+
+[Kareem Campbell - 50% (Alt 4)]
+300BAD98 001F
+
+[Kareem Campbell - 60%]
+300BAD8C 003F
+
+[Kareem Campbell - 60% (Alt)]
+300BAD8E 003F
+
+[Kareem Campbell - 60% (Alt 2)]
+300BAD92 003F
+
+[Kareem Campbell - 60% (Alt 3)]
+300BAD94 003F
+
+[Kareem Campbell - 60% (Alt 4)]
+300BAD98 003F
+
+[Kareem Campbell - 70%]
+300BAD8C 007F
+
+[Kareem Campbell - 70% (Alt)]
+300BAD8E 007F
+
+[Kareem Campbell - 70% (Alt 2)]
+300BAD92 007F
+
+[Kareem Campbell - 70% (Alt 3)]
+300BAD94 007F
+
+[Kareem Campbell - 70% (Alt 4)]
+300BAD98 007F
+
+[Kareem Campbell - 80%]
+300BAD8C 00FF
+
+[Kareem Campbell - 80% (Alt)]
+300BAD8E 00FF
+
+[Kareem Campbell - 80% (Alt 2)]
+300BAD92 00FF
+
+[Kareem Campbell - 80% (Alt 3)]
+300BAD94 00FF
+
+[Kareem Campbell - 80% (Alt 4)]
+300BAD98 00FF
+
+[Kareem Campbell - 90%]
+800BAD8C 01FF
+
+[Kareem Campbell - 90% (Alt)]
+800BAD8E 01FF
+
+[Kareem Campbell - 90% (Alt 2)]
+800BAD92 01FF
+
+[Kareem Campbell - 90% (Alt 3)]
+800BAD94 01FF
+
+[Kareem Campbell - 90% (Alt 4)]
+800BAD98 01FF
+
+[Kareem Campbell - A lot of career money]
+D00BAD84 0000
+800BAD84 8760
+D00BAD86 0000
+300BAD86 0003
+
+[Kareem Campbell - A lot of money]
+D00BAD88 0000
+800BAD88 8760
+D00BAD8A 0000
+300BAD8A 0003
+
+[Kareem Campbell - All max]
+50000502 0000
+800BADB0 0A0A
+
+[Kareem Campbell - Level finished with Hangar, Mullet Falls, MT]
+300BAD8C 0001
+
+[Kareem Campbell - Manuals]
+300BADB9 000A
+
+[Kareem Campbell - Marseille, France 100% & 1st gold medal]
+300BAD91 008F
+
+[Kareem Campbell - Max Air]
+300BADB0 000A
+
+[Kareem Campbell - Max Hang Time]
+300BADB1 000A
+
+[Kareem Campbell - Max Landing]
+300BADB5 000A
+
+[Kareem Campbell - Max Lip-Balance]
+300BADB8 000A
+
+[Kareem Campbell - Max Rail-Balance]
+300BADB7 000A
+
+[Kareem Campbell - Max Speed]
+300BADB3 000A
+
+[Kareem Campbell - Max Spin]
+300BADB4 000A
+
+[Kareem Campbell - Max Switch]
+300BADB6 000A
+
+[Kareem Campbell - MaxOllie]
+300BADB2 000A
+
+[Kareem Campbell - NY-City, New York 10 %]
+300BAD92 0001
+
+[Kareem Campbell - Philadelphia, Pennsylvania 10 %]
+300BAD98 0001
+
+[Kareem Campbell - School II, South California 10 %]
+300BAD8E 0001
+
+[Kareem Campbell - Skatestreet, Ventura 100% & 2nd gold medal]
+300BAD97 008F
+
+[Kareem Campbell - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BAD9B 008F
+
+[Kareem Campbell - Venice Beach, California 10 %]
+300BAD94 0001
+
+[Mat Hoffman's PRO BMX Demo - Able to select anyone]
+D00314AC 00BF
+800314AE 2400
+
+[Mat Hoffman's PRO BMX Demo - Max special]
+D008CC80 01F8
+8008CC82 2400
+D007D4B4 01F4
+8007D4BC 0FFF
+D007D4B4 01F4
+8007D4B6 2442
+D007D5C0 0002
+8007D5C2 0441
+
+[Mat Hoffman's PRO BMX Demo - Max stats]
+D0031928 0002
+8003192A 2400
+
+[Mat Hoffman's PRO BMX Demo - Time frozen (alternate)]
+D002EBC4 839C
+8002EBC6 2400
+
+[Mat Hoffman's PRO BMX Demo - Time frozen (causing Moon Physics)]
+D002EBCC 82D4
+8002EBCE 0000
+
+[Each trick is worth 50.000 points]
+8006631A 2442
+80066318 C350
+
+[HyperMode]
+8003AEB6 2400
+
+[Increase time (Press L3)]
+D003AFAC 3D30
+8003AFB0 200A
+D003AFAC 3D30
+8003AFB2 0C00
+80008028 800C
+8000802A 3C01
+8000802C 0D0C
+8000802E 9034
+80008034 0002
+80008036 1280
+8000803A 2400
+8000803C F500
+8000803E 2442
+80008040 0008
+80008042 03E0
+80008044 800D
+80008046 3C01
+
+[Max special]
+80010E78 0FFF
+80010E7A 2442
+8001FD5A 2400
+80010F52 2400
+
+[Skate through walls]
+80014FFE 1000
+8001749A 1000
+80017506 1000
+800182CE 1000
+800187AA 2400
+8002B3A6 1000
+800183B6 2400
+800183CA 1000
+80017DAA 1000
+
+[Slow motion (Alt)]
+8003AE9E 2400
+
+[Slow motion when in air]
+8003AF32 2400
+
+[Timer still counts down when paused]
+8003AECE 2400
+
+[Officer Dick - 100%]
+800BBA04 03FF
+
+[Officer Dick - 100% (Alt)]
+800BBA06 03FF
+
+[Officer Dick - 100% (Alt 2)]
+800BBA0A 03FF
+
+[Officer Dick - 100% (Alt 3)]
+800BBA0C 03FF
+
+[Officer Dick - 100% (Alt 4)]
+800BBA10 03FF
+
+[Officer Dick - 20 %]
+300BBA04 0003
+
+[Officer Dick - 20 % (Alt)]
+300BBA06 0003
+
+[Officer Dick - 20 % (Alt 2)]
+300BBA0A 0003
+
+[Officer Dick - 20 % (Alt 3)]
+300BBA0C 0003
+
+[Officer Dick - 20 % (Alt 4)]
+300BBA10 0003
+
+[Officer Dick - 30 %]
+300BBA04 0007
+
+[Officer Dick - 30 % (Alt)]
+300BBA06 0007
+
+[Officer Dick - 30 % (Alt 2)]
+300BBA0A 0007
+
+[Officer Dick - 30 % (Alt 3)]
+300BBA0C 0007
+
+[Officer Dick - 30 % (Alt 4)]
+300BBA10 0007
+
+[Officer Dick - 40%]
+300BBA04 000F
+
+[Officer Dick - 40% (Alt)]
+300BBA06 000F
+
+[Officer Dick - 40% (Alt 2)]
+300BBA0A 000F
+
+[Officer Dick - 40% (Alt 3)]
+300BBA0C 000F
+
+[Officer Dick - 40% (Alt 4)]
+300BBA10 000F
+
+[Officer Dick - 50%]
+300BBA04 001F
+
+[Officer Dick - 50% (Alt)]
+300BBA06 001F
+
+[Officer Dick - 50% (Alt 2)]
+300BBA0A 001F
+
+[Officer Dick - 50% (Alt 3)]
+300BBA0C 001F
+
+[Officer Dick - 50% (Alt 4)]
+300BBA10 001F
+
+[Officer Dick - 60%]
+300BBA04 003F
+
+[Officer Dick - 60% (Alt)]
+300BBA06 003F
+
+[Officer Dick - 60% (Alt 2)]
+300BBA0A 003F
+
+[Officer Dick - 60% (Alt 3)]
+300BBA0C 003F
+
+[Officer Dick - 60% (Alt 4)]
+300BBA10 003F
+
+[Officer Dick - 70%]
+300BBA04 007F
+
+[Officer Dick - 70% (Alt)]
+300BBA06 007F
+
+[Officer Dick - 70% (Alt 2)]
+300BBA0A 007F
+
+[Officer Dick - 70% (Alt 3)]
+300BBA0C 007F
+
+[Officer Dick - 70% (Alt 4)]
+300BBA10 007F
+
+[Officer Dick - 80%]
+300BBA04 00FF
+
+[Officer Dick - 80% (Alt)]
+300BBA06 00FF
+
+[Officer Dick - 80% (Alt 2)]
+300BBA0A 00FF
+
+[Officer Dick - 80% (Alt 3)]
+300BBA0C 00FF
+
+[Officer Dick - 80% (Alt 4)]
+300BBA10 00FF
+
+[Officer Dick - 90%]
+800BBA04 01FF
+
+[Officer Dick - 90% (Alt)]
+800BBA06 01FF
+
+[Officer Dick - 90% (Alt 2)]
+800BBA0A 01FF
+
+[Officer Dick - 90% (Alt 3)]
+800BBA0C 01FF
+
+[Officer Dick - 90% (Alt 4)]
+800BBA10 01FF
+
+[Officer Dick - A lot of career money]
+D00BB9FC 0000
+800BB9FC 8760
+D00BB9FE 0000
+300BB9FE 0003
+
+[Officer Dick - All maximal]
+50000502 0000
+800BBA28 0A0A
+
+[Officer Dick - Level finished with Hangar, Mullet Falls, MT]
+300BBA04 0001
+
+[Officer Dick - Manuals]
+300BBA31 000A
+
+[Officer Dick - Marseille, France 100% & 1st gold medal]
+300BBA09 008F
+
+[Officer Dick - Max Air]
+300BBA28 000A
+
+[Officer Dick - Max Hang Time]
+300BBA29 000A
+
+[Officer Dick - Max Landing]
+300BBA2D 000A
+
+[Officer Dick - Max Lip-Balance]
+300BBA30 000A
+
+[Officer Dick - Max Ollie]
+300BBA2A 000A
+
+[Officer Dick - Max Rail-Balance]
+300BBA2F 000A
+
+[Officer Dick - Max Spin]
+300BBA2C 000A
+
+[Officer Dick - Max Switch]
+300BBA2E 000A
+
+[Officer Dick - MaxTempo]
+300BBA2B 000A
+
+[Officer Dick - NY-City, New York 10 %]
+300BBA0A 0001
+
+[Officer Dick - Philadelphia, Pennsylvania 10 %]
+300BBA10 0001
+
+[Officer Dick - School II, South California 10 %]
+300BBA06 0001
+
+[Officer Dick - Skatestreet, Ventura 100% & 2nd gold medal]
+300BBA0F 008F
+
+[Officer Dick - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BBA13 008F
+
+[Officer Dick - Venice Beach, California 10 %]
+300BBA0C 0001
+
+[Officer Dick - VielGeld]
+D00BBA00 0000
+800BBA00 8760
+D00BBA02 0000
+300BBA02 0003
+
+[Park Editor - Build meter always zero %]
+800D7690 0000
+800D7692 FFF1
+800D77F0 0000
+800D783C 0000
+
+[Private Carrera - 100%]
+800BBAE8 03FF
+
+[Private Carrera - 100% (Alt)]
+800BBAEA 03FF
+
+[Private Carrera - 100% (Alt 2)]
+800BBAEE 03FF
+
+[Private Carrera - 100% (Alt 3)]
+800BBAF0 03FF
+
+[Private Carrera - 100% (Alt 4)]
+800BBAF4 03FF
+
+[Private Carrera - 20 %]
+300BBAE8 0003
+
+[Private Carrera - 20 % (Alt)]
+300BBAEA 0003
+
+[Private Carrera - 20 % (Alt 2)]
+300BBAEE 0003
+
+[Private Carrera - 20 % (Alt 3)]
+300BBAF0 0003
+
+[Private Carrera - 20 % (Alt 4)]
+300BBAF4 0003
+
+[Private Carrera - 30 %]
+300BBAE8 0007
+
+[Private Carrera - 30 % (Alt)]
+300BBAEA 0007
+
+[Private Carrera - 30 % (Alt 2)]
+300BBAEE 0007
+
+[Private Carrera - 30 % (Alt 3)]
+300BBAF0 0007
+
+[Private Carrera - 30 % (Alt 4)]
+300BBAF4 0007
+
+[Private Carrera - 40%]
+300BBAE8 000F
+
+[Private Carrera - 40% (Alt)]
+300BBAEA 000F
+
+[Private Carrera - 40% (Alt 2)]
+300BBAEE 000F
+
+[Private Carrera - 40% (Alt 3)]
+300BBAF0 000F
+
+[Private Carrera - 40% (Alt 4)]
+300BBAF4 000F
+
+[Private Carrera - 50%]
+300BBAE8 001F
+
+[Private Carrera - 50% (Alt)]
+300BBAEA 001F
+
+[Private Carrera - 50% (Alt 2)]
+300BBAEE 001F
+
+[Private Carrera - 50% (Alt 3)]
+300BBAF0 001F
+
+[Private Carrera - 50% (Alt 4)]
+300BBAF4 001F
+
+[Private Carrera - 60%]
+300BBAE8 003F
+
+[Private Carrera - 60% (Alt)]
+300BBAEA 003F
+
+[Private Carrera - 60% (Alt 2)]
+300BBAEE 003F
+
+[Private Carrera - 60% (Alt 3)]
+300BBAF0 003F
+
+[Private Carrera - 60% (Alt 4)]
+300BBAF4 003F
+
+[Private Carrera - 70%]
+300BBAE8 007F
+
+[Private Carrera - 70% (Alt)]
+300BBAEA 007F
+
+[Private Carrera - 70% (Alt 2)]
+300BBAEE 007F
+
+[Private Carrera - 70% (Alt 3)]
+300BBAF0 007F
+
+[Private Carrera - 70% (Alt 4)]
+300BBAF4 007F
+
+[Private Carrera - 80%]
+300BBAE8 00FF
+
+[Private Carrera - 80% (Alt)]
+300BBAEA 00FF
+
+[Private Carrera - 80% (Alt 2)]
+300BBAEE 00FF
+
+[Private Carrera - 80% (Alt 3)]
+300BBAF0 00FF
+
+[Private Carrera - 80% (Alt 4)]
+300BBAF4 00FF
+
+[Private Carrera - 90%]
+800BBAE8 01FF
+
+[Private Carrera - 90% (Alt)]
+800BBAEA 01FF
+
+[Private Carrera - 90% (Alt 2)]
+800BBAEE 01FF
+
+[Private Carrera - 90% (Alt 3)]
+800BBAF0 01FF
+
+[Private Carrera - 90% (Alt 4)]
+800BBAF4 01FF
+
+[Private Carrera - A lot of career money]
+D00BBAE0 0000
+800BBAE0 8760
+D00BBAE2 0000
+300BBAE2 0003
+
+[Private Carrera - All maximal]
+50000502 0000
+800BBB0C 0A0A
+
+[Private Carrera - Level finished with Hangar, Mullet Falls, MT]
+300BBAE8 0001
+
+[Private Carrera - Manuals]
+300BBB15 000A
+
+[Private Carrera - Marseille, France 100% & 1st gold medal]
+300BBAED 008F
+
+[Private Carrera - Max Air]
+300BBB0C 000A
+
+[Private Carrera - Max Hang Time]
+300BBB0D 000A
+
+[Private Carrera - Max Landing]
+300BBB11 000A
+
+[Private Carrera - Max Lip-Balance]
+300BBB14 000A
+
+[Private Carrera - Max Ollie]
+300BBB0E 000A
+
+[Private Carrera - Max Rail-Balance]
+300BBB13 000A
+
+[Private Carrera - Max Spin]
+300BBB10 000A
+
+[Private Carrera - Max Switch]
+300BBB12 000A
+
+[Private Carrera - MaxTempo]
+300BBB0F 000A
+
+[Private Carrera - NY-City, New York 10 %]
+300BBAEE 0001
+
+[Private Carrera - Philadelphia, Pennsylvania 10 %]
+300BBAF4 0001
+
+[Private Carrera - School II, South California 10 %]
+300BBAEA 0001
+
+[Private Carrera - Skatestreet, Ventura 100% & 2nd gold medal]
+300BBAF3 008F
+
+[Private Carrera - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BBAF7 008F
+
+[Private Carrera - Venice Beach, California 10 %]
+300BBAF0 0001
+
+[Private Carrera - VielGeld]
+D00BBAE4 0000
+800BBAE4 8760
+D00BBAE6 0000
+300BBAE6 0003
+
+[Rodney Mullen - 100%]
+800BB11C 03FF
+
+[Rodney Mullen - 100% (Alt)]
+800BB11E 03FF
+
+[Rodney Mullen - 100% (Alt 2)]
+800BB122 03FF
+
+[Rodney Mullen - 100% (Alt 3)]
+800BB124 03FF
+
+[Rodney Mullen - 100% (Alt 4)]
+800BB128 03FF
+
+[Rodney Mullen - 20 %]
+300BB11C 0003
+
+[Rodney Mullen - 20 % (Alt)]
+300BB11E 0003
+
+[Rodney Mullen - 20 % (Alt 2)]
+300BB122 0003
+
+[Rodney Mullen - 20 % (Alt 3)]
+300BB124 0003
+
+[Rodney Mullen - 20 % (Alt 4)]
+300BB128 0003
+
+[Rodney Mullen - 30 %]
+300BB11C 0007
+
+[Rodney Mullen - 30 % (Alt)]
+300BB11E 0007
+
+[Rodney Mullen - 30 % (Alt 2)]
+300BB122 0007
+
+[Rodney Mullen - 30 % (Alt 3)]
+300BB124 0007
+
+[Rodney Mullen - 30 % (Alt 4)]
+300BB128 0007
+
+[Rodney Mullen - 40%]
+300BB11C 000F
+
+[Rodney Mullen - 40% (Alt)]
+300BB11E 000F
+
+[Rodney Mullen - 40% (Alt 2)]
+300BB122 000F
+
+[Rodney Mullen - 40% (Alt 3)]
+300BB124 000F
+
+[Rodney Mullen - 40% (Alt 4)]
+300BB128 000F
+
+[Rodney Mullen - 50%]
+300BB11C 001F
+
+[Rodney Mullen - 50% (Alt)]
+300BB11E 001F
+
+[Rodney Mullen - 50% (Alt 2)]
+300BB122 001F
+
+[Rodney Mullen - 50% (Alt 3)]
+300BB124 001F
+
+[Rodney Mullen - 50% (Alt 4)]
+300BB128 001F
+
+[Rodney Mullen - 60%]
+300BB11C 003F
+
+[Rodney Mullen - 60% (Alt)]
+300BB11E 003F
+
+[Rodney Mullen - 60% (Alt 2)]
+300BB122 003F
+
+[Rodney Mullen - 60% (Alt 3)]
+300BB124 003F
+
+[Rodney Mullen - 60% (Alt 4)]
+300BB128 003F
+
+[Rodney Mullen - 70%]
+300BB11C 007F
+
+[Rodney Mullen - 70% (Alt)]
+300BB11E 007F
+
+[Rodney Mullen - 70% (Alt 2)]
+300BB122 007F
+
+[Rodney Mullen - 70% (Alt 3)]
+300BB124 007F
+
+[Rodney Mullen - 70% (Alt 4)]
+300BB128 007F
+
+[Rodney Mullen - 80%]
+300BB11C 00FF
+
+[Rodney Mullen - 80% (Alt)]
+300BB11E 00FF
+
+[Rodney Mullen - 80% (Alt 2)]
+300BB122 00FF
+
+[Rodney Mullen - 80% (Alt 3)]
+300BB124 00FF
+
+[Rodney Mullen - 80% (Alt 4)]
+300BB128 00FF
+
+[Rodney Mullen - 90%]
+800BB11C 01FF
+
+[Rodney Mullen - 90% (Alt)]
+800BB11E 01FF
+
+[Rodney Mullen - 90% (Alt 2)]
+800BB122 01FF
+
+[Rodney Mullen - 90% (Alt 3)]
+800BB124 01FF
+
+[Rodney Mullen - 90% (Alt 4)]
+800BB128 01FF
+
+[Rodney Mullen - A lot of career money]
+D00BB114 0000
+800BB114 8760
+D00BB116 0000
+300BB116 0003
+
+[Rodney Mullen - A lot of money]
+D00BB118 0000
+800BB118 8760
+D00BB11A 0000
+300BB11A 0003
+
+[Rodney Mullen - All max]
+50000502 0000
+800BB140 0A0A
+
+[Rodney Mullen - Level finished with Hangar, Mullet Falls, MT]
+300BB11C 0001
+
+[Rodney Mullen - Manuals]
+300BB149 000A
+
+[Rodney Mullen - Marseille, France 100% & 1st gold medal]
+300BB121 008F
+
+[Rodney Mullen - Max Air]
+300BB140 000A
+
+[Rodney Mullen - Max Hang Time]
+300BB141 000A
+
+[Rodney Mullen - Max Landing]
+300BB145 000A
+
+[Rodney Mullen - Max Lip-Balance]
+300BB148 000A
+
+[Rodney Mullen - Max Ollie]
+300BB142 000A
+
+[Rodney Mullen - Max Rail-Balance]
+300BB147 000A
+
+[Rodney Mullen - Max Speed]
+300BB143 000A
+
+[Rodney Mullen - Max Spin]
+300BB144 000A
+
+[Rodney Mullen - Max Switch]
+300BB146 000A
+
+[Rodney Mullen - NY-City, New York 10 %]
+300BB122 0001
+
+[Rodney Mullen - Philadelphia, Pennsylvania 10 %]
+300BB128 0001
+
+[Rodney Mullen - School II, South California 10 %]
+300BB11E 0001
+
+[Rodney Mullen - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB127 008F
+
+[Rodney Mullen - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB12B 008F
+
+[Rodney Mullen - Venice Beach, California 10 %]
+300BB124 0001
+
+[Rune Glifberg - 100%]
+800BAE70 03FF
+
+[Rune Glifberg - 100% (Alt)]
+800BAE72 03FF
+
+[Rune Glifberg - 100% (Alt 2)]
+800BAE76 03FF
+
+[Rune Glifberg - 100% (Alt 3)]
+800BAE78 03FF
+
+[Rune Glifberg - 100% (Alt 4)]
+800BAE7C 03FF
+
+[Rune Glifberg - 20 %]
+300BAE70 0003
+
+[Rune Glifberg - 20 % (Alt)]
+300BAE72 0003
+
+[Rune Glifberg - 20 % (Alt 2)]
+300BAE76 0003
+
+[Rune Glifberg - 20 % (Alt 3)]
+300BAE78 0003
+
+[Rune Glifberg - 20 % (Alt 4)]
+300BAE7C 0003
+
+[Rune Glifberg - 30 %]
+300BAE70 0007
+
+[Rune Glifberg - 30 % (Alt)]
+300BAE72 0007
+
+[Rune Glifberg - 30 % (Alt 2)]
+300BAE76 0007
+
+[Rune Glifberg - 30 % (Alt 3)]
+300BAE78 0007
+
+[Rune Glifberg - 30 % (Alt 4)]
+300BAE7C 0007
+
+[Rune Glifberg - 40%]
+300BAE70 000F
+
+[Rune Glifberg - 40% (Alt)]
+300BAE72 000F
+
+[Rune Glifberg - 40% (Alt 2)]
+300BAE76 000F
+
+[Rune Glifberg - 40% (Alt 3)]
+300BAE78 000F
+
+[Rune Glifberg - 40% (Alt 4)]
+300BAE7C 000F
+
+[Rune Glifberg - 50%]
+300BAE70 001F
+
+[Rune Glifberg - 50% (Alt)]
+300BAE72 001F
+
+[Rune Glifberg - 50% (Alt 2)]
+300BAE76 001F
+
+[Rune Glifberg - 50% (Alt 3)]
+300BAE78 001F
+
+[Rune Glifberg - 50% (Alt 4)]
+300BAE7C 001F
+
+[Rune Glifberg - 60%]
+300BAE70 003F
+
+[Rune Glifberg - 60% (Alt)]
+300BAE72 003F
+
+[Rune Glifberg - 60% (Alt 2)]
+300BAE76 003F
+
+[Rune Glifberg - 60% (Alt 3)]
+300BAE78 003F
+
+[Rune Glifberg - 60% (Alt 4)]
+300BAE7C 003F
+
+[Rune Glifberg - 70%]
+300BAE70 007F
+
+[Rune Glifberg - 70% (Alt)]
+300BAE72 007F
+
+[Rune Glifberg - 70% (Alt 2)]
+300BAE76 007F
+
+[Rune Glifberg - 70% (Alt 3)]
+300BAE78 007F
+
+[Rune Glifberg - 70% (Alt 4)]
+300BAE7C 007F
+
+[Rune Glifberg - 80%]
+300BAE70 00FF
+
+[Rune Glifberg - 80% (Alt)]
+300BAE72 00FF
+
+[Rune Glifberg - 80% (Alt 2)]
+300BAE76 00FF
+
+[Rune Glifberg - 80% (Alt 3)]
+300BAE78 00FF
+
+[Rune Glifberg - 80% (Alt 4)]
+300BAE7C 00FF
+
+[Rune Glifberg - 90%]
+800BAE70 01FF
+
+[Rune Glifberg - 90% (Alt)]
+800BAE72 01FF
+
+[Rune Glifberg - 90% (Alt 2)]
+800BAE76 01FF
+
+[Rune Glifberg - 90% (Alt 3)]
+800BAE78 01FF
+
+[Rune Glifberg - 90% (Alt 4)]
+800BAE7C 01FF
+
+[Rune Glifberg - A lot of career money]
+D00BAE68 0000
+800BAE68 8760
+D00BAE6A 0000
+300BAE6A 0003
+
+[Rune Glifberg - A lot of money]
+D00BAE6C 0000
+800BAE6C 8760
+D00BAE6E 0000
+300BAE6E 0003
+
+[Rune Glifberg - All max]
+50000502 0000
+800BAE94 0A0A
+
+[Rune Glifberg - Level finished with Hangar, Mullet Falls, MT]
+300BAE70 0001
+
+[Rune Glifberg - Manuals]
+300BAE9D 000A
+
+[Rune Glifberg - Marseille, France 100% & 1st gold medal]
+300BAE75 008F
+
+[Rune Glifberg - Max Air]
+300BAE94 000A
+
+[Rune Glifberg - Max Hang Time]
+300BAE95 000A
+
+[Rune Glifberg - Max Landing]
+300BAE99 000A
+
+[Rune Glifberg - Max Lip-Balance]
+300BAE9C 000A
+
+[Rune Glifberg - Max Ollie]
+300BAE96 000A
+
+[Rune Glifberg - Max Rail-Balance]
+300BAE9B 000A
+
+[Rune Glifberg - Max Speed]
+300BAE97 000A
+
+[Rune Glifberg - Max Spin]
+300BAE98 000A
+
+[Rune Glifberg - Max Switch]
+300BAE9A 000A
+
+[Rune Glifberg - NY-City, New York 10 %]
+300BAE76 0001
+
+[Rune Glifberg - Philadelphia, Pennsylvania 10 %]
+300BAE7C 0001
+
+[Rune Glifberg - School II, South California 10 %]
+300BAE72 0001
+
+[Rune Glifberg - Skatestreet, Ventura 100% & 2nd gold medal]
+300BAE7B 008F
+
+[Rune Glifberg - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BAE7F 008F
+
+[Rune Glifberg - Venice Beach, California 10 %]
+300BAE78 0001
+
+[Skater A - 100%]
+800BB674 03FF
+
+[Skater A - 100% (Alt)]
+800BB676 03FF
+
+[Skater A - 100% (Alt 2)]
+800BB67A 03FF
+
+[Skater A - 100% (Alt 3)]
+800BB67C 03FF
+
+[Skater A - 100% (Alt 4)]
+800BB680 03FF
+
+[Skater A - 20 %]
+300BB674 0003
+
+[Skater A - 20 % (Alt)]
+300BB676 0003
+
+[Skater A - 20 % (Alt 2)]
+300BB67A 0003
+
+[Skater A - 20 % (Alt 3)]
+300BB67C 0003
+
+[Skater A - 20 % (Alt 4)]
+300BB680 0003
+
+[Skater A - 30 %]
+300BB674 0007
+
+[Skater A - 30 % (Alt)]
+300BB676 0007
+
+[Skater A - 30 % (Alt 2)]
+300BB67A 0007
+
+[Skater A - 30 % (Alt 3)]
+300BB67C 0007
+
+[Skater A - 30 % (Alt 4)]
+300BB680 0007
+
+[Skater A - 40%]
+300BB674 000F
+
+[Skater A - 40% (Alt)]
+300BB676 000F
+
+[Skater A - 40% (Alt 2)]
+300BB67A 000F
+
+[Skater A - 40% (Alt 3)]
+300BB67C 000F
+
+[Skater A - 40% (Alt 4)]
+300BB680 000F
+
+[Skater A - 50%]
+300BB674 001F
+
+[Skater A - 50% (Alt)]
+300BB676 001F
+
+[Skater A - 50% (Alt 2)]
+300BB67A 001F
+
+[Skater A - 50% (Alt 3)]
+300BB67C 001F
+
+[Skater A - 50% (Alt 4)]
+300BB680 001F
+
+[Skater A - 60%]
+300BB674 003F
+
+[Skater A - 60% (Alt)]
+300BB676 003F
+
+[Skater A - 60% (Alt 2)]
+300BB67A 003F
+
+[Skater A - 60% (Alt 3)]
+300BB67C 003F
+
+[Skater A - 60% (Alt 4)]
+300BB680 003F
+
+[Skater A - 70%]
+300BB674 007F
+
+[Skater A - 70% (Alt)]
+300BB676 007F
+
+[Skater A - 70% (Alt 2)]
+300BB67A 007F
+
+[Skater A - 70% (Alt 3)]
+300BB67C 007F
+
+[Skater A - 70% (Alt 4)]
+300BB680 007F
+
+[Skater A - 80%]
+300BB674 00FF
+
+[Skater A - 80% (Alt)]
+300BB676 00FF
+
+[Skater A - 80% (Alt 2)]
+300BB67A 00FF
+
+[Skater A - 80% (Alt 3)]
+300BB67C 00FF
+
+[Skater A - 80% (Alt 4)]
+300BB680 00FF
+
+[Skater A - 90%]
+800BB674 01FF
+
+[Skater A - 90% (Alt)]
+800BB676 01FF
+
+[Skater A - 90% (Alt 2)]
+800BB67A 01FF
+
+[Skater A - 90% (Alt 3)]
+800BB67C 01FF
+
+[Skater A - 90% (Alt 4)]
+800BB680 01FF
+
+[Skater A - A lot of career money]
+D00BB66C 0000
+800BB66C 8760
+D00BB66E 0000
+300BB66E 0003
+
+[Skater A - A lot of money]
+D00BB670 0000
+800BB670 8760
+D00BB672 0000
+300BB672 0003
+
+[Skater A - All max]
+50000502 0000
+800BB698 0A0A
+
+[Skater A - Level finished with Hangar, Mullet Falls, MT]
+300BB674 0001
+
+[Skater A - Manuals]
+300BB6A1 000A
+
+[Skater A - Marseille, France 100% & 1st gold medal]
+300BB679 008F
+
+[Skater A - Max Air]
+300BB698 000A
+
+[Skater A - Max Hang Time]
+300BB699 000A
+
+[Skater A - Max Landing]
+300BB69D 000A
+
+[Skater A - Max Lip-Balance]
+300BB6A0 000A
+
+[Skater A - Max Ollie]
+300BB69A 000A
+
+[Skater A - Max Rail-Balance]
+300BB69F 000A
+
+[Skater A - Max Speed]
+300BB69B 000A
+
+[Skater A - Max Spin]
+300BB69C 000A
+
+[Skater A - Max Switch]
+300BB69E 000A
+
+[Skater A - NY-City, New York 10 %]
+300BB67A 0001
+
+[Skater A - Philadelphia, Pennsylvania 10 %]
+300BB680 0001
+
+[Skater A - School II, South California 10 %]
+300BB676 0001
+
+[Skater A - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB67F 008F
+
+[Skater A - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB683 008F
+
+[Skater A - Venice Beach, California 10 %]
+300BB67C 0001
+
+[Skater B - 100%]
+800BB758 03FF
+
+[Skater B - 100% (Alt)]
+800BB75A 03FF
+
+[Skater B - 100% (Alt 2)]
+800BB75E 03FF
+
+[Skater B - 100% (Alt 3)]
+800BB760 03FF
+
+[Skater B - 100% (Alt 4)]
+800BB764 03FF
+
+[Skater B - 20 %]
+300BB758 0003
+
+[Skater B - 20 % (Alt)]
+300BB75A 0003
+
+[Skater B - 20 % (Alt 2)]
+300BB75E 0003
+
+[Skater B - 20 % (Alt 3)]
+300BB760 0003
+
+[Skater B - 20 % (Alt 4)]
+300BB764 0003
+
+[Skater B - 30 %]
+300BB758 0007
+
+[Skater B - 30 % (Alt)]
+300BB75A 0007
+
+[Skater B - 30 % (Alt 2)]
+300BB75E 0007
+
+[Skater B - 30 % (Alt 3)]
+300BB760 0007
+
+[Skater B - 30 % (Alt 4)]
+300BB764 0007
+
+[Skater B - 40%]
+300BB758 000F
+
+[Skater B - 40% (Alt)]
+300BB75A 000F
+
+[Skater B - 40% (Alt 2)]
+300BB75E 000F
+
+[Skater B - 40% (Alt 3)]
+300BB760 000F
+
+[Skater B - 40% (Alt 4)]
+300BB764 000F
+
+[Skater B - 50%]
+300BB758 001F
+
+[Skater B - 50% (Alt)]
+300BB75A 001F
+
+[Skater B - 50% (Alt 2)]
+300BB75E 001F
+
+[Skater B - 50% (Alt 3)]
+300BB760 001F
+
+[Skater B - 50% (Alt 4)]
+300BB764 001F
+
+[Skater B - 60%]
+300BB758 003F
+
+[Skater B - 60% (Alt)]
+300BB75A 003F
+
+[Skater B - 60% (Alt 2)]
+300BB75E 003F
+
+[Skater B - 60% (Alt 3)]
+300BB760 003F
+
+[Skater B - 60% (Alt 4)]
+300BB764 003F
+
+[Skater B - 70%]
+300BB758 007F
+
+[Skater B - 70% (Alt)]
+300BB75A 007F
+
+[Skater B - 70% (Alt 2)]
+300BB75E 007F
+
+[Skater B - 70% (Alt 3)]
+300BB760 007F
+
+[Skater B - 70% (Alt 4)]
+300BB764 007F
+
+[Skater B - 80%]
+300BB758 00FF
+
+[Skater B - 80% (Alt)]
+300BB75A 00FF
+
+[Skater B - 80% (Alt 2)]
+300BB75E 00FF
+
+[Skater B - 80% (Alt 3)]
+300BB760 00FF
+
+[Skater B - 80% (Alt 4)]
+300BB764 00FF
+
+[Skater B - 90%]
+800BB758 01FF
+
+[Skater B - 90% (Alt)]
+800BB75A 01FF
+
+[Skater B - 90% (Alt 2)]
+800BB75E 01FF
+
+[Skater B - 90% (Alt 3)]
+800BB760 01FF
+
+[Skater B - 90% (Alt 4)]
+800BB764 01FF
+
+[Skater B - A lot of career money]
+D00BB750 0000
+800BB750 8760
+D00BB752 0000
+300BB752 0003
+
+[Skater B - A lot of money]
+D00BB754 0000
+800BB754 8760
+D00BB756 0000
+300BB756 0003
+
+[Skater B - All max]
+50000502 0000
+800BB77C 0A0A
+
+[Skater B - Level finished with Hangar, Mullet Falls, MT]
+300BB758 0001
+
+[Skater B - Manuals]
+300BB785 000A
+
+[Skater B - Marseille, France 100% & 1st gold medal]
+300BB75D 008F
+
+[Skater B - Max Air]
+300BB77C 000A
+
+[Skater B - Max Hang Time]
+300BB77D 000A
+
+[Skater B - Max Landing]
+300BB781 000A
+
+[Skater B - Max Lip-Balance]
+300BB784 000A
+
+[Skater B - Max Ollie]
+300BB77E 000A
+
+[Skater B - Max Rail-Balance]
+300BB783 000A
+
+[Skater B - Max Speed]
+300BB77F 000A
+
+[Skater B - Max Spin]
+300BB780 000A
+
+[Skater B - Max Switch]
+300BB782 000A
+
+[Skater B - NY-City, New York 10 %]
+300BB75E 0001
+
+[Skater B - Philadelphia, Pennsylvania 10 %]
+300BB764 0001
+
+[Skater B - School II, South California 10 %]
+300BB75A 0001
+
+[Skater B - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB763 008F
+
+[Skater B - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB767 008F
+
+[Skater B - Venice Beach, California 10 %]
+300BB760 0001
+
+[Skater C - 100%]
+800BB83C 03FF
+
+[Skater C - 100% (Alt)]
+800BB83E 03FF
+
+[Skater C - 100% (Alt 2)]
+800BB842 03FF
+
+[Skater C - 100% (Alt 3)]
+800BB844 03FF
+
+[Skater C - 100% (Alt 4)]
+800BB848 03FF
+
+[Skater C - 20 %]
+300BB83C 0003
+
+[Skater C - 20 % (Alt)]
+300BB83E 0003
+
+[Skater C - 20 % (Alt 2)]
+300BB842 0003
+
+[Skater C - 20 % (Alt 3)]
+300BB844 0003
+
+[Skater C - 20 % (Alt 4)]
+300BB848 0003
+
+[Skater C - 30 %]
+300BB83C 0007
+
+[Skater C - 30 % (Alt)]
+300BB83E 0007
+
+[Skater C - 30 % (Alt 2)]
+300BB842 0007
+
+[Skater C - 30 % (Alt 3)]
+300BB844 0007
+
+[Skater C - 30 % (Alt 4)]
+300BB848 0007
+
+[Skater C - 40%]
+300BB83C 000F
+
+[Skater C - 40% (Alt)]
+300BB83E 000F
+
+[Skater C - 40% (Alt 2)]
+300BB842 000F
+
+[Skater C - 40% (Alt 3)]
+300BB844 000F
+
+[Skater C - 40% (Alt 4)]
+300BB848 000F
+
+[Skater C - 50%]
+300BB83C 001F
+
+[Skater C - 50% (Alt)]
+300BB83E 001F
+
+[Skater C - 50% (Alt 2)]
+300BB842 001F
+
+[Skater C - 50% (Alt 3)]
+300BB844 001F
+
+[Skater C - 50% (Alt 4)]
+300BB848 001F
+
+[Skater C - 60%]
+300BB83C 003F
+
+[Skater C - 60% (Alt)]
+300BB83E 003F
+
+[Skater C - 60% (Alt 2)]
+300BB842 003F
+
+[Skater C - 60% (Alt 3)]
+300BB844 003F
+
+[Skater C - 60% (Alt 4)]
+300BB848 003F
+
+[Skater C - 70%]
+300BB83C 007F
+
+[Skater C - 70% (Alt)]
+300BB83E 007F
+
+[Skater C - 70% (Alt 2)]
+300BB842 007F
+
+[Skater C - 70% (Alt 3)]
+300BB844 007F
+
+[Skater C - 70% (Alt 4)]
+300BB848 007F
+
+[Skater C - 80%]
+300BB83C 00FF
+
+[Skater C - 80% (Alt)]
+300BB83E 00FF
+
+[Skater C - 80% (Alt 2)]
+300BB842 00FF
+
+[Skater C - 80% (Alt 3)]
+300BB844 00FF
+
+[Skater C - 80% (Alt 4)]
+300BB848 00FF
+
+[Skater C - 90%]
+800BB83C 01FF
+
+[Skater C - 90% (Alt)]
+800BB83E 01FF
+
+[Skater C - 90% (Alt 2)]
+800BB842 01FF
+
+[Skater C - 90% (Alt 3)]
+800BB844 01FF
+
+[Skater C - 90% (Alt 4)]
+800BB848 01FF
+
+[Skater C - A lot of career money]
+D00BB834 0000
+800BB834 8760
+D00BB836 0000
+300BB836 0003
+
+[Skater C - A lot of money]
+D00BB838 0000
+800BB838 8760
+D00BB83A 0000
+300BB83A 0003
+
+[Skater C - Level finished with Hangar, Mullet Falls, MT]
+300BB83C 0001
+
+[Skater C - Manuals]
+300BB869 000A
+
+[Skater C - Marseille, France 100% & 1st gold medal]
+300BB841 008F
+
+[Skater C - Max Air]
+300BB860 000A
+
+[Skater C - Max Hang Time]
+300BB861 000A
+
+[Skater C - Max Landing]
+300BB865 000A
+
+[Skater C - Max Lip-Balance]
+300BB868 000A
+
+[Skater C - Max Ollie]
+300BB862 000A
+
+[Skater C - Max Rail-Balance]
+300BB867 000A
+
+[Skater C - Max Speed]
+300BB863 000A
+
+[Skater C - Max Spin]
+300BB864 000A
+
+[Skater C - Max Switch]
+300BB866 000A
+
+[Skater C - NY-City, New York 10 %]
+300BB842 0001
+
+[Skater C - Philadelphia, Pennsylvania 10 %]
+300BB848 0001
+
+[Skater C - School II, South California 10 %]
+300BB83E 0001
+
+[Skater C - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB847 008F
+
+[Skater C - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB84B 008F
+
+[Skater C - Venice Beach, California 10 %]
+300BB844 0001
+
+[Skater D - 100%]
+800BB920 03FF
+
+[Skater D - 100% (Alt)]
+800BB922 03FF
+
+[Skater D - 100% (Alt 2)]
+800BB926 03FF
+
+[Skater D - 100% (Alt 3)]
+800BB928 03FF
+
+[Skater D - 100% (Alt 4)]
+800BB92C 03FF
+
+[Skater D - 20 %]
+300BB920 0003
+
+[Skater D - 20 % (Alt)]
+300BB922 0003
+
+[Skater D - 20 % (Alt 2)]
+300BB926 0003
+
+[Skater D - 20 % (Alt 3)]
+300BB928 0003
+
+[Skater D - 20 % (Alt 4)]
+300BB92C 0003
+
+[Skater D - 30 %]
+300BB920 0007
+
+[Skater D - 30 % (Alt)]
+300BB922 0007
+
+[Skater D - 30 % (Alt 2)]
+300BB926 0007
+
+[Skater D - 30 % (Alt 3)]
+300BB928 0007
+
+[Skater D - 30 % (Alt 4)]
+300BB92C 0007
+
+[Skater D - 40%]
+300BB920 000F
+
+[Skater D - 40% (Alt)]
+300BB922 000F
+
+[Skater D - 40% (Alt 2)]
+300BB926 000F
+
+[Skater D - 40% (Alt 3)]
+300BB928 000F
+
+[Skater D - 40% (Alt 4)]
+300BB92C 000F
+
+[Skater D - 50%]
+300BB920 001F
+
+[Skater D - 50% (Alt)]
+300BB922 001F
+
+[Skater D - 50% (Alt 2)]
+300BB926 001F
+
+[Skater D - 50% (Alt 3)]
+300BB928 001F
+
+[Skater D - 50% (Alt 4)]
+300BB92C 001F
+
+[Skater D - 60%]
+300BB920 003F
+
+[Skater D - 60% (Alt)]
+300BB922 003F
+
+[Skater D - 60% (Alt 2)]
+300BB926 003F
+
+[Skater D - 60% (Alt 3)]
+300BB928 003F
+
+[Skater D - 60% (Alt 4)]
+300BB92C 003F
+
+[Skater D - 70%]
+300BB920 007F
+
+[Skater D - 70% (Alt)]
+300BB922 007F
+
+[Skater D - 70% (Alt 2)]
+300BB926 007F
+
+[Skater D - 70% (Alt 3)]
+300BB928 007F
+
+[Skater D - 70% (Alt 4)]
+300BB92C 007F
+
+[Skater D - 80%]
+300BB920 00FF
+
+[Skater D - 80% (Alt)]
+300BB922 00FF
+
+[Skater D - 80% (Alt 2)]
+300BB926 00FF
+
+[Skater D - 80% (Alt 3)]
+300BB928 00FF
+
+[Skater D - 80% (Alt 4)]
+300BB92C 00FF
+
+[Skater D - 90%]
+800BB920 01FF
+
+[Skater D - 90% (Alt)]
+800BB922 01FF
+
+[Skater D - 90% (Alt 2)]
+800BB926 01FF
+
+[Skater D - 90% (Alt 3)]
+800BB928 01FF
+
+[Skater D - 90% (Alt 4)]
+800BB92C 01FF
+
+[Skater D - A lot of career money]
+D00BB918 0000
+800BB918 8760
+D00BB91A 0000
+300BB91A 0003
+
+[Skater D - A lot of money]
+D00BB91C 0000
+800BB91C 8760
+D00BB91E 0000
+300BB91E 0003
+
+[Skater D - All max]
+50000502 0000
+800BB944 0A0A
+
+[Skater D - Level finished with Hangar, Mullet Falls, MT]
+300BB920 0001
+
+[Skater D - Manuals]
+300BB94D 000A
+
+[Skater D - Marseille, France 100% & 1st gold medal]
+300BB925 008F
+
+[Skater D - Max Air]
+300BB944 000A
+
+[Skater D - Max Hang Time]
+300BB945 000A
+
+[Skater D - Max Landing]
+300BB949 000A
+
+[Skater D - Max Lip-Balance]
+300BB94C 000A
+
+[Skater D - Max Ollie]
+300BB946 000A
+
+[Skater D - Max Rail-Balance]
+300BB94B 000A
+
+[Skater D - Max Speed]
+300BB947 000A
+
+[Skater D - Max Spin]
+300BB948 000A
+
+[Skater D - Max Switch]
+300BB94A 000A
+
+[Skater D - NY-City, New York 10 %]
+300BB926 0001
+
+[Skater D - Philadelphia, Pennsylvania 10 %]
+300BB92C 0001
+
+[Skater D - School II, South California 10 %]
+300BB922 0001
+
+[Skater D - Skatestreet, Ventura 100% & 2nd gold medal]
+300BB92B 008F
+
+[Skater D - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BB92F 008F
+
+[Skater D - Venice Beach, California 10 %]
+300BB928 0001
+
+[Spider-Man - 100%]
+800BBBCC 03FF
+
+[Spider-Man - 100% (Alt)]
+800BBBCE 03FF
+
+[Spider-Man - 100% (Alt 2)]
+800BBBD2 03FF
+
+[Spider-Man - 100% (Alt 3)]
+800BBBD4 03FF
+
+[Spider-Man - 100% (Alt 4)]
+800BBBD8 03FF
+
+[Spider-Man - 20 %]
+300BBBCC 0003
+
+[Spider-Man - 20 % (Alt)]
+300BBBCE 0003
+
+[Spider-Man - 20 % (Alt 2)]
+300BBBD2 0003
+
+[Spider-Man - 20 % (Alt 3)]
+300BBBD4 0003
+
+[Spider-Man - 20 % (Alt 4)]
+300BBBD8 0003
+
+[Spider-Man - 30 %]
+300BBBCC 0007
+
+[Spider-Man - 30 % (Alt)]
+300BBBCE 0007
+
+[Spider-Man - 30 % (Alt 2)]
+300BBBD2 0007
+
+[Spider-Man - 30 % (Alt 3)]
+300BBBD4 0007
+
+[Spider-Man - 30 % (Alt 4)]
+300BBBD8 0007
+
+[Spider-Man - 40%]
+300BBBCC 000F
+
+[Spider-Man - 40% (Alt)]
+300BBBCE 000F
+
+[Spider-Man - 40% (Alt 2)]
+300BBBD2 000F
+
+[Spider-Man - 40% (Alt 3)]
+300BBBD4 000F
+
+[Spider-Man - 40% (Alt 4)]
+300BBBD8 000F
+
+[Spider-Man - 50%]
+300BBBCC 001F
+
+[Spider-Man - 50% (Alt)]
+300BBBCE 001F
+
+[Spider-Man - 50% (Alt 2)]
+300BBBD2 001F
+
+[Spider-Man - 50% (Alt 3)]
+300BBBD4 001F
+
+[Spider-Man - 50% (Alt 4)]
+300BBBD8 001F
+
+[Spider-Man - 60%]
+300BBBCC 003F
+
+[Spider-Man - 60% (Alt)]
+300BBBCE 003F
+
+[Spider-Man - 60% (Alt 2)]
+300BBBD2 003F
+
+[Spider-Man - 60% (Alt 3)]
+300BBBD4 003F
+
+[Spider-Man - 60% (Alt 4)]
+300BBBD8 003F
+
+[Spider-Man - 70%]
+300BBBCC 007F
+
+[Spider-Man - 70% (Alt)]
+300BBBCE 007F
+
+[Spider-Man - 70% (Alt 2)]
+300BBBD2 007F
+
+[Spider-Man - 70% (Alt 3)]
+300BBBD4 007F
+
+[Spider-Man - 70% (Alt 4)]
+300BBBD8 007F
+
+[Spider-Man - 80%]
+300BBBCC 00FF
+
+[Spider-Man - 80% (Alt)]
+300BBBCE 00FF
+
+[Spider-Man - 80% (Alt 2)]
+300BBBD2 00FF
+
+[Spider-Man - 80% (Alt 3)]
+300BBBD4 00FF
+
+[Spider-Man - 80% (Alt 4)]
+300BBBD8 00FF
+
+[Spider-Man - 90%]
+800BBBCC 01FF
+
+[Spider-Man - 90% (Alt)]
+800BBBCE 01FF
+
+[Spider-Man - 90% (Alt 2)]
+800BBBD2 01FF
+
+[Spider-Man - 90% (Alt 3)]
+800BBBD4 01FF
+
+[Spider-Man - 90% (Alt 4)]
+800BBBD8 01FF
+
+[Spider-Man - A lot of career money]
+D00BBBC4 0000
+800BBBC4 8760
+D00BBBC6 0000
+300BBBC6 0003
+
+[Spider-Man - All maximal]
+50000502 0000
+800BBBF0 0A0A
+
+[Spider-Man - Level finished with Hangar, Mullet Falls, MT]
+300BBBCC 0001
+
+[Spider-Man - Manuals]
+300BBBF9 000A
+
+[Spider-Man - Marseille, France 100% & 1st gold medal]
+300BBBD1 008F
+
+[Spider-Man - Max Air]
+300BBBF0 000A
+
+[Spider-Man - Max Hang Time]
+300BBBF1 000A
+
+[Spider-Man - Max Landing]
+300BBBF5 000A
+
+[Spider-Man - Max Lip-Balance]
+300BBBF8 000A
+
+[Spider-Man - Max Ollie]
+300BBBF2 000A
+
+[Spider-Man - Max Rail-Balance]
+300BBBF7 000A
+
+[Spider-Man - Max Spin]
+300BBBF4 000A
+
+[Spider-Man - Max Switch]
+300BBBF6 000A
+
+[Spider-Man - MaxTempo]
+300BBBF3 000A
+
+[Spider-Man - NY-City, New York 10 %]
+300BBBD2 0001
+
+[Spider-Man - Philadelphia, Pennsylvania 10 %]
+300BBBD8 0001
+
+[Spider-Man - School II, South California 10 %]
+300BBBCE 0001
+
+[Spider-Man - Skatestreet, Ventura 100% & 2nd gold medal]
+300BBBD7 008F
+
+[Spider-Man - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BBBDB 008F
+
+[Spider-Man - Venice Beach, California 10 %]
+300BBBD4 0001
+
+[Spider-Man - VielGeld]
+D00BBBC8 0000
+800BBBC8 8760
+D00BBBCA 0000
+300BBBCA 0003
+
+[Steve Caballero - 100%]
+800BACA8 03FF
+
+[Steve Caballero - 100% (Alt)]
+800BACAA 03FF
+
+[Steve Caballero - 100% (Alt 2)]
+800BACAE 03FF
+
+[Steve Caballero - 100% (Alt 3)]
+800BACB0 03FF
+
+[Steve Caballero - 100% (Alt 4)]
+800BACB4 03FF
+
+[Steve Caballero - 20 %]
+300BACA8 0003
+
+[Steve Caballero - 20 % (Alt)]
+300BACAA 0003
+
+[Steve Caballero - 20 % (Alt 2)]
+300BACAE 0003
+
+[Steve Caballero - 20 % (Alt 3)]
+300BACB0 0003
+
+[Steve Caballero - 20 % (Alt 4)]
+300BACB4 0003
+
+[Steve Caballero - 30 %]
+300BACA8 0007
+
+[Steve Caballero - 30 % (Alt)]
+300BACAA 0007
+
+[Steve Caballero - 30 % (Alt 2)]
+300BACAE 0007
+
+[Steve Caballero - 30 % (Alt 3)]
+300BACB0 0007
+
+[Steve Caballero - 30 % (Alt 4)]
+300BACB4 0007
+
+[Steve Caballero - 40%]
+300BACA8 000F
+
+[Steve Caballero - 40% (Alt)]
+300BACAA 000F
+
+[Steve Caballero - 40% (Alt 2)]
+300BACAE 000F
+
+[Steve Caballero - 40% (Alt 3)]
+300BACB0 000F
+
+[Steve Caballero - 40% (Alt 4)]
+300BACB4 000F
+
+[Steve Caballero - 50%]
+300BACA8 001F
+
+[Steve Caballero - 50% (Alt)]
+300BACAA 001F
+
+[Steve Caballero - 50% (Alt 2)]
+300BACAE 001F
+
+[Steve Caballero - 50% (Alt 3)]
+300BACB0 001F
+
+[Steve Caballero - 50% (Alt 4)]
+300BACB4 001F
+
+[Steve Caballero - 60%]
+300BACA8 003F
+
+[Steve Caballero - 60% (Alt)]
+300BACAA 003F
+
+[Steve Caballero - 60% (Alt 2)]
+300BACAE 003F
+
+[Steve Caballero - 60% (Alt 3)]
+300BACB0 003F
+
+[Steve Caballero - 60% (Alt 4)]
+300BACB4 003F
+
+[Steve Caballero - 70%]
+300BACA8 007F
+
+[Steve Caballero - 70% (Alt)]
+300BACAA 007F
+
+[Steve Caballero - 70% (Alt 2)]
+300BACAE 007F
+
+[Steve Caballero - 70% (Alt 3)]
+300BACB0 007F
+
+[Steve Caballero - 70% (Alt 4)]
+300BACB4 007F
+
+[Steve Caballero - 80%]
+300BACA8 00FF
+
+[Steve Caballero - 80% (Alt)]
+300BACAA 00FF
+
+[Steve Caballero - 80% (Alt 2)]
+300BACAE 00FF
+
+[Steve Caballero - 80% (Alt 3)]
+300BACB0 00FF
+
+[Steve Caballero - 80% (Alt 4)]
+300BACB4 00FF
+
+[Steve Caballero - 90%]
+800BACA8 01FF
+
+[Steve Caballero - 90% (Alt)]
+800BACAA 01FF
+
+[Steve Caballero - 90% (Alt 2)]
+800BACAE 01FF
+
+[Steve Caballero - 90% (Alt 3)]
+800BACB0 01FF
+
+[Steve Caballero - 90% (Alt 4)]
+800BACB4 01FF
+
+[Steve Caballero - A lot of career money]
+D00BACA0 0000
+800BACA0 8760
+D00BACA2 0000
+800BACA2 0003
+
+[Steve Caballero - A lot of money]
+D00BACA4 0000
+800BACA4 8760
+D00BACA6 0000
+300BACA6 0003
+
+[Steve Caballero - All max]
+50000502 0000
+800BACCC 0A0A
+
+[Steve Caballero - Level finished with Hangar, Mullet Falls, MT]
+300BACA8 0001
+
+[Steve Caballero - Manuals]
+300BACD5 000A
+
+[Steve Caballero - Marseille, France 100% & 1st gold medal]
+300BACAD 008F
+
+[Steve Caballero - Max Air]
+300BACCC 000A
+
+[Steve Caballero - Max Hang Time]
+300BACCD 000A
+
+[Steve Caballero - Max Landing]
+300BACD1 000A
+
+[Steve Caballero - Max Lip-Balance]
+300BACD4 000A
+
+[Steve Caballero - Max Ollie]
+300BACCE 000A
+
+[Steve Caballero - Max Rail-Balance]
+300BACD3 000A
+
+[Steve Caballero - Max Speed]
+300BACCF 000A
+
+[Steve Caballero - Max Spin]
+300BACD0 000A
+
+[Steve Caballero - Max Switch]
+300BACD2 000A
+
+[Steve Caballero - NY-City, New York 10 %]
+300BACAE 0001
+
+[Steve Caballero - Philadelphia, Pennsylvania 10 %]
+300BACB4 0001
+
+[Steve Caballero - School II, South California 10 %]
+300BACAA 0001
+
+[Steve Caballero - Skatestreet, Ventura 100% & 2nd gold medal]
+300BACB3 008F
+
+[Steve Caballero - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BACB7 008F
+
+[Steve Caballero - Venice Beach, California 10 %]
+300BACB0 0001
+
+[Tony Hawk - 100%]
+800BAAE0 03FF
+
+[Tony Hawk - 100% (Alt)]
+800BAAE2 03FF
+
+[Tony Hawk - 100% (Alt 2)]
+800BAAE6 03FF
+
+[Tony Hawk - 100% (Alt 3)]
+800BAAE8 03FF
+
+[Tony Hawk - 100% (Alt 4)]
+800BAAEC 03FF
+
+[Tony Hawk - 20 %]
+300BAAE0 0003
+
+[Tony Hawk - 20 % (Alt)]
+300BAAE2 0003
+
+[Tony Hawk - 20 % (Alt 2)]
+300BAAE6 0003
+
+[Tony Hawk - 20 % (Alt 3)]
+300BAAE8 0003
+
+[Tony Hawk - 20 % (Alt 4)]
+300BAAEC 0003
+
+[Tony Hawk - 30 %]
+300BAAE0 0007
+
+[Tony Hawk - 30 % (Alt)]
+300BAAE2 0007
+
+[Tony Hawk - 30 % (Alt 2)]
+300BAAE6 0007
+
+[Tony Hawk - 30 % (Alt 3)]
+300BAAE8 0007
+
+[Tony Hawk - 30 % (Alt 4)]
+300BAAEC 0007
+
+[Tony Hawk - 40%]
+300BAAE0 000F
+
+[Tony Hawk - 40% (Alt)]
+300BAAE2 000F
+
+[Tony Hawk - 40% (Alt 2)]
+300BAAE6 000F
+
+[Tony Hawk - 40% (Alt 3)]
+300BAAE8 000F
+
+[Tony Hawk - 40% (Alt 4)]
+300BAAEC 000F
+
+[Tony Hawk - 50%]
+300BAAE0 001F
+
+[Tony Hawk - 50% (Alt)]
+300BAAE2 001F
+
+[Tony Hawk - 50% (Alt 2)]
+300BAAE6 001F
+
+[Tony Hawk - 50% (Alt 3)]
+300BAAE8 001F
+
+[Tony Hawk - 50% (Alt 4)]
+300BAAEC 001F
+
+[Tony Hawk - 60%]
+300BAAE0 003F
+
+[Tony Hawk - 60% (Alt)]
+300BAAE2 003F
+
+[Tony Hawk - 60% (Alt 2)]
+300BAAE6 003F
+
+[Tony Hawk - 60% (Alt 3)]
+300BAAE8 003F
+
+[Tony Hawk - 60% (Alt 4)]
+300BAAEC 003F
+
+[Tony Hawk - 70%]
+300BAAE0 007F
+
+[Tony Hawk - 70% (Alt)]
+300BAAE2 007F
+
+[Tony Hawk - 70% (Alt 2)]
+300BAAE6 007F
+
+[Tony Hawk - 70% (Alt 3)]
+300BAAE8 007F
+
+[Tony Hawk - 70% (Alt 4)]
+300BAAEC 007F
+
+[Tony Hawk - 80%]
+300BAAE0 00FF
+
+[Tony Hawk - 80% (Alt)]
+300BAAE2 00FF
+
+[Tony Hawk - 80% (Alt 2)]
+300BAAE6 00FF
+
+[Tony Hawk - 80% (Alt 3)]
+300BAAE8 00FF
+
+[Tony Hawk - 80% (Alt 4)]
+300BAAEC 00FF
+
+[Tony Hawk - 90%]
+800BAAE0 01FF
+
+[Tony Hawk - 90% (Alt)]
+800BAAE2 01FF
+
+[Tony Hawk - 90% (Alt 2)]
+800BAAE6 01FF
+
+[Tony Hawk - 90% (Alt 3)]
+800BAAE8 01FF
+
+[Tony Hawk - 90% (Alt 4)]
+800BAAEC 01FF
+
+[Tony Hawk - All max]
+50000502 0000
+800BAB04 0A0A
+
+[Tony Hawk - Level finished with Hangar, Mullet Falls, MT]
+300BAAE0 0001
+
+[Tony Hawk - Manuals]
+300BAB0D 000A
+
+[Tony Hawk - Marseille, France 100% & 1st gold medal]
+300BAAE5 008F
+
+[Tony Hawk - Max Air]
+300BAB04 000A
+
+[Tony Hawk - Max Hang Time]
+300BAB05 000A
+
+[Tony Hawk - Max Landing]
+300BAB09 000A
+
+[Tony Hawk - Max Lip-Balance]
+300BAB0C 000A
+
+[Tony Hawk - Max Ollie]
+300BAB06 000A
+
+[Tony Hawk - Max Rail-Balance]
+300BAB0B 000A
+
+[Tony Hawk - Max Speed]
+300BAB07 000A
+
+[Tony Hawk - Max Spin]
+300BAB08 000A
+
+[Tony Hawk - Max Switch]
+300BAB0A 000A
+
+[Tony Hawk - NY-City, New York 10 %]
+300BAAE6 0001
+
+[Tony Hawk - Philadelphia, Pennsylvania 10 %]
+300BAAEC 0001
+
+[Tony Hawk - School II, South California 10 %]
+300BAAE2 0001
+
+[Tony Hawk - Skatestreet, Ventura 100% & 2nd gold medal]
+300BAAEB 008F
+
+[Tony Hawk - The Bullarena, Mexiko 100% & 3rd gold medal]
+300BAAEF 008F
+
+[Tony Hawk - Venice Beach, California 10 %]
+300BAAE8 0001

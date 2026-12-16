@@ -1,0 +1,373 @@
+# Medal of Honor - Underground (SLES-03124)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Medal%20of%20Honor%20-%20Underground%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Level 1 - Infinite health - Part 1]
+300F0CEA 0080
+
+[Level 1 - Infinite health - Part 2]
+300E550A 0080
+
+[Level 1 - Infinite health - Part 3]
+300EC48A 0080
+
+[Level 1 - Infinite health - Part 4]
+300D71AA 0080
+
+[Level 1 - Infinite health - Part 5]
+300E48AA 0080
+
+[Level 1 - Infinite health - Part 6]
+300E264A 0080
+
+[Level 1 - Infinite health - Part 7]
+300DD80A 0080
+
+[Level 1 - Infinite health - Part 8]
+300E860A 0080
+
+[Level 1 - Ranking: excellent - Part 1]
+80039E0C 0002
+
+[Level 1 - Ranking: excellent - Part 2]
+80039ED4 0002
+
+[Level 1 - Ranking: excellent - Part 3]
+80039F9C 0002
+
+[Level 1 - Ranking: excellent - Part 4]
+8003A064 0002
+
+[Level 1 - Ranking: excellent - Part 5]
+8003A12C 0002
+
+[Level 1 - Ranking: excellent - Part 6]
+8003A1F4 0002
+
+[Level 1 - Ranking: excellent - Part 7]
+8003A2BC 0002
+
+[Level 1 - Ranking: excellent - Part 8]
+8003A384 0002
+
+[Level 1 - Unlocked - Part 1]
+30039EDC 0001
+
+[Level 1 - Unlocked - Part 2]
+30039FA4 0001
+
+[Level 1 - Unlocked - Part 3]
+3003A06C 0001
+
+[Level 1 - Unlocked - Part 4]
+3003A134 0001
+
+[Level 1 - Unlocked - Part 5]
+3003A1FC 0001
+
+[Level 1 - Unlocked - Part 6]
+3003A2C4 0001
+
+[Level 1 - Unlocked - Part 7]
+3003A38C 0001
+
+[Level 2 - Infinite health - Part 1]
+300E2DDA 0080
+
+[Level 2 - Infinite health - Part 2]
+300D9C8A 0080
+
+[Level 2 - Infinite health - Part 3]
+300DCDEA 0080
+
+[Level 2 - Infinite health - Part 4]
+300DDCCA 0080
+
+[Level 2 - Infinite health - Part 5]
+300E190A 0080
+
+[Level 2 - Infinite health - Part 6]
+300FA97A 0080
+
+[Level 2 - Infinite health - Part 7]
+300DC5EA 0080
+
+[Level 2 - Infinite health - Part 8]
+300DFBCA 0080
+
+[Level 2 - Ranking: excellent - Part 1]
+80039E3C 0002
+
+[Level 2 - Ranking: excellent - Part 2]
+80039F04 0002
+
+[Level 2 - Ranking: excellent - Part 3]
+80039FCC 0002
+
+[Level 2 - Ranking: excellent - Part 4]
+8003A094 0002
+
+[Level 2 - Ranking: excellent - Part 5]
+8003A15C 0002
+
+[Level 2 - Ranking: excellent - Part 6]
+8003A224 0002
+
+[Level 2 - Ranking: excellent - Part 7]
+8003A2EC 0002
+
+[Level 2 - Ranking: excellent - Part 8]
+8003A3B4 0002
+
+[Level 2 - Unlocked - Part 1]
+30039E44 0001
+
+[Level 2 - Unlocked - Part 2]
+30039F0C 0001
+
+[Level 2 - Unlocked - Part 3]
+30039FD4 0001
+
+[Level 2 - Unlocked - Part 4]
+3003A09C 0001
+
+[Level 2 - Unlocked - Part 5]
+3003A164 0001
+
+[Level 2 - Unlocked - Part 6]
+3003A22C 0001
+
+[Level 2 - Unlocked - Part 7]
+3003A2F4 0001
+
+[Level 2 - Unlocked - Part 8]
+3003A3BC 0001
+
+[Level 3 - Bazooka MachineGun]
+D00A0532 BFFF
+800E45CE 0063
+D00A0532 FFFD
+800E45B8 0D02
+
+[Level 3 - Infinite health - Part 1]
+300E6E2A 0080
+
+[Level 3 - Infinite health - Part 2]
+300E57DA 0080
+
+[Level 3 - Infinite health - Part 3]
+300F147A 0080
+
+[Level 3 - Infinite health - Part 4]
+300DE6BA 0080
+
+[Level 3 - Infinite health - Part 5]
+300E455A 0080
+
+[Level 3 - Infinite health - Part 6]
+300E82EA 0080
+
+[Level 3 - Infinite health - Part 7]
+300E4F9A 0080
+
+[Level 3 - Infinite health - Part 8]
+300E426A 0080
+
+[Level 3 - Ranking: excellent - Part 1]
+80039E6C 0002
+
+[Level 3 - Ranking: excellent - Part 2]
+80039F34 0002
+
+[Level 3 - Ranking: excellent - Part 3]
+80039FFC 0002
+
+[Level 3 - Ranking: excellent - Part 4]
+8003A0C4 0002
+
+[Level 3 - Ranking: excellent - Part 5]
+8003A18C 0002
+
+[Level 3 - Ranking: excellent - Part 6]
+8003A254 0002
+
+[Level 3 - Ranking: excellent - Part 7]
+8003A31C 0002
+
+[Level 3 - Ranking: excellent - Part 8]
+8003A3E4 0002
+
+[Level 3 - Unlocked - Part 1]
+30039E74 0001
+
+[Level 3 - Unlocked - Part 2]
+30039F3C 0001
+
+[Level 3 - Unlocked - Part 3]
+3003A004 0001
+
+[Level 3 - Unlocked - Part 4]
+3003A0CC 0001
+
+[Level 3 - Unlocked - Part 5]
+3003A194 0001
+
+[Level 3 - Unlocked - Part 6]
+3003A25C 0001
+
+[Level 3 - Unlocked - Part 7]
+3003A324 0001
+
+[Level 3 - Unlocked - Part 8]
+3003A3EC 0001
+
+[Level 4 - Infinite health - Part 1]
+300E689A 0080
+
+[Level 4 - Infinite health - Part 2]
+300E74CA 0080
+
+[Level 4 - Ranking: excellent - Part 1]
+80039E9C 0002
+
+[Level 4 - Ranking: excellent - Part 2]
+80039F64 0002
+
+[Level 4 - Unlocked - Part 1]
+30039EA4 0001
+
+[Level 4 - Unlocked - Part 2]
+30039F6C 0001
+
+[P1 - Bazooka MachineGun]
+D0099E32 BFFF
+80159922 0063
+D0099E32 FFFD
+8015990C 0D02
+
+[P1 - Bazooka MachineGun (Alt)]
+D0099E32 BFFF
+8015D4B2 0063
+D0099E32 FFFD
+8015D49C 0D02
+
+[P1 - Bazooka MachineGun (Alt 2)]
+D0099E32 BFFF
+80148432 0063
+D0099E32 FFFD
+8014841C 0D02
+
+[P1 - Bazooka MachineGun (Alt 3)]
+D0099E32 BFFF
+8013F8B2 0063
+D0099E32 FFFD
+8013F89C 0D02
+
+[P1 - Bazooka MachineGun (Alt 4)]
+D0099E32 BFFF
+80133B72 0063
+D0099E32 FFFD
+80133B5C 0D02
+
+[P1 - Jump]
+D0099E32 EFFF
+801596E2 FFF4
+
+[P1 - Jump (Alt)]
+D0099E32 EFFF
+8015D272 FFF4
+
+[P1 - Jump (Alt 2)]
+D0099E32 EFFF
+801481F2 FFF4
+
+[P1 - Jump (Alt 3)]
+D0099E32 EFFF
+8013F672 FFF4
+
+[P1 - Jump (Alt 4)]
+D0099E32 EFFF
+80133932 FFF4
+
+[P2 - Bazooka MachineGun]
+D0099E56 BFFF
+80156D62 0063
+D0099E56 FFFD
+80156D4C 0D02
+
+[P2 - Bazooka MachineGun (Alt)]
+D0099E56 BFFF
+8015A8F2 0063
+D0099E56 FFFD
+8015A8DC 0D02
+
+[P2 - Bazooka MachineGun (Alt 2)]
+D0099E56 BFFF
+80145872 0063
+D0099E56 FFFD
+8014585C 0D02
+
+[P2 - Bazooka MachineGun (Alt 3)]
+D0099E56 BFFF
+8013CCF2 0063
+D0099E56 FFFD
+8013CCDC 0D02
+
+[P2 - Bazooka MachineGun (Alt 4)]
+D0099E56 BFFF
+80130FB2 0063
+D0099E56 FFFD
+80130F9C 0D02
+
+[P2 - Jump]
+D0099E56 EFFF
+80156B22 FFF4
+
+[P2 - Jump (Alt)]
+D0099E56 EFFF
+8015A6B2 FFF4
+
+[P2 - Jump (Alt 2)]
+D0099E56 EFFF
+80145632 FFF4
+
+[P2 - Jump (Alt 3)]
+D0099E56 EFFF
+8013CAB2 FFF4
+
+[P2 - Jump (Alt 4)]
+D0099E56 EFFF
+80130D72 FFF4
+
+[Story Mode - Have all mementos]
+80039D20 FFFF
+
+[Story Mode - Infinite ammo (on pickup)]
+D008CCDE 2442
+8008CCDE 2400
+D008D46A 2442
+8008D46A 2400
+
+[Story Mode - Infinite health all levels]
+D004E166 AE02
+8004E166 2400
+D005B14A 8C82
+8005B14A 2400
+
+[Story Mode - Invincibility]
+80039D28 0080
+
+[Story Mode - Invincibility all levels]
+D004E15C 1023
+8004E15C 2400
+D005B14A 8C82
+8005B14A 2400
+
+[Story Mode - Rapid fire]
+80039D28 0020
+
+[Story Mode - Rapid fire & invincibility]
+80039D28 00A0

@@ -1,0 +1,325 @@
+# Dino Crisis 2 (SLUS-01279)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dino%20Crisis%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On-Version 1)]
+D00D639C 023A
+800D639E 1000
+
+[Enable Code (Must Be On-Version 2)]
+D00D6314 000A
+800D6316 1000
+
+[Max Extinct Points]
+800AEE10 967F
+800AEE12 0098
+
+[Have Infinite Extinction Points At Character Buying Screen (At End of The Game)]
+800AEE28 967F
+800AEE2A 0098
+800D84E8 967F
+800D84EA 0098
+
+[Freeze Dinos (They Can't Move)]
+80035532 2400
+
+[Walk Thru Walls]
+80038E02 2400
+
+[High Jump In Water Stage (Press Triangle)]
+D00AF130 0010
+800EA036 F000
+
+[All Weapons Available In Shop]
+D01CE5C0 0074
+801CE5C0 0001
+D01CE5C8 0074
+801CE5C8 0001
+D01CE5D0 000A
+801CE5D0 0001
+D01CE5D8 0012
+801CE5D8 0001
+D01CE5E0 0012
+801CE5E0 0001
+D01CE5E8 0014
+801CE5E8 0001
+D01CE5F0 0016
+801CE5F0 0001
+D01CE5F8 0016
+801CE5F8 0001
+D01CE600 0017
+801CE600 0001
+
+[Short Version Of All Weapons Available In Shop]
+C1000000 5000
+50000908 0000
+801CE5C0 0001
+
+[Have All Files]
+800AEEE0 FD77
+800AEEE2 FFF3
+
+[Have All Files (Alt)]
+800AEEE0 FD77
+800AEEE2 FFF3
+800AEA80 FD77
+800AEA82 FFF3
+
+[Have All Key Items]
+800AEED8 FFFF
+800AEEDA 03FF
+
+[Health Always At 25%]
+800EC6D4 0200
+
+[Health Always At 50%]
+800EC6D4 0300
+
+[Health Always At 75%]
+800EC6D4 0400
+
+[Health Always At DANGER Level]
+800EC6D4 0100
+
+[Health Always At DANGER Level'Empty Bar, Plus 1-Hit Kills You'.]
+800EC6D4 0000
+
+[Hit Anywhere]
+8003F416 2400
+
+[Hyper Mode]
+800714DC 0000
+
+[Hyper Mode (Alt)]
+800901B4 095B
+
+[Hyper Mode (Note)]
+D00ABAA2 EBFF
+800714DC 0000
+D00ABAA2 E7FF
+800714DC 0005
+
+[Infinite Health (Alt)]
+D0022470 010A
+80022472 8645
+D0022484 0108
+80022486 A645
+
+[Infinite Health (Alt 2)]
+800EC6D4 0500
+
+[Max Combo (Shows Up At In-Between Room Screens)]
+800AE844 0063
+
+[Max No Damage Bonus Score]
+800AE840 FFFF
+
+[Max Room Total Score]
+800AE834 967F
+800AE836 0098
+
+[Slow Motion Mode]
+800901B4 195B
+
+[Slow Motion Mode 2]
+800912E0 1EAB
+
+[Stop Timer In Colosseum Mode]
+800AEEE4 4650
+
+[Sugar Rush Mode'Shaking Character']
+800EC648 1D48
+
+[Ultra Fast Mode]
+800EC6C0 0500
+
+[Item Slot 1 - Have Item]
+300AEDC8 0001
+
+[Item Slot 1 - Infinite Quantity]
+800AEDD0 0009
+
+[Item Slot 1 - Max Quantity]
+800AEDD2 0009
+
+[Item Slot 2 - Have Item]
+300AEDD4 0001
+
+[Item Slot 2 - Infinite Quantity]
+800AEDDC 0009
+
+[Item Slot 2 - Max Quantity]
+800AEDDE 0009
+
+[Item Slot 3 - Have Item]
+300AEDE0 0001
+
+[Item Slot 3 - Infinite Quantity]
+800AEDE8 0009
+
+[Item Slot 3 - Max Quantity]
+800AEDEA 0009
+
+[Item Slot 4 - Have Item]
+300AEDEC 0001
+
+[Item Slot 4 - Infinite Quantity]
+800AEDF4 0009
+
+[Item Slot 4 - Max Quantity]
+800AEDF6 0009
+
+[Item Slot 5 - Have Item]
+300AEDF8 0001
+
+[Item Slot 5 - Infinite Quantity]
+800AEE00 0009
+
+[Item Slot 5 - Max Quantity]
+800AEE02 0009
+
+[Item Slot 6 - Have Item]
+300AEE04 0001
+
+[Item Slot 6 - Infinite Ammo (All Weapons)]
+D00524F4 0C60
+800524F6 2400
+
+[Item Slot 6 - Infinite Quantity]
+800AEE0C 0009
+
+[Item Slot 6 - Max Quantity]
+800AEE0E 0009
+
+[Item Slot 6 - Super Mega Rapid Fire (All Weapons)]
+D00488F0 0006
+800488F2 2400
+
+[Save Room Only - Birthday Suit Regina'Nude Regina']
+800EC6D0 007F
+800EC6D2 7D8E
+
+[Save Room Only - Character Thin As Paper Mode]
+800EC638 0000
+800EC640 1000
+
+[Save Room Only - Glitch Character Mode]
+800EC6D0 018E
+
+[Save Room Only - Glitch Game Mode]
+801C51C4 1120
+801D2CBA 0967
+
+[Save Room Only - Invisible Mode]
+800EC638 0000
+800EC640 0000
+
+[Weapon Slot 1 - Have Weapon]
+300AECD8 0001
+
+[Weapon Slot 1 - Infinite Ammo]
+800AECE0 270F
+
+[Weapon Slot 1 - Max Ammo]
+800AECE2 270F
+
+[Weapon Slot 10 - Extra Items]
+D00560AC FFFF
+800560AC 0001
+
+[Weapon Slot 10 - Have Extra Crisis Mode]
+800AECA8 0100
+800AECAA 0101
+800AECAC 0101
+
+[Weapon Slot 10 - Have Weapon]
+300AED44 0001
+
+[Weapon Slot 10 - Infinite Ammo]
+800AED4C 270F
+
+[Weapon Slot 10 - Infinite Item Usage]
+D00560B0 0008
+800560B2 2400
+
+[Weapon Slot 10 - Max Ammo]
+800AED4E 270F
+
+[Weapon Slot 10 - View Ending FMV (Select New Game)]
+D00AECAC 0101
+800AECAC 0504
+
+[Weapon Slot 2 - Have Weapon]
+300AECE4 0001
+
+[Weapon Slot 2 - Infinite Ammo]
+800AECEC 270F
+
+[Weapon Slot 2 - Max Ammo]
+800AECEE 270F
+
+[Weapon Slot 3 - Have Weapon]
+300AECF0 0001
+
+[Weapon Slot 3 - Infinite Ammo]
+800AECF8 270F
+
+[Weapon Slot 3 - Max Ammo]
+800AECFA 270F
+
+[Weapon Slot 4 - Have Weapon]
+300AECFC 0001
+
+[Weapon Slot 4 - Infinite Ammo]
+800AED04 270F
+
+[Weapon Slot 4 - Max Ammo]
+800AED06 270F
+
+[Weapon Slot 5 - Have Weapon]
+300AED08 0001
+
+[Weapon Slot 5 - Infinite Ammo]
+800AED10 270F
+
+[Weapon Slot 5 - Max Ammo]
+800AED12 270F
+
+[Weapon Slot 6 - Have Weapon]
+300AED14 0001
+
+[Weapon Slot 6 - Infinite Ammo]
+800AED1C 270F
+
+[Weapon Slot 6 - Max Ammo]
+800AED1E 270F
+
+[Weapon Slot 7 - Have Weapon]
+300AED20 0001
+
+[Weapon Slot 7 - Infinite Ammo]
+800AED28 270F
+
+[Weapon Slot 7 - Max Ammo]
+800AED2A 270F
+
+[Weapon Slot 8 - Have Weapon]
+300AED2C 0001
+
+[Weapon Slot 8 - Infinite Ammo]
+800AED34 270F
+
+[Weapon Slot 8 - Max Ammo]
+800AED36 270F
+
+[Weapon Slot 9 - Have Weapon]
+300AED38 0001
+
+[Weapon Slot 9 - Infinite Ammo]
+800AED40 270F
+
+[Weapon Slot 9 - Max Ammo]
+800AED42 270F

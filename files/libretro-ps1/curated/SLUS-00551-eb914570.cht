@@ -1,0 +1,115 @@
+# Resident Evil - Director's Cut (SLUS-00551)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Resident%20Evil%20-%20Director%27s%20Cut%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Change box item: (L2)/(R2)]
+E00C8457 0004
+E00B7FF4 0000
+D00CF848 0002
+200C8724 0001
+E00C8457 0004
+E00B7FF4 0000
+D00CF848 0001
+210C8724 0001
+E00C8724 00FF
+300C8724 004B
+E30C8724 004B
+300C8724 0000
+
+[Dark House Mode]
+3002A008 0099
+
+[Disable Auto Aim]
+8003EB36 1000
+
+[Enable Infinite Rocket Launcher & Magnum]
+300C870C 0022
+
+[Faster Door Sequence]
+8001A64E 1000
+
+[First Vs Sneak 'Cannot Attack You']
+80116DCC 0000
+80116DE8 0000
+80116E8C 0000
+
+[First Zombie Has Infinite Health]
+300C532C 0054
+
+[Freeze save count]
+E00C8456 0003
+E0018A8C 0001
+210C8688 0001
+E00C8456 0003
+30018A8C 0000
+E00C8456 0004
+E0018A8C 0000
+200C8688 0001
+E00C8456 0004
+30018A8C 0001
+
+[Freeze Zombie (Only Work in House and Floor 1)]
+80106068 1024
+
+[Hit Anywhere]
+800122EE 2400
+8003EB36 1000
+
+[Infinite Ammo All Weapons Except Flame Thrower]
+8003F574 2400
+
+[Infinite health]
+300C51AC 008C
+
+[Item chest anywhere: (L1)+(Triangle)]
+D00C8680 8800
+E00C8457 0000
+300C8457 0003
+
+[One Hit Kill Enemies]
+80012506 0000
+
+[Player Direct Push Zombie Away (Only Work in House and Floor 1)]
+30109D6E 0004
+
+[Save anywhere: (L1)+(Square)]
+D0090518 85FC
+80090518 B040
+D00C8680 0A00
+80090518 85FC
+
+[Save count 0]
+300C8688 0000
+
+[Save without ribbons: (L1)]
+E00C8681 0008
+30038664 0001
+E0038664 0001
+300189E6 0008
+E00C8456 0004
+30038664 0009
+E0038664 0009
+300189E6 0000
+
+[Turbo Mode During Cutscenes]
+8007BAF6 2400
+D00C3002 8080
+8007BAF6 0044
+
+[Turbo Mode During Cutscenes (Alt)]
+8007BAF6 2400
+D00C3002 8000
+8007BAF6 0044
+
+[When Zombie Catch You After Leave You He Will Dead (Only Work in House and Floor 1)]
+80109FE6 1061
+
+[Zombie Cannot Follow You (Only In House Floor 1)]
+801095AE 1041
+801095B6 3C01
+
+[Zombie Catch Player Until To Dead (Only Work in House and Floor 1)]
+30109D60 0015

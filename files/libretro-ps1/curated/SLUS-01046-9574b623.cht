@@ -1,0 +1,475 @@
+# Star Wars - Episode I - Jedi Power Battles (SLUS-01046)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Episode%20I%20-%20Jedi%20Power%20Battles%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Credits (Lives) Never Decrease (ASM)]
+D0027F2E 2444
+80027F2C 0000
+
+[Ad Gallia - Have City of Theed Beaten]
+300B2658 0001
+
+[Ad Gallia - Have Coruscant Beaten]
+300B265B 0001
+
+[Ad Gallia - Have Final Battle Beaten]
+300B265F 0001
+
+[Ad Gallia - Have Max Skills - City of Theed]
+3008C9E7 0004
+
+[Ad Gallia - Have Max Skills - Coruscant]
+3008C9EA 0004
+
+[Ad Gallia - Have Max Skills - Palace Cliffs]
+3008C9ED 0004
+
+[Ad Gallia - Have Max Skills - Ruins]
+3008C9EB 0004
+
+[Ad Gallia - Have Max Skills - Streets of Theed]
+3008C9EC 0004
+
+[Ad Gallia - Have Max Skills - Swamps of Naboo]
+3008C9E6 0004
+
+[Ad Gallia - Have Max Skills - Tatooine]
+3008C9E9 0004
+
+[Ad Gallia - Have Max Skills - Theed Palace]
+3008C9E8 0004
+
+[Ad Gallia - Have Palace Cliffs Beaten]
+300B265E 0001
+
+[Ad Gallia - Have Ruins Beaten]
+300B265C 0001
+
+[Ad Gallia - Have Streets of Theed Beaten]
+300B265D 0001
+
+[Ad Gallia - Have Swamps of Naboo Beaten]
+300B2657 0001
+
+[Ad Gallia - Have Tatooine Beaten]
+300B265A 0001
+
+[Ad Gallia - Have Theed Palace Beaten]
+300B2659 0001
+
+[Ad Gallia - Have Trade Federation Battleship Beaten]
+300B2656 0001
+
+[All Levels Unlocked & Skill Maxed Out - Enable Ultimate Saber Mode]
+300AD29D 0001
+
+[All Levels Unlocked & Skill Maxed Out - Infinite Credits]
+800B2404 0000
+
+[All Levels Unlocked & Skill Maxed Out - Infinite Health Anakin]
+800B247C 0064
+
+[All Levels Unlocked & Skill Maxed Out - Infinite Items]
+800B241A 0003
+
+[All Levels Unlocked & Skill Maxed Out - Press L1 and R1 for All Handmaidens/Pilot]
+D00B22B4 000C
+800B22B4 000A
+
+[All Levels Unlocked & Skill Maxed Out - Press Select To Choose Hidden Characters (Cheat Device 2.2 Or Higher Needed!)]
+D4000000 0100
+800B2CBC 0001
+
+[All Levels Unlocked & Skill Maxed Out - Unlock All Characters & Levels]
+800AD29C FFFF
+
+[Captain Panaka - Have City of Theed Beaten]
+300B26D4 0001
+
+[Captain Panaka - Have Coruscant Beaten]
+300B26D7 0001
+
+[Captain Panaka - Have Final Battle Beaten]
+300B26DB 0001
+
+[Captain Panaka - Have Max Skills - City of Theed]
+3008CA2F 0004
+
+[Captain Panaka - Have Max Skills - Coruscant]
+3008CA32 0004
+
+[Captain Panaka - Have Max Skills - Final Battle]
+3008CA36 0004
+
+[Captain Panaka - Have Max Skills - Palace Cliffs]
+3008CA35 0004
+
+[Captain Panaka - Have Max Skills - Ruins]
+3008CA33 0004
+
+[Captain Panaka - Have Max Skills - Streets of Theed]
+3008CA34 0004
+
+[Captain Panaka - Have Max Skills - Swamps of Naboo]
+3008CA2E 0004
+
+[Captain Panaka - Have Max Skills - Tatooine]
+3008CA31 0004
+
+[Captain Panaka - Have Max Skills - Theed Palace]
+3008CA30 0004
+
+[Captain Panaka - Have Max Skills - Trade Federation Battleship]
+3008CA2D 0004
+
+[Captain Panaka - Have Palace Cliffs Beaten]
+300B26DA 0001
+
+[Captain Panaka - Have Ruins Beaten]
+300B26D8 0001
+
+[Captain Panaka - Have Streets of Theed Beaten]
+300B26D9 0001
+
+[Captain Panaka - Have Swamps of Naboo Beaten]
+300B26D3 0001
+
+[Captain Panaka - Have Tatooine Beaten]
+300B26D6 0001
+
+[Captain Panaka - Have Theed Palace Beaten]
+300B26D5 0001
+
+[Captain Panaka - Have Trade Federation Battleship Beaten]
+300B26D2 0001
+
+[Darth Maul - Have City of Theed Beaten]
+300B2696 0001
+
+[Darth Maul - Have Coruscant Beaten]
+300B2699 0001
+
+[Darth Maul - Have Final Battle Beaten]
+300B269D 0001
+
+[Darth Maul - Have Max Skills - City of Theed]
+3008CA0B 0004
+
+[Darth Maul - Have Max Skills - Coruscant]
+3008CA0E 0004
+
+[Darth Maul - Have Max Skills - Final Battle]
+3008CA12 0004
+
+[Darth Maul - Have Max Skills - Palace Cliffs]
+3008CA11 0004
+
+[Darth Maul - Have Max Skills - Ruins]
+3008CA0F 0004
+
+[Darth Maul - Have Max Skills - Streets of Theed]
+3008CA10 0004
+
+[Darth Maul - Have Max Skills - Swamps of Naboo]
+3008CA0A 0004
+
+[Darth Maul - Have Max Skills - Tatooine]
+3008CA0D 0004
+
+[Darth Maul - Have Max Skills - Theed Palace]
+3008CA0C 0004
+
+[Darth Maul - Have Max Skills - Trade Federation Battleship]
+3008CA09 0004
+
+[Darth Maul - Have Palace Cliffs Beaten]
+300B269C 0001
+
+[Darth Maul - Have Ruins Beaten]
+300B269A 0001
+
+[Darth Maul - Have Streets of Theed Beaten]
+300B269B 0001
+
+[Darth Maul - Have Swamps of Naboo Beaten]
+300B2695 0001
+
+[Darth Maul - Have Tatooine Beaten]
+300B2698 0001
+
+[Darth Maul - Have Theed Palace Beaten]
+300B2697 0001
+
+[Darth Maul - Have Trade Federation Battleship Beaten]
+300B2694 0001
+
+[Mace Windu - Have City of Theed Beaten]
+300B2639 0001
+
+[Mace Windu - Have Coruscant Beaten]
+300B263C 0001
+
+[Mace Windu - Have Max Skills - City of Theed]
+3008C9D5 0004
+
+[Mace Windu - Have Max Skills - Coruscant]
+3008C9D8 0004
+
+[Mace Windu - Have Max Skills - Final Battle]
+3008C9DC 0004
+
+[Mace Windu - Have Max Skills - Ruins]
+3008C9D9 0004
+
+[Mace Windu - Have Max Skills - Streets of Theed]
+3008C9DA 0004
+
+[Mace Windu - Have Max Skills - Swamps of Naboo]
+3008C9D4 0004
+
+[Mace Windu - Have Max Skills - Tatooine]
+3008C9D7 0004
+
+[Mace Windu - Have Max Skills - Theed Palace]
+3008C9D6 0004
+
+[Mace Windu - Have Palace Cliffs Beaten]
+300B263F 0001
+
+[Mace Windu - Have Ruins Beaten]
+300B263D 0001
+
+[Mace Windu - Have Streets of Theed Beaten]
+300B263E 0001
+
+[Mace Windu - Have Swamps of Naboo Beaten]
+300B2638 0001
+
+[Mace Windu - Have Tatooine Beaten]
+300B263B 0001
+
+[Mace Windu - Have Theed Palace Beaten]
+300B263A 0001
+
+[Obi-Wan Kenobi - Have City of Theed Beaten]
+300B25FB 0001
+
+[Obi-Wan Kenobi - Have Coruscant Beaten]
+300B25FE 0001
+
+[Obi-Wan Kenobi - Have Max Skills - City of Theed]
+3008C9B1 0004
+
+[Obi-Wan Kenobi - Have Max Skills - Coruscant]
+3008C9B4 0004
+
+[Obi-Wan Kenobi - Have Max Skills - Palace Cliffs]
+3008C9B7 0004
+
+[Obi-Wan Kenobi - Have Max Skills - Ruins]
+3008C9B5 0004
+
+[Obi-Wan Kenobi - Have Max Skills - Streets of Theed]
+3008C9B6 0004
+
+[Obi-Wan Kenobi - Have Max Skills - Swamps of Naboo]
+3008C9B0 0004
+
+[Obi-Wan Kenobi - Have Max Skills - Tatooine]
+3008C9B3 0004
+
+[Obi-Wan Kenobi - Have Max Skills - Theed Palace]
+3008C9B2 0004
+
+[Obi-Wan Kenobi - Have Palace Cliffs Beaten]
+300B2601 0001
+
+[Obi-Wan Kenobi - Have Ruins Beaten]
+300B25FF 0001
+
+[Obi-Wan Kenobi - Have Streets of Theed Beaten]
+300B2600 0001
+
+[Obi-Wan Kenobi - Have Swamps of Naboo Beaten]
+300B25FA 0001
+
+[Obi-Wan Kenobi - Have Tatooine Beaten]
+300B25FD 0001
+
+[Obi-Wan Kenobi - Have Theed Palace Beaten]
+300B25FC 0001
+
+[Infinite Special P1]
+800B228C 000A
+800B241A 000A
+
+[Player 1 - Max Score]
+800B2408 423F
+800B240A 000F
+
+[Infinite Special P2]
+800B2116 000A
+800B2436 000A
+
+[Player 2 - Max Score]
+800B2424 423F
+800B2426 000F
+
+[Plo Koon - Have City of Theed Beaten]
+300B2677 0001
+
+[Plo Koon - Have Coruscant Beaten]
+300B267A 0001
+
+[Plo Koon - Have Max Skills - City of Theed]
+3008C9F9 0004
+
+[Plo Koon - Have Max Skills - Coruscant]
+3008C9FC 0004
+
+[Plo Koon - Have Max Skills - Palace Cliffs]
+3008C9FF 0004
+
+[Plo Koon - Have Max Skills - Ruins]
+3008C9FD 0004
+
+[Plo Koon - Have Max Skills - Streets of Theed]
+3008C9FE 0004
+
+[Plo Koon - Have Max Skills - Swamps of Naboo]
+3008C9F8 0004
+
+[Plo Koon - Have Max Skills - Tatooine]
+3008C9FB 0004
+
+[Plo Koon - Have Max Skills - Theed Palace]
+3008C9FA 0004
+
+[Plo Koon - Have Palace Cliffs Beaten]
+300B267D 0001
+
+[Plo Koon - Have Ruins Beaten]
+300B267B 0001
+
+[Plo Koon - Have Streets of Theed Beaten]
+300B267C 0001
+
+[Plo Koon - Have Swamps of Naboo Beaten]
+300B2676 0001
+
+[Plo Koon - Have Tatooine Beaten]
+300B2679 0001
+
+[Plo Koon - Have Theed Palace Beaten]
+300B2678 0001
+
+[Queen Amidala - Have City of Theed Beaten]
+300B26B5 0001
+
+[Queen Amidala - Have Coruscant Beaten]
+300B26B8 0001
+
+[Queen Amidala - Have Final Battle Beaten]
+300B26BC 0001
+
+[Queen Amidala - Have Max Skills - City of Theed]
+3008CA1D 0004
+
+[Queen Amidala - Have Max Skills - Coruscant]
+3008CA20 0004
+
+[Queen Amidala - Have Max Skills - Final Battle]
+3008CA24 0004
+
+[Queen Amidala - Have Max Skills - Palace Cliffs]
+3008CA23 0004
+
+[Queen Amidala - Have Max Skills - Ruins]
+3008CA21 0004
+
+[Queen Amidala - Have Max Skills - Streets of Theed]
+3008CA22 0004
+
+[Queen Amidala - Have Max Skills - Swamps of Naboo]
+3008CA1C 0004
+
+[Queen Amidala - Have Max Skills - Tatooine]
+3008CA1F 0004
+
+[Queen Amidala - Have Max Skills - Theed Palace]
+3008CA1E 0004
+
+[Queen Amidala - Have Max Skills - Trade Federation Battleship]
+3008CA1B 0004
+
+[Queen Amidala - Have Palace Cliffs Beaten]
+300B26BB 0001
+
+[Queen Amidala - Have Ruins Beaten]
+300B26B9 0001
+
+[Queen Amidala - Have Streets of Theed Beaten]
+300B26BA 0001
+
+[Queen Amidala - Have Swamps of Naboo Beaten]
+300B26B4 0001
+
+[Queen Amidala - Have Tatooine Beaten]
+300B26B7 0001
+
+[Queen Amidala - Have Theed Palace Beaten]
+300B26B6 0001
+
+[Queen Amidala - Have Trade Federation Battleship Beaten]
+300B26B3 0001
+
+[Qui-Gon Jinn - Have City of Theed Beaten]
+300B261B 0001
+
+[Qui-Gon Jinn - Have Coruscant Beaten]
+300B261E 0001
+
+[Qui-Gon Jinn - Have Max Skills - City of Theed]
+3008C9C3 0004
+
+[Qui-Gon Jinn - Have Max Skills - Coruscant]
+3008C9C6 0004
+
+[Qui-Gon Jinn - Have Max Skills - Palace Cliffs]
+3008C9C9 0004
+
+[Qui-Gon Jinn - Have Max Skills - Ruins]
+3008C9C7 0004
+
+[Qui-Gon Jinn - Have Max Skills - Streets of Theed]
+3008C9C8 0004
+
+[Qui-Gon Jinn - Have Max Skills - Swamps of Naboo]
+3008C9C2 0004
+
+[Qui-Gon Jinn - Have Max Skills - Tatooine]
+3008C9C5 0004
+
+[Qui-Gon Jinn - Have Max Skills - Theed Palace]
+3008C9C4 0004
+
+[Qui-Gon Jinn - Have Palace Cliffs Beaten]
+300B2621 0001
+
+[Qui-Gon Jinn - Have Ruins Beaten]
+300B261F 0001
+
+[Qui-Gon Jinn - Have Streets of Theed Beaten]
+300B2620 0001
+
+[Qui-Gon Jinn - Have Swamps of Naboo Beaten]
+300B261A 0001
+
+[Qui-Gon Jinn - Have Tatooine Beaten]
+300B261D 0001
+
+[Qui-Gon Jinn - Have Theed Palace Beaten]
+300B261C 0001

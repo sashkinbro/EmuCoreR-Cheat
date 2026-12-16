@@ -1,0 +1,1947 @@
+# Breath of Fire IV (SLUS-01324)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20IV%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max Food and Tools]
+8011B9C2 6464
+
+[Go anywhere world map without unlocking part 1 (ASM codes)]
+D01F1E1A 1445
+801F1E1A 1000
+
+[Go anywhere world map without unlocking part 2 (ASM codes)]
+D01F1A96 1040
+801F1A96 2400
+
+[No clip (ASM codes)]
+D01D158A 1440
+801D158A 1000
+D0153656 1040
+80153656 1000
+
+[Show full map (ASM codes)]
+D00F8906 0C06
+800F8906 2400
+D00F88B6 0C06
+800F88B6 2400
+D01F3FE2 0C04
+801F3FE2 2400
+D01F3E8E 0C04
+801F3E8E 2400
+
+[Skip dialogue (ASM codes)]
+D018E85A 1040
+8018E85A 2400
+
+[Skip dialogue Alternate (ASM codes)]
+D015081E 1040
+8015081E 2400
+
+[After Battle - Max EXP]
+8011DF48 967F
+8011DF4A 0098
+
+[After Battle - Max Zenny]
+8011DF4C 967F
+8011DF4E 0098
+
+[Character Battle Modifier - Have All Accessories (GS 2.2 Or Higher Needed!)]
+50005502 0001
+8011B398 6301
+
+[Character Battle Modifier - Have All Armor (GS 2.2 Or Higher Needed!)]
+50004502 0001
+8011B198 6301
+
+[Character Battle Modifier - Max Damage]
+8011B734 967F
+8011B736 0098
+
+[Character Battle Modifier - Max Encounters]
+8011B67C 967F
+8011B67E 0098
+
+[Character Battle Modifier - Max Game Points]
+8011B764 967F
+8011B766 0098
+
+[Character Battle Modifier - Max Hit Combos]
+8011B694 00FF
+
+[Cray - Infinite AP]
+8011AA94 03E7
+
+[Cray - Infinite HP]
+8011AA90 270F
+
+[Cray - Level 99]
+8011AA86 0063
+
+[Cray - Max AGL]
+8011AAE6 03E7
+
+[Cray - Max AP]
+8011AADC 03E7
+
+[Cray - Max CP]
+8011AABC 03E7
+8011AAE0 03E7
+
+[Cray - Max DEF]
+8011AAE4 03E7
+
+[Cray - Max EXP]
+8011AA88 967F
+8011AA8A 0098
+
+[Cray - Max HP]
+8011AAD8 270F
+
+[Cray - Max PWR]
+8011AAE2 03E7
+
+[Cray - Max WIS]
+8011AAE8 03E7
+
+[Ershin - Infinite AP]
+8011AC5C 03E7
+
+[Ershin - Infinite HP]
+8011AC58 270F
+
+[Ershin - Level 99]
+8011AC4E 0063
+
+[Ershin - Max AGL]
+8011ACAE 03E7
+
+[Ershin - Max AP]
+8011ACA4 03E7
+
+[Ershin - Max CP]
+8011AC84 03E7
+8011ACA8 03E7
+
+[Ershin - Max DEF]
+8011ACAC 03E7
+
+[Ershin - Max EXP]
+8011AC50 967F
+8011AC52 0098
+
+[Ershin - Max HP]
+8011ACA0 270F
+
+[Ershin - Max PWR]
+8011ACAA 03E7
+
+[Ershin - Max WIS]
+8011ACB0 03E7
+
+[Fishing - Fish Always Bite]
+D0116D36 0004
+D01763A0 0001
+3011931A 00FF
+
+[Fishing - Line Never Break]
+D011D974 0001
+801C3AD6 0000
+D011D974 0001
+801C3AB6 0000
+
+[Max Fishing Points]
+8011B97C 270F
+
+[Fou-Lu - Infinite AP]
+8011ACF4 03E7
+
+[Fou-Lu - Infinite HP]
+8011ACF0 270F
+
+[Fou-Lu - Level 99]
+8011ACE6 0063
+
+[Fou-Lu - Max AGL]
+8011AD46 03E7
+
+[Fou-Lu - Max AP]
+8011AD3C 03E7
+
+[Fou-Lu - Max CP]
+8011AD1C 03E7
+8011AD40 03E7
+
+[Fou-Lu - Max DEF]
+8011AD44 03E7
+
+[Fou-Lu - Max EXP]
+8011ACE8 967F
+8011ACEA 0098
+
+[Fou-Lu - Max HP]
+8011AD38 270F
+
+[Fou-Lu - Max PWR]
+8011AD42 03E7
+
+[Fou-Lu - Max WIS]
+8011AD48 03E7
+
+[In-Battle - Slot 1-Max Infinite HP (Character 2)]
+801C7A6C 03E7
+801C7B18 03E7
+
+[In-Battle - Slot 2-Max Infinite HP (Character 2)]
+801C7C10 03E7
+801C7CBC 03E7
+
+[In-Battle - Slot 3-Max Infinite HP (Character 2)]
+801C7DB4 03E7
+801C7E60 03E7
+
+[Max Accessory - Slot 1]
+3011B399 0063
+
+[Max Accessory - Slot 10]
+3011B3AB 0063
+
+[Max Accessory - Slot 100]
+3011B45F 0063
+
+[Max Accessory - Slot 101]
+3011B461 0063
+
+[Max Accessory - Slot 102]
+3011B463 0063
+
+[Max Accessory - Slot 103]
+3011B465 0063
+
+[Max Accessory - Slot 104]
+3011B467 0063
+
+[Max Accessory - Slot 105]
+3011B469 0063
+
+[Max Accessory - Slot 106]
+3011B46B 0063
+
+[Max Accessory - Slot 107]
+3011B46D 0063
+
+[Max Accessory - Slot 108]
+3011B46F 0063
+
+[Max Accessory - Slot 109]
+3011B471 0063
+
+[Max Accessory - Slot 11]
+3011B3AD 0063
+
+[Max Accessory - Slot 110]
+3011B473 0063
+
+[Max Accessory - Slot 111]
+3011B475 0063
+
+[Max Accessory - Slot 112]
+3011B477 0063
+
+[Max Accessory - Slot 113]
+3011B479 0063
+
+[Max Accessory - Slot 114]
+3011B47B 0063
+
+[Max Accessory - Slot 115]
+3011B47D 0063
+
+[Max Accessory - Slot 116]
+3011B47F 0063
+
+[Max Accessory - Slot 117]
+3011B481 0063
+
+[Max Accessory - Slot 118]
+3011B483 0063
+
+[Max Accessory - Slot 119]
+3011B485 0063
+
+[Max Accessory - Slot 12]
+3011B3AF 0063
+
+[Max Accessory - Slot 120]
+3011B487 0063
+
+[Max Accessory - Slot 121]
+3011B489 0063
+
+[Max Accessory - Slot 122]
+3011B48B 0063
+
+[Max Accessory - Slot 123]
+3011B48D 0063
+
+[Max Accessory - Slot 124]
+3011B48F 0063
+
+[Max Accessory - Slot 125]
+3011B491 0063
+
+[Max Accessory - Slot 126]
+3011B493 0063
+
+[Max Accessory - Slot 127]
+3011B495 0063
+
+[Max Accessory - Slot 128]
+3011B497 0063
+
+[Max Accessory - Slot 13]
+3011B3B1 0063
+
+[Max Accessory - Slot 14]
+3011B3B3 0063
+
+[Max Accessory - Slot 15]
+3011B3B5 0063
+
+[Max Accessory - Slot 16]
+3011B3B7 0063
+
+[Max Accessory - Slot 17]
+3011B3B9 0063
+
+[Max Accessory - Slot 18]
+3011B3BB 0063
+
+[Max Accessory - Slot 19]
+3011B3BD 0063
+
+[Max Accessory - Slot 2]
+3011B39B 0063
+
+[Max Accessory - Slot 20]
+3011B3BF 0063
+
+[Max Accessory - Slot 21]
+3011B3C1 0063
+
+[Max Accessory - Slot 22]
+3011B3C3 0063
+
+[Max Accessory - Slot 23]
+3011B3C5 0063
+
+[Max Accessory - Slot 24]
+3011B3C7 0063
+
+[Max Accessory - Slot 25]
+3011B3C9 0063
+
+[Max Accessory - Slot 26]
+3011B3CB 0063
+
+[Max Accessory - Slot 27]
+3011B3CD 0063
+
+[Max Accessory - Slot 28]
+3011B3CF 0063
+
+[Max Accessory - Slot 29]
+3011B3D1 0063
+
+[Max Accessory - Slot 3]
+3011B39D 0063
+
+[Max Accessory - Slot 30]
+3011B3D3 0063
+
+[Max Accessory - Slot 31]
+3011B3D5 0063
+
+[Max Accessory - Slot 32]
+3011B3D7 0063
+
+[Max Accessory - Slot 33]
+3011B3D9 0063
+
+[Max Accessory - Slot 34]
+3011B3DB 0063
+
+[Max Accessory - Slot 35]
+3011B3DD 0063
+
+[Max Accessory - Slot 36]
+3011B3DF 0063
+
+[Max Accessory - Slot 37]
+3011B3E1 0063
+
+[Max Accessory - Slot 38]
+3011B3E3 0063
+
+[Max Accessory - Slot 39]
+3011B3E5 0063
+
+[Max Accessory - Slot 4]
+3011B39F 0063
+
+[Max Accessory - Slot 40]
+3011B3E7 0063
+
+[Max Accessory - Slot 41]
+3011B3E9 0063
+
+[Max Accessory - Slot 42]
+3011B3EB 0063
+
+[Max Accessory - Slot 43]
+3011B3ED 0063
+
+[Max Accessory - Slot 44]
+3011B3EF 0063
+
+[Max Accessory - Slot 45]
+3011B3F1 0063
+
+[Max Accessory - Slot 46]
+3011B3F3 0063
+
+[Max Accessory - Slot 47]
+3011B3F5 0063
+
+[Max Accessory - Slot 48]
+3011B3F7 0063
+
+[Max Accessory - Slot 49]
+3011B3F9 0063
+
+[Max Accessory - Slot 5]
+3011B3A1 0063
+
+[Max Accessory - Slot 50]
+3011B3FB 0063
+
+[Max Accessory - Slot 51]
+3011B3FD 0063
+
+[Max Accessory - Slot 52]
+3011B3FF 0063
+
+[Max Accessory - Slot 53]
+3011B401 0063
+
+[Max Accessory - Slot 54]
+3011B403 0063
+
+[Max Accessory - Slot 55]
+3011B405 0063
+
+[Max Accessory - Slot 56]
+3011B407 0063
+
+[Max Accessory - Slot 57]
+3011B409 0063
+
+[Max Accessory - Slot 58]
+3011B40B 0063
+
+[Max Accessory - Slot 59]
+3011B40D 0063
+
+[Max Accessory - Slot 6]
+3011B3A3 0063
+
+[Max Accessory - Slot 60]
+3011B40F 0063
+
+[Max Accessory - Slot 61]
+3011B411 0063
+
+[Max Accessory - Slot 62]
+3011B413 0063
+
+[Max Accessory - Slot 63]
+3011B415 0063
+
+[Max Accessory - Slot 64]
+3011B417 0063
+
+[Max Accessory - Slot 65]
+3011B419 0063
+
+[Max Accessory - Slot 66]
+3011B41B 0063
+
+[Max Accessory - Slot 67]
+3011B41D 0063
+
+[Max Accessory - Slot 68]
+3011B41F 0063
+
+[Max Accessory - Slot 69]
+3011B421 0063
+
+[Max Accessory - Slot 7]
+3011B3A5 0063
+
+[Max Accessory - Slot 70]
+3011B423 0063
+
+[Max Accessory - Slot 71]
+3011B425 0063
+
+[Max Accessory - Slot 72]
+3011B427 0063
+
+[Max Accessory - Slot 73]
+3011B429 0063
+
+[Max Accessory - Slot 74]
+3011B42B 0063
+
+[Max Accessory - Slot 75]
+3011B42D 0063
+
+[Max Accessory - Slot 76]
+3011B42F 0063
+
+[Max Accessory - Slot 77]
+3011B431 0063
+
+[Max Accessory - Slot 78]
+3011B433 0063
+
+[Max Accessory - Slot 79]
+3011B435 0063
+
+[Max Accessory - Slot 8]
+3011B3A7 0063
+
+[Max Accessory - Slot 80]
+3011B437 0063
+
+[Max Accessory - Slot 81]
+3011B439 0063
+
+[Max Accessory - Slot 82]
+3011B43B 0063
+
+[Max Accessory - Slot 83]
+3011B43D 0063
+
+[Max Accessory - Slot 84]
+3011B43F 0063
+
+[Max Accessory - Slot 85]
+3011B441 0063
+
+[Max Accessory - Slot 86]
+3011B443 0063
+
+[Max Accessory - Slot 87]
+3011B445 0063
+
+[Max Accessory - Slot 88]
+3011B447 0063
+
+[Max Accessory - Slot 89]
+3011B449 0063
+
+[Max Accessory - Slot 9]
+3011B3A9 0063
+
+[Max Accessory - Slot 90]
+3011B44B 0063
+
+[Max Accessory - Slot 91]
+3011B44D 0063
+
+[Max Accessory - Slot 92]
+3011B44F 0063
+
+[Max Accessory - Slot 93]
+3011B451 0063
+
+[Max Accessory - Slot 94]
+3011B453 0063
+
+[Max Accessory - Slot 95]
+3011B455 0063
+
+[Max Accessory - Slot 96]
+3011B457 0063
+
+[Max Accessory - Slot 97]
+3011B459 0063
+
+[Max Accessory - Slot 98]
+3011B45B 0063
+
+[Max Accessory - Slot 99]
+3011B45D 0063
+
+[Max Armor - Slot 1]
+3011B199 0063
+
+[Max Armor - Slot 10]
+3011B1AB 0063
+
+[Max Armor - Slot 100]
+3011B25F 0063
+
+[Max Armor - Slot 101]
+3011B261 0063
+
+[Max Armor - Slot 102]
+3011B263 0063
+
+[Max Armor - Slot 103]
+3011B265 0063
+
+[Max Armor - Slot 104]
+3011B267 0063
+
+[Max Armor - Slot 105]
+3011B269 0063
+
+[Max Armor - Slot 106]
+3011B26B 0063
+
+[Max Armor - Slot 107]
+3011B26D 0063
+
+[Max Armor - Slot 108]
+3011B26F 0063
+
+[Max Armor - Slot 109]
+3011B271 0063
+
+[Max Armor - Slot 11]
+3011B1AD 0063
+
+[Max Armor - Slot 110]
+3011B273 0063
+
+[Max Armor - Slot 111]
+3011B275 0063
+
+[Max Armor - Slot 112]
+3011B277 0063
+
+[Max Armor - Slot 113]
+3011B279 0063
+
+[Max Armor - Slot 114]
+3011B27B 0063
+
+[Max Armor - Slot 115]
+3011B27D 0063
+
+[Max Armor - Slot 116]
+3011B27F 0063
+
+[Max Armor - Slot 117]
+3011B281 0063
+
+[Max Armor - Slot 118]
+3011B283 0063
+
+[Max Armor - Slot 119]
+3011B285 0063
+
+[Max Armor - Slot 12]
+3011B1AF 0063
+
+[Max Armor - Slot 120]
+3011B287 0063
+
+[Max Armor - Slot 121]
+3011B289 0063
+
+[Max Armor - Slot 122]
+3011B28B 0063
+
+[Max Armor - Slot 123]
+3011B28D 0063
+
+[Max Armor - Slot 124]
+3011B28F 0063
+
+[Max Armor - Slot 125]
+3011B291 0063
+
+[Max Armor - Slot 126]
+3011B293 0063
+
+[Max Armor - Slot 127]
+3011B295 0063
+
+[Max Armor - Slot 128]
+3011B297 0063
+
+[Max Armor - Slot 13]
+3011B1B1 0063
+
+[Max Armor - Slot 14]
+3011B1B3 0063
+
+[Max Armor - Slot 15]
+3011B1B5 0063
+
+[Max Armor - Slot 16]
+3011B1B7 0063
+
+[Max Armor - Slot 17]
+3011B1B9 0063
+
+[Max Armor - Slot 18]
+3011B1BB 0063
+
+[Max Armor - Slot 19]
+3011B1BD 0063
+
+[Max Armor - Slot 2]
+3011B19B 0063
+
+[Max Armor - Slot 20]
+3011B1BF 0063
+
+[Max Armor - Slot 21]
+3011B1C1 0063
+
+[Max Armor - Slot 22]
+3011B1C3 0063
+
+[Max Armor - Slot 23]
+3011B1C5 0063
+
+[Max Armor - Slot 24]
+3011B1C7 0063
+
+[Max Armor - Slot 25]
+3011B1C9 0063
+
+[Max Armor - Slot 26]
+3011B1CB 0063
+
+[Max Armor - Slot 27]
+3011B1CD 0063
+
+[Max Armor - Slot 28]
+3011B1CF 0063
+
+[Max Armor - Slot 29]
+3011B1D1 0063
+
+[Max Armor - Slot 3]
+3011B19D 0063
+
+[Max Armor - Slot 30]
+3011B1D3 0063
+
+[Max Armor - Slot 31]
+3011B1D5 0063
+
+[Max Armor - Slot 32]
+3011B1D7 0063
+
+[Max Armor - Slot 33]
+3011B1D9 0063
+
+[Max Armor - Slot 34]
+3011B1DB 0063
+
+[Max Armor - Slot 35]
+3011B1DD 0063
+
+[Max Armor - Slot 36]
+3011B1DF 0063
+
+[Max Armor - Slot 37]
+3011B1E1 0063
+
+[Max Armor - Slot 38]
+3011B1E3 0063
+
+[Max Armor - Slot 39]
+3011B1E5 0063
+
+[Max Armor - Slot 4]
+3011B19F 0063
+
+[Max Armor - Slot 40]
+3011B1E7 0063
+
+[Max Armor - Slot 41]
+3011B1E9 0063
+
+[Max Armor - Slot 42]
+3011B1EB 0063
+
+[Max Armor - Slot 43]
+3011B1ED 0063
+
+[Max Armor - Slot 44]
+3011B1EF 0063
+
+[Max Armor - Slot 45]
+3011B1F1 0063
+
+[Max Armor - Slot 46]
+3011B1F3 0063
+
+[Max Armor - Slot 47]
+3011B1F5 0063
+
+[Max Armor - Slot 48]
+3011B1F7 0063
+
+[Max Armor - Slot 49]
+3011B1F9 0063
+
+[Max Armor - Slot 5]
+3011B1A1 0063
+
+[Max Armor - Slot 50]
+3011B1FB 0063
+
+[Max Armor - Slot 51]
+3011B1FD 0063
+
+[Max Armor - Slot 52]
+3011B1FF 0063
+
+[Max Armor - Slot 53]
+3011B201 0063
+
+[Max Armor - Slot 54]
+3011B203 0063
+
+[Max Armor - Slot 55]
+3011B205 0063
+
+[Max Armor - Slot 56]
+3011B207 0063
+
+[Max Armor - Slot 57]
+3011B209 0063
+
+[Max Armor - Slot 58]
+3011B20B 0063
+
+[Max Armor - Slot 59]
+3011B20D 0063
+
+[Max Armor - Slot 6]
+3011B1A3 0063
+
+[Max Armor - Slot 60]
+3011B20F 0063
+
+[Max Armor - Slot 61]
+3011B211 0063
+
+[Max Armor - Slot 62]
+3011B213 0063
+
+[Max Armor - Slot 63]
+3011B215 0063
+
+[Max Armor - Slot 64]
+3011B217 0063
+
+[Max Armor - Slot 65]
+3011B219 0063
+
+[Max Armor - Slot 66]
+3011B21B 0063
+
+[Max Armor - Slot 67]
+3011B21D 0063
+
+[Max Armor - Slot 68]
+3011B21F 0063
+
+[Max Armor - Slot 69]
+3011B221 0063
+
+[Max Armor - Slot 7]
+3011B1A5 0063
+
+[Max Armor - Slot 70]
+3011B223 0063
+
+[Max Armor - Slot 71]
+3011B225 0063
+
+[Max Armor - Slot 72]
+3011B227 0063
+
+[Max Armor - Slot 73]
+3011B229 0063
+
+[Max Armor - Slot 74]
+3011B22B 0063
+
+[Max Armor - Slot 75]
+3011B22D 0063
+
+[Max Armor - Slot 76]
+3011B22F 0063
+
+[Max Armor - Slot 77]
+3011B231 0063
+
+[Max Armor - Slot 78]
+3011B233 0063
+
+[Max Armor - Slot 79]
+3011B235 0063
+
+[Max Armor - Slot 8]
+3011B1A7 0063
+
+[Max Armor - Slot 80]
+3011B237 0063
+
+[Max Armor - Slot 81]
+3011B239 0063
+
+[Max Armor - Slot 82]
+3011B23B 0063
+
+[Max Armor - Slot 83]
+3011B23D 0063
+
+[Max Armor - Slot 84]
+3011B23F 0063
+
+[Max Armor - Slot 85]
+3011B241 0063
+
+[Max Armor - Slot 86]
+3011B243 0063
+
+[Max Armor - Slot 87]
+3011B245 0063
+
+[Max Armor - Slot 88]
+3011B247 0063
+
+[Max Armor - Slot 89]
+3011B249 0063
+
+[Max Armor - Slot 9]
+3011B1A9 0063
+
+[Max Armor - Slot 90]
+3011B24B 0063
+
+[Max Armor - Slot 91]
+3011B24D 0063
+
+[Max Armor - Slot 92]
+3011B24F 0063
+
+[Max Armor - Slot 93]
+3011B251 0063
+
+[Max Armor - Slot 94]
+3011B253 0063
+
+[Max Armor - Slot 95]
+3011B255 0063
+
+[Max Armor - Slot 96]
+3011B257 0063
+
+[Max Armor - Slot 97]
+3011B259 0063
+
+[Max Armor - Slot 98]
+3011B25B 0063
+
+[Max Armor - Slot 99]
+3011B25D 0063
+
+[Max Item - Slot 1]
+3011AD99 0063
+
+[Max Item - Slot 10]
+3011ADAB 0063
+
+[Max Item - Slot 100]
+3011AE5F 0063
+
+[Max Item - Slot 101]
+3011AE61 0063
+
+[Max Item - Slot 102]
+3011AE63 0063
+
+[Max Item - Slot 103]
+3011AE65 0063
+
+[Max Item - Slot 104]
+3011AE67 0063
+
+[Max Item - Slot 105]
+3011AE69 0063
+
+[Max Item - Slot 106]
+3011AE6B 0063
+
+[Max Item - Slot 107]
+3011AE6D 0063
+
+[Max Item - Slot 108]
+3011AE6F 0063
+
+[Max Item - Slot 109]
+3011AE71 0063
+
+[Max Item - Slot 11]
+3011ADAD 0063
+
+[Max Item - Slot 110]
+3011AE73 0063
+
+[Max Item - Slot 111]
+3011AE75 0063
+
+[Max Item - Slot 112]
+3011AE77 0063
+
+[Max Item - Slot 113]
+3011AE79 0063
+
+[Max Item - Slot 114]
+3011AE7B 0063
+
+[Max Item - Slot 115]
+3011AE7D 0063
+
+[Max Item - Slot 116]
+3011AE7F 0063
+
+[Max Item - Slot 117]
+3011AE81 0063
+
+[Max Item - Slot 118]
+3011AE83 0063
+
+[Max Item - Slot 119]
+3011AE85 0063
+
+[Max Item - Slot 12]
+3011ADAF 0063
+
+[Max Item - Slot 120]
+3011AE87 0063
+
+[Max Item - Slot 121]
+3011AE89 0063
+
+[Max Item - Slot 122]
+3011AE8B 0063
+
+[Max Item - Slot 123]
+3011AE8D 0063
+
+[Max Item - Slot 124]
+3011AE8F 0063
+
+[Max Item - Slot 125]
+3011AE91 0063
+
+[Max Item - Slot 126]
+3011AE93 0063
+
+[Max Item - Slot 127]
+3011AE95 0063
+
+[Max Item - Slot 128]
+3011AE97 0063
+
+[Max Item - Slot 13]
+3011ADB1 0063
+
+[Max Item - Slot 14]
+3011ADB3 0063
+
+[Max Item - Slot 15]
+3011ADB5 0063
+
+[Max Item - Slot 16]
+3011ADB7 0063
+
+[Max Item - Slot 17]
+3011ADB9 0063
+
+[Max Item - Slot 18]
+3011ADBB 0063
+
+[Max Item - Slot 19]
+3011ADBD 0063
+
+[Max Item - Slot 2]
+3011AD9B 0063
+
+[Max Item - Slot 20]
+3011ADBF 0063
+
+[Max Item - Slot 21]
+3011ADC1 0063
+
+[Max Item - Slot 22]
+3011ADC3 0063
+
+[Max Item - Slot 23]
+3011ADC5 0063
+
+[Max Item - Slot 24]
+3011ADC7 0063
+
+[Max Item - Slot 25]
+3011ADC9 0063
+
+[Max Item - Slot 26]
+3011ADCB 0063
+
+[Max Item - Slot 27]
+3011ADCD 0063
+
+[Max Item - Slot 28]
+3011ADCF 0063
+
+[Max Item - Slot 29]
+3011ADD1 0063
+
+[Max Item - Slot 3]
+3011AD9D 0063
+
+[Max Item - Slot 30]
+3011ADD3 0063
+
+[Max Item - Slot 31]
+3011ADD5 0063
+
+[Max Item - Slot 32]
+3011ADD7 0063
+
+[Max Item - Slot 33]
+3011ADD9 0063
+
+[Max Item - Slot 34]
+3011ADDB 0063
+
+[Max Item - Slot 35]
+3011ADDD 0063
+
+[Max Item - Slot 36]
+3011ADDF 0063
+
+[Max Item - Slot 37]
+3011ADE1 0063
+
+[Max Item - Slot 38]
+3011ADE3 0063
+
+[Max Item - Slot 39]
+3011ADE5 0063
+
+[Max Item - Slot 4]
+3011AD9F 0063
+
+[Max Item - Slot 40]
+3011ADE7 0063
+
+[Max Item - Slot 41]
+3011ADE9 0063
+
+[Max Item - Slot 42]
+3011ADEB 0063
+
+[Max Item - Slot 43]
+3011ADED 0063
+
+[Max Item - Slot 44]
+3011ADEF 0063
+
+[Max Item - Slot 45]
+3011ADF1 0063
+
+[Max Item - Slot 46]
+3011ADF3 0063
+
+[Max Item - Slot 47]
+3011ADF5 0063
+
+[Max Item - Slot 48]
+3011ADF7 0063
+
+[Max Item - Slot 49]
+3011ADF9 0063
+
+[Max Item - Slot 5]
+3011ADA1 0063
+
+[Max Item - Slot 50]
+3011ADFB 0063
+
+[Max Item - Slot 51]
+3011ADFD 0063
+
+[Max Item - Slot 52]
+3011ADFF 0063
+
+[Max Item - Slot 53]
+3011AE01 0063
+
+[Max Item - Slot 54]
+3011AE03 0063
+
+[Max Item - Slot 55]
+3011AE05 0063
+
+[Max Item - Slot 56]
+3011AE07 0063
+
+[Max Item - Slot 57]
+3011AE09 0063
+
+[Max Item - Slot 58]
+3011AE0B 0063
+
+[Max Item - Slot 59]
+3011AE0D 0063
+
+[Max Item - Slot 6]
+3011ADA3 0063
+
+[Max Item - Slot 60]
+3011AE0F 0063
+
+[Max Item - Slot 61]
+3011AE11 0063
+
+[Max Item - Slot 62]
+3011AE13 0063
+
+[Max Item - Slot 63]
+3011AE15 0063
+
+[Max Item - Slot 64]
+3011AE17 0063
+
+[Max Item - Slot 65]
+3011AE19 0063
+
+[Max Item - Slot 66]
+3011AE1B 0063
+
+[Max Item - Slot 67]
+3011AE1D 0063
+
+[Max Item - Slot 68]
+3011AE1F 0063
+
+[Max Item - Slot 69]
+3011AE21 0063
+
+[Max Item - Slot 7]
+3011ADA5 0063
+
+[Max Item - Slot 70]
+3011AE23 0063
+
+[Max Item - Slot 71]
+3011AE25 0063
+
+[Max Item - Slot 72]
+3011AE27 0063
+
+[Max Item - Slot 73]
+3011AE29 0063
+
+[Max Item - Slot 74]
+3011AE2B 0063
+
+[Max Item - Slot 75]
+3011AE2D 0063
+
+[Max Item - Slot 76]
+3011AE2F 0063
+
+[Max Item - Slot 77]
+3011AE31 0063
+
+[Max Item - Slot 78]
+3011AE33 0063
+
+[Max Item - Slot 79]
+3011AE35 0063
+
+[Max Item - Slot 8]
+3011ADA7 0063
+
+[Max Item - Slot 80]
+3011AE37 0063
+
+[Max Item - Slot 81]
+3011AE39 0063
+
+[Max Item - Slot 82]
+3011AE3B 0063
+
+[Max Item - Slot 83]
+3011AE3D 0063
+
+[Max Item - Slot 84]
+3011AE3F 0063
+
+[Max Item - Slot 85]
+3011AE41 0063
+
+[Max Item - Slot 86]
+3011AE43 0063
+
+[Max Item - Slot 87]
+3011AE45 0063
+
+[Max Item - Slot 88]
+3011AE47 0063
+
+[Max Item - Slot 89]
+3011AE49 0063
+
+[Max Item - Slot 9]
+3011ADA9 0063
+
+[Max Item - Slot 90]
+3011AE4B 0063
+
+[Max Item - Slot 91]
+3011AE4D 0063
+
+[Max Item - Slot 92]
+3011AE4F 0063
+
+[Max Item - Slot 93]
+3011AE51 0063
+
+[Max Item - Slot 94]
+3011AE53 0063
+
+[Max Item - Slot 95]
+3011AE55 0063
+
+[Max Item - Slot 96]
+3011AE57 0063
+
+[Max Item - Slot 97]
+3011AE59 0063
+
+[Max Item - Slot 98]
+3011AE5B 0063
+
+[Max Item - Slot 99]
+3011AE5D 0063
+
+[Max Items Won - Slot 1]
+8011DF56 0063
+
+[Max Items Won - Slot 2]
+8011DF5A 0063
+
+[Max Items Won - Slot 3]
+8011DF5E 0063
+
+[Max Items Won - Slot 4]
+8011DF62 0063
+
+[Max Items Won - Slot 5]
+8011DF66 0063
+
+[Max Items Won - Slot 6]
+8011DF6A 0063
+
+[Max Weapon - Slot 1]
+3011AF99 0063
+
+[Max Weapon - Slot 10]
+3011AFAB 0063
+
+[Max Weapon - Slot 100]
+3011B05F 0063
+
+[Max Weapon - Slot 101]
+3011B061 0063
+
+[Max Weapon - Slot 102]
+3011B063 0063
+
+[Max Weapon - Slot 103]
+3011B065 0063
+
+[Max Weapon - Slot 104]
+3011B067 0063
+
+[Max Weapon - Slot 105]
+3011B069 0063
+
+[Max Weapon - Slot 106]
+3011B06B 0063
+
+[Max Weapon - Slot 107]
+3011B06D 0063
+
+[Max Weapon - Slot 108]
+3011B06F 0063
+
+[Max Weapon - Slot 109]
+3011B071 0063
+
+[Max Weapon - Slot 11]
+3011AFAD 0063
+
+[Max Weapon - Slot 110]
+3011B073 0063
+
+[Max Weapon - Slot 111]
+3011B075 0063
+
+[Max Weapon - Slot 112]
+3011B077 0063
+
+[Max Weapon - Slot 113]
+3011B079 0063
+
+[Max Weapon - Slot 114]
+3011B07B 0063
+
+[Max Weapon - Slot 115]
+3011B07D 0063
+
+[Max Weapon - Slot 116]
+3011B07F 0063
+
+[Max Weapon - Slot 117]
+3011B081 0063
+
+[Max Weapon - Slot 118]
+3011B083 0063
+
+[Max Weapon - Slot 119]
+3011B085 0063
+
+[Max Weapon - Slot 12]
+3011AFAF 0063
+
+[Max Weapon - Slot 120]
+3011B087 0063
+
+[Max Weapon - Slot 121]
+3011B089 0063
+
+[Max Weapon - Slot 122]
+3011B08B 0063
+
+[Max Weapon - Slot 123]
+3011B08D 0063
+
+[Max Weapon - Slot 124]
+3011B08F 0063
+
+[Max Weapon - Slot 125]
+3011B091 0063
+
+[Max Weapon - Slot 126]
+3011B093 0063
+
+[Max Weapon - Slot 127]
+3011B095 0063
+
+[Max Weapon - Slot 128]
+3011B097 0063
+
+[Max Weapon - Slot 13]
+3011AFB1 0063
+
+[Max Weapon - Slot 14]
+3011AFB3 0063
+
+[Max Weapon - Slot 15]
+3011AFB5 0063
+
+[Max Weapon - Slot 16]
+3011AFB7 0063
+
+[Max Weapon - Slot 17]
+3011AFB9 0063
+
+[Max Weapon - Slot 18]
+3011AFBB 0063
+
+[Max Weapon - Slot 19]
+3011AFBD 0063
+
+[Max Weapon - Slot 2]
+3011AF9B 0063
+
+[Max Weapon - Slot 20]
+3011AFBF 0063
+
+[Max Weapon - Slot 21]
+3011AFC1 0063
+
+[Max Weapon - Slot 22]
+3011AFC3 0063
+
+[Max Weapon - Slot 23]
+3011AFC5 0063
+
+[Max Weapon - Slot 24]
+3011AFC7 0063
+
+[Max Weapon - Slot 25]
+3011AFC9 0063
+
+[Max Weapon - Slot 26]
+3011AFCB 0063
+
+[Max Weapon - Slot 27]
+3011AFCD 0063
+
+[Max Weapon - Slot 28]
+3011AFCF 0063
+
+[Max Weapon - Slot 29]
+3011AFD1 0063
+
+[Max Weapon - Slot 3]
+3011AF9D 0063
+
+[Max Weapon - Slot 30]
+3011AFD3 0063
+
+[Max Weapon - Slot 31]
+3011AFD5 0063
+
+[Max Weapon - Slot 32]
+3011AFD7 0063
+
+[Max Weapon - Slot 33]
+3011AFD9 0063
+
+[Max Weapon - Slot 34]
+3011AFDB 0063
+
+[Max Weapon - Slot 35]
+3011AFDD 0063
+
+[Max Weapon - Slot 36]
+3011AFDF 0063
+
+[Max Weapon - Slot 37]
+3011AFE1 0063
+
+[Max Weapon - Slot 38]
+3011AFE3 0063
+
+[Max Weapon - Slot 39]
+3011AFE5 0063
+
+[Max Weapon - Slot 4]
+3011AF9F 0063
+
+[Max Weapon - Slot 40]
+3011AFE7 0063
+
+[Max Weapon - Slot 41]
+3011AFE9 0063
+
+[Max Weapon - Slot 42]
+3011AFEB 0063
+
+[Max Weapon - Slot 43]
+3011AFED 0063
+
+[Max Weapon - Slot 44]
+3011AFEF 0063
+
+[Max Weapon - Slot 45]
+3011AFF1 0063
+
+[Max Weapon - Slot 46]
+3011AFF3 0063
+
+[Max Weapon - Slot 47]
+3011AFF5 0063
+
+[Max Weapon - Slot 48]
+3011AFF7 0063
+
+[Max Weapon - Slot 49]
+3011AFF9 0063
+
+[Max Weapon - Slot 5]
+3011AFA1 0063
+
+[Max Weapon - Slot 50]
+3011AFFB 0063
+
+[Max Weapon - Slot 51]
+3011AFFD 0063
+
+[Max Weapon - Slot 52]
+3011AFFF 0063
+
+[Max Weapon - Slot 53]
+3011B001 0063
+
+[Max Weapon - Slot 54]
+3011B003 0063
+
+[Max Weapon - Slot 55]
+3011B005 0063
+
+[Max Weapon - Slot 56]
+3011B007 0063
+
+[Max Weapon - Slot 57]
+3011B009 0063
+
+[Max Weapon - Slot 58]
+3011B00B 0063
+
+[Max Weapon - Slot 59]
+3011B00D 0063
+
+[Max Weapon - Slot 6]
+3011AFA3 0063
+
+[Max Weapon - Slot 60]
+3011B00F 0063
+
+[Max Weapon - Slot 61]
+3011B011 0063
+
+[Max Weapon - Slot 62]
+3011B013 0063
+
+[Max Weapon - Slot 63]
+3011B015 0063
+
+[Max Weapon - Slot 64]
+3011B017 0063
+
+[Max Weapon - Slot 65]
+3011B019 0063
+
+[Max Weapon - Slot 66]
+3011B01B 0063
+
+[Max Weapon - Slot 67]
+3011B01D 0063
+
+[Max Weapon - Slot 68]
+3011B01F 0063
+
+[Max Weapon - Slot 69]
+3011B021 0063
+
+[Max Weapon - Slot 7]
+3011AFA5 0063
+
+[Max Weapon - Slot 70]
+3011B023 0063
+
+[Max Weapon - Slot 71]
+3011B025 0063
+
+[Max Weapon - Slot 72]
+3011B027 0063
+
+[Max Weapon - Slot 73]
+3011B029 0063
+
+[Max Weapon - Slot 74]
+3011B02B 0063
+
+[Max Weapon - Slot 75]
+3011B02D 0063
+
+[Max Weapon - Slot 76]
+3011B02F 0063
+
+[Max Weapon - Slot 77]
+3011B031 0063
+
+[Max Weapon - Slot 78]
+3011B033 0063
+
+[Max Weapon - Slot 79]
+3011B035 0063
+
+[Max Weapon - Slot 8]
+3011AFA7 0063
+
+[Max Weapon - Slot 80]
+3011B037 0063
+
+[Max Weapon - Slot 81]
+3011B039 0063
+
+[Max Weapon - Slot 82]
+3011B03B 0063
+
+[Max Weapon - Slot 83]
+3011B03D 0063
+
+[Max Weapon - Slot 84]
+3011B03F 0063
+
+[Max Weapon - Slot 85]
+3011B041 0063
+
+[Max Weapon - Slot 86]
+3011B043 0063
+
+[Max Weapon - Slot 87]
+3011B045 0063
+
+[Max Weapon - Slot 88]
+3011B047 0063
+
+[Max Weapon - Slot 89]
+3011B049 0063
+
+[Max Weapon - Slot 9]
+3011AFA9 0063
+
+[Max Weapon - Slot 90]
+3011B04B 0063
+
+[Max Weapon - Slot 91]
+3011B04D 0063
+
+[Max Weapon - Slot 92]
+3011B04F 0063
+
+[Max Weapon - Slot 93]
+3011B051 0063
+
+[Max Weapon - Slot 94]
+3011B053 0063
+
+[Max Weapon - Slot 95]
+3011B055 0063
+
+[Max Weapon - Slot 96]
+3011B057 0063
+
+[Max Weapon - Slot 97]
+3011B059 0063
+
+[Max Weapon - Slot 98]
+3011B05B 0063
+
+[Max Weapon - Slot 99]
+3011B05D 0063
+
+[Have All Skills In Camp List]
+8011B5C8 FFFF
+8011B5CA FFFF
+8011B5CC FFFF
+8011B5CE FFFF
+8011B5D0 FFFF
+
+[Max 'KN' And 'EN' All Faries]
+50001428 0000
+8011BA00 FFFF
+
+[Max Zenny]
+8011AD80 967F
+8011AD82 0098
+
+[Time 0:00]
+8011AD90 0000
+8011AD92 0000
+8011AD94 0000
+
+[Ryu - Infinite AP]
+8011A964 03E7
+
+[Ryu - Infinite HP]
+8011A960 270F
+
+[Ryu - Level 99]
+8011A956 0063
+
+[Ryu - Max AGL]
+8011A9B6 03E7
+
+[Ryu - Max AP]
+8011A9AC 03E7
+
+[Ryu - Max CP]
+8011A98C 03E7
+8011A9B0 03E7
+
+[Ryu - Max DEF]
+8011A9B4 03E7
+
+[Ryu - Max EXP]
+8011A958 967F
+8011A95A 0098
+
+[Ryu - Max HP]
+8011A9A8 270F
+
+[Ryu - Max PWR]
+8011A9B2 03E7
+
+[Ryu - Max WIS]
+8011A9B8 03E7
+
+[Scias - Infinite AP]
+8011AB2C 03E7
+
+[Scias - Infinite HP]
+8011AB28 270F
+
+[Scias - Level 99]
+8011AB1E 0063
+
+[Scias - Max AGL]
+8011AB7E 03E7
+
+[Scias - Max AP]
+8011AB74 03E7
+
+[Scias - Max CP]
+8011AB54 03E7
+8011AB78 03E7
+
+[Scias - Max DEF]
+8011AB7C 03E7
+
+[Scias - Max EXP]
+8011AB20 967F
+8011AB22 0098
+
+[Scias - Max HP]
+8011AB70 270F
+
+[Scias - Max PWR]
+8011AB7A 03E7
+
+[Scias - Max WIS]
+8011AB80 03E7
+
+[Ursula - Infinite AP]
+8011ABC4 03E7
+
+[Ursula - Infinite HP]
+8011ABC0 270F
+
+[Ursula - Level 99]
+8011ABB6 0063
+
+[Ursula - Max AGL]
+8011AC16 03E7
+
+[Ursula - Max AP]
+8011AC0C 03E7
+
+[Ursula - Max CP]
+8011ABEC 03E7
+8011AC10 03E7
+
+[Ursula - Max DEF]
+8011AC14 03E7
+
+[Ursula - Max EXP]
+8011ABB8 967F
+8011ABBA 0098
+
+[Ursula - Max HP]
+8011AC08 270F
+
+[Ursula - Max PWR]
+8011AC12 03E7
+
+[Ursula - Max WIS]
+8011AC18 03E7
+
+[Have perfect fish data Part 1]
+3011B920 001E
+3011B922 0028
+3011B924 003C
+3011B926 0032
+3011B928 0019
+3011B92A 0046
+3011B92C 0046
+3011B92E 001E
+3011B930 0028
+3011B932 0046
+3011B934 0050
+3011B936 0046
+3011B938 005A
+3011B93A 008C
+3011B93C 00C8
+3011B93E 00DC
+3011B940 001E
+3011B942 0023
+3011B944 0032
+3011B946 001E
+3011B948 0046
+3011B94A 0032
+3011B94C 0046
+3011B94E 0050
+3011B950 0078
+3011B952 0046
+3011B954 008C
+3011B956 00BE
+3011B958 00FA
+3011B95A 0032
+
+[Have perfect fish data Part 2]
+3011B95C 0050
+3011B95E 0096
+3011B960 00C8
+3011B962 00FA
+3011B964 0096
+3011B966 00FA
+8011B968 012C
+3011B96A 00FA
+3011B96C 00C8
+8011B96E 015E
+8011B970 017C
+8011B972 015E
+8011B974 0190
+8011B976 0190
+8011B978 02BC
+8011B97A 02BC
+3011B97C 0050
+3011B97E 0096
+3011B980 00C8
+3011B982 00C8
+8011B984 0118
+8011B986 0118
+8011B988 012C
+8011B98A 015E
+8011B98C 0190
+8011B98E 0190
+8011B990 01C2
+8011B992 01F4
+8011B994 03E7
+8011B996 012C
+3011B99A 0009

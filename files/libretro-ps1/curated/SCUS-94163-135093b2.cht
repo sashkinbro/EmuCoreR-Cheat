@@ -1,0 +1,1644 @@
+# Final Fantasy VII (SCUS-94163)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20VII%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Armor Has Triple Materia Growth by]
+50001F24 0000
+30071E4D 0002
+50001F24 0000
+80071E4E 0203
+50001F24 0000
+80071E50 0203
+50001F24 0000
+80071E52 0203
+50001F24 0000
+80071E54 0303
+
+[Control Sephiroth (In-Battle)]
+300F84B4 000F
+
+[Faster Dialogue]
+D00D5E08 5797
+800D5E04 00FF
+D00D5E08 5797
+800D5DF6 2400
+
+[Max/Infinite Health Cloud]
+8009D85E 270F
+800F5BF4 270F
+800F5E6E 270F
+800F5E72 270F
+800F840C 270F
+800F8410 270F
+
+[No Random Battles Elsewhere]
+D00ABC48 8526
+800ABC42 1000
+
+[No Random Battles World Map]
+D00B8334 8778
+800B8366 1000
+
+[Turbo Mode]
+8003D05C 1D88
+8003D05E 0C00
+80007620 8007
+80007622 3C02
+80007624 96AF
+80007626 8042
+80007628 1027
+8000762A 0042
+8000762C 0002
+8000762E 3042
+80007630 0002
+80007632 1440
+80007634 0010
+80007636 8FA2
+80007638 0008
+8000763A 23FF
+8000763C 0008
+8000763E 03E0
+
+[Weapons Have Triple Materia Growth by]
+50007F2C 0000
+800738BC 0302
+50007F2C 0000
+800738BE 0302
+50007F2C 0000
+800738C0 0302
+50007F2C 0000
+800738C2 0302
+50007F2C 0000
+300738A6 0003
+
+[Battle - All Characters Have 9999 Attack Power]
+D00AD718 3021
+800AD71C 0069
+D00AD718 3021
+800AD71E 0C00
+D00AD718 3021
+800AD720 00D1
+D00AD718 3021
+800AD722 2842
+800001A4 0002
+800001A6 1002
+800001AA 2400
+800001AC 270F
+800001AE 3405
+800001B0 C486
+800001B2 0802
+800001B6 2400
+
+[Battle - All Characters Have 9999 Attack Power And Enemies Have 0]
+D00AD718 3021
+800AD71C 0069
+D00AD718 3021
+800AD71E 0C00
+D00AD718 3021
+800AD720 00D1
+D00AD718 3021
+800AD722 2842
+800001A4 0002
+800001A6 1002
+800001A8 2825
+800001AA 0000
+800001AC 270F
+800001AE 3405
+800001B0 C486
+800001B2 0802
+800001B6 2400
+
+[Battle - All Characters Have 9999 Magic Attack Power]
+D00AD6E4 83EE
+800AD6E8 0064
+D00AD6E4 83EE
+800AD6EA 0800
+D00AD6E4 83EE
+800AD6EC 00D1
+D00AD6E4 83EE
+800AD6EE 2842
+80000190 0002
+80000192 1002
+80000196 2400
+80000198 270F
+8000019A 3405
+8000019C B5C7
+8000019E 0802
+800001A2 2400
+
+[Battle - All Characters Have 9999 Magic Attack Power And Enemies Have 0]
+D00AD6E4 83EE
+800AD6E8 0064
+D00AD6E4 83EE
+800AD6EA 0800
+D00AD6E4 83EE
+800AD6EC 00D1
+D00AD6E4 83EE
+800AD6EE 2842
+80000190 0002
+80000192 1002
+80000194 2825
+80000196 0000
+80000198 270F
+8000019A 3405
+8000019C B5C7
+8000019E 0802
+800001A2 2400
+
+[Battle - All Characters Have High Defense]
+D00AC978 B269
+800AC978 006F
+D00AC97A 0802
+800AC97A 0800
+800001B8 00D1
+800001BA 2842
+800001BC 0003
+800001BE 1040
+800001C2 2400
+800001C8 7FFF
+800001CA 3405
+800001CC B269
+800001CE 0802
+
+[Battle - All Characters Have High Defense And Enemies Have 0]
+D00AC978 B269
+800AC978 006E
+D00AC97A 0802
+800AC97A 0800
+800001B8 00D1
+800001BA 2842
+800001BC 0003
+800001BE 1040
+800001C0 2825
+800001C2 0000
+800001C4 7FFF
+800001C6 3405
+800001C8 B269
+800001CA 0802
+800001CE 2400
+
+[Battle - All Enemies Have 0 Attack Power]
+D00AD718 3021
+800AD71C 0069
+D00AD718 3021
+800AD71E 0C00
+D00AD718 3021
+800AD720 00D1
+D00AD718 3021
+800AD722 2842
+800001A4 0002
+800001A6 1440
+800001AA 2400
+800001AC 2825
+800001AE 0000
+800001B0 C486
+800001B2 0802
+800001B6 2400
+
+[Battle - All Enemies Have 0 Defense]
+D00AC978 B269
+800AC978 006E
+D00AC97A 0802
+800AC97A 0800
+800001B8 00D1
+800001BA 2842
+800001BC 0002
+800001BE 1402
+800001C2 2400
+800001C4 2825
+800001C6 0000
+800001C8 B269
+800001CA 0802
+800001CE 2400
+
+[Battle - All Enemies Have 0 Magic Attack Power]
+D00AD6E4 83EE
+800AD6E8 0064
+D00AD6E4 83EE
+800AD6EA 0800
+D00AD6E4 83EE
+800AD6EC 00D1
+D00AD6E4 83EE
+800AD6EE 2842
+80000190 0002
+80000192 1402
+80000196 2400
+80000198 2825
+8000019A 0000
+8000019C B5C7
+8000019E 0802
+800001A2 2400
+
+[Battle - All Enemies Size Modulator]
+D0062D78 0002
+2015475B 0002
+D0062D78 0002
+201552F7 0002
+D0062D78 0002
+20155E93 0002
+D0062D78 0002
+20156A2F 0002
+D0062D78 0002
+201575CB 0002
+D0062D78 0002
+20158167 0002
+D0062D78 0001
+2115475B 0002
+D0062D78 0001
+211552F7 0002
+D0062D78 0001
+21155E93 0002
+D0062D78 0001
+21156A2F 0002
+D0062D78 0001
+211575CB 0002
+D0062D78 0001
+21158167 0002
+
+[Battle - All Enemies Stats Are Visible]
+D001549A 1040
+8001549A 2400
+
+[Battle Arena Ailments Have No Effect]
+D00A4932 0C03
+800A4932 2400
+
+[Can't Be Removed From Battle]
+D00A6E9C FFC8
+800A6E9C 0008
+D00A6E9E 27BD
+800A6E9E 03E0
+D00A6EA2 AFBE
+800A6EA2 2400
+
+[Battle - Character 1 in Lucky 7s]
+8009D85C 1E61
+8009D85E 1E61
+
+[Battle - Character 2 in Lucky 7s]
+8009DC60 1E61
+8009DC62 1E61
+
+[Battle - Character 3 in Lucky 7s]
+8009E0DC 1E61
+8009E0DE 1E61
+
+[Battle - Damage Cap Break]
+D00AC03C 270F
+800AC03C FFFF
+
+[Battle - Data Error-Press L1 Select]
+D0062D78 0104
+30062F15 0001
+D0062D78 0104
+80062F16 0000
+
+[Battle - Death Trigger]
+C0062D78 0001
+800F85B2 FFFF
+800F861A FFFF
+800F8682 FFFF
+800F86EA FFFF
+800F8752 FFFF
+800F876A FFFF
+
+[Battle - Enemies Are Only Immune To Good Statuses And Characters Are Immune To All]
+D00AF894 5BEC
+800AF894 0078
+D00AF896 8C27
+800AF896 0800
+800001E0 0089
+800001E2 2847
+800001E4 0004
+800001E6 10E0
+800001E8 4117
+800001EA 3C07
+800001EC 8100
+800001EE 34E7
+800001F0 BEE8
+800001F2 3C07
+800001F4 7EFF
+800001F6 34E7
+800001F8 BE27
+800001FA 0802
+800001FE 2400
+
+[Battle - Enemies Have No Status Immunities]
+D00AF894 5BEC
+800AF894 0078
+D00AF896 8C27
+800AF896 0800
+800001E0 0089
+800001E2 2847
+800001E4 0002
+800001E6 1407
+800001E8 5BEC
+800001EA 8C27
+800001EC 3825
+800001EE 0000
+800001F0 BE27
+800001F2 0802
+800001F6 2400
+
+[Battle - Enemies Have No Status Immunities And Characters Are Immune To All]
+D00AF894 5BEC
+800AF894 0078
+D00AF896 8C27
+800AF896 0800
+800001E0 0089
+800001E2 2847
+800001E4 0003
+800001E6 10E0
+800001E8 3825
+800001EA 0000
+800001EC BEE8
+800001EE 3C07
+800001F0 7EFF
+800001F2 34E7
+800001F4 BE27
+800001F6 0802
+800001FA 2400
+
+[Battle - Enemy Control]
+D0062D78 0001
+800E7A48 0104
+D0062D78 0004
+800E7A48 0105
+D0062D78 0008
+800E7A48 0106
+D0062D78 0009
+800E7A48 0107
+D0062D78 0105
+800E7A48 0108
+D0062D78 0100
+800E7A48 0100
+
+[Battle - Enemy Slot 1 Stats Are Visible]
+300F5CF1 0040
+
+[Battle - Enemy Slot 2 Stats Are Visible]
+300F5D35 0040
+
+[Battle - Enemy Slot 3 Stats Are Visible]
+300F5D79 0040
+
+[Battle - Enemy Slot 4 Stats Are Visible]
+300F5DBD 0040
+
+[Battle - Enemy Slot 5 Stats Are Visible]
+300F5E01 0040
+
+[Battle - Enemy Slot 6 Stats Are Visible]
+300F5E45 0040
+
+[Battle - Enemy Status Mod]
+C0062D78 0001
+800F85E8 0001
+800F8650 0001
+800F86B8 0001
+800F8720 0001
+800F8788 0001
+800F8580 0001
+
+[Exit Battles Code (Gameshark 2.42+ Only!) (Press L2 To Exit Battle!)]
+C0062D78 0001
+C2116268 0017
+800F83B0 0000
+
+[Have 65535 Escapes From Battle]
+8009D2A2 FFFF
+
+[Battle - Have All Enemy Skills And They Cost 0 MP Slot 1]
+50001808 0001
+8009DB94 0000
+
+[Battle - Have All Enemy Skills And They Cost 0 MP Slot 2]
+50001808 0001
+8009DFD4 0000
+
+[Battle - Have All Enemy Skills And They Cost 0 MP Slot 3]
+50001808 0001
+8009E414 0000
+
+[Battle - Have All Magic Spells And They Cost 0 MP Slot 1]
+50003608 0001
+8009D954 0000
+
+[Battle - Have All Magic Spells And They Cost 0 MP Slot 2]
+50003608 0001
+8009DD94 0000
+
+[Battle - Have All Magic Spells And They Cost 0 MP Slot 3]
+50003608 0001
+8009E1D4 0000
+
+[Battle - Have All Summons And They Cost 0 MP Slot 1]
+50001008 0001
+8009DB14 0000
+
+[Battle - Have All Summons And They Cost 0 MP Slot 2]
+50001008 0001
+8009DF54 0000
+
+[Battle - Have All Summons And They Cost 0 MP Slot 3]
+50001008 0001
+8009E394 0000
+
+[Battle - Infinite Item usage OB]
+800252EA 2400
+800252F6 2400
+
+[Battle - Infinite Item useage IB]
+D00E1458 0002
+800E145A 2400
+
+[Battle - Infinite Time When Fighting Emerald Weapon]
+8009D268 049C
+
+[Battle - Infinite magic usage ib]
+D00ACD3C 8408
+800ACD3E 2400
+
+[Battle - Infinite magic usage ob]
+D0025A00 0000
+80025A02 2400
+
+[Battle - Instant Enemy Weakener]
+D0062D78 0001
+800F85AC 0001
+D0062D78 0001
+800F8614 0001
+D0062D78 0001
+800F867C 0001
+D0062D78 0001
+800F86E4 0001
+D0062D78 0001
+800F874C 0001
+D0062D78 0001
+800F8764 0001
+
+[Battle - Limit Break Toggle]
+D0099BEC FFE0
+80163762 0007
+
+[Battle - Manipulation Part 1: Controling the Enemy]
+800F8652 0064
+801514BA 0064
+
+[Battle - No Ap Gain]
+D01B06AA AE62
+801B06AA AE60
+
+[Battle - No Experience Gain]
+D01B067A AE62
+801B067A AE60
+
+[Battle - No Gil Gain]
+D01B0696 AE62
+801B0696 AE60
+
+[Battle - OverKill Code! (Updated Version)]
+D0099BEC FFE0
+800F83E0 0000
+D0099BEC FFE0
+800F8448 0000
+D0099BEC FFE0
+800F84B0 0000
+
+[Battle - Semi-Invincible Slot 1]
+8009D85C 0295
+
+[Battle - Straight To Level 99]
+801FFDD6 0100
+8009D7DA 0100
+
+[Battle - Super Nova (Disc 3)]
+80116274 039C
+8016379A 208F
+8016379C 0C00
+8016379E 0007
+801637A0 0188
+
+[Battle - Time Speeds Up Slot 1]
+800F5BBC FFF0
+
+[Battle - Time Speeds Up Slot 2]
+800F5C00 FFF0
+
+[Battle - Time Speeds Up Slot 3]
+800F5C44 FFF0
+
+[Battle - Use Summons An Unlimited Number Of Times Slot 1]
+50001008 0000
+8009DB16 000A
+
+[Battle - Use Summons An Unlimited Number Of Times Slot 2]
+50001008 0000
+8009DF56 000A
+
+[Battle - Use Summons An Unlimited Number Of Times Slot 3]
+50001008 0000
+8009E396 000A
+
+[Battle - Character 1 - Added Ability]
+50002A08 0000
+8009D956 0005
+8009DAB6 0005
+
+[Battle - Character 2 - Added Ability]
+50002A08 0000
+8009DD96 0005
+8009DEF6 0005
+
+[Battle - Character 3 - Added Ability]
+50002A08 0000
+8009E1D6 0005
+8009E336 0005
+
+[Character - Cloud's Max MP Is 9999]
+8009D862 270F
+
+[Field (town, cave, etc) - 'J' Infinite time While Lock down time is on Train.]
+8009D268 0015
+
+[Field (town, cave, etc) - Cloud Is Invisible In Towns, Caves, Etc.]
+80074F00 0000
+
+[Field (town, cave, etc) - Darkness In Towns]
+8007EB0E 00FF
+
+[Field (town, cave, etc) - Debug Room X-L1 Select= On, L2 Select= Off, Default On]
+D4000000 0104
+80049250 0000
+D4000000 0101
+80049250 0001
+E0049250 0000
+8009A05C 0041
+E0049250 0000
+8009ABF6 0041
+
+[Field (town, cave, etc) - Debug room]
+8009A05C 0041
+8009ABF6 0041
+
+[Field (town, cave, etc) - Door Activator]
+D009AC5C 0001
+8009ACE6 FFFF
+D009AC5C 0002
+8009ACE6 0000
+
+[Field (town, cave, etc) - Infinite Time On 'RUNAWAY TRAIN' At North Corel On Disk 2]
+8009D268 0258
+
+[Field (town, cave, etc) - J Count Down Is Postpone In Rocket]
+8009D268 001E
+
+[Field (town, cave, etc) - J Infinite Time To Unlock SAFE In Shinra Masion In Nibelheim]
+8009D268 0014
+
+[Field (town, cave, etc) - Man Always Appears at Ropeway Station]
+30075530 0001
+D01FFE28 0020
+8007552C 010C
+D01FFE28 0020
+8007552E 010C
+
+[Field (town, cave, etc) - Random Battles Occur In Safe Field Areas]
+D00ABAD6 1440
+800ABAD6 2400
+D00ABB36 1040
+800ABB36 2400
+
+[Field (town, cave, etc) - Run Faster In Towns]
+8009AC2E FFFF
+
+[Field (town, cave, etc) - Screen Fades To Black]
+D009AC5C 0001
+8009AC40 0002
+D009AC5C 0002
+8009AC40 0001
+
+[Field (town, cave, etc) - Siren Goes Off At Junon Harbor When You Press The O Button]
+8007E802 0001
+
+[Field (town, cave, etc) - Sprite Control Mod]
+D009AC5C 0004
+8009AC1E 0004
+D009AC5C 0001
+8009AC1E 0005
+D009AC5C 0008
+8009AC1E 0006
+D009AC5C 0002
+8009AC1E 0007
+D009AC5C 0100
+8009AC1E 0000
+D009AC5C 000C
+8009AC1E 0008
+D009AC5C 0003
+8009AC1E 0001
+D009AC5C 000A
+8009AC1E 0002
+D009AC5C 0005
+8009AC1E 0009
+D009AC5C 0009
+8009AC1E 000A
+D009AC5C 0006
+8009AC1E 0003
+D009AC5C 0808
+8009AC1E 000B
+D009AC5C 0802
+8009AC1E 000C
+D009AC5C 0804
+8009AC1E 000D
+
+[Field (town, cave, etc) - Stop the wind at last part of whirlwind maze by]
+800716DE 0062
+
+[Field (town, cave, etc) - Tempature never decreases]
+30075E2D 0063
+
+[Field (town, cave, etc) - Text Box Paralysis Disabled]
+D009AC5C 0800
+8009AC26 0000
+
+[Field (town, cave, etc) - Walk Through Walls X]
+800492E8 0060
+800492EA 16A0
+800492EC 0013
+800492EE 1000
+D00492BA 0000
+C20492E8 0004
+800A99AC 0000
+D00492BA 0001
+C20492EC 0004
+800A99AC 0000
+D4000000 1002
+800492BA 0001
+D4000000 4002
+800492BA 0000
+
+[Fort Condor Battle - Max Funds]
+8009D33C FFFF
+
+[2 Player Mode]
+800696AC 4100
+C209AC5E 0002
+8009AC5C 0000
+C209AC62 0002
+8009AC60 0000
+C209AC6E 0002
+8009AC6C 0000
+C209AC72 0002
+8009AC70 0000
+C211AA56 0002
+8011AA54 0000
+C21FB306 0002
+801FB304 0000
+
+[A Strange But Cool Glitch Code(Everywhere)]
+80075DEC 0001
+
+[All Commands That Can Use All Have All For All Characters And Infinite Uses]
+50000806 0000
+8009D8B4 0001
+50000806 0000
+8009DCF4 0001
+50000806 0000
+8009E134 0001
+
+[All Spells That Can Use All Have All And Infinite Uses For All Character]
+50003608 0000
+8009D956 FFFF
+50003608 0000
+8009DD96 FFFF
+50003608 0000
+8009E1D6 FFFF
+
+[All Summons Have Infinite Uses For All Characters]
+50001008 0001
+8009DB16 FFFF
+50001008 0001
+8009DF56 FFFF
+50001008 0001
+8009E396 FFFF
+
+[Always Date Aerith]
+3009D28B 00F0
+3009D2D8 0064
+3009D28C 0000
+3009D28D 0000
+3009D28E 0000
+
+[Always Date Barret]
+3009D28B 0000
+3009D28C 0000
+3009D28D 0000
+3009D28E 00F0
+3009D2DB 0064
+
+[Always Date Tifa]
+3009D28B 0000
+3009D28C 00F0
+3009D2D9 0064
+3009D28D 0000
+3009D28E 0000
+
+[Always Date Yuffie]
+3009D28B 0000
+3009D28C 0000
+3009D28D 00F0
+3009D2DA 0064
+3009D28E 0000
+
+[Always Ring Basket In Super Dunk Mini Game]
+D009A100 0001
+30075E3F 000E
+D009AC6C 0001
+30075E3F 0001
+
+[Always place first in chocobo races]
+800B76E0 0006
+800B7784 0005
+800B7828 0004
+800B78CC 0003
+800B7970 0002
+800B763C 0001
+
+[Analog enabler]
+8001C834 96AE
+8001C836 9062
+8001C83C 00FF
+8001C83E 3042
+8001C840 96AE
+8001C842 A062
+E20696B2 0040
+2101C83C 0080
+E30696B2 00C0
+2101C83C 0020
+E20696B3 0040
+2101C83C 0010
+E30696B3 00C0
+2101C83C 0040
+
+[Bypass 'File Is Ruined' Error Message]
+D01D496C 10F0
+801D498A 1042
+
+[Can Have 255 Materia (instead of 200)]
+D01DF5CC 00C8
+801DF5CC 00FF
+
+[Chocobo Walk Through Walls]
+D00C84C8 0104
+3010A305 0082
+D00C84C8 0108
+3010A305 0002
+
+[Chocobos Have Infinite Stamina When Racing (Use In Gold Saucer Only Or Game May Freeze)]
+800B7634 270F
+
+[Cloud Spins Around]
+800E5668 2800
+
+[Complete Menu]
+3009A0CE 000B
+3009A0D5 000B
+8009D2A4 FFFF
+8009D2A6 0000
+8009D2D2 0300
+
+[Constant Blur]
+80075DEC 0000
+
+[Continue Always Highlighted]
+801E8F38 0001
+
+[Control Jenova]
+3009CADA 0006
+
+[Each Character Has Killed 9999 Enemies]
+50000984 0000
+8009C75C 270F
+
+[Earthquake On World Map]
+800E5630 0001
+
+[Easier Menu From Highwind]
+D00C84C8 0001
+800E6668 0002
+
+[Enable Young Cloud And Put Him In Your Party]
+3009CA50 0009
+3009CBDE 0009
+
+[Everything In The Game Is Quiet, Music, Sound Effects, Etc.]
+8009A124 0000
+
+[Everything Looks & Becomes All Flashy Like(Everywhere)]
+800BD130 8564
+
+[Fast Snowboard Music]
+80062F78 FFFF
+
+[Final Fantasy: The Mutations, Code 1]
+801383D2 0001
+801383B2 0003
+
+[Fly Around As Ruby Weapon]
+D00C84C8 0101
+3010A304 001D
+D00C84C8 0102
+3010A304 0003
+
+[Flying White Chocobo]
+D00C84C8 0101
+3010A304 0013
+D00C84C8 0102
+3010A304 0003
+
+[Full Menu Access]
+8009D2A4 03FF
+
+[Gold Chocobo Code]
+800E5674 0004
+
+[Great Chocobo Speed When Sprinting]
+800B7624 270F
+
+[Have A Chocobo After Battle]
+8009D2DC FFFF
+
+[Have All Enemy Skills & They Cost 0MP (All Characters)]
+50001808 0001
+8009DB94 0000
+50001808 0001
+8009DFD4 0000
+50001808 0001
+8009D414 0000
+
+[Have All Items]
+5000FF02 0001
+8009CBE0 C600
+50004102 0001
+8009CDDE C6FF
+
+[Have All Magic Spells & They Cost 0MP (All Characters)]
+50003608 0001
+8009D954 0000
+50003608 0001
+8009DD94 0000
+50003608 0001
+8009E1D4 0000
+
+[Have All Materia]
+50005B04 0001
+8009CE60 FF00
+
+[Have All Summons & They Cost 0MP (All Characters)]
+50001008 0001
+8009DB14 0000
+50001008 0001
+8009DF54 0000
+50001008 0001
+8009D394 0000
+
+[Highwind High Flying]
+800E5640 5000
+
+[Hyper Mode]
+800504A8 0000
+
+[In Your Own Little World]
+8009D5F0 4E29
+8009D5F2 2900
+8009D5F4 554F
+8009D5F6 0052
+8009D5F8 572F
+8009D5FA 004E
+8009D5FC 492C
+8009D5FE 5454
+8009D600 454C
+8009D602 3700
+8009D604 524F
+8009D606 444C
+
+[Infinite Health On Shinra Highway - Aeris]
+3011005B 00FF
+
+[Infinite Health On Shinra Highway - Barret]
+30110051 00FF
+
+[Infinite Health On Shinra Highway - Cloud]
+30110047 00FF
+
+[Infinite Health On Shinra Highway - Red XIII]
+3011006F 00FF
+
+[Infinite Health On Shinra Highway - Tifa]
+30110065 00FF
+
+[Infinite Laser In The Gold Saucer Speed Square (Use This Only In Gold Saucer Or Game May Freeze)]
+800D1C5C 0080
+
+[L2 for menu (GSPro only)]
+D4000000 0001
+800E566C 0002
+
+[L3/R3 Enable]
+800696AC 4100
+
+[Laser At Speed Square Is Super Powerful]
+800D1C5C 0FFF
+
+[Learn Enemy Specials]
+8009B5F8 FF2C
+8009B5FA FFFF
+
+[Lots Of Random Battles (Elsewhere)]
+8007173E FFFF
+
+[Lots Of Random Battles (World Map)]
+8011627E FFFF
+
+[Magic & Summon & Enemy Skill Access]
+8009D2D2 0300
+
+[Midgar Un-Censor Code Part 1]
+D00E4A52 5249
+300E4A57 0046
+D00E4A52 5249
+800E4A58 4355
+D00E4A52 5249
+800E4A5A 004B
+D00E495E 4950
+300E4957 0046
+D00E495E 4950
+800E4958 4355
+D00E495E 4950
+800E495A 494B
+D00E495E 4950
+800E495C 004E
+D00E497C 4552
+800E4974 4144
+D00E497C 4552
+800E4976 4E4D
+D00E4B5C 4355
+800E4B4C 4833
+D00E4B5C 4355
+800E4B4E 5449
+D00E4B5C 4355
+800E4B62 4355
+D00E4B5C 4355
+800E4B64 454B
+D00E4B5C 4355
+300E4B66 0052
+D00E4B5C 4355
+300E4B61 0046
+D00E4A60 454C
+800E4A4C 5526
+D00E4A60 454C
+800E4A4E 4B43
+D00E4A60 454C
+800E4A50 0101
+D00E4A7E 5055
+800E4A58 5546
+D00E4A7E 5055
+800E4A5A 4B43
+D00E4A7E 5055
+800E4A5C 4E49
+D00E4A58 5531
+800E4A4C 5526
+D00E4A58 5531
+800E4A4E 4B43
+D00E4A58 5531
+800E4A50 5245
+D00E4A60 524F
+300E4A57 0026
+D00E4A60 524F
+800E4A58 2335
+D00E4A60 524F
+800E4A5A 012B
+D00E4958 5553
+800E494C 4833
+D00E4958 5553
+800E494E 5449
+D00E4958 5553
+800E4950 A9A9
+C0114454 1001
+
+[Midgar Un-Censor Code Part 2]
+D00E4960 4F27
+800E494C 5526
+D00E4960 4F27
+800E494E 4B43
+D00E4960 4F27
+300E4950 00A9
+
+[Modify Barret's First Sentence]
+D00E4C62 B30E
+800E4C44 2211
+D00E4C62 B30E
+800E4C46 4433
+D00E4C62 B30E
+800E4C48 6655
+D00E4C62 B30E
+800E4C4A 8877
+D00E4C62 B30E
+800E4C4C 1099
+D00E4C62 B30E
+800E4C4E 1211
+D00E4C62 B30E
+800E4C50 1413
+D00E4C62 B30E
+800E4C52 1615
+D00E4C62 B30E
+800E4C54 1817
+D00E4C62 B30E
+800E4C56 2019
+D00E4C62 B30E
+800E4C58 2221
+D00E4C62 B30E
+800E4C5A 2423
+D00E4C62 B30E
+800E4C5C 2625
+D00E4C62 B30E
+800E4C5E 2827
+D00E4C62 B30E
+800E4C60 3029
+D00E4C62 B30E
+800E4C62 3231
+
+[Moon Jump (Snowboarding, Only Works In Mountain)]
+D01027B0 0040
+800DB20C 0FC0
+
+[Music Speed Mod]
+8009A11E 8000
+
+[No Damage For Anyone]
+801621FE 0000
+
+[No Fading - (Just About Everywere)]
+8009A078 0000
+8009A07A 0000
+8009A088 0000
+8009A08A 0000
+8009A0A8 0000
+8009A0AA 0000
+8009A0B8 0000
+8009A0BA 0000
+8010B3C0 0000
+8010B3C2 0000
+8010B47C 0000
+
+[No Music Whatsoever]
+80062FF8 0001
+
+[No Random Battles/Encounters Anywhere While Holding X (Running)]
+E009AC5C 0040
+8007173C 0000
+D011627C 0000
+8011627C FF74
+E00C84C8 0040
+8011627C 0000
+
+[One Hit Kill In 3D Fighter (Gold Saucer)]
+80075E30 0A05
+
+[One Hit Kills]
+80008300 0208
+80008302 8D05
+80008308 0004
+8000830A 28A5
+8000830C 0003
+8000830E 14A0
+80008314 52D2
+80008316 0800
+8000831C 52D3
+8000831E 0800
+80014B40 20C0
+80014B42 0800
+
+[Press L1 For Phs Screen (Field Only)]
+D009AC6C 0004
+8009ABF4 0701
+D00696AE FDFF
+8009ABF4 0000
+
+[Press R1 For Save Screen (FIELD ONLY)]
+D009AC6C 0008
+8009ABF4 0E01
+D00696AE FDFF
+8009ABF4 0000
+
+[Press Square Button To Have 9 Points Off Of Second Position In 3d Battler Game]
+D009AC6C 0080
+30075E31 0009
+
+[Press Start To See Ending Movie (Field Only) (Disc 3)]
+D009AC6C 0800
+8009ABF4 0501
+
+[Secret Menu]
+3009A0D5 000B
+
+[Semi-Transparent Dialog Boxes]
+E008328D 0000
+3008328D 0002
+E00832BD 0000
+300832BD 0002
+E00832ED 0000
+300832ED 0002
+E008331D 0000
+3008331D 0002
+
+[Skip All FMV]
+80035E1E 2400
+
+[Skip Dialogs By Holding O or O+X (If Running)]
+E009AC5C 0020
+8009AC6C 0000
+E009AC5C 0060
+8009AC6C 0000
+
+[Slow Motation Code(Everywhere)]
+800BD0B0 F640
+
+[Slow Motion]
+80051568 1F66
+
+[Soaring Highwind (For GS 2.9 Or Lower)]
+801FFE24 0100
+
+[Soaring Highwind (For GS 3.X)]
+301FFE24 0001
+
+[Spin Around On Map]
+800E560C F200
+800E56A4 F200
+
+[Super Speedy Highwind]
+D00C84C8 0020
+800C84D0 0400
+
+[Swim Around As Emerald Weapon]
+D00C84C8 0011
+3010A224 001E
+D00C84C8 0012
+3010A224 000D
+3010A227 0001
+
+[Takes Out Water]
+800E5634 0002
+
+[Test Zero Code]
+D00707BC 03E7
+800707BC 0130
+D00707BC 0041
+800707BC 0130
+D00707BC 0130
+800F5FFC 4534
+D00707BC 0130
+800F5FFE 5453
+D00707BC 0130
+800F6000 3A00
+D00707BC 0130
+800F6002 5245
+D00707BC 0130
+800F6004 004F
+D00707BC 0130
+300F6006 0000
+D00707BC 0130
+E30F85AC 0001
+800F85AC 0001
+D00F85AC 0001
+800F85B0 0001
+D00707BC 0130
+8009D7D8 C9FF
+D00707BC 0130
+8009D7DA 3B9A
+D00707BC 0130
+8009D7DC C9FF
+D00707BC 0130
+8009D7BE 3B9A
+D00707BC 0130
+8009D7E0 C9FF
+D00707BC 0130
+8009D7E2 3B9A
+
+[USO Code]
+D0062D78 0022
+30049450 000B
+D0062D78 0020
+30049450 0001
+
+[Ultimate Code (Makes You Ultra Powerful!)]
+300F83E3 0001
+300F844B 0001
+300F84B3 0001
+D0062D78 0085
+800F5E6A 00FF
+D0062D78 0085
+800F5E9E 00FF
+D0062D78 0085
+800F5ED2 00FF
+
+[Ultimate Fast Music]
+8009A124 FFFF
+
+[Ultra Fast Music]
+80062F78 00FF
+
+[Unlimited Time In The Submarine Mini-Game]
+800AD3A8 8CA0
+
+[Very Very Big On World Map]
+300A387C 0013
+
+[Walk Through Walls (Field Only)]
+D00A99A4 A979
+800A99AC 0013
+D00A99A4 A979
+800A99AE 1000
+
+[Walk Through Walls (Press R1 To Activate & R2 To Deactivate) (GS 2.2 Or Higher Needed!)]
+800492E8 0060
+800492EA 16A0
+800492EC 0013
+800492EE 1000
+D00492BA 0000
+C20492E8 0004
+800A99AC 0000
+D00492BA 0001
+C20492EC 0004
+800A99AC 0000
+D009AC5C 0002
+800492BA 0000
+D009AC5C 0008
+800492BA 0001
+
+[Weird World Map]
+800E56A8 F548
+800E56A4 F556
+
+[Whatever You Control On The World Map Is Big]
+800E5670 FFFF
+
+[World Map Music Changer]
+801159E0 0007
+
+[Your Characters Look Like They Are Dead]
+D00A1450 5E68
+800A1490 00FF
+D00A1452 9422
+800A1492 2402
+
+[World Map - 3D 360 Capabilities]
+800E56A4 13FB
+
+[3D Mode(World Map)]
+800C84F6 00FF
+
+[World Map - 100 Ft. Tall Mode]
+80116508 2500
+
+[World Map - A New Ocean Is Formed Between Gold Saucer And Cosmo Canyon]
+800E5788 0003
+
+[World Map - A TRUE land anywhere code using Highwind]
+8010A4BE 1700
+
+[World Map - Able To Fly Sub Level Of Ground With Highwind And More!]
+8010A484 0FF0
+
+[Able To Fly The Back Of Highwind Instead Of Front Of Highwind (World Map)]
+8010A3D0 0000
+
+[World Map - Able To Walk Around And Go Anywhere When You Talking To Some One And/or When Someone Is Talking Too You]
+8009AC26 0000
+
+[World Map - Able To Walk Around And Go Anywhere When You Talking To Some One And/or When Someone Is Talking Too You 2]
+8009AC26 1000
+
+[World Map - Able To Walk Over And On Towns]
+8010A58E 0000
+
+[World Map - Airship Walk Through Walls (umm...fly through walls?)]
+8010A596 0032
+
+[Auto - Flying Backwards Highwind (World Map)]
+800C84D0 FF00
+
+[Auto - Flying Highwind (World Map)]
+800C84D0 00FF
+
+[World Map - Automatically On Airship]
+8010A59A 20E0
+
+[World Map - Bridges Is Seen In Lots Of Locations And More!]
+800E5710 005A
+800E5788 0025
+
+[World Map - Buggy Is Placed At Cosmo Canyon]
+8010A560 5700
+
+[World Map - Can't Land Anwhere Code Using Highwind]
+8010A4BE 0001
+
+[Chocobo Looks Like Its Running While Still (World Map)]
+8010A650 961E
+
+[World Map - Chocobo Ranch Is Gone And Now UnderWater]
+800E5788 0005
+
+[World Map - Chocobo Ranch Is Seen In Lots Of New Places And More!]
+800E5778 002B
+
+[World Map - Cosmo Cayon Is Seen In Lots Of Loactions And More!]
+800E5798 002F
+
+[World Map - Cosmo Cayon,etc and more!]
+800E5778 0030
+
+[Drive, Fly, Etc. Anywhere As The Big Giant Blue Dome (World Map)]
+8010A5A4 3314
+
+[World Map - Dust/Water From Buggy Are In The Air While Driving]
+8010A574 0A00
+
+[Earth Quake Mode(World Map)]
+800C84FE 0001
+
+[World Map - Eh...Just Read The Explanation...]
+10150008 FF45
+1015000A ADFF
+1015001C 6DFF
+1015001E ADFF
+1015002C FF4D
+1015002E ADFF
+
+[World Map - Entire Sky Is Shaking]
+8010B09E 0000
+8010B0A6 0000
+8010B0C6 0000
+8010B0CE 0000
+
+[Extremely Zoomed In On World Map]
+800C65EC 0700
+
+[Flicking Cloud And World Map(World Map)]
+800BD130 0085
+
+[Fly Off Screen (World Map)]
+80116508 0B24
+
+[World Map - Fly thru walls using highwind]
+8010A3D6 0000
+8010A3DC 0000
+
+[Flying And Floating As A Big Giant Blue Dome! (World Map)]
+8010A4C4 F318
+
+[Flying And Floating As Airship! (World Map)]
+8010A4C4 F303
+
+[Flying And Floating As Ancient Forest! (World Map)]
+8010A4C4 F219
+
+[Flying And Floating As Buggy! (World Map)]
+8010A4C4 F206
+
+[Flying And Floating As Cid! (World Map)]
+8010A4C4 F302
+
+[Flying And Floating As Cloud! (World Map)]
+8010A4C4 F300
+
+[Flying And Floating As Invisible Sub! (World Map)]
+8010A4C4 F305
+
+[Flying And Floating As Junon In Which Is Now Midgar Cannon! (World Map)]
+8010A4C4 F214
+
+[Flying And Floating As Launch Pad! (World Map)]
+8010A4C4 F310
+
+[Flying And Floating As Pheonix! (World Map)]
+8010A4C4 F30C
+
+[Flying And Floating As Rocket! (World Map)]
+8010A4C4 F03F
+
+[Flying And Floating As Sub! (World Map)]
+8010A4C4 F30D
+
+[Flying And Floating As Tifa! (World Map)]
+8010A4C4 F301
+
+[Flying And Floating As Tiny Bronco! (World Map)]
+8010A4C4 F205
+
+[Flying And Floating As Ultimate Weapon! (World Map)]
+8010A4C4 F30B
+
+[Flying And Floating As White/Grey Chocobo! (World Map)]
+8010A4C4 F304
+
+[World Map - Fort Condar Is Gone And Now UnderWater]
+800E5788 003A
+
+[Highwind Flies At Same Level In Which It Lifts Off.(World Map)]
+8010A3A4 01CC
+
+[World Map - Highwind Is Still In Air Even After Landing]
+8010A484 FF00
+
+[Highwind Moves Very Slowly,Plus The Blue Exust is Invisable (World Map)]
+800C84D0 0000
+
+[World Map - Highwind's Propellers Always Spin]
+8010A5AC 0233
+
+[Ice Skate Mode And Walk Anywhere On World Map Cloud (World Map)]
+8010A4C4 F33B
+
+[World Map - Icicle Inn Is Gone And Now UnderWater]
+800E5770 0000
+800E5788 0005
+
+[World Map - Invisible Buggy]
+8010A5A4 0006
+
+[World Map - Invisible Gold Saucer Is Seen In Lots Of New Places And More!]
+800E5710 01BC
+800E5788 002E
+
+[Invisible Highwind (World Map)]
+8010A5A4 0001
+
+[World Map - Junk Land AKA North Corel Is Gone And Now UnderWater]
+800E5778 0035
+
+[World Map - Junon Harbor Is Gone And Now UnderWater]
+800E5778 0023
+
+[World Map - Junon Harbor Is Seen In Lots Of New Places And More!]
+800E5788 0029
+
+[World Map - Kalm Town And The Entire Land And More Itself Code!]
+800E5798 000D
+
+[World Map - Mideel Is Seen In Lots Of Loactions And More!]
+800E5770 003B
+800E5788 003C
+
+[Midgar And Kalm Are Gone And Now UnderWater (World Map)]
+800E5788 0001
+
+[World Map - Midgar Zolom Will Not Bother You Or Attack You When Crossing And Even Not Crossing The Midgar Sand V]
+8010A59E 0007
+
+[World Map - Midgar Zolom Will Not Bother You Or Attack You When Crossing The Midgar Sand Valley]
+8010A59E 0300
+
+[World Map - Midgar Zolom(The Big Giant Snake) Is Able To Go AnyWhere Now!]
+8010C800 0001
+
+[World Map - More Land Everywhere And More Midgars And More!]
+800E5770 0020
+800E5778 001F
+800E5780 002A
+800E5788 0029
+
+[World Map - More Mountains And Glaciers In Lots Of New Places And More]
+800E5778 0016
+
+[World Map - Neo Midgar?]
+800E5700 5513
+800E5708 0A08
+800E5780 3243
+
+[World Map - Nibelheim Is Seen In Lots Of New Places And More!]
+800E5788 0026
+
+[World Map - No Dust/Water From Buggy While Driving]
+8010A574 0000
+
+[World Map - No Dust/Water From Buggy While Driving 2]
+8010A5A6 000F
+
+[World Map - Pulsating View]
+800E5658 0001
+
+[Really Zoomed In View On World Map]
+800C65EC 0300
+
+[Really Zoomed Out View On World Map]
+800C65EC 0100
+
+[World Map - Rocket Town Is Seen In Lots Of New Places And More!]
+800E5778 001D
+
+[Skating Mode Chocobo (World Map)]
+8010A686 1700
+
+[Strange and Cool Deforming Of The World Map (World Map)]
+800E569E FAB5
+800E56A4 0ECA
+
+[World Map - Temple Of Ancients Is Gone And Now UnderWater]
+800E5778 0007
+800E5788 0004
+
+[The HighWind Cause's Water Splashs EveryWhere (World Map)]
+8010A4BE 0003
+
+[World Map - Tiny Bronco Is Invisible]
+8010A684 0005
+
+[World Map - Tiny Bronco Splashs More Water When Moving]
+8010A686 0600
+
+[World Map - Tiny Bronco Turns Into Invisable Highwind]
+8010A684 0003
+
+[Upside Down World Map 2]
+800E56A8 0EC5
+
+[Upside down On World Map]
+800E5654 0800
+
+[Utimate Weapon Can't Move(World Map)]
+8010A2C0 670E
+8010A2C8 1F8D
+
+[World Map - Very Cool Sky Code!]
+800C678A 0000
+800C6792 0000
+800C67AE 0000
+800C67B6 0000
+
+[World Map - Very Very Blue Skies]
+800C678A 0165
+800C6792 0165
+800C67AE 0165
+800C67B6 0165
+
+[Very Very Disfigure Strange World Map]
+800E5770 0049
+800E5788 002B
+
+[World Map - Warp To Some Weird Place]
+8010A55A 0003
+
+[World Map 1st Person Mode]
+80115A48 0000
+
+[World Map Becomes A Glitch World Map(World Map)]
+800C8506 00FF
+
+[Battle - Character Slot 1 Absorbs All Elements]
+8009D88E 01FF
+
+[Battle - Character Slot 1 Inflicts Every Bad Status Upon Attack]
+800F5F10 7ECF
+800F5F12 0620
+
+[Battle - Character Slot 1 Resists Every Bad Status Effect]
+800F5BEC 7ECF
+800F5BEE 06A0
+
+[Battle - Character Slot 2 Absorbs All Elements]
+8009DCCE 01FF
+
+[Battle - Character Slot 2 Inflicts Every Bad Status Upon Attack]
+800F5F28 7ECF
+800F5F2A 0620
+
+[Battle - Character Slot 2 Resists Every Bad Status Effect]
+800F5C30 7ECF
+800F5C32 06A0
+
+[Battle - Character Slot 3 Absorbs All Elements]
+8009E10E 01FF
+
+[Battle - Character Slot 3 Inflicts Every Bad Status Upon Attack]
+800F5F40 7ECF
+800F5F42 0620
+
+[Battle - Character Slot 3 Resists Every Bad Status Effect]
+800F5C74 7ECF
+800F5C76 06A0
+
+[GP Guy Always There (In Gold Saucer)]
+30075530 0001
+D01FFE28 0024
+8007552C 010C
+D01FFE28 0024
+8007552E 010C
+
+[Stop Timers]
+3009D268 00FF

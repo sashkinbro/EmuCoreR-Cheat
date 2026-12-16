@@ -1,0 +1,815 @@
+# Tenchu 2 - Birth of the Stealth Assassins (SLES-02452)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tenchu%202%20-%20Birth%20of%20the%20Stealth%20Assassins%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) PAL to NTSC (+centering)]
+C1000000 0000
+D001B5AE 8C42
+8001B5AC 0000
+D001B5AE 8C42
+8001B5AE 2402
+D001CE68 0010
+8001CE68 0000
+D006417E 8C42
+8006417C 0000
+D006417E 8C42
+8006417E 2402
+D0065A38 0010
+80065A38 0000
+D006A0AA 8C42
+8006A0A8 0000
+D006A0AA 8C42
+8006A0AA 2402
+D006B964 0010
+8006B964 0000
+D011575E 8C42
+8011575C 0000
+D011575E 8C42
+8011575E 2402
+D0117018 0010
+80117018 0000
+D0199622 8C42
+80199620 0000
+D0199622 8C42
+80199622 2402
+D019AEDC 0010
+8019AEDC 0000
+
+[A shadow - Enemies : 255]
+30010125 00FF
+
+[A shadow - Rank : Grandmaster]
+30010124 0006
+
+[Assault on the ninja village - Enemies : 255]
+3001014D 00FF
+
+[Assault on the ninja village - Max points]
+8001014E 5A54
+
+[Assault on the ninja village - Rank : Grandmaster]
+3001014C 0006
+
+[Assault on the ninja village - Time 00:00:0 / next mission unlocked]
+80010150 EA5F
+
+[Ayame Codes - Have In Inventory - Air bottle]
+30010039 006F
+
+[Ayame Codes - Have In Inventory - Blinding dust]
+30010044 006F
+
+[Ayame Codes - Have In Inventory - Blow gun]
+3001003E 006F
+
+[Ayame Codes - Have In Inventory - Caltrops]
+3001003B 006F
+
+[Ayame Codes - Have In Inventory - Colored rice]
+30010042 006F
+
+[Ayame Codes - Have In Inventory - Dragon's breath]
+30010046 006F
+
+[Ayame Codes - Have In Inventory - Exploding arrow]
+3001003F 006F
+
+[Ayame Codes - Have In Inventory - Grenade]
+3001003C 006F
+
+[Ayame Codes - Have In Inventory - Leaves of stealth]
+30010045 006F
+
+[Ayame Codes - Have In Inventory - Mine]
+3001003D 006F
+
+[Ayame Codes - Have In Inventory - Ninja armor]
+30010048 006F
+
+[Ayame Codes - Have In Inventory - Ninja camouflage]
+30010043 006F
+
+[Ayame Codes - Have In Inventory - Ninja rebirth]
+30010049 006F
+
+[Ayame Codes - Have In Inventory - Poison antidote]
+30010038 006F
+
+[Ayame Codes - Have In Inventory - Poison rice]
+30010041 006F
+
+[Ayame Codes - Have In Inventory - Shuriken]
+3001003A 006F
+
+[Ayame Codes - Have In Inventory - Sleeping gas]
+30010047 006F
+
+[Ayame Codes - Have In Inventory - Smoke bomb]
+30010040 006F
+
+[Cherry tree hill - Enemies : 255]
+30010105 00FF
+
+[Cherry tree hill - Max points]
+80010106 5A54
+
+[Cherry tree hill - Rank : Grandmaster]
+30010104 0006
+
+[Cherry tree hill - Time 00:00:0 / next mission unlocked]
+80010108 EA5F
+
+[Demon mountain - Enemies : 255]
+30010095 00FF
+
+[Demon mountain - Max points]
+80010096 5A54
+
+[Demon mountain - Rank : Grandmaster]
+30010094 0006
+
+[Demon mountain - Time 00:00:0 / next mission unlocked]
+80010098 EA5F
+
+[Equipment Screen - Infinite all items]
+D00CE944 FFFF
+800CE948 0000
+D00CE944 FFFF
+800CE94A 0000
+
+[Equipment Screen - Infinite remaining items]
+D01FFE40 000B
+301FFE40 000C
+
+[Equipment Screen - Items increase]
+D00CE944 FFFF
+800CE944 0001
+
+[Guarding the secret harbor - Enemies : 255]
+3001013D 00FF
+
+[Guarding the secret harbor - Max points]
+8001013E 5A54
+
+[Guarding the secret harbor - Rank : Grandmaster]
+3001013C 0006
+
+[Guarding the secret harbor - Time 00:00:0 / next mission unlocked]
+80010140 EA5F
+
+[Have - 10th item]
+D013F012 0064
+3013F162 006F
+
+[Have - 11th item]
+D013F012 0064
+3013F163 006F
+
+[Have - 12th item]
+D013F012 0064
+3013F164 006F
+
+[Have - 13rd item]
+D013F012 0064
+3013F165 006F
+
+[Have - 14th item]
+D013F012 0064
+3013F166 006F
+
+[Have - 15th item]
+D013F012 0064
+3013F167 006F
+
+[Have - 16th item]
+D013F012 0064
+3013F168 006F
+
+[Have - 17th item]
+D013F012 0064
+3013F169 006F
+
+[Have - 18th item]
+D013F012 0064
+3013F16A 006F
+
+[Have - 19th item]
+D013F012 0064
+3013F16B 006F
+
+[Have - 1st item]
+D013F012 0064
+3013F159 006F
+
+[Have - 20th item]
+D013F012 0064
+3013F16C 006F
+
+[Have - 2nd item]
+D013F012 0064
+3013F15A 006F
+
+[Have - 3rd item]
+D013F012 0064
+3013F15B 006F
+
+[Have - 4th item]
+D013F012 0064
+3013F15C 006F
+
+[Have - 5th item]
+D013F012 0064
+3013F15D 006F
+
+[Have - 6th item]
+D013F012 0064
+3013F15E 006F
+
+[Have - 7th item]
+D013F012 0064
+3013F15F 006F
+
+[Have - 8th item]
+D013F012 0064
+3013F160 006F
+
+[Have - 9th item]
+D013F012 0064
+3013F161 006F
+
+[Have all items]
+D013F012 0064
+3013F159 006F
+50000A02 0000
+8013F15A 6F6F
+
+[Have In Inventory - Air bottle]
+30010057 006F
+
+[Have In Inventory - Air bottle (Alt)]
+3001001B 006F
+
+[Have In Inventory - Blinding dust]
+30010062 006F
+
+[Have In Inventory - Blinding dust (Alt)]
+30010026 006F
+
+[Have In Inventory - Blow gun]
+3001005C 006F
+
+[Have In Inventory - Blow gun (Alt)]
+30010020 006F
+
+[Have In Inventory - Caltrops]
+30010059 006F
+
+[Have In Inventory - Caltrops (Alt)]
+3001001D 006F
+
+[Have In Inventory - Colored rice]
+30010060 006F
+
+[Have In Inventory - Colored rice (Alt)]
+30010024 006F
+
+[Have In Inventory - Dragon's breath]
+30010064 006F
+
+[Have In Inventory - Dragon's breath (Alt)]
+30010029 006F
+
+[Have In Inventory - Exploding arrow]
+3001005D 006F
+
+[Have In Inventory - Exploding arrow (Alt)]
+30010021 006F
+
+[Have In Inventory - Grenade]
+3001005A 006F
+
+[Have In Inventory - Grenade (Alt)]
+3001001E 006F
+
+[Have In Inventory - Leaves of stealth]
+30010063 006F
+
+[Have In Inventory - Leaves of stealth (Alt)]
+30010028 006F
+
+[Have In Inventory - Mine]
+3001005B 006F
+
+[Have In Inventory - Mine (Alt)]
+3001001F 006F
+
+[Have In Inventory - Ninja armor]
+30010066 006F
+
+[Have In Inventory - Ninja armor (Alt)]
+3001002B 006F
+
+[Have In Inventory - Ninja camouflage]
+30010061 006F
+
+[Have In Inventory - Ninja camouflage (Alt)]
+30010025 006F
+
+[Have In Inventory - Ninja rebirth]
+30010067 006F
+
+[Have In Inventory - Ninja rebirth (Alt)]
+3001002C 006F
+
+[Have In Inventory - Poison antidote]
+30010056 006F
+
+[Have In Inventory - Poison antidote (Alt)]
+3001001A 006F
+
+[Have In Inventory - Poison rice]
+3001005F 006F
+
+[Have In Inventory - Poison rice (Alt)]
+30010023 006F
+
+[Have In Inventory - Shuriken]
+30010058 006F
+
+[Have In Inventory - Shuriken (Alt)]
+3001001C 006F
+
+[Have In Inventory - Sleeping gas]
+30010065 006F
+
+[Have In Inventory - Sleeping gas (Alt)]
+3001002A 006F
+
+[Have In Inventory - Smoke bomb]
+3001005E 006F
+
+[Have In Inventory - Smoke bomb (Alt)]
+30010022 006F
+
+[HyperMode (Game) - Off (Press Select & L2) (ROM-Version 2.0 or higher required)]
+D0091500 FEFE
+800693E8 0005
+
+[HyperMode (Game) - On (Press Select & L1) (ROM-Version 2.0 or higher required)]
+D0091500 FBFE
+800693E8 0000
+
+[In pursuit of Tatsumaru - Enemies : 255]
+3001010D 00FF
+
+[In pursuit of Tatsumaru - Enemies : 255 (Alt)]
+300100B5 00FF
+
+[In pursuit of Tatsumaru - Max points]
+8001010E 5A54
+
+[In pursuit of Tatsumaru - Max points (Alt)]
+800100B6 5A54
+
+[In pursuit of Tatsumaru - Rank : Grandmaster]
+3001010C 0006
+
+[In pursuit of Tatsumaru - Rank : Grandmaster (Alt)]
+300100B4 0006
+
+[In pursuit of Tatsumaru - Time 00:00:0 / next mission unlocked]
+80010110 EA5F
+
+[In pursuit of Tatsumaru - Time 00:00:0 / next mission unlocked (Alt)]
+800100B8 EA5F
+
+[InGame - Have Map]
+D008C928 0000
+8008C928 0005
+
+[InGame - Infinite items]
+D0054384 FFFF
+80054388 0000
+D0054384 FFFF
+8005438A 0000
+
+[InGame - Items increase]
+D0054384 FFFF
+80054384 0001
+
+[Kubanis land - Enemies : 255]
+300100ED 00FF
+
+[Kubanis land - Max points]
+800100EE 5A54
+
+[Kubanis land - Rank : Grandmaster]
+300100EC 0006
+
+[Kubanis land - Time 00:00:0 / next mission unlocked]
+800100F0 EA5F
+
+[Labour shortage - Enemies : 255]
+30010135 00FF
+
+[Labour shortage - Max points]
+80010136 5A54
+
+[Labour shortage - Rank : Grandmaster]
+30010134 0006
+
+[Labour shortage - Time 00:00:0 / next mission unlocked]
+80010138 EA5F
+
+[Lady Kei in danger - Enemies : 255]
+300100DD 00FF
+
+[Lady Kei in danger - Max points]
+800100DE 5A54
+
+[Lady Kei in danger - Rank : Grandmaster]
+300100DC 0006
+
+[Lady Kei in danger - Time 00:00:0 / next mission unlocked]
+800100E0 EA5F
+
+[Level Unlocked - A brand new evil]
+3001048A 0001
+
+[Level Unlocked - A moonless night]
+30010486 0001
+
+[Level Unlocked - Into the enemy's lair]
+30010482 0001
+
+[Level Unlocked - Silent forest]
+30010487 0001
+
+[Level Unlocked - Tenchu, Inc]
+3001048B 0001
+
+[Level Unlocked - The demon encampment]
+30010483 0001
+
+[Level Unlocked - The depths of despair]
+30010488 0001
+
+[Level Unlocked - The floating temple]
+30010484 0001
+
+[Level Unlocked - The howling wind]
+30010485 0001
+
+[Level Unlocked - Washeda shore]
+30010489 0001
+
+[Lord Toda's war camp - Enemies : 255]
+3001008D 00FF
+
+[Lord Toda's war camp - Max points]
+8001008E 5A54
+
+[Lord Toda's war camp - Rank : Grandmaster]
+3001008C 0006
+
+[Lord Toda's war camp - Time 00:00:0 / next mission unlocked]
+80010090 EA5F
+
+[Max Items - All items]
+D013F010 0140
+50000504 0000
+801FFDBE 006F
+
+[Max Items - Slot 2]
+D013F010 0140
+301FFDBE 006F
+
+[Max Items - Slot 3]
+D013F010 0140
+301FFDC2 006F
+
+[Max Items - Slot 4]
+D013F010 0140
+301FFDC6 006F
+
+[Max Items - Slot 5]
+D013F010 0140
+301FFDCA 006F
+
+[Max Items - Slot 6]
+D013F010 0140
+301FFDCE 006F
+
+[Mission Editor - Miscellaneous - Infinite time]
+D0017EB8 0001
+80017EB8 0000
+D0017EB8 0001
+80017EBA 0000
+
+[Mission Editor - Miscellaneous - Items increase]
+D00411B8 FFFF
+800411B8 0001
+
+[Mission Editor - Miscellaneous - PAL2NTSC]
+D0064180 0008
+3006417E 0040
+
+[Mission Editor - Miscellaneous - SuddenDeath]
+D008E4C8 7FFF
+800218A4 0000
+D008E4C8 7FFF
+800218A6 3402
+D108E4C8 7FFF
+80020F94 1023
+D108E4C8 7FFF
+80020F96 0051
+
+[Mission Editor - Miscellaneous - Y-Fix]
+D0065A38 0010
+80065A38 0000
+
+[Momentum modifier - Default (Press Select & R2) (ROM-Version 2.0 or higher required)]
+D0091500 FDFE
+8002788E 1462
+D0091500 FDFE
+80027894 001E
+
+[Momentum modifier - Double (Press Select & R1) (ROM-Version 2.0 or higher required)]
+D0091500 F7FE
+8002788E 1062
+D0091500 F7FE
+80027894 0020
+
+[Momentum modifier - Eightfold (Press Select & R1 & Triangle) (ROM-Version 2.0 or higher required)]
+D0091500 E7FE
+8002788E 1062
+D0091500 E7FE
+80027894 0080
+
+[Momentum modifier - Fourfold (Press Select & R1 & Circle) (ROM-Version 2.0 or higher required)]
+D0091500 D7FE
+8002788E 1062
+D0091500 D7FE
+80027894 0040
+
+[Ninja village under attack - Enemies : 255]
+300100AD 00FF
+
+[Ninja village under attack - Max points]
+800100AE 5A54
+
+[Ninja village under attack - Rank : Grandmaster]
+300100AC 0006
+
+[Ninja village under attack - Time 00:00:0 / next mission unlocked]
+800100B0 EA5F
+
+[No mercy - Enemies : 255]
+30010145 00FF
+
+[No mercy - Max points]
+80010146 5A54
+
+[No mercy - Rank : Grandmaster]
+30010144 0006
+
+[No mercy - Time 00:00:0 / next mission unlocked]
+80010148 EA5F
+
+[StealthMode - Automatic (ROM-Version 2.0 or higher required)]
+D008C924 0000
+8008C90C 0002
+D008C924 0001
+8008C90C 0000
+
+[StealthMode - Off (Press R1 & Circle) (ROM-Version 2.0 or higher required)]
+D0091500 D7FF
+8008C90C 0000
+
+[StealthMode - On (Press L1 & Circle) (ROM-Version 2.0 or higher required)]
+D0091500 DBFF
+8008C90C 0002
+
+[Story Mode - Miscellaneous - PAL2NTSC]
+D006A0AC 0008
+8006A0AA 0040
+D0115760 0008
+8011575E 0040
+
+[Story Mode - Miscellaneous - Skip intro]
+D0016078 5847
+8001607A 2400
+D0016090 5847
+80016092 2400
+
+[Story Mode - Miscellaneous - SuddenDeath]
+D0090DA8 7FFF
+80020F94 0000
+D0090DA8 7FFF
+80020F96 3402
+D1090DA8 7FFF
+80020F94 1023
+D1090DA8 7FFF
+80020F96 0051
+
+[Story Mode - Miscellaneous - Y-Fix]
+D0117018 0010
+80117018 0000
+D006B964 0010
+8006B964 0000
+
+[Super Ninja - Off (Press Select & Right) (ROM-Version 2.0 or higher required)]
+D0091500 FFDE
+3001D0C6 0062
+
+[Super Ninja - On (Press Select & Left) (ROM-Version 2.0 or higher required)]
+D0091500 FF7E
+3001D0C6 0060
+
+[The final dawn - Enemies : 255]
+30010155 00FF
+
+[The final dawn - Max points]
+80010156 5A54
+
+[The final dawn - Rank : Grandmaster]
+30010154 0006
+
+[The final dawn - Time 00:00:0]
+80010158 EA5F
+
+[The fire demon - Enemies : 255]
+3001011D 00FF
+
+[The fire demon - Max points]
+8001011E 5A54
+
+[The fire demon - Rank : Grandmaster]
+3001011C 0006
+
+[The fire demon - Time 00:00:0]
+80010120 EA5F
+
+[The gang of thieves - Enemies : 255]
+3001007D 00FF
+
+[The gang of thieves - Max points]
+8001007E 5A54
+
+[The gang of thieves - Rank : Grandmaster]
+3001007C 0006
+
+[The gang of thieves - Time 00:00:0 / next mission unlocked]
+80010080 EA5F
+
+[The head of Lord Toda - Enemies : 255]
+3001012D 00FF
+
+[The head of Lord Toda - Max points]
+8001012E 5A54
+
+[The head of Lord Toda - Rank : Grandmaster]
+3001012C 0006
+
+[The head of Lord Toda - Time 00:00:0 / next mission unlocked]
+80010130 EA5F
+
+[The island fort - Enemies : 255]
+300100F5 00FF
+
+[The island fort - Max points]
+800100F6 5A54
+
+[The island fort - Rank : Grandmaster]
+300100F4 0006
+
+[The island fort - Time 00:00:0 / next mission unlocked]
+800100F8 EA5F
+
+[The Kansen caverns - Enemies : 255]
+30010115 00FF
+
+[The Kansen caverns - Enemies : 255 (Alt)]
+300100BD 00FF
+
+[The Kansen caverns - Max points]
+80010116 5A54
+
+[The Kansen caverns - Max points (Alt)]
+800100BE 5A54
+
+[The Kansen caverns - Rank : Grandmaster]
+30010114 0006
+
+[The Kansen caverns - Rank : Grandmaster (Alt)]
+300100BC 0006
+
+[The Kansen caverns - Time 00:00:0 / next mission unlocked]
+80010118 EA5F
+
+[The Kansen caverns - Time 00:00:0 / next mission unlocked (Alt)]
+800100C0 EA5F
+
+[The mountain bandits - Enemies : 255]
+300100D5 00FF
+
+[The mountain bandits - Max points]
+800100D6 5A54
+
+[The mountain bandits - Rank : Grandmaster]
+300100D4 0006
+
+[The mountain bandits - Time 00:00:0 / next mission unlocked]
+800100D8 EA5F
+
+[The quarantine village - Enemies : 255]
+300100FD 00FF
+
+[The quarantine village - Max points]
+800100FE 5A54
+
+[The quarantine village - Rank : Grandmaster]
+300100FC 0006
+
+[The quarantine village - Time 00:00:0 / next mission unlocked]
+80010100 EA5F
+
+[The sea battle - Enemies : 255]
+300100C5 00FF
+
+[The sea battle - Max points]
+800100C6 5A54
+
+[The sea battle - Rank : Grandmaster]
+300100C4 0006
+
+[The sea battle - Time 00:00:0]
+800100C8 EA5F
+
+[The secret harbor - Enemies : 255]
+3001009D 00FF
+
+[The secret harbor - Max points]
+8001009E 5A54
+
+[The secret harbor - Rank : Grandmaster]
+3001009C 0006
+
+[The secret harbor - Time 00:00:0 / next mission unlocked]
+800100A0 EA5F
+
+[The temple of dreams - Enemies : 255]
+300100A5 00FF
+
+[The temple of dreams - Max points]
+800100A6 5A54
+
+[The temple of dreams - Rank : Grandmaster]
+300100A4 0006
+
+[The temple of dreams - Time 00:00:0 / next mission unlocked]
+800100A8 EA5F
+
+[The training course - Enemies : 255]
+300100CD 00FF
+
+[The training course - Enemies : 255 (Alt)]
+30010075 00FF
+
+[The training course - Rank : Grandmaster]
+300100CC 0006
+
+[To save a princess - Enemies : 255]
+300100E5 00FF
+
+[To save a princess - Max points]
+800100E6 5A54
+
+[To save a princess - Rank : Grandmaster]
+300100E4 0006
+
+[To save a princess - Time 00:00:0 / next mission unlocked]
+800100E8 EA5F
+
+[Treason at Gohde castle - Enemies : 255]
+30010085 00FF
+
+[Treason at Gohde castle - Max points]
+80010086 5A54
+
+[Treason at Gohde castle - Rank : Grandmaster]
+30010084 0006
+
+[Treason at Gohde castle - Time 00:00:0 / next mission unlocked]
+80010088 EA5F
+
+[WalkThroughWalls & InTheAir - Off (Press R3) (ROM-Version 2.0 or higher required)]
+D0091500 FFFB
+8001D116 0C00
+
+[WalkThroughWalls & InTheAir - On (Press L3) (ROM-Version 2.0 or higher required)]
+D0091500 FFFD
+8001D116 3400

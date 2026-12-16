@@ -1,0 +1,75 @@
+# Ape Escape (SCUS-94423)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ape%20Escape%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Be Immune]
+300F4DCE 0002
+
+[Enable City Park 100% Complete]
+300DFC84 0002
+
+[Enable Coral Cave 100% Complete]
+300DFC79 0002
+
+[Enable Crabby Beach 100% Complete]
+300DFC78 0002
+
+[Enable Crumbling Castle 100% Complete]
+300DFC81 0002
+
+[Enable Cryptic Relics 100% Complete]
+300DFC76 0002
+
+[Enable Dark Ruins 100% Complete]
+300DFC75 0002
+
+[Enable Dexter's Island 100% Complete]
+300DFC7A 0002
+
+[Enable Fossil Field 100% Complete]
+300DFC71 0002
+
+[Enable Frosty Retreat 100% Complete]
+300DFC7C 0002
+
+[Enable Gladiator Attack 100% Complete]
+300DFC7E 0002
+
+[Enable Hot Springs 100% Complete]
+300DFC7D 0002
+
+[Enable Molten Lava 100% Complete]
+300DFC73 0002
+
+[Enable Monkey Madness 100% Complete]
+300DFC88 0002
+
+[Enable Peak Point Matrix 100% Complete]
+300DFC8E 0002
+
+[Enable Prinordial Ooze 100% Complete]
+300DFC72 0002
+
+[Enable Snowy Mammoth 100% Complete]
+300DFC7B 0002
+
+[Enable Spectar's Factory 100% Complete]
+300DFC85 0002
+
+[Enable Stadium Attack 100% Complete]
+300DFC77 0002
+
+[Enable Sushi Temple 100% Complete]
+300DFC7F 0002
+
+[Enable Thick Jungle 100% Complete]
+300DFC74 0002
+
+[Enable TV Tower 100% Complete]
+300DFC86 0002
+
+[Enable Wabi Sabi Wall 100% Complete]
+300DFC80 0002

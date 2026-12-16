@@ -1,0 +1,3445 @@
+# Suikoden (SLUS-00292)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Suikoden%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[All Drops Have 1/3 Chance (Alt)]
+300E9CC0 0000
+
+[Infinite Time Game Flip Cards With Georges (ASM)]
+30011A87 00AD
+
+[100% Enemy item drops]
+800E9C30 0003
+800E9C32 3411
+800E9C3C 0038
+800E9C3E 1060
+800E9C40 FFFF
+800E9C42 2463
+800E9C44 1840
+800E9C46 0003
+800E9C60 2021
+800E9C62 0070
+800E9C64 0036
+800E9C66 9084
+800E9C68 1843
+800E9C6C FFF2
+800E9C6E 1080
+800E9C70 FFFF
+800E9C72 2631
+800E9C74 FFF3
+800E9C76 0621
+800E9C78 1810
+800E9C7A 0000
+800E9C7C 8021
+800E9C7E 0004
+300E9CC0 0000
+
+[All Characters Gain Double Experience (Fortune Rune Effect)]
+D00E9A9E 9043
+800E9AA4 0001
+
+[All Drops Have 1/3 Chance]
+D00E9C74 0037
+800E9C76 2411
+D00E9C74 0037
+800E9C74 0064
+
+[All equipment is detachable(via Rock's vault)]
+E0199FF0 0080
+30085008 0003
+
+[All equipment is unequipable(via menu)]
+300CFF74 0000
+
+[All Runes are removable(not Soul Eater)]
+300D9D08 0000
+
+[Can re-attach unique Runes]
+300D9035 0000
+
+[Elemental Wind/Earth Rune Piece bugfix]
+300D7044 0003
+300D7028 0005
+3016EFC4 00A4
+3016EFCC 0080
+
+[Elemental Wind/Earth Rune Piece bugfix (Alt)]
+3016BCE8 00C4
+3016BCF0 007C
+3016EFC4 00A4
+3016EFCC 0080
+
+[Enable All Order In War Battle]
+8018EBB0 FFFF
+8018EBB2 FFFF
+8018EBB4 FFFF
+8018EBB6 FFFF
+8018EBB8 FFFF
+8018EBBA FFFF
+8018EBBC FFFF
+8018EBBE FFFF
+8018EBC0 FFFF
+8018EBC2 FFFF
+8018EBC4 FFFF
+8018EBC6 FFFF
+8018EBC8 FFFF
+8018EBCA FFFF
+8018EBCC FFFF
+8018EBCE FFFF
+8018EBD0 FFFF
+8018EBD2 FFFF
+8018EBD4 FFFF
+8018EBD6 FFFF
+8018EBD8 FFFF
+8018EBDA FFFF
+8018EBDC FFFF
+8018EBDE FFFF
+8018EBE0 FFFF
+8018EBE2 FFFF
+8018EBE4 FFFF
+8018EBE6 FFFF
+8018EBE8 FFFF
+8018EBEA FFFF
+8018EBEC FFFF
+8018EBEE FFFF
+8018EBF0 FFFF
+8018EBF2 FFFF
+8018EBF4 FFFF
+8018EBF6 FFFF
+8018EBF8 FFFF
+8018EBFA FFFF
+8018EBFC FFFF
+8018EBFE FFFF
+8018EC00 FFFF
+8018EC02 FFFF
+8018EC04 FFFF
+8018EC06 FFFF
+8018EC08 FFFF
+8018EC0A FFFF
+8018EC0C FFFF
+8018EC0E FFFF
+8018EC10 FFFF
+8018EC12 FFFF
+8018EC14 FFFF
+8018EC16 FFFF
+8018EC18 FFFF
+8018EC1A FFFF
+
+[Fast Level Up]
+800E8D00 0099
+
+[Fix Bribery Glitch (must let displays run for Bribe to work)]
+800F6EA0 0001
+
+[Hit Point Gremio]
+801B82F2 0FFF
+
+[Hit Points P1]
+801B82A2 0FFF
+
+[Infinite Health in Battle]
+800F75CE 3C07
+
+[Infinite Money]
+80199A28 FFFF
+
+[Infinite Money (Alt)]
+800D35E2 AC7F
+
+[Infinite Money (On Status Screen)]
+801B801C C350
+
+[Infinite MP In Battle]
+800F553C 2400
+
+[Infinite Time in Game With Georges]
+8003615C 0001
+
+[Infinite Use All Order In War Battle]
+80187CF0 FFFF
+80187CF2 FFFF
+80187CF4 FFFF
+80187CF6 FFFF
+80187CF8 FFFF
+80187CFC FFFF
+80187CFE FFFF
+80187D00 FFFF
+80187D02 FFFF
+80187D04 FFFF
+80187D06 FFFF
+80187D08 FFFF
+80187D0C FFFF
+80187D0E FFFF
+80187D10 FFFF
+80187D12 FFFF
+80187D14 FFFF
+80187D16 FFFF
+80187D18 FFFF
+80187D1C FFFF
+80187D1E FFFF
+80187D20 FFFF
+80187D22 FFFF
+80187D24 FFFF
+80187D26 FFFF
+80187D28 FFFF
+80187D2C FFFF
+80187D2E FFFF
+80187D30 FFFF
+80187D32 FFFF
+80187D34 FFFF
+80187D36 FFFF
+
+[Item Debug]
+800C0780 8018
+800C0782 3C02
+800C0784 FC3C
+800C0786 9442
+800C0788 800C
+800C078A 3C01
+800C078C 07D0
+800C078E 9429
+800C0790 DFFF
+800C0792 3408
+800C0794 000C
+800C0796 1122
+800C0798 07D0
+800C079A A422
+800C079C 000A
+800C079E 1502
+800C07A0 00B3
+800C07A2 2CA1
+800C07A4 0005
+800C07A6 1420
+800C07A8 0001
+800C07AA 24A5
+800C07AC 0001
+800C07AE 2405
+800C07BC 0100
+800C07BE 3402
+800C07C0 0020
+800C07C2 A465
+800C07C4 0022
+800C07C6 A462
+800C07C8 53CC
+800C07CA 0803
+800CB8C8 01E0
+800CB8CA 0C03
+
+[Lifes P1]
+80197776 09FF
+
+[Max Money (On Status Screen)]
+801B801C 967F
+801B801E 0098
+
+[Mega Stats On Level Up]
+800E9F50 0064
+800E9F52 2463
+
+[Mega Status (Party)]
+800E9DEC 0004
+800E9DEE 3403
+800E9E08 0004
+800E9E04 3403
+
+[No Random (Everywhere Else)]
+801325C0 0000
+801325C2 0000
+
+[No Random (Overhead Map)]
+8012766C 0000
+8012766E 0000
+
+[No Random Battles (Everywhere Else) (Alternate)]
+80132588 0000
+
+[No Random Battles (Overhead Map) (Alternate)]
+80127664 0000
+
+[One Hit Kill Enemies]
+300F7613 00A3
+
+[Psuedo Walk through walls]
+D4000000 4001
+20180CB1 0002
+D4000000 1001
+21180CB1 0002
+D4000000 8001
+21180CB0 0002
+D4000000 2001
+20180CB0 0002
+
+[Reach Max Level After One Battle]
+300E9A44 0011
+
+[Recruiting characters ignores item requirement]
+3013D2C0 0000
+
+[Recruiting characters ignores lvl requirement]
+3013D20C 0000
+
+[Skip - In Battle Enemies/Bosses]
+800F763C 0001
+
+[Speedy Hero]
+80180CB2 0000
+
+[Time Saved as 0'00']
+801B9B8C 0000
+801B9B8E 0000
+
+[Walk Through Walls (ASM)]
+3012D592 0000
+3012D594 0000
+3012D596 0000
+3012D598 0000
+3012D59A 0043
+3012D732 0001
+3012D736 0043
+
+[Alen - Infinite HP]
+801B923A 03E7
+
+[Alen - Infinite Max HP]
+801B9238 03E7
+
+[Alen - Infinite MP (1)]
+301B923D 0009
+
+[Alen - Infinite MP (2)]
+301B923E 0009
+
+[Alen - Infinite MP (3)]
+301B923F 0009
+
+[Alen - Infinite MP (4)]
+301B9240 0009
+
+[Alen - Item Modifier Activator]
+301B9253 0009
+
+[Alen - Max DEF]
+301B9246 0063
+
+[Alen - Max LUK]
+301B9249 0063
+
+[Alen - Max MGC]
+301B9248 0063
+
+[Alen - Max PWR]
+301B9244 0063
+
+[Alen - Max SKL]
+301B9245 0063
+
+[Alen - Max SPD]
+301B9247 0063
+
+[Anji - Infinite HP]
+801B91EA 03E7
+
+[Anji - Infinite Max HP]
+801B91E8 03E7
+
+[Anji - Infinite MP (1)]
+301B91ED 0009
+
+[Anji - Infinite MP (2)]
+301B91EE 0009
+
+[Anji - Infinite MP (3)]
+301B91EF 0009
+
+[Anji - Infinite MP (4)]
+301B91F0 0009
+
+[Anji - Item Modifier Activator]
+301B9203 0009
+
+[Anji - Max DEF]
+301B91F6 0063
+
+[Anji - Max LUK]
+301B91F9 0063
+
+[Anji - Max MGC]
+301B91F8 0063
+
+[Anji - Max PWR]
+301B91F4 0063
+
+[Anji - Max SKL]
+301B91F5 0063
+
+[Anji - Max SPD]
+301B91F7 0063
+
+[Antonio - Infinite HP]
+801B8F6A 03E7
+
+[Antonio - Infinite Max HP]
+801B8F68 03E7
+
+[Antonio - Infinite MP (1)]
+301B8F6D 0009
+
+[Antonio - Infinite MP (2)]
+301B8F6E 0009
+
+[Antonio - Infinite MP (3)]
+301B8F6F 0009
+
+[Antonio - Infinite MP (4)]
+301B8F70 0009
+
+[Antonio - Item Modifier Activator]
+301B8F83 0009
+
+[Antonio - Max DEF]
+301B8F76 0063
+
+[Antonio - Max LUK]
+301B8F79 0063
+
+[Antonio - Max MGC]
+301B8F78 0063
+
+[Antonio - Max PWR]
+301B8F74 0063
+
+[Antonio - Max SKL]
+301B8F75 0063
+
+[Antonio - Max SPD]
+301B8F77 0063
+
+[Blackman - Infinite HP]
+801B8E7A 03E7
+
+[Blackman - Infinite Max HP]
+801B8E78 03E7
+
+[Blackman - Infinite MP (1)]
+301B8E7D 0009
+
+[Blackman - Infinite MP (2)]
+301B8E7E 0009
+
+[Blackman - Infinite MP (3)]
+301B8E7F 0009
+
+[Blackman - Infinite MP (4)]
+301B8E80 0009
+
+[Blackman - Item Modifier Activator]
+301B8E93 0009
+
+[Blackman - Max DEF]
+301B8E86 0063
+
+[Blackman - Max LUK]
+301B8E89 0063
+
+[Blackman - Max MGC]
+301B8E88 0063
+
+[Blackman - Max PWR]
+301B8E84 0063
+
+[Blackman - Max SKL]
+301B8E85 0063
+
+[Blackman - Max SPD]
+301B8E87 0063
+
+[Camille - Infinite HP]
+801B84CA 03E7
+
+[Camille - Infinite Max HP]
+801B84C8 03E7
+
+[Camille - Infinite MP (1)]
+301B84CD 0009
+
+[Camille - Infinite MP (2)]
+301B84CE 0009
+
+[Camille - Infinite MP (3)]
+301B84CF 0009
+
+[Camille - Infinite MP (4)]
+301B84D0 0009
+
+[Camille - Item Modifier Activator]
+301B84E3 0009
+
+[Camille - Max DEF]
+301B84D6 0063
+
+[Camille - Max LUK]
+301B84D9 0063
+
+[Camille - Max MGC]
+301B84D8 0063
+
+[Camille - Max PWR]
+301B84D4 0063
+
+[Camille - Max SKL]
+301B84D5 0063
+
+[Camille - Max SPD]
+301B84D7 0063
+
+[Cleo - Infinite HP]
+801B838A 03E7
+
+[Cleo - Infinite Max HP]
+801B8388 03E7
+
+[Cleo - Infinite MP (1)]
+301B838D 0009
+
+[Cleo - Infinite MP (2)]
+301B838E 0009
+
+[Cleo - Infinite MP (3)]
+301B838F 0009
+
+[Cleo - Infinite MP (4)]
+301B8390 0009
+
+[Cleo - Item Modifier Activator]
+301B83A3 0009
+
+[Cleo - Max DEF]
+301B8396 0063
+
+[Cleo - Max LUK]
+301B8399 0063
+
+[Cleo - Max MGC]
+301B8398 0063
+
+[Cleo - Max PWR]
+301B8394 0063
+
+[Cleo - Max SKL]
+301B8395 0063
+
+[Cleo - Max SPD]
+301B8397 0063
+
+[Clive - Infinite HP]
+801B900A 03E7
+
+[Clive - Infinite Max HP]
+801B9008 03E7
+
+[Clive - Infinite MP (1)]
+301B900D 0009
+
+[Clive - Infinite MP (2)]
+301B900E 0009
+
+[Clive - Infinite MP (3)]
+301B900F 0009
+
+[Clive - Infinite MP (4)]
+301B9010 0009
+
+[Clive - Item Modifier Activator]
+301B9023 0009
+
+[Clive - Max DEF]
+301B9016 0063
+
+[Clive - Max LUK]
+301B9019 0063
+
+[Clive - Max MGC]
+301B9018 0063
+
+[Clive - Max PWR]
+301B9014 0063
+
+[Clive - Max SKL]
+301B9015 0063
+
+[Clive - Max SPD]
+301B9017 0063
+
+[Crowley - Infinite HP]
+801B905A 03E7
+
+[Crowley - Infinite Max HP]
+801B9058 03E7
+
+[Crowley - Infinite MP (1)]
+301B905D 0009
+
+[Crowley - Infinite MP (2)]
+301B905E 0009
+
+[Crowley - Infinite MP (3)]
+301B905F 0009
+
+[Crowley - Infinite MP (4)]
+301B9060 0009
+
+[Crowley - Item Modifier Activator]
+301B9073 0009
+
+[Crowley - Max DEF]
+301B9066 0063
+
+[Crowley - Max LUK]
+301B9069 0063
+
+[Crowley - Max MGC]
+301B9068 0063
+
+[Crowley - Max PWR]
+301B9064 0063
+
+[Crowley - Max SKL]
+301B9065 0063
+
+[Crowley - Max SPD]
+301B9067 0063
+
+[Eikei - Infinite HP]
+801B932A 03E7
+
+[Eikei - Infinite Max HP]
+801B9328 03E7
+
+[Eikei - Infinite MP (1)]
+301B932D 0009
+
+[Eikei - Infinite MP (2)]
+301B932E 0009
+
+[Eikei - Infinite MP (3)]
+301B932F 0009
+
+[Eikei - Infinite MP (4)]
+301B9330 0009
+
+[Eikei - Item Modifier Activator]
+301B9343 0009
+
+[Eikei - Max DEF]
+301B9336 0063
+
+[Eikei - Max LUK]
+301B9339 0063
+
+[Eikei - Max MGC]
+301B9338 0063
+
+[Eikei - Max PWR]
+301B9334 0063
+
+[Eikei - Max SKL]
+301B9335 0063
+
+[Eikei - Max SPD]
+301B9337 0063
+
+[Eileen - Infinite HP]
+801B865A 03E7
+
+[Eileen - Infinite Max HP]
+801B8658 03E7
+
+[Eileen - Infinite MP (1)]
+301B865D 0009
+
+[Eileen - Infinite MP (2)]
+301B865E 0009
+
+[Eileen - Infinite MP (3)]
+301B865F 0009
+
+[Eileen - Infinite MP (4)]
+301B8660 0009
+
+[Eileen - Item Modifier Activator]
+301B8673 0009
+
+[Eileen - Max DEF]
+301B8666 0063
+
+[Eileen - Max LUK]
+301B8669 0063
+
+[Eileen - Max MGC]
+301B8668 0063
+
+[Eileen - Max PWR]
+301B8664 0063
+
+[Eileen - Max SKL]
+301B8665 0063
+
+[Eileen - Max SPD]
+301B8667 0063
+
+[Flik - Infinite HP]
+801B90AA 03E7
+
+[Flik - Infinite Max HP]
+801B90A8 03E7
+
+[Flik - Infinite MP (1)]
+301B90AD 0009
+
+[Flik - Infinite MP (2)]
+301B90AE 0009
+
+[Flik - Infinite MP (3)]
+301B90AF 0009
+
+[Flik - Infinite MP (4)]
+301B90B0 0009
+
+[Flik - Item Modifier Activator]
+301B90C3 0009
+
+[Flik - Max DEF]
+301B90B6 0063
+
+[Flik - Max LUK]
+301B90B9 0063
+
+[Flik - Max MGC]
+301B90B8 0063
+
+[Flik - Max PWR]
+301B90B4 0063
+
+[Flik - Max SKL]
+301B90B5 0063
+
+[Flik - Max SPD]
+301B90B7 0063
+
+[Fu Su Lu - Infinite HP]
+801B8D8A 03E7
+
+[Fu Su Lu - Infinite Max HP]
+801B8D88 03E7
+
+[Fu Su Lu - Infinite MP (1)]
+301B8D8D 0009
+
+[Fu Su Lu - Infinite MP (2)]
+301B8D8E 0009
+
+[Fu Su Lu - Infinite MP (3)]
+301B8D8F 0009
+
+[Fu Su Lu - Infinite MP (4)]
+301B8D90 0009
+
+[Fu Su Lu - Item Modifier Activator]
+301B8DA3 0009
+
+[Fu Su Lu - Max DEF]
+301B8D96 0063
+
+[Fu Su Lu - Max LUK]
+301B8D99 0063
+
+[Fu Su Lu - Max MGC]
+301B8D98 0063
+
+[Fu Su Lu - Max PWR]
+301B8D94 0063
+
+[Fu Su Lu - Max SKL]
+301B8D95 0063
+
+[Fu Su Lu - Max SPD]
+301B8D97 0063
+
+[Fukien - Infinite HP]
+801B8B0A 03E7
+
+[Fukien - Infinite Max HP]
+801B8B08 03E7
+
+[Fukien - Infinite MP (1)]
+301B8B0D 0009
+
+[Fukien - Infinite MP (2)]
+301B8B0E 0009
+
+[Fukien - Infinite MP (3)]
+301B8B0F 0009
+
+[Fukien - Infinite MP (4)]
+301B8B10 0009
+
+[Fukien - Item Modifier Activator]
+301B8B23 0009
+
+[Fukien - Max DEF]
+301B8B16 0063
+
+[Fukien - Max LUK]
+301B8B19 0063
+
+[Fukien - Max MGC]
+301B8B18 0063
+
+[Fukien - Max PWR]
+301B8B14 0063
+
+[Fukien - Max SKL]
+301B8B15 0063
+
+[Fukien - Max SPD]
+301B8B17 0063
+
+[Fuma - Infinite HP]
+801B8DDA 03E7
+
+[Fuma - Infinite Max HP]
+801B8DD8 03E7
+
+[Fuma - Infinite MP (1)]
+301B8DDD 0009
+
+[Fuma - Infinite MP (2)]
+301B8DDE 0009
+
+[Fuma - Infinite MP (3)]
+301B8DDF 0009
+
+[Fuma - Infinite MP (4)]
+301B8DE0 0009
+
+[Fuma - Item Modifier Activator]
+301B8DF3 0009
+
+[Fuma - Max DEF]
+301B8DE6 0063
+
+[Fuma - Max LUK]
+301B8DE9 0063
+
+[Fuma - Max MGC]
+301B8DE8 0063
+
+[Fuma - Max PWR]
+301B8DE4 0063
+
+[Fuma - Max SKL]
+301B8DE5 0063
+
+[Fuma - Max SPD]
+301B8DE7 0063
+
+[Futch - Infinite HP]
+801B919A 03E7
+
+[Futch - Infinite Max HP]
+801B9198 03E7
+
+[Futch - Infinite MP (1)]
+301B919D 0009
+
+[Futch - Infinite MP (2)]
+301B919E 0009
+
+[Futch - Infinite MP (3)]
+301B919F 0009
+
+[Futch - Infinite MP (4)]
+301B91A0 0009
+
+[Futch - Item Modifier Activator]
+301B91B3 0009
+
+[Futch - Max DEF]
+301B91A6 0063
+
+[Futch - Max LUK]
+301B91A9 0063
+
+[Futch - Max MGC]
+301B91A8 0063
+
+[Futch - Max PWR]
+301B91A4 0063
+
+[Futch - Max SKL]
+301B91A5 0063
+
+[Futch - Max SPD]
+301B91A7 0063
+
+[Gen - Infinite HP]
+801B8BAA 03E7
+
+[Gen - Infinite Max HP]
+801B8BA8 03E7
+
+[Gen - Infinite MP (1)]
+301B8BAD 0009
+
+[Gen - Infinite MP (2)]
+301B8BAE 0009
+
+[Gen - Infinite MP (3)]
+301B8BAF 0009
+
+[Gen - Infinite MP (4)]
+301B8BB0 0009
+
+[Gen - Item Modifier Activator]
+301B8BC3 0009
+
+[Gen - Max DEF]
+301B8BB6 0063
+
+[Gen - Max LUK]
+301B8BB9 0063
+
+[Gen - Max MGC]
+301B8BB8 0063
+
+[Gen - Max PWR]
+301B8BB4 0063
+
+[Gen - Max SKL]
+301B8BB5 0063
+
+[Gen - Max SPD]
+301B8BB7 0063
+
+[Gon - Infinite HP]
+801B937A 03E7
+
+[Gon - Infinite Max HP]
+801B9378 03E7
+
+[Gon - Infinite MP (1)]
+301B937D 0009
+
+[Gon - Infinite MP (2)]
+301B937E 0009
+
+[Gon - Infinite MP (3)]
+301B937F 0009
+
+[Gon - Infinite MP (4)]
+301B9380 0009
+
+[Gon - Item Modifier Activator]
+301B9393 0009
+
+[Gon - Max DEF]
+301B9386 0063
+
+[Gon - Max LUK]
+301B9389 0063
+
+[Gon - Max MGC]
+301B9388 0063
+
+[Gon - Max PWR]
+301B9384 0063
+
+[Gon - Max SKL]
+301B9385 0063
+
+[Gon - Max SPD]
+301B9387 0063
+
+[Enhanced Gremio]
+50000302 0000
+801B82FC 0808
+
+[Gremio - Infinite HP]
+801B82EA 03E7
+
+[Gremio - Infinite Max HP]
+801B82E8 03E7
+
+[Gremio - Infinite MP (1)]
+301B82ED 0009
+
+[Gremio - Infinite MP (2)]
+301B82EE 0009
+
+[Gremio - Infinite MP (3)]
+301B82EF 0009
+
+[Gremio - Infinite MP (4)]
+301B82F0 0009
+
+[Gremio - Item Modifier Activator]
+301B8303 0009
+
+[Gremio - Max DEF]
+301B82F6 0063
+
+[Gremio - Max LUK]
+301B82F9 0063
+
+[Gremio - Max MGC]
+301B82F8 0063
+
+[Gremio - Max SKL]
+301B82F5 0063
+
+[Gremio - Max SPD]
+301B82F7 0063
+
+[Grenseal - Infinite HP]
+801B941A 03E7
+
+[Grenseal - Infinite Max HP]
+801B9418 03E7
+
+[Grenseal - Infinite MP (1)]
+301B941D 0009
+
+[Grenseal - Infinite MP (2)]
+301B941E 0009
+
+[Grenseal - Infinite MP (3)]
+301B941F 0009
+
+[Grenseal - Infinite MP (4)]
+301B9420 0009
+
+[Grenseal - Item Modifier Activator]
+301B9433 0009
+
+[Grenseal - Max DEF]
+301B9426 0063
+
+[Grenseal - Max LUK]
+301B9429 0063
+
+[Grenseal - Max MGC]
+301B9428 0063
+
+[Grenseal - Max PWR]
+301B9424 0063
+
+[Grenseal - Max SKL]
+301B9425 0063
+
+[Grenseal - Max SPD]
+301B9427 0063
+
+[Griffith - Infinite HP]
+801B93CA 03E7
+
+[Griffith - Infinite Max HP]
+801B93C8 03E7
+
+[Griffith - Infinite MP (1)]
+301B93CD 0009
+
+[Griffith - Infinite MP (2)]
+301B93CE 0009
+
+[Griffith - Infinite MP (3)]
+301B93CF 0009
+
+[Griffith - Infinite MP (4)]
+301B93D0 0009
+
+[Griffith - Item Modifier Activator]
+301B93E3 0009
+
+[Griffith - Max DEF]
+301B93D6 0063
+
+[Griffith - Max LUK]
+301B93D9 0063
+
+[Griffith - Max MGC]
+301B93D8 0063
+
+[Griffith - Max PWR]
+301B93D4 0063
+
+[Griffith - Max SKL]
+301B93D5 0063
+
+[Griffith - Max SPD]
+301B93D7 0063
+
+[Hellion - Infinite HP]
+801B946A 03E7
+
+[Hellion - Infinite Max HP]
+801B9468 03E7
+
+[Hellion - Infinite MP (1)]
+301B946D 0009
+
+[Hellion - Infinite MP (2)]
+301B946E 0009
+
+[Hellion - Infinite MP (3)]
+301B946F 0009
+
+[Hellion - Infinite MP (4)]
+301B9470 0009
+
+[Hellion - Item Modifier Activator]
+301B9483 0009
+
+[Hellion - Max DEF]
+301B9476 0063
+
+[Hellion - Max LUK]
+301B9479 0063
+
+[Hellion - Max MGC]
+301B9478 0063
+
+[Hellion - Max PWR]
+301B9474 0063
+
+[Hellion - Max SKL]
+301B9475 0063
+
+[Hellion - Max SPD]
+301B9477 0063
+
+[Hero / Tir McDohl - Infinite HP]
+801B829A 03E7
+
+[Hero / Tir McDohl - Infinite Max HP]
+801B8298 03E7
+
+[Hero / Tir McDohl - Item Modifier Activator]
+301B82B3 0009
+
+[Hero / Tir McDohl - Max DEF]
+301B82A6 0063
+
+[Hero / Tir McDohl - Max LUK]
+301B82A9 0063
+
+[Hero / Tir McDohl - Max MGC]
+301B82A8 0063
+
+[Hero / Tir McDohl - Max PWR]
+301B82A4 0063
+
+[Hero / Tir McDohl - Max SKL]
+301B82A5 0063
+
+[Hero / Tir McDohl - Max SPD]
+301B82A7 0063
+
+[Hix - Infinite HP]
+801B8A1A 03E7
+
+[Hix - Infinite Max HP]
+801B8A18 03E7
+
+[Hix - Infinite MP (1)]
+301B8A1D 0009
+
+[Hix - Infinite MP (2)]
+301B8A1E 0009
+
+[Hix - Infinite MP (3)]
+301B8A1F 0009
+
+[Hix - Infinite MP (4)]
+301B8A20 0009
+
+[Hix - Item Modifier Activator]
+301B8A33 0009
+
+[Hix - Max DEF]
+301B8A26 0063
+
+[Hix - Max LUK]
+301B8A29 0063
+
+[Hix - Max MGC]
+301B8A28 0063
+
+[Hix - Max PWR]
+301B8A24 0063
+
+[Hix - Max SKL]
+301B8A25 0063
+
+[Hix - Max SPD]
+301B8A27 0063
+
+[Humphrey - Infinite HP]
+801B88DA 03E7
+
+[Humphrey - Infinite Max HP]
+801B88D8 03E7
+
+[Humphrey - Infinite MP (1)]
+301B88DD 0009
+
+[Humphrey - Infinite MP (2)]
+301B88DE 0009
+
+[Humphrey - Infinite MP (3)]
+301B88DF 0009
+
+[Humphrey - Infinite MP (4)]
+301B88E0 0009
+
+[Humphrey - Item Modifier Activator]
+301B88F3 0009
+
+[Humphrey - Max DEF]
+301B88E6 0063
+
+[Humphrey - Max LUK]
+301B88E9 0063
+
+[Humphrey - Max MGC]
+301B88E8 0063
+
+[Humphrey - Max PWR]
+301B88E4 0063
+
+[Humphrey - Max SKL]
+301B88E5 0063
+
+[Humphrey - Max SPD]
+301B88E7 0063
+
+[In-Battle - 100% critical]
+300F4A1C 0000
+
+[In-Battle - 100% critical(v1.1)]
+300F486C 0000
+
+[In-Battle - All Rune Pieces apply dmg bonus(PWR/20 per piece)]
+300F8298 0000
+
+[In-Battle - All Rune Pieces grant regenerate]
+800F7374 1821
+800F7376 0068
+800F737C 0002
+800F737E 9063
+
+[In-Battle - Double_Beat rune bugfix]
+800F5EEA 0441
+800F7E5E 1042
+800F7E60 0000
+
+[In-Battle - Position 1 Infinite HP (With Max HP)]
+80197774 03E7
+80197776 03E7
+
+[In-Battle - Position 1 Infinite HP (Without Max HP)]
+80197776 03E7
+
+[In-Battle - Position 1 Max HP]
+80197774 03E7
+
+[In-Battle - Position 2 Infinite HP (With Max HP)]
+801977C8 03E7
+801977CA 03E7
+
+[In-Battle - Position 2 Infinite HP (Without Max HP)]
+801977CA 03E7
+
+[In-Battle - Position 2 Max HP]
+801977C8 03E7
+
+[In-Battle - Position 3 Infinite HP (With Max HP)]
+8019781C 03E7
+8019781E 03E7
+
+[In-Battle - Position 3 Infinite HP (Without Max HP)]
+8019781E 03E7
+
+[In-Battle - Position 3 Max HP]
+8019781C 03E7
+
+[In-Battle - Position 4 Infinite HP (With Max HP)]
+80197870 03E7
+80197872 03E7
+
+[In-Battle - Position 4 Infinite HP (Without Max HP)]
+80197872 03E7
+
+[In-Battle - Position 4 Max HP]
+80197870 03E7
+
+[In-Battle - Position 5 Infinite HP (With Max HP)]
+801978C4 03E7
+801978C6 03E7
+
+[In-Battle - Position 5 Infinite HP (Without Max HP)]
+801978C6 03E7
+
+[In-Battle - Position 5 Max HP]
+801978C4 03E7
+
+[In-Battle - Position 6 Infinite HP (With Max HP)]
+80197918 03E7
+8019791A 03E7
+
+[In-Battle - Position 6 Infinite HP (Without Max HP)]
+8019791A 03E7
+
+[In-Battle - Position 6 Max HP]
+80197918 03E7
+
+[Juppo - Infinite HP]
+801B883A 03E7
+
+[Juppo - Infinite Max HP]
+801B8838 03E7
+
+[Juppo - Infinite MP (1)]
+301B883D 0009
+
+[Juppo - Infinite MP (2)]
+301B883E 0009
+
+[Juppo - Infinite MP (3)]
+301B883F 0009
+
+[Juppo - Infinite MP (4)]
+301B8840 0009
+
+[Juppo - Item Modifier Activator]
+301B8853 0009
+
+[Juppo - Max DEF]
+301B8846 0063
+
+[Juppo - Max LUK]
+301B8849 0063
+
+[Juppo - Max MGC]
+301B8848 0063
+
+[Juppo - Max PWR]
+301B8844 0063
+
+[Juppo - Max SKL]
+301B8845 0063
+
+[Juppo - Max SPD]
+301B8847 0063
+
+[Kage - Infinite HP]
+801B8D3A 03E7
+
+[Kage - Infinite Max HP]
+801B8D38 03E7
+
+[Kage - Infinite MP (1)]
+301B8D3D 0009
+
+[Kage - Infinite MP (2)]
+301B8D3E 0009
+
+[Kage - Infinite MP (3)]
+301B8D3F 0009
+
+[Kage - Infinite MP (4)]
+301B8D40 0009
+
+[Kage - Item Modifier Activator]
+301B8D53 0009
+
+[Kage - Max DEF]
+301B8D46 0063
+
+[Kage - Max LUK]
+301B8D49 0063
+
+[Kage - Max MGC]
+301B8D48 0063
+
+[Kage - Max PWR]
+301B8D44 0063
+
+[Kage - Max SKL]
+301B8D45 0063
+
+[Kage - Max SPD]
+301B8D47 0063
+
+[Kai - Infinite HP]
+801B8A6A 03E7
+
+[Kai - Infinite Max HP]
+801B8A68 03E7
+
+[Kai - Infinite MP (1)]
+301B8A6D 0009
+
+[Kai - Infinite MP (2)]
+301B8A6E 0009
+
+[Kai - Infinite MP (3)]
+301B8A6F 0009
+
+[Kai - Infinite MP (4)]
+301B8A70 0009
+
+[Kai - Item Modifier Activator]
+301B8A83 0009
+
+[Kai - Max DEF]
+301B8A76 0063
+
+[Kai - Max LUK]
+301B8A79 0063
+
+[Kai - Max MGC]
+301B8A78 0063
+
+[Kai - Max PWR]
+301B8A74 0063
+
+[Kai - Max SKL]
+301B8A75 0063
+
+[Kai - Max SPD]
+301B8A77 0063
+
+[Kamandol - Infinite HP]
+801B92DA 03E7
+
+[Kamandol - Infinite Max HP]
+801B92D8 03E7
+
+[Kamandol - Infinite MP (1)]
+301B92DD 0009
+
+[Kamandol - Infinite MP (2)]
+301B92DE 0009
+
+[Kamandol - Infinite MP (3)]
+301B92DF 0009
+
+[Kamandol - Infinite MP (4)]
+301B92E0 0009
+
+[Kamandol - Item Modifier Activator]
+301B92F3 0009
+
+[Kamandol - Max DEF]
+301B92E6 0063
+
+[Kamandol - Max LUK]
+301B92E9 0063
+
+[Kamandol - Max MGC]
+301B92E8 0063
+
+[Kamandol - Max PWR]
+301B92E4 0063
+
+[Kamandol - Max SKL]
+301B92E5 0063
+
+[Kamandol - Max SPD]
+301B92E7 0063
+
+[Kanal - Infinite HP]
+801B955A 03E7
+
+[Kanal - Infinite Max HP]
+801B9558 03E7
+
+[Kanal - Infinite MP (1)]
+301B955D 0009
+
+[Kanal - Infinite MP (2)]
+301B955E 0009
+
+[Kanal - Infinite MP (3)]
+301B955F 0009
+
+[Kanal - Infinite MP (4)]
+301B9560 0009
+
+[Kanal - Item Modifier Activator]
+301B9573 0009
+
+[Kanal - Max DEF]
+301B9566 0063
+
+[Kanal - Max LUK]
+301B9569 0063
+
+[Kanal - Max MGC]
+301B9568 0063
+
+[Kanal - Max PWR]
+301B9564 0063
+
+[Kanal - Max SKL]
+301B9565 0063
+
+[Kanal - Max SPD]
+301B9567 0063
+
+[Kasim - Infinite HP]
+801B90FA 03E7
+
+[Kasim - Infinite Max HP]
+801B90F8 03E7
+
+[Kasim - Infinite MP (1)]
+301B90FD 0009
+
+[Kasim - Infinite MP (2)]
+301B90FE 0009
+
+[Kasim - Infinite MP (3)]
+301B90FF 0009
+
+[Kasim - Infinite MP (4)]
+301B9100 0009
+
+[Kasim - Item Modifier Activator]
+301B9113 0009
+
+[Kasim - Max DEF]
+301B9106 0063
+
+[Kasim - Max LUK]
+301B9109 0063
+
+[Kasim - Max MGC]
+301B9108 0063
+
+[Kasim - Max PWR]
+301B9104 0063
+
+[Kasim - Max SKL]
+301B9105 0063
+
+[Kasim - Max SPD]
+301B9107 0063
+
+[Kasumi - Infinite HP]
+801B94BA 03E7
+
+[Kasumi - Infinite Max HP]
+801B94B8 03E7
+
+[Kasumi - Infinite MP (1)]
+301B94BD 0009
+
+[Kasumi - Infinite MP (2)]
+301B94BE 0009
+
+[Kasumi - Infinite MP (3)]
+301B94BF 0009
+
+[Kasumi - Infinite MP (4)]
+301B94C0 0009
+
+[Kasumi - Item Modifier Activator]
+301B94D3 0009
+
+[Kasumi - Max DEF]
+301B94C6 0063
+
+[Kasumi - Max LUK]
+301B94C9 0063
+
+[Kasumi - Max MGC]
+301B94C8 0063
+
+[Kasumi - Max PWR]
+301B94C4 0063
+
+[Kasumi - Max SKL]
+301B94C5 0063
+
+[Kasumi - Max SPD]
+301B94C7 0063
+
+[Kessler - Infinite HP]
+801B950A 03E7
+
+[Kessler - Infinite Max HP]
+801B9508 03E7
+
+[Kessler - Infinite MP (1)]
+301B950D 0009
+
+[Kessler - Infinite MP (2)]
+301B950E 0009
+
+[Kessler - Infinite MP (3)]
+301B950F 0009
+
+[Kessler - Infinite MP (4)]
+301B9510 0009
+
+[Kessler - Item Modifier Activator]
+301B9523 0009
+
+[Kessler - Max DEF]
+301B9516 0063
+
+[Kessler - Max LUK]
+301B9519 0063
+
+[Kessler - Max MGC]
+301B9518 0063
+
+[Kessler - Max PWR]
+301B9514 0063
+
+[Kessler - Max SKL]
+301B9515 0063
+
+[Kessler - Max SPD]
+301B9517 0063
+
+[Kimberly - Infinite HP]
+801B888A 03E7
+
+[Kimberly - Infinite Max HP]
+801B8888 03E7
+
+[Kimberly - Infinite MP (1)]
+301B888D 0009
+
+[Kimberly - Infinite MP (2)]
+301B888E 0009
+
+[Kimberly - Infinite MP (3)]
+301B888F 0009
+
+[Kimberly - Infinite MP (4)]
+301B8890 0009
+
+[Kimberly - Item Modifier Activator]
+301B88A3 0009
+
+[Kimberly - Max DEF]
+301B8896 0063
+
+[Kimberly - Max LUK]
+301B8899 0063
+
+[Kimberly - Max MGC]
+301B8898 0063
+
+[Kimberly - Max PWR]
+301B8894 0063
+
+[Kimberly - Max SKL]
+301B8895 0063
+
+[Kimberly - Max SPD]
+301B8897 0063
+
+[Kirke - Infinite HP]
+801B8ECA 03E7
+
+[Kirke - Infinite Max HP]
+801B8EC8 03E7
+
+[Kirke - Infinite MP (1)]
+301B8ECD 0009
+
+[Kirke - Infinite MP (2)]
+301B8ECE 0009
+
+[Kirke - Infinite MP (3)]
+301B8ECF 0009
+
+[Kirke - Infinite MP (4)]
+301B8ED0 0009
+
+[Kirke - Item Modifier Activator]
+301B8EE3 0009
+
+[Kirke - Max DEF]
+301B8ED6 0063
+
+[Kirke - Max LUK]
+301B8ED9 0063
+
+[Kirke - Max MGC]
+301B8ED8 0063
+
+[Kirke - Max PWR]
+301B8ED4 0063
+
+[Kirke - Max SKL]
+301B8ED5 0063
+
+[Kirke - Max SPD]
+301B8ED7 0063
+
+[Kirkis - Infinite HP]
+801B85BA 03E7
+
+[Kirkis - Infinite Max HP]
+801B85B8 03E7
+
+[Kirkis - Infinite MP (1)]
+301B85BD 0009
+
+[Kirkis - Infinite MP (2)]
+301B85BE 0009
+
+[Kirkis - Infinite MP (3)]
+301B85BF 0009
+
+[Kirkis - Infinite MP (4)]
+301B85C0 0009
+
+[Kirkis - Item Modifier Activator]
+301B85D3 0009
+
+[Kirkis - Max DEF]
+301B85C6 0063
+
+[Kirkis - Max LUK]
+301B85C9 0063
+
+[Kirkis - Max MGC]
+301B85C8 0063
+
+[Kirkis - Max PWR]
+301B85C4 0063
+
+[Kirkis - Max SKL]
+301B85C5 0063
+
+[Kirkis - Max SPD]
+301B85C7 0063
+
+[Kreutz - Infinite HP]
+801B892A 03E7
+
+[Kreutz - Infinite Max HP]
+801B8928 03E7
+
+[Kreutz - Infinite MP (1)]
+301B892D 0009
+
+[Kreutz - Infinite MP (2)]
+301B892E 0009
+
+[Kreutz - Infinite MP (3)]
+301B892F 0009
+
+[Kreutz - Infinite MP (4)]
+301B8930 0009
+
+[Kreutz - Item Modifier Activator]
+301B8943 0009
+
+[Kreutz - Max DEF]
+301B8936 0063
+
+[Kreutz - Max LUK]
+301B8939 0063
+
+[Kreutz - Max MGC]
+301B8938 0063
+
+[Kreutz - Max PWR]
+301B8934 0063
+
+[Kreutz - Max SKL]
+301B8935 0063
+
+[Kreutz - Max SPD]
+301B8937 0063
+
+[Krin - Infinite HP]
+801B87EA 03E7
+
+[Krin - Infinite Max HP]
+801B87E8 03E7
+
+[Krin - Infinite MP (1)]
+301B87ED 0009
+
+[Krin - Infinite MP (2)]
+301B87EE 0009
+
+[Krin - Infinite MP (3)]
+301B87EF 0009
+
+[Krin - Infinite MP (4)]
+301B87F0 0009
+
+[Krin - Item Modifier Activator]
+301B8803 0009
+
+[Krin - Max DEF]
+301B87F6 0063
+
+[Krin - Max LUK]
+301B87F9 0063
+
+[Krin - Max MGC]
+301B87F8 0063
+
+[Krin - Max PWR]
+301B87F4 0063
+
+[Krin - Max SKL]
+301B87F5 0063
+
+[Krin - Max SPD]
+301B87F7 0063
+
+[Kuromimi - Infinite HP]
+801B856A 03E7
+
+[Kuromimi - Infinite Max HP]
+801B8568 03E7
+
+[Kuromimi - Infinite MP (1)]
+301B856D 0009
+
+[Kuromimi - Infinite MP (2)]
+301B856E 0009
+
+[Kuromimi - Infinite MP (3)]
+301B856F 0009
+
+[Kuromimi - Infinite MP (4)]
+301B8570 0009
+
+[Kuromimi - Item Modifier Activator]
+301B8583 0009
+
+[Kuromimi - Max DEF]
+301B8576 0063
+
+[Kuromimi - Max LUK]
+301B8579 0063
+
+[Kuromimi - Max MGC]
+301B8578 0063
+
+[Kuromimi - Max PWR]
+301B8574 0063
+
+[Kuromimi - Max SKL]
+301B8575 0063
+
+[Kuromimi - Max SPD]
+301B8577 0063
+
+[Kwanda - Infinite HP]
+801B95AA 03E7
+
+[Kwanda - Infinite Max HP]
+801B95A8 03E7
+
+[Kwanda - Infinite MP (1)]
+301B95AD 0009
+
+[Kwanda - Infinite MP (2)]
+301B95AE 0009
+
+[Kwanda - Infinite MP (3)]
+301B95AF 0009
+
+[Kwanda - Infinite MP (4)]
+301B95B0 0009
+
+[Kwanda - Item Modifier Activator]
+301B95C3 0009
+
+[Kwanda - Max DEF]
+301B95B6 0063
+
+[Kwanda - Max LUK]
+301B95B9 0063
+
+[Kwanda - Max MGC]
+301B95B8 0063
+
+[Kwanda - Max PWR]
+301B95B4 0063
+
+[Kwanda - Max SKL]
+301B95B5 0063
+
+[Kwanda - Max SPD]
+301B95B7 0063
+
+[Leonardo - Infinite HP]
+801B95FA 03E7
+
+[Leonardo - Infinite Max HP]
+801B95F8 03E7
+
+[Leonardo - Infinite MP (1)]
+301B95FD 0009
+
+[Leonardo - Infinite MP (2)]
+301B95FE 0009
+
+[Leonardo - Infinite MP (3)]
+301B95FF 0009
+
+[Leonardo - Infinite MP (4)]
+301B9600 0009
+
+[Leonardo - Item Modifier Activator]
+301B9613 0009
+
+[Leonardo - Max DEF]
+301B9606 0063
+
+[Leonardo - Max LUK]
+301B9609 0063
+
+[Leonardo - Max MGC]
+301B9608 0063
+
+[Leonardo - Max PWR]
+301B9604 0063
+
+[Leonardo - Max SKL]
+301B9605 0063
+
+[Leonardo - Max SPD]
+301B9607 0063
+
+[Lepant - Infinite HP]
+801B879A 03E7
+
+[Lepant - Infinite Max HP]
+801B8798 03E7
+
+[Lepant - Infinite MP (1)]
+301B879D 0009
+
+[Lepant - Infinite MP (2)]
+301B879E 0009
+
+[Lepant - Infinite MP (3)]
+301B879F 0009
+
+[Lepant - Infinite MP (4)]
+301B87A0 0009
+
+[Lepant - Item Modifier Activator]
+301B87B3 0009
+
+[Lepant - Max DEF]
+301B87A6 0063
+
+[Lepant - Max LUK]
+301B87A9 0063
+
+[Lepant - Max MGC]
+301B87A8 0063
+
+[Lepant - Max PWR]
+301B87A4 0063
+
+[Lepant - Max SKL]
+301B87A5 0063
+
+[Lepant - Max SPD]
+301B87A7 0063
+
+[Lester - Infinite HP]
+801B8FBA 03E7
+
+[Lester - Infinite Max HP]
+801B8FB8 03E7
+
+[Lester - Infinite MP (1)]
+301B8FBD 0009
+
+[Lester - Infinite MP (2)]
+301B8FBE 0009
+
+[Lester - Infinite MP (3)]
+301B8FBF 0009
+
+[Lester - Infinite MP (4)]
+301B8FC0 0009
+
+[Lester - Item Modifier Activator]
+301B8FD3 0009
+
+[Lester - Max DEF]
+301B8FC6 0063
+
+[Lester - Max LUK]
+301B8FC9 0063
+
+[Lester - Max MGC]
+301B8FC8 0063
+
+[Lester - Max PWR]
+301B8FC4 0063
+
+[Lester - Max SKL]
+301B8FC5 0063
+
+[Lester - Max SPD]
+301B8FC7 0063
+
+[Liukan - Infinite HP]
+801B8C9A 03E7
+
+[Liukan - Infinite Max HP]
+801B8C98 03E7
+
+[Liukan - Infinite MP (1)]
+301B8C9D 0009
+
+[Liukan - Infinite MP (2)]
+301B8C9E 0009
+
+[Liukan - Infinite MP (3)]
+301B8C9F 0009
+
+[Liukan - Infinite MP (4)]
+301B8CA0 0009
+
+[Liukan - Item Modifier Activator]
+301B8CB3 0009
+
+[Liukan - Max DEF]
+301B8CA6 0063
+
+[Liukan - Max LUK]
+301B8CA9 0063
+
+[Liukan - Max MGC]
+301B8CA8 0063
+
+[Liukan - Max PWR]
+301B8CA4 0063
+
+[Liukan - Max SKL]
+301B8CA5 0063
+
+[Liukan - Max SPD]
+301B8CA7 0063
+
+[Lorelai - Infinite HP]
+801B86AA 03E7
+
+[Lorelai - Infinite Max HP]
+801B86A8 03E7
+
+[Lorelai - Infinite MP (1)]
+301B86AD 0009
+
+[Lorelai - Infinite MP (2)]
+301B86AE 0009
+
+[Lorelai - Infinite MP (3)]
+301B86AF 0009
+
+[Lorelai - Infinite MP (4)]
+301B86B0 0009
+
+[Lorelai - Item Modifier Activator]
+301B86C3 0009
+
+[Lorelai - Max DEF]
+301B86B6 0063
+
+[Lorelai - Max LUK]
+301B86B9 0063
+
+[Lorelai - Max MGC]
+301B86B8 0063
+
+[Lorelai - Max PWR]
+301B86B4 0063
+
+[Lorelai - Max SKL]
+301B86B5 0063
+
+[Lorelai - Max SPD]
+301B86B7 0063
+
+[Lotte - Infinite HP]
+801B964A 03E7
+
+[Lotte - Infinite Max HP]
+801B9648 03E7
+
+[Lotte - Infinite MP (1)]
+301B964D 0009
+
+[Lotte - Infinite MP (2)]
+301B964E 0009
+
+[Lotte - Infinite MP (3)]
+301B964F 0009
+
+[Lotte - Infinite MP (4)]
+301B9650 0009
+
+[Lotte - Item Modifier Activator]
+301B9663 0009
+
+[Lotte - Max DEF]
+301B9656 0063
+
+[Lotte - Max LUK]
+301B9659 0063
+
+[Lotte - Max MGC]
+301B9658 0063
+
+[Lotte - Max PWR]
+301B9654 0063
+
+[Lotte - Max SKL]
+301B9655 0063
+
+[Lotte - Max SPD]
+301B9657 0063
+
+[Luc - Infinite HP]
+801B8C4A 03E7
+
+[Luc - Infinite Max HP]
+801B8C48 03E7
+
+[Luc - Infinite MP (1)]
+301B8C4D 0009
+
+[Luc - Infinite MP (2)]
+301B8C4E 0009
+
+[Luc - Infinite MP (3)]
+301B8C4F 0009
+
+[Luc - Infinite MP (4)]
+301B8C50 0009
+
+[Luc - Item Modifier Activator]
+301B8C63 0009
+
+[Luc - Max DEF]
+301B8C56 0063
+
+[Luc - Max LUK]
+301B8C59 0063
+
+[Luc - Max MGC]
+301B8C58 0063
+
+[Luc - Max PWR]
+301B8C54 0063
+
+[Luc - Max SKL]
+301B8C55 0063
+
+[Luc - Max SPD]
+301B8C57 0063
+
+[Maas - Infinite HP]
+801B96EA 03E7
+
+[Maas - Infinite Max HP]
+801B96E8 03E7
+
+[Maas - Infinite MP (1)]
+301B96ED 0009
+
+[Maas - Infinite MP (2)]
+301B96EE 0009
+
+[Maas - Infinite MP (3)]
+301B96EF 0009
+
+[Maas - Infinite MP (4)]
+301B96F0 0009
+
+[Maas - Item Modifier Activator]
+301B9703 0009
+
+[Maas - Max DEF]
+301B96F6 0063
+
+[Maas - Max LUK]
+301B96F9 0063
+
+[Maas - Max MGC]
+301B96F8 0063
+
+[Maas - Max PWR]
+301B96F4 0063
+
+[Maas - Max SKL]
+301B96F5 0063
+
+[Maas - Max SPD]
+301B96F7 0063
+
+[Mace - Infinite HP]
+801B973A 03E7
+
+[Mace - Infinite Max HP]
+801B9738 03E7
+
+[Mace - Infinite MP (1)]
+301B973D 0009
+
+[Mace - Infinite MP (2)]
+301B973E 0009
+
+[Mace - Infinite MP (3)]
+301B973F 0009
+
+[Mace - Infinite MP (4)]
+301B9740 0009
+
+[Mace - Item Modifier Activator]
+301B9753 0009
+
+[Mace - Max DEF]
+301B9746 0063
+
+[Mace - Max LUK]
+301B9749 0063
+
+[Mace - Max MGC]
+301B9748 0063
+
+[Mace - Max PWR]
+301B9744 0063
+
+[Mace - Max SKL]
+301B9745 0063
+
+[Mace - Max SPD]
+301B9747 0063
+
+[Infinite HP Cleo]
+801B8388 03E7
+801B838A 03E7
+
+[Infinite HP Gremio]
+801B82E8 03E7
+801B82EA 03E7
+
+[Infinite HP P1]
+801B8298 03E7
+801B829A 03E7
+
+[Infinite HP Pahn]
+801B8338 03E7
+801B833A 03E7
+
+[Infinite HP Ted]
+801B83D8 03E7
+801B83DA 03E7
+
+[Quick Level Gain Cleo]
+801B8392 FFFF
+
+[Quick Level Gain Gremio]
+801B82F2 FFFF
+
+[Quick Level Gain Pahn]
+801B8342 FFFF
+
+[Quick Level Gain Ted]
+801B83E2 FFFF
+
+[Super Power Gremio]
+301B82F4 0063
+
+[Meese - Infinite HP]
+801B97DA 03E7
+
+[Meese - Infinite Max HP]
+801B97D8 03E7
+
+[Meese - Infinite MP (1)]
+301B97DD 0009
+
+[Meese - Infinite MP (2)]
+301B97DE 0009
+
+[Meese - Infinite MP (3)]
+301B97DF 0009
+
+[Meese - Infinite MP (4)]
+301B97E0 0009
+
+[Meese - Item Modifier Activator]
+301B97F3 0009
+
+[Meese - Max DEF]
+301B97E6 0063
+
+[Meese - Max LUK]
+301B97E9 0063
+
+[Meese - Max MGC]
+301B97E8 0063
+
+[Meese - Max PWR]
+301B97E4 0063
+
+[Meese - Max SKL]
+301B97E5 0063
+
+[Meese - Max SPD]
+301B97E7 0063
+
+[Meg - Infinite HP]
+801B8BFA 03E7
+
+[Meg - Infinite Max HP]
+801B8BF8 03E7
+
+[Meg - Infinite MP (1)]
+301B8BFD 0009
+
+[Meg - Infinite MP (2)]
+301B8BFE 0009
+
+[Meg - Infinite MP (3)]
+301B8BFF 0009
+
+[Meg - Infinite MP (4)]
+301B8C00 0009
+
+[Meg - Item Modifier Activator]
+301B8C13 0009
+
+[Meg - Max DEF]
+301B8C06 0063
+
+[Meg - Max LUK]
+301B8C09 0063
+
+[Meg - Max MGC]
+301B8C08 0063
+
+[Meg - Max PWR]
+301B8C04 0063
+
+[Meg - Max SKL]
+301B8C05 0063
+
+[Meg - Max SPD]
+301B8C07 0063
+
+[Milia - Infinite HP]
+801B987A 03E7
+
+[Milia - Infinite Max HP]
+801B9878 03E7
+
+[Milia - Infinite MP (1)]
+301B987D 0009
+
+[Milia - Infinite MP (2)]
+301B987E 0009
+
+[Milia - Infinite MP (3)]
+301B987F 0009
+
+[Milia - Infinite MP (4)]
+301B9880 0009
+
+[Milia - Item Modifier Activator]
+301B9893 0009
+
+[Milia - Max DEF]
+301B9886 0063
+
+[Milia - Max LUK]
+301B9889 0063
+
+[Milia - Max MGC]
+301B9888 0063
+
+[Milia - Max PWR]
+301B9884 0063
+
+[Milia - Max SKL]
+301B9885 0063
+
+[Milia - Max SPD]
+301B9887 0063
+
+[Milich - Infinite HP]
+801B978A 03E7
+
+[Milich - Infinite Max HP]
+801B9788 03E7
+
+[Milich - Infinite MP (1)]
+301B978D 0009
+
+[Milich - Infinite MP (2)]
+301B978E 0009
+
+[Milich - Infinite MP (3)]
+301B978F 0009
+
+[Milich - Infinite MP (4)]
+301B9790 0009
+
+[Milich - Item Modifier Activator]
+301B97A3 0009
+
+[Milich - Max DEF]
+301B9796 0063
+
+[Milich - Max LUK]
+301B9799 0063
+
+[Milich - Max MGC]
+301B9798 0063
+
+[Milich - Max PWR]
+301B9794 0063
+
+[Milich - Max SKL]
+301B9795 0063
+
+[Milich - Max SPD]
+301B9797 0063
+
+[Mina - Infinite HP]
+801B8E2A 03E7
+
+[Mina - Infinite Max HP]
+801B8E28 03E7
+
+[Mina - Infinite MP (1)]
+301B8E2D 0009
+
+[Mina - Infinite MP (2)]
+301B8E2E 0009
+
+[Mina - Infinite MP (3)]
+301B8E2F 0009
+
+[Mina - Infinite MP (4)]
+301B8E30 0009
+
+[Mina - Item Modifier Activator]
+301B8E43 0009
+
+[Mina - Max DEF]
+301B8E36 0063
+
+[Mina - Max LUK]
+301B8E39 0063
+
+[Mina - Max MGC]
+301B8E38 0063
+
+[Mina - Max PWR]
+301B8E34 0063
+
+[Mina - Max SKL]
+301B8E35 0063
+
+[Mina - Max SPD]
+301B8E37 0063
+
+[Moose - Infinite HP]
+801B98CA 03E7
+
+[Moose - Infinite Max HP]
+801B98C8 03E7
+
+[Moose - Infinite MP (1)]
+301B98CD 0009
+
+[Moose - Infinite MP (2)]
+301B98CE 0009
+
+[Moose - Infinite MP (3)]
+301B98CF 0009
+
+[Moose - Infinite MP (4)]
+301B98D0 0009
+
+[Moose - Item Modifier Activator]
+301B98E3 0009
+
+[Moose - Max DEF]
+301B98D6 0063
+
+[Moose - Max LUK]
+301B98D9 0063
+
+[Moose - Max MGC]
+301B98D8 0063
+
+[Moose - Max PWR]
+301B98D4 0063
+
+[Moose - Max SKL]
+301B98D5 0063
+
+[Moose - Max SPD]
+301B98D7 0063
+
+[Morgan - Infinite HP]
+801B982A 03E7
+
+[Morgan - Infinite Max HP]
+801B9828 03E7
+
+[Morgan - Infinite MP (1)]
+301B982D 0009
+
+[Morgan - Infinite MP (2)]
+301B982E 0009
+
+[Morgan - Infinite MP (3)]
+301B982F 0009
+
+[Morgan - Infinite MP (4)]
+301B9830 0009
+
+[Morgan - Item Modifier Activator]
+301B9843 0009
+
+[Morgan - Max DEF]
+301B9836 0063
+
+[Morgan - Max LUK]
+301B9839 0063
+
+[Morgan - Max MGC]
+301B9838 0063
+
+[Morgan - Max PWR]
+301B9834 0063
+
+[Morgan - Max SKL]
+301B9835 0063
+
+[Morgan - Max SPD]
+301B9837 0063
+
+[Mose - Infinite HP]
+801B897A 03E7
+
+[Mose - Infinite Max HP]
+801B8978 03E7
+
+[Mose - Infinite MP (1)]
+301B897D 0009
+
+[Mose - Infinite MP (2)]
+301B897E 0009
+
+[Mose - Infinite MP (3)]
+301B897F 0009
+
+[Mose - Infinite MP (4)]
+301B8980 0009
+
+[Mose - Item Modifier Activator]
+301B8993 0009
+
+[Mose - Max DEF]
+301B8986 0063
+
+[Mose - Max LUK]
+301B8989 0063
+
+[Mose - Max MGC]
+301B8988 0063
+
+[Mose - Max PWR]
+301B8984 0063
+
+[Mose - Max SKL]
+301B8985 0063
+
+[Mose - Max SPD]
+301B8987 0063
+
+[Odessa - Infinite HP]
+801B847A 03E7
+
+[Odessa - Infinite Max HP]
+801B8478 03E7
+
+[Odessa - Infinite MP (1)]
+301B847D 0009
+
+[Odessa - Infinite MP (2)]
+301B847E 0009
+
+[Odessa - Infinite MP (3)]
+301B847F 0009
+
+[Odessa - Infinite MP (4)]
+301B8480 0009
+
+[Odessa - Item Modifier Activator]
+301B8493 0009
+
+[Odessa - Max DEF]
+301B8486 0063
+
+[Odessa - Max LUK]
+301B8489 0063
+
+[Odessa - Max MGC]
+301B8488 0063
+
+[Odessa - Max PWR]
+301B8484 0063
+
+[Odessa - Max SKL]
+301B8485 0063
+
+[Odessa - Max SPD]
+301B8487 0063
+
+[Pahn - Infinite HP]
+801B833A 03E7
+
+[Pahn - Infinite Max HP]
+801B8338 03E7
+
+[Pahn - Infinite MP (1)]
+301B833D 0009
+
+[Pahn - Infinite MP (2)]
+301B833E 0009
+
+[Pahn - Infinite MP (3)]
+301B833F 0009
+
+[Pahn - Infinite MP (4)]
+301B8340 0009
+
+[Pahn - Item Modifier Activator]
+301B8353 0009
+
+[Pahn - Max DEF]
+301B8346 0063
+
+[Pahn - Max LUK]
+301B8349 0063
+
+[Pahn - Max MGC]
+301B8348 0063
+
+[Pahn - Max PWR]
+301B8344 0063
+
+[Pahn - Max SKL]
+301B8345 0063
+
+[Pahn - Max SPD]
+301B8347 0063
+
+[Pesmerga - Infinite HP]
+801B991A 03E7
+
+[Pesmerga - Infinite Max HP]
+801B9918 03E7
+
+[Pesmerga - Infinite MP (1)]
+301B991D 0009
+
+[Pesmerga - Infinite MP (2)]
+301B991E 0009
+
+[Pesmerga - Infinite MP (3)]
+301B991F 0009
+
+[Pesmerga - Infinite MP (4)]
+301B9920 0009
+
+[Pesmerga - Item Modifier Activator]
+301B9933 0009
+
+[Pesmerga - Max DEF]
+301B9926 0063
+
+[Pesmerga - Max LUK]
+301B9929 0063
+
+[Pesmerga - Max MGC]
+301B9928 0063
+
+[Pesmerga - Max PWR]
+301B9924 0063
+
+[Pesmerga - Max SKL]
+301B9925 0063
+
+[Pesmerga - Max SPD]
+301B9927 0063
+
+[Quincy - Infinite HP]
+801B996A 03E7
+
+[Quincy - Infinite Max HP]
+801B9968 03E7
+
+[Quincy - Infinite MP (1)]
+301B996D 0009
+
+[Quincy - Infinite MP (2)]
+301B996E 0009
+
+[Quincy - Infinite MP (3)]
+301B996F 0009
+
+[Quincy - Infinite MP (4)]
+301B9970 0009
+
+[Quincy - Item Modifier Activator]
+301B9983 0009
+
+[Quincy - Max DEF]
+301B9976 0063
+
+[Quincy - Max LUK]
+301B9979 0063
+
+[Quincy - Max MGC]
+301B9978 0063
+
+[Quincy - Max PWR]
+301B9974 0063
+
+[Quincy - Max SKL]
+301B9975 0063
+
+[Quincy - Max SPD]
+301B9977 0063
+
+[Ronnie - Infinite HP]
+801B8CEA 03E7
+
+[Ronnie - Infinite Max HP]
+801B8CE8 03E7
+
+[Ronnie - Infinite MP (1)]
+301B8CED 0009
+
+[Ronnie - Infinite MP (2)]
+301B8CEE 0009
+
+[Ronnie - Infinite MP (3)]
+301B8CEF 0009
+
+[Ronnie - Infinite MP (4)]
+301B8CF0 0009
+
+[Ronnie - Item Modifier Activator]
+301B8D03 0009
+
+[Ronnie - Max DEF]
+301B8CF6 0063
+
+[Ronnie - Max LUK]
+301B8CF9 0063
+
+[Ronnie - Max MGC]
+301B8CF8 0063
+
+[Ronnie - Max PWR]
+301B8CF4 0063
+
+[Ronnie - Max SKL]
+301B8CF5 0063
+
+[Ronnie - Max SPD]
+301B8CF7 0063
+
+[Rubi - Infinite HP]
+801B969A 03E7
+
+[Rubi - Infinite Max HP]
+801B9698 03E7
+
+[Rubi - Infinite MP (1)]
+301B969D 0009
+
+[Rubi - Infinite MP (2)]
+301B969E 0009
+
+[Rubi - Infinite MP (3)]
+301B969F 0009
+
+[Rubi - Infinite MP (4)]
+301B96A0 0009
+
+[Rubi - Item Modifier Activator]
+301B96B3 0009
+
+[Rubi - Max DEF]
+301B96A6 0063
+
+[Rubi - Max LUK]
+301B96A9 0063
+
+[Rubi - Max MGC]
+301B96A8 0063
+
+[Rubi - Max PWR]
+301B96A4 0063
+
+[Rubi - Max SKL]
+301B96A5 0063
+
+[Rubi - Max SPD]
+301B96A7 0063
+
+[Sansuke - Infinite HP]
+801B99BA 03E7
+
+[Sansuke - Infinite Max HP]
+801B99B8 03E7
+
+[Sansuke - Infinite MP (1)]
+301B99BD 0009
+
+[Sansuke - Infinite MP (2)]
+301B99BE 0009
+
+[Sansuke - Infinite MP (3)]
+301B99BF 0009
+
+[Sansuke - Infinite MP (4)]
+301B99C0 0009
+
+[Sansuke - Item Modifier Activator]
+301B99D3 0009
+
+[Sansuke - Max DEF]
+301B99C6 0063
+
+[Sansuke - Max LUK]
+301B99C9 0063
+
+[Sansuke - Max MGC]
+301B99C8 0063
+
+[Sansuke - Max PWR]
+301B99C4 0063
+
+[Sansuke - Max SKL]
+301B99C5 0063
+
+[Sansuke - Max SPD]
+301B99C7 0063
+
+[Sarah - Infinite HP]
+801B8F1A 03E7
+
+[Sarah - Infinite Max HP]
+801B8F18 03E7
+
+[Sarah - Infinite MP (1)]
+301B8F1D 0009
+
+[Sarah - Infinite MP (2)]
+301B8F1E 0009
+
+[Sarah - Infinite MP (3)]
+301B8F1F 0009
+
+[Sarah - Infinite MP (4)]
+301B8F20 0009
+
+[Sarah - Item Modifier Activator]
+301B8F33 0009
+
+[Sarah - Max DEF]
+301B8F26 0063
+
+[Sarah - Max LUK]
+301B8F29 0063
+
+[Sarah - Max MGC]
+301B8F28 0063
+
+[Sarah - Max PWR]
+301B8F24 0063
+
+[Sarah - Max SKL]
+301B8F25 0063
+
+[Sarah - Max SPD]
+301B8F27 0063
+
+[Sergei - Infinite HP]
+801B9A0A 03E7
+
+[Sergei - Infinite Max HP]
+801B9A08 03E7
+
+[Sergei - Infinite MP (1)]
+301B9A0D 0009
+
+[Sergei - Infinite MP (2)]
+301B9A0E 0009
+
+[Sergei - Infinite MP (3)]
+301B9A0F 0009
+
+[Sergei - Infinite MP (4)]
+301B9A10 0009
+
+[Sergei - Item Modifier Activator]
+301B9A23 0009
+
+[Sergei - Max DEF]
+301B9A16 0063
+
+[Sergei - Max LUK]
+301B9A19 0063
+
+[Sergei - Max MGC]
+301B9A18 0063
+
+[Sergei - Max PWR]
+301B9A14 0063
+
+[Sergei - Max SKL]
+301B9A15 0063
+
+[Sergei - Max SPD]
+301B9A17 0063
+
+[Sheena - Infinite HP]
+801B89CA 03E7
+
+[Sheena - Infinite Max HP]
+801B89C8 03E7
+
+[Sheena - Infinite MP (1)]
+301B89CD 0009
+
+[Sheena - Infinite MP (2)]
+301B89CE 0009
+
+[Sheena - Infinite MP (3)]
+301B89CF 0009
+
+[Sheena - Infinite MP (4)]
+301B89D0 0009
+
+[Sheena - Item Modifier Activator]
+301B89E3 0009
+
+[Sheena - Max DEF]
+301B89D6 0063
+
+[Sheena - Max LUK]
+301B89D9 0063
+
+[Sheena - Max MGC]
+301B89D8 0063
+
+[Sheena - Max PWR]
+301B89D4 0063
+
+[Sheena - Max SKL]
+301B89D5 0063
+
+[Sheena - Max SPD]
+301B89D7 0063
+
+[Sonya - Infinite HP]
+801B914A 03E7
+
+[Sonya - Infinite Max HP]
+801B9148 03E7
+
+[Sonya - Infinite MP (1)]
+301B914D 0009
+
+[Sonya - Infinite MP (2)]
+301B914E 0009
+
+[Sonya - Infinite MP (3)]
+301B914F 0009
+
+[Sonya - Infinite MP (4)]
+301B9150 0009
+
+[Sonya - Item Modifier Activator]
+301B9163 0009
+
+[Sonya - Max DEF]
+301B9156 0063
+
+[Sonya - Max LUK]
+301B9159 0063
+
+[Sonya - Max MGC]
+301B9158 0063
+
+[Sonya - Max PWR]
+301B9154 0063
+
+[Sonya - Max SKL]
+301B9155 0063
+
+[Sonya - Max SPD]
+301B9157 0063
+
+[Stallion - Infinite HP]
+801B86FA 03E7
+
+[Stallion - Infinite Max HP]
+801B86F8 03E7
+
+[Stallion - Infinite MP (1)]
+301B86FD 0009
+
+[Stallion - Infinite MP (2)]
+301B86FE 0009
+
+[Stallion - Infinite MP (3)]
+301B86FF 0009
+
+[Stallion - Infinite MP (4)]
+301B8700 0009
+
+[Stallion - Item Modifier Activator]
+301B8713 0009
+
+[Stallion - Max DEF]
+301B8706 0063
+
+[Stallion - Max LUK]
+301B8709 0063
+
+[Stallion - Max MGC]
+301B8708 0063
+
+[Stallion - Max PWR]
+301B8704 0063
+
+[Stallion - Max SKL]
+301B8705 0063
+
+[Stallion - Max SPD]
+301B8707 0063
+
+[Sydonia - Infinite HP]
+801B8ABA 03E7
+
+[Sydonia - Infinite Max HP]
+801B8AB8 03E7
+
+[Sydonia - Infinite MP (1)]
+301B8ABD 0009
+
+[Sydonia - Infinite MP (2)]
+301B8ABE 0009
+
+[Sydonia - Infinite MP (3)]
+301B8ABF 0009
+
+[Sydonia - Infinite MP (4)]
+301B8AC0 0009
+
+[Sydonia - Item Modifier Activator]
+301B8AD3 0009
+
+[Sydonia - Max DEF]
+301B8AC6 0063
+
+[Sydonia - Max LUK]
+301B8AC9 0063
+
+[Sydonia - Max MGC]
+301B8AC8 0063
+
+[Sydonia - Max PWR]
+301B8AC4 0063
+
+[Sydonia - Max SKL]
+301B8AC5 0063
+
+[Sydonia - Max SPD]
+301B8AC7 0063
+
+[Sylvina - Infinite HP]
+801B8B5A 03E7
+
+[Sylvina - Infinite Max HP]
+801B8B58 03E7
+
+[Sylvina - Infinite MP (1)]
+301B8B5D 0009
+
+[Sylvina - Infinite MP (2)]
+301B8B5E 0009
+
+[Sylvina - Infinite MP (3)]
+301B8B5F 0009
+
+[Sylvina - Infinite MP (4)]
+301B8B60 0009
+
+[Sylvina - Item Modifier Activator]
+301B8B73 0009
+
+[Sylvina - Max DEF]
+301B8B66 0063
+
+[Sylvina - Max LUK]
+301B8B69 0063
+
+[Sylvina - Max MGC]
+301B8B68 0063
+
+[Sylvina - Max PWR]
+301B8B64 0063
+
+[Sylvina - Max SKL]
+301B8B65 0063
+
+[Sylvina - Max SPD]
+301B8B67 0063
+
+[Tai Ho - Infinite HP]
+801B851A 03E7
+
+[Tai Ho - Infinite Max HP]
+801B8518 03E7
+
+[Tai Ho - Infinite MP (1)]
+301B851D 0009
+
+[Tai Ho - Infinite MP (2)]
+301B851E 0009
+
+[Tai Ho - Infinite MP (3)]
+301B851F 0009
+
+[Tai Ho - Infinite MP (4)]
+301B8520 0009
+
+[Tai Ho - Item Modifier Activator]
+301B8533 0009
+
+[Tai Ho - Max DEF]
+301B8526 0063
+
+[Tai Ho - Max LUK]
+301B8529 0063
+
+[Tai Ho - Max MGC]
+301B8528 0063
+
+[Tai Ho - Max PWR]
+301B8524 0063
+
+[Tai Ho - Max SKL]
+301B8525 0063
+
+[Tai Ho - Max SPD]
+301B8527 0063
+
+[Ted - Infinite HP]
+801B83DA 03E7
+
+[Ted - Infinite Max HP]
+801B83D8 03E7
+
+[Ted - Infinite MP (1)]
+301B83DD 0009
+
+[Ted - Infinite MP (2)]
+301B83DE 0009
+
+[Ted - Infinite MP (4)]
+301B83E0 0009
+
+[Ted - Item Modifier Activator]
+301B83F3 0009
+
+[Ted - Max DEF]
+301B83E6 0063
+
+[Ted - Max LUK]
+301B83E9 0063
+
+[Ted - Max MGC]
+301B83E8 0063
+
+[Ted - Max PWR]
+301B83E4 0063
+
+[Ted - Max SKL]
+301B83E5 0063
+
+[Ted - Max SPD]
+301B83E7 0063
+
+[Tengaar - Infinite HP]
+801B9A5A 03E7
+
+[Tengaar - Infinite Max HP]
+801B9A58 03E7
+
+[Tengaar - Infinite MP (1)]
+301B9A5D 0009
+
+[Tengaar - Infinite MP (2)]
+301B9A5E 0009
+
+[Tengaar - Infinite MP (3)]
+301B9A5F 0009
+
+[Tengaar - Infinite MP (4)]
+301B9A60 0009
+
+[Tengaar - Item Modifier Activator]
+301B9A73 0009
+
+[Tengaar - Max DEF]
+301B9A66 0063
+
+[Tengaar - Max LUK]
+301B9A69 0063
+
+[Tengaar - Max MGC]
+301B9A68 0063
+
+[Tengaar - Max PWR]
+301B9A64 0063
+
+[Tengaar - Max SKL]
+301B9A65 0063
+
+[Tengaar - Max SPD]
+301B9A67 0063
+
+[Valeria - Infinite HP]
+801B860A 03E7
+
+[Valeria - Infinite Max HP]
+801B8608 03E7
+
+[Valeria - Infinite MP (1)]
+301B860D 0009
+
+[Valeria - Infinite MP (2)]
+301B860E 0009
+
+[Valeria - Infinite MP (3)]
+301B860F 0009
+
+[Valeria - Infinite MP (4)]
+301B8610 0009
+
+[Valeria - Item Modifier Activator]
+301B8623 0009
+
+[Valeria - Max DEF]
+301B8616 0063
+
+[Valeria - Max LUK]
+301B8619 0063
+
+[Valeria - Max MGC]
+301B8618 0063
+
+[Valeria - Max PWR]
+301B8614 0063
+
+[Valeria - Max SKL]
+301B8615 0063
+
+[Valeria - Max SPD]
+301B8617 0063
+
+[Varkas - Infinite HP]
+801B928A 03E7
+
+[Varkas - Infinite Max HP]
+801B9288 03E7
+
+[Varkas - Infinite MP (1)]
+301B928D 0009
+
+[Varkas - Infinite MP (2)]
+301B928E 0009
+
+[Varkas - Infinite MP (3)]
+301B928F 0009
+
+[Varkas - Infinite MP (4)]
+301B9290 0009
+
+[Varkas - Item Modifier Activator]
+301B92B3 0009
+
+[Varkas - Max DEF]
+301B9296 0063
+
+[Varkas - Max LUK]
+301B9299 0063
+
+[Varkas - Max MGC]
+301B9298 0063
+
+[Varkas - Max PWR]
+301B9294 0063
+
+[Varkas - Max SKL]
+301B9295 0063
+
+[Varkas - Max SPD]
+301B9297 0063
+
+[Viktor - Infinite HP]
+801B842A 03E7
+
+[Viktor - Infinite Max HP]
+801B8428 03E7
+
+[Viktor - Infinite MP (1)]
+301B842D 0009
+
+[Viktor - Infinite MP (2)]
+301B842E 0009
+
+[Viktor - Infinite MP (3)]
+301B842F 0009
+
+[Viktor - Infinite MP (4)]
+301B8430 0009
+
+[Viktor - Item Modifier Activator]
+301B8443 0009
+
+[Viktor - Max DEF]
+301B8436 0063
+
+[Viktor - Max LUK]
+301B8439 0063
+
+[Viktor - Max MGC]
+301B8438 0063
+
+[Viktor - Max PWR]
+301B8434 0063
+
+[Viktor - Max SKL]
+301B8435 0063
+
+[Viktor - Max SPD]
+301B8437 0063
+
+[Warren - Infinite HP]
+801B9AAA 03E7
+
+[Warren - Infinite Max HP]
+801B9AA8 03E7
+
+[Warren - Infinite MP (1)]
+301B9AAD 0009
+
+[Warren - Infinite MP (2)]
+301B9AAE 0009
+
+[Warren - Infinite MP (3)]
+301B9AAF 0009
+
+[Warren - Infinite MP (4)]
+301B9AB0 0009
+
+[Warren - Item Modifier Activator]
+301B9AC3 0009
+
+[Warren - Max DEF]
+301B9AB6 0063
+
+[Warren - Max LUK]
+301B9AB9 0063
+
+[Warren - Max MGC]
+301B9AB8 0063
+
+[Warren - Max PWR]
+301B9AB4 0063
+
+[Warren - Max SKL]
+301B9AB5 0063
+
+[Warren - Max SPD]
+301B9AB7 0063
+
+[Yam Koo - Infinite HP]
+801B874A 03E7
+
+[Yam Koo - Infinite Max HP]
+801B8748 03E7
+
+[Yam Koo - Infinite MP (1)]
+301B874C 0009
+
+[Yam Koo - Infinite MP (2)]
+301B874D 0009
+
+[Yam Koo - Infinite MP (3)]
+301B874E 0009
+
+[Yam Koo - Infinite MP (4)]
+301B874F 0009
+
+[Yam Koo - Item Modifier Activator]
+301B8763 0009
+
+[Yam Koo - Max DEF]
+301B8756 0063
+
+[Yam Koo - Max LUK]
+301B8759 0063
+
+[Yam Koo - Max MGC]
+301B8758 0063
+
+[Yam Koo - Max PWR]
+301B8754 0063
+
+[Yam Koo - Max SKL]
+301B8755 0063
+
+[Yam Koo - Max SPD]
+301B8757 0063

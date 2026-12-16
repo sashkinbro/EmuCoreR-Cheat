@@ -1,0 +1,4936 @@
+# Final Fantasy IX (SLUS-01251, SLUS-01295, SLUS-01296, SLUS-01297)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20IX%20%28USA%2C%20Canada%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[0 Jump Rope Jumps In Jump Rope Mini Game In Alexandria]
+8007BBB0 0000
+
+[000 Nobles Watching You In/At The Play Are Impressed]
+8007BBA8 0000
+
+[0 Wins In Card Game]
+80083248 0000
+
+[100 Nobles Watching You In/At The Play Are Impressed]
+8007BBA8 0064
+
+[999 AP After Battle (Alt)]
+E0109580 0006
+801F7AE8 03E7
+E0109580 0006
+801F7AF4 03E7
+E0109580 0006
+801F7B00 03E7
+E0109580 0006
+801F7B0C 03E7
+E0109580 0006
+801F7AA0 03E7
+
+[Active Time Event Message Is Always On]
+8007BC10 0002
+
+[All Chocographs]
+8007AFA8 0000
+8007AFAA FF00
+8007AFAC FFFF
+
+[All your party's Trance boosts up to the max - get hit once]
+D0073930 1200
+80108F74 21FF
+D0073930 1200
+80109044 21FF
+D0073930 1200
+80109114 21FF
+D0073930 1200
+801091E4 21FF
+
+[Always Clueless '?' 'The Bubble Thing']
+8007BBF2 0001
+
+[Always Happy '!' 'The Bubble Thing']
+8007BBF0 0001
+
+[Character Is Able To Walk Backwards On World Map]
+8007840A 0C0E
+
+[Character You Control On World Map Is Always Invisable]
+800CE198 FF00
+
+[Checksum bypass]
+D01F982C DEFE
+801F9836 2400
+
+[Cool Blue Flashy Things Everywhere On World Map]
+800D2402 007B
+800D240E 007B
+800D2412 007B
+
+[Cool Red Flashy Things Everywhere On World Map]
+800D2440 2A82
+800D2444 2A82
+
+[Enemies Drop Items Most of the Time]
+D00C13D0 2FC8
+800C13EC 0000
+
+[Equip any weapon to any character (CDX) Part One]
+80069030 FFFF
+80069042 FFFF
+80069054 FFFF
+80069066 FFFF
+80069078 FFFF
+8006908A FFFF
+8006909C FFFF
+800690AE FFFF
+800690C0 FFFF
+800690D2 FFFF
+800690E4 FFFF
+800690F6 FFFF
+80069108 FFFF
+8006911A FFFF
+8006912C FFFF
+8006913E FFFF
+80069150 FFFF
+80069162 FFFF
+80069174 FFFF
+80069186 FFFF
+80069198 FFFF
+800691AA FFFF
+800691BC FFFF
+800691CE FFFF
+800691E0 FFFF
+800691F2 FFFF
+80069204 FFFF
+80069216 FFFF
+80069228 FFFF
+8006923A FFFF
+8006924C FFFF
+8006925E FFFF
+80069270 FFFF
+80069282 FFFF
+80069294 FFFF
+800692A6 FFFF
+800692B8 FFFF
+800692CA FFFF
+800692DC FFFF
+800692EE FFFF
+80069300 FFFF
+80069312 FFFF
+80069320 FFFF
+80069336 FFFF
+80069348 FFFF
+8006935A FFFF
+8006936C FFFF
+8006937E FFFF
+80069390 FFFF
+800693A2 FFFF
+800693B4 FFFF
+800693C6 FFFF
+800693D8 FFFF
+800693EA FFFF
+800693FC FFFF
+8006940E FFFF
+80069420 FFFF
+80069432 FFFF
+80069444 FFFF
+80069456 FFFF
+80069468 FFFF
+8006947A FFFF
+
+[Finish w/ Max Time in Chocobo Hot & Cold Mini Game (Push R2 to end game)]
+80076F74 0E75
+D0073930 0200
+80076F74 0000
+
+[Flash On/Off Menue's]
+80077148 0002
+
+[Flashy Character And What Ever You Control On World Map And More Mode]
+80072498 0000
+800724F8 0000
+
+[Flashy Game Menue's]
+80077148 0001
+
+[Flashy Head Of Who Ever You Control On World Map'Character Wise']
+80072678 705C
+
+[Flashy World Map]
+800CF460 BB78
+
+[Glitch Map Of World Map When Pressing Select]
+800D3E80 0000
+
+[Hyper Mode]
+800667C0 38F2
+
+[Ice Skate Mode]
+80077F3A 0094
+
+[Infinite AP 'All Characters' (ASM)]
+D01EFFD4 BFFA
+801EFFD6 2400
+D01EFFD4 BFFA
+801EFFE4 0063
+D01EFFD4 BFFA
+801EFFE6 3402
+
+[Infinite Hunting Time In Hunting Festival In Lindblum]
+80076F74 A8DF
+
+[Infinite Time To Save Garnet AKA Dagger Before Brahne Arrives]
+80076F74 A5E5
+
+[Instant Death All Enemies 1]
+80109264 0001
+80109334 0001
+80109404 0001
+801094D4 0001
+801095A4 0001
+
+[Max Amount Of Nobles Watching You In/At The Play Are Impressed]
+8007BBA8 FFFF
+
+[Max Draws In Card Game]
+8008324C 7FFF
+
+[Max Jump Rope Jumps In Jump Rope Mini Game In Alexandria]
+8007BBB0 FFFF
+
+[Max Loses In Card Game]
+8008324A 7FFF
+
+[Max Time In Game]
+800678EC 0400
+
+[Max Time To Save Garnet AKA Dagger Before Brahne Arrives]
+80076F74 FFFF
+
+[Moon Walk Mode On World Map]
+8007840A 040E
+
+[No Bubble Thing Anywhere]
+8007BBF0 0000
+
+[No Random Battle / Encounters Unless You Hold Square/Box (Gameshark v5 and Action Replay 4.20)]
+D0073B9A FFFF
+800A899A 2400
+D0073B9A 7FFF
+800A899A 1062
+D0073B9A FFFF
+80038DD6 1000
+D0073B9A 7FFF
+80038DD6 1080
+
+[Part Two]
+8006948C FFFF
+8006949E FFFF
+800694B0 FFFF
+800694C2 FFFF
+800694D4 FFFF
+800694E6 FFFF
+800694F8 FFFF
+8006950A FFFF
+8006951C FFFF
+8006952E FFFF
+80069540 FFFF
+80069552 FFFF
+80069564 FFFF
+80069576 FFFF
+80069588 FFFF
+8006959A FFFF
+800695AC FFFF
+800695BE FFFF
+800695D0 FFFF
+800695E2 FFFF
+800695F4 FFFF
+80069606 FFFF
+80069618 FFFF
+8006962A FFFF
+8006963C FFFF
+
+[Receive 99 Items After-Battle (ASM)]
+D0109580 0006
+801F306C 0063
+D0109580 0006
+801F306E 3404
+D0109580 0006
+801F2E9C 0063
+D0109580 0006
+801F2E9E 3410
+
+[Reset any timer (Press R2)]
+D0073930 0200
+80076F74 2410
+
+[Skip FMV]
+D0199F8C 6ABE
+80199F86 2400
+
+[Slow Motion Mode]
+800678EC 8191
+
+[Sprite Control]
+D00831E8 0001
+8005F148 0000
+D00831E8 0002
+8005F148 0002
+D00831E8 0004
+8005F148 0003
+D00831E8 0008
+8005F148 0004
+D00831E8 0040
+8005F148 0005
+D00831E8 0100
+8005F148 0006
+D00831E8 0080
+
+[Strange Movement When Walking/Runing Mode]
+80077F3A 00A4
+
+[Time In Game Is Always 00:00:00]
+800678EC 0740
+
+[Trance meter always full (ASM)]
+D0109580 0002
+800BB5C0 21FF
+D0109580 0002
+800BB5C2 3402
+
+[World Map 'Map' Is Always Off]
+800D3E60 0000
+
+[Adaman Hat - Can Be Equipped/Used Almost Everywhere]
+3006995D 00FF
+
+[Adaman Hat - Everyone Can Equip It]
+80069954 FFFF
+
+[Adaman Vest - Can Be Equipped/Used Almost Everywhere]
+30069B0D 00FF
+
+[Adaman Vest - Everyone Can Equip It]
+80069B04 FFFF
+
+[Aegis Gloves - Can Be Equipped/Used Almost Everywhere]
+300697E3 00FF
+
+[Aegis Gloves - Everyone Can Equip It]
+800697DA FFFF
+
+[Air Racket - Can Be Equipped/Used Almost Everywhere]
+300693BD 00FF
+
+[Air Racket - Everyone Can Equip It]
+800693B4 FFFF
+
+[Aloha T-shirt - Can Be Equipped/Used Almost Everywhere]
+30069A8F 00FF
+
+[Aloha T-shirt - Everyone Can Equip It]
+80069A86 FFFF
+
+[Amethyst - Can Be Equipped/Used Almost Everywhere]
+30069FF9 00FF
+
+[Amethyst - Everyone Can Equip It]
+80069FF0 FFFF
+
+[Ancient Aroma - Can Be Equipped/Used Almost Everywhere]
+30069FD5 00FF
+
+[Ancient Aroma - Everyone Can Equip It]
+80069FCC FFFF
+
+[Angel Bless - Can Be Equipped/Used Almost Everywhere]
+300690ED 00FF
+
+[Angel Bless - Everyone Can Equip It]
+800690E4 FFFF
+
+[Angel Earrings - Can Be Equipped/Used Almost Everywhere]
+30069F45 00FF
+
+[Angel Earrings - Everyone Can Equip It]
+80069F3C FFFF
+
+[Angel Flute - Can Be Equipped/Used Almost Everywhere]
+30069501 00FF
+
+[Angel Flute - Everyone Can Equip It]
+800694F8 FFFF
+
+[Anklet - Can Be Equipped/Used Almost Everywhere]
+30069E25 00FF
+
+[Anklet - Everyone Can Equip It]
+80069E1C FFFF
+
+[Annoyntment - Can Be Equipped/Used Almost Everywhere]
+3006A197 00FF
+
+[Annoyntment - Everyone Can Equip It]
+8006A18E FFFF
+
+[Antidote - Can Be Equipped/Used Almost Everywhere]
+3006A13D 00FF
+
+[Antidote - Everyone Can Equip It]
+8006A134 FFFF
+
+[Any Item In Any Slot - Set 1 Of 7]
+D01F28AC 9821
+801F28B0 1D80
+D01F28AC 9821
+801F28B2 0C00
+80007600 7FFF
+80007602 27E3
+80007604 02C2
+80007606 9063
+80007608 0002
+8000760A 2402
+8000760C 0024
+8000760E 1443
+80007612 2400
+
+[Any Item In Any Slot - Set 2 Of 7]
+80007614 76AC
+80007616 9410
+80007618 8007
+8000761A 3C01
+8000761C 0110
+8000761E 2E02
+80007620 001E
+80007622 1440
+80007624 0001
+80007626 2610
+80007628 3930
+8000762A 9422
+8000762C 8008
+
+[Any Item In Any Slot - Set 3 Of 7]
+8000762E 3C11
+80007630 8300
+80007632 3042
+80007634 0018
+80007636 1040
+80007638 B7C4
+8000763A 3631
+8000763C 8020
+8000763E 3C12
+80007640 AB89
+80007642 8243
+80007644 AB8A
+80007646 8254
+
+[Any Item In Any Slot - Set 4 Of 7]
+80007648 AB8B
+8000764A 8255
+8000764C 1821
+8000764E 0074
+80007650 1880
+80007652 0003
+80007654 A840
+80007656 0015
+80007658 1821
+8000765A 0075
+8000765C 8821
+8000765E 0223
+80007660 8000
+
+[Any Item In Any Slot - Set 5 Of 7]
+80007662 3052
+80007664 0002
+80007666 1240
+80007668 0300
+8000766A 3052
+8000766C 0001
+8000766E 2631
+80007670 0000
+80007672 9223
+80007676 2400
+80007678 0007
+8000767A 1240
+8000767C 0200
+
+[Any Item In Any Slot - Set 6 Of 7]
+8000767E 3052
+80007680 0003
+80007682 1240
+80007686 2400
+80007688 0002
+8000768A 1000
+8000768C 0001
+8000768E 2463
+80007690 FFFF
+80007692 2463
+80007694 0000
+80007696 A223
+80007698 0000
+
+[Any Item In Any Slot - Set 7 Of 7]
+8000769A 2410
+8000769C 76AC
+8000769E A410
+800076A0 0001
+800076A2 9262
+800076A4 0008
+800076A6 03E0
+800076AA 2400
+
+[Aquamarine - Can Be Equipped/Used Almost Everywhere]
+3006A00B 00FF
+
+[Aquamarine - Everyone Can Equip It]
+8006A002 FFFF
+
+[Asura's Rod - Can Be Equipped/Used Almost Everywhere]
+30069471 00FF
+
+[Asura's Rod - Everyone Can Equip It]
+80069468 FFFF
+
+[Avenger - Can Be Equipped/Used Almost Everywhere]
+30069375 00FF
+
+[Avenger - Everyone Can Equip It]
+8006936C FFFF
+
+[Bandana - Can Be Equipped/Used Almost Everywhere]
+30069873 00FF
+
+[Bandana - Everyone Can Equip It]
+8006986A FFFF
+
+[Barbut - Can Be Equipped/Used Almost Everywhere]
+300699ED 00FF
+
+[Barbut - Everyone Can Equip It]
+800699E4 FFFF
+
+[Barette - Can Be Equipped/Used Almost Everywhere]
+30069F8D 00FF
+
+[Barette - Everyone Can Equip It]
+80069F84 FFFF
+
+[Battle Boots - Can Be Equipped/Used Almost Everywhere]
+30069E01 00FF
+
+[Battle Boots - Everyone Can Equip It]
+80069DF8 FFFF
+
+[Bistro Fork - Can Be Equipped/Used Almost Everywhere]
+300695FD 00FF
+
+[Bistro Fork - Everyone Can Equip It]
+800695F4 FFFF
+
+[Black Belt - Can Be Equipped/Used Almost Everywhere]
+30069E49 00FF
+
+[Black Belt - Everyone Can Equip It]
+80069E40 FFFF
+
+[Black Hood - Can Be Equipped/Used Almost Everywhere]
+30069903 00FF
+
+[Black Hood - Everyone Can Equip It]
+800698FA FFFF
+
+[Black Robe - Can Be Equipped/Used Almost Everywhere]
+30069C51 00FF
+
+[Black Robe - Everyone Can Equip It]
+80069C48 FFFF
+
+[Blood Sword - Can Be Equipped/Used Almost Everywhere]
+3006917D 00FF
+
+[Blood Sword - Everyone Can Equip It]
+80069174 FFFF
+
+[Bone Wrist - Can Be Equipped/Used Almost Everywhere]
+3006968D 00FF
+
+[Bone Wrist - Everyone Can Equip It]
+80069684 FFFF
+
+[Bracer - Can Be Equipped/Used Almost Everywhere]
+30069741 00FF
+
+[Bracer - Everyone Can Equip It]
+80069738 FFFF
+
+[Brave Suit - Can Be Equipped/Used Almost Everywhere]
+30069BE5 00FF
+
+[Brave Suit - Everyone Can Equip It]
+80069BDC FFFF
+
+[Brigandine - Can Be Equipped/Used Almost Everywhere]
+30069B43 00FF
+
+[Brigandine - Everyone Can Equip It]
+80069B3A FFFF
+
+[Broad Sword - Can Be Equipped/Used Almost Everywhere]
+30069147 00FF
+
+[Broad Sword - Everyone Can Equip It]
+8006913E FFFF
+
+[Bronze Armor - Can Be Equipped/Used Almost Everywhere]
+30069C99 00FF
+
+[Bronze Armor - Everyone Can Equip It]
+80069C90 FFFF
+
+[Bronze Gloves - Can Be Equipped/Used Almost Everywhere]
+30069753 00FF
+
+[Bronze Gloves - Everyone Can Equip It]
+8006974A FFFF
+
+[Bronze Helm - Can Be Equipped/Used Almost Everywhere]
+300699C9 00FF
+
+[Bronze Helm - Everyone Can Equip It]
+800699C0 FFFF
+
+[Bronze Vest - Can Be Equipped/Used Almost Everywhere]
+30069AD7 00FF
+
+[Bronze Vest - Everyone Can Equip It]
+80069ACE FFFF
+
+[Butterfly Sword - Can Be Equipped/Used Almost Everywhere]
+300690A5 00FF
+
+[Butterfly Sword - Everyone Can Equip It]
+8006909C FFFF
+
+[Cachusha - Can Be Equipped/Used Almost Everywhere]
+30069F7B 00FF
+
+[Cachusha - Everyone Can Equip It]
+80069F72 FFFF
+
+[Carabini Mail - Can Be Equipped/Used Almost Everywhere]
+30069D4D 00FF
+
+[Carabini Mail - Everyone Can Equip It]
+80069D44 FFFF
+
+[Card Set 1 Arrows On All Sides - Card 1]
+3008324F 00FF
+
+[Card Set 1 Arrows On All Sides - Card 2]
+30083255 00FF
+
+[Card Set 1 Arrows On All Sides - Card 3]
+3008325B 00FF
+
+[Card Set 1 Arrows On All Sides - Card 4]
+30083261 00FF
+
+[Card Set 1 Arrows On All Sides - Card 5]
+30083267 00FF
+
+[Card Set 1 Arrows On All Sides - Card 6]
+3008326D 00FF
+
+[Card Set 1 Arrows On All Sides - Card 7]
+30083273 00FF
+
+[Card Set 1 Arrows On All Sides - Card 8]
+30083279 00FF
+
+[Card Set 1 Arrows On All Sides - Card 9]
+3008327F 00FF
+
+[Card Set 1 Arrows On All Sides - Card 10]
+30083285 00FF
+
+[Card Set 1 Arrows On All Sides - Card 11]
+3008328B 00FF
+
+[Card Set 1 Arrows On All Sides - Card 12]
+30083291 00FF
+
+[Card Set 1 Arrows On All Sides - Card 13]
+30083297 00FF
+
+[Card Set 1 Arrows On All Sides - Card 14]
+3008329D 00FF
+
+[Card Set 1 Arrows On All Sides - Card 15]
+300832A3 00FF
+
+[Card Set 1 Arrows On All Sides - Card 16]
+300832A9 00FF
+
+[Card Set 1 Arrows On All Sides - Card 17]
+300832AF 00FF
+
+[Card Set 1 Arrows On All Sides - Card 18]
+300832B5 00FF
+
+[Card Set 1 Arrows On All Sides - Card 19]
+300832BB 00FF
+
+[Card Set 1 Arrows On All Sides - Card 20]
+300832C1 00FF
+
+[Card Set 1 Arrows On All Sides - Card 21]
+300832C7 00FF
+
+[Card Set 1 Arrows On All Sides - Card 22]
+300832CD 00FF
+
+[Card Set 1 Arrows On All Sides - Card 23]
+300832D3 00FF
+
+[Card Set 1 Arrows On All Sides - Card 24]
+300832D9 00FF
+
+[Card Set 1 Arrows On All Sides - Card 25]
+300832DF 00FF
+
+[Card Set 1 Arrows On All Sides - Card 26]
+300832E5 00FF
+
+[Card Set 1 Arrows On All Sides - Card 27]
+300832EB 00FF
+
+[Card Set 1 Arrows On All Sides - Card 28]
+300832F1 00FF
+
+[Card Set 1 Arrows On All Sides - Card 29]
+300832F7 00FF
+
+[Card Set 1 Arrows On All Sides - Card 30]
+300832FD 00FF
+
+[Card Set 1 Arrows On All Sides - Card 31]
+30083303 00FF
+
+[Card Set 1 Arrows On All Sides - Card 32]
+30083309 00FF
+
+[Card Set 1 Arrows On All Sides - Card 33]
+3008330F 00FF
+
+[Card Set 1 Arrows On All Sides - Card 34]
+30083315 00FF
+
+[Card Set 1 Arrows On All Sides - Card 35]
+3008331B 00FF
+
+[Card Set 1 Arrows On All Sides - Card 36]
+30083321 00FF
+
+[Card Set 1 Arrows On All Sides - Card 37]
+30083327 00FF
+
+[Card Set 1 Arrows On All Sides - Card 38]
+3008332D 00FF
+
+[Card Set 1 Arrows On All Sides - Card 39]
+30083333 00FF
+
+[Card Set 1 Arrows On All Sides - Card 40]
+30083339 00FF
+
+[Card Set 1 Arrows On All Sides - Card 41]
+3008333F 00FF
+
+[Card Set 1 Arrows On All Sides - Card 42]
+30083345 00FF
+
+[Card Set 1 Arrows On All Sides - Card 43]
+3008334B 00FF
+
+[Card Set 1 Arrows On All Sides - Card 44]
+30083351 00FF
+
+[Card Set 1 Arrows On All Sides - Card 45]
+30083357 00FF
+
+[Card Set 1 Arrows On All Sides - Card 46]
+3008335D 00FF
+
+[Card Set 1 Arrows On All Sides - Card 47]
+30083363 00FF
+
+[Card Set 1 Arrows On All Sides - Card 48]
+30083369 00FF
+
+[Card Set 1 Arrows On All Sides - Card 49]
+3008336F 00FF
+
+[Card Set 1 Arrows On All Sides - Card 50]
+30083375 00FF
+
+[Card Set 1 Arrows On All Sides - Card 51]
+3008337B 00FF
+
+[Card Set 1 Arrows On All Sides - Card 52]
+30083381 00FF
+
+[Card Set 1 Arrows On All Sides - Card 53]
+30083387 00FF
+
+[Card Set 1 Arrows On All Sides - Card 54]
+3008338D 00FF
+
+[Card Set 1 Arrows On All Sides - Card 55]
+30083393 00FF
+
+[Card Set 1 Arrows On All Sides - Card 56]
+30083399 00FF
+
+[Card Set 1 Arrows On All Sides - Card 57]
+3008339F 00FF
+
+[Card Set 1 Arrows On All Sides - Card 58]
+300833A5 00FF
+
+[Card Set 1 Arrows On All Sides - Card 59]
+300833AB 00FF
+
+[Card Set 1 Arrows On All Sides - Card 60]
+300833B1 00FF
+
+[Card Set 1 Arrows On All Sides - Card 61]
+300833B7 00FF
+
+[Card Set 1 Arrows On All Sides - Card 62]
+300833BD 00FF
+
+[Card Set 1 Arrows On All Sides - Card 63]
+300833C3 00FF
+
+[Card Set 1 Arrows On All Sides - Card 64]
+300833C9 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 1]
+30083250 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 2]
+30083256 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 3]
+3008325C 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 4]
+30083262 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 5]
+30083268 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 6]
+3008326E 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 7]
+30083274 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 8]
+3008327A 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 9]
+30083280 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 10]
+30083286 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 11]
+3008328C 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 12]
+30083292 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 13]
+30083298 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 14]
+3008329E 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 15]
+300832A4 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 16]
+300832AA 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 17]
+300832B0 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 18]
+300832B6 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 19]
+300832BC 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 20]
+300832C2 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 21]
+300832C8 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 22]
+300832CE 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 23]
+300832D4 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 24]
+300832DA 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 25]
+300832E0 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 26]
+300832E6 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 27]
+300832EC 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 28]
+300832F2 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 29]
+300832F8 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 30]
+300832FE 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 31]
+30083304 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 32]
+3008330A 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 33]
+30083310 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 34]
+30083316 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 35]
+3008331C 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 36]
+30083322 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 37]
+30083328 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 38]
+3008332E 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 39]
+30083334 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 40]
+3008333A 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 41]
+30083340 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 42]
+30083346 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 43]
+3008334C 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 44]
+30083352 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 45]
+30083358 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 46]
+3008335E 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 47]
+30083364 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 48]
+3008336A 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 49]
+30083370 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 50]
+30083376 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 51]
+3008337C 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 52]
+30083382 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 53]
+30083388 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 54]
+3008338E 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 55]
+30083394 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 56]
+3008339A 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 57]
+300833A0 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 58]
+300833A6 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 59]
+300833AC 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 60]
+300833B2 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 61]
+300833B8 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 62]
+300833BE 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 63]
+300833C4 00FF
+
+[Card Set 1 Codes - Max Attack Power - Card 64]
+300833CA 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 1]
+30083253 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 2]
+30083259 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 3]
+3008325F 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 4]
+30083265 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 5]
+3008326B 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 6]
+30083271 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 7]
+30083277 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 8]
+3008327D 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 9]
+30083283 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 10]
+30083289 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 11]
+3008328F 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 12]
+30083295 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 13]
+3008329B 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 14]
+300832A1 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 15]
+300832A7 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 16]
+300832AD 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 17]
+300832B3 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 18]
+300832B9 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 19]
+300832BF 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 20]
+300832C5 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 21]
+300832CB 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 22]
+300832D1 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 23]
+300832D7 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 24]
+300832DD 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 25]
+300832E3 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 26]
+300832E9 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 27]
+300832EF 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 28]
+300832F5 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 29]
+300832FB 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 30]
+30083301 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 31]
+30083307 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 32]
+3008330D 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 33]
+30083313 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 34]
+30083319 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 35]
+3008331F 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 36]
+30083325 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 37]
+3008332B 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 38]
+30083331 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 39]
+30083337 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 40]
+3008333D 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 41]
+30083343 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 42]
+30083349 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 43]
+3008334F 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 44]
+30083355 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 45]
+3008335B 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 46]
+30083361 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 47]
+30083367 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 48]
+3008336D 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 49]
+30083373 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 50]
+30083379 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 51]
+3008337F 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 52]
+30083385 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 53]
+3008338B 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 54]
+30083391 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 55]
+30083397 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 56]
+3008339D 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 57]
+300833A3 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 58]
+300833A9 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 59]
+300833AF 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 60]
+300833B5 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 61]
+300833BB 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 62]
+300833C1 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 63]
+300833C7 00FF
+
+[Card Set 1 Codes - Max Magical Defense - Card 64]
+300833CD 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 1]
+30083252 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 2]
+30083258 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 3]
+3008325E 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 4]
+30083264 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 5]
+3008326A 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 6]
+30083270 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 7]
+30083276 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 8]
+3008327C 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 9]
+30083282 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 10]
+30083288 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 11]
+3008328E 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 12]
+30083294 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 13]
+3008329A 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 14]
+300832A0 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 15]
+300832A6 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 16]
+300832AC 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 17]
+300832B2 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 18]
+300832B8 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 19]
+300832BE 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 20]
+300832C4 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 21]
+300832CA 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 22]
+300832D0 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 23]
+300832D6 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 24]
+300832DC 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 25]
+300832E2 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 26]
+300832E8 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 27]
+300832EE 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 28]
+300832F4 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 29]
+300832FA 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 30]
+30083300 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 31]
+30083306 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 32]
+3008330C 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 33]
+30083312 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 34]
+30083318 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 35]
+3008331E 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 36]
+30083324 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 37]
+3008332A 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 38]
+30083330 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 39]
+30083336 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 40]
+3008333C 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 41]
+30083342 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 42]
+30083348 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 43]
+3008334E 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 44]
+30083354 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 45]
+3008335A 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 46]
+30083360 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 47]
+30083366 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 48]
+3008336C 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 49]
+30083372 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 50]
+30083378 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 51]
+3008337E 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 52]
+30083384 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 53]
+3008338A 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 54]
+30083390 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 55]
+30083396 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 56]
+3008339C 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 57]
+300833A2 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 58]
+300833A8 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 59]
+300833AE 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 60]
+300833B4 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 61]
+300833BA 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 62]
+300833C0 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 63]
+300833C6 00FF
+
+[Card Set 1 Codes - Max Physical Defense - Card 64]
+300833CC 00FF
+
+[Card Set 2 Arrows On All Sides - Card 43]
+300833CF 00FF
+
+[Card Set 2 Arrows On All Sides - Card 44]
+300833D5 00FF
+
+[Card Set 2 Arrows On All Sides - Card 45]
+300833DB 00FF
+
+[Card Set 2 Arrows On All Sides - Card 46]
+300833E1 00FF
+
+[Card Set 2 Arrows On All Sides - Card 47]
+300833E7 00FF
+
+[Card Set 2 Arrows On All Sides - Card 48]
+300833ED 00FF
+
+[Card Set 2 Arrows On All Sides - Card 49]
+300833F3 00FF
+
+[Card Set 2 Arrows On All Sides - Card 50]
+300833F9 00FF
+
+[Card Set 2 Arrows On All Sides - Card 51]
+300833FF 00FF
+
+[Card Set 2 Arrows On All Sides - Card 52]
+30083405 00FF
+
+[Card Set 2 Arrows On All Sides - Card 53]
+3008340B 00FF
+
+[Card Set 2 Arrows On All Sides - Card 54]
+30083411 00FF
+
+[Card Set 2 Arrows On All Sides - Card 55]
+30083417 00FF
+
+[Card Set 2 Arrows On All Sides - Card 56]
+3008341D 00FF
+
+[Card Set 2 Arrows On All Sides - Card 57]
+30083423 00FF
+
+[Card Set 2 Arrows On All Sides - Card 58]
+30083429 00FF
+
+[Card Set 2 Arrows On All Sides - Card 59]
+3008342F 00FF
+
+[Card Set 2 Arrows On All Sides - Card 60]
+30083435 00FF
+
+[Card Set 2 Arrows On All Sides - Card 61]
+3008343B 00FF
+
+[Card Set 2 Arrows On All Sides - Card 62]
+30083441 00FF
+
+[Card Set 2 Arrows On All Sides - Card 63]
+30083447 00FF
+
+[Card Set 2 Arrows On All Sides - Card 64]
+3008344D 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 43]
+300833D0 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 44]
+300833D6 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 45]
+300833DC 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 46]
+300833E2 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 47]
+300833E8 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 48]
+300833EE 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 49]
+300833F4 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 50]
+300833FA 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 51]
+30083400 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 52]
+30083406 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 53]
+3008340C 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 54]
+30083412 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 55]
+30083418 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 56]
+3008341E 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 57]
+30083424 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 58]
+3008342A 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 59]
+30083430 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 60]
+30083436 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 61]
+3008343C 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 62]
+30083442 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 63]
+30083448 00FF
+
+[Card Set 2 Codes - Max Attack Power - Card 64]
+3008344E 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 43]
+300833D3 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 44]
+300833D9 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 45]
+300833DF 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 46]
+300833E5 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 47]
+300833EB 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 48]
+300833F1 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 49]
+300833F7 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 50]
+300833FD 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 51]
+30083403 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 52]
+30083409 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 53]
+3008340F 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 54]
+30083415 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 55]
+3008341B 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 56]
+30083421 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 57]
+30083427 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 58]
+3008342D 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 59]
+30083433 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 60]
+30083439 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 61]
+3008343F 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 62]
+30083445 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 63]
+3008344B 00FF
+
+[Card Set 2 Codes - Max Magical Defense - Card 64]
+30083451 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 43]
+300833D2 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 44]
+300833D8 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 45]
+300833DE 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 46]
+300833E4 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 47]
+300833EA 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 48]
+300833F0 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 49]
+300833F6 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 50]
+300833FC 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 51]
+30083402 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 52]
+30083408 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 53]
+3008340E 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 54]
+30083414 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 55]
+3008341A 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 56]
+30083420 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 57]
+30083426 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 58]
+3008342C 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 59]
+30083432 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 60]
+30083438 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 61]
+3008343E 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 62]
+30083444 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 63]
+3008344A 00FF
+
+[Card Set 2 Codes - Max Physical Defense - Card 64]
+30083450 00FF
+
+[Cat's Claw - Can Be Equipped/Used Almost Everywhere]
+30069309 00FF
+
+[Cat's Claw - Everyone Can Equip It]
+80069300 FFFF
+
+[Chain Mail - Can Be Equipped/Used Almost Everywhere]
+30069CBD 00FF
+
+[Chain Mail - Everyone Can Equip It]
+80069CB4 FFFF
+
+[Chain Plate - Can Be Equipped/Used Almost Everywhere]
+30069AE9 00FF
+
+[Chain Plate - Everyone Can Equip It]
+80069AE0 FFFF
+
+[Character 1 - ATS Meter Always Full]
+D01044B8 0100
+80108F28 12C0
+
+[Character 1 - Always In Trance Mode]
+D01044B8 0100
+80108F38 4000
+D01044B8 0100
+80108F74 21FF
+
+[Character 1 - Infinite HP]
+D01044B8 0100
+80108F24 270F
+D01044B8 0100
+80098668 270F
+
+[Character 1 - Infinite MP]
+D01044B8 0100
+80108F26 270F
+D01044B8 0100
+8009866E 270F
+
+[Character 1 - Super Status]
+D01044B8 0100
+80108F36 20EC
+D01044B8 0100
+80108F38 4000
+
+[Character 2 - ATS Meter Always Full]
+D01044B8 0100
+80108FF8 1400
+
+[Character 2 - Always In Trance Mode]
+D01044B8 0100
+80109008 4000
+D01044B8 0100
+80109044 21FF
+
+[Character 2 - Infinite HP]
+D01044B8 0100
+80108FF4 270F
+D01044B8 0100
+80098B10 270F
+
+[Character 2 - Infinite MP]
+D01044B8 0100
+80108FF6 270F
+D01044B8 0100
+80098B16 270F
+
+[Character 2 - Super Status]
+D01044B8 0100
+80109006 20EC
+D01044B8 0100
+80109008 4000
+
+[Character 3 - ATS Meter Always Full]
+D01044B8 0100
+801090C8 1540
+
+[Character 3 - Always In Trance Mode]
+D01044B8 0100
+801090D8 4000
+D01044B8 0100
+80109114 21FF
+
+[Character 3 - Infinite HP]
+D01044B8 0100
+801090C4 270F
+D01044B8 0100
+80098FB8 270F
+
+[Character 3 - Infinite MP]
+D01044B8 0100
+801090C6 270F
+D01044B8 0100
+80098FBE 270F
+
+[Character 3 - Super Status]
+D01044B8 0100
+801090D6 20EC
+D01044B8 0100
+801090D8 4000
+
+[Character 4 - ATS Meter Always Full]
+D01044B8 0100
+80109198 17C0
+
+[Character 4 - Always In Trance Mode]
+D01044B8 0100
+801091A8 4000
+D01044B8 0100
+801091E4 21FF
+
+[Character 4 - Infinite HP]
+D01044B8 0100
+80109194 270F
+D01044B8 0100
+80099460 270F
+
+[Character 4 - Infinite MP]
+D01044B8 0100
+80109196 270F
+D01044B8 0100
+80099466 270F
+
+[Character 4 - Super Status]
+D01044B8 0100
+801091A6 20EC
+D01044B8 0100
+801091A8 4000
+
+[Chimera Armlet - Can Be Equipped/Used Almost Everywhere]
+300696C3 00FF
+
+[Chimera Armlet - Everyone Can Equip It]
+800696BA FFFF
+
+[Chocobo - Able To Walk Backwards]
+800780DE 0D33
+
+[Chocobo - Moon Walk Mode]
+800780DE 0533
+
+[Circlet - Can Be Equipped/Used Almost Everywhere]
+300699A5 00FF
+
+[Circlet - Everyone Can Equip It]
+8006999C FFFF
+
+[Coral Ring - Can Be Equipped/Used Almost Everywhere]
+30069EA3 00FF
+
+[Coral Ring - Everyone Can Equip It]
+80069E9A FFFF
+
+[Coral Sword - Can Be Equipped/Used Almost Everywhere]
+300691A1 00FF
+
+[Coral Sword - Everyone Can Equip It]
+80069198 FFFF
+
+[Coronet - Can Be Equipped/Used Almost Everywhere]
+30069939 00FF
+
+[Coronet - Everyone Can Equip It]
+80069930 FFFF
+
+[Cotton Robe - Can Be Equipped/Used Almost Everywhere]
+30069BF7 00FF
+
+[Cotton Robe - Everyone Can Equip It]
+80069BEE FFFF
+
+[Cross Helm - Can Be Equipped/Used Almost Everywhere]
+30069A23 00FF
+
+[Cross Helm - Everyone Can Equip It]
+80069A1A FFFF
+
+[Cypress Pile - Can Be Equipped/Used Almost Everywhere]
+3006956D 00FF
+
+[Cypress Pile - Everyone Can Equip It]
+80069564 FFFF
+
+[Dagger - Can Be Equipped/Used Almost Everywhere]
+30069039 00FF
+
+[Dagger - Everyone Can Equip It]
+80069030 FFFF
+
+[Dark Gear - Can Be Equipped/Used Almost Everywhere]
+30069BC1 00FF
+
+[Dark Gear - Everyone Can Equip It]
+80069BB8 FFFF
+
+[Dark Hat - Can Be Equipped/Used Almost Everywhere]
+300698DF 00FF
+
+[Dark Hat - Everyone Can Equip It]
+800698D6 FFFF
+
+[Dark Matter - Can Be Equipped/Used Almost Everywhere]
+3006A1BB 00FF
+
+[Dark Matter - Everyone Can Equip It]
+8006A1B2 FFFF
+
+[Dead Pepper - Can Be Equipped/Used Almost Everywhere]
+3006A1DF 00FF
+
+[Dead Pepper - Everyone Can Equip It]
+8006A1D6 FFFF
+
+[Defender - Can Be Equipped/Used Almost Everywhere]
+300691E9 00FF
+
+[Defender - Everyone Can Equip It]
+800691E0 FFFF
+
+[Defense Gloves - Can Be Equipped/Used Almost Everywhere]
+300697BF 00FF
+
+[Defense Gloves - Everyone Can Equip It]
+800697B6 FFFF
+
+[Demon's Mail - Can Be Equipped/Used Almost Everywhere]
+30069D17 00FF
+
+[Demon's Mail - Everyone Can Equip It]
+80069D0E FFFF
+
+[Demon's Vest - Can Be Equipped/Used Almost Everywhere]
+30069B8B 00FF
+
+[Demon's Vest - Everyone Can Equip It]
+80069B82 FFFF
+
+[Desert Boots - Can Be Equipped/Used Almost Everywhere]
+30069DA7 00FF
+
+[Desert Boots - Everyone Can Equip It]
+80069D9E FFFF
+
+[Diamond Armor - Can Be Equipped/Used Almost Everywhere]
+30069D29 00FF
+
+[Diamond Armor - Everyone Can Equip It]
+80069D20 FFFF
+
+[Diamond - Can Be Equipped/Used Almost Everywhere]
+3006A01D 00FF
+
+[Diamond - Everyone Can Equip It]
+8006A014 FFFF
+
+[Diamond Gloves - Can Be Equipped/Used Almost Everywhere]
+3006979B 00FF
+
+[Diamond Gloves - Everyone Can Equip It]
+80069792 FFFF
+
+[Diamond Helm - Can Be Equipped/Used Almost Everywhere]
+30069A35 00FF
+
+[Diamond Helm - Everyone Can Equip It]
+80069A2C FFFF
+
+[Diamond Sword - Can Be Equipped/Used Almost Everywhere]
+300691B3 00FF
+
+[Diamond Sword - Everyone Can Equip It]
+800691AA FFFF
+
+[Dragon Mail - Can Be Equipped/Used Almost Everywhere]
+30069D5F 00FF
+
+[Dragon Mail - Everyone Can Equip It]
+80069D56 FFFF
+
+[Dragon Wrist - Can Be Equipped/Used Almost Everywhere]
+3006971D 00FF
+
+[Dragon Wrist - Everyone Can Equip It]
+80069714 FFFF
+
+[Dragon's Claws - Can Be Equipped/Used Almost Everywhere]
+30069351 00FF
+
+[Dragon's Claws - Everyone Can Equip It]
+80069348 FFFF
+
+[Dragon's Hair - Can Be Equipped/Used Almost Everywhere]
+300692F7 00FF
+
+[Dragon's Hair - Everyone Can Equip It]
+800692EE FFFF
+
+[Duel Claws - Can Be Equipped/Used Almost Everywhere]
+30069399 00FF
+
+[Duel Claws - Everyone Can Equip It]
+80069390 FFFF
+
+[Echo Screen - Can Be Equipped/Used Almost Everywhere]
+3006A119 00FF
+
+[Echo Screen - Everyone Can Equip It]
+8006A110 FFFF
+
+[Egoist's Armlet - Can Be Equipped/Used Almost Everywhere]
+300696D5 00FF
+
+[Egoist's Armlet - Everyone Can Equip It]
+800696CC FFFF
+
+[Elixir - Can Be Equipped/Used Almost Everywhere]
+3006A0F5 00FF
+
+[Elixir - Everyone Can Equip It]
+8006A0EC FFFF
+
+[Emerald - Can Be Equipped/Used Almost Everywhere]
+3006A02F 00FF
+
+[Emerald - Everyone Can Equip It]
+8006A026 FFFF
+
+[Enemy 1 - No HP-Instant Death]
+D01044B8 0100
+80109264 0000
+
+[Enemy 1 - No MP]
+D01044B8 0100
+80109266 0000
+
+[Enemy 1 - Weak Against All Elements]
+D01044B8 0100
+801092AE FFFF
+
+[Enemy 2 - No HP-Instant Death]
+D01044B8 0100
+80109334 0000
+
+[Enemy 2 - No MP]
+D01044B8 0100
+80109336 0000
+
+[Enemy 2 - Weak Against All Elements]
+D01044B8 0100
+8010937E FFFF
+
+[Enemy 3 - No HP-Instant Death]
+D01044B8 0100
+80109404 0000
+
+[Enemy 3 - No MP]
+D01044B8 0100
+80109406 0000
+
+[Enemy 3 - Weak Against All Elements]
+D01044B8 0100
+8010944E FFFF
+
+[Enemy 4 - No HP-Instant Death]
+D00F11B8 0001
+801094D4 0000
+
+[Enemy 4 - No MP]
+D00F11B8 0001
+801094D6 0000
+
+[Enemy 4 - Weak Against All Elements]
+D00F11B8 0001
+8010951E FFFF
+
+[Enemy 5 - No HP-Instant Death]
+D00F11B8 0001
+801095A4 0000
+
+[Enemy 5 - No MP]
+D00F11B8 0001
+801095A6 0000
+
+[Enemy 5 - Weak Against All Elements]
+D00F11B8 0001
+801095EE FFFF
+
+[Equipment - All Abilities Active (Cheat Device 2.2 or Higher Needed!)]
+50000B02 0000
+8008B5D6 FFFF
+
+[Equipment - Max HP Enchancement Code]
+8008B588 FFFF
+
+[Equipment - Max MP Enchancement Code]
+8008B58A FFFF
+
+[Equipment - Max Stats Enchancement Code]
+8008B58C 6363
+8008B58E 6363
+
+[Equipment - Cinna / Quina - Max Trance Meter When Active]
+3008B57C 00FF
+
+[Equipment - Blank / Amarant - Max Trance Meter When Active]
+3008B69C 00FF
+
+[Ether - Can Be Equipped/Used Almost Everywhere]
+3006A0E3 00FF
+
+[Ether - Everyone Can Equip It]
+8006A0DA FFFF
+
+[Excalibur - Can Be Equipped/Used Almost Everywhere]
+3006921F 00FF
+
+[Excalibur - Everyone Can Equip It]
+80069216 FFFF
+
+[Excalibur II - Can Be Equipped/Used Almost Everywhere]
+30069243 00FF
+
+[Excalibur II - Everyone Can Equip It]
+8006923A FFFF
+
+[Exploda - Can Be Equipped/Used Almost Everywhere]
+300690C9 00FF
+
+[Exploda - Everyone Can Equip It]
+800690C0 FFFF
+
+[Extension - Can Be Equipped/Used Almost Everywhere]
+30069F9F 00FF
+
+[Extension - Everyone Can Equip It]
+80069F96 FFFF
+
+[Eye Drops - Can Be Equipped/Used Almost Everywhere]
+3006A14F 00FF
+
+[Eye Drops - Everyone Can Equip It]
+8006A146 FFFF
+
+[Fairy Earrings - Can Be Equipped/Used Almost Everywhere]
+30069F33 00FF
+
+[Fairy Earrings - Everyone Can Equip It]
+80069F2A FFFF
+
+[Fairy Flute - Can Be Equipped/Used Almost Everywhere]
+300694CB 00FF
+
+[Fairy Flute - Everyone Can Equip It]
+800694C2 FFFF
+
+[Fast ATB's In Battle - Amarant]
+3008B699 00FD
+
+[Fast ATB's In Battle - Eiko]
+3008B609 00FE
+
+[Fast ATB's In Battle - Freya]
+3008B4E9 00FA
+
+[Fast ATB's In Battle - Garnet]
+3008B3C9 00F9
+
+[Fast ATB's In Battle - Quina]
+3008B579 00FC
+
+[Fast ATB's In Battle - Steiner]
+3008B459 00FF
+
+[Fast ATB's In Battle - Vivi]
+3008B339 00FB
+
+[Fast ATB's In Battle - Zidane]
+3008B2A9 00F7
+
+[Feather Boots - Can Be Equipped/Used Almost Everywhere]
+30069DEF 00FF
+
+[Feather Boots - Everyone Can Equip It]
+80069DE6 FFFF
+
+[Feather Hat - Can Be Equipped/Used Almost Everywhere]
+3006982B 00FF
+
+[Feather Hat - Everyone Can Equip It]
+80069822 FFFF
+
+[Flame Saber - Can Be Equipped/Used Almost Everywhere]
+300691C5 00FF
+
+[Flame Saber - Everyone Can Equip It]
+800691BC FFFF
+
+[Flame Staff - Can Be Equipped/Used Almost Everywhere]
+30069525 00FF
+
+[Flame Staff - Everyone Can Equip It]
+8006951C FFFF
+
+[Flash Hat - Can Be Equipped/Used Almost Everywhere]
+3006994B 00FF
+
+[Flash Hat - Everyone Can Equip It]
+80069942 FFFF
+
+[FMV Modifiers - No Background Music]
+8007F85C 0000
+8007F87A 0000
+
+[Fork - Can Be Equipped/Used Almost Everywhere]
+300695B5 00FF
+
+[Fork - Everyone Can Equip It]
+800695AC FFFF
+
+[Gaia Gear - Can Be Equipped/Used Almost Everywhere]
+30069B79 00FF
+
+[Gaia Gear - Everyone Can Equip It]
+80069B70 FFFF
+
+[Garnet - Can Be Equipped/Used Almost Everywhere]
+30069FE7 00FF
+
+[Garnet - Everyone Can Equip It]
+80069FDE FFFF
+
+[Gastro Fork - Can Be Equipped/Used Almost Everywhere]
+3006960F 00FF
+
+[Gastro Fork - Everyone Can Equip It]
+80069606 FFFF
+
+[Gauntlets - Can Be Equipped/Used Almost Everywhere]
+300697F5 00FF
+
+[Gauntlets - Everyone Can Equip It]
+800697EC FFFF
+
+[Genji Armor - Can Be Equipped/Used Almost Everywhere]
+30069D71 00FF
+
+[Genji Armor - Everyone Can Equip It]
+80069D68 FFFF
+
+[Genji Gloves - Can Be Equipped/Used Almost Everywhere]
+300697D1 00FF
+
+[Genji Gloves - Everyone Can Equip It]
+800697C8 FFFF
+
+[Genji Helmet - Can Be Equipped/Used Almost Everywhere]
+30069A6B 00FF
+
+[Genji Helmet - Everyone Can Equip It]
+80069A62 FFFF
+
+[Germinas Boots - Can Be Equipped/Used Almost Everywhere]
+30069DCB 00FF
+
+[Germinas Boots - Everyone Can Equip It]
+80069DC2 FFFF
+
+[Gladius - Can Be Equipped/Used Almost Everywhere]
+3006906F 00FF
+
+[Gladius - Everyone Can Equip It]
+80069066 FFFF
+
+[Glass Armlet - Can Be Equipped/Used Almost Everywhere]
+3006967B 00FF
+
+[Glass Armlet - Everyone Can Equip It]
+80069672 FFFF
+
+[Glass Buckle - Can Be Equipped/Used Almost Everywhere]
+30069E5B 00FF
+
+[Glass Buckle - Everyone Can Equip It]
+80069E52 FFFF
+
+[Glutton's Robe - Can Be Equipped/Used Almost Everywhere]
+30069C2D 00FF
+
+[Glutton's Robe - Everyone Can Equip It]
+80069C24 FFFF
+
+[Gold Armor - Can Be Equipped/Used Almost Everywhere]
+30069CF3 00FF
+
+[Gold Armor - Everyone Can Equip It]
+80069CEA FFFF
+
+[Gold Choker - Can Be Equipped/Used Almost Everywhere]
+30069F21 00FF
+
+[Gold Choker - Everyone Can Equip It]
+80069F18 FFFF
+
+[Gold Helm - Can Be Equipped/Used Almost Everywhere]
+30069A11 00FF
+
+[Gold Helm - Everyone Can Equip It]
+80069A08 FFFF
+
+[Golden Hairpin - Can Be Equipped/Used Almost Everywhere]
+30069927 00FF
+
+[Golden Hairpin - Everyone Can Equip It]
+8006991E FFFF
+
+[Golden Skullcap - Can Be Equipped/Used Almost Everywhere]
+30069993 00FF
+
+[Golden Skullcap - Everyone Can Equip It]
+8006998A FFFF
+
+[Golem's Flute - Can Be Equipped/Used Almost Everywhere]
+300694A7 00FF
+
+[Golem's Flute - Everyone Can Equip It]
+8006949E FFFF
+
+[Grand Armor - Can Be Equipped/Used Almost Everywhere]
+30069D95 00FF
+
+[Grand Armor - Everyone Can Equip It]
+80069D8C FFFF
+
+[Grand Helm - Can Be Equipped/Used Almost Everywhere]
+30069A7D 00FF
+
+[Grand Helm - Everyone Can Equip It]
+80069A74 FFFF
+
+[Green Beret - Can Be Equipped/Used Almost Everywhere]
+300698F1 00FF
+
+[Green Beret - Everyone Can Equip It]
+800698E8 FFFF
+
+[Gysahl Greens - Can Be Equipped/Used Almost Everywhere]
+3006A1CD 00FF
+
+[Gysahl Greens - Everyone Can Equip It]
+8006A1C4 FFFF
+
+[Hamelin - Can Be Equipped/Used Almost Everywhere]
+300694DD 00FF
+
+[Hamelin - Everyone Can Equip It]
+800694D4 FFFF
+
+[Hammer - Can Be Equipped/Used Almost Everywhere]
+30069027 00FF
+
+[Hammer - Everyone Can Equip It]
+8006901E FFFF
+
+[Headgear - Can Be Equipped/Used Almost Everywhere]
+3006984F 00FF
+
+[Headgear - Everyone Can Equip It]
+80069846 FFFF
+
+[Healing Rod - Can Be Equipped/Used Almost Everywhere]
+3006945F 00FF
+
+[Healing Rod - Everyone Can Equip It]
+80069456 FFFF
+
+[Heavy Lance - Can Be Equipped/Used Almost Everywhere]
+300692AF 00FF
+
+[Heavy Lance - Everyone Can Equip It]
+800692A6 FFFF
+
+[Hi-Potion - Can Be Equipped/Used Almost Everywhere]
+3006A0D1 00FF
+
+[Hi-Potion - Everyone Can Equip It]
+8006A0C8 FFFF
+
+[High Mage Staff - Can Be Equipped/Used Almost Everywhere]
+30069591 00FF
+
+[High Mage Staff - Everyone Can Equip It]
+80069588 FFFF
+
+[Holy Lance - Can Be Equipped/Used Almost Everywhere]
+300692D3 00FF
+
+[Holy Lance - Everyone Can Equip It]
+800692CA FFFF
+
+[Holy Miter - Can Be Equipped/Used Almost Everywhere]
+30069981 00FF
+
+[Holy Miter - Everyone Can Equip It]
+80069978 FFFF
+
+[Ice Brand - Can Be Equipped/Used Almost Everywhere]
+3006918F 00FF
+
+[Ice Brand - Everyone Can Equip It]
+80069186 FFFF
+
+[Ice Lance - Can Be Equipped/Used Almost Everywhere]
+3006928B 00FF
+
+[Ice Lance - Everyone Can Equip It]
+80069282 FFFF
+
+[Ice Staff - Can Be Equipped/Used Almost Everywhere]
+30069537 00FF
+
+[Ice Staff - Everyone Can Equip It]
+8006952E FFFF
+
+[Bypass Max HP Check In Battle]
+D00BD990 102B
+800BD996 1000
+
+[Iron Helm - Can Be Equipped/Used Almost Everywhere]
+300699DB 00FF
+
+[Iron Helm - Everyone Can Equip It]
+800699D2 FFFF
+
+[Iron Sword - Can Be Equipped/Used Almost Everywhere]
+30069159 00FF
+
+[Iron Sword - Everyone Can Equip It]
+80069150 FFFF
+
+[Jade Armlet - Can Be Equipped/Used Almost Everywhere]
+300696F9 00FF
+
+[Jade Armlet - Everyone Can Equip It]
+800696F0 FFFF
+
+[Javelin - Can Be Equipped/Used Almost Everywhere]
+30069255 00FF
+
+[Javelin - Everyone Can Equip It]
+8006924C FFFF
+
+[Judo Uniform - Can Be Equipped/Used Almost Everywhere]
+30069B55 00FF
+
+[Judo Uniform - Everyone Can Equip It]
+80069B4C FFFF
+
+[Kain's Lance - Can Be Equipped/Used Almost Everywhere]
+300692E5 00FF
+
+[Kain's Lance - Everyone Can Equip It]
+800692DC FFFF
+
+[Kaiser Helm - Can Be Equipped/Used Almost Everywhere]
+30069A59 00FF
+
+[Kaiser Helm - Everyone Can Equip It]
+80069A50 FFFF
+
+[Kaiser Knuckles - Can Be Equipped/Used Almost Everywhere]
+30069387 00FF
+
+[Kaiser Knuckles - Everyone Can Equip It]
+8006937E FFFF
+
+[Lamia's Flute - Can Be Equipped/Used Almost Everywhere]
+300694B9 00FF
+
+[Lamia's Flute - Everyone Can Equip It]
+800694B0 FFFF
+
+[Lamia's Tiara - Can Be Equipped/Used Almost Everywhere]
+30069897 00FF
+
+[Lamia's Tiara - Everyone Can Equip It]
+8006988E FFFF
+
+[Lapis Lazuli - Can Be Equipped/Used Almost Everywhere]
+3006A0AD 00FF
+
+[Lapis Lazuli - Everyone Can Equip It]
+8006A0A4 FFFF
+
+[Leather Hat - Can Be Equipped/Used Almost Everywhere]
+30069807 00FF
+
+[Leather Hat - Everyone Can Equip It]
+800697FE FFFF
+
+[Leather Plate - Can Be Equipped/Used Almost Everywhere]
+30069AC5 00FF
+
+[Leather Plate - Everyone Can Equip It]
+80069ABC FFFF
+
+[Leather Shirt - Can Be Equipped/Used Almost Everywhere]
+30069AA1 00FF
+
+[Leather Shirt - Everyone Can Equip It]
+80069A98 FFFF
+
+[Leather Wrist - Can Be Equipped/Used Almost Everywhere]
+30069669 00FF
+
+[Leather Wrist - Everyone Can Equip It]
+80069660 FFFF
+
+[Light Robe - Can Be Equipped/Used Almost Everywhere]
+30069C63 00FF
+
+[Light Robe - Everyone Can Equip It]
+80069C5A FFFF
+
+[Lightning Staff - Can Be Equipped/Used Almost Everywhere]
+30069549 00FF
+
+[Lightning Staff - Everyone Can Equip It]
+80069540 FFFF
+
+[Linen Cuirass - Can Be Equipped/Used Almost Everywhere]
+30069CAB 00FF
+
+[Linen Cuirass - Everyone Can Equip It]
+80069CA2 FFFF
+
+[Mace of Zeus - Can Be Equipped/Used Almost Everywhere]
+300695A3 00FF
+
+[Mace of Zeus - Everyone Can Equip It]
+8006959A FFFF
+
+[Madain's Ring - Can Be Equipped/Used Almost Everywhere]
+30069E6D 00FF
+
+[Madain's Ring - Everyone Can Equip It]
+80069E64 FFFF
+
+[Mage Masher - Can Be Equipped/Used Almost Everywhere]
+3006904B 00FF
+
+[Mage Masher - Everyone Can Equip It]
+80069042 FFFF
+
+[Mage Staff - Can Be Equipped/Used Almost Everywhere]
+30069513 00FF
+
+[Mage Staff - Everyone Can Equip It]
+8006950A FFFF
+
+[Mage's Hat - Can Be Equipped/Used Almost Everywhere]
+30069885 00FF
+
+[Mage's Hat - Everyone Can Equip It]
+8006987C FFFF
+
+[Magic Armlet - Can Be Equipped/Used Almost Everywhere]
+300696B1 00FF
+
+[Magic Armlet - Everyone Can Equip It]
+800696A8 FFFF
+
+[Magic Racket - Can Be Equipped/Used Almost Everywhere]
+300693E1 00FF
+
+[Magic Racket - Everyone Can Equip It]
+800693D8 FFFF
+
+[Magic Tag - Can Be Equipped/Used Almost Everywhere]
+3006A161 00FF
+
+[Magic Tag - Everyone Can Equip It]
+8006A158 FFFF
+
+[Magician Cloak - Can Be Equipped/Used Almost Everywhere]
+30069B1F 00FF
+
+[Magician Cloak - Everyone Can Equip It]
+80069B16 FFFF
+
+[Magician Robe - Can Be Equipped/Used Almost Everywhere]
+30069C1B 00FF
+
+[Magician Robe - Everyone Can Equip It]
+80069C12 FFFF
+
+[Magician Shoes - Can Be Equipped/Used Almost Everywhere]
+30069DB9 00FF
+
+[Magician Shoes - Everyone Can Equip It]
+80069DB0 FFFF
+
+[Magus Hat - Can Be Equipped/Used Almost Everywhere]
+30069861 00FF
+
+[Magus Hat - Everyone Can Equip It]
+80069858 FFFF
+
+[Maiden Prayer - Can Be Equipped/Used Almost Everywhere]
+30069FC3 00FF
+
+[Maiden Prayer - Everyone Can Equip It]
+80069FBA FFFF
+
+[Mantra Band - Can Be Equipped/Used Almost Everywhere]
+300698CD 00FF
+
+[Mantra Band - Everyone Can Equip It]
+800698C4 FFFF
+
+[Masamune - Can Be Equipped/Used Almost Everywhere]
+30069111 00FF
+
+[Masamune - Everyone Can Equip It]
+80069108 FFFF
+
+[Max Item - Slot 1]
+3008B7C5 0063
+
+[Max Item - Slot 2]
+3008B7C7 0063
+
+[Max Item - Slot 3]
+3008B7C9 0063
+
+[Max Item - Slot 4]
+3008B7CB 0063
+
+[Max Item - Slot 5]
+3008B7CD 0063
+
+[Max Item - Slot 6]
+3008B7CF 0063
+
+[Max Item - Slot 7]
+3008B7D1 0063
+
+[Max Item - Slot 8]
+3008B7D3 0063
+
+[Max Item - Slot 9]
+3008B7D5 0063
+
+[Max Item - Slot 10]
+3008B7D7 0063
+
+[Max Item - Slot 11]
+3008B7D9 0063
+
+[Max Item - Slot 12]
+3008B7DB 0063
+
+[Max Item - Slot 13]
+3008B7DD 0063
+
+[Max Item - Slot 14]
+3008B7DF 0063
+
+[Max Item - Slot 15]
+3008B7E1 0063
+
+[Max Item - Slot 16]
+3008B7E3 0063
+
+[Max Item - Slot 17]
+3008B7E5 0063
+
+[Max Item - Slot 18]
+3008B7E7 0063
+
+[Max Item - Slot 19]
+3008B7E9 0063
+
+[Max Item - Slot 20]
+3008B7EB 0063
+
+[Max Item - Slot 21]
+3008B7ED 0063
+
+[Max Item - Slot 22]
+3008B7EF 0063
+
+[Max Item - Slot 23]
+3008B7F1 0063
+
+[Max Item - Slot 24]
+3008B7F3 0063
+
+[Max Item - Slot 25]
+3008B7F5 0063
+
+[Max Item - Slot 26]
+3008B7F7 0063
+
+[Max Item - Slot 27]
+3008B7F9 0063
+
+[Max Item - Slot 28]
+3008B7FB 0063
+
+[Max Item - Slot 29]
+3008B7FD 0063
+
+[Max Item - Slot 30]
+3008B7FF 0063
+
+[Max Item - Slot 31]
+3008B801 0063
+
+[Max Item - Slot 32]
+3008B803 0063
+
+[Max Item - Slot 33]
+3008B805 0063
+
+[Max Item - Slot 34]
+3008B807 0063
+
+[Max Item - Slot 35]
+3008B809 0063
+
+[Max Item - Slot 36]
+3008B80B 0063
+
+[Max Item - Slot 37]
+3008B80D 0063
+
+[Max Item - Slot 38]
+3008B80F 0063
+
+[Max Item - Slot 39]
+3008B811 0063
+
+[Max Item - Slot 40]
+3008B813 0063
+
+[Max Item - Slot 41]
+3008B815 0063
+
+[Max Item - Slot 42]
+3008B817 0063
+
+[Max Item - Slot 43]
+3008B819 0063
+
+[Max Item - Slot 44]
+3008B81B 0063
+
+[Max Item - Slot 45]
+3008B81D 0063
+
+[Max Item - Slot 46]
+3008B81F 0063
+
+[Max Item - Slot 47]
+3008B821 0063
+
+[Max Item - Slot 48]
+3008B823 0063
+
+[Max Item - Slot 49]
+3008B825 0063
+
+[Max Item - Slot 50]
+3008B827 0063
+
+[Max Item - Slot 51]
+3008B829 0063
+
+[Max Item - Slot 52]
+3008B82B 0063
+
+[Max Item - Slot 53]
+3008B82D 0063
+
+[Max Item - Slot 54]
+3008B82F 0063
+
+[Max Item - Slot 55]
+3008B831 0063
+
+[Max Item - Slot 56]
+3008B833 0063
+
+[Max Item - Slot 57]
+3008B835 0063
+
+[Max Item - Slot 58]
+3008B837 0063
+
+[Max Item - Slot 59]
+3008B839 0063
+
+[Max Item - Slot 60]
+3008B83B 0063
+
+[Max Item - Slot 61]
+3008B83D 0063
+
+[Max Item - Slot 62]
+3008B83F 0063
+
+[Max Item - Slot 63]
+3008B841 0063
+
+[Max Item - Slot 64]
+3008B843 0063
+
+[Max Item - Slot 65]
+3008B845 0063
+
+[Max Item - Slot 66]
+3008B847 0063
+
+[Max Item - Slot 67]
+3008B849 0063
+
+[Max Item - Slot 68]
+3008B84B 0063
+
+[Max Item - Slot 69]
+3008B84D 0063
+
+[Max Item - Slot 70]
+3008B84F 0063
+
+[Max Item - Slot 71]
+3008B851 0063
+
+[Max Item - Slot 72]
+3008B853 0063
+
+[Max Item - Slot 73]
+3008B855 0063
+
+[Max Item - Slot 74]
+3008B857 0063
+
+[Max Item - Slot 75]
+3008B859 0063
+
+[Max Item - Slot 76]
+3008B85B 0063
+
+[Max Item - Slot 77]
+3008B85D 0063
+
+[Max Item - Slot 78]
+3008B85F 0063
+
+[Max Item - Slot 79]
+3008B861 0063
+
+[Max Item - Slot 80]
+3008B863 0063
+
+[Max Item - Slot 81]
+3008B865 0063
+
+[Max Item - Slot 82]
+3008B867 0063
+
+[Max Item - Slot 83]
+3008B869 0063
+
+[Max Item - Slot 84]
+3008B86B 0063
+
+[Max Item - Slot 85]
+3008B86D 0063
+
+[Max Item - Slot 86]
+3008B86F 0063
+
+[Max Item - Slot 87]
+3008B871 0063
+
+[Max Item - Slot 88]
+3008B873 0063
+
+[Max Item - Slot 89]
+3008B875 0063
+
+[Max Item - Slot 90]
+3008B877 0063
+
+[Max Item - Slot 91]
+3008B879 0063
+
+[Max Item - Slot 92]
+3008B87B 0063
+
+[Max Item - Slot 93]
+3008B87D 0063
+
+[Max Item - Slot 94]
+3008B87F 0063
+
+[Max Item - Slot 95]
+3008B881 0063
+
+[Max Item - Slot 96]
+3008B883 0063
+
+[Max Item - Slot 97]
+3008B885 0063
+
+[Max Item - Slot 98]
+3008B887 0063
+
+[Max Item - Slot 99]
+3008B889 0063
+
+[Max Item - Slot 100]
+3008B88B 0063
+
+[Max Item - Slot 101]
+3008B88D 0063
+
+[Max Item - Slot 102]
+3008B88F 0063
+
+[Max Item - Slot 103]
+3008B891 0063
+
+[Max Item - Slot 104]
+3008B893 0063
+
+[Max Item - Slot 105]
+3008B895 0063
+
+[Max Item - Slot 106]
+3008B897 0063
+
+[Max Item - Slot 107]
+3008B899 0063
+
+[Max Item - Slot 108]
+3008B89B 0063
+
+[Max Item - Slot 109]
+3008B89D 0063
+
+[Max Item - Slot 110]
+3008B89F 0063
+
+[Max Item - Slot 111]
+3008B8A1 0063
+
+[Max Item - Slot 112]
+3008B8A3 0063
+
+[Max Item - Slot 113]
+3008B8A5 0063
+
+[Max Item - Slot 114]
+3008B8A7 0063
+
+[Max Item - Slot 115]
+3008B8A9 0063
+
+[Max Item - Slot 116]
+3008B8AB 0063
+
+[Max Item - Slot 117]
+3008B8AD 0063
+
+[Max Item - Slot 118]
+3008B8AF 0063
+
+[Max Item - Slot 119]
+3008B8B1 0063
+
+[Max Item - Slot 120]
+3008B8B3 0063
+
+[Max Item - Slot 121]
+3008B8B5 0063
+
+[Max Item - Slot 122]
+3008B8B7 0063
+
+[Max Item - Slot 123]
+3008B8B9 0063
+
+[Max Item - Slot 124]
+3008B8BB 0063
+
+[Max Item - Slot 125]
+3008B8BD 0063
+
+[Max Item - Slot 126]
+3008B8BF 0063
+
+[Max Item - Slot 127]
+3008B8C1 0063
+
+[Max Item - Slot 128]
+3008B8C3 0063
+
+[Max Item - Slot 129]
+3008B8C5 0063
+
+[Max Item - Slot 130]
+3008B8C7 0063
+
+[Max Item - Slot 131]
+3008B8C9 0063
+
+[Max Item - Slot 132]
+3008B8CB 0063
+
+[Max Item - Slot 133]
+3008B8CD 0063
+
+[Max Item - Slot 134]
+3008B8CF 0063
+
+[Max Item - Slot 135]
+3008B8D1 0063
+
+[Max Item - Slot 136]
+3008B8D3 0063
+
+[Max Item - Slot 137]
+3008B8D5 0063
+
+[Max Item - Slot 138]
+3008B8D7 0063
+
+[Max Item - Slot 139]
+3008B8D9 0063
+
+[Max Item - Slot 140]
+3008B8DB 0063
+
+[Max Item - Slot 141]
+3008B8DD 0063
+
+[Max Item - Slot 142]
+3008B8DF 0063
+
+[Max Item - Slot 143]
+3008B8E1 0063
+
+[Max Item - Slot 144]
+3008B8E3 0063
+
+[Max Item - Slot 145]
+3008B8E5 0063
+
+[Max Item - Slot 146]
+3008B8E7 0063
+
+[Max Item - Slot 147]
+3008B8E9 0063
+
+[Max Item - Slot 148]
+3008B8EB 0063
+
+[Max Item - Slot 149]
+3008B8ED 0063
+
+[Max Item - Slot 150]
+3008B8EF 0063
+
+[Max Item - Slot 151]
+3008B8F1 0063
+
+[Max Item - Slot 152]
+3008B8F3 0063
+
+[Max Item - Slot 153]
+3008B8F5 0063
+
+[Max Item - Slot 154]
+3008B8F7 0063
+
+[Max Item - Slot 155]
+3008B8F9 0063
+
+[Max Item - Slot 156]
+3008B8FB 0063
+
+[Max Item - Slot 157]
+3008B8FD 0063
+
+[Max Item - Slot 158]
+3008B8FF 0063
+
+[Max Item - Slot 159]
+3008B901 0063
+
+[Max Item - Slot 160]
+3008B903 0063
+
+[Max Item - Slot 161]
+3008B905 0063
+
+[Max Item - Slot 162]
+3008B907 0063
+
+[Max Item - Slot 163]
+3008B909 0063
+
+[Max Item - Slot 164]
+3008B90B 0063
+
+[Max Item - Slot 165]
+3008B90D 0063
+
+[Max Item - Slot 166]
+3008B90F 0063
+
+[Max Item - Slot 167]
+3008B911 0063
+
+[Max Item - Slot 168]
+3008B913 0063
+
+[Max Item - Slot 169]
+3008B915 0063
+
+[Max Item - Slot 170]
+3008B917 0063
+
+[Max Item - Slot 171]
+3008B919 0063
+
+[Max Item - Slot 172]
+3008B91B 0063
+
+[Max Item - Slot 173]
+3008B91D 0063
+
+[Max Item - Slot 174]
+3008B91F 0063
+
+[Max Item - Slot 175]
+3008B921 0063
+
+[Max Item - Slot 176]
+3008B923 0063
+
+[Max Item - Slot 177]
+3008B925 0063
+
+[Max Item - Slot 178]
+3008B927 0063
+
+[Max Item - Slot 179]
+3008B929 0063
+
+[Max Item - Slot 180]
+3008B92B 0063
+
+[Max Item - Slot 181]
+3008B92D 0063
+
+[Max Item - Slot 182]
+3008B92F 0063
+
+[Max Item - Slot 183]
+3008B931 0063
+
+[Max Item - Slot 184]
+3008B933 0063
+
+[Max Item - Slot 185]
+3008B935 0063
+
+[Max Item - Slot 186]
+3008B937 0063
+
+[Max Item - Slot 187]
+3008B939 0063
+
+[Max Item - Slot 188]
+3008B93B 0063
+
+[Max Item - Slot 189]
+3008B93D 0063
+
+[Max Item - Slot 190]
+3008B93F 0063
+
+[Max Item - Slot 191]
+3008B941 0063
+
+[Max Item - Slot 192]
+3008B943 0063
+
+[Max Item - Slot 193]
+3008B945 0063
+
+[Max Item - Slot 194]
+3008B947 0063
+
+[Max Item - Slot 195]
+3008B949 0063
+
+[Max Item - Slot 196]
+3008B94B 0063
+
+[Max Item - Slot 197]
+3008B94D 0063
+
+[Max Item - Slot 198]
+3008B94F 0063
+
+[Max Item - Slot 199]
+3008B951 0063
+
+[Max Item - Slot 200]
+3008B953 0063
+
+[Max Item - Slot 201]
+3008B955 0063
+
+[Max Item - Slot 202]
+3008B957 0063
+
+[Max Item - Slot 203]
+3008B959 0063
+
+[Max Item - Slot 204]
+3008B95B 0063
+
+[Max Item - Slot 205]
+3008B95D 0063
+
+[Max Item - Slot 206]
+3008B95F 0063
+
+[Max Item - Slot 207]
+3008B961 0063
+
+[Max Item - Slot 208]
+3008B963 0063
+
+[Max Item - Slot 209]
+3008B965 0063
+
+[Max Item - Slot 210]
+3008B967 0063
+
+[Max Item - Slot 211]
+3008B969 0063
+
+[Max Item - Slot 212]
+3008B96B 0063
+
+[Max Item - Slot 213]
+3008B96D 0063
+
+[Max Item - Slot 214]
+3008B96F 0063
+
+[Max Item - Slot 215]
+3008B971 0063
+
+[Max Item - Slot 216]
+3008B973 0063
+
+[Max Item - Slot 217]
+3008B975 0063
+
+[Max Item - Slot 218]
+3008B977 0063
+
+[Max Item - Slot 219]
+3008B979 0063
+
+[Max Item - Slot 220]
+3008B97B 0063
+
+[Max Item - Slot 221]
+3008B97D 0063
+
+[Max Item - Slot 222]
+3008B97F 0063
+
+[Max Item - Slot 223]
+3008B981 0063
+
+[Max Item - Slot 224]
+3008B983 0063
+
+[Max Item - Slot 225]
+3008B985 0063
+
+[Max Item - Slot 226]
+3008B987 0063
+
+[Max Item - Slot 227]
+3008B989 0063
+
+[Max Item - Slot 228]
+3008B98B 0063
+
+[Max Item - Slot 229]
+3008B98D 0063
+
+[Max Item - Slot 230]
+3008B98F 0063
+
+[Max Item - Slot 231]
+3008B991 0063
+
+[Max Item - Slot 232]
+3008B993 0063
+
+[Max Item - Slot 233]
+3008B995 0063
+
+[Max Item - Slot 234]
+3008B997 0063
+
+[Max Item - Slot 235]
+3008B999 0063
+
+[Max Item - Slot 236]
+3008B99B 0063
+
+[Max Item - Slot 237]
+3008B99D 0063
+
+[Max Item - Slot 238]
+3008B99F 0063
+
+[Max Item - Slot 239]
+3008B9A1 0063
+
+[Max Item - Slot 240]
+3008B9A3 0063
+
+[Max Item - Slot 241]
+3008B9A5 0063
+
+[Max Item - Slot 242]
+3008B9A7 0063
+
+[Max Item - Slot 243]
+3008B9A9 0063
+
+[Max Item - Slot 244]
+3008B9AB 0063
+
+[Max Item - Slot 245]
+3008B9AD 0063
+
+[Max Item - Slot 246]
+3008B9AF 0063
+
+[Max Item - Slot 247]
+3008B9B1 0063
+
+[Max Item - Slot 248]
+3008B9B3 0063
+
+[Max Item - Slot 249]
+3008B9B5 0063
+
+[Max Item - Slot 250]
+3008B9B7 0063
+
+[Max Item - Slot 251]
+3008B9B9 0063
+
+[Max Item - Slot 252]
+3008B9BB 0063
+
+[Max Item - Slot 253]
+3008B9BD 0063
+
+[Max Item - Slot 254]
+3008B9BF 0063
+
+[Max Item - Slot 255]
+3008B9C1 0063
+
+[Maximillain - Can Be Equipped/Used Almost Everywhere]
+30069D83 00FF
+
+[Maximillain - Everyone Can Equip It]
+80069D7A FFFF
+
+[Minerva's Plate - Can Be Equipped/Used Almost Everywhere]
+30069B9D 00FF
+
+[Minerva's Plate - Everyone Can Equip It]
+80069B94 FFFF
+
+[Able To Move When Talking To People]
+3007954C 0001
+
+[All Nobles Watching And Queen Impressed In Mini Game And Game Is Finished (Press L2 + R2 + Down)]
+D0073930 FCBF
+80077E7E 0C80
+D0073930 FCBF
+80077E8A 0032
+D0073930 FCBF
+80077E82 0032
+
+[All Nobles Watching In Mini Game (Press L2 + R2 + Down)]
+D0073930 FCBF
+80077E7E 0C80
+
+[All Sprites On World Map Invisible]
+800CCE48 0200
+
+[Any Normal Sprite Will Face Northeast After You Talk To Them]
+80077E70 FF8E
+
+[Appear In Different Locations In Room]
+8007AF06 0100
+
+[Can Run From Boss Battles]
+D00C1A40 3572
+800C1A2C 00C2
+D00C1A40 3572
+800C1A2E 2402
+D00C1A40 3572
+800C1A52 2400
+D00BAECC 11C2
+800BAED2 1000
+
+[Disable Text (When Talking)]
+8002CAA8 0000
+8002CAAA 0000
+
+[Enable Equip Option]
+D01FBF88 0001
+801FBF88 0101
+
+[Fast Menu Loading]
+80077C80 0010
+80077C84 0010
+
+[Freaky World Map Camera Controls/Viewing]
+8008B268 0FFF
+8008B26C FFBB
+
+[Freya's Dragon Crest Does Max Damage]
+8008B7BC 1000
+
+[Full Moogle Menu!]
+D00775E2 0010
+300775E4 00A1
+D00775E2 0010
+800775E6 008D
+D00775E2 0010
+3007B960 00FF
+D00775E2 0010
+3007B95C 0007
+
+[Have 98 Frogs]
+8008B7B8 0062
+
+[Have All ATE's When You Get An ATE Option]
+8007AFE0 FFFF
+
+[Hyper Mode (Alt)]
+D00E9EF2 9043
+800E9EF2 2800
+D00AEA0A 9044
+800AEA0A 2800
+D00AC692 9044
+800AC692 2800
+
+[Instant Death All Enemies 2]
+500005D0 0000
+80109264 0001
+
+[Level Up Sound Is Turned Off]
+800A6230 9400
+800A6232 7735
+
+[Max Level Up]
+801F7AD0 967F
+801F7AD2 0098
+801F7AD4 FFFF
+801F7AD8 FFFF
+
+[No Fading Everywhere]
+80077D00 0000
+80077D04 0000
+80077D08 0000
+80077D0C 0000
+80077D10 0000
+80077D14 0000
+80077D18 0000
+80077D1C 0000
+80077D20 0000
+80077D24 0000
+80077D28 0000
+80077D2C 0000
+80077D30 0000
+80077D34 0000
+80077D38 0000
+80077D3C 0000
+80077D80 0000
+80077D84 0000
+80077D88 0000
+80077D8C 0000
+80077D90 0000
+80077D94 0000
+80077D98 0000
+80077D9C 0000
+80077DA0 0000
+80077D74 0000
+80077D78 0000
+80077D7C 0000
+
+[No Random Battles Anywhere Unless Holding Square (World Map & Field)]
+D00A897C 1821
+E1073B9B 007F
+800A899A 2400
+D00A897C 1821
+E0073B9B 007F
+800A899A 1062
+D0038DD0 202A
+E1073B9B 007F
+80038DD6 1000
+D0038DD0 202A
+E0073B9B 007F
+80038DD6 1080
+
+[Press R2 For 1:00 (Chocobo Hot & Hold)]
+D0073930 0200
+80076F74 0E2E
+
+[Queen Is Impressed In Mini Game (Press L2 + R2 + Down)]
+D0073930 FCBF
+80077E8A 0032
+
+[Rename Zidane]
+D0073942 FBFF
+80077DB0 0101
+
+[Retain Cards]
+301FFA04 0000
+301FFA40 0000
+301FFA7C 0000
+301FFAB8 0000
+301FFAF4 0000
+
+[Skip Dialog By Holding X / Turbo X Code]
+80014F3C 2C3E
+80014F3E 0800
+8000B0F8 0011
+8000B0FA 02A0
+8000B0FC 0013
+8000B0FE 02C0
+8000B100 8001
+8000B102 3C15
+8000B104 B1A4
+8000B106 AEB7
+8000B108 8008
+8000B10A 3C15
+8000B10C 322C
+8000B10E 96B6
+8000B110 0D00
+8000B112 2417
+8000B114 0015
+8000B116 12F6
+8000B118 8007
+8000B11A 3C15
+8000B11C 3942
+8000B11E 8EB6
+8000B120 3B9A
+8000B122 8EB7
+8000B124 0003
+8000B126 12D7
+8000B128 0000
+8000B12A 0000
+8000B12C 2C5B
+8000B12E 0800
+8000B130 0000
+8000B132 0000
+8000B134 BFFF
+8000B136 2415
+8000B138 FFFF
+8000B13A 32B5
+8000B13C 0002
+8000B13E 12B7
+8000B140 8001
+8000B142 3C15
+8000B144 2C5B
+8000B146 0800
+8000B148 B1A0
+8000B14A 82B7
+8000B14C 0005
+8000B14E 12E0
+8000B150 0001
+8000B152 2AF7
+8000B154 0000
+8000B156 0000
+8000B158 4000
+8000B15A 26D6
+8000B15C 8007
+8000B15E 3C15
+8000B160 3942
+8000B162 AEB6
+8000B164 8001
+8000B166 3C15
+8000B168 B1A0
+8000B16A A2B7
+8000B16C 8001
+8000B16E 3C15
+8000B170 B1A4
+8000B172 8EB7
+8000B174 A810
+8000B176 0000
+8000B178 B012
+8000B17A 0000
+8000B17C 0011
+8000B17E 0000
+8000B180 0013
+8000B182 0000
+8000B184 542D
+8000B186 0800
+
+[Skip Published Square/EA Logo]
+D00A7208 AAB7
+800A720A 2400
+
+[Stop The Clock In Cleyra Inn]
+D00D5D7A 0420
+80077F04 FDE2
+
+[Ultimate World Map Camera Code]
+D0073B9A FFFB
+800CE19C DFFF
+D0073B9A FFFD
+800CE19C FA00
+D0073B9A BFFF
+300CE19E 0000
+D0073B9A FFF9
+800CE19C ED55
+
+[Upgrade Cards (Best For Collecting)]
+801FF9F0 9C00
+801FF9F2 03FF
+801FF9F4 FFFF
+
+[Upgrade Cards (Best For Playing)]
+801FF9F0 FF00
+801FF9F2 03FF
+801FF9F4 FFFF
+
+[Walk Thru Walls (Everywhere Else)]
+D00C378C 3021
+800C3792 1000
+D00C378C 3021
+800C389A 1000
+
+[Walk Thru Walls (Overworld Map)]
+D00B0FB8 A021
+800B0F06 2400
+D00B0FB8 A021
+800B0FC2 2400
+
+[World Map Mist Remover]
+800CCE4A 0000
+
+[Your Character Is Always Running (Once You Move Him/Her)]
+8007AEA8 FFFF
+
+[Miscellaneous In Battle - Character 1 - 1-Hit Death To Enemies]
+D00F11B8 0001
+80108CEC 0001
+D00F11B8 0001
+80108DBC 0001
+D00F11B8 0001
+80108E8C 0001
+
+[Miscellaneous In Battle - Character 2 - 1-Hit Death To Enemies]
+E1109264 0000
+80109264 0001
+E0109334 0000
+80109334 0001
+E1109404 0000
+80109404 0001
+
+[Miscellaneous In Battle - High Steal Rate]
+80007FF2 2417
+80007FF4 0008
+80007FF6 2642
+80007FF8 1021
+80007FFA 0057
+80007FFE 2456
+8000800A 9050
+80008010 00FF
+80008012 2402
+80008018 0004
+8000801A 1602
+80008020 0001
+80008022 26F7
+80008024 1FFD
+80008026 0800
+8000802E A2C2
+80008032 2416
+80008038 0008
+8000803A 03E0
+D00772A0 0001
+800B7F40 1FFC
+D00772A0 0001
+800B7F42 0C00
+D00772A0 0001
+800B7F46 2400
+D00772A0 0001
+800B7F3E 2400
+D00772A0 0001
+800B64BA 1400
+
+[Miscellaneous In Battle - Max EXP After Battle]
+800FDF34 E0FF
+800FDF36 05F5
+
+[Miscellaneous In Battle - Max Gil After Battle]
+800FDF30 E0FF
+800FDF32 05F5
+
+[Miscellaneous In Battle - Short/Long Summons]
+D0073930 0310
+800C2D9A 2800
+D0073930 0340
+800C2D9A 1000
+
+[Moonstone - Can Be Equipped/Used Almost Everywhere]
+3006A041 00FF
+
+[Moonstone - Everyone Can Equip It]
+8006A038 FFFF
+
+[Multina Racket - Can Be Equipped/Used Almost Everywhere]
+300693CF 00FF
+
+[Multina Racket - Everyone Can Equip It]
+800693C6 FFFF
+
+[Mythril Armlet - Can Be Equipped/Used Almost Everywhere]
+3006969F 00FF
+
+[Mythril Armlet - Everyone Can Equip It]
+80069696 FFFF
+
+[Mythril Armor - Can Be Equipped/Used Almost Everywhere]
+30069CCF 00FF
+
+[Mythril Armor - Everyone Can Equip It]
+80069CC6 FFFF
+
+[Mythril Claws - Can Be Equipped/Used Almost Everywhere]
+3006932D 00FF
+
+[Mythril Claws - Everyone Can Equip It]
+80069324 FFFF
+
+[Mythril Dagger - Can Be Equipped/Used Almost Everywhere]
+3006905D 00FF
+
+[Mythril Dagger - Everyone Can Equip It]
+80069054 FFFF
+
+[Mythril Fork - Can Be Equipped/Used Almost Everywhere]
+300695D9 00FF
+
+[Mythril Fork - Everyone Can Equip It]
+800695D0 FFFF
+
+[Mythril Gloves - Can Be Equipped/Used Almost Everywhere]
+30069777 00FF
+
+[Mythril Gloves - Everyone Can Equip It]
+8006976E FFFF
+
+[Mythril Helm - Can Be Equipped/Used Almost Everywhere]
+300699FF 00FF
+
+[Mythril Helm - Everyone Can Equip It]
+800699F6 FFFF
+
+[Mythril Racket - Can Be Equipped/Used Almost Everywhere]
+300693F3 00FF
+
+[Mythril Racket - Everyone Can Equip It]
+800693EA FFFF
+
+[Mythril Rod - Can Be Equipped/Used Almost Everywhere]
+3006943B 00FF
+
+[Mythril Rod - Everyone Can Equip It]
+80069432 FFFF
+
+[Mythril Spear - Can Be Equipped/Used Almost Everywhere]
+30069267 00FF
+
+[Mythril Spear - Everyone Can Equip It]
+8006925E FFFF
+
+[Mythril Sword - Can Be Equipped/Used Almost Everywhere]
+3006916B 00FF
+
+[Mythril Sword - Everyone Can Equip It]
+80069162 FFFF
+
+[Mythril Vest - Can Be Equipped/Used Almost Everywhere]
+30069AFB 00FF
+
+[Mythril Vest - Everyone Can Equip It]
+80069AF2 FFFF
+
+[N-Kai Armlet - Can Be Equipped/Used Almost Everywhere]
+300696E7 00FF
+
+[N-Kai Armlet - Everyone Can Equip It]
+800696DE FFFF
+
+[Name Modifier - Blank / Amarant - All Abilities Active (Cheat Device 2.2 Or Higher Needed!)]
+50000B02 0000
+8008B6F6 FFFF
+
+[Name Modifier - Freya - All Abilities Active (Cheat Device 2.2 Or Higher Needed!)]
+50000B02 0000
+8008B546 FFFF
+
+[Name Modifier - Marcus / Eiko - All Abilities Active (Cheat Device 2.2 Or Higher Needed!)]
+50000B02 0000
+8008B666 FFFF
+
+[Name Modifier - Princess Garnet - All Abilities Active (Cheat Device 2.2 Or Higher Needed!)]
+50000B02 0000
+8008B426 FFFF
+
+[Name Modifier - Steiner - All Abilities Active (Cheat Device 2.2 Or Higher Needed!)]
+50000B02 0000
+8008B4B6 FFFF
+
+[Name Modifier - Vivi - All Abilities Active (Cheat Device 2.2 Or Higher Needed!)]
+50000B02 0000
+8008B396 FFFF
+
+[Name Modifier - Zidane - All Abilities Active (Cheat Device 2.2 Or Higher Needed!)]
+50000B02 0000
+8008B306 FFFF
+
+[Name Modifier - Infinite Blue Stone]
+3008B333 0063
+
+[Name Modifier - Blank / Amarant - Infinite HP]
+8008B68C 270F
+
+[Name Modifier - Cinna / Quina - Infinite HP]
+8008B56C 270F
+
+[Name Modifier - Freya - Infinite HP]
+8008B4DC 270F
+
+[Name Modifier - Marcus / Eiko - Infinite HP]
+8008B5FC 270F
+
+[Name Modifier - Princess Garnet - Infinite HP]
+8008B3BC 270F
+
+[Name Modifier - Steiner - Infinite HP]
+8008B44C 270F
+
+[Name Modifier - Vivi - Infinite HP]
+8008B32C 270F
+
+[Name Modifier - Zidane - Infinite HP]
+8008B29C 270F
+
+[Name Modifier - Blank / Amarant - Infinite MP]
+8008B68E 03E7
+
+[Name Modifier - Cinna / Quina - Infinite MP]
+8008B56E 03E7
+
+[Name Modifier - Freya - Infinite MP]
+8008B4DE 03E7
+
+[Name Modifier - Marcus / Eiko - Infinite MP]
+8008B5FE 03E7
+
+[Name Modifier - Princess Garnet - Infinite MP]
+8008B3BE 03E7
+
+[Name Modifier - Steiner - Infinite MP]
+8008B44E 03E7
+
+[Name Modifier - Vivi - Infinite MP]
+8008B32E 03E7
+
+[Name Modifier - Zidane - Infinite MP]
+8008B29E 03E7
+
+[Name Modifier - Blank / Amarant - Infinite Magic Stones]
+3008B693 0063
+
+[Name Modifier - Cinna / Quina - Infinite Magic Stones]
+3008B573 0063
+
+[Name Modifier - Freya - Infinite Magic Stones]
+3008B4E3 0063
+
+[Name Modifier - Marcus / Eiko - Infinite Magic Stones]
+3008B603 0063
+
+[Name Modifier - Princess Garnet - Infinite Magic Stones]
+3008B3C3 0063
+
+[Name Modifier - Steiner - Infinite Magic Stones]
+3008B453 0063
+
+[Name Modifier - Blank / Amarant - Level 99]
+3008B687 0063
+
+[Name Modifier - Cinna / Quina - Level 99]
+3008B567 0063
+
+[Name Modifier - Freya - Level 99]
+3008B4D7 0063
+
+[Name Modifier - Marcus / Eiko - Level 99]
+3008B5F7 0063
+
+[Name Modifier - Princess Garnet - Level 99]
+3008B3B7 0063
+
+[Name Modifier - Steiner - Level 99]
+3008B447 0063
+
+[Name Modifier - Vivi - Level 99]
+3008B327 0063
+
+[Name Modifier - Zidane - Level 99]
+3008B297 0063
+
+[Name Modifier - Blank / Amarant - Magic Def]
+3008B6A6 0063
+
+[Name Modifier - Cinna / Quina - Magic Def]
+3008B586 0063
+
+[Name Modifier - Freya - Magic Def]
+3008B4F6 0063
+
+[Name Modifier - Marcus / Eiko - Magic Def]
+3008B616 0063
+
+[Name Modifier - Princess Garnet - Magic Def]
+3008B3D6 0063
+
+[Name Modifier - Steiner - Magic Def]
+3008B466 0063
+
+[Name Modifier - Vivi - Magic Def]
+3008B346 0063
+
+[Name Modifier - Zidane - Magic Def]
+3008B2B6 0063
+
+[Name Modifier - Blank / Amarant - Magic Eva]
+3008B6A7 0063
+
+[Name Modifier - Cinna / Quina - Magic Eva]
+3008B587 0063
+
+[Name Modifier - Freya - Magic Eva]
+3008B4F7 0063
+
+[Name Modifier - Marcus / Eiko - Magic Eva]
+3008B617 0063
+
+[Name Modifier - Princess Garnet - Magic Eva]
+3008B3D7 0063
+
+[Name Modifier - Steiner - Magic Eva]
+3008B467 0063
+
+[Name Modifier - Vivi - Magic Eva]
+3008B347 0063
+
+[Name Modifier - Zidane - Magic Eva]
+3008B2B7 0063
+
+[Name Modifier - Max Blue Stone]
+3008B33B 0063
+
+[Name Modifier - Blank / Amarant - Max Defense]
+3008B6A4 0063
+
+[Name Modifier - Cinna / Quina - Max Defense]
+3008B584 0063
+
+[Name Modifier - Freya - Max Defense]
+3008B4F4 0063
+
+[Name Modifier - Marcus / Eiko - Max Defense]
+3008B614 0063
+
+[Name Modifier - Princess Garnet - Max Defense]
+3008B3D4 0063
+
+[Name Modifier - Steiner - Max Defense]
+3008B464 0063
+
+[Name Modifier - Vivi - Max Defense]
+3008B344 0063
+
+[Name Modifier - Zidane - Max Defense]
+3008B2B4 0063
+
+[Name Modifier - Blank / Amarant - Max Evade]
+3008B6A5 0063
+
+[Name Modifier - Cinna / Quina - Max Evade]
+3008B585 0063
+
+[Name Modifier - Freya - Max Evade]
+3008B4F5 0063
+
+[Name Modifier - Marcus / Eiko - Max Evade]
+3008B615 0063
+
+[Name Modifier - Princess Garnet - Max Evade]
+3008B3D5 0063
+
+[Name Modifier - Steiner - Max Evade]
+3008B465 0063
+
+[Name Modifier - Vivi - Max Evade]
+3008B345 0063
+
+[Name Modifier - Zidane - Max Evade]
+3008B2B5 0063
+
+[Name Modifier - Blank / Amarant - Max Exp]
+8008B688 967F
+8008B68A 0098
+
+[Name Modifier - Cinna / Quina - Max Exp]
+8008B568 967F
+8008B56A 0098
+
+[Name Modifier - Freya - Max Exp]
+8008B4D8 967F
+8008B4DA 0098
+
+[Name Modifier - Marcus / Eiko - Max Exp]
+8008B5F8 967F
+8008B5FA 0098
+
+[Name Modifier - Princess Garnet - Max Exp]
+8008B3B8 967F
+8008B3BA 0098
+
+[Name Modifier - Steiner - Max Exp]
+8008B448 967F
+8008B44A 0098
+
+[Name Modifier - Vivi - Max Exp]
+8008B328 967F
+8008B32A 0098
+
+[Name Modifier - Zidane - Max Exp]
+8008B298 967F
+8008B29A 0098
+
+[Name Modifier - Blank / Amarant - Max HP]
+8008B694 270F
+
+[Name Modifier - Cinna / Quina - Max HP]
+8008B574 270F
+
+[Name Modifier - Freya - Max HP]
+8008B4E4 270F
+
+[Name Modifier - Marcus / Eiko - Max HP]
+8008B604 270F
+
+[Name Modifier - Princess Garnet - Max HP]
+8008B3C4 270F
+
+[Name Modifier - Steiner - Max HP]
+8008B454 270F
+
+[Name Modifier - Vivi - Max HP]
+8008B334 270F
+
+[Name Modifier - Zidane - Max HP]
+8008B2A4 270F
+
+[Name Modifier - Blank / Amarant - Max HP Enchancement Code]
+8008B6A8 FFFF
+
+[Name Modifier - Freya - Max HP Enchancement Code]
+8008B4F8 FFFF
+
+[Name Modifier - Marcus / Eiko - Max HP Enchancement Code]
+8008B618 FFFF
+
+[Name Modifier - Princess Garnet - Max HP Enchancement Code]
+8008B3D8 FFFF
+
+[Name Modifier - Steiner - Max HP Enchancement Code]
+8008B468 FFFF
+
+[Name Modifier - Vivi - Max HP Enchancement Code]
+8008B348 FFFF
+
+[Name Modifier - Zidane - Max HP Enchancement Code]
+8008B2B8 FFFF
+
+[Name Modifier - Blank / Amarant - Max MP]
+8008B696 03E7
+
+[Name Modifier - Cinna / Quina - Max MP]
+8008B576 03E7
+
+[Name Modifier - Freya - Max MP]
+8008B4E6 03E7
+
+[Name Modifier - Marcus / Eiko - Max MP]
+8008B606 03E7
+
+[Name Modifier - Princess Garnet - Max MP]
+8008B3C6 03E7
+
+[Name Modifier - Steiner - Max MP]
+8008B456 03E7
+
+[Name Modifier - Vivi - Max MP]
+8008B336 03E7
+
+[Name Modifier - Zidane - Max MP]
+8008B2A6 03E7
+
+[Name Modifier - Blank / Amarant - Max MP Enchancement Code]
+8008B6AA FFFF
+
+[Name Modifier - Freya - Max MP Enchancement Code]
+8008B4FA FFFF
+
+[Name Modifier - Marcus / Eiko - Max MP Enchancement Code]
+8008B61A FFFF
+
+[Name Modifier - Princess Garnet - Max MP Enchancement Code]
+8008B3DA FFFF
+
+[Name Modifier - Steiner - Max MP Enchancement Code]
+8008B46A FFFF
+
+[Name Modifier - Vivi - Max MP Enchancement Code]
+8008B34A FFFF
+
+[Name Modifier - Zidane - Max MP Enchancement Code]
+8008B2BA FFFF
+
+[Name Modifier - Blank / Amarant - Max Magic]
+3008B6A2 0063
+
+[Name Modifier - Cinna / Quina - Max Magic]
+3008B582 0063
+
+[Name Modifier - Freya - Max Magic]
+3008B4F2 0063
+
+[Name Modifier - Marcus / Eiko - Max Magic]
+3008B612 0063
+
+[Name Modifier - Princess Garnet - Max Magic]
+3008B3D2 0063
+
+[Name Modifier - Steiner - Max Magic]
+3008B462 0063
+
+[Name Modifier - Vivi - Max Magic]
+3008B342 0063
+
+[Name Modifier - Zidane - Max Magic]
+3008B2B2 0063
+
+[Name Modifier - Blank / Amarant - Max Magic Stones]
+3008B69B 0063
+
+[Name Modifier - Cinna / Quina - Max Magic Stones]
+3008B57B 0063
+
+[Name Modifier - Freya - Max Magic Stones]
+3008B4EB 0063
+
+[Name Modifier - Marcus / Eiko - Max Magic Stones]
+3008B60B 0063
+
+[Name Modifier - Princess Garnet - Max Magic Stones]
+3008B3CB 0063
+
+[Name Modifier - Steiner - Max Magic Stones]
+3008B45B 0063
+
+[Name Modifier - Zidane - Max Magic Stones]
+3008B2AB 0063
+
+[Name Modifier - Blank / Amarant - Max Speed]
+3008B6A0 0063
+
+[Name Modifier - Cinna / Quina - Max Speed]
+3008B580 0063
+
+[Name Modifier - Freya - Max Speed]
+3008B4F0 0063
+
+[Name Modifier - Marcus / Eiko - Max Speed]
+3008B610 0063
+
+[Name Modifier - Princess Garnet - Max Speed]
+3008B3D0 0063
+
+[Name Modifier - Steiner - Max Speed]
+3008B460 0063
+
+[Name Modifier - Vivi - Max Speed]
+3008B340 0063
+
+[Name Modifier - Zidane - Max Speed]
+3008B2B0 0063
+
+[Name Modifier - Blank / Amarant - Max Spirit]
+3008B6A3 0063
+
+[Name Modifier - Cinna / Quina - Max Spirit]
+3008B583 0063
+
+[Name Modifier - Freya - Max Spirit]
+3008B4F3 0063
+
+[Name Modifier - Marcus / Eiko - Max Spirit]
+3008B613 0063
+
+[Name Modifier - Princess Garnet - Max Spirit]
+3008B3D3 0063
+
+[Name Modifier - Steiner - Max Spirit]
+3008B463 0063
+
+[Name Modifier - Vivi - Max Spirit]
+3008B343 0063
+
+[Name Modifier - Zidane - Max Spirit]
+3008B2B3 0063
+
+[Name Modifier - Blank / Amarant - Max Stats Enchancement Code]
+8008B6AC 6363
+8008B6AE 6363
+
+[Name Modifier - Freya - Max Stats Enchancement Code]
+8008B4FC 6363
+8008B4FE 6363
+
+[Name Modifier - Marcus / Eiko - Max Stats Enchancement Code]
+8008B61C 6363
+8008B61E 6363
+
+[Name Modifier - Princess Garnet - Max Stats Enchancement Code]
+8008B3DC 6363
+8008B3DE 6363
+
+[Name Modifier - Steiner - Max Stats Enchancement Code]
+8008B46C 6363
+8008B46E 6363
+
+[Name Modifier - Vivi - Max Stats Enchancement Code]
+8008B3AC 6363
+8008B3AE 6363
+
+[Name Modifier - Zidane - Max Stats Enchancement Code]
+8008B2BC 6363
+8008B2BE 6363
+
+[Name Modifier - Blank / Amarant - Max Strength]
+3008B6A1 0063
+
+[Name Modifier - Cinna / Quina - Max Strength]
+3008B581 0063
+
+[Name Modifier - Freya - Max Strength]
+3008B4F1 0063
+
+[Name Modifier - Marcus / Eiko - Max Strength]
+3008B611 0063
+
+[Name Modifier - Princess Garnet - Max Strength]
+3008B3D1 0063
+
+[Name Modifier - Steiner - Max Strength]
+3008B461 0063
+
+[Name Modifier - Vivi - Max Strength]
+3008B341 0063
+
+[Name Modifier - Zidane - Max Strength]
+3008B2B1 0063
+
+[Name Modifier - Freya - Max Trance Meter When Active]
+3008B4EC 00FF
+
+[Name Modifier - Marcus / Eiko - Max Trance Meter When Active]
+3008B60C 00FF
+
+[Name Modifier - Princess Garnet - Max Trance Meter When Active]
+3008B3CC 00FF
+
+[Name Modifier - Steiner - Max Trance Meter When Active]
+3008B45C 00FF
+
+[Name Modifier - Vivi - Max Trance Meter When Active]
+3008B33C 00FF
+
+[Name Modifier - Zidane - Max Trance Meter When Active]
+3008B2AC 00FF
+
+[Name Modifier - Beatrix - Normal Status]
+8008B744 0000
+
+[Name Modifier - Blank / Amarant - Normal Status]
+8008B6B4 0000
+
+[Name Modifier - Cinna / Quina - Normal Status]
+8008B594 0000
+
+[Name Modifier - Freya - Normal Status]
+8008B504 0000
+
+[Name Modifier - Marcus / Eiko - Normal Status]
+8008B624 0000
+
+[Name Modifier - Princess Garnet - Normal Status]
+8008B3E4 0000
+
+[Name Modifier - Steiner - Normal Status]
+8008B474 0000
+
+[Name Modifier - Vivi - Normal Status]
+8008B354 0000
+
+[Name Modifier - Zidane - Normal Status]
+8008B2C4 0000
+
+[Name Modifier - Blank / Amarant - Unlock All Abilities]
+3008B686 00FF
+
+[Name Modifier - Cinna / Quina - Unlock All Abilities]
+3008B566 00FF
+
+[Name Modifier - Freya - Unlock All Abilities]
+3008B4D6 00FF
+
+[Name Modifier - Marcus / Eiko - Unlock All Abilities]
+3008B5F6 00FF
+
+[Name Modifier - Princess Garnet - Unlock All Abilities]
+3008B3B6 00FF
+
+[Name Modifier - Steiner - Unlock All Abilities]
+3008B446 00FF
+
+[Name Modifier - Vivi - Unlock All Abilities]
+3008B326 00FF
+
+[Name Modifier - Zidane - Unlock All Abilities]
+3008B296 00FF
+
+[Needle Fork - Can Be Equipped/Used Almost Everywhere]
+300695C7 00FF
+
+[Needle Fork - Everyone Can Equip It]
+800695BE FFFF
+
+[Ninja Gear - Can Be Equipped/Used Almost Everywhere]
+30069BAF 00FF
+
+[Ninja Gear - Everyone Can Equip It]
+80069BA6 FFFF
+
+[Oak Staff - Can Be Equipped/Used Almost Everywhere]
+3006955B 00FF
+
+[Oak Staff - Everyone Can Equip It]
+80069552 FFFF
+
+[Obelisk - Can Be Equipped/Used Almost Everywhere]
+300692C1 00FF
+
+[Obelisk - Everyone Can Equip It]
+800692B8 FFFF
+
+[Octagon Rod - Can Be Equipped/Used Almost Everywhere]
+3006957F 00FF
+
+[Octagon Rod - Everyone Can Equip It]
+80069576 FFFF
+
+[Opal - Can Be Equipped/Used Almost Everywhere]
+3006A089 00FF
+
+[Opal - Everyone Can Equip It]
+8006A080 FFFF
+
+[Ore - Can Be Equipped/Used Almost Everywhere]
+3006A203 00FF
+
+[Ore - Everyone Can Equip It]
+8006A1FA FFFF
+
+[Orichalcon - Can Be Equipped/Used Almost Everywhere]
+30069093 00FF
+
+[Orichalcon - Everyone Can Equip It]
+8006908A FFFF
+
+[Partisan - Can Be Equipped/Used Almost Everywhere]
+30069279 00FF
+
+[Partisan - Everyone Can Equip It]
+80069270 FFFF
+
+[Pearl Armlet - Can Be Equipped/Used Almost Everywhere]
+30069F69 00FF
+
+[Pearl Armlet - Everyone Can Equip It]
+80069F60 FFFF
+
+[Pearl Rouge - Can Be Equipped/Used Almost Everywhere]
+30069F57 00FF
+
+[Pearl Rouge - Everyone Can Equip It]
+80069F4E FFFF
+
+[Peridot - Can Be Equipped/Used Almost Everywhere]
+3006A065 00FF
+
+[Peridot - Everyone Can Equip It]
+8006A05C FFFF
+
+[Phoenix Down - Can Be Equipped/Used Almost Everywhere]
+3006A107 00FF
+
+[Phoenix Down - Everyone Can Equip It]
+8006A0FE FFFF
+
+[Phoenix Pinion - Can Be Equipped/Used Almost Everywhere]
+3006A1A9 00FF
+
+[Phoenix Pinion - Everyone Can Equip It]
+8006A1A0 FFFF
+
+[Pinwheel - Can Be Equipped/Used Almost Everywhere]
+30069621 00FF
+
+[Pinwheel - Everyone Can Equip It]
+80069618 FFFF
+
+[Plate Mail - Can Be Equipped/Used Almost Everywhere]
+30069CE1 00FF
+
+[Plate Mail - Everyone Can Equip It]
+80069CD8 FFFF
+
+[Platina Armor - Can Be Equipped/Used Almost Everywhere]
+30069D3B 00FF
+
+[Platina Armor - Everyone Can Equip It]
+80069D32 FFFF
+
+[Platium Helm - Can Be Equipped/Used Almost Everywhere]
+30069A47 00FF
+
+[Platium Helm - Everyone Can Equip It]
+80069A3E FFFF
+
+[Poison Knuckles - Can Be Equipped/Used Almost Everywhere]
+3006931B 00FF
+
+[Poison Knuckles - Everyone Can Equip It]
+80069312 FFFF
+
+[Potion - Can Be Equipped/Used Almost Everywhere]
+3006A0BF 00FF
+
+[Potion - Everyone Can Equip It]
+8006A0B6 FFFF
+
+[Power Belt - Can Be Equipped/Used Almost Everywhere]
+30069E37 00FF
+
+[Power Belt - Everyone Can Equip It]
+80069E2E FFFF
+
+[Power Vest - Can Be Equipped/Used Almost Everywhere]
+30069B67 00FF
+
+[Power Vest - Everyone Can Equip It]
+80069B5E FFFF
+
+[Power Wrist - Can Be Equipped/Used Almost Everywhere]
+3006972F 00FF
+
+[Power Wrist - Everyone Can Equip It]
+80069726 FFFF
+
+[Priest's Racket - Can Be Equipped/Used Almost Everywhere]
+30069405 00FF
+
+[Priest's Racket - Everyone Can Equip It]
+800693FC FFFF
+
+[Promist Ring - Can Be Equipped/Used Almost Everywhere]
+30069EB5 00FF
+
+[Promist Ring - Everyone Can Equip It]
+80069EAC FFFF
+
+[Protect Ring - Can Be Equipped/Used Almost Everywhere]
+30069ED9 00FF
+
+[Protect Ring - Everyone Can Equip It]
+80069ED0 FFFF
+
+[Pumice - Can Be Equipped/Used Almost Everywhere]
+30069EFD 00FF
+
+[Pumice - Everyone Can Equip It]
+80069EF4 FFFF
+
+[Pumice Piece - Can Be Equipped/Used Almost Everywhere]
+30069EEB 00FF
+
+[Pumice Piece - Everyone Can Equip It]
+80069EE2 FFFF
+
+[Ragnarok - Can Be Equipped/Used Almost Everywhere]
+30069231 00FF
+
+[Ragnarok - Everyone Can Equip It]
+80069228 FFFF
+
+[Rebirth Ring - Can Be Equipped/Used Almost Everywhere]
+30069EC7 00FF
+
+[Rebirth Ring - Everyone Can Equip It]
+80069EBE FFFF
+
+[Red Hat - Can Be Equipped/Used Almost Everywhere]
+30069915 00FF
+
+[Red Hat - Everyone Can Equip It]
+8006990C FFFF
+
+[Reflect Ring - Can Be Equipped/Used Almost Everywhere]
+30069E91 00FF
+
+[Reflect Ring - Everyone Can Equip It]
+80069E88 FFFF
+
+[Remedy - Can Be Equipped/Used Almost Everywhere]
+3006A185 00FF
+
+[Remedy - Everyone Can Equip It]
+8006A17C FFFF
+
+[Ribbon - Can Be Equipped/Used Almost Everywhere]
+30069FB1 00FF
+
+[Ribbon - Everyone Can Equip It]
+80069FA8 FFFF
+
+[Rising Sun - Can Be Equipped/Used Almost Everywhere]
+30069633 00FF
+
+[Rising Sun - Everyone Can Equip It]
+8006962A FFFF
+
+[Ritual Hat - Can Be Equipped/Used Almost Everywhere]
+300698A9 00FF
+
+[Ritual Hat - Everyone Can Equip It]
+800698A0 FFFF
+
+[Robe of Lords - Can Be Equipped/Used Almost Everywhere]
+30069C75 00FF
+
+[Robe of Lords - Everyone Can Equip It]
+80069C6C FFFF
+
+[Rod - Can Be Equipped/Used Almost Everywhere]
+30069429 00FF
+
+[Rod - Everyone Can Equip It]
+80069420 FFFF
+
+[Rosetta Ring - Can Be Equipped/Used Almost Everywhere]
+30069E7F 00FF
+
+[Rosetta Ring - Everyone Can Equip It]
+80069E76 FFFF
+
+[Rubber Helm - Can Be Equipped/Used Almost Everywhere]
+300699B7 00FF
+
+[Rubber Helm - Everyone Can Equip It]
+800699AE FFFF
+
+[Rubber Suit - Can Be Equipped/Used Almost Everywhere]
+30069BD3 00FF
+
+[Rubber Suit - Everyone Can Equip It]
+80069BCA FFFF
+
+[Ruby - Can Be Equipped/Used Almost Everywhere]
+3006A053 00FF
+
+[Ruby - Everyone Can Equip It]
+8006A04A FFFF
+
+[Rune Blade - Can Be Equipped/Used Almost Everywhere]
+300691D7 00FF
+
+[Rune Blade - Everyone Can Equip It]
+800691CE FFFF
+
+[Rune Claws - Can Be Equipped/Used Almost Everywhere]
+300693AB 00FF
+
+[Rune Claws - Everyone Can Equip It]
+800693A2 FFFF
+
+[Rune Tooth - Can Be Equipped/Used Almost Everywhere]
+300690DB 00FF
+
+[Rune Tooth - Everyone Can Equip It]
+800690D2 FFFF
+
+[Running Shoes - Can Be Equipped/Used Almost Everywhere]
+30069E13 00FF
+
+[Running Shoes - Everyone Can Equip It]
+80069E0A FFFF
+
+[Sandals - Can Be Equipped/Used Almost Everywhere]
+30069DDD 00FF
+
+[Sandals - Everyone Can Equip It]
+80069DD4 FFFF
+
+[Sapphire - Can Be Equipped/Used Almost Everywhere]
+3006A077 00FF
+
+[Sapphire - Everyone Can Equip It]
+8006A06E FFFF
+
+[Sargatanas - Can Be Equipped/Used Almost Everywhere]
+300690FF 00FF
+
+[Sargatanas - Everyone Can Equip It]
+800690F6 FFFF
+
+[Save Anywhere - Set 1 Of 6]
+D0036490 E510
+8003648C 3E00
+D0036490 E510
+8003648E 0C00
+D0036094 F809
+8003607C 3E06
+D0036094 F809
+8003607E 0C00
+D0036094 F809
+80036160 3E06
+D0036094 F809
+80036162 0C00
+
+[Save Anywhere - Set 2 Of 6]
+D0036094 F809
+80036230 3E0D
+D0036094 F809
+80036232 0C00
+D00CB618 2D95
+800CB614 0007
+D00CB618 2D95
+800CB640 0007
+D00C832C B188
+800C8304 0007
+D00C832C B188
+800C8330 0007
+
+[Save Anywhere - Set 3 Of 6]
+D0035F2C 2821
+80035F34 0009
+D006E530 93D4
+8006E50E 0084
+D0036380 D8EC
+8003637C 0084
+8000F800 0007
+8000F802 9202
+8000F804 0008
+8000F806 2405
+8000F808 0002
+8000F80A 14A2
+
+[Save Anywhere - Set 4 Of 6]
+8000F80C 0039
+8000F80E 2405
+8000F810 000C
+8000F812 27FF
+8000F814 0008
+8000F816 03E0
+8000F818 0008
+8000F81A 2401
+8000F81C 0002
+8000F81E 9202
+8000F820 8006
+8000F822 3C04
+
+[Save Anywhere - Set 5 Of 6]
+8000F824 FFFB
+8000F826 1422
+8000F828 0000
+8000F82A 0000
+8000F82C 0008
+8000F82E 03E0
+8000F830 C984
+8000F832 3483
+8000F834 001C
+8000F836 8E03
+8000F838 FFFC
+8000F83A 27FF
+
+[Save Anywhere - Set 6 Of 6]
+8000F83C 0000
+8000F83E 2622
+8000F840 FFF7
+8000F842 1000
+8000F844 0008
+8000F846 2401
+
+[Save The Queen - Can Be Equipped/Used Almost Everywhere]
+300691FB 00FF
+
+[Save The Queen - Everyone Can Equip It]
+800691F2 FFFF
+
+[Scissor Fangs - Can Be Equipped/Used Almost Everywhere]
+3006933F 00FF
+
+[Scissor Fangs - Everyone Can Equip It]
+80069336 FFFF
+
+[Shield Armor - Can Be Equipped/Used Almost Everywhere]
+30069D05 00FF
+
+[Shield Armor - Everyone Can Equip It]
+80069CFC FFFF
+
+[Silk Robe - Can Be Equipped/Used Almost Everywhere]
+30069C09 00FF
+
+[Silk Robe - Everyone Can Equip It]
+80069C00 FFFF
+
+[Silk Shirt - Can Be Equipped/Used Almost Everywhere]
+30069AB3 00FF
+
+[Silk Shirt - Everyone Can Equip It]
+80069AAA FFFF
+
+[Silver Fork - Can Be Equipped/Used Almost Everywhere]
+300695EB 00FF
+
+[Silver Fork - Everyone Can Equip It]
+800695E2 FFFF
+
+[Silver Gloves - Can Be Equipped/Used Almost Everywhere]
+30069765 00FF
+
+[Silver Gloves - Everyone Can Equip It]
+8006975C FFFF
+
+[Siren's Flute - Can Be Equipped/Used Almost Everywhere]
+300694EF 00FF
+
+[Siren's Flute - Everyone Can Equip It]
+800694E6 FFFF
+
+[Soft - Can Be Equipped/Used Almost Everywhere]
+3006A12B 00FF
+
+[Soft - Everyone Can Equip It]
+8006A122 FFFF
+
+[Stardust Rod - Can Be Equipped/Used Almost Everywhere]
+3006944D 00FF
+
+[Stardust Rod - Everyone Can Equip It]
+80069444 FFFF
+
+[Steepled Hat - Can Be Equipped/Used Almost Everywhere]
+3006983D 00FF
+
+[Steepled Hat - Everyone Can Equip It]
+80069834 FFFF
+
+[Straw Hat - Can Be Equipped/Used Almost Everywhere]
+30069819 00FF
+
+[Straw Hat - Everyone Can Equip It]
+80069810 FFFF
+
+[Survival Vest - Can Be Equipped/Used Almost Everywhere]
+30069B31 00FF
+
+[Survival Vest - Everyone Can Equip It]
+80069B28 FFFF
+
+[Tent - Can Be Equipped/Used Almost Everywhere]
+3006A1F1 00FF
+
+[Tent - Everyone Can Equip It]
+8006A1E8 FFFF
+
+[The Orge - Can Be Equipped/Used Almost Everywhere]
+300690B7 00FF
+
+[The Orge - Everyone Can Equip It]
+800690AE FFFF
+
+[The Tower - Can Be Equipped/Used Almost Everywhere]
+30069123 00FF
+
+[The Tower - Everyone Can Equip It]
+8006911A FFFF
+
+[Thief Gloves - Can Be Equipped/Used Almost Everywhere]
+3006970B 00FF
+
+[Thief Gloves - Everyone Can Equip It]
+80069702 FFFF
+
+[Thief Hat - Can Be Equipped/Used Almost Everywhere]
+3006996F 00FF
+
+[Thief Hat - Everyone Can Equip It]
+80069966 FFFF
+
+[Thunder Gloves - Can Be Equipped/Used Almost Everywhere]
+30069789 00FF
+
+[Thunder Gloves - Everyone Can Equip It]
+80069780 FFFF
+
+[Tiger Fangs - Can Be Equipped/Used Almost Everywhere]
+30069363 00FF
+
+[Tiger Fangs - Everyone Can Equip It]
+8006935A FFFF
+
+[Tiger Racket - Can Be Equipped/Used Almost Everywhere]
+30069417 00FF
+
+[Tiger Racket - Everyone Can Equip It]
+8006940E FFFF
+
+[Tin Armor - Can Be Equipped/Used Almost Everywhere]
+30069C87 00FF
+
+[Tin Armor - Everyone Can Equip It]
+80069C7E FFFF
+
+[Topaz - Can Be Equipped/Used Almost Everywhere]
+3006A09B 00FF
+
+[Topaz - Everyone Can Equip It]
+8006A092 FFFF
+
+[Trident - Can Be Equipped/Used Almost Everywhere]
+3006929D 00FF
+
+[Trident - Everyone Can Equip It]
+80069294 FFFF
+
+[Twist Headband - Can Be Equipped/Used Almost Everywhere]
+300698BB 00FF
+
+[Twist Headband - Everyone Can Equip It]
+800698B2 FFFF
+
+[Ultima Sword - Can Be Equipped/Used Almost Everywhere]
+3006920D 00FF
+
+[Ultima Sword - Everyone Can Equip It]
+80069204 FFFF
+
+[Ultima Weapon - Can Be Equipped/Used Almost Everywhere]
+30069135 00FF
+
+[Ultima Weapon - Everyone Can Equip It]
+8006912C FFFF
+
+[Vaccine - Can Be Equipped/Used Almost Everywhere]
+3006A173 00FF
+
+[Vaccine - Everyone Can Equip It]
+8006A16A FFFF
+
+[Venetia Shield - Can Be Equipped/Used Almost Everywhere]
+300697AD 00FF
+
+[Venetia Shield - Everyone Can Equip It]
+800697A4 FFFF
+
+[Whale Whisker - Can Be Equipped/Used Almost Everywhere]
+30069495 00FF
+
+[Whale Whisker - Everyone Can Equip It]
+8006948C FFFF
+
+[White Robe - Can Be Equipped/Used Almost Everywhere]
+30069C3F 00FF
+
+[White Robe - Everyone Can Equip It]
+80069C36 FFFF
+
+[Wing Edge - Can Be Equipped/Used Almost Everywhere]
+30069645 00FF
+
+[Wing Edge - Everyone Can Equip It]
+8006963C FFFF
+
+[Wizard Rod - Can Be Equipped/Used Almost Everywhere]
+30069483 00FF
+
+[Wizard Rod - Everyone Can Equip It]
+8006947A FFFF
+
+[Wrist - Can Be Equipped/Used Almost Everywhere]
+30069657 00FF
+
+[Wrist - Everyone Can Equip It]
+8006964E FFFF
+
+[Yellow Scarf - Can Be Equipped/Used Almost Everywhere]
+30069F0F 00FF
+
+[Yellow Scarf - Everyone Can Equip It]
+80069F06 FFFF
+
+[Zorlin Shape - Can Be Equipped/Used Almost Everywhere]
+30069081 00FF
+
+[Zorlin Shape - Everyone Can Equip It]
+80069078 FFFF
+
+[Chocobo Hot & Cold Timer Frozen]
+80076F74 0064
+80076F76 0064

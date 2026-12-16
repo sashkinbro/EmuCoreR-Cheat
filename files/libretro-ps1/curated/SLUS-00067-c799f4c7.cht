@@ -1,0 +1,829 @@
+# Castlevania - Symphony of the Night (SLUS-00067)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Castlevania%20-%20Symphony%20of%20the%20Night%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Gold]
+80097BF0 423F
+80097BF2 000F
+
+[Food And Potions Give Full HP]
+80072F78 270F
+
+[Full Enemy List]
+50001902 0000
+8003BF7C FFFF
+
+[Infinite Gold (ASM)]
+801B362E 0000
+
+[Infinite Health (ASM)]
+800FEDF2 2400
+800FEDF6 2400
+
+[Infinite Hearts (ASM)]
+800FE536 3C03
+
+[Infinite Jumps (Once You Have Double Jump Ability)]
+80072F64 0004
+
+[Infinite MP]
+80097BB0 270F
+
+[Infinite MP (ASM)]
+800FDCBA 3C04
+
+[Invincible Alucard]
+D00FE986 9021
+800FE97C 0008
+D00FE986 9021
+800FE97E 03E0
+D00FE986 9021
+800FE982 2400
+
+[Max Attack (Alucard)]
+800A6408 03E7
+
+[Max EXP]
+80097BEC 423F
+80097BEE 000F
+
+[Max Hearts]
+80097BAC 270F
+
+[Max LCK]
+80097BC4 270F
+
+[Max MP]
+80097BB4 270F
+
+[Refill MP Really Fast]
+80101D5E 00FF
+
+[Resistance to curse]
+80072F02 0000
+
+[Resistance to dark]
+80139854 0E79
+
+[Resistance to holy]
+8013984C 0E79
+
+[Resistance to ice]
+80139840 0E79
+
+[Resistance to fire]
+8013983C 0E79
+
+[Resistance To Poison]
+80072F01 0000
+
+[Resistance to stone]
+80139850 0E79
+
+[Stairs don't slow you down (ASM)]
+D0109C62 1482
+80109C62 1000
+D0109CEE 1482
+80109CEE 1000
+
+[Background In Front (Press L1 On Controller 2)]
+D0097498 0002
+8007309C 00F0
+
+[Character Behind Walls (Press R1 On Controller 2)]
+D0097498 0008
+8007309C 0000
+
+[Character in Background]
+800733FC 0000
+
+[No Right Boundaries]
+800730C8 2DB2
+
+[No Walls]
+800730A8 0000
+
+[Toggle Walls On And Off (Press Up+L2 To Turn On, Down+L2 To Turn Off)]
+D0097490 1001
+80097914 0000
+D0097490 4001
+80097914 000F
+
+[Walk through walls 'Hold L2' (Alucard ASM)]
+E0072EE8 0001
+8010CAA6 2400
+E0072EE8 0001
+8010C58A 2400
+E0072EE8 0001
+8010CAAE 1000
+E0072EE8 0001
+8010D16A 1000
+E0072EE8 0001
+8010D422 1000
+E0072EE8 0000
+8010CAA6 1202
+E0072EE8 0000
+8010C58A 1440
+E0072EE8 0000
+8010CAAE 1040
+E0072EE8 0000
+8010D16A 1602
+E0072EE8 0000
+8010D422 1602
+
+[Walls in the foreground are invisible (Darkened)]
+800730A0 0000
+
+[1 Hit Kill ASM (Most Enemies)]
+800FF422 2631
+
+[1-Hit Boss Death (1st Level)]
+D01B2664 003E
+801B2666 A640
+D01BA490 003E
+801BA492 A660
+
+[Attack anything to steal their energy]
+D007D884 0001
+80074090 0082
+800740BE 0002
+80074049 FFFF
+
+[Enemies Take Damage When Touched]
+80072F1C 0010
+80073418 0001
+
+[Most Enemies Die In One Hit]
+500064BC 0000
+8007648E 0000
+
+[Take no damage from enemies]
+800FEDF6 2400
+
+[Take no damage from spikes]
+800FEDF2 2400
+
+[Activate Demon 2 Familiar]
+8009797C 0303
+
+[Activate Fairy 2 Familiar]
+8009797A 0301
+
+[Equipable Sword Familiar Max Power]
+80097C74 03E7
+
+[Familiar Max Damage]
+80073708 FFFF
+
+[Infinite Wing Smash Time]
+80137FFC 001F
+
+[Nose Devil Familiar Name Fix]
+800DFD54 002E
+800DFD56 5624
+800DFD58 4C49
+800DFD5A 00FF
+
+[Pixie Familiar Name Fix]
+800DFD5C 4930
+800DFD5E 4958
+800DFD60 FF45
+
+[Pixie Familiar Sings Nocturne (Long Library Only)]
+D007342E 00DF
+D00736CE 0089
+D009797A 0301
+800736F0 738C
+D0138458 0104
+D00974A0 0002
+80138458 003F
+
+[Quick Level Up Nose Devil Familiar]
+80097C90 FFFF
+
+[Quick Level Up Pixie Familiar]
+80097C84 FFFF
+
+[All Special Item]
+80097982 8180
+80097984 8382
+80097986 8584
+80097988 8786
+80097964 0303
+80097966 0303
+80097968 0303
+8009796A 0303
+8009796C 0303
+8009796E 0303
+80097970 0303
+80097972 0303
+80097974 0303
+80097976 0303
+80097978 0303
+8009797A 0303
+8009797C 0303
+8009797E 0303
+80097980 0303
+
+[All Special Items (GS 2.2 Or Higher Needed!)]
+50000402 0202
+80097982 8180
+50000F02 0000
+80097978 0303
+
+[Have All Items (GS 2.2 Or Higher Needed!)]
+50008202 0000
+8009798A 1010
+
+[2 Characters on screen at a time]
+8007340E FFFF
+
+[Automatic Hell Fire]
+D0097492 0081
+80073404 0022
+
+[Automatically pick up all items on screen and be hit by monsters that are on the screen without even]
+80073414 FFFF
+
+[Can Control Character In Boss Tactics (Press R1+R2 For Manual Control, R1+Circle For Auto Control, L1+L2 To Return To Library)]
+D0097490 000A
+80097914 0000
+D0097490 0028
+80097914 0004
+D0097490 0005
+80097914 0003
+
+[Can't pick up items or be hit]
+80073414 0000
+
+[Chameleon Palette]
+800733EE 8163
+
+[Control Alucard In Ending (Press Down To Stop)]
+D0097490 2000
+800737B0 0002
+D0097490 2000
+80073798 0000
+D0097490 8000
+800737B0 0006
+D0097490 8000
+80073798 0001
+D0097490 4000
+800737B0 0003
+
+[Corners of The Highlighting Red Rectangle Stay Lit And Connect From The Sides To The Current Position]
+8004A386 002E
+8004A38E 002E
+80061B7A 002E
+80061B82 002E
+
+[Crazy Shadow Facing Right]
+800734A8 0000
+
+[Crazy Shadow Facing Right (Alternate)]
+800734AE 0000
+
+[Disable Motion Trail]
+30072F1E 0004
+
+[Enter Programmers Room]
+80097918 0040
+800974A0 0040
+
+[Glide to the left]
+800733E2 FFFF
+
+[Glide to the right]
+800733E0 FFFF
+
+[Have Godlike Protection]
+80139850 0E79
+80072F01 0000
+8013983C 0E79
+80139844 0E79
+8013984C 0E79
+80139854 0E79
+80072F02 0000
+80139840 0E79
+
+[Hellfire Has Greater Spread Pattern]
+D0074140 0001
+8007413C 0001
+D0074140 0001
+800741F8 0001
+
+[Hit Anywhere Both Characters]
+80073FDE FFFF
+8007341E FF00
+
+[Hyper Mode]
+D0097490 1010
+80015340 0000
+D0097490 4010
+80015340 0005
+
+[Lose momentum when jumping, and sometimes get stuck in certain poses]
+80073406 FFFF
+
+[Move During Cutscenes]
+80072FEC 0000
+
+[No Shadow]
+80073488 0000
+
+[No Shadow (Alternate)]
+8007348E 0000
+
+[Open Trap Door In Entrance (Not Inverted)]
+D00974A0 0007
+80181104 0001
+
+[Stop Clock Countdown Timer]
+30074BD6 0028
+
+[Clanging Library Shop Music]
+80138472 000F
+8013848C 0F01
+
+[Fast Library Shop Music]
+801384E8 0000
+
+[Library Shop Music Off]
+800978B0 0000
+
+[Maria In Clock Room No Dialogue (Marble Gallery)]
+8003CA90 07DD
+
+[No sound effects]
+80139000 0076
+
+[Special Game Over Dialogue (Succubus Battle)]
+D00974A0 0012
+D0138458 003E
+80138458 0093
+
+[Special Game Over Dialogue 1 (Richter Battle)]
+D00974A0 0018
+D0138458 003E
+80138458 00DC
+
+[Special Game Over Dialogue 2 (Richter Battle)]
+D00974A0 0018
+D0138458 003E
+80138458 00DD
+
+[Special Game Over Dialogue 3 (Richter Battle)]
+D00974A0 0018
+D0138458 003E
+80138458 00DE
+
+[Turn Off Music (Hold Triangle)]
+D0097490 0010
+80139A70 0000
+
+[Can Fight Akmodan II]
+8003CA74 0000
+8003CA76 0000
+
+[Can Fight Beezlebub]
+8003CA48 0000
+8003CA4A 0000
+
+[Can Fight Cerberus]
+8003CA5C 0000
+8003CA5E 0000
+
+[Can Fight Darkwing Bat]
+8003CA78 0000
+8003CA7A 0000
+
+[Can Fight Death]
+8003CA58 0000
+8003CA5A 0000
+
+[Can Fight Death (No Dialogue)]
+8003BEC8 0001
+
+[Can Fight Death (With Dialogue)]
+8003BEC8 0000
+8003BECA 0000
+
+[Can Fight Doppleganger 40]
+8003CA70 0000
+8003CA72 0000
+
+[Can Fight Doppleganger10]
+8003CA30 0000
+8003CA32 0000
+
+[Can Fight Fake Trevor/Grant/Sypha]
+8003CA54 0000
+8003CA56 0000
+
+[Can Fight Galamoth]
+8003CA7C 0000
+8003CA7E 0000
+
+[Can Fight Granfaloon]
+8003CA34 0000
+8003CA36 0000
+
+[Can Fight Hippogryph]
+8003CA44 0000
+8003CA46 0000
+
+[Can Fight Hippogryph (No Dialogue)]
+8003BE4E 0001
+
+[Can Fight Hippogryph (With Dialogue)]
+8003BE4E 0000
+8003BE50 0000
+
+[Can Fight Karasuman]
+8003CA50 0000
+8003CA52 0000
+
+[Can Fight Lesser Demon]
+8003CA6C 0000
+8003CA6E 0000
+
+[Can Fight Medusa]
+8003CA64 0000
+8003CA66 0000
+
+[Can Fight Minotaur]
+8003CA38 0000
+8003CA3A 0000
+
+[Can Fight Minotaur (No Dialogue)]
+8003BEA2 0001
+
+[Can Fight Minotaur (With Dialogue)]
+8003BEA0 0000
+8003BEA2 0000
+
+[Can Fight Olrox]
+8003CA2C 0000
+8003CA2E 0000
+
+[Can Fight Richter (No Dialogue)]
+8003BE80 0000
+
+[Can Fight Richter]
+8003CA60 0000
+8003CA62 0000
+
+[Can Fight Richter (With Dialogue)]
+8003BE80 0000
+8003BE82 0000
+
+[Can Fight Scylla]
+8003CA3C 0000
+8003CA3E 0000
+8003BEAE 0000
+
+[Can Fight Slogra & Gaibon]
+8003BE70 0000
+8003CA40 0000
+8003CA42 0000
+
+[Can Fight Slogra & Gaibon (Entrance)]
+801812CC 0000
+8003BE24 0000
+
+[Can Fight Succubus]
+8003CA4C 0000
+8003CA4E 0000
+
+[Can Fight Succubus (No Dialogue)]
+8003BE80 0101
+
+[Can Fight Succubus (With Dialogue)]
+8003BEC0 0000
+8003BEC2 0000
+
+[Can Fight The Creature]
+8003CA68 0000
+8003CA6A 0000
+
+[Always Have Flame Whip (Richter)]
+80073FC8 0100
+80074084 0101
+80074140 0102
+800741FC 0103
+800742B8 0104
+80074374 0105
+80074430 0106
+800744EC 0107
+800745A8 0108
+80074664 0109
+80074720 010A
+800747DC 010B
+80074898 010C
+
+[Can Break Spikes (Richter)]
+80097C0C 000E
+
+[Can Collect Relics (Richter)]
+80097964 0000
+80097966 0000
+80097968 0000
+8009796A 0000
+8009796C 0000
+8009796E 0000
+80097970 0000
+80097972 0000
+30097974 0000
+80097976 0000
+80097978 0000
+8009797A 0000
+8009797C 0000
+8009797E 0000
+80097980 0000
+
+[Can Enter Room Under Clockroom (Marble Gallery) (Richter)]
+80097C14 0048
+80097C18 0049
+
+[Invincible Belmont]
+D00FD5BC 0004
+800FD5BC 0008
+D00FD5BE 8C83
+800FD5BE 03E0
+
+[Stretchy Whip (Richter)]
+D0073424 5588
+80073424 55E8
+D0073424 55C8
+80073424 55E8
+
+[Turn Off Music (Hold Circle) (Richter)]
+D0097490 0020
+80139A70 0000
+
+[Walk In Air (Press Down+Circle To Get Down) (Richter)]
+80072F20 0001
+D0097490 4020
+80072F20 0000
+
+[Badelaire Attack Power Max]
+80097C30 03E7
+
+[Holy Water Flame Height Modifier]
+30074D50 0040
+30074EC8 0040
+30075040 0040
+
+[Holy Water Flame Height Modifier (Part 2)]
+300751B8 0040
+30075330 0040
+300754A8 0040
+30075620 0040
+
+[Holy Water Flames Last Longer]
+30074EC5 0001
+300751B5 0001
+300754A5 0001
+
+[Infinite Stop Watch Time]
+80074BD4 0099
+
+[Invisible Weapons And Shields]
+80073FAE FFFF
+
+[Muramasa Attack Power Max (Alternate Code)]
+80097C40 657C
+80097C42 0002
+
+[Stopwatch Timer Doesn't Decrease]
+80074BD4 0005
+
+[Throw Out More Weapons]
+80074C08 000F
+80074D80 000F
+80074EF8 000F
+
+[Alucard Kill One Enemy For Max Level]
+301C297A 00C5
+
+[Always Have All The Essential Equipment Active For The Best Ending]
+80097C00 007B
+80097C04 0010
+80097C08 0022
+80097C0C 000E
+80097C10 0038
+80097C14 0048
+80097C18 0049
+
+[Can Refight Any Boss (ASM) (L1&R1=ON / L2&R2=OFF)]
+D0097490 000C
+800FD504 0000
+D0097490 000C
+800FD506 3C02
+D0097490 0003
+800FD504 CA28
+D0097490 0003
+800FD506 8C22
+
+[Damage enemies when THEY walk into YOU]
+80072F1C 0010
+80073410 0095
+
+[Experience Does Not Decrease with Level]
+800FE1E6 1000
+
+[Have All Items & All Relics & All Familiars]
+800FFD60 0042
+8010044E A044
+8010046E A044
+
+[Have All Relic (Press L1+L2)]
+D0097490 0005
+50000B02 0000
+80097964 0101
+D0097490 0005
+3009797A 0001
+D0097490 0005
+50000202 0000
+8009797E 0101
+D0097490 0005
+3009797D 0001
+
+[Have All Spells]
+80097982 8681
+80097984 8084
+80097986 8382
+80097988 8587
+
+[Instant Death (Press Select+Start)]
+D0097490 0900
+80073FBE 0041
+
+[Invincible (Without Flickering)]
+30072F1C 0010
+
+[Invisible]
+800733EE FFFF
+
+[Invisible codes]
+D0097492 0003
+800733EE 810D
+D0097492 0012
+800733EE 8100
+
+[Jump in Midair Alucard]
+D011025C 2EEC
+80110252 2400
+
+[Jump in Midair Richter]
+D015E2E0 2EEC
+8015E2D6 2400
+
+[Land and walk in mid-air]
+30072F20 0001
+
+[Level 1]
+80097BE8 0001
+80097BEC 0000
+80097BEE 0000
+
+[Life, Magic & Heart Meter Invisible]
+3009713B 0004
+3009716F 0004
+300971A3 0004
+300971F3 0004
+30097227 0004
+3009725B 0004
+3009728F 0004
+300972DB 0004
+300972F7 0004
+3009732B 0004
+3009735F 0004
+300973AB 0004
+300973C7 0004
+300973DF 0004
+
+[Manbat Alucard (Press Up+Triangle+X)]
+D0097490 0048
+80073404 0005
+
+[Most Enemies Freeze]
+D0097492 1002
+800973FC 0001
+80139020 0000
+D0097492 1001
+800973FC 0000
+
+[Music & Sound Effects Are Always In Stereo]
+3006BAF8 0000
+301390A8 0000
+
+[Only Have The Essential Relics]
+80097982 8180
+80097984 8382
+80097986 8584
+80097988 8786
+80097964 0303
+80097966 0303
+80097968 0303
+8009796A 0303
+8009796C 0303
+8009796E 0003
+80097970 0303
+80097972 0003
+80097974 0303
+8009797C 0300
+8009797E 0303
+80097980 0303
+
+[Press L1 To Recovery Triple HP 9999]
+D0097490 0004
+30072F77 0001
+80072F78 270F
+
+[Press L2 And Select To Reset Treasures And Bosses (New Game +)]
+D0097490 0101
+80073060 0000
+D0097490 0101
+50003902 0000
+8003CA2A 0000
+
+[Press Select For Auto Reset]
+D0097490 0100
+80073060 0000
+
+[Rapid Fire]
+80072EE8 0000
+
+[Sub Weapon Selector]
+D0007573 00FB
+80097BFC 0001
+D0007573 00F7
+80097BFC 0002
+D0007573 00FE
+80097BFC 0003
+D0007573 00FD
+80097BFC 0004
+D0007573 007B
+80097BFC 0005
+D0007573 0077
+80097BFC 0006
+D0007573 007E
+80097BFC 0007
+D0007573 007D
+80097BFC 0008
+D0007573 00BB
+80097BFC 0009
+
+[Super Jump (Longer Version)]
+D0097490 0040
+800733E4 0000
+D0097490 8040
+800733E4 0000
+D0097490 2040
+800733E4 0000
+
+[Super Jump (Press X+L1) (Short Version - Cheat Device 2.41 or Higher Needed!)]
+D4000000 0044
+800733E4 0000
+
+[Teleport To Level Entrance (Press L2+Left)]
+D0097490 8001
+8003C9A4 0000
+
+[Teleport To Long Library (Press L2+Right)]
+D0097490 2001
+80073FBE 0041
+
+[Touch all items on screen from anywhere]
+8007341E FFFF
+
+[Turbo]
+D0097490 1010
+80015340 0000
+D0097490 4010
+80015340 0001
+
+[Walk In Air (Press Down+Triangle To Get Down)]
+80072F20 0001
+D0097490 4040
+80072F20 0000
+
+[Richter - Air Dash Doesn't Crash Game (Fixes GS Lite Problems)]
+D0073404 0018
+8003C9A4 0001
+
+[Richter - Holy Cross And Axe Item Crash Don't Crash Game (Fixes GS Lite Problems)]
+D0073424 5658
+8003C9A4 0001
+
+[Richter - Running Doesn't Crash Game (Fixes GS Lite Problems)]
+D0073404 0019
+8003C9A4 0001
+
+[Richter - Super Jump Doesn't Crash Game (Fixes GS Lite Problems)]
+D0073404 0008
+8003C9A4 0001

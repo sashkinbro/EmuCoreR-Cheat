@@ -1,0 +1,451 @@
+# Tomb Raider III - Adventures of Lara Croft (SLUS-00691)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20%28USA%29%20%28Rev%202%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 2 disc.
+
+[Don't Die From Heights or Other Hazards]
+8001A2EA 2400
+8001A32A 2400
+8001712E 2400
+8004B49A 2400
+80060812 2400
+80060842 2400
+8004CBD6 2400
+
+[Get Items From Anywhere]
+800554CE 2400
+8005565A 2400
+
+[Hit Anywhere]
+80046182 1000
+800462FA 2400
+8004633C 001B
+8004633E 1000
+8004348E 1000
+800473E6 1000
+800475FA 1000
+800494CA 2400
+8004978C 005E
+8004978E 1000
+80049E9E 2400
+
+[Invincibility]
+8002874E 1000
+
+[Jesus Mode Hold X]
+800262F8 20C0
+800262FA 0C00
+80008300 0009
+80008302 3C03
+80008304 5EE4
+80008306 2463
+80008308 0000
+8000830A 8463
+80008310 4000
+80008312 3063
+80008314 0002
+80008316 1060
+8000831C 0000
+8000831E 3410
+80008320 0008
+80008322 03E0
+
+[Aldwych - Jumps Go A Helluva Lot Further]
+801D6A0E 00C0
+
+[Aldwych - Jumps Go Further]
+801D6A0E 0040
+
+[Aldwych - Jumps Go Much Further]
+801D6A0E 0080
+
+[Aldwych - Moon Jump]
+D0095EE4 8000
+801D6A10 FFC0
+
+[All Level - Climb Any Flat Wall (Spider Lara)]
+80099146 0001
+
+[All Level - Infinite Grenade Launcher Ammo]
+8009921C 967F
+8009921E 0098
+
+[All Level - Infinite Harpoon Ammo]
+80099214 967F
+80099216 0098
+
+[All Level - Infinite MP5 Ammo]
+80099220 00FF
+
+[All Level - Infinite MP5 Ammo (Alt)]
+80099220 967F
+80099222 0098
+
+[All Level - Push R1 To Light Infinite Number Of Flares]
+D0095EE4 0800
+8009913E 0009
+
+[Antarctica - Jumps Go A Helluva Lot Further]
+801D9862 00C0
+
+[Antarctica - Jumps Go Further]
+801D9862 0040
+
+[Antarctica - Jumps Go Much Further]
+801D9862 0080
+
+[Antarctica - Moon Jump]
+D0095EE4 8000
+801D9864 FFC0
+
+[Area 51 - Jumps Go A Helluva Lot Further]
+801DF6BE 00C0
+
+[Area 51 - Jumps Go Further]
+801DF6BE 0040
+
+[Area 51 - Jumps Go Much Further]
+801DF6BE 0080
+
+[Area 51 - Moon Jump]
+D0095EE4 8000
+801DF6C0 FFC0
+
+[Caves Of Kaliya - Jumps Go A Helluva Lot Further]
+8017B7AA 00C0
+
+[Caves Of Kaliya - Jumps Go Further]
+8017B7AA 0040
+
+[Caves Of Kaliya - Jumps Go Much Further]
+8017B7AA 0080
+
+[Caves Of Kaliya - Moon Jump]
+D0095EE4 8000
+8017B7AC FFC0
+
+[Coastal Village - Jumps Go A Helluva Lot Further]
+801D6E9A 00C0
+
+[Coastal Village - Jumps Go Further]
+801D6E9A 0040
+
+[Coastal Village - Jumps Go Much Further]
+801D6E9A 0080
+
+[Coastal Village - Moon Jump]
+D0095EE4 8000
+801D6E9C FFC0
+
+[Crash Site - Jumps Go A Helluva Lot Further]
+801DC7DA 00C0
+
+[Crash Site - Jumps Go Further]
+801DC7DA 0040
+
+[Crash Site - Jumps Go Much Further]
+801DC7DA 0080
+
+[Crash Site - Moon Jump]
+D0095EE4 8000
+801DC7DC FFC0
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Basement Door Stays Open At Lara's Home]
+801B96AA 011D
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Have All Items/Weapons/Infinite Ammo (Cheat Device 2.2 or Higher Needed!)]
+800974F8 0014
+50001404 0054
+80097530 6784
+50001404 0000
+80097532 0009
+D0095EE4 0800
+50000704 0000
+80099208 03E8
+50000702 0000
+80097516 03E8
+80097580 72AC
+80097582 0009
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Have All Levels (When Loading A Saved Game)]
+D006DC60 0821
+8006DC64 0003
+D006DC60 0821
+8006DC66 2402
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Have All Weapons & Items (Set 1 of 4)]
+800974F8 0014
+80097530 6784
+80097534 67D8
+80097538 682C
+8009753C 6880
+80097540 68D4
+80097544 6928
+80097548 697C
+8009754C 69D0
+80097550 6A24
+80097554 6A78
+80097558 6ACC
+8009755C 6B20
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Have All Weapons & Items (Set 2 of 4)]
+80097560 6B74
+80097564 6BC8
+80097568 6C1C
+8009756C 6C70
+80097570 6CC4
+80097574 6D18
+80097578 6D6C
+8009757C 6DC0
+80097536 0009
+8009753A 0009
+8009753E 0009
+80097542 0009
+80097546 0009
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Have All Weapons & Items (Set 3 of 4)]
+8009754A 0009
+8009754E 0009
+80097552 0009
+80097556 0009
+8009755A 0009
+8009755E 0009
+80097562 0009
+80097566 0009
+8009756A 0009
+8009756E 0009
+80097572 0009
+80097576 0009
+8009757A 0009
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Have All Weapons & Items (Set 3 of 4) (Alt)]
+8009757E 0009
+80099208 03E8
+8009920C 03E8
+80099210 03E8
+80099214 03E8
+80099218 03E8
+8009921C 03E8
+80099220 03E8
+80097516 03E8
+80097518 03E8
+8009751A 03E8
+8009751E 03E8
+80097520 03E8
+80097522 03E8
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Have No Quad Runner At Lara's Home]
+800E8F98 0005
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Matrix Lara (Press Jump Button)]
+D009B3C2 7FFF
+801B90CC FFF6
+D009B3C2 7FFF
+801D3018 FFF2
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Swim In Antarctica Without Freezing]
+8009B044 0257
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Trophy Room Door Stays Open At Lara's Home]
+D01BA612 FFFF
+801BA614 FFFF
+
+[Don't Mix Above Codes With Those Weapon Codes Below (They Are Already Contained Below) - Use Quad Bike In Lara's Home]
+801B7B04 0000
+801B7B06 0001
+801B7B24 C53B
+801B7B2C B9D4
+801B7B32 802D
+801B7B44 0A1C
+801B7B48 F4EA
+801B7B4C FA73
+801B7B60 1F1F
+801B7B62 371F
+801B7B82 0022
+
+[High Security Compound - Jumps Go A Helluva Lot Further]
+801DF992 00C0
+
+[High Security Compound - Jumps Go Further]
+801DF992 0040
+
+[High Security Compound - Jumps Go Much Further]
+801DF992 0080
+
+[High Security Compound - Moon Jump]
+D0095EE4 8000
+801DF994 FFC0
+
+[Jungle - Jumps Go A Helluva Lot Further]
+801D3016 00C0
+
+[Jungle - Jumps Go Further]
+801D3016 0040
+
+[Jungle - Jumps Go Much Further]
+801D3016 0080
+
+[Jungle - Moon Jump]
+D0095EE4 8000
+801D3018 FFC0
+
+[Lara's Home - Infinite Health]
+801B90CE 03E8
+
+[Lara's Home - Jumps Go A Helluva Lot Further]
+801B90CA 00C0
+
+[Lara's Home - Jumps Go Further]
+801B90CA 0040
+
+[Lara's Home - Jumps Go Much Further]
+801B90CA 0080
+
+[Lara's Home - Moon Jump]
+D0095EE4 8000
+801B90CC FFC0
+
+[Lost City Of Tinnos - Jumps Go A Helluva Lot Further]
+801D8A2E 00C0
+
+[Lost City Of Tinnos - Jumps Go Further]
+801D8A2E 0040
+
+[Lost City Of Tinnos - Jumps Go Much Further]
+801D8A2E 0080
+
+[Lost City Of Tinnos - Moon Jump]
+D0095EE4 8000
+801D8A30 FFC0
+
+[Lud's Gate - Jumps Go A Helluva Lot Further]
+801E26D2 00C0
+
+[Lud's Gate - Jumps Go Further]
+801E26D2 0040
+
+[Lud's Gate - Jumps Go Much Further]
+801E26D2 0080
+
+[Lud's Gate - Moon Jump]
+D0095EE4 8000
+801E26D4 FFC0
+
+[Madubu Gorge - Jumps Go A Helluva Lot Further]
+801DABF6 00C0
+
+[Madubu Gorge - Jumps Go Further]
+801DABF6 0040
+
+[Madubu Gorge - Jumps Go Much Further]
+801DABF6 0080
+
+[Madubu Gorge - Moon Jump]
+D0095EE4 8000
+801DABF8 FFC0
+
+[Meteorite Cavern - Jumps Go A Helluva Lot Further]
+801A5BD6 00C0
+
+[Meteorite Cavern - Jumps Go Further]
+801A5BD6 0040
+
+[Meteorite Cavern - Jumps Go Much Further]
+801A5BD6 0080
+
+[Meteorite Cavern - Moon Jump]
+D0095EE4 8000
+801A5BD8 FFC0
+
+[Nevada Desert - Jumps Go A Helluva Lot Further]
+801D65F2 00C0
+
+[Nevada Desert - Jumps Go Further]
+801D65F2 0040
+
+[Nevada Desert - Jumps Go Much Further]
+801D65F2 0080
+
+[Nevada Desert - Moon Jump]
+D0095EE4 8000
+801D65F4 FFC0
+
+[River Ganges - Jumps Go A Helluva Lot Further]
+801D3C86 00C0
+
+[River Ganges - Jumps Go Further]
+801D3C86 0040
+
+[River Ganges - Jumps Go Much Further]
+801D3C86 0080
+
+[River Ganges - Moon Jump]
+D0095EE4 8000
+801D3C88 FFC0
+
+[RX-Tech Mines - Jumps Go A Helluva Lot Further]
+801DCB9E 00C0
+
+[RX-Tech Mines - Jumps Go Further]
+801DCB9E 0040
+
+[RX-Tech Mines - Jumps Go Much Further]
+801DCB9E 0080
+
+[RX-Tech Mines - Moon Jump]
+D0095EE4 8000
+801DCBA0 FFC0
+
+[Temple Of Puna - Jumps Go A Helluva Lot Further]
+8018E14E 00C0
+
+[Temple Of Puna - Jumps Go Further]
+8018E14E 0040
+
+[Temple Of Puna - Jumps Go Much Further]
+8018E14E 0080
+
+[Temple Of Puna - Moon Jump]
+D0095EE4 8000
+8018E150 FFC0
+
+[Temple Ruins - Infinite Health]
+801DB4D6 03E8
+
+[Temple Ruins - Jumps Go A Helluva Lot Further]
+801DB4D2 00C0
+
+[Temple Ruins - Jumps Go Further]
+801DB4D2 0040
+
+[Temple Ruins - Jumps Go Much Further]
+801DB4D2 0080
+
+[Temple Ruins - Moon Jump]
+D0095EE4 8000
+801DB4D4 FFC0
+
+[Thames Warf - Jumps Go A Helluva Lot Further]
+801E1FDE 00C0
+
+[Thames Warf - Jumps Go Further]
+801E1FDE 0040
+
+[Thames Warf - Jumps Go Much Further]
+801E1FDE 0080
+
+[The City - Jumps Go A Helluva Lot Further]
+801927BE 00C0
+
+[The City - Jumps Go Further]
+801927BE 0040
+
+[The City - Jumps Go Much Further]
+801927BE 0080
+
+[The City - Moon Jump]
+D0095EE4 8000
+801927C0 FFC0

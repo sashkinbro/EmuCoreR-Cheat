@@ -1,0 +1,418 @@
+# Vagrant Story (SLES-02754)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vagrant%20Story%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Axe & Mace - Black Nebula]
+8004E7CC C000
+
+[Axe & Mace - Glacial Gale]
+8004E764 C000
+
+[Axe & Mace - Killer Mantis]
+8004E798 C000
+
+[Axe & Mace - Mistral Edge]
+8004E730 C000
+
+[Bare Hands - Lotus Palm]
+8004EC10 C000
+
+[Bare Hands - Retribution]
+8004ECAC C000
+
+[Bare Hands - Vermillion Aura]
+8004EC78 C000
+
+[Bare Hands - Vertigo]
+8004EC44 C000
+
+[Chain abilities - Crimson Pain]
+8004C544 9000
+
+[Chain abilities - Dulling Impact]
+8004C67C 9000
+
+[Chain abilities - Gain Life]
+8004C40C 9000
+
+[Chain abilities - Gain Magic]
+8004C474 9000
+
+[Chain abilities - Heavy Shot]
+8004C3D8 9000
+
+[Chain abilities - Instill]
+8004C578 9000
+
+[Chain abilities - Mind Ache]
+8004C4DC 9000
+
+[Chain abilities - Mind Assault]
+8004C440 9000
+
+[Chain abilities - Numbing Claw]
+8004C648 9000
+
+[Chain abilities - Paralysis Pulse]
+8004C5E0 9000
+
+[Chain abilities - Phantom Pain]
+8004C5AC 9000
+
+[Chain abilities - Raging Ache]
+8004C4A8 9000
+
+[Chain abilities - Snake Venom]
+8004C6E4 9000
+
+[Chain abilities - Temper]
+8004C510 9000
+
+[Crossbow - Brimstone Hail]
+8004EB40 C000
+
+[Crossbow - Death Wail]
+8004EBA8 C000
+
+[Crossbow - Heaven's Scorn]
+8004EB74 C000
+
+[Crossbow - Sanctus Flare]
+8004EBDC C000
+
+[Dagger - Double Fang]
+8004E528 C000
+
+[Dagger - Shadoweave]
+8004E4F4 C000
+
+[Dagger - Whistle Sting]
+8004E4C0 C000
+
+[Dagger - Wyrm Scorn]
+8004E55C C000
+
+[Defense abilities - Absorb Damage]
+8004C884 9000
+
+[Defense abilities - Absorb Magic]
+8004C850 9000
+
+[Defense abilities - Aqua Ward]
+8004C988 9000
+
+[Defense abilities - Demonscale]
+8004C9F0 9000
+
+[Defense abilities - Fire Proof]
+8004C920 9000
+
+[Defense abilities - Impact Guard]
+8004C8B8 9000
+
+[Defense abilities - Phantom Shield]
+8004CA24 9000
+
+[Defense abilities - Reflect Damage]
+8004C81C 9000
+
+[Defense abilities - Reflect Magic]
+8004C7E8 9000
+
+[Defense abilities - Shadow Guard]
+8004C9BC 9000
+
+[Defense abilities - Siphon Soul]
+8004C7B4 9000
+
+[Defense abilities - Terra Ward]
+8004C954 9000
+
+[Defense abilities - Ward]
+8004C780 9000
+
+[Defense abilities - Wind Break]
+8004C8EC 9000
+
+[Enable Battle Abilities - Have all battle abilities (ROM-Version 2.2 or higher required)]
+50002034 0000
+8004C3D8 9000
+
+[Gazette - Chest count highscore 100%]
+800604B0 0034
+
+[Gazette - Map completion highscore 100%]
+800604AC 016C
+
+[Great Axe - Accursed Umbra]
+8004E834 C000
+
+[Great Axe - Bear Claw]
+8004E800 C000
+
+[Great Axe - Emetic Bomb]
+8004E89C C000
+
+[Great Axe - Iron Ripper]
+8004E868 C000
+
+[Great Sword - Advent Sign]
+8004E6FC C000
+
+[Great Sword - Sunder]
+8004E660 C000
+
+[Great Sword - Swallow Slash]
+8004E6C8 C000
+
+[Great Sword - Thunderwave]
+8004E694 C000
+
+[Have Break Arts - Have all break arts (ROM-Version 2.2 or higher required)]
+50002834 0000
+8004E4C0 C000
+
+[Heavy Mace - Bonecrusher]
+8004E9A0 C000
+
+[Heavy Mace - Hex Flux]
+8004EA3C C000
+
+[Heavy Mace - Ignis Wheel]
+8004EA08 C000
+
+[Heavy Mace - Quickshock]
+8004E9D4 C000
+
+[Max Items - Slot 1]
+300614E2 0064
+
+[Max Items - Slot 2]
+300614E6 0064
+
+[Have all magic, break arts and battle abilities]
+D00F9860 0004
+800F9862 2400
+
+[Infinite item usage]
+80104E8C 0000
+80104E8E 0000
+
+[PAL2NTSC]
+8003247C 0000
+
+[Saved once (ROM-Version 2.2 or higher required)]
+50000302 0000
+800605B8 0000
+
+[Time 00:00:00]
+D0042BD4 15F4
+80042BD4 0000
+D0042BD4 0000
+80042BD6 0000
+
+[Y-Fix]
+80029420 0000
+
+[Pole Arm - Giga Tempest]
+8004EAD8 C000
+
+[Pole Arm - Ruination]
+8004EA70 C000
+
+[Pole Arm - Scythe Wind]
+8004EAA4 C000
+
+[Pole Arm - Spiral Scourge]
+8004EB0C C000
+
+[Score Menu - Have all monsters in encyclopaedia (ROM-Version 2.2 or higher required)]
+50001602 0000
+800604B4 FFFF
+
+[Score Menu - Have all titles]
+80060418 FFFF
+8006041A FFFF
+
+[Score Menu - Max score]
+8010A460 C9FF
+8010A462 3B9A
+
+[Staff - Gravis Aether]
+8004E938 C000
+
+[Staff - Riskbreak]
+8004E904 C000
+
+[Staff - Sirocco]
+8004E8D0 C000
+
+[Staff - Trinity Pulse]
+8004E96C C000
+
+[Sword - Cherry Ronde]
+8004E5F8 8000
+
+[Sword - Papillon Reel]
+8004E62C C000
+
+[Sword - Rending Gale]
+8004E590 C000
+
+[Sword - Vile Scar]
+8004E5C4 C000
+
+[Unlock Teleport Locations - Advent Ground]
+30061C6C 0001
+
+[Unlock Teleport Locations - Bandits' Hollow]
+30061C7C 0001
+
+[Unlock Teleport Locations - Black Market]
+30061C68 0001
+
+[Unlock Teleport Locations - Crumbling Market]
+30061C7A 0001
+
+[Unlock Teleport Locations - Debug Area (Use WTW to get out of wall)]
+30061C89 0001
+
+[Unlock Teleport Locations - Forest River]
+30061C74 0001
+
+[Unlock Teleport Locations - Gods Hands Work Shop]
+30061C88 0001
+
+[Unlock Teleport Locations - Hall of Revenge]
+30061C69 0001
+
+[Unlock Teleport Locations - Junction Point Work Shop]
+30061C83 0001
+
+[Unlock Teleport Locations - Keane's Work Shop]
+30061C78 0001
+
+[Unlock Teleport Locations - Kesch Bridge]
+30061C81 0001
+
+[Unlock Teleport Locations - Magic Hammer Work Shop]
+30061C6E 0001
+
+[Unlock Teleport Locations - Metal Works Work Shop]
+30061C82 0001
+
+[Unlock Teleport Locations - Plateia Lumitar]
+30061C85 0001
+
+[Unlock Teleport Locations - Rue Bouquet]
+30061C71 0001
+
+[Unlock Teleport Locations - Rue Lejour]
+30061C80 0001
+
+[Unlock Teleport Locations - Rue Vermillion]
+30061C6D 0001
+
+[Unlock Teleport Locations - Sin and Punishment]
+30061C86 0001
+
+[Unlock Teleport Locations - Sinner's Corner]
+30061C79 0001
+
+[Unlock Teleport Locations - The Atrium]
+30061C87 0001
+
+[Unlock Teleport Locations - The Auction Block]
+30061C7E 0001
+
+[Unlock Teleport Locations - The Crossing]
+30061C6F 0001
+
+[Unlock Teleport Locations - The Dark Coast]
+30061C84 0001
+
+[Unlock Teleport Locations - The Dark Tunnel]
+30061C70 0001
+
+[Unlock Teleport Locations - The Faerie Circle]
+30061C73 0001
+
+[Unlock Teleport Locations - The Ore Road]
+30061C7D 0001
+
+[Unlock Teleport Locations - The Sunless Way]
+30061C72 0001
+
+[Unlock Teleport Locations - The Warrior's Rest]
+30061C77 0001
+
+[Unlock Teleport Locations - The Withered Spring]
+30061C6A 0001
+
+[Unlock Teleport Locations - The Wood Gate]
+30061C75 0001
+
+[Unlock Teleport Locations - Treaty Room]
+30061C7B 0001
+
+[Unlock Teleport Locations - Valdiman Gates]
+30061C76 0001
+
+[Unlock Teleport Locations - Way Down]
+30061C7F 0001
+
+[Unlock Teleport Locations - Wine Guild Hall]
+30061C67 0001
+
+[Unlock Teleport Locations - Work of Art Work Shop]
+30061C6B 0001
+
+[Unlock Teleport Locations - Worker's Breakroom]
+30061C66 0001
+
+[Walk Through Walls - Off (Press L1 & L2 & R1 & R2 & Select)]
+D003FF5A F0FE
+800A571C 9821
+D003FF5A F0FE
+800A596A 1040
+D003FF5A F0FE
+800A59CE 1040
+D003FF5A F0FE
+800A59D6 1240
+D003FF5A F0FE
+800A5B7E 1645
+D003FF5A F0FE
+800A5C3E 1642
+D003FF5A F0FE
+800A5DD6 1860
+D003FF5A F0FE
+800A650E A600
+D003FF5A F0FE
+800A70A6 2402
+D003FF5A F0FE
+800A752A 1040
+
+[Walk Through Walls - On (Press L1 & L2 & R1 & R2)]
+D003FF5A F0FF
+800A571C 2400
+D003FF5A F0FF
+800A596A 1000
+D003FF5A F0FF
+800A59CE 2400
+D003FF5A F0FF
+800A59D6 1000
+D003FF5A F0FF
+800A5B7E 1000
+D003FF5A F0FF
+800A5C3E 1000
+D003FF5A F0FF
+800A5DD6 1000
+D003FF5A F0FF
+800A650E 2400
+D003FF5A F0FF
+800A70A6 2400
+D003FF5A F0FF
+800A752A 1000

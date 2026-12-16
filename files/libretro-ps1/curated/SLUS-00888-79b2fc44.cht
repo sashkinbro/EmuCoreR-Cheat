@@ -1,0 +1,1356 @@
+# Worms Armageddon (SLUS-00888)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Worms%20Armageddon%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Walk Up Steep Walls (ASM)]
+80063ECA 1000
+
+[Have Axe]
+8014B50C 0001
+
+[Have Banana Bomb]
+8014B508 0001
+
+[Have Cluster Bomb]
+8014B504 0001
+
+[Have EarthQuake]
+8014B510 0001
+
+[Have Grenade]
+8014B500 0001
+
+[Have Hand Gun]
+8014B518 0001
+
+[Have Homing Missile]
+8014B4F0 0001
+
+[Have Homing Pigeon]
+8014B4F8 0001
+
+[Have Long Bow]
+8014B524 0001
+
+[Have Minigun]
+8014B520 0001
+
+[Have Mortar]
+8014B4F4 0001
+
+[Have Sheep Launcher]
+8014B4FC 0001
+
+[Have Shot Gun]
+8014B514 0001
+
+[Have Uzi]
+8014B51C 0001
+
+[Infinite Axe]
+8014B50E 0001
+
+[Infinite Banana Bomb]
+8014B50A 0001
+
+[Infinite Cluster Bomb]
+8014B506 0001
+
+[Infinite EarthQuake]
+8014B512 0001
+
+[Infinite Grenade]
+8014B502 0001
+
+[Infinite Hand Gun]
+8014B51A 0001
+
+[Infinite Homing Missile]
+8014B4F2 0001
+
+[Infinite Homing Pigeon]
+8014B4FA 0001
+
+[Infinite Long Bow]
+8014B526 0001
+
+[Infinite Minigun]
+8014B522 0001
+
+[Infinite Mortar]
+8014B4F6 0001
+
+[Infinite Round Time]
+8019B440 7740
+8019B442 001B
+
+[Infinite Sheep Launcher]
+8014B4FE 0001
+
+[Infinite Shot Gun]
+8014B516 0001
+
+[Infinite Uzi]
+8014B51E 0001
+
+[Infinite Weapons Training Time]
+8019AA0C EA60
+
+[P1 Indestructable Team (Cheat Device 3.0 Or Higher Needed!)]
+5000049C 0000
+8014AAA8 0064
+
+[P2 Indestructable Team (Cheat Device 3.0 Or Higher Needed!)]
+5000049C 0000
+8014AD54 0064
+
+[P3 Indestructable Team (Cheat Device 3.0 Or Higher Needed!)]
+5000049C 0000
+8014B000 0064
+
+[P4 Indestructable Team (Cheat Device 3.0 Or Higher Needed!)]
+5000049C 0000
+8014B2AC 0064
+
+[Rig Turn Timer (Cheat Device 2.2 Or Higher Needed!)]
+D219B444 1027
+8019B448 1027
+
+[Mission 1 - Always 1 Attempt (Cartwright Codes)]
+301E2EBC 0001
+
+[Mission 1 - Always 1 Attempt (Cheesh Codes)]
+301E24FC 0001
+
+[Mission 1 - Always 1 Attempt (Probe Codes)]
+301E2B7C 0001
+
+[Mission 1 - Always 1 Attempt (The Gods Codes)]
+301E21BC 0001
+
+[Mission 1 - Always 1 Attempt (Towell Codes)]
+301E283C 0001
+
+[Mission 1 - Unlock The Next Level (Cartwright Codes)]
+301E2EC4 0001
+
+[Mission 1 - Unlock The Next Level (Cheesh Codes)]
+301E2504 0001
+
+[Mission 1 - Unlock The Next Level (Probe Codes)]
+301E2B84 0001
+
+[Mission 1 - Unlock The Next Level (The Gods Codes)]
+301E21C4 0001
+
+[Mission 1 - Unlock The Next Level (Towell Codes)]
+301E2844 0001
+
+[Mission 10 - Always 1 Attempt (Cartwright Codes)]
+301E2F28 0001
+
+[Mission 10 - Always 1 Attempt (Cheesh Codes)]
+301E2564 0001
+
+[Mission 10 - Always 1 Attempt (Probe Codes)]
+301E2BE8 0001
+
+[Mission 10 - Always 1 Attempt (The Gods Codes)]
+301E2228 0001
+
+[Mission 10 - Unlock The Next Level (Cartwright Codes)]
+301E2F30 0001
+
+[Mission 10 - Unlock The Next Level (Cheesh Codes)]
+301E256C 0001
+
+[Mission 10 - Unlock The Next Level (Probe Codes)]
+301E2BF0 0001
+
+[Mission 10 - Unlock The Next Level (The Gods Codes)]
+301E2230 0001
+
+[Mission 10 - Unlock The Next Level (Towell Codes)]
+301E28AC 0001
+
+[Mission 11 - Always 1 Attempt (Cartwright Codes)]
+301E2F34 0001
+
+[Mission 11 - Always 1 Attempt (Cheesh Codes)]
+301E2570 0001
+
+[Mission 11 - Always 1 Attempt (Probe Codes)]
+301E2BF4 0001
+
+[Mission 11 - Always 1 Attempt (The Gods Codes)]
+301E2234 0001
+
+[Mission 11 - Always 1 Attempt (Towell Codes)]
+301E28B0 0001
+
+[Mission 11 - Unlock The Next Level (Cartwright Codes)]
+301E2F3C 0001
+
+[Mission 11 - Unlock The Next Level (Cheesh Codes)]
+301E2578 0001
+
+[Mission 11 - Unlock The Next Level (Probe Codes)]
+301E2BFC 0001
+
+[Mission 11 - Unlock The Next Level (The Gods Codes)]
+301E223C 0001
+
+[Mission 11 - Unlock The Next Level (Towell Codes)]
+301E28B8 0001
+
+[Mission 12 - Always 1 Attempt (Cartwright Codes)]
+301E2F40 0001
+
+[Mission 12 - Always 1 Attempt (Cheesh Codes)]
+301E257C 0001
+
+[Mission 12 - Always 1 Attempt (Probe Codes)]
+301E2C00 0001
+
+[Mission 12 - Always 1 Attempt (The Gods Codes)]
+301E2240 0001
+
+[Mission 12 - Always 1 Attempt (Towell Codes)]
+301E28BC 0001
+
+[Mission 12 - Unlock The Next Level (Cartwright Codes)]
+301E2F48 0001
+
+[Mission 12 - Unlock The Next Level (Cheesh Codes)]
+301E2584 0001
+
+[Mission 12 - Unlock The Next Level (Probe Codes)]
+301E2C08 0001
+
+[Mission 12 - Unlock The Next Level (The Gods Codes)]
+301E2248 0001
+
+[Mission 12 - Unlock The Next Level (Towell Codes)]
+301E28C4 0001
+
+[Mission 13 - Always 1 Attempt (Cartwright Codes)]
+301E2F4C 0001
+
+[Mission 13 - Always 1 Attempt (Cheesh Codes)]
+301E2588 0001
+
+[Mission 13 - Always 1 Attempt (Probe Codes)]
+301E2C0C 0001
+
+[Mission 13 - Always 1 Attempt (The Gods Codes)]
+301E224C 0001
+
+[Mission 13 - Always 1 Attempt (Towell Codes)]
+301E28C8 0001
+
+[Mission 13 - Unlock The Next Level (Cartwright Codes)]
+301E2F54 0001
+
+[Mission 13 - Unlock The Next Level (Cheesh Codes)]
+301E2590 0001
+
+[Mission 13 - Unlock The Next Level (Probe Codes)]
+301E2C14 0001
+
+[Mission 13 - Unlock The Next Level (The Gods Codes)]
+301E2254 0001
+
+[Mission 13 - Unlock The Next Level (Towell Codes)]
+301E28D0 0001
+
+[Mission 14 - Always 1 Attempt (Cartwright Codes)]
+301E2F58 0001
+
+[Mission 14 - Always 1 Attempt (Cheesh Codes)]
+301E2594 0001
+
+[Mission 14 - Always 1 Attempt (Probe Codes)]
+301E2C18 0001
+
+[Mission 14 - Always 1 Attempt (The Gods Codes)]
+301E2258 0001
+
+[Mission 14 - Always 1 Attempt (Towell Codes)]
+301E28D4 0001
+
+[Mission 14 - Unlock The Next Level (Cartwright Codes)]
+301E2F60 0001
+
+[Mission 14 - Unlock The Next Level (Cheesh Codes)]
+301E259C 0001
+
+[Mission 14 - Unlock The Next Level (Probe Codes)]
+301E2C20 0001
+
+[Mission 14 - Unlock The Next Level (The Gods Codes)]
+301E2260 0001
+
+[Mission 14 - Unlock The Next Level (Towell Codes)]
+301E28DC 0001
+
+[Mission 15 - Always 1 Attempt (Cartwright Codes)]
+301E2F64 0001
+
+[Mission 15 - Always 1 Attempt (Cheesh Codes)]
+301E25A0 0001
+
+[Mission 15 - Always 1 Attempt (Probe Codes)]
+301E2C24 0001
+
+[Mission 15 - Always 1 Attempt (The Gods Codes)]
+301E2264 0001
+
+[Mission 15 - Always 1 Attempt (Towell Codes)]
+301E28E0 0001
+
+[Mission 15 - Unlock The Next Level (Cartwright Codes)]
+301E2F6C 0001
+
+[Mission 15 - Unlock The Next Level (Cheesh Codes)]
+301E25A8 0001
+
+[Mission 15 - Unlock The Next Level (Probe Codes)]
+301E2C2C 0001
+
+[Mission 15 - Unlock The Next Level (The Gods Codes)]
+301E226C 0001
+
+[Mission 15 - Unlock The Next Level (Towell Codes)]
+301E28E8 0001
+
+[Mission 16 - Always 1 Attempt (Cartwright Codes)]
+301E2F70 0001
+
+[Mission 16 - Always 1 Attempt (Cheesh Codes)]
+301E25AC 0001
+
+[Mission 16 - Always 1 Attempt (Probe Codes)]
+301E2C30 0001
+
+[Mission 16 - Always 1 Attempt (The Gods Codes)]
+301E2270 0001
+
+[Mission 16 - Always 1 Attempt (Towell Codes)]
+301E28EC 0001
+
+[Mission 16 - Unlock The Next Level (Cartwright Codes)]
+301E2F78 0001
+
+[Mission 16 - Unlock The Next Level (Cheesh Codes)]
+301E25B4 0001
+
+[Mission 16 - Unlock The Next Level (Probe Codes)]
+301E2C38 0001
+
+[Mission 16 - Unlock The Next Level (The Gods Codes)]
+301E2278 0001
+
+[Mission 16 - Unlock The Next Level (Towell Codes)]
+301E28F4 0001
+
+[Mission 17 - Always 1 Attempt (Cartwright Codes)]
+301E2F7C 0001
+
+[Mission 17 - Always 1 Attempt (Cheesh Codes)]
+301E25B8 0001
+
+[Mission 17 - Always 1 Attempt (Probe Codes)]
+301E2C3C 0001
+
+[Mission 17 - Always 1 Attempt (The Gods Codes)]
+301E227C 0001
+
+[Mission 17 - Always 1 Attempt (Towell Codes)]
+301E28F8 0001
+
+[Mission 17 - Unlock The Next Level (Cartwright Codes)]
+301E2F84 0001
+
+[Mission 17 - Unlock The Next Level (Cheesh Codes)]
+301E25C0 0001
+
+[Mission 17 - Unlock The Next Level (Probe Codes)]
+301E2C44 0001
+
+[Mission 17 - Unlock The Next Level (The Gods Codes)]
+301E2284 0001
+
+[Mission 17 - Unlock The Next Level (Towell Codes)]
+301E2900 0001
+
+[Mission 18 - Always 1 Attempt (Cartwright Codes)]
+301E2F88 0001
+
+[Mission 18 - Always 1 Attempt (Cheesh Codes)]
+301E25C4 0001
+
+[Mission 18 - Always 1 Attempt (Probe Codes)]
+301E2C48 0001
+
+[Mission 18 - Always 1 Attempt (The Gods Codes)]
+301E2288 0001
+
+[Mission 18 - Always 1 Attempt (Towell Codes)]
+301E2904 0001
+
+[Mission 18 - Unlock The Next Level (Cartwright Codes)]
+301E2F90 0001
+
+[Mission 18 - Unlock The Next Level (Cheesh Codes)]
+301E25CC 0001
+
+[Mission 18 - Unlock The Next Level (Probe Codes)]
+301E2C50 0001
+
+[Mission 18 - Unlock The Next Level (The Gods Codes)]
+301E2290 0001
+
+[Mission 18 - Unlock The Next Level (Towell Codes)]
+301E290C 0001
+
+[Mission 19 - Always 1 Attempt (Cartwright Codes)]
+301E2F94 0001
+
+[Mission 19 - Always 1 Attempt (Cheesh Codes)]
+301E25D0 0001
+
+[Mission 19 - Always 1 Attempt (Probe Codes)]
+301E2C54 0001
+
+[Mission 19 - Always 1 Attempt (The Gods Codes)]
+301E2294 0001
+
+[Mission 19 - Always 1 Attempt (Towell Codes)]
+301E2910 0001
+
+[Mission 19 - Unlock The Next Level (Cartwright Codes)]
+301E2F9C 0001
+
+[Mission 19 - Unlock The Next Level (Cheesh Codes)]
+301E25D8 0001
+
+[Mission 19 - Unlock The Next Level (Probe Codes)]
+301E2C5C 0001
+
+[Mission 19 - Unlock The Next Level (The Gods Codes)]
+301E229C 0001
+
+[Mission 19 - Unlock The Next Level (Towell Codes)]
+301E2918 0001
+
+[Mission 2 - Always 1 Attempt (Cartwright Codes)]
+301E2EC8 0001
+
+[Mission 2 - Always 1 Attempt (Probe Codes)]
+301E2B88 0001
+
+[Mission 2 - Always 1 Attempt (The Gods Codes)]
+301E21C8 0001
+
+[Mission 2 - Always 1 Attempt (Towell Codes)]
+301E2848 0001
+
+[Mission 2 - Unlock The Next Level (Cartwright Codes)]
+301E2ED0 0001
+
+[Mission 2 - Unlock The Next Level (Cheesh Codes)]
+301E250C 0001
+
+[Mission 2 - Unlock The Next Level (Probe Codes)]
+301E2B90 0001
+
+[Mission 2 - Unlock The Next Level (The Gods Codes)]
+301E21D0 0001
+
+[Mission 2 - Unlock The Next Level (Towell Codes)]
+301E2850 0001
+
+[Mission 20 - Always 1 Attempt (Cartwright Codes)]
+301E2FA0 0001
+
+[Mission 20 - Always 1 Attempt (Cheesh Codes)]
+301E25DC 0001
+
+[Mission 20 - Always 1 Attempt (Probe Codes)]
+301E2C60 0001
+
+[Mission 20 - Always 1 Attempt (The Gods Codes)]
+301E22A0 0001
+
+[Mission 20 - Always 1 Attempt (Towell Codes)]
+301E291C 0001
+
+[Mission 20 - Unlock The Next Level (Cartwright Codes)]
+301E2FA8 0001
+
+[Mission 20 - Unlock The Next Level (Cheesh Codes)]
+301E25E4 0001
+
+[Mission 20 - Unlock The Next Level (Probe Codes)]
+301E2C68 0001
+
+[Mission 20 - Unlock The Next Level (The Gods Codes)]
+301E22A8 0001
+
+[Mission 20 - Unlock The Next Level (Towell Codes)]
+301E2924 0001
+
+[Mission 21 - Always 1 Attempt (Cartwright Codes)]
+301E2FAC 0001
+
+[Mission 21 - Always 1 Attempt (Cheesh Codes)]
+301E25E8 0001
+
+[Mission 21 - Always 1 Attempt (Probe Codes)]
+301E2C6C 0001
+
+[Mission 21 - Always 1 Attempt (The Gods Codes)]
+301E22AC 0001
+
+[Mission 21 - Always 1 Attempt (Towell Codes)]
+301E2928 0001
+
+[Mission 21 - Unlock The Next Level (Cartwright Codes)]
+301E2FB4 0001
+
+[Mission 21 - Unlock The Next Level (Cheesh Codes)]
+301E25F0 0001
+
+[Mission 21 - Unlock The Next Level (Probe Codes)]
+301E2C74 0001
+
+[Mission 21 - Unlock The Next Level (The Gods Codes)]
+301E22B4 0001
+
+[Mission 21 - Unlock The Next Level (Towell Codes)]
+301E2930 0001
+
+[Mission 22 - Always 1 Attempt (Cartwright Codes)]
+301E2FB8 0001
+
+[Mission 22 - Always 1 Attempt (Cheesh Codes)]
+301E25F4 0001
+
+[Mission 22 - Always 1 Attempt (Probe Codes)]
+301E2C78 0001
+
+[Mission 22 - Always 1 Attempt (The Gods Codes)]
+301E22B8 0001
+
+[Mission 22 - Always 1 Attempt (Towell Codes)]
+301E2934 0001
+
+[Mission 22 - Unlock The Next Level (Cartwright Codes)]
+301E2FC0 0001
+
+[Mission 22 - Unlock The Next Level (Cheesh Codes)]
+301E25FC 0001
+
+[Mission 22 - Unlock The Next Level (Probe Codes)]
+301E2C80 0001
+
+[Mission 22 - Unlock The Next Level (The Gods Codes)]
+301E22C0 0001
+
+[Mission 22 - Unlock The Next Level (Towell Codes)]
+301E293C 0001
+
+[Mission 23 - Always 1 Attempt (Cartwright Codes)]
+301E2FC4 0001
+
+[Mission 23 - Always 1 Attempt (Cheesh Codes)]
+301E2600 0001
+
+[Mission 23 - Always 1 Attempt (Probe Codes)]
+301E2C84 0001
+
+[Mission 23 - Always 1 Attempt (The Gods Codes)]
+301E22C4 0001
+
+[Mission 23 - Always 1 Attempt (Towell Codes)]
+301E2940 0001
+
+[Mission 23 - Unlock The Next Level (Cartwright Codes)]
+301E2FCC 0001
+
+[Mission 23 - Unlock The Next Level (Cheesh Codes)]
+301E2608 0001
+
+[Mission 23 - Unlock The Next Level (Probe Codes)]
+301E2C8C 0001
+
+[Mission 23 - Unlock The Next Level (The Gods Codes)]
+301E22CC 0001
+
+[Mission 23 - Unlock The Next Level (Towell Codes)]
+301E2948 0001
+
+[Mission 24 - Always 1 Attempt (Cartwright Codes)]
+301E2FD0 0001
+
+[Mission 24 - Always 1 Attempt (Cheesh Codes)]
+301E260C 0001
+
+[Mission 24 - Always 1 Attempt (Probe Codes)]
+301E2C90 0001
+
+[Mission 24 - Always 1 Attempt (The Gods Codes)]
+301E22D0 0001
+
+[Mission 24 - Always 1 Attempt (Towell Codes)]
+301E294C 0001
+
+[Mission 24 - Unlock The Next Level (Cartwright Codes)]
+301E2FD8 0001
+
+[Mission 24 - Unlock The Next Level (Cheesh Codes)]
+301E2514 0001
+
+[Mission 24 - Unlock The Next Level (Probe Codes)]
+301E2C98 0001
+
+[Mission 24 - Unlock The Next Level (The Gods Codes)]
+301E22D8 0001
+
+[Mission 24 - Unlock The Next Level (Towell Codes)]
+301E2954 0001
+
+[Mission 25 - Always 1 Attempt (Cartwright Codes)]
+301E2FDC 0001
+
+[Mission 25 - Always 1 Attempt (Cheesh Codes)]
+301E2618 0001
+
+[Mission 25 - Always 1 Attempt (Probe Codes)]
+301E2C9C 0001
+
+[Mission 25 - Always 1 Attempt (The Gods Codes)]
+301E22DC 0001
+
+[Mission 25 - Always 1 Attempt (Towell Codes)]
+301E2958 0001
+
+[Mission 25 - Unlock The Next Level (Cartwright Codes)]
+301E2FE4 0001
+
+[Mission 25 - Unlock The Next Level (Cheesh Codes)]
+301E2620 0001
+
+[Mission 25 - Unlock The Next Level (Probe Codes)]
+301E2CA4 0001
+
+[Mission 25 - Unlock The Next Level (The Gods Codes)]
+301E22E4 0001
+
+[Mission 25 - Unlock The Next Level (Towell Codes)]
+301E2960 0001
+
+[Mission 26 - Always 1 Attempt (Cartwright Codes)]
+301E2FE8 0001
+
+[Mission 26 - Always 1 Attempt (Cheesh Codes)]
+301E2624 0001
+
+[Mission 26 - Always 1 Attempt (Probe Codes)]
+301E2CA8 0001
+
+[Mission 26 - Always 1 Attempt (The Gods Codes)]
+301E22E8 0001
+
+[Mission 26 - Always 1 Attempt (Towell Codes)]
+301E2964 0001
+
+[Mission 26 - Unlock The Next Level (Cartwright Codes)]
+301E2FF0 0001
+
+[Mission 26 - Unlock The Next Level (Cheesh Codes)]
+301E262C 0001
+
+[Mission 26 - Unlock The Next Level (Probe Codes)]
+301E2CB0 0001
+
+[Mission 26 - Unlock The Next Level (The Gods Codes)]
+301E22F0 0001
+
+[Mission 26 - Unlock The Next Level (Towell Codes)]
+301E296C 0001
+
+[Mission 27 - Always 1 Attempt (Cartwright Codes)]
+301E2FF4 0001
+
+[Mission 27 - Always 1 Attempt (Cheesh Codes)]
+301E2630 0001
+
+[Mission 27 - Always 1 Attempt (Probe Codes)]
+301E2CB4 0001
+
+[Mission 27 - Always 1 Attempt (The Gods Codes)]
+301E22F4 0001
+
+[Mission 27 - Always 1 Attempt (Towell Codes)]
+301E2970 0001
+
+[Mission 27 - Unlock The Next Level (Cartwright Codes)]
+301E2FFC 0001
+
+[Mission 27 - Unlock The Next Level (Cheesh Codes)]
+301E2638 0001
+
+[Mission 27 - Unlock The Next Level (Probe Codes)]
+301E2CBC 0001
+
+[Mission 27 - Unlock The Next Level (The Gods Codes)]
+301E22FC 0001
+
+[Mission 27 - Unlock The Next Level (Towell Codes)]
+301E2978 0001
+
+[Mission 28 - Always 1 Attempt (Cartwright Codes)]
+301E3000 0001
+
+[Mission 28 - Always 1 Attempt (Cheesh Codes)]
+301E263C 0001
+
+[Mission 28 - Always 1 Attempt (Probe Codes)]
+301E2CC0 0001
+
+[Mission 28 - Always 1 Attempt (The Gods Codes)]
+301E2300 0001
+
+[Mission 28 - Always 1 Attempt (Towell Codes)]
+301E297C 0001
+
+[Mission 28 - Unlock The Next Level (Cartwright Codes)]
+301E3008 0001
+
+[Mission 28 - Unlock The Next Level (Cheesh Codes)]
+301E2644 0001
+
+[Mission 28 - Unlock The Next Level (Probe Codes)]
+301E2CC8 0001
+
+[Mission 28 - Unlock The Next Level (The Gods Codes)]
+301E2308 0001
+
+[Mission 28 - Unlock The Next Level (Towell Codes)]
+301E2984 0001
+
+[Mission 29 - Always 1 Attempt (Cartwright Codes)]
+301E300C 0001
+
+[Mission 29 - Always 1 Attempt (Cheesh Codes)]
+301E2648 0001
+
+[Mission 29 - Always 1 Attempt (Probe Codes)]
+301E2CCC 0001
+
+[Mission 29 - Always 1 Attempt (The Gods Codes)]
+301E230C 0001
+
+[Mission 29 - Always 1 Attempt (Towell Codes)]
+301E2988 0001
+
+[Mission 29 - Unlock The Next Level (Cartwright Codes)]
+301E3014 0001
+
+[Mission 29 - Unlock The Next Level (Cheesh Codes)]
+301E2650 0001
+
+[Mission 29 - Unlock The Next Level (Probe Codes)]
+301E2CD4 0001
+
+[Mission 29 - Unlock The Next Level (The Gods Codes)]
+301E2314 0001
+
+[Mission 29 - Unlock The Next Level (Towell Codes)]
+301E2990 0001
+
+[Mission 3 - Always 1 Attempt (Cartwright Codes)]
+301E2ED4 0001
+
+[Mission 3 - Always 1 Attempt (Cheesh Codes)]
+301E2510 0001
+
+[Mission 3 - Always 1 Attempt (Probe Codes)]
+301E2B94 0001
+
+[Mission 3 - Always 1 Attempt (The Gods Codes)]
+301E21D4 0001
+
+[Mission 3 - Always 1 Attempt (Towell Codes)]
+301E2854 0001
+
+[Mission 3 - Unlock The Next Level (Cartwright Codes)]
+301E2EDC 0001
+
+[Mission 3 - Unlock The Next Level (Cheesh Codes)]
+301E2518 0001
+
+[Mission 3 - Unlock The Next Level (Probe Codes)]
+301E2B9C 0001
+
+[Mission 3 - Unlock The Next Level (The Gods Codes)]
+301E21DC 0001
+
+[Mission 3 - Unlock The Next Level (Towell Codes)]
+301E285C 0001
+
+[Mission 31 - Always 1 Attempt (Cartwright Codes)]
+301E3024 0001
+
+[Mission 31 - Always 1 Attempt (Cheesh Codes)]
+301E2660 0001
+
+[Mission 31 - Always 1 Attempt (Probe Codes)]
+301E2CE4 0001
+
+[Mission 31 - Always 1 Attempt (The Gods Codes)]
+301E2324 0001
+
+[Mission 31 - Always 1 Attempt (Towell Codes)]
+301E29A0 0001
+
+[Mission 31 - Unlock The Next Level (Cartwright Codes)]
+301E302C 0001
+
+[Mission 31 - Unlock The Next Level (Cheesh Codes)]
+301E2668 0001
+
+[Mission 31 - Unlock The Next Level (Probe Codes)]
+301E2CEC 0001
+
+[Mission 31 - Unlock The Next Level (The Gods Codes)]
+301E232C 0001
+
+[Mission 31 - Unlock The Next Level (Towell Codes)]
+301E29A8 0001
+
+[Mission 32 - Always 1 Attempt (Cartwright Codes)]
+301E3030 0001
+
+[Mission 32 - Always 1 Attempt (Cheesh Codes)]
+301E266C 0001
+
+[Mission 32 - Always 1 Attempt (Probe Codes)]
+301E2CF0 0001
+
+[Mission 32 - Always 1 Attempt (The Gods Codes)]
+301E2330 0001
+
+[Mission 32 - Always 1 Attempt (Towell Codes)]
+301E29AC 0001
+
+[Mission 32 - Unlock The Next Level (Cartwright Codes)]
+301E3038 0001
+
+[Mission 32 - Unlock The Next Level (Cheesh Codes)]
+301E2674 0001
+
+[Mission 32 - Unlock The Next Level (Probe Codes)]
+301E2CF8 0001
+
+[Mission 32 - Unlock The Next Level (The Gods Codes)]
+301E2338 0001
+
+[Mission 32 - Unlock The Next Level (Towell Codes)]
+301E29B4 0001
+
+[Mission 33 - Always 1 Attempt (Cartwright Codes)]
+301E303C 0001
+
+[Mission 33 - Always 1 Attempt (Cheesh Codes)]
+301E2678 0001
+
+[Mission 33 - Always 1 Attempt (Probe Codes)]
+301E2CFC 0001
+
+[Mission 33 - Always 1 Attempt (The Gods Codes)]
+301E233C 0001
+
+[Mission 33 - Always 1 Attempt (Towell Codes)]
+301E29B8 0001
+
+[Mission 33 - Unlock The Next Level (Cartwright Codes)]
+301E3044 0001
+
+[Mission 33 - Unlock The Next Level (Cheesh Codes)]
+301E2680 0001
+
+[Mission 33 - Unlock The Next Level (Probe Codes)]
+301E2D04 0001
+
+[Mission 33 - Unlock The Next Level (The Gods Codes)]
+301E2344 0001
+
+[Mission 33 - Unlock The Next Level (Towell Codes)]
+301E29C0 0001
+
+[Mission 34 - Always 1 Attempt (Cartwright Codes)]
+301E3048 0001
+
+[Mission 34 - Always 1 Attempt (Cheesh Codes)]
+301E2684 0001
+
+[Mission 34 - Always 1 Attempt (Probe Codes)]
+301E2D08 0001
+
+[Mission 34 - Always 1 Attempt (The Gods Codes)]
+301E2348 0001
+
+[Mission 34 - Always 1 Attempt (Towell Codes)]
+301E29C4 0001
+
+[Mission 34 - Unlock The Next Level (Cartwright Codes)]
+301E3050 0001
+
+[Mission 34 - Unlock The Next Level (Cheesh Codes)]
+301E268C 0001
+
+[Mission 34 - Unlock The Next Level (Probe Codes)]
+301E2D10 0001
+
+[Mission 34 - Unlock The Next Level (The Gods Codes)]
+301E2350 0001
+
+[Mission 34 - Unlock The Next Level (Towell Codes)]
+301E29CC 0001
+
+[Mission 35 - Always 1 Attempt (Cartwright Codes)]
+301E3054 0001
+
+[Mission 35 - Always 1 Attempt (Cheesh Codes)]
+301E2690 0001
+
+[Mission 35 - Always 1 Attempt (Probe Codes)]
+301E2D14 0001
+
+[Mission 35 - Always 1 Attempt (The Gods Codes)]
+301E2354 0001
+
+[Mission 35 - Always 1 Attempt (Towell Codes)]
+301E29D0 0001
+
+[Mission 35 - Unlock The Next Level (Cartwright Codes)]
+301E305C 0001
+
+[Mission 35 - Unlock The Next Level (Cheesh Codes)]
+301E2698 0001
+
+[Mission 35 - Unlock The Next Level (Probe Codes)]
+301E2D1C 0001
+
+[Mission 35 - Unlock The Next Level (The Gods Codes)]
+301E235C 0001
+
+[Mission 35 - Unlock The Next Level (Towell Codes)]
+301E29D8 0001
+
+[Mission 36 - Always 1 Attempt (Cartwright Codes)]
+301E3060 0001
+
+[Mission 36 - Always 1 Attempt (Cheesh Codes)]
+301E269C 0001
+
+[Mission 36 - Always 1 Attempt (Probe Codes)]
+301E2D20 0001
+
+[Mission 36 - Always 1 Attempt (The Gods Codes)]
+301E2360 0001
+
+[Mission 36 - Always 1 Attempt (Towell Codes)]
+301E29DC 0001
+
+[Mission 36 - Unlock The Next Level (Cartwright Codes)]
+301E3068 0001
+
+[Mission 36 - Unlock The Next Level (Cheesh Codes)]
+301E26A4 0001
+
+[Mission 36 - Unlock The Next Level (Probe Codes)]
+301E2D28 0001
+
+[Mission 36 - Unlock The Next Level (The Gods Codes)]
+301E2368 0001
+
+[Mission 36 - Unlock The Next Level (Towell Codes)]
+301E29E4 0001
+
+[Mission 37 - Always 1 Attempt (Cartwright Codes)]
+301E306C 0001
+
+[Mission 37 - Always 1 Attempt (Cheesh Codes)]
+301E26A8 0001
+
+[Mission 37 - Always 1 Attempt (Probe Codes)]
+301E2D2C 0001
+
+[Mission 37 - Always 1 Attempt (The Gods Codes)]
+301E236C 0001
+
+[Mission 37 - Always 1 Attempt (Towell Codes)]
+301E29E8 0001
+
+[Mission 37 - Unlock The Next Level (Cartwright Codes)]
+301E3074 0001
+
+[Mission 37 - Unlock The Next Level (Cheesh Codes)]
+301E26B0 0001
+
+[Mission 37 - Unlock The Next Level (Probe Codes)]
+301E2D34 0001
+
+[Mission 37 - Unlock The Next Level (The Gods Codes)]
+301E2374 0001
+
+[Mission 37 - Unlock The Next Level (Towell Codes)]
+301E29F0 0001
+
+[Mission 38 - Always 1 Attempt (Cartwright Codes)]
+301E3078 0001
+
+[Mission 38 - Always 1 Attempt (Cheesh Codes)]
+301E26B4 0001
+
+[Mission 38 - Always 1 Attempt (Probe Codes)]
+301E2D38 0001
+
+[Mission 38 - Always 1 Attempt (The Gods Codes)]
+301E2378 0001
+
+[Mission 38 - Always 1 Attempt (Towell Codes)]
+301E29F4 0001
+
+[Mission 38 - Unlock The Next Level (Cartwright Codes)]
+301E3080 0001
+
+[Mission 38 - Unlock The Next Level (Cheesh Codes)]
+301E26BC 0001
+
+[Mission 38 - Unlock The Next Level (Probe Codes)]
+301E2D40 0001
+
+[Mission 38 - Unlock The Next Level (The Gods Codes)]
+301E2380 0001
+
+[Mission 38 - Unlock The Next Level (Towell Codes)]
+301E29FC 0001
+
+[Mission 39 - Always 1 Attempt (Cartwright Codes)]
+301E3084 0001
+
+[Mission 39 - Always 1 Attempt (Cheesh Codes)]
+301E26C0 0001
+
+[Mission 39 - Always 1 Attempt (Probe Codes)]
+301E2D44 0001
+
+[Mission 39 - Always 1 Attempt (The Gods Codes)]
+301E2384 0001
+
+[Mission 39 - Always 1 Attempt (Towell Codes)]
+301E2A00 0001
+
+[Mission 39 - Unlock The Next Level (Cartwright Codes)]
+301E308C 0001
+
+[Mission 39 - Unlock The Next Level (Cheesh Codes)]
+301E26C8 0001
+
+[Mission 39 - Unlock The Next Level (Probe Codes)]
+301E2D4C 0001
+
+[Mission 39 - Unlock The Next Level (Towell Codes)]
+301E2A08 0001
+
+[Mission 4 - Always 1 Attempt (Cartwright Codes)]
+301E2EE0 0001
+
+[Mission 4 - Always 1 Attempt (Cheesh Codes)]
+301E251C 0001
+
+[Mission 4 - Always 1 Attempt (Probe Codes)]
+301E2BA0 0001
+
+[Mission 4 - Always 1 Attempt (The Gods Codes)]
+301E21E0 0001
+
+[Mission 4 - Always 1 Attempt (Towell Codes)]
+301E2860 0001
+
+[Mission 4 - Unlock The Next Level (Cartwright Codes)]
+301E2EE8 0001
+
+[Mission 4 - Unlock The Next Level (Cheesh Codes)]
+301E2524 0001
+
+[Mission 4 - Unlock The Next Level (Probe Codes)]
+301E2BA8 0001
+
+[Mission 4 - Unlock The Next Level (The Gods Codes)]
+301E21E8 0001
+
+[Mission 4 - Unlock The Next Level (Towell Codes)]
+301E2868 0001
+
+[Mission 40 - Always 1 Attempt (Cartwright Codes)]
+301E3090 0001
+
+[Mission 40 - Always 1 Attempt (Cheesh Codes)]
+301E26CC 0001
+
+[Mission 40 - Always 1 Attempt (Probe Codes)]
+301E2D50 0001
+
+[Mission 40 - Always 1 Attempt (The Gods Codes)]
+301E2390 0001
+
+[Mission 40 - Always 1 Attempt (Towell Codes)]
+301E2A0C 0001
+
+[Mission 40 - Unlock The Next Level (Cartwright Codes)]
+301E3098 0001
+
+[Mission 40 - Unlock The Next Level (Cheesh Codes)]
+301E26D4 0001
+
+[Mission 40 - Unlock The Next Level (Probe Codes)]
+301E2D58 0001
+
+[Mission 40 - Unlock The Next Level (The Gods Codes)]
+301E2398 0001
+
+[Mission 40 - Unlock The Next Level (Towell Codes)]
+301E2A14 0001
+
+[Mission 41 - Always 1 Attempt (Cartwright Codes)]
+301E309C 0001
+
+[Mission 41 - Always 1 Attempt (Cheesh Codes)]
+301E26D8 0001
+
+[Mission 41 - Always 1 Attempt (Probe Codes)]
+301E2D5C 0001
+
+[Mission 41 - Always 1 Attempt (The Gods Codes)]
+301E239C 0001
+
+[Mission 41 - Always 1 Attempt (Towell Codes)]
+301E2A18 0001
+
+[Mission 41 - Unlock The Next Level (Cartwright Codes)]
+301E30A4 0001
+
+[Mission 41 - Unlock The Next Level (Cheesh Codes)]
+301E26E0 0001
+
+[Mission 41 - Unlock The Next Level (Probe Codes)]
+301E2D64 0001
+
+[Mission 41 - Unlock The Next Level (The Gods Codes)]
+301E23A4 0001
+
+[Mission 41 - Unlock The Next Level (Towell Codes)]
+301E2A24 0001
+
+[Mission 42 - Always 1 Attempt (Cartwright Codes)]
+301E30A8 0001
+
+[Mission 42 - Always 1 Attempt (Cheesh Codes)]
+301E26E4 0001
+
+[Mission 42 - Always 1 Attempt (Probe Codes)]
+301E2D68 0001
+
+[Mission 42 - Always 1 Attempt (The Gods Codes)]
+301E23A8 0001
+
+[Mission 42 - Always 1 Attempt (Towell Codes)]
+301E2A28 0001
+
+[Mission 42 - Unlock The Next Level (Cartwright Codes)]
+301E30B0 0001
+
+[Mission 42 - Unlock The Next Level (Cheesh Codes)]
+301E26EC 0001
+
+[Mission 42 - Unlock The Next Level (Probe Codes)]
+301E2D70 0001
+
+[Mission 42 - Unlock The Next Level (The Gods Codes)]
+301E23B0 0001
+
+[Mission 42 - Unlock The Next Level (Towell Codes)]
+301E2A30 0001
+
+[Mission 43 - Always 1 Attempt (Cartwright Codes)]
+301E30B4 0001
+
+[Mission 43 - Always 1 Attempt (Cheesh Codes)]
+301E26F4 0001
+
+[Mission 43 - Always 1 Attempt (Probe Codes)]
+301E2D74 0001
+
+[Mission 43 - Always 1 Attempt (The Gods Codes)]
+301E23B4 0001
+
+[Mission 43 - Always 1 Attempt (Towell Codes)]
+301E2A34 0001
+
+[Mission 5 - Always 1 Attempt (Cartwright Codes)]
+301E2EEC 0001
+
+[Mission 5 - Always 1 Attempt (Cheesh Codes)]
+301E2528 0001
+
+[Mission 5 - Always 1 Attempt (Probe Codes)]
+301E2BAC 0001
+
+[Mission 5 - Always 1 Attempt (The Gods Codes)]
+301E21EC 0001
+
+[Mission 5 - Always 1 Attempt (Towell Codes)]
+301E286C 0001
+
+[Mission 5 - Unlock The Next Level (Cartwright Codes)]
+301E2EF4 0001
+
+[Mission 5 - Unlock The Next Level (Cheesh Codes)]
+301E2530 0001
+
+[Mission 5 - Unlock The Next Level (Probe Codes)]
+301E2BB4 0001
+
+[Mission 5 - Unlock The Next Level (The Gods Codes)]
+301E21F4 0001
+
+[Mission 5 - Unlock The Next Level (Towell Codes)]
+301E2874 0001
+
+[Mission 6 - Always 1 Attempt (Cartwright Codes)]
+301E2EF8 0001
+
+[Mission 6 - Always 1 Attempt (Cheesh Codes)]
+301E2534 0001
+
+[Mission 6 - Always 1 Attempt (Probe Codes)]
+301E2BB8 0001
+
+[Mission 6 - Always 1 Attempt (The Gods Codes)]
+301E21F8 0001
+
+[Mission 6 - Always 1 Attempt (Towell Codes)]
+301E2878 0001
+
+[Mission 6 - Unlock The Next Level (Cartwright Codes)]
+301E2F00 0001
+
+[Mission 6 - Unlock The Next Level (Cheesh Codes)]
+301E253C 0001
+
+[Mission 6 - Unlock The Next Level (Probe Codes)]
+301E2BC0 0001
+
+[Mission 6 - Unlock The Next Level (The Gods Codes)]
+301E2200 0001
+
+[Mission 6 - Unlock The Next Level (Towell Codes)]
+301E2880 0001
+
+[Mission 7 - Always 1 Attempt (Cartwright Codes)]
+301E2F04 0001
+
+[Mission 7 - Always 1 Attempt (Cheesh Codes)]
+301E2540 0001
+
+[Mission 7 - Always 1 Attempt (Probe Codes)]
+301E2BC4 0001
+
+[Mission 7 - Always 1 Attempt (The Gods Codes)]
+301E2204 0001
+
+[Mission 7 - Always 1 Attempt (Towell Codes)]
+301E2884 0001
+
+[Mission 7 - Unlock The Next Level (Cartwright Codes)]
+301E2F0C 0001
+
+[Mission 7 - Unlock The Next Level (Cheesh Codes)]
+301E2548 0001
+
+[Mission 7 - Unlock The Next Level (Probe Codes)]
+301E2BCC 0001
+
+[Mission 7 - Unlock The Next Level (The Gods Codes)]
+301E220C 0001
+
+[Mission 7 - Unlock The Next Level (Towell Codes)]
+301E288C 0001
+
+[Mission 8 - Always 1 Attempt (Cartwright Codes)]
+301E2F10 0001
+
+[Mission 8 - Always 1 Attempt (Cheesh Codes)]
+301E254C 0001
+
+[Mission 8 - Always 1 Attempt (Probe Codes)]
+301E2BD0 0001
+
+[Mission 8 - Always 1 Attempt (The Gods Codes)]
+301E2210 0001
+
+[Mission 8 - Always 1 Attempt (Towell Codes)]
+301E2890 0001
+
+[Mission 8 - Unlock The Next Level (Cartwright Codes)]
+301E2F18 0001
+
+[Mission 8 - Unlock The Next Level (Cheesh Codes)]
+301E2554 0001
+
+[Mission 8 - Unlock The Next Level (Probe Codes)]
+301E2BD8 0001
+
+[Mission 8 - Unlock The Next Level (The Gods Codes)]
+301E2218 0001
+
+[Mission 8 - Unlock The Next Level (Towell Codes)]
+301E2898 0001
+
+[Mission 9 - Always 1 Attempt (Cartwright Codes)]
+301E2F1C 0001
+
+[Mission 9 - Always 1 Attempt (Cheesh Codes)]
+301E2558 0001
+
+[Mission 9 - Always 1 Attempt (Probe Codes)]
+301E2BDC 0001
+
+[Mission 9 - Always 1 Attempt (The Gods Codes)]
+301E221C 0001
+
+[Mission 9 - Always 1 Attempt (Towell Codes)]
+301E289C 0001
+
+[Mission 9 - Unlock The Next Level (Cartwright Codes)]
+301E2F24 0001
+
+[Mission 9 - Unlock The Next Level (Cheesh Codes)]
+301E2560 0001
+
+[Mission 9 - Unlock The Next Level (Probe Codes)]
+301E2BE4 0001
+
+[Mission 9 - Unlock The Next Level (The Gods Codes)]
+301E2224 0001
+
+[Mission 9 - Unlock The Next Level (Towell Codes)]
+301E28A4 0001

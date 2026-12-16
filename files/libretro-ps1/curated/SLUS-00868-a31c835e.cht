@@ -1,0 +1,514 @@
+# Vigilante 8 - 2nd Offense (SLUS-00868)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vigilante%208%20-%202nd%20Offense%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Brimstone Burner - Both Players (Alt)]
+8004911E 3C00
+
+[Infinite Bruiser Cannon - Both Players (Alt)]
+80045442 3C00
+
+[Infinite Bull's Eye Rockets - Both Players (Alt)]
+80046956 3C00
+
+[Infinite Interceptor Missiles - Both Players (Alt)]
+800447FA 3C00
+
+[Infinite Power-Ups on Pickup - Both Players]
+80041EF6 3C00
+
+[Infinite Roadkill Mines - Both Players (Alt)]
+80047C76 3C00
+
+[Infinite Sky Hammer Motar - Both Players (Alt)]
+80043852 3C00
+
+[PAL2NTSC]
+800559EA 3C00
+
+[Y-Screen adjusting with Select+Up/Select+Down (ROM-Version 2.2 or higher required)]
+E006B5FD 0011
+2005CB50 0001
+E006B5FD 0041
+2105CB50 0001
+
+[P1 - Max Acceleration - Agent R Chase]
+3006BB8A 0064
+
+[P1 - Max Acceleration - Astronaut Bob O]
+3006BB76 0064
+
+[P1 - Max Acceleration - Chassey Blue]
+3006BB94 0064
+
+[P1 - Max Acceleration - Dusty Earth]
+3006BBA8 0064
+
+[P1 - Max Acceleration - Garbage Man]
+3006BB80 0064
+
+[P1 - Max Acceleration - Lord Clyde]
+3006BB58 0064
+
+[P1 - Max Acceleration - Marathon]
+3006BB6C 0064
+
+[P1 - Max Acceleration - Obake]
+3006BB62 0064
+
+[P1 - Max Acceleration - Padre Destino]
+3006BB9E 0064
+
+[P1 - Max Armor - Agent R Chase]
+3006BB8C 0064
+
+[P1 - Max Armor - Astronaut Bob O]
+3006BB78 0064
+
+[P1 - Max Armor - Chassey Blue]
+3006BB96 0064
+
+[P1 - Max Armor - Convoy]
+3006BB28 0064
+
+[P1 - Max Armor - Dallas 13]
+3006BB3C 0064
+
+[P1 - Max Armor - Dave's Cultsmen]
+3006BB32 0064
+
+[P1 - Max Armor - Dusty Earth]
+3006BBAA 0064
+
+[P1 - Max Armor - Flying All Star Trio]
+3006BB14 0064
+
+[P1 - Max Armor - Garbage Man]
+3006BB82 0064
+
+[P1 - Max Armor - Houston]
+3006BB1E 0064
+
+[P1 - Max Armor - John Torque]
+3006BB0A 0064
+
+[P1 - Max Armor - Lord Clyde]
+3006BB5A 0064
+
+[P1 - Max Armor - Marathon]
+3006BB6E 0064
+
+[P1 - Max Armor - Molo]
+3006BB50 0064
+
+[P1 - Max Armor - Nina Loco]
+3006BB46 0064
+
+[P1 - Max Armor - Obake]
+3006BB64 0064
+
+[P1 - Max Armor - Padre Destino]
+3006BBA0 0064
+
+[P1 - Max Armor - Sheila]
+3006BB00 0064
+
+[P1 - Max Speed - Agent R Chase]
+3006BB8B 0064
+
+[P1 - Max Speed - Astronaut Bob O]
+3006BB77 0064
+
+[P1 - Max Speed - Chassey Blue]
+3006BB95 0064
+
+[P1 - Max Speed - Dusty Earth]
+3006BBA9 0064
+
+[P1 - Max Speed - Garbage Man]
+3006BB81 0064
+
+[P1 - Max Speed - Lord Clyde]
+3006BB59 0064
+
+[P1 - Max Speed - Marathon]
+3006BB6D 0064
+
+[P1 - Max Speed - Obake]
+3006BB63 0064
+
+[P1 - Max Speed - Padre Destino]
+3006BB9F 0064
+
+[P1 - Max Target Avoidance - Agent R Chase]
+3006BB8E 0064
+
+[P1 - Max Target Avoidance - Astronaut Bob O]
+3006BB79 0064
+
+[P1 - Max Target Avoidance - Chassey Blue]
+3006BB97 0064
+
+[P1 - Max Target Avoidance - Convoy]
+3006BB29 0064
+
+[P1 - Max Target Avoidance - Dallas 13]
+3006BB3D 0064
+
+[P1 - Max Target Avoidance - Dave's Cultsmen]
+3006BB33 0064
+
+[P1 - Max Target Avoidance - Dusty Earth]
+3006BBAB 0064
+
+[P1 - Max Target Avoidance - Flying All Star Trio]
+3006BB15 0064
+
+[P1 - Max Target Avoidance - Garbage Man]
+3006BB83 0064
+
+[P1 - Max Target Avoidance - Houston]
+3006BB1F 0064
+
+[P1 - Max Target Avoidance - John Torque]
+3006BB0B 0064
+
+[P1 - Max Target Avoidance - Lord Clyde]
+3006BB5B 0064
+
+[P1 - Max Target Avoidance - Marathon]
+3006BB6F 0064
+
+[P1 - Max Target Avoidance - Molo]
+3006BB51 0064
+
+[P1 - Max Target Avoidance - Nina Loco]
+3006BB47 0064
+
+[P1 - Max Target Avoidance - Obake]
+3006BB65 0064
+
+[P1 - Max Target Avoidance - Padre Destino]
+3006BBA1 0064
+
+[P1 - Max Target Avoidance - Sheila]
+3006BB01 0064
+
+[P1 - Maxed out Stats all Characters (ROM-Version 2.2 or higher required)]
+5000120A 0000
+8006BAFE 6464
+5000120A 0000
+8006BB00 6464
+
+[P1 - Quest Completed - Agent R Chase]
+8006BB84 01FF
+
+[P1 - Quest Completed - Astronaut Bob O]
+8006BB70 01FF
+
+[P1 - Quest Completed - Chassey Blue]
+8006BB9E 01FF
+
+[P1 - Quest Completed - Convoy]
+8006BB20 01FF
+
+[P1 - Quest Completed - Dallas 13]
+8006BB34 01FF
+
+[P1 - Quest Completed - Flying All Star Trio]
+8006BB0C 01FF
+
+[P1 - Quest Completed - Garbage Man]
+8006BB7A 01FF
+
+[P1 - Quest Completed - Houston]
+8006BB16 01FF
+
+[P1 - Quest Completed - John Torque]
+8006BB02 01FF
+
+[P1 - Quest Completed - Lord Clyde]
+8006BB52 01FF
+
+[P1 - Quest Completed - Molo]
+8006BB48 01FF
+
+[P1 - Quest Completed - Nina Loco]
+8006BB3E 01FF
+
+[P1 - Quest Completed - Obake]
+8006BB5C 01FF
+
+[P1 - Quest Completed - Padre Destino]
+8006BB98 01FF
+
+[P1 - Quest Completed - Sheila]
+8006BAF8 01FF
+
+[P1 - Unlock all Characters/Quest Mode Complete With Everyone (ROM-Version 2.2 or higher required)]
+5000120A 0000
+8006BAF8 01FF
+
+[P2 - Max Acceleration - Agent R Chase]
+3006BC3E 0064
+
+[P2 - Max Acceleration - Astronaut Bob O]
+3006BC2A 0064
+
+[P2 - Max Acceleration - Chassey Blue]
+3006BC48 0064
+
+[P2 - Max Acceleration - Convoy]
+3006BBDA 0064
+
+[P2 - Max Acceleration - Dallas 13]
+3006BBEE 0064
+
+[P2 - Max Acceleration - Dave's Cultsmen]
+3006BBE4 0064
+
+[P2 - Max Acceleration - Dusty Earth]
+3006BC5C 0064
+
+[P2 - Max Acceleration - Flying All Star Trio]
+3006BBC6 0064
+
+[P2 - Max Acceleration - Garbage Man]
+3006BC34 0064
+
+[P2 - Max Acceleration - Houston]
+3006BBD0 0064
+
+[P2 - Max Acceleration - John Torque]
+3006BBBC 0064
+
+[P2 - Max Acceleration - Lord Clyde]
+3006BC0C 0064
+
+[P2 - Max Acceleration - Marathon]
+3006BC10 0064
+
+[P2 - Max Acceleration - Molo]
+3006BC02 0064
+
+[P2 - Max Acceleration - Nina Loco]
+3006BBF8 0064
+
+[P2 - Max Acceleration - Obake]
+3006BC16 0064
+
+[P2 - Max Acceleration - Padre Destino]
+3006BC52 0064
+
+[P2 - Max Acceleration - Sheila]
+3006BBB2 0064
+
+[P2 - Max Armor - Agent R Chase]
+3006BC40 0064
+
+[P2 - Max Armor - Astronaut Bob O]
+3006BC2C 0064
+
+[P2 - Max Armor - Chassey Blue]
+3006BC4A 0064
+
+[P2 - Max Armor - Convoy]
+3006BBDC 0064
+
+[P2 - Max Armor - Dallas 13]
+3006BBF0 0064
+
+[P2 - Max Armor - Dave's Cultsmen]
+3006BBE6 0064
+
+[P2 - Max Armor - Dusty Earth]
+3006BC5E 0064
+
+[P2 - Max Armor - Flying All Star Trio]
+3006BBC8 0064
+
+[P2 - Max Armor - Garbage Man]
+3006BC36 0064
+
+[P2 - Max Armor - Houston]
+3006BBD2 0064
+
+[P2 - Max Armor - John Torque]
+3006BBBE 0064
+
+[P2 - Max Armor - Lord Clyde]
+3006BC0E 0064
+
+[P2 - Max Armor - Marathon]
+3006BC22 0064
+
+[P2 - Max Armor - Molo]
+3006BC04 0064
+
+[P2 - Max Armor - Nina Loco]
+3006BBFA 0064
+
+[P2 - Max Armor - Obake]
+3006BC18 0064
+
+[P2 - Max Armor - Padre Destino]
+3006BC54 0064
+
+[P2 - Max Armor - Sheila]
+3006BBB4 0064
+
+[P2 - Max Speed - Agent R Chase]
+3006BC3F 0064
+
+[P2 - Max Speed - Astronaut Bob O]
+3006BC2B 0064
+
+[P2 - Max Speed - Chassey Blue]
+3006BC49 0064
+
+[P2 - Max Speed - Convoy]
+3006BBDB 0064
+
+[P2 - Max Speed - Dallas 13]
+3006BBEF 0064
+
+[P2 - Max Speed - Dave's Cultsmen]
+3006BBE5 0064
+
+[P2 - Max Speed - Dusty Earth]
+3006BC5D 0064
+
+[P2 - Max Speed - Flying All Star Trio]
+3006BBC7 0064
+
+[P2 - Max Speed - Garbage Man]
+3006BC35 0064
+
+[P2 - Max Speed - Houston]
+3006BBD1 0064
+
+[P2 - Max Speed - John Torque]
+3006BBBD 0064
+
+[P2 - Max Speed - Lord Clyde]
+3006BC0D 0064
+
+[P2 - Max Speed - Marathon]
+3006BC21 0064
+
+[P2 - Max Speed - Molo]
+3006BC03 0064
+
+[P2 - Max Speed - Nina Loco]
+3006BBF9 0064
+
+[P2 - Max Speed - Obake]
+3006BC17 0064
+
+[P2 - Max Speed - Padre Destino]
+3006BC53 0064
+
+[P2 - Max Speed - Sheila]
+3006BBB3 0064
+
+[P2 - Max Target Avoidance - Agent R Chase]
+3006BC41 0064
+
+[P2 - Max Target Avoidance - Astronaut Bob O]
+3006BC2D 0064
+
+[P2 - Max Target Avoidance - Chassey Blue]
+3006BC4B 0064
+
+[P2 - Max Target Avoidance - Convoy]
+3006BBDE 0064
+
+[P2 - Max Target Avoidance - Dallas 13]
+3006BBF1 0064
+
+[P2 - Max Target Avoidance - Dave's Cultsmen]
+3006BBE7 0064
+
+[P2 - Max Target Avoidance - Dusty Earth]
+3006BC5F 0064
+
+[P2 - Max Target Avoidance - Flying All Star Trio]
+3006BBC9 0064
+
+[P2 - Max Target Avoidance - Garbage Man]
+3006BC37 0064
+
+[P2 - Max Target Avoidance - Houston]
+3006BBD3 0064
+
+[P2 - Max Target Avoidance - John Torque]
+3006BBBF 0064
+
+[P2 - Max Target Avoidance - Lord Clyde]
+3006BC0F 0064
+
+[P2 - Max Target Avoidance - Marathon]
+3006BC23 0064
+
+[P2 - Max Target Avoidance - Molo]
+3006BC05 0064
+
+[P2 - Max Target Avoidance - Nina Loco]
+3006BBFB 0064
+
+[P2 - Max Target Avoidance - Obake]
+3006BC19 0064
+
+[P2 - Max Target Avoidance - Padre Destino]
+3006BC55 0064
+
+[P2 - Max Target Avoidance - Sheila]
+3006BBB5 0064
+
+[P2 - Quest Completed - Agent R Chase]
+8006BC38 01FF
+
+[P2 - Quest Completed - Astronaut Bob O]
+8006BC24 01FF
+
+[P2 - Quest Completed - Chassey Blue]
+8006BC42 01FF
+
+[P2 - Quest Completed - Convoy]
+8006BBD4 01FF
+
+[P2 - Quest Completed - Dallas 13]
+8006BBE8 01FF
+
+[P2 - Quest Completed - Flying All Star Trio]
+8006BBC0 01FF
+
+[P2 - Quest Completed - Garbage Man]
+8006BC2E 01FF
+
+[P2 - Quest Completed - Houston]
+8006BBCA 01FF
+
+[P2 - Quest Completed - John Torque]
+8006BBB6 01FF
+
+[P2 - Quest Completed - Lord Clyde]
+8006BC06 01FF
+
+[P2 - Quest Completed - Molo]
+8006BBFC 01FF
+
+[P2 - Quest Completed - Nina Loco]
+8006BBF2 01FF
+
+[P2 - Quest Completed - Obake]
+8006BC10 01FF
+
+[P2 - Quest Completed - Padre Destino]
+8006BC4C 01FF
+
+[P2 - Quest Completed - Sheila]
+8006BBAC 01FF

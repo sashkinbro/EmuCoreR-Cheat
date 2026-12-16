@@ -1,0 +1,190 @@
+# Tenchu 2 - Birth of the Stealth Assassins (SLUS-00939)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tenchu%202%20-%20Birth%20of%20the%20Stealth%20Assassins%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Don't lose health when hit, works for player and enemies.]
+80020EBA 2400
+
+[Enemies Will Stop Being !? and !! Quicker - Custom missions]
+8008943C 0000
+
+[Enemies Will Stop Being !? and !! Quicker - Normal game]
+8008CC68 0000
+
+[Freeze your enemies, Custom missions in mission editor]
+D008E280 EFFE
+3001D826 0060
+D008E280 DFFE
+3001D826 0062
+
+[Freeze Your Enemies, Normal Game]
+D00919B8 EFFE
+3001D06E 0060
+D00919B8 DFFE
+3001D06E 0062
+
+[Hyper Mode (Custom Missions)]
+D008E280 CFFF
+80063250 0000
+D008E280 9FFF
+80063250 0005
+
+[Hyper Mode (Normal Game)]
+D00919B8 CFFF
+800698B8 0000
+D00919B8 9FFF
+800698B8 0005
+
+[Infinite Health In All Custom Missions]
+D002157E 8C42
+80021582 24D1
+
+[Infinite Health In Normal Game]
+D0020CD2 8C42
+80020CD6 24D1
+
+[Infinite Item Usage In Custom Missions]
+D0041400 FFFF
+80041404 0000
+D0041400 FFFF
+80041406 0000
+
+[Infinite Item Usage In Normal Game]
+D0055060 FFFF
+80055062 2400
+
+[Invisible To Most Enemies and Can Use Items]
+D008CDC8 0000
+8008CDC8 0002
+D00919B8 EFFF
+8008CDC8 0000
+
+[Kill Enemies With 1-Hit In All Custom Missions]
+D008E280 7FFF
+80021580 2411
+D0021580 2411
+80021580 0000
+
+[Kill Enemies With 1-Hit In All Normal Missions]
+D00919B8 7FFF
+80020CD4 2411
+D0020CD4 2411
+80020CD4 0000
+
+[Moon Jump (Safe Landing) (X)]
+D00919B8 BFFF
+8013F03E FF00
+D00919B8 FFFF
+8013F03E 00FF
+
+[Moon Jump (X)]
+D00919B8 BFFF
+8013F03E FF00
+
+[Stop Timer in Custom Missions]
+800894EC 0000
+
+[Sudden death]
+D0020EBA A462
+80020EBA A460
+
+[Teleport To Higher Locations In Normal Game]
+D013F016 06DB
+8013F016 3A98
+
+[Walk Thru Walls and On Air, Custom missions in mission editor]
+D008E280 FFEE
+8001D876 2400
+D008E280 FFBE
+8001D876 0C00
+
+[Walk Thru Walls and On Air, Normal game]
+D00919B8 FFEE
+8001D0BE 2400
+D00919B8 FFBE
+8001D0BE 0C00
+
+[Infinite Health (Ayame) in Last Boss battle]
+D00104B0 0004
+8013FAC8 0064
+
+[Ayame - Infinite Health In Battle]
+8013FAC8 0064
+
+[Enemies Will Stop Being !? And !! Quicker - All Custom Missions Completed]
+50001030 0000
+8001017E 0000
+
+[Max Item - Infinite Remaining Items]
+D01FFE40 000B
+801FFE40 000C
+
+[Ayame & Rikimaru: Invisible To Normal Enemies (Cannot Use Items When This Code Is Active!)]
+E008CDC8 0000
+3008CDC8 0002
+
+[Ayame All Levels]
+50000A08 0000
+800100D8 FFFF
+
+[Press L2+Up+X To Float]
+D00919B8 BEEF
+8013F03E FFCE
+D00919B8 BEEF
+8013F040 FF6A
+
+[Press R2 & L2 For All Tatsumaru's Items]
+D00919B8 FCFF
+8013F158 0F0F
+D00919B8 FCFF
+8013F15A 0F0F
+D00919B8 FCFF
+8013F15C 0F0F
+D00919B8 FCFF
+8013F15E 0F0F
+D00919B8 FCFF
+8013F160 0F0F
+D00919B8 FCFF
+8013F162 0F0F
+D00919B8 FCFF
+8013F164 0F0F
+D00919B8 FCFF
+8013F166 0F0F
+D00919B8 FCFF
+8013F168 0F0F
+D00919B8 FCFF
+8013F16A 0F0F
+D00919B8 FCFF
+8013F16C 0F0F
+D00919B8 FCFF
+8013F16E 0F0F
+
+[Rikimaru All Levels]
+50000A08 0000
+80010080 FFFF
+
+[Tatsumaru All Levels]
+50000608 0000
+80010130 FFFF
+
+[Unlock Tatsumaru]
+80010008 010B
+
+[Infinite Health (Tatsumaru) in Last Boss battle]
+D00104B0 0004
+8013FB98 0064
+
+[Tatsumaru - Infinite Air Underwater]
+D00104B0 0001
+8013F00E 64FF
+
+[Training Board - Press L2 To Refill Air]
+D00919B8 FEFF
+8013F00E 64FF
+
+[Training Board - Press L2 To Refill Life]
+D00919B8 FEFF
+8013F010 0064

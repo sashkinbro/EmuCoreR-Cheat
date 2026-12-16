@@ -1,0 +1,684 @@
+# Tony Hawk's Pro Skater 2 (SLUS-01066)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tony%20Hawk%27s%20Pro%20Skater%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Add Parts Until Game Crashes]
+800D73EC 0000
+800D7444 0000
+800D7446 0000
+
+[Wireframe mode (ASM)]
+D0039F9E 0C00
+80039F9E 2400
+
+[Andrew Reynolds - Manuals]
+300BAFC9 000A
+
+[Andrew Reynolds - Max Air]
+300BAFC0 000A
+
+[Andrew Reynolds - Max Career Money]
+800BAF94 FFFF
+800BAF96 7530
+
+[Andrew Reynolds - Max Hang Time]
+300BAFC1 000A
+
+[Andrew Reynolds - Max Landing]
+300BAFC5 000A
+
+[Andrew Reynolds - Max Lip Balance]
+300BAFC8 000A
+
+[Andrew Reynolds - Max Money]
+800BAF98 FFFF
+800BAF9A 7530
+
+[Andrew Reynolds - Max Ollie]
+300BAFC2 000A
+
+[Andrew Reynolds - Max Rail Balance]
+300BAFC7 000A
+
+[Andrew Reynolds - Max Speed]
+300BAFC3 000A
+
+[Andrew Reynolds - Max Spin]
+300BAFC4 000A
+
+[Andrew Reynolds - Max Switch]
+300BAFC6 000A
+
+[Bob Burnquest - Manuals]
+300BA8A9 000A
+
+[Bob Burnquest - Max Air]
+300BA8A0 000A
+
+[Bob Burnquest - Max Career Money]
+800BA874 FFFF
+800BA876 7530
+
+[Bob Burnquest - Max Hang Time]
+300BA8A1 000A
+
+[Bob Burnquest - Max Landing]
+300BA8A5 000A
+
+[Bob Burnquest - Max Lip Balance]
+300BA8A8 000A
+
+[Bob Burnquest - Max Money]
+800BA878 FFFF
+800BA87A 7530
+
+[Bob Burnquest - Max Ollie]
+300BA8A2 000A
+
+[Bob Burnquest - Max Rail Balance]
+300BA8A7 000A
+
+[Bob Burnquest - Max Speed]
+300BA8A3 000A
+
+[Bob Burnquest - Max Spin]
+300BA8A4 000A
+
+[Bob Burnquest - Max Switch]
+300BA8A6 000A
+
+[Bucky Lasek - Manuals]
+300BAD1D 000A
+
+[Bucky Lasek - Max Air]
+300BAD14 000A
+
+[Bucky Lasek - Max Career Money]
+800BACE8 FFFF
+800BACEA 7530
+
+[Bucky Lasek - Max Hang Time]
+300BAD15 000A
+
+[Bucky Lasek - Max Landing]
+300BAD19 000A
+
+[Bucky Lasek - Max Lip Balance]
+300BAD1C 000A
+
+[Bucky Lasek - Max Money]
+800BACEC FFFF
+800BACEE 7530
+
+[Bucky Lasek - Max Ollie]
+300BAD16 000A
+
+[Bucky Lasek - Max Rail Balance]
+300BAD1B 000A
+
+[Bucky Lasek - Max Speed]
+300BAD17 000A
+
+[Bucky Lasek - Max Spin]
+300BAD18 000A
+
+[Bucky Lasek - Max Switch]
+300BAD1A 000A
+
+[Chad Muska - Manuals]
+300BAEE5 000A
+
+[Chad Muska - Max Air]
+300BAEDC 000A
+
+[Chad Muska - Max Career Money]
+800BAEB0 FFFF
+800BAEB2 7530
+
+[Chad Muska - Max Hang Time]
+300BAEDD 000A
+
+[Chad Muska - Max Landing]
+300BAEE1 000A
+
+[Chad Muska - Max Lip Balance]
+300BAEE4 000A
+
+[Chad Muska - Max Money]
+800BAEB4 FFFF
+800BAEB6 7530
+
+[Chad Muska - Max Ollie]
+300BAEDE 000A
+
+[Chad Muska - Max Rail Balance]
+300BAEE3 000A
+
+[Chad Muska - Max Speed]
+300BAEDF 000A
+
+[Chad Muska - Max Spin]
+300BAEE0 000A
+
+[Chad Muska - Max Switch]
+300BAEE2 000A
+
+[Custom Skater 1 - Infinite Ability Points )]
+300BBE65 0064
+
+[Custom Skater 1 - Max Career Cash]
+800BB324 FFFF
+800BB326 7530
+
+[Custom Skater 1 - Max Cash]
+800BB328 FFFF
+800BB32A 7530
+
+[Custom Skater 1 - Max Stats]
+300BB350 000A
+300BB351 000A
+300BB352 000A
+300BB353 000A
+300BB354 000A
+300BB355 000A
+300BB356 000A
+300BB357 000A
+300BB358 000A
+300BB359 000A
+
+[Custom Skater 2 - Infinite Ability Points )]
+300BBEE5 0064
+
+[Custom Skater 2 - Max Career Cash]
+800BB408 FFFF
+800BB40A 7530
+
+[Custom Skater 2 - Max Cash]
+800BB40C FFFF
+800BB40E 7530
+
+[Custom Skater 2 - Max Stats]
+300BB434 000A
+300BB435 000A
+300BB436 000A
+300BB437 000A
+300BB438 000A
+300BB439 000A
+300BB43A 000A
+300BB43B 000A
+300BB43C 000A
+300BB43D 000A
+
+[Custom Skater 3 - Infinite Ability Points )]
+300BBF65 0064
+
+[Custom Skater 3 - Max Career Cash]
+800BB4EC FFFF
+800BB4EE 7530
+
+[Custom Skater 3 - Max Cash]
+800BB4F0 FFFF
+800BB4F2 7530
+
+[Custom Skater 3 - Max Stats]
+300BB518 000A
+300BB519 000A
+300BB51A 000A
+300BB51B 000A
+300BB51C 000A
+300BB51D 000A
+300BB51E 000A
+300BB51F 000A
+300BB520 000A
+300BB521 000A
+
+[Custom Skater 4 - Full Special Meter]
+801EB9DC 02EF
+
+[Custom Skater 4 - Infinate Ability Points )]
+300BBFE5 0064
+
+[Custom Skater 4 - Max Career Cash]
+800BB5D0 FFFF
+800BB5D2 7530
+
+[Custom Skater 4 - Max Cash]
+800BB5D4 FFFF
+800BB5D6 7530
+
+[Custom Skater 4 - Max Stats]
+300BB5FC 000A
+300BB5FD 000A
+300BB5FE 000A
+300BB5FF 000A
+300BB600 000A
+300BB601 000A
+300BB602 000A
+300BB603 000A
+300BB604 000A
+300BB605 000A
+
+[Elissa Steamer - Manuals]
+300BB191 000A
+
+[Elissa Steamer - Max Air]
+300BB188 000A
+
+[Elissa Steamer - Max Career Money]
+800BB15C FFFF
+800BB15E 7530
+
+[Elissa Steamer - Max Hang Time]
+300BB189 000A
+
+[Elissa Steamer - Max Landing]
+300BB18D 000A
+
+[Elissa Steamer - Max Lip Balance]
+300BB190 000A
+
+[Elissa Steamer - Max Money]
+800BB160 FFFF
+800BB162 7530
+
+[Elissa Steamer - Max Ollie]
+300BB18A 000A
+
+[Elissa Steamer - Max Rail Balance]
+300BB18F 000A
+
+[Elissa Steamer - Max Speed]
+300BB18B 000A
+
+[Elissa Steamer - Max Spin]
+300BB18C 000A
+
+[Elissa Steamer - Max Switch]
+300BB18E 000A
+
+[Eric Koston - Manuals]
+300BAC39 000A
+
+[Eric Koston - Max Air]
+300BAC30 000A
+
+[Eric Koston - Max Career Money]
+800BAC04 FFFF
+800BAC06 7530
+
+[Eric Koston - Max Hang Time]
+300BAC31 000A
+
+[Eric Koston - Max Landing]
+300BAC35 000A
+
+[Eric Koston - Max Lip Balance]
+300BAC38 000A
+
+[Eric Koston - Max Money]
+800BAC08 FFFF
+800BAC0A 7530
+
+[Eric Koston - Max Ollie]
+300BAC32 000A
+
+[Eric Koston - Max Rail Balance]
+300BAC37 000A
+
+[Eric Koston - Max Speed]
+300BAC33 000A
+
+[Eric Koston - Max Spin]
+300BAC34 000A
+
+[Eric Koston - Max Switch]
+300BAC36 000A
+
+[Geoff Rowley - Manuals]
+300BB0AD 000A
+
+[Geoff Rowley - Max Air]
+300BB0A4 000A
+
+[Geoff Rowley - Max Career Money]
+800BB078 FFFF
+800BB07A 7530
+
+[Geoff Rowley - Max Hang Time]
+300BB0A5 000A
+
+[Geoff Rowley - Max Landing]
+300BB0A9 000A
+
+[Geoff Rowley - Max Lip Balance]
+300BB0AC 000A
+
+[Geoff Rowley - Max Money]
+800BB07C FFFF
+800BB07E 7530
+
+[Geoff Rowley - Max Ollie]
+300BB0A6 000A
+
+[Geoff Rowley - Max Rail Balance]
+300BB0AB 000A
+
+[Geoff Rowley - Max Speed]
+300BB0A7 000A
+
+[Geoff Rowley - Max Spin]
+300BB0A8 000A
+
+[Geoff Rowley - Max Switch]
+300BB0AA 000A
+
+[Jamie Thomas - Infinite Special Meter (Upon Fillup)]
+8001FD5A 2400
+80010F50 2400
+
+[Jamie Thomas - Manuals]
+300BB275 000A
+
+[Jamie Thomas - Max Air]
+300BB26C 000A
+
+[Jamie Thomas - Max Career Money]
+800BB240 FFFF
+800BB242 7530
+
+[Jamie Thomas - Max Hang Time]
+300BB26D 000A
+
+[Jamie Thomas - Max Landing]
+300BB271 000A
+
+[Jamie Thomas - Max Lip Balance]
+300BB274 000A
+
+[Jamie Thomas - Max Money]
+800BB244 FFFF
+800BB246 7530
+
+[Jamie Thomas - Max Ollie]
+300BB26E 000A
+
+[Jamie Thomas - Max Rail Balance]
+300BB273 000A
+
+[Jamie Thomas - Max Speed]
+300BB26F 000A
+
+[Jamie Thomas - Max Spin]
+300BB270 000A
+
+[Jamie Thomas - Max Switch]
+300BB272 000A
+
+[Kareem Cambell - Manuals]
+300BAA71 000A
+
+[Kareem Cambell - Max Air]
+300BAA68 000A
+
+[Kareem Cambell - Max Career Money]
+800BAA3C FFFF
+800BAA3E 7530
+
+[Kareem Cambell - Max Hang Time]
+300BAA69 000A
+
+[Kareem Cambell - Max Landing]
+300BAA6D 000A
+
+[Kareem Cambell - Max Lip Balance]
+300BAA70 000A
+
+[Kareem Cambell - Max Money]
+800BAA40 FFFF
+800BAA42 7530
+
+[Kareem Cambell - Max Ollie]
+300BAA6A 000A
+
+[Kareem Cambell - Max Rail Balance]
+300BAA6F 000A
+
+[Kareem Cambell - Max Speed]
+300BAA6B 000A
+
+[Kareem Cambell - Max Spin]
+300BAA6C 000A
+
+[Kareem Cambell - Max Switch]
+300BAA6E 000A
+
+[Always Special]
+800BBD48 0001
+800BBD4A 0001
+
+[Big Head Mode]
+800BBD5C 0001
+800BBD5E 0001
+
+[Disco Mode]
+800BBD6C 0001
+800BBD6E 0001
+
+[Kid Mode]
+800BBD40 0001
+800BBD42 0001
+
+[Level Flip]
+800BBD70 0001
+800BBD72 0001
+
+[Sim Mode]
+800BBD60 0001
+800BBD62 0001
+
+[Skip To Restart]
+800BBD3C 0001
+800BBD3E 0001
+
+[Slow Tricks Mode]
+800BBD58 0001
+800BBD5A 0001
+
+[Smooth]
+800BBD64 0001
+800BBD66 0001
+
+[Stud Cheat]
+800BBD4C 0001
+800BBD4E 0001
+
+[Unlock Officer Dick]
+800BBD38 0001
+800BBD3A 0001
+
+[Unlock Spiderman]
+800BBD34 0001
+800BBD36 0001
+
+[Wire Frame Mode]
+800BBD54 0001
+800BBD56 0001
+
+[Officer Dick - Infinite Career Money]
+800BB6B4 FFFF
+800BB6B6 7530
+
+[Officer Dick - Infinite Money]
+800BB6B8 FFFF
+800BB6BA 7530
+
+[Private Carrera - Infinite Career Money]
+800BB798 FFFF
+800BB79A 7530
+
+[Private Carrera - Infinite Money]
+800BB79C FFFF
+800BB79E 7530
+
+[Rodney Mullen - Manuals]
+300BAE01 000A
+
+[Rodney Mullen - Max Air]
+300BADF8 000A
+
+[Rodney Mullen - Max Career Money]
+800BADCC FFFF
+800BADCE 7530
+
+[Rodney Mullen - Max Hang Time]
+300BADF9 000A
+
+[Rodney Mullen - Max Landing]
+300BADFD 000A
+
+[Rodney Mullen - Max Lip Balance]
+300BAE00 000A
+
+[Rodney Mullen - Max Money]
+800BADD0 FFFF
+800BADD2 7530
+
+[Rodney Mullen - Max Ollie]
+300BADFA 000A
+
+[Rodney Mullen - Max Rail Balance]
+300BADFF 000A
+
+[Rodney Mullen - Max Speed]
+300BADFB 000A
+
+[Rodney Mullen - Max Spin]
+300BADFC 000A
+
+[Rodney Mullen - Max Switch]
+300BADFE 000A
+
+[Rune Glifberg - Manuals]
+300BAB55 000A
+
+[Rune Glifberg - Max Air]
+300BAB4C 000A
+
+[Rune Glifberg - Max Career Money]
+800BAB20 FFFF
+800BAB22 7530
+
+[Rune Glifberg - Max Hang Time]
+300BAB4D 000A
+
+[Rune Glifberg - Max Landing]
+300BAB51 000A
+
+[Rune Glifberg - Max Lip Balance]
+300BAB54 000A
+
+[Rune Glifberg - Max Money]
+800BAB24 FFFF
+800BAB26 7530
+
+[Rune Glifberg - Max Ollie]
+300BAB4E 000A
+
+[Rune Glifberg - Max Rail Balance]
+300BAB53 000A
+
+[Rune Glifberg - Max Speed]
+300BAB4F 000A
+
+[Rune Glifberg - Max Spin]
+300BAB50 000A
+
+[Rune Glifberg - Max Switch]
+300BAB52 000A
+
+[Spidey - Infinite Career Money]
+800BB87C FFFF
+800BB87E 7530
+
+[Spidey - Infinite Money]
+800BB880 FFFF
+800BB882 7530
+
+[Steve Caballero - Manuals]
+300BA98D 000A
+
+[Steve Caballero - Max Air]
+300BA984 000A
+
+[Steve Caballero - Max Career Money]
+800BA958 FFFF
+800BA95A 7530
+
+[Steve Caballero - Max Hang Time]
+300BA985 000A
+
+[Steve Caballero - Max Landing]
+300BA989 000A
+
+[Steve Caballero - Max Lip Balance]
+300BA98C 000A
+
+[Steve Caballero - Max Money]
+800BA95C FFFF
+800BA95E 7530
+
+[Steve Caballero - Max Ollie]
+300BA986 000A
+
+[Steve Caballero - Max Rail Balance]
+300BA98B 000A
+
+[Steve Caballero - Max Speed]
+300BA987 000A
+
+[Steve Caballero - Max Spin]
+300BA988 000A
+
+[Steve Caballero - Max Switch]
+300BA98A 000A
+
+[Tony Hawk - Manuals]
+300BA7C5 000A
+
+[Tony Hawk - Max Air]
+300BA7BC 000A
+
+[Tony Hawk - Max Career Money]
+800BA794 FFFF
+800BA796 7530
+
+[Tony Hawk - Max Hang Time]
+300BA7BD 000A
+
+[Tony Hawk - Max Landing]
+300BA7C1 000A
+
+[Tony Hawk - Max Lip Balance]
+300BA7C4 000A
+
+[Tony Hawk - Max Money]
+800BA790 FFFF
+800BA792 7530
+
+[Tony Hawk - Max Ollie]
+300BA7BE 000A
+
+[Tony Hawk - Max Rail Balance]
+300BA7C3 000A
+
+[Tony Hawk - Max Speed]
+300BA7BF 000A
+
+[Tony Hawk - Max Spin]
+300BA7C0 000A
+
+[Tony Hawk - Max Switch]
+300BA7C2 000A

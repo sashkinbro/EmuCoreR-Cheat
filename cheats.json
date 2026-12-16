@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-10-08T14:19:00Z",
+  "generatedAt": "2026-12-16T18:34:47Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -1204,6 +1204,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 10
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00972-d53781df",
+      "title": "Ace Combat 3 - Electrosphere",
+      "serials": [
+        "SLUS-00972"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "57 extra GameShark codes not in other catalog packs for SLUS-00972, e.g. Have EF2000E Typhoon II, Have F-15S/MT Eagle+, Have F-16XA Sakerfalcon.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00972-d53781df.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ace%20Combat%203%20-%20Electrosphere%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 57
     },
     {
       "id": "peterdelta-ps1-sces-02066",
@@ -3517,6 +3534,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 15
+    },
+    {
+      "id": "libretro-ps1-novel-scus-94423-8e3ef5fe",
+      "title": "Ape Escape",
+      "serials": [
+        "SCUS-94423"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "23 extra GameShark codes not in other catalog packs for SCUS-94423, e.g. Be Immune, Enable City Park 100% Complete, Enable Coral Cave 100% Complete.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94423-8e3ef5fe.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ape%20Escape%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 23
     },
     {
       "id": "chtdb-cheats-sces-02031-cht",
@@ -10487,6 +10521,23 @@
       "blockCount": 7
     },
     {
+      "id": "libretro-ps1-novel-slus-00422-28b305d8",
+      "title": "Breath of Fire III",
+      "serials": [
+        "SLUS-00422"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "607 extra GameShark codes not in other catalog packs for SLUS-00422, e.g. Infinite Use Skill Bonebreak, Most Skills In the Skill Notebook, Immune to Status Changes - 1st Character.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00422-28b305d8.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20III%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 607
+    },
+    {
       "id": "chtdb-cheats-sles-03552-cht",
       "title": "Breath of Fire IV",
       "serials": [
@@ -10549,6 +10600,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 5
+    },
+    {
+      "id": "libretro-ps1-novel-slus-01324-8f7991b6",
+      "title": "Breath of Fire IV",
+      "serials": [
+        "SLUS-01324"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "611 extra GameShark codes not in other catalog packs for SLUS-01324, e.g. Max Food and Tools, Go anywhere world map without unlocking part 1 (ASM codes), Go anywhere world map without unlocking part 2 (ASM codes).",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01324-8f7991b6.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20IV%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 611
     },
     {
       "id": "crashgg-chtdb-cheats-sles-00759-cht",
@@ -12807,6 +12875,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 30
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00067-c799f4c7",
+      "title": "Castlevania - Symphony of the Night",
+      "serials": [
+        "SLUS-00067"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "172 extra GameShark codes not in other catalog packs for SLUS-00067, e.g. Infinite Gold, Food And Potions Give Full HP, Full Enemy List.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00067-c799f4c7.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Castlevania%20-%20Symphony%20of%20the%20Night%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 172
     },
     {
       "id": "chtdb-cheats-sles-03532-cht",
@@ -15888,6 +15973,23 @@
       "blockCount": 31
     },
     {
+      "id": "libretro-ps1-novel-scus-94244-ddf2eaa1",
+      "title": "Crash Bandicoot - Warped",
+      "serials": [
+        "SCUS-94244"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "44 extra GameShark codes not in other catalog packs for SCUS-94244, e.g. 99 Lives, Have All Gems, Have All Sapphires.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94244-ddf2eaa1.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bandicoot%20-%20Warped%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 44
+    },
+    {
       "id": "chtdb-cheats-scps-10047-cht",
       "title": "Crash Bandicoot 2 - Cortex no Gyakushuu!",
       "serials": [
@@ -15934,6 +16036,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 11
+    },
+    {
+      "id": "libretro-ps1-novel-scus-94154-612abe71",
+      "title": "Crash Bandicoot 2 - Cortex Strikes Back",
+      "serials": [
+        "SCUS-94154"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "135 extra GameShark codes not in other catalog packs for SCUS-94154, e.g. 100%, Break Boxes from Anywhere 'Hold L1/LB' (ASM), Have All Crates.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94154-612abe71.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bandicoot%202%20-%20Cortex%20Strikes%20Back%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 135
     },
     {
       "id": "chtdb-cheats-scps-10073-cht",
@@ -16080,6 +16199,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 2
+    },
+    {
+      "id": "libretro-ps1-novel-scus-94570-1da3deae",
+      "title": "Crash Bash",
+      "serials": [
+        "SCUS-94570"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "50 extra GameShark codes not in other catalog packs for SCUS-94570, e.g. 1HitKill most bosses, All Boxes activate and break (ASM), All Boxes become TNTs when grabbed (ASM).",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94570-1da3deae.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bash%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 50
     },
     {
       "id": "chtdb-cheats-slps-02582-cht",
@@ -16471,6 +16607,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 8
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00530-ce2e1a04",
+      "title": "Croc - Legend of the Gobbos",
+      "serials": [
+        "SLUS-00530"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "76 extra GameShark codes not in other catalog packs for SLUS-00530, e.g. Invincible, Walk Through Walls 'Hold L2+R2' (ASM), Have Levels Unlocked - 1-2 Underground Overground.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00530-ce2e1a04.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Croc%20-%20Legend%20of%20the%20Gobbos%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 76
     },
     {
       "id": "chtdb-cheats-sles-02088-cht",
@@ -19936,6 +20089,23 @@
       "blockCount": 24
     },
     {
+      "id": "libretro-ps1-novel-slus-01436-66b90da7",
+      "title": "Digimon World 3",
+      "serials": [
+        "SLUS-01436"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "161 extra GameShark codes not in other catalog packs for SLUS-01436, e.g. Walk Anywhere, Agumon - Max Agility, Agumon - Max Exp.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01436-66b90da7.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Digimon%20World%203%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 161
+    },
+    {
       "id": "chtdb-cheats-slps-03357-cht",
       "title": "DigimonTamers - Battle Evolution",
       "serials": [
@@ -20332,6 +20502,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "Cheat data copyright the original authors; scripts MIT",
       "blockCount": 1
+    },
+    {
+      "id": "libretro-ps1-novel-slus-01279-153fc3d6",
+      "title": "Dino Crisis 2",
+      "serials": [
+        "SLUS-01279"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "90 extra GameShark codes not in other catalog packs for SLUS-01279, e.g. Enable Code (Must Be On-Version 1), Enable Code (Must Be On-Version 2), Max Extinct Points.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01279-153fc3d6.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dino%20Crisis%202%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 90
     },
     {
       "id": "chtdb-cheats-slp-80573-cht",
@@ -28372,6 +28559,26 @@
       "blockCount": 51
     },
     {
+      "id": "libretro-ps1-novel-slus-01251-35085214",
+      "title": "Final Fantasy IX",
+      "serials": [
+        "SLUS-01251",
+        "SLUS-01295",
+        "SLUS-01296",
+        "SLUS-01297"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "1444 extra GameShark codes not in other catalog packs for SLUS-01251, SLUS-01295, SLUS-01296, SLUS-01297, e.g. 0 Jump Rope Jumps In Jump Rope Mini Game In Alexandria, 000 Nobles Watching You In/At The Play Are Impressed, 0 Wins In Card Game.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01251-35085214.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20IX%20%28USA%2C%20Canada%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1444
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-final-fantasy-ix-blank-amarant-germany-game-buster-cht",
       "title": "Final Fantasy IX - Blank   Amarant",
       "serials": [],
@@ -28542,6 +28749,23 @@
       "blockCount": 12
     },
     {
+      "id": "libretro-ps1-novel-scus-94221-e614a63b",
+      "title": "Final Fantasy Tactics",
+      "serials": [
+        "SCUS-94221"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "1722 extra GameShark codes not in other catalog packs for SCUS-94221, e.g. 100% invite sucess, All Jobs, Max Job Points, Chance Recruit Guest or Bosses Into Permanent party.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94221-e614a63b.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20Tactics%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1722
+    },
+    {
       "id": "chtdb-cheats-sces-03828-cht",
       "title": "Final Fantasy VI",
       "serials": [
@@ -28685,6 +28909,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 16
+    },
+    {
+      "id": "libretro-ps1-novel-scus-94163-135093b2",
+      "title": "Final Fantasy VII",
+      "serials": [
+        "SCUS-94163"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "293 extra GameShark codes not in other catalog packs for SCUS-94163, e.g. Armor Has Triple Materia Growth by, Control Sephiroth (In-Battle), Faster Dialogue.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94163-135093b2.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20VII%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 293
     },
     {
       "id": "chtdb-cheats-sles-02081-cht",
@@ -33972,6 +34213,23 @@
       "blockCount": 10
     },
     {
+      "id": "libretro-ps1-novel-slus-00789-3d81c9f5",
+      "title": "Grand Theft Auto 2",
+      "serials": [
+        "SLUS-00789"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "23 extra GameShark codes not in other catalog packs for SLUS-00789, e.g. Have Weapon - Flame Thrower (Kill Frenzy Ammo), Have Weapon - Flame Thrower Max Ammo, Have Weapon - Grenades (Kill Frenzy Ammo).",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00789-3d81c9f5.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Grand%20Theft%20Auto%202%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 23
+    },
+    {
       "id": "chtdb-cheats-scus-94457-cht",
       "title": "Grandia",
       "serials": [
@@ -35885,6 +36143,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 73
+    },
+    {
+      "id": "libretro-ps1-novel-slus-01115-d5ede3cf",
+      "title": "Harvest Moon - Back to Nature",
+      "serials": [
+        "SLUS-01115"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "84 extra GameShark codes not in other catalog packs for SLUS-01115, e.g. Max RuckSack, Never get tired by, Max Equipped Item - Slot 1.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01115-d5ede3cf.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Harvest%20Moon%20-%20Back%20to%20Nature%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 84
     },
     {
       "id": "chtdb-cheats-slps-00704-cht",
@@ -39557,6 +39832,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 1
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00854-aa35de94",
+      "title": "Jade Cocoon - Story of the Tamamayu",
+      "serials": [
+        "SLUS-00854"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "330 extra GameShark codes not in other catalog packs for SLUS-00854, e.g. All enemies At 0 HP - 1st PosItion, Infinite Health, Infinite Yan.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00854-aa35de94.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jade%20Cocoon%20-%20Story%20of%20the%20Tamamayu%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 330
     },
     {
       "id": "chtdb-cheats-slps-01134-cht",
@@ -44642,6 +44934,40 @@
       "blockCount": 30
     },
     {
+      "id": "libretro-ps1-novel-sces-01752-ef5f2868",
+      "title": "Legend of Legaia",
+      "serials": [
+        "SCES-01752"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "153 extra GameShark codes not in other catalog packs for SCES-01752, e.g. Gala - 100 AP, Gala - Activate Ozma at Lv9, Gala - Have all art moves.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCES-01752-ef5f2868.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Legend%20of%20Legaia%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 153
+    },
+    {
+      "id": "libretro-ps1-novel-scus-94254-ede67c0a",
+      "title": "Legend of Legaia",
+      "serials": [
+        "SCUS-94254"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "336 extra GameShark codes not in other catalog packs for SCUS-94254, e.g. Bought Any Item or Find Items You Will Get 99 Quantity, Small maps, Gala - 100 AP.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94254-ede67c0a.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Legend%20of%20Legaia%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 336
+    },
+    {
       "id": "chtdb-cheats-slus-01013-cht",
       "title": "Legend of Mana",
       "serials": [
@@ -48138,6 +48464,23 @@
       "blockCount": 23
     },
     {
+      "id": "libretro-ps1-novel-slus-00974-1737d859",
+      "title": "Medal of Honor",
+      "serials": [
+        "SLUS-00974"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "202 extra GameShark codes not in other catalog packs for SLUS-00974, e.g. Groin - Max Hits, Groin - No Hits, Head - Max Hits.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00974-1737d859.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Medal%20of%20Honor%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 202
+    },
+    {
       "id": "chtdb-cheats-sles-03124-cht",
       "title": "Medal of Honor - Underground",
       "serials": [
@@ -48220,6 +48563,40 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 3
+    },
+    {
+      "id": "libretro-ps1-novel-sles-03124-e4933466",
+      "title": "Medal of Honor - Underground",
+      "serials": [
+        "SLES-03124"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "105 extra GameShark codes not in other catalog packs for SLES-03124, e.g. Level 1 - Infinite health - Part 1, Level 1 - Infinite health - Part 2, Level 1 - Infinite health - Part 3.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-03124-e4933466.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Medal%20of%20Honor%20-%20Underground%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 105
+    },
+    {
+      "id": "libretro-ps1-novel-slus-01270-66d8a3ba",
+      "title": "Medal of Honor - Underground",
+      "serials": [
+        "SLUS-01270"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "64 extra GameShark codes not in other catalog packs for SLUS-01270, e.g. Have All Medals & Mementos, Unlock All Multi-Player Levels, Unlock All Multi-Players.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01270-66d8a3ba.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Medal%20of%20Honor%20-%20Underground%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 64
     },
     {
       "id": "chtdb-cheats-slps-02414-cht",
@@ -48885,6 +49262,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 33
+    },
+    {
+      "id": "libretro-ps1-novel-slus-01395-571c09a7",
+      "title": "Mega Man X6",
+      "serials": [
+        "SLUS-01395"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "58 extra GameShark codes not in other catalog packs for SLUS-01395, e.g. All Bosses Defeated In Rematch (In Last Section of Sigma Level, Bosses Have Zero Energy, Can Walk Off Any Surface Without Falling. Codes target the Rev 1 disc.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01395-571c09a7.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mega%20Man%20X6%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 58
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-megaman-battle-chase-europe-game-buster-cht",
@@ -51648,6 +52042,23 @@
       "blockCount": 4
     },
     {
+      "id": "libretro-ps1-novel-slus-00568-54ffcf25",
+      "title": "Monster Rancher",
+      "serials": [
+        "SLUS-00568"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "79 extra GameShark codes not in other catalog packs for SLUS-00568, e.g. Breeder Modifier - 65536 Prize, Breeder Modifier - Battles Won Active, Breeder Modifier - Max Breeds Made.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00568-54ffcf25.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Monster%20Rancher%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 79
+    },
+    {
       "id": "chtdb-cheats-slus-00917-cht",
       "title": "Monster Rancher 2",
       "serials": [
@@ -51678,6 +52089,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 4
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00917-e7876b03",
+      "title": "Monster Rancher 2",
+      "serials": [
+        "SLUS-00917"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "80 extra GameShark codes not in other catalog packs for SLUS-00917, e.g. Breeder - Max Purse, In-Battle - R2+SEL Opponent Guts Drain, In-Battle - R2+START Opponent Life Drain.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00917-e7876b03.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Monster%20Rancher%202%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 80
     },
     {
       "id": "chtdb-cheats-slus-01178-cht",
@@ -52156,6 +52584,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 4
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00605-5ae2e8b5",
+      "title": "Mortal Kombat 4",
+      "serials": [
+        "SLUS-00605"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "56 extra GameShark codes not in other catalog packs for SLUS-00605, e.g. 1 Round To Win, Able To Perform Fatalities On Goro, All Attacks Hurt P1.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00605-5ae2e8b5.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%204%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 56
     },
     {
       "id": "chtdb-cheats-slps-00444-cht",
@@ -66148,6 +66593,23 @@
       "blockCount": 21
     },
     {
+      "id": "libretro-ps1-novel-slus-01235-e21e1936",
+      "title": "Rayman 2 - The Great Escape",
+      "serials": [
+        "SLUS-01235"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "19 extra GameShark codes not in other catalog packs for SLUS-01235, e.g. Invincible - Beneath the Sanctuary of Rock and Lava, Invincible - The Bayou, Invincible - The Canopy.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01235-e21e1936.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rayman%202%20-%20The%20Great%20Escape%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 19
+    },
+    {
       "id": "chtdb-cheats-slus-01265-cht",
       "title": "Rayman Brain Games",
       "serials": [
@@ -67387,6 +67849,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 10
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00551-eb914570",
+      "title": "Resident Evil - Director's Cut",
+      "serials": [
+        "SLUS-00551"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "23 extra GameShark codes not in other catalog packs for SLUS-00551, e.g. Change box item: (L2)/(R2), Dark House Mode, Disable Auto Aim.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00551-eb914570.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Resident%20Evil%20-%20Director%27s%20Cut%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 23
     },
     {
       "id": "peterdelta-ps1-sles-00969",
@@ -77552,6 +78031,23 @@
       "blockCount": 50
     },
     {
+      "id": "libretro-ps1-novel-scus-94425-3ddf9211",
+      "title": "Spyro 2 - Ripto's Rage!",
+      "serials": [
+        "SCUS-94425"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "67 extra GameShark codes not in other catalog packs for SCUS-94425, e.g. Always display everything you've collected, Defeat Hunter at Crystal geysers I and II, Get Gems From Anywhere.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94425-3ddf9211.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Spyro%202%20-%20Ripto%27s%20Rage%21%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 67
+    },
+    {
       "id": "chtdb-cheats-sces-01438-cht",
       "title": "Spyro the Dragon",
       "serials": [
@@ -77642,6 +78138,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 13
+    },
+    {
+      "id": "libretro-ps1-novel-scus-94228-d520baf0",
+      "title": "Spyro the Dragon",
+      "serials": [
+        "SCUS-94228"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "151 extra GameShark codes not in other catalog packs for SCUS-94228, e.g. Widescreen 16-9, Bad At Jumping, Bouncy Ledges.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94228-d520baf0.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Spyro%20the%20Dragon%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 151
     },
     {
       "id": "chtdb-cheats-scps-10128-cht",
@@ -78232,6 +78745,23 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 13
+    },
+    {
+      "id": "libretro-ps1-novel-slus-01046-9574b623",
+      "title": "Star Wars - Episode I - Jedi Power Battles",
+      "serials": [
+        "SLUS-01046"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "154 extra GameShark codes not in other catalog packs for SLUS-01046, e.g. Credits (Lives) Never Decrease (ASM), Ad Gallia - Have City of Theed Beaten, Ad Gallia - Have Coruscant Beaten.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01046-9574b623.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Episode%20I%20-%20Jedi%20Power%20Battles%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 154
     },
     {
       "id": "chtdb-cheats-sles-02035-cht",
@@ -79323,6 +79853,23 @@
       "blockCount": 13
     },
     {
+      "id": "libretro-ps1-novel-slus-00821-b7d19648",
+      "title": "Street Fighter Alpha 3",
+      "serials": [
+        "SLUS-00821"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "113 extra GameShark codes not in other catalog packs for SLUS-00821, e.g. Hide Onscreen Gauges, Hit Anywhere (Both Players), Infinite Time.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00821-b7d19648.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20Alpha%203%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 113
+    },
+    {
       "id": "chtdb-cheats-sles-00998-cht",
       "title": "Street Fighter Collection",
       "serials": [
@@ -80336,6 +80883,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 12
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00292-d3c33171",
+      "title": "Suikoden",
+      "serials": [
+        "SLUS-00292"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "1083 extra GameShark codes not in other catalog packs for SLUS-00292, e.g. All Drops Have 1/3 Chance (Alt), Infinite Time Game Flip Cards With Georges (ASM), 100% Enemy item drops. Codes target the Rev 1 disc.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00292-d3c33171.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Suikoden%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1083
     },
     {
       "id": "chtdb-cheats-sles-02442-cht",
@@ -81417,6 +81981,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 24
+    },
+    {
+      "id": "libretro-ps1-novel-scus-94240-a3b75f4c",
+      "title": "Syphon Filter",
+      "serials": [
+        "SCUS-94240"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "35 extra GameShark codes not in other catalog packs for SCUS-94240, e.g. Can Kill CBDC Agents Without Failing, Can Use Weapons With No Ammo/Clip, Faster Firing Rate for Non-Automatics. Codes target the Rev 1 disc.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94240-a3b75f4c.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Syphon%20Filter%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 35
     },
     {
       "id": "scottadkin-syphon-filter-freedom-memorial-girdeux",
@@ -82610,6 +83191,42 @@
       "blockCount": 11
     },
     {
+      "id": "libretro-ps1-novel-slps-01300-91cb62d5",
+      "title": "Tekken 3",
+      "serials": [
+        "SLPS-01300",
+        "SCPS-45213",
+        "SCPS-45215"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "39 extra GameShark codes not in other catalog packs for SLPS-01300, SCPS-45213, SCPS-45215, e.g. 1P Infinite HP, 2P Infinite HP, P1 Massive Damage.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLPS-01300-91cb62d5.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tekken%203%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 39
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00402-0626ff6b",
+      "title": "Tekken 3",
+      "serials": [
+        "SLUS-00402"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "57 extra GameShark codes not in other catalog packs for SLUS-00402, e.g. Blocking Disabled Both Players, Disable 'Tekken Ball' stage line boundary (ASM), Hit 'Tekken Ball' ball from anywhere (ASM).",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00402-0626ff6b.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tekken%203%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 57
+    },
+    {
       "id": "chtdb-cheats-sles-00316-cht",
       "title": "Tempest X3",
       "serials": [
@@ -82770,6 +83387,40 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 145
+    },
+    {
+      "id": "libretro-ps1-novel-sles-02452-a304aade",
+      "title": "Tenchu 2 - Birth of the Stealth Assassins",
+      "serials": [
+        "SLES-02452"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "229 extra GameShark codes not in other catalog packs for SLES-02452, e.g. (M) PAL to NTSC (+centering), A shadow - Enemies : 255, A shadow - Rank : Grandmaster.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-02452-a304aade.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tenchu%202%20-%20Birth%20of%20the%20Stealth%20Assassins%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 229
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00939-286c7b7c",
+      "title": "Tenchu 2 - Birth of the Stealth Assassins",
+      "serials": [
+        "SLUS-00939"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "36 extra GameShark codes not in other catalog packs for SLUS-00939, e.g. Don't lose health when hit, works for player and enemies., Enemies Will Stop Being !? and !! Quicker - Custom missions, Enemies Will Stop Being !? and !! Quicker - Normal game.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00939-286c7b7c.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tenchu%202%20-%20Birth%20of%20the%20Stealth%20Assassins%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 36
     },
     {
       "id": "chtdb-cheats-slps-00712-cht",
@@ -83796,6 +84447,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 1
+    },
+    {
+      "id": "libretro-ps1-novel-slus-01019-60703adf",
+      "title": "Threads of Fate",
+      "serials": [
+        "SLUS-01019"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "69 extra GameShark codes not in other catalog packs for SLUS-01019, e.g. Camera Control Code, Camera Locked Behind You, True 00:00:00 Time.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01019-60703adf.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Threads%20of%20Fate%20%28USA%2C%20Canada%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 69
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-three-stooges-the-usa-gameshark-cht",
@@ -85751,6 +86419,23 @@
       "blockCount": 1
     },
     {
+      "id": "libretro-ps1-novel-slus-00691-21a2bc8c",
+      "title": "Tomb Raider III - Adventures of Lara Croft",
+      "serials": [
+        "SLUS-00691"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "104 extra GameShark codes not in other catalog packs for SLUS-00691, e.g. Don't Die From Heights or Other Hazards, Get Items From Anywhere, Hit Anywhere. Codes target the Rev 2 disc.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00691-21a2bc8c.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20%28USA%29%20%28Rev%202%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 104
+    },
+    {
       "id": "chtdb-cheats-sles-01682-cht",
       "title": "Tomb Raider III - Les Aventures de Lara Croft",
       "serials": [
@@ -86092,6 +86777,23 @@
       "blockCount": 1
     },
     {
+      "id": "libretro-ps1-novel-slus-00860-e2972855",
+      "title": "Tony Hawk's Pro Skater",
+      "serials": [
+        "SLUS-00860"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "123 extra GameShark codes not in other catalog packs for SLUS-00860, e.g. Debug Menu, Full Special Meter (2.2 Cheat Device Or Higher!), Infinite Time (2.2 Cheat Device Or Higher!).",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00860-e2972855.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tony%20Hawk%27s%20Pro%20Skater%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 123
+    },
+    {
       "id": "chtdb-cheats-sles-02908-cht",
       "title": "Tony Hawk's Pro Skater 2",
       "serials": [
@@ -86158,6 +86860,40 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 2
+    },
+    {
+      "id": "libretro-ps1-novel-sles-02908-189bde3d",
+      "title": "Tony Hawk's Pro Skater 2",
+      "serials": [
+        "SLES-02908"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "1342 extra GameShark codes not in other catalog packs for SLES-02908, e.g. Dsable HUD, Fly mode, Mirror mode.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-02908-189bde3d.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tony%20Hawk%27s%20Pro%20Skater%202%20%28Europe%2C%20Australia%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 1342
+    },
+    {
+      "id": "libretro-ps1-novel-slus-01066-de9aaf89",
+      "title": "Tony Hawk's Pro Skater 2",
+      "serials": [
+        "SLUS-01066"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "195 extra GameShark codes not in other catalog packs for SLUS-01066, e.g. Add Parts Until Game Crashes, Wireframe mode (ASM), Andrew Reynolds - Manuals.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01066-de9aaf89.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tony%20Hawk%27s%20Pro%20Skater%202%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 195
     },
     {
       "id": "chtdb-cheats-sles-03646-cht",
@@ -87652,6 +88388,23 @@
       "blockCount": 27
     },
     {
+      "id": "libretro-ps1-novel-scus-94306-701722ec",
+      "title": "Twisted Metal 2",
+      "serials": [
+        "SCUS-94306"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "86 extra GameShark codes not in other catalog packs for SCUS-94306, e.g. by Police NYPD, Axel Has No Wheels, Can't use anything, but your guns..",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94306-701722ec.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Twisted%20Metal%202%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 86
+    },
+    {
       "id": "chtdb-cheats-scus-94560-cht",
       "title": "Twisted Metal 4",
       "serials": [
@@ -88632,6 +89385,23 @@
       "blockCount": 37
     },
     {
+      "id": "libretro-ps1-novel-sles-02754-9e811ac1",
+      "title": "Vagrant Story",
+      "serials": [
+        "SLES-02754"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "121 extra GameShark codes not in other catalog packs for SLES-02754, e.g. Axe & Mace - Black Nebula, Axe & Mace - Glacial Gale, Axe & Mace - Killer Mantis.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-02754-9e811ac1.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vagrant%20Story%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 121
+    },
+    {
       "id": "chtdb-cheats-slus-01156-cht",
       "title": "Valkyrie Profile",
       "serials": [
@@ -89360,6 +90130,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 188
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00868-a31c835e",
+      "title": "Vigilante 8 - 2nd Offense",
+      "serials": [
+        "SLUS-00868"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "167 extra GameShark codes not in other catalog packs for SLUS-00868, e.g. Infinite Brimstone Burner - Both Players (Alt), Infinite Bruiser Cannon - Both Players (Alt), Infinite Bull's Eye Rockets - Both Players (Alt).",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00868-a31c835e.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vigilante%208%20-%202nd%20Offense%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 167
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-vip-demo-europe-gameshark-cht",
@@ -91261,6 +92048,23 @@
       "blockCount": 1
     },
     {
+      "id": "libretro-ps1-novel-scus-94608-1eed9fc7",
+      "title": "Wild Arms",
+      "serials": [
+        "SCUS-94608"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "74 extra GameShark codes not in other catalog packs for SCUS-94608, e.g. 00:00 Time, Always Bright In Dark Dungeons, Always in water.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SCUS-94608-1eed9fc7.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wild%20Arms%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 74
+    },
+    {
       "id": "chtdb-cheats-scps-10089-cht",
       "title": "Wild Arms - 2nd Ignition",
       "serials": [
@@ -92625,6 +93429,23 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 17
+    },
+    {
+      "id": "libretro-ps1-novel-slus-00888-79b2fc44",
+      "title": "Worms Armageddon",
+      "serials": [
+        "SLUS-00888"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "448 extra GameShark codes not in other catalog packs for SLUS-00888, e.g. Walk Up Steep Walls (ASM), Have Axe, Have Banana Bomb.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-00888-79b2fc44.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Worms%20Armageddon%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 448
     },
     {
       "id": "chtdb-cheats-sles-00483-cht",
@@ -94280,6 +95101,40 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 10
+    },
+    {
+      "id": "libretro-ps1-novel-sles-03947-06f9230b",
+      "title": "Yu-Gi-Oh! Forbidden Memories",
+      "serials": [
+        "SLES-03947"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "64 extra GameShark codes not in other catalog packs for SLES-03947, e.g. Infinite Starchips, Mute Sound Effects, No Music.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLES-03947-06f9230b.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Yu-Gi-Oh%21%20Forbidden%20Memories%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 64
+    },
+    {
+      "id": "libretro-ps1-novel-slus-01411-a44f9a83",
+      "title": "Yu-Gi-Oh! Forbidden Memories",
+      "serials": [
+        "SLUS-01411"
+      ],
+      "authors": [
+        "libretro-database contributors",
+        "GameHacking.org code contributors"
+      ],
+      "description": "892 extra GameShark codes not in other catalog packs for SLUS-01411, e.g. Enable Code (Must Be On - Version 1), Enable Code (Must Be On - Version 2), All cards in library.",
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/curated/SLUS-01411-a44f9a83.cht",
+      "sourceUrl": "https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Yu-Gi-Oh%21%20Forbidden%20Memories%20%28USA%29%20%28GameShark%29.cht",
+      "sourceName": "libretro PlayStation 1 Cheats",
+      "license": "CC-BY-SA-4.0",
+      "blockCount": 892
     },
     {
       "id": "chtdb-cheats-slpm-86096-cht",

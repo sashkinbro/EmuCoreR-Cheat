@@ -1,0 +1,315 @@
+# Wild Arms (SCUS-94608)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wild%20Arms%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[00:00 Time]
+80133DD8 0000
+80133DDA 0000
+
+[Always Bright In Dark Dungeons]
+80120340 0000
+D0133DDE 0046
+8015CCB4 0000
+D0133DDE 002F
+8015D0CC 0000
+D0133DDE 0026
+801592FC 0000
+
+[Always in water]
+800E1124 0012
+
+[Always Leave Footprints]
+800D2DCC 0052
+
+[Autoskip Dialogues]
+D012D110 0007
+E112CCCC 0000
+8012D112 FFFF
+
+[Cecilia Infinite Hp]
+800DE158 270F
+
+[Cecilia Infinite Mp]
+800DE15C 270F
+
+[Double EXP & Gella Gain]
+D01665EC 0000
+801665EC 0002
+
+[Enter Ship/Golem To Float Around]
+300D25EC 0002
+
+[Experience Multiplier x16]
+800870BC 1900
+800870BE 0003
+
+[Freeze Time]
+800DDF58 4612
+
+[Have Luminescent Characters]
+8013234E FFFF
+80132350 FFFF
+
+[Have Shadow Characters]
+8013234E 0000
+80132350 0000
+
+[Hitting Walls Makes You Fly Away]
+80132380 0033
+D3133EC8 0000
+D2133EC8 EDDD
+3013237C 0002
+
+[Infinite Crest Graphs]
+D013405E 0000
+30133F4C 001B
+3013404C 00FF
+
+[Infinite Crest Graphs (Alt)]
+D013405E 0000
+8013405E 3232
+
+[Infinite Gellas]
+800DE4DC FFFF
+
+[Infinite Item in 1st Position]
+8013404C 0163
+
+[Infinite Items (All Positions)]
+800470EE 2400
+
+[Infinite Money]
+801341DC 967F
+801341DE 0098
+
+[Instant Level Up]
+800D2A74 FFFF
+800D2A76 00FF
+
+[Instantly Catch Gem In Heaven Corridor]
+C0133DDE 003E
+80123EF4 07FC
+80123F94 08FC
+80124034 09FC
+
+[Jack Infinite Hp]
+800DE124 270F
+
+[Jack Infinite Mp]
+800DE128 270F
+
+[Map Select Debug Menu]
+8012F8BC 0009
+
+[No Bounce Back When Hitting Walls]
+E013237C 0001
+3013237C 0002
+
+[No Falling Into Pits]
+C0000CF2 3C02
+E30D304A 001F
+3004E018 0004
+E20D304A 0020
+E0011430 0000
+3004E018 0005
+
+[No Return Durring Castle Escape]
+D0153D9C 2401
+30153D9D 0093
+D0153D9C 2401
+30153D9E 003E
+
+[No Status Effects While Walking]
+8004693A 2400
+
+[Roofs stay off]
+800D2632 FFFF
+800D2636 0000
+
+[Roofs stay off (Alt)]
+800D2632 0000
+800D2636 0000
+
+[Rudy Infinite Hp]
+800DE0F0 270F
+
+[Rudy Infinite Mp]
+800DE0F4 270F
+
+[Stop Countdown Timers]
+8012D160 25A6
+
+[Transparent Windows]
+801BF9F4 0004
+
+[Unlimited bombs in each screen]
+800D2E20 0001
+
+[Walk Faster]
+300D2D4F 0004
+
+[Walk Much Faster]
+300D2D4F 0008
+
+[Walk Through Walls (Press L1 To Enable, L2 To Disable)]
+E00D2FC8 0004
+80133EBC 2401
+E00D2FC8 0004
+80133EEC 2401
+E00D2FC8 0004
+80133F1C 2401
+E00D2FC8 0001
+80133EBC 0847
+E00D2FC8 0001
+80133EEC 0847
+E00D2FC8 0001
+80133F1C 0847
+
+[You Can Turn While Running (Cheat Device 2.2 Or Higher Needed!)]
+E00D3018 0040
+80132360 FF00
+
+[Custom Challenges - Both You And Enemies Deal Double Damage]
+8008018A 2400
+
+[Custom Challenges - Cecilia Always Confused]
+30133E55 0008
+3016624D 0008
+
+[Custom Challenges - Cecilia Always Diseased]
+30133E55 0040
+3016624D 0040
+
+[Custom Challenges - Cecilia Always Forgetful]
+30133E55 0004
+3016624D 0004
+
+[Custom Challenges - Cecilia Always Paralyzed]
+30133E55 0010
+3016624D 0010
+
+[Custom Challenges - Jack Always Confused]
+30133E21 0008
+30166075 0008
+
+[Custom Challenges - Jack Always Diseased]
+30133E21 0040
+30166075 0040
+
+[Custom Challenges - Jack Always Forgetful]
+30133E21 0004
+30166075 0004
+
+[Custom Challenges - Jack Always Paralyzed]
+30133E21 0010
+30166075 0010
+
+[Custom Challenges - No EXP & Gella From Battles]
+D10D2EAA FFFF
+8016403C 0000
+
+[Custom Challenges - No Gella From Battles]
+D10D2EAA FFFF
+80164040 0000
+
+[Custom Challenges - Party Members Always Cursed]
+30133DED 0002
+30133E21 0002
+30133E55 0002
+
+[Custom Challenges - Party Members Always Forgetful]
+30133DED 0004
+30165E9D 0004
+30133E21 0004
+30166075 0004
+30133E55 0004
+3016624D 0004
+
+[Custom Challenges - Party Members Always Poisoned]
+30133DED 0080
+30165E9D 0080
+30133E21 0080
+30166075 0080
+30133E55 0080
+3016624D 0080
+
+[Custom Challenges - Play In The Void]
+80120282 8000
+
+[Custom Challenges - Rudy Always Confused]
+30133DED 0008
+30165E9D 0008
+
+[Custom Challenges - Rudy Always Diseased]
+30133DED 0040
+30165E9D 0040
+
+[Custom Challenges - Rudy Always Forgetful]
+30133DED 0004
+30165E9D 0004
+
+[Custom Challenges - Rudy Always Paralyzed]
+30133DED 0010
+30165E9D 0010
+
+[Custom Challenges - You Can't See How Much Damage You Deal]
+8008622E 2400
+
+[In-Battle - 'Bomb' Counterattack Always Active]
+8008344E 2400
+
+[In-Battle - 1 Hit Kill (Disintegration Effect)]
+80085CFA 2400
+
+[In-Battle - Always Dodge Physical Attacks When Defending]
+800804A6 2400
+
+[In-Battle - Dummy Doll Always Active]
+8008310A 2400
+
+[In-Battle - Everyone Immune To Elemental Damage]
+8008043E 2400
+
+[In-Battle - Everyone Immune To Status Effects]
+30133DED 0000
+30133E21 0000
+30133E55 0000
+30165E9D 0000
+30165E9E 0000
+30166075 0000
+30166076 0000
+3016624D 0000
+3016624E 0000
+
+[In-Battle - Full Force Meter (Cecilia)]
+8016632C 0064
+
+[In-Battle - Full Force Meter (Jack)]
+80166154 0064
+
+[In-Battle - Full Force Meter (Rudy)]
+80165F7C 0064
+
+[In-Battle - HP Regen Always On]
+8007FC2E 2400
+
+[In-Battle - Immune To Status Effects - Cecilia]
+30133E55 0000
+3016624D 0000
+3016624E 0000
+
+[In-Battle - Immune To Status Effects - Jack]
+30133E21 0000
+30166075 0000
+30166076 0000
+
+[In-Battle - Immune To Status Effects - Rudy]
+30133DED 0000
+30165E9D 0000
+30165E9E 0000
+
+[In-Battle - No Damage From Opponents]
+8008326E 2400

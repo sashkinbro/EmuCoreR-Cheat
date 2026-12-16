@@ -1,0 +1,534 @@
+# Street Fighter Alpha 3 (SLUS-00821)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20Alpha%203%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hide Onscreen Gauges]
+80194E48 0000
+
+[Hit Anywhere (Both Players)]
+80130BEA 2400
+
+[Infinite Time]
+801BA11A 2400
+801BA142 2400
+
+[Press L2 To Bring Survival & Drama Opponents To One Hit]
+D0198862 0001
+8019E990 0000
+D0198862 0001
+8019E548 0000
+
+[Semi-Fatal To Fatal Taunts (Drama Partner & Single Opponent)]
+D0198862 0100
+80194758 0000
+
+[Shortcut Enabled]
+30198C89 0001
+
+[Speed Up Everything]
+8019D320 FFFF
+
+[Walk past stage boundaries 'ASM']
+D013F58A 1CC0
+8013F58A 1000
+D013F5BE 04C0
+8013F5BE 1000
+
+[All ISM Pluses For Entries - Entry 1]
+8019CA60 FFFF
+
+[All ISM Pluses For Entries - Entry 2]
+8019CA94 FFFF
+
+[All ISM Pluses For Entries - Entry 3]
+8019CAC8 FFFF
+
+[All ISM Pluses For Entries - Entry 4]
+8019CAFC FFFF
+
+[All ISM Pluses For Entries - Entry 5]
+8019CB30 FFFF
+
+[All ISM Pluses For Entries - Entry 6]
+8019CB64 FFFF
+
+[Dramatic Battle - 48 Hour / Alternate Intro]
+8017E056 0000
+8017E058 0000
+8017E05A 0030
+
+[Choose Any Opponent (Dramatic Battle) (Fight As Long As You Want)]
+D0194400 0800
+8019E61E 0000
+D0194400 0001
+8019E61E 0001
+D0194400 0002
+8019E61E 0002
+D0194400 0003
+8019E61E 0003
+D0194400 0004
+8019E61E 0004
+D0194400 0005
+8019E61E 0005
+D0194400 0006
+8019E61E 0006
+D0194400 0007
+8019E61E 0007
+D0194400 0008
+8019E61E 0008
+D0194400 0009
+8019E61E 0009
+D0194400 000A
+8019E61E 000A
+D0194400 000B
+8019E61E 000B
+D0194400 000C
+8019E61E 000C
+D0194400 000D
+8019E61E 000D
+D0194400 000E
+8019E61E 000E
+D0194400 000F
+8019E61E 000F
+D0194400 0010
+8019E61E 0010
+D0194400 0011
+8019E61E 0011
+D0194400 0012
+8019E61E 0012
+D0194400 0013
+8019E61E 0013
+D0194400 0014
+8019E61E 0014
+D0194400 0015
+8019E61E 0015
+D0194400 0016
+8019E61E 0016
+D0194400 0017
+8019E61E 0017
+D0194400 0018
+8019E61E 0018
+D0194400 0019
+8019E61E 0019
+D0194400 001A
+8019E61E 001A
+D0194400 001B
+8019E61E 001B
+D0194400 001C
+8019E61E 001C
+D0194400 001D
+8019E61E 001D
+D0194400 001E
+8019E61E 001E
+D0194400 001F
+8019E61E 001F
+D0194400 0020
+8019E61E 0020
+D0194400 0021
+8019E61E 0021
+D0194400 0022
+8019E61E 0022
+D0194400 0023
+8019E61E 0023
+D0194400 0024
+8019E61E 0024
+D0194400 0025
+8019E61E 0025
+
+[Dramatic Battle - Infinite Energy Juli (Computer Controlled Juli)]
+8019E548 0090
+
+[Dramatic Battle - Infinite Energy Juni (Computer Controlled Juni)]
+8019E990 0090
+
+[Dramatic Battle - Infinite Super Bar CPU (Computer Controlled Shin Bison, Juli & Juni)]
+8019E63A 0090
+
+[Dramatic Battle - No Super Bar CPU (Computer Control Shin Bison, Juli & Juni)]
+8019E63A 0000
+
+[Balrog's Short Charge Final Punch P1 KKK]
+8019460A 0E00
+
+[Balrog's Short Charge Final Punch P1 PPP]
+80194602 0E00
+
+[Balrog's Short Charge Final Punch P2 KKK]
+80194A52 0E00
+
+[Balrog's Short Charge Final Punch P2 PPP]
+80194A4A 0E00
+
+[Cody Always Has Knife Equipped]
+801945BC 00FF
+
+[Vega Always Has Claw Equipped]
+801945C0 0101
+
+[All Attacks Hurt P1]
+80132CD8 42B0
+80132CDA 3445
+80133188 0000
+8013318A 34B0
+
+[All Fireballs Are Fierce Speed P1]
+80194366 0002
+
+[Death Hit P1 (Do Not Use In Training Mode)]
+8019431A 00FC
+
+[Disable Fireballs P1]
+3019E200 0000
+
+[Easy Dizzies P1]
+80194550 0000
+
+[Infinite Custom Combo P1]
+801943A0 0000
+
+[Infinite Juggles P1 (P1 Can Be Juggled Infinitely - P2's Advantage)]
+801944E4 0000
+
+[Infinite Soul Illusion For Rose P1]
+8019E330 0091
+8019E1E4 0091
+
+[Instant Specials P1 (Cheat Device 2.2 Or Higher Needed!)]
+D11945E8 0000
+50000608 0000
+801945E8 0502
+
+[No Charge On Attacks P1 (Cheat Device 2.2 Or Higher Needed!)]
+D11945D8 0000
+50000208 0000
+801945D8 0102
+
+[P1 25% Health]
+D0194310 0090
+80194310 0024
+
+[P1 50% Health]
+D0194310 0090
+80194310 0048
+
+[P1 75% Health]
+D0194310 0090
+80194310 006C
+
+[P1 Birdie's Murder Chain Has Less Rebound]
+D0194334 2D7E
+80194306 FFF8
+D0194334 2D6A
+8019474E FFF8
+
+[P1 Cannot Jump]
+801942C6 0000
+
+[P1 Does Not Get Pushed Back]
+801948F4 0100
+
+[P1 Does Not Get Pushed Back (Alt)]
+801945A8 0100
+
+[P1 Fireball Modifier]
+3019E327 00FF
+
+[P1 Floats In Mid-Air]
+80194324 0058
+
+[P1 Jumps Slightly Higher]
+801942C4 FFFF
+
+[P1 Max Guard Bar]
+801944C0 0050
+
+[P1 Max Power Bar]
+80194402 0090
+
+[P1 No Guard Bar]
+801944C0 0000
+
+[P1 No Health]
+80194310 0000
+
+[P1 No Power Bar]
+80194402 0000
+
+[P1 One Hit Kill]
+D0194310 0090
+80194310 0001
+
+[P1 Performs A Multi-Atomic Buster]
+D0198862 0002
+801945BC 0000
+
+[P1 T.Hawk's Storm Hammer Has No Rebound]
+D0194334 328C
+80194306 FFF8
+D0194334 32B4
+8019474E FFF8
+
+[P1 Tech Hit Modifier]
+3019454E 0000
+
+[P1 Very Fast]
+801942F4 0001
+
+[P1 Zangief's Atomic Suplex Has No Rebound]
+D0194334 55C0
+80194306 FFF8
+D0194334 55C0
+8019474E FFF8
+
+[P1 Zangief's Flying Powerbomb Has Less Rebound]
+D0194334 566A
+80194306 FFF8
+D0194334 566A
+8019474E FFF8
+
+[P1 Zangief's Spinning Piledriver Has No Rebound]
+D0194334 53FE
+80194306 FFF8
+D0194334 53FE
+8019474E FFF8
+
+[Play As Shin M.Bison P1 (GOTO ?)]
+3019443E 0000
+D01943E6 000A
+3019443E 0001
+D019443E 0001
+8019443E 0F00
+
+[Projectile Evasion P1]
+8019BD08 0000
+
+[Quick Attacks P1]
+8019431E 0000
+
+[Rapid Attacks P1]
+80194584 2800
+
+[Shadowloo-ISM P1]
+801951F8 019C
+
+[Player 1 - Train Against CPU]
+D0194232 0002
+8019488E 0100
+
+[Unlimited Projectiles P1]
+801944AC 0000
+
+[Unlimited Projectiles P1 (Alt)]
+801948F4 0000
+
+[All Attacks Hurt P2]
+80132CD8 46F8
+80132CDA 3445
+80133188 0000
+8013318A 34B0
+
+[All Fireballs Are Fierce Speed P2]
+801947AE 0002
+
+[Disable Fireballs P2]
+3019BC38 0000
+
+[Easy Dizzies P2]
+80194998 0000
+
+[Infinite Custom Combo P2]
+801947E8 0000
+
+[Infinite Juggles P2 (P2 Can Be Juggled Infinitely - P1's Advantage)]
+8019492C 0000
+
+[Infinite Soul Illusion For Rose P2]
+8019BD68 0091
+8019BC1C 0091
+
+[Infinite Taunts P2]
+801947EA 0001
+
+[Instant Specials P2 (Cheat Device 2.2 Or Higher Needed!)]
+D1194A20 0000
+50000608 0000
+80194A20 0502
+
+[No Charge On Attacks P2 (Cheat Device 2.2 Or Higher Needed!)]
+D1194A20 0000
+50000208 0000
+80194A20 0102
+
+[Player 2 - P1 Blanka's Face Bite needs no button mashing]
+D0194334 8D18
+80194584 2800
+D0194334 8D0E
+80194584 2800
+D0194334 8D22
+80194584 2800
+
+[Player 2 - P1 E. Honda's Bearhug needs no button mashing]
+D0194334 3512
+80194584 2800
+D0194334 351C
+80194584 2800
+
+[Player 2 - P1 Zangief's Face Bite needs no button mashing]
+D0194334 5278
+80194584 2800
+D0194334 5282
+80194584 2800
+D0194334 528C
+80194584 2800
+D0194334 5296
+80194584 2800
+
+[Player 2 - P1 Zangief's Stomach Crush needs no button mashing]
+D0194334 52D2
+80194584 2800
+D0194334 52C8
+80194584 2800
+
+[P2 25% Health]
+D0194758 0090
+80194758 0024
+
+[P2 50% Health]
+D0194758 0090
+80194758 0048
+
+[P2 75% Health]
+D0194758 0090
+80194758 006C
+
+[P2 All Ism Pluses Activated]
+801941A8 FFFF
+
+[P2 Birdie's Murder Chain Has Less Rebound]
+D019477C 2D7E
+8019474E FFF8
+D019477C 2D6A
+80194306 FFF8
+
+[P2 Blanka's Face Bite needs no button mashing]
+D019477C CD18
+801949CC 2800
+D019477C CD0E
+801949CC 2800
+D019477C CD22
+801949CC 2800
+
+[P2 Cannot Jump]
+8019470E 0000
+
+[P2 E. Honda's Bearhug needs no button mashing]
+D019477C 7512
+801949CC 2800
+D019477C 751C
+801949CC 2800
+
+[P2 Fireball Modifier]
+3019BD5F 00FF
+
+[P2 Floats In Mid-Air]
+8019476C 0058
+
+[P2 Jumps Slightly Higher]
+8019470C FFFF
+
+[P2 Max Guard Bar]
+80194908 0050
+
+[P2 Max Power Bar]
+8019484A 0090
+
+[P2 No Guard Bar]
+80194908 0000
+
+[P2 No Power Bar]
+8019484A 0000
+
+[P2 One Hit Kill]
+D0194758 0090
+80194758 0001
+
+[P2 T.Hawk's Storm Hammer Has No Rebound]
+D019477C 728C
+8019474E FFF8
+D019477C 72B4
+80194306 FFF8
+
+[P2 Tech Hit Modifier]
+30194996 0000
+
+[P2 Very Fast]
+8019473C 0001
+
+[P2 Zangief's Atomic Suplex Has No Rebound]
+D019477C 95C0
+8019474E FFF8
+D019477C 95C0
+80194306 FFF8
+
+[P2 Zangief's Face Bite needs no button mashing]
+D019477C 9278
+801949CC 2800
+D019477C 9282
+801949CC 2800
+D019477C 928C
+801949CC 2800
+D019477C 9296
+801949CC 2800
+
+[P2 Zangief's Flying Powerbomb Has Less Rebound]
+D019477C 966A
+8019474E FFF8
+D019477C 966A
+80194306 FFF8
+
+[P2 Zangief's Spinning Piledriver Has No Rebound]
+D019477C 93FE
+8019474E FFF8
+D019477C 93FE
+80194306 FFF8
+
+[P2 Zangief's Stomach Crush needs no button mashing]
+D019477C 92D2
+801949CC 2800
+D019477C 92C8
+801949CC 2800
+
+[Play As Shin M.Bison P2 (GOTO ?)]
+30194886 0000
+D019482E 000A
+30194886 0001
+D0194886 0001
+80194886 0F00
+
+[Projectile Evasion P2]
+8019E2D0 0000
+
+[Rapid Attacks P2]
+801949CC 2800
+
+[Shadowloo-ISM P2]
+80195738 0196
+
+[World Tour Mode - Max Exp For Aism]
+80194168 967F
+8019416A 0098
+
+[World Tour Mode - Max Exp For Character]
+80194160 967F
+80194162 0098
+
+[World Tour Mode - Max Exp For Vism]
+8019416C 967F
+8019416E 0098
+
+[World Tour Mode - Max Exp For Xism]
+80194164 967F
+80194166 0098

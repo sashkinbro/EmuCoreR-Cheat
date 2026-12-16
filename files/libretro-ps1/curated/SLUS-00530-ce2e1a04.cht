@@ -1,0 +1,270 @@
+# Croc - Legend of the Gobbos (SLUS-00530)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Croc%20-%20Legend%20of%20the%20Gobbos%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Invincible]
+3007C22E 0001
+
+[Walk Through Walls 'Hold L2+R2' (ASM)]
+E007BF43 00FC
+8002D44E 2400
+E007BF43 00FF
+8002D44E 8EA2
+
+[Have Levels Unlocked - 1-2 Underground Overground]
+8007BF88 8006
+
+[Have Levels Unlocked - 1-4 The Tumbling Dantini]
+8007BF90 8000
+
+[Have Levels Unlocked - 1-5 Cave Fear]
+8007BF92 8006
+
+[Have Levels Unlocked - 1-6 Darkness Descends]
+8007BF94 8006
+
+[Have Levels Unlocked - 1-B1 Lair Of The Feeble]
+8007BF8C 8006
+
+[Have Levels Unlocked - 1-B2 Filght Night With Flibby]
+8007BF96 8006
+
+[Have Levels Unlocked - 1-S1 The Country Caverns]
+8007BF8E 8000
+
+[Have Levels Unlocked - 1-S2 The Twisty Tunnels]
+8007BF98 8000
+
+[Have Levels Unlocked - 2-1 The Ice Of Life]
+8007BF9A 8000
+
+[Have Levels Unlocked - 2-2 Be Wheely Carful]
+8007BF9C 8006
+
+[Have Levels Unlocked - 2-3 Riot Brrrrr]
+8007BF9E 8006
+
+[Have Levels Unlocked - 2-41 Snow Him So Well]
+8007BFA4 8000
+
+[Have Levels Unlocked - 2-5 Say No Snow]
+8007BFA6 8006
+
+[Have Levels Unlocked - 2-6 Licence To Chill]
+8007BFA8 8006
+
+[Have Levels Unlocked - 2-B1 Chumly's Snow Den]
+8007BFA0 8006
+
+[Have Levels Unlocked - 2-B2 Demon Itsy's Ice Palace]
+8007BFAA 8006
+
+[Have Levels Unlocked - 2-S1 Clouds Of Ice]
+8007BFA2 8000
+
+[Have Levels Unlocked - 2-S2 Ice Bridge To Eternity]
+8007BFAC 8000
+
+[Have Levels Unlocked - 3-1 Lights Camel Action]
+8007BFAE 8000
+
+[Have Levels Unlocked - 3-2 Mud Pit Mania]
+8007BFB0 8006
+
+[Have Levels Unlocked - 3-3 Goin Underground]
+8007BFB2 8006
+
+[Have Levels Unlocked - 3-4 S& & Freedom]
+8007BFB8 8000
+
+[Have Levels Unlocked - 3-5 Leap Of Faith]
+8007BFBA 8006
+
+[Have Levels Unlocked - 3-6 Life's A Beach]
+8007BFBC 8006
+
+[Have Levels Unlocked - 3-B1 The Deadly Tank Of Neptuna]
+8007BFB4 8006
+
+[Have Levels Unlocked - 3-B2 Cactus Jack's Ranch]
+8007BFBE 8006
+
+[Have Levels Unlocked - 3-S1 Arabian Heights]
+8007BFB6 8000
+
+[Have Levels Unlocked - 3-S2 Defeato Burrito]
+8007BFC0 8000
+
+[Have Levels Unlocked - 4-1 The Tower Of Power]
+8007BFC2 8000
+
+[Have Levels Unlocked - 4-2 Hassle In The Castle]
+8007BFC4 8006
+
+[Have Levels Unlocked - 4-3 Dungeon Of Defright]
+8007BFC6 8006
+
+[Have Levels Unlocked - 4-4 Ballistic Meg's Fairway]
+8007BFCC 8000
+
+[Have Levels Unlocked - 4-5 Snipe Smiftly's Nicked Ride]
+8007BFCE 8006
+
+[Have Levels Unlocked - 4-6 Panic At Platform Pete's Lair]
+8007BFD0 8006
+
+[Have Levels Unlocked - 4-B1 Fosley's Freaky Donut]
+8007BFC8 8006
+
+[Have Levels Unlocked - 4-B2 Baron Dante's Funky Inferno]
+8007BFD2 8006
+
+[Have Levels Unlocked - 4-S1 Smash & See]
+8007BFCA 8000
+
+[Have Levels Unlocked - 4-S2 Jailhouse Croc]
+8007BFD4 8000
+
+[Have Levels Unlocked - 5-1 & So The Adventure Returns]
+8007BFD6 8000
+
+[Have Levels Unlocked - 5-2 Diet Brrrrr]
+8007BFD8 C000
+
+[Have Levels Unlocked - 5-3 Trail On The Nile]
+8007BFDA 8000
+
+[Have Levels Unlocked - 5-4 Crox Interactive]
+8007BFDC 8000
+
+[Glide During Jump Landings (ASM)]
+8002D7D6 2400
+
+[Moon Jump (ASM) 'Hold X To Go Higher']
+E007BF43 00BF
+8002D85A 2400
+E007BF43 00FF
+8002D85A 0043
+
+[Super Jump & Invisible - Level 1-1 Codes]
+800D893A 4204
+800D8910 0500
+
+[Super Jump & Invisible - Level 1-2 Codes]
+800D56CE 4204
+800D56A4 0500
+
+[Super Jump & Invisible - Level 1-3 Codes]
+800D58E6 4204
+800D58BC 0500
+
+[Super Jump & Invisible - Level 1-4 Codes]
+800D484A 4204
+800D4820 0500
+
+[Super Jump & Invisible - Level 1-5 Codes]
+800D7B12 4204
+800D7AE8 0500
+
+[Super Jump & Invisible - Level 1-6 Codes]
+800D7752 4204
+800D7728 0500
+
+[Super Jump & Invisible - Level 1-B1 Codes]
+800D03C6 4204
+800D039C 0500
+
+[Super Jump & Invisible - Level 1-B2 Codes]
+800D1DC2 4204
+800D1D98 0500
+
+[Super Jump & Invisible - Level 1-S1 Codes]
+800D9EC6 4204
+800D9E9C 0500
+
+[Super Jump & Invisible - Level 1-S1 Codes (Alt)]
+800D8A1E 4204
+800D89F4 0500
+
+[Super Jump & Invisible - Level 2-1 Codes]
+800D595E 4204
+800D5934 0500
+
+[Super Jump & Invisible - Level 2-2 Codes]
+800D53E2 4204
+800D53B8 0500
+
+[Super Jump & Invisible - Level 2-3 Codes]
+800D5FD6 4204
+800D5FAC 0500
+
+[Super Jump & Invisible - Level 2-4 Codes]
+800D744A 4204
+800D7420 0500
+
+[Super Jump & Invisible - Level 2-5 Codes]
+800D7F0E 4204
+800D7EE4 0500
+
+[Super Jump & Invisible - Level 2-6 Codes]
+800D88D2 4204
+800D88A8 0500
+
+[Super Jump & Invisible - Level 2-B1 Codes]
+800D078A 4204
+800D0760 0500
+
+[Super Jump & Invisible - Level 2-B2 Codes]
+800D2106 4204
+800D20DC 0500
+
+[Super Jump & Invisible - Level 2-S1 Codes]
+800D2AE2 4204
+800D2AB8 0500
+
+[Super Jump & Invisible - Level 2-S2 Codes]
+800D59DE 4204
+800D59B4 0500
+
+[Super Jump & Invisible - Level 3-1 Codes]
+800DA7FA 4204
+800DA7D0 0500
+
+[Super Jump & Invisible - Level 3-2 Codes]
+800DC176 4204
+800DC14C 0500
+
+[Super Jump & Invisible - Level 3-3 Codes]
+800D9CF6 4204
+800D9CCC 0500
+
+[Super Jump & Invisible - Level 3-4 Codes]
+800DBDDA 4204
+800DBDB0 0500
+
+[Super Jump & Invisible - Level 3-5 Codes]
+800DB9CA 4204
+800DB9A0 0500
+
+[Super Jump & Invisible - Level 3-6 Codes]
+800DB636 4204
+800DB60C 0500
+
+[Super Jump & Invisible - Level 3-B1 Codes]
+800D0856 4204
+800D082C 0500
+
+[Super Jump & Invisible - Level 3-B2 Codes]
+800D0A26 4204
+800D09FC 0500
+
+[Super Jump & Invisible - Level 3-S1 Codes]
+800D6C0A 4204
+800D6BE0 0500
+
+[Super Jump & Invisible - Level 3-S2 Codes]
+800D2022 4204
+800D1FF8 0500

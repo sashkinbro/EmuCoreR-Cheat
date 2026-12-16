@@ -1,0 +1,199 @@
+# Medal of Honor - Underground (SLUS-01270)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Medal%20of%20Honor%20-%20Underground%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have All Medals & Mementos]
+80039D08 0FFF
+
+[Unlock All Multi-Player Levels]
+80039CB4 003F
+
+[Unlock All Multi-Players]
+80039CB0 FFFF
+80039CB2 FFFF
+
+[Mission 1 - Level 1 - Part 1]
+80039DF4 0002
+
+[Mission 1 - Level 1 - Part 2]
+800F0E12 FFE0
+
+[Mission 1 - Level 2 - Part 1]
+80039E24 0002
+
+[Mission 1 - Level 2 - Part 2]
+800E2F02 FFE0
+
+[Mission 1 - Level 3 - Part 1]
+80039E54 0002
+
+[Mission 1 - Level 3 - Part 2]
+800E6F52 FFE0
+
+[Mission 1 - Level 4 - Part 1]
+80039E84 0002
+
+[Mission 1 - Level 4 - Part 2]
+800E69C2 FFE0
+
+[Mission 2 - Level 1 - Part 1]
+80039EBC 0002
+
+[Mission 2 - Level 1 - Part 2]
+800E5632 FFE0
+
+[Mission 2 - Level 2 - Part 1]
+80039EEC 0002
+
+[Mission 2 - Level 2 - Part 2]
+800D9DB2 FFE0
+
+[Mission 2 - Level 3 - Part 1]
+80039F1C 0002
+
+[Mission 2 - Level 3 - Part 2]
+800E5902 FFE0
+
+[Mission 2 - Level 4 - Part 1]
+80039F4C 0002
+
+[Mission 2 - Level 4 - Part 2]
+800E75F2 FFE0
+
+[Mission 3 - Level 1 - Part 1]
+80039F84 0002
+
+[Mission 3 - Level 1 - Part 2]
+800EC5B2 FFE0
+
+[Mission 3 - Level 2 - Part 1]
+80039FB4 0002
+
+[Mission 3 - Level 2 - Part 2]
+800DCF12 FFE0
+
+[Mission 3 - Level 3 - Part 1]
+80039FE4 0002
+
+[Mission 3 - Level 3 - Part 2]
+800F15A2 FFE0
+
+[Mission 4 - Level 1 - Part 1]
+8003A04C 0002
+
+[Mission 4 - Level 1 - Part 2]
+800D72D2 FFE0
+
+[Mission 4 - Level 2 - Part 1]
+8003A07C 0002
+
+[Mission 4 - Level 2 - Part 2]
+800DDDF2 FFE0
+
+[Mission 4 - Level 3 - Part 1]
+8003A0AC 0002
+
+[Mission 4 - Level 3 - Part 2]
+800DE7E2 FFE0
+
+[Mission 5 - Level 1 - Part 1]
+8003A114 0002
+
+[Mission 5 - Level 1 - Part 2]
+800E49D2 FFE0
+
+[Mission 5 - Level 2 - Part 1]
+8003A144 0002
+
+[Mission 5 - Level 2 - Part 2]
+800E1A32 FFE0
+
+[Mission 5 - Level 3 - Part 1]
+8003A174 0002
+
+[Mission 5 - Level 3 - Part 2]
+800E4682 FFE0
+
+[Mission 6 - Level 1 - Part 1]
+8003A1DC 0002
+
+[Mission 6 - Level 1 - Part 2]
+800E2772 FFE0
+
+[Mission 6 - Level 2 - Part 1]
+8003A20C 0002
+
+[Mission 6 - Level 2 - Part 2]
+800EAAA2 FFE0
+
+[Mission 6 - Level 3 - Part 1]
+8003A23C 0002
+
+[Mission 6 - Level 3 - Part 2]
+800E8412 FFE0
+
+[Mission 7 - Level 1 - Part 1]
+8003A2A4 0002
+
+[Mission 7 - Level 1 - Part 2]
+800DD932 FFE0
+
+[Mission 7 - Level 2 - Part 1]
+8003A2D4 0002
+
+[Mission 7 - Level 2 - Part 2]
+800DC712 FFE0
+
+[Mission 7 - Level 3 - Part 1]
+8003A304 0002
+
+[Mission 7 - Level 3 - Part 2]
+800E50C2 FFE0
+
+[Mission 7 - Level 4 - Part 1]
+8003A334 0002
+
+[Mission 7 - Level 4 - Part 2]
+800DF662 FFE0
+
+[Mission 8 - Level 1 - Part 1]
+8003A36C 0002
+
+[Mission 8 - Level 1 - Part 2]
+800E8732 FFE0
+
+[Mission 8 - Level 2 - Part 1]
+8003A39C 0002
+
+[Mission 8 - Level 2 - Part 2]
+800DFCF2 FFE0
+
+[Mission 8 - Level 3 - Part 1]
+8003A3CC 0002
+
+[Mission 8 - Level 3 - Part 2]
+800E4392 FFE0
+
+[Unlock Missions In Gallery - Mission 1]
+80039E92 0001
+
+[Unlock Missions In Gallery - Mission 2]
+80039F5A 0001
+
+[Unlock Missions In Gallery - Mission 3]
+8003A022 0001
+
+[Unlock Missions In Gallery - Mission 4]
+8003A0EA 0001
+
+[Unlock Missions In Gallery - Mission 5]
+8003A1B2 0001
+
+[Unlock Missions In Gallery - Mission 6]
+8003A27A 0001
+
+[Unlock Missions In Gallery - Mission 7]
+8003A342 0001

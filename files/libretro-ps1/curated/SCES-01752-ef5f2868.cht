@@ -1,0 +1,525 @@
+# Legend of Legaia (SCES-01752)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Legend%20of%20Legaia%20%28Europe%29%20%28Game%20Buster%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Gala - 100 AP]
+80084F26 0064
+
+[Gala - Activate Ozma at Lv9]
+30084FB1 001B
+
+[Gala - Have all art moves]
+30084F9D 0010
+80084F9E 0201
+80084FA0 0403
+80084FA2 0605
+80084FA4 0807
+80084FA6 0A09
+80084FA8 0C0B
+80084FAA 0E0D
+80084FAC 100F
+
+[Gala - Level 99]
+30084F48 0063
+
+[Gala - Max AGL]
+80084F28 03E7
+80084F3A 03E7
+
+[Gala - Max ATK]
+80084F2A 03E7
+80084F3C 03E7
+
+[Gala - Max Exp]
+80084E18 FFFF
+80084E1A 0098
+
+[Gala - Max HP]
+80084F1C 270F
+80084F1E 270F
+80084F34 270F
+
+[Gala - Max INT]
+80084F32 03E7
+80084F44 03E7
+
+[Gala - Max LDF]
+80084F2E 03E7
+80084F40 03E7
+
+[Gala - Max MP]
+80084F20 03E7
+80084F22 03E7
+80084F36 03E7
+
+[Gala - Max SPD]
+80084F30 03E7
+80084F42 03E7
+
+[Gala - Max UDF]
+80084F2C 03E7
+80084F3E 03E7
+
+[Noa - 100 AP]
+80084B12 0064
+
+[Noa - Activate Terra at Lv9]
+30084B9C 0012
+
+[Noa - Have all art moves]
+30084B89 0010
+80084B8A 0201
+80084B8C 0403
+80084B8E 0605
+80084B90 0807
+80084B92 0A09
+80084B94 0C0B
+80084B96 0E0D
+80084B98 100F
+
+[Noa - Level 99]
+30084B34 0063
+
+[Noa - Max AGL]
+80084B14 03E7
+80084B26 03E7
+
+[Noa - Max ATK]
+80084B16 03E7
+80084B28 03E7
+
+[Noa - Max Exp]
+80084A04 FFFF
+80084A06 0098
+
+[Noa - Max HP]
+80084B08 270F
+80084B0A 270F
+80084B20 270F
+
+[Noa - Max INT]
+80084B1E 03E7
+80084B30 03E7
+
+[Noa - Max LDF]
+80084B1A 03E7
+80084B2C 03E7
+
+[Noa - Max MP]
+80084B0C 03E7
+80084B0E 03E7
+80084B22 03E7
+
+[Noa - Max SPD]
+80084B1C 03E7
+80084B2E 03E7
+
+[Noa - Max UDF]
+80084B18 03E7
+80084B2A 03E7
+
+[Vahn - 100 AP]
+800846FE 0064
+
+[Vahn - Activate Meta at Lv9]
+30084789 0009
+
+[Vahn - Have all art moves]
+30084775 0010
+80084776 0201
+80084778 0403
+8008477A 0605
+8008477C 0807
+8008477E 0A09
+80084780 0C0B
+80084782 0E0D
+80084784 100F
+
+[Vahn - Level 99]
+30084720 0063
+
+[Vahn - Max AGL]
+80084700 03E7
+80084712 03E7
+
+[Vahn - Max ATK]
+80084702 03E7
+80084714 03E7
+
+[Vahn - Max Exp]
+800845F0 FFFF
+800845F2 0098
+
+[Vahn - Max HP]
+800846F4 270F
+800846F6 270F
+8008470C 270F
+
+[Vahn - Max INT]
+8008470A 03E7
+8008471C 03E7
+
+[Vahn - Max LDF]
+80084706 03E7
+80084718 03E7
+
+[Vahn - Max MP]
+800846F8 03E7
+800846FA 03E7
+8008470E 03E7
+
+[Vahn - Max SPD]
+80084708 03E7
+8008471A 03E7
+
+[Vahn - Max UDF]
+80084704 03E7
+80084716 03E7
+
+[Magic - Gala - Magic Slot Activator]
+30084F54 0024
+
+[Magic - Noa - Magic Slot Activator]
+30084B40 0024
+
+[Magic - Vahn - Magic Slot Activator]
+3008472C 0024
+
+[Infinite coins]
+8008448C FFFF
+8008448E 0015
+
+[Infinite gold]
+80084484 FFFF
+80084486 0015
+
+[Time 0:00:00]
+80084458 0000
+8008445A 0000
+
+[Spell 1 - Gala - Page 1 - At level 9]
+30084F79 0009
+
+[Spell 1 - Gala - Page 2 - At level 9]
+30084F85 0009
+
+[Spell 1 - Gala - Page 3 - At level 9]
+30084F91 0009
+
+[Spell 1 - Noa - Page 1 - At level 9]
+30084B71 0009
+
+[Spell 1 - Noa - Page 2 - At level 9]
+30084B7D 0009
+
+[Spell 1 - Vahn - Page 1 - At level 9]
+30084751 0009
+
+[Spell 1 - Vahn - Page 2 - At level 9]
+3008475D 0009
+
+[Spell 1 - Vahn - Page 3 - At level 9]
+30084769 0009
+
+[Spell 1 modifier - At level 9]
+30084B65 0009
+
+[Spell 10 - Gala - Page 1 - At level 9]
+30084F82 0009
+
+[Spell 10 - Gala - Page 2 - At level 9]
+30084F8E 0009
+
+[Spell 10 - Gala - Page 3 - At level 9]
+30084F9A 0009
+
+[Spell 10 - Noa - Page 1 - At level 9]
+30084B6E 0009
+
+[Spell 10 - Noa - Page 2 - At level 9]
+30084B7A 0009
+
+[Spell 10 - Noa - Page 3 - At level 9]
+30084B86 0009
+
+[Spell 10 - Vahn - Page 1 - At level 9]
+3008475A 0009
+
+[Spell 10 - Vahn - Page 2 - At level 9]
+30084766 0009
+
+[Spell 10 - Vahn - Page 3 - At level 9]
+30084772 0009
+
+[Spell 11 - Gala - Page 1 - At level 9]
+30084F83 0009
+
+[Spell 11 - Gala - Page 2 - At level 9]
+30084F8F 0009
+
+[Spell 11 - Gala - Page 3 - At level 9]
+30084F9B 0009
+
+[Spell 11 - Noa - Page 1 - At level 9]
+30084B6F 0009
+
+[Spell 11 - Noa - Page 2 - At level 9]
+30084B7B 0009
+
+[Spell 11 - Noa - Page 3 - At level 9]
+30084B87 0009
+
+[Spell 11 - Vahn - Page 1 - At level 9]
+3008475B 0009
+
+[Spell 11 - Vahn - Page 2 - At level 9]
+30084767 0009
+
+[Spell 11 - Vahn - Page 3 - At level 9]
+30084773 0009
+
+[Spell 12 - Gala - Page 1 - At level 9]
+30084F84 0009
+
+[Spell 12 - Gala - Page 2 - At level 9]
+30084F90 0009
+
+[Spell 12 - Gala - Page 3 - At level 9]
+30084F9C 0009
+
+[Spell 12 - Noa - Page 1 - At level 9]
+30084B70 0009
+
+[Spell 12 - Noa - Page 2 - At level 9]
+30084B7C 0009
+
+[Spell 12 - Noa - Page 3 - At level 9]
+30084B88 0009
+
+[Spell 12 - Vahn - Page 1 - At level 9]
+3008475C 0009
+
+[Spell 12 - Vahn - Page 2 - At level 9]
+30084768 0009
+
+[Spell 12 - Vahn - Page 3 - At level 9]
+30084774 0009
+
+[Spell 2 - Gala - Page 1 - At level 9]
+30084F7A 0009
+
+[Spell 2 - Gala - Page 2 - At level 9]
+30084F86 0009
+
+[Spell 2 - Gala - Page 3 - At level 9]
+30084F92 0009
+
+[Spell 2 - Noa - Page 1 - At level 9]
+30084B66 0009
+
+[Spell 2 - Noa - Page 2 - At level 9]
+30084B72 0009
+
+[Spell 2 - Noa - Page 3 - At level 9]
+30084B7E 0009
+
+[Spell 2 - Vahn - Page 1 - At level 9]
+30084752 0009
+
+[Spell 2 - Vahn - Page 2 - At level 9]
+3008475E 0009
+
+[Spell 2 - Vahn - Page 3 - At level 9]
+3008476A 0009
+
+[Spell 3 - Gala - Page 1 - At level 9]
+30084F7B 0009
+
+[Spell 3 - Gala - Page 2 - At level 9]
+30084F87 0009
+
+[Spell 3 - Gala - Page 3 - At level 9]
+30084F93 0009
+
+[Spell 3 - Noa - Page 1 - At level 9]
+30084B67 0009
+
+[Spell 3 - Noa - Page 2 - At level 9]
+30084B73 0009
+
+[Spell 3 - Noa - Page 3 - At level 9]
+30084B7F 0009
+
+[Spell 3 - Vahn - Page 1 - At level 9]
+30084753 0009
+
+[Spell 3 - Vahn - Page 2 - At level 9]
+3008475F 0009
+
+[Spell 3 - Vahn - Page 3 - At level 9]
+3008476B 0009
+
+[Spell 4 - Gala - Page 1 - At level 9]
+30084F7C 0009
+
+[Spell 4 - Gala - Page 2 - At level 9]
+30084F88 0009
+
+[Spell 4 - Gala - Page 3 - At level 9]
+30084F94 0009
+
+[Spell 4 - Noa - Page 1 - At level 9]
+30084B68 0009
+
+[Spell 4 - Noa - Page 2 - At level 9]
+30084B74 0009
+
+[Spell 4 - Noa - Page 3 - At level 9]
+30084B80 0009
+
+[Spell 4 - Vahn - Page 1 - At level 9]
+30084754 0009
+
+[Spell 4 - Vahn - Page 2 - At level 9]
+30084760 0009
+
+[Spell 4 - Vahn - Page 3 - At level 9]
+3008476C 0009
+
+[Spell 5 - Gala - Page 1 - At level 9]
+30084F7D 0009
+
+[Spell 5 - Gala - Page 2 - At level 9]
+30084F89 0009
+
+[Spell 5 - Gala - Page 3 - At level 9]
+30084F95 0009
+
+[Spell 5 - Noa - Page 1 - At level 9]
+30084B69 0009
+
+[Spell 5 - Noa - Page 2 - At level 9]
+30084B75 0009
+
+[Spell 5 - Noa - Page 3 - At level 9]
+30084B81 0009
+
+[Spell 5 - Vahn - Page 1 - At level 9]
+30084755 0009
+
+[Spell 5 - Vahn - Page 2 - At level 9]
+30084761 0009
+
+[Spell 5 - Vahn - Page 3 - At level 9]
+3008476D 0009
+
+[Spell 6 - Gala - Page 1 - At level 9]
+30084F7E 0009
+
+[Spell 6 - Gala - Page 2 - At level 9]
+30084F8A 0009
+
+[Spell 6 - Gala - Page 3 - At level 9]
+30084F96 0009
+
+[Spell 6 - Noa - Page 1 - At level 9]
+30084B6A 0009
+
+[Spell 6 - Noa - Page 2 - At level 9]
+30084B76 0009
+
+[Spell 6 - Noa - Page 3 - At level 9]
+30084B82 0009
+
+[Spell 6 - Vahn - Page 1 - At level 9]
+30084756 0009
+
+[Spell 6 - Vahn - Page 2 - At level 9]
+30084762 0009
+
+[Spell 6 - Vahn - Page 3 - At level 9]
+3008476E 0009
+
+[Spell 7 - Gala - Page 1 - At level 9]
+30084F7F 0009
+
+[Spell 7 - Gala - Page 2 - At level 9]
+30084F8B 0009
+
+[Spell 7 - Gala - Page 3 - At level 9]
+30084F97 0009
+
+[Spell 7 - Noa - Page 1 - At level 9]
+30084B6B 0009
+
+[Spell 7 - Noa - Page 2 - At level 9]
+30084B77 0009
+
+[Spell 7 - Noa - Page 3 - At level 9]
+30084B83 0009
+
+[Spell 7 - Vahn - Page 1 - At level 9]
+30084757 0009
+
+[Spell 7 - Vahn - Page 2 - At level 9]
+30084763 0009
+
+[Spell 7 - Vahn - Page 3 - At level 9]
+3008476F 0009
+
+[Spell 8 - Gala - Page 1 - At level 9]
+30084F80 0009
+
+[Spell 8 - Gala - Page 2 - At level 9]
+30084F8C 0009
+
+[Spell 8 - Gala - Page 3 - At level 9]
+30084F98 0009
+
+[Spell 8 - Noa - Page 1 - At level 9]
+30084B6C 0009
+
+[Spell 8 - Noa - Page 2 - At level 9]
+30084B78 0009
+
+[Spell 8 - Noa - Page 3 - At level 9]
+30084B84 0009
+
+[Spell 8 - Vahn - Page 1 - At level 9]
+30084758 0009
+
+[Spell 8 - Vahn - Page 2 - At level 9]
+30084764 0009
+
+[Spell 8 - Vahn - Page 3 - At level 9]
+30084770 0009
+
+[Spell 9 - Gala - Page 1 - At level 9]
+30084F81 0009
+
+[Spell 9 - Gala - Page 2 - At level 9]
+30084F8D 0009
+
+[Spell 9 - Gala - Page 3 - At level 9]
+30084F99 0009
+
+[Spell 9 - Noa - Page 1 - At level 9]
+30084B6D 0009
+
+[Spell 9 - Noa - Page 2 - At level 9]
+30084B79 0009
+
+[Spell 9 - Noa - Page 3 - At level 9]
+30084B85 0009
+
+[Spell 9 - Vahn - Page 1 - At level 9]
+30084759 0009
+
+[Spell 9 - Vahn - Page 2 - At level 9]
+30084765 0009
+
+[Spell 9 - Vahn - Page 3 - At level 9]
+30084771 0009

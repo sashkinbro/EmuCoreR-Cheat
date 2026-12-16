@@ -1,0 +1,772 @@
+# Spyro the Dragon (SCUS-94228)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Spyro%20the%20Dragon%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Widescreen 16-9]
+8001EDDE 241B
+8001EDDC 0C00
+80033C92 A7BB
+D0033274 0001
+80033274 0000
+
+[Bad At Jumping]
+80010FEC 16B0
+
+[Bouncy Ledges]
+800110C4 7248
+
+[Dodge Left For Lift]
+800110B4 7248
+
+[Dodge Right For Lift]
+800110B8 7248
+
+[Get Gems From Anywhere]
+D007C77C 059A
+8007C780 0016
+D007CA30 059A
+8007CA34 0016
+D007CAB0 059A
+8007CAB4 0016
+D007CAF4 059A
+8007CAF8 0016
+D007CB64 059A
+8007CB68 0016
+D007CBA8 059A
+8007CBAC 0016
+D007CF70 059A
+8007CF74 0016
+D007CFB4 059A
+8007CFB8 0016
+D007D0E4 059A
+8007D0E8 0016
+D007D174 059A
+8007D178 0016
+D007D3D8 059A
+8007D3DC 0016
+D007D940 059A
+8007D944 0016
+D007DA94 059A
+8007DA98 0016
+D007DD00 059A
+8007DD04 0016
+D007EBC4 059A
+8007EBC8 0016
+D007F384 059A
+8007F388 0016
+D007F528 059A
+8007F52C 0016
+D007F9E4 059A
+8007F9E8 0016
+D007FA50 059A
+8007FA54 0016
+D007FC80 059A
+8007FC84 0016
+D007FD0C 059A
+8007FD10 0016
+D007FF40 059A
+8007FF44 0016
+D0081564 059A
+80081568 0016
+D0081820 059A
+80081824 0016
+D0081C3C 059A
+80081C40 0016
+D0081C8C 059A
+80081C90 0016
+D0081CE4 059A
+80081CE8 0016
+D0081FD8 059A
+80081FDC 0016
+D00821BC 059A
+800821C0 0016
+D0082734 059A
+80082738 0016
+
+[Get One of Each to Complete Flight Levels]
+8003CAE4 0008
+8003CAE6 2402
+
+[Glide Bonk Or Fall For Lift]
+800110A8 7248
+
+[Glide To Fly]
+800110CC 5294
+
+[Sixty Frames BETA]
+80012238 0001
+8001223A 2402
+80012244 0001
+8001A374 0001
+8001A3A8 0001
+8001D684 0001
+8001D6B8 0001
+8001E1A8 0001
+8001E1DC 0001
+8001E624 0001
+8001E658 0001
+8001F0C4 0001
+8001F0F8 0001
+
+[Smack Wall For Lift]
+800110C0 7248
+
+[Stiff Animations Spyro]
+80010E28 CDF8
+
+[Super High Jump]
+800110A4 7248
+
+[The dragon mouth for the 'Gnasty Gnorc' level opens and closes constantly (ASM)]
+D0081834 0009
+80081834 0005
+D0081836 1440
+80081836 1000
+
+[The dragon mouth for the 'Gnasty's Loot' level opens and closes constantly (ASM)]
+D008186C 072B
+8008186C 0012
+D008186E 1440
+8008186E 1000
+
+[The dragon mouth for the 'Toasty' level opens and closes constantly (ASM)]
+D007F42C 0005
+8007F42C 003C
+D007F42E 1060
+8007F42E 1000
+
+[The dragon mouth for the 'Twilight Harbor' level opens and closes constantly (ASM)]
+D00817E8 000E
+800817E8 000A
+D00817EA 1440
+800817EA 1000
+
+[Unlock worlds without collecting stuff (ASM)]
+D0082926 1040
+80082926 1000
+D00845C6 1040
+800845C6 1000
+D0084932 1040
+80084932 1000
+D00832F2 1040
+800832F2 1000
+D00854CE 1040
+800854CE 1000
+
+[Walk On Hazardous Water]
+80011380 7064
+
+[Activate Supercharge Triangle Up/Down On/Off]
+D0077380 1010
+30000020 0005
+D0077380 4010
+30000020 000A
+E0000020 0005
+80041516 2400
+E0000020 000A
+80041516 1040
+E0000020 0005
+80044EB8 FFFF
+E0000020 0005
+80044EBA 3402
+E0000020 000A
+80044EB8 1F80
+E0000020 000A
+80044EBA 2442
+E0000020 0005
+800425AE 2400
+E0000020 000A
+800425AE 1440
+
+[Collect 50 lives to gain Infinite Fairy Breath]
+8002C86C 0000
+E307582C 0031
+30078764 0001
+
+[Disable fairy breath colors to prevent visual glitch 'ASM']
+D0059266 1240
+80059266 1000
+
+[Invincibility]
+30078BB8 0005
+80011380 7064
+
+[Look Through Walls (ASM)]
+80020FCA 2400
+
+[Matrix Mode (Press L3/R3 On/Off)]
+E0077379 0002
+8005204E 1000
+E0077379 0004
+8005204E 0440
+
+[Normal flame breath has fairy breath powers 'ASM']
+D004930A 1040
+8004930A 2400
+
+[Remove skybox 'ASM']
+D004EE1E 04A0
+8004EE1E 2400
+
+[Replace fire breath with fairy breath]
+30078764 0001
+
+[Spyro 1 Level Randomiser With Death Counter (ASM)]
+8002C86C 0001
+8002C86A 2400
+800126F0 0000
+8002F010 0000
+80080486 1000
+30000040 0001
+E0000040 0001
+20000030 0001
+E3000030 0024
+30000030 0000
+E3000030 0000
+300758B4 000A
+E3000030 0001
+300758B4 000B
+E3000030 0002
+300758B4 000C
+E3000030 0003
+300758B4 000D
+E3000030 0004
+300758B4 000E
+E3000030 0005
+300758B4 000F
+E3000030 0006
+300758B4 0014
+E3000030 0007
+300758B4 0015
+E3000030 0008
+300758B4 0016
+E3000030 0009
+300758B4 0017
+E3000030 000A
+300758B4 0018
+E3000030 000B
+300758B4 0019
+E3000030 000C
+300758B4 001E
+E3000030 000D
+300758B4 001F
+E3000030 000E
+300758B4 0020
+E3000030 000F
+300758B4 0021
+E3000030 0010
+300758B4 0022
+E3000030 0011
+300758B4 0023
+E3000030 0012
+300758B4 0028
+E3000030 0013
+300758B4 0029
+E3000030 0014
+300758B4 002A
+E3000030 0015
+300758B4 002B
+E3000030 0016
+300758B4 002C
+E3000030 0017
+300758B4 002D
+E3000030 0018
+300758B4 0032
+E3000030 0019
+300758B4 0033
+E3000030 001A
+300758B4 0034
+E3000030 001B
+300758B4 0035
+E3000030 001C
+300758B4 0036
+E3000030 001D
+300758B4 0037
+E3000030 001E
+300758B4 003C
+E3000030 001F
+300758B4 003D
+E3000030 0020
+300758B4 003F
+E3000030 0021
+300758B4 003E
+E3000030 0022
+300758B4 003F
+E3000030 0023
+300758B4 0040
+
+[Spyro's ultimate God Mode (L3/R3 On/Off)]
+D0077380 0200
+80000002 4D43
+D0077380 0400
+80000002 0001
+D0000002 4D43
+30078764 0001
+D0000002 4D43
+30078CA4 0001
+D0000002 0001
+30078CA4 0000
+E00757D8 0001
+30078CA4 0000
+E00757D8 0001
+80000002 0001
+E00757D8 0001
+30078764 0000
+D0000002 4D43
+800758C0 FFFF
+D0000002 4D43
+300758C2 00FF
+D0000002 4D43
+30078BBC 0003
+D0000002 4D43
+80011380 7064
+D0000002 0001
+80011380 6FB8
+D0000002 4D43
+30078BB8 0005
+E00757D8 0001
+80011380 6FB8
+D0075964 0005
+80000002 4D43
+D0075964 000B
+80000002 4D43
+D0075964 0011
+80000002 4D43
+D0075964 0017
+80000002 4D43
+D0075964 001D
+80000002 4D43
+D0075964 0022
+80000002 4D43
+D0000002 4D43
+80078A80 AAC8
+D0000002 4D43
+80078A82 B4FF
+D0000002 0001
+80078A80 0000
+D0000002 0001
+80078A82 0000
+
+[Spyro's Ultimate God Mode but PSP or classic PS1 controller friendly (L1/R1+Triangle On/Off)]
+D0077380 0014
+80000002 4D43
+D0077380 0018
+80000002 0001
+D0000002 4D43
+30078764 0001
+D0000002 4D43
+30078CA4 0001
+D0000002 0001
+30078CA4 0000
+E00757D8 0001
+30078CA4 0000
+E00757D8 0001
+80000002 0001
+E00757D8 0001
+30078764 0000
+D0000002 4D43
+800758C0 FFFF
+D0000002 4D43
+300758C2 00FF
+D0000002 4D43
+30078BBC 0003
+D0000002 4D43
+80011380 7064
+D0000002 0001
+80011380 6FB8
+D0000002 4D43
+30078BB8 0005
+E00757D8 0001
+80011380 6FB8
+D0075964 0005
+80000002 4D43
+D0075964 000B
+80000002 4D43
+D0075964 0011
+80000002 4D43
+D0075964 0017
+80000002 4D43
+D0075964 001D
+80000002 4D43
+D0075964 0022
+80000002 4D43
+D0000002 4D43
+80078A80 AAC8
+D0000002 4D43
+80078A82 B4FF
+D0000002 0001
+80078A80 0000
+D0000002 0001
+80078A82 0000
+
+[Start a new game with 99 Lives]
+800126F0 0063
+8002F010 0063
+
+[Super Snappy High Jumps]
+E0078AD0 0005
+20078BB1 0001
+
+[Alpine Ridge - Have all dragons freed]
+8007DC9C 0004
+
+[Alpine Ridge - Have all stolen treasures]
+8007DDE4 01F4
+
+[Artisans World - Dark Hallow Have All Dragons Free]
+800772E0 0003
+
+[Artisans World - Dark Hollow Have All Stolen Treasures]
+80077428 0064
+
+[Artisans World - Home Have All Dragons Free]
+800772D8 0004
+
+[Artisans World - Home Have All Stolen Treasures]
+80077420 0064
+
+[Artisans World - Stone Hill Have All Dragons Free]
+800772DC 0004
+
+[Artisans World - Stone Hill Have All Stolen Treasures]
+80077424 00C8
+
+[Artisans World - Town Square Have All Dragons Free]
+800772E4 0004
+
+[Artisans World - Town Square Have All Stolen Treasures]
+8007742C 00C8
+
+[Beast Makers World - Home Have All Dragons Free]
+80077320 0002
+
+[Beast Makers World - Home Have All Stolen Treasures]
+80077468 012C
+
+[Beast Makers World - Metalhead Have All Stolen Treasures]
+80077478 01F4
+
+[Beast Makers World - Misty Bog Have All Stolen Treasures]
+80077470 01F4
+
+[Beast Makers World - Terrace Village Have All Stolen Treasures]
+8007746C 0190
+
+[Beast Makers World - Tree Tops Have All Stolen Treasures]
+80077474 01F4
+
+[Beast Makers World - Wild Flight Have All Stolen Treasures]
+8007747C 012C
+
+[Blowhard - Have all dragons freed]
+8007DCA8 0001
+
+[Blowhard - Have all stolen treasures]
+8007DDF0 0190
+
+[Cliff Town - Have all dragons freed]
+8007DC88 0003
+
+[Cliff Town - Have all stolen treasures]
+8007DDD0 0190
+
+[Crash Bandicoot Warped Demo - Infinite Lives]
+800AAEB0 0400
+
+[Crystal Flight - Have all stolen treasures]
+8007DDF4 012C
+
+[Dark Hollow - Have all dragons freed]
+8007DC70 0003
+
+[Dark Hollow - Have all stolen treasures]
+8007DDB8 0064
+
+[Dark Passage - Have all dragons freed]
+8007DCCC 0005
+
+[Dark Passage - Have all stolen treasures]
+8007DE14 01F4
+
+[Doctor Shemp - Have all dragons freed]
+8007DC90 0001
+
+[Doctor Shemp - Have all stolen treasures]
+8007DDD8 012C
+
+[Dream Weavers World - Dark Passage Have All Stolen Treasures]
+80077484 01F4
+
+[Dream Weavers World - Fly Instead Of Glide]
+D0077380 0014
+80078CA4 0001
+D0077380 0018
+80078CA4 0000
+
+[Dream Weavers World - Haunted Towers Have All Stolen Treasures]
+8007748C 01F4
+
+[Dream Weavers World - Home Have All Stolen Treasures]
+80077480 012C
+
+[Dream Weavers World - Icy Flight All Stolen Treasures]
+80077494 012C
+
+[Dream Weavers World - Invincible]
+80078BC0 0001
+80078BC2 0001
+
+[Dream Weavers World - Jacques Have All Stolen Treasures]
+80077490 01F4
+
+[Dream Weavers World - Lofty Castle Have All Stolen Treasures]
+80077488 0190
+
+[Dream Weavers World - Super Jump]
+80078BB0 33E7
+
+[Dream Weavers World - Super Speed]
+80078B9E 0001
+
+[Dry Canyon - Have all dragons freed]
+8007DC84 0004
+
+[Dry Canyon - Have all stolen treasures]
+8007DDCC 0190
+
+[Fly Instead of Glide - Off (Press R1 & Triangle)]
+D007F032 E7FF
+8007F634 0000
+
+[Fly Instead of Glide - On (Press L1 & Triangle)]
+D007F032 EBFF
+8007F634 0001
+
+[Gnorc Cove - Have all dragons freed]
+8007DCE4 0002
+
+[Gnorc Cove - Have all stolen treasures]
+8007DE2C 0190
+
+[Gnorc Gnexus - Have all dragons freed]
+8007DCE0 0002
+
+[Gnorc Gnexus - Have all stolen treasures]
+8007DE28 00C8
+
+[Haunted Towers - Have all dragons freed]
+8007DCD4 0003
+
+[Haunted Towers - Have all stolen treasures]
+8007DE1C 01F4
+
+[Have - 14.000 jewels]
+8007C130 36B0
+
+[Have - All 8 arches collected]
+8007EFC4 0008
+
+[Have - All 8 chests found]
+8007EFCC 0008
+
+[Have - All 8 planes collected]
+8007EFC8 0008
+
+[Have - All 8 rings collected]
+8007EFC0 0008
+
+[Have - All dragoneggs found]
+8007C0E4 000C
+
+[Have - All dragons freed]
+8007C01C 0050
+
+[Have - All found (ROM-Version 2.2 or higher required)]
+50000404 0000
+8007EFC0 0008
+
+[Have - Key]
+8007C104 0001
+
+[High Caves - Have all dragons freed]
+8007DCA0 0003
+
+[High Caves - Have all stolen treasures]
+8007DDE8 01F4
+
+[Home - Have all dragons freed]
+8007DC68 0004
+
+[Home - Have all dragons freed (Alt)]
+8007DC80 0003
+
+[Home - Have all dragons freed (Alt 2)]
+8007DC98 0003
+
+[Home - Have all dragons freed (Alt 3)]
+8007DCB0 0002
+
+[Home - Have all dragons freede]
+8007DCC8 0003
+
+[Home - Have all stolen treasures]
+8007DDB0 0064
+
+[Home - Have all stolen treasures (Alt)]
+8007DDC8 00C8
+
+[Home - Have all stolen treasures (Alt 2)]
+8007DDE0 012C
+
+[Home - Have all stolen treasures (Alt 3)]
+8007DDF8 012C
+
+[Home - Have all stolen treasures (Alt 4)]
+8007DE10 012C
+
+[Ice Cavern - Have all dragons freed]
+8007DC8C 0005
+
+[Ice Cavern - Have all stolen treasures]
+8007DDD4 0190
+
+[Icy Flight - Have all stolen treasures]
+8007DE24 012C
+
+[Infinite - Health]
+8007F54C 0003
+
+[Infinite - Lifes]
+8007C100 000F
+
+[Infinite - Time]
+8007C110 0A00
+
+[Jacques - Have all dragons freed]
+8007DCD8 0002
+
+[Jacques - Have all stolen treasures]
+8007DE20 01F4
+
+[Lofty Castle - Have all dragons freed]
+8007DCD0 0003
+
+[Lofty Castle - Have all stolen treasures]
+8007DE18 0190
+
+[Magic Crafters World - Alpine Ridge Have All Dragons Free]
+8007730C 0004
+
+[Magic Crafters World - Alpine Ridge Have All Stolen Treasures]
+80077454 01F4
+
+[Magic Crafters World - Blowhard Have All Dragons Free]
+80077318 0001
+
+[Magic Crafters World - Blowhard Have All Stolen Treasures]
+80077460 0190
+
+[Magic Crafters World - Crystal Flight Have All Stolen Treasures]
+80077464 012C
+
+[Magic Crafters World - High Caves Have All Dragons Free]
+80077310 0003
+
+[Magic Crafters World - High Caves Have All Stolen Treasures]
+80077458 01F4
+
+[Magic Crafters World - Home Have All Dragons Free]
+80077308 0003
+
+[Magic Crafters World - Home Have All Stolen Treasures]
+80077450 012C
+
+[Magic Crafters World - Wizard Peak Have All Dragons Free]
+80077314 0003
+
+[Magic Crafters World - Wizard Peak Have All Stolen Treasures]
+8007745C 01F4
+
+[Metalhead - Have all dragons freed]
+8007DCC0 0001
+
+[Metalhead - Have all stolen treasures]
+8007DE08 01F4
+
+[Misty Bog - Have all dragons freed]
+8007DCB8 0004
+
+[Misty Bog - Have all stolen treasures]
+8007DE00 01F4
+
+[Night Flight - Have all stolen treasures]
+8007DDDC 012C
+
+[Peace Keepers World - Cliff Town Have All Dragons Free]
+800772F8 0003
+
+[Peace Keepers World - Cliff Town Have All Stolen Treasures]
+80077440 0190
+
+[Peace Keepers World - Doctor Shemp Have All Dragons Free]
+80077300 0001
+
+[Peace Keepers World - Doctor Shemp Have All Stolen Treasures]
+80077448 012C
+
+[Peace Keepers World - Dry Canyon Have All Dragons Free]
+800772F4 0004
+
+[Peace Keepers World - Dry Canyon Have All Stolen Treasures]
+8007743C 0190
+
+[Peace Keepers World - Home Have All Dragons Free]
+800772F0 0003
+
+[Peace Keepers World - Home Have All Stolen Treasures]
+80077438 00C8
+
+[Peace Keepers World - Ice Cavern Have All Dragons Free]
+800772FC 0005
+
+[Peace Keepers World - Ice Cavern Have All Stolen Treasures]
+80077444 0190
+
+[Peace Keepers World - Night Flight Have All Stolen Treasures in Flight]
+8007744C 012C
+
+[Stone Hill - Have all dragons freed]
+8007DC6C 0004
+
+[Stone Hill - Have all stolen treasures]
+8007DDB4 00C8
+
+[Terrace Village - Have all dragons freed]
+8007DCB4 0002
+
+[Terrace Village - Have all stolen treasures]
+8007DDFC 0190
+
+[Town Square - Have all dragons freed]
+8007DC74 0004
+
+[Town Square - Have all stolen treasures]
+8007DDBC 00C8
+
+[Tree Tops - Have all stolen treasures]
+8007DE04 01F4
+
+[Tree Tops - Home Have all dragons freed]
+8007DCBC 0003
+
+[Wild Flight - Have all stolen treasures]
+8007DE0C 012C
+
+[Wizard Peak - Have all dragons freed]
+8007DCA4 0003
+
+[Wizard Peak - Have all stolen treasures]
+8007DDEC 01F4

@@ -1,0 +1,732 @@
+# Medal of Honor (SLUS-00974)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Medal%20of%20Honor%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Groin - Max Hits]
+800385F8 967F
+800385FA 0098
+
+[Groin - No Hits]
+800385F8 0000
+800385FA 0000
+
+[Head - Max Hits]
+800385F0 967F
+800385F2 0098
+
+[Head - No Hits]
+800385F0 0000
+800385F2 0000
+
+[Left Arm - Max Hits]
+80038600 967F
+80038602 0098
+
+[Left Arm - No Hits]
+80038600 0000
+80038602 0000
+
+[Left Leg - Max Hits]
+800385FC 967F
+800385FE 0098
+
+[Left Leg - No Hits]
+800385FC 0000
+800385FE 0000
+
+[Level 1 - Have Proper IDs]
+800E6290 0380
+
+[Level 1 - Infinite Ammo Weapon 1 - Part 1]
+800EEC82 03E7
+800EEC92 0063
+
+[Level 1 - Infinite Ammo Weapon 1 - Part 2]
+800F82A2 03E7
+800F82B2 0063
+
+[Level 1 - Infinite Ammo Weapon 1 - Part 3]
+800E6692 03E7
+800E66A2 0063
+
+[Level 1 - Infinite Ammo Weapon 1 - Part 4]
+800E2FF2 03E7
+800E3002 0063
+
+[Level 1 - Infinite Ammo Weapon 1 - Part 5]
+800E6C42 03E7
+800E6C52 0063
+
+[Level 1 - Infinite Ammo Weapon 1 - Part 6]
+800F3FE2 03E7
+800E3FF2 0063
+
+[Level 1 - Infinite Ammo Weapon 1 - Part 7]
+800EFD02 03E7
+800EFD12 0063
+
+[Level 1 - Infinite Ammo Weapon 2 - Part 1]
+800EEC84 03E7
+800EEC94 0063
+
+[Level 1 - Infinite Ammo Weapon 2 - Part 2]
+800F82A4 03E7
+800F82B4 0063
+
+[Level 1 - Infinite Ammo Weapon 2 - Part 3]
+800E6694 03E7
+800E66A4 0063
+
+[Level 1 - Infinite Ammo Weapon 2 - Part 4]
+800E2FF4 03E7
+800E3004 0063
+
+[Level 1 - Infinite Ammo Weapon 2 - Part 5]
+800E6C44 03E7
+800E6C54 0063
+
+[Level 1 - Infinite Ammo Weapon 2 - Part 6]
+800E3FE4 03E7
+800E3FF4 0063
+
+[Level 1 - Infinite Ammo Weapon 2 - Part 7]
+800EFD04 03E7
+800EFD14 0063
+
+[Level 1 - Infinite Ammo Weapon 3 - Part 1]
+800EEC86 03E7
+800EEC96 0063
+
+[Level 1 - Infinite Ammo Weapon 3 - Part 2]
+800F82A6 03E7
+800F82B6 0063
+
+[Level 1 - Infinite Ammo Weapon 3 - Part 3]
+800E6696 03E7
+800E66A6 0063
+
+[Level 1 - Infinite Ammo Weapon 3 - Part 4]
+800E2FF6 03E7
+800E3006 0063
+
+[Level 1 - Infinite Ammo Weapon 3 - Part 5]
+800E6C46 03E7
+800E6C56 0063
+
+[Level 1 - Infinite Ammo Weapon 3 - Part 6]
+800E3FE6 03E7
+800E3FF6 0063
+
+[Level 1 - Infinite Ammo Weapon 3 - Part 7]
+800EFD06 03E7
+800EFD16 0063
+
+[Level 1 - Infinite Ammo Weapon 4 - Part 1]
+800EEC88 03E7
+800EEC98 0063
+
+[Level 1 - Infinite Ammo Weapon 4 - Part 2]
+800F82A8 03E7
+800F82B8 0063
+
+[Level 1 - Infinite Ammo Weapon 4 - Part 3]
+800E6698 03E7
+800E66A8 0063
+
+[Level 1 - Infinite Ammo Weapon 4 - Part 4]
+800E2FF8 03E7
+800E3008 0063
+
+[Level 1 - Infinite Ammo Weapon 4 - Part 5]
+800E6C48 03E7
+800E6C58 0063
+
+[Level 1 - Infinite Ammo Weapon 4 - Part 6]
+800E3FE8 03E7
+800E3FF8 0063
+
+[Level 1 - Infinite Ammo Weapon 4 - Part 7]
+800EFD08 03E7
+800EFD18 0063
+
+[Level 1 - Infinite Health - Part 1]
+800EE956 0080
+
+[Level 1 - Infinite Health - Part 2]
+800F7F76 0080
+
+[Level 1 - Infinite Health - Part 3]
+800E6366 0080
+
+[Level 1 - Infinite Health - Part 4]
+800E2CC6 0080
+
+[Level 1 - Infinite Health - Part 5]
+800E6916 0080
+
+[Level 1 - Infinite Health - Part 6]
+800F3CB6 0080
+
+[Level 1 - Infinite Health - Part 7]
+800EF9D6 0080
+
+[Level 2 - Infinite Ammo Weapon 1 - Part 1]
+800E3C62 03E7
+800E3C72 0063
+
+[Level 2 - Infinite Ammo Weapon 1 - Part 2]
+800E0B12 03E7
+800E0B22 0063
+
+[Level 2 - Infinite Ammo Weapon 1 - Part 3]
+800E80D2 03E7
+800E80E2 0063
+
+[Level 2 - Infinite Ammo Weapon 1 - Part 4]
+800E4A62 03E7
+800E4A72 0063
+
+[Level 2 - Infinite Ammo Weapon 1 - Part 5]
+800EF812 03E7
+800EF822 0063
+
+[Level 2 - Infinite Ammo Weapon 1 - Part 6]
+800E84C2 03E7
+800E84D2 0063
+
+[Level 2 - Infinite Ammo Weapon 1 - Part 7]
+800EC992 03E7
+800EC9A2 0063
+
+[Level 2 - Infinite Ammo Weapon 2 - Part 1]
+800E3C64 03E7
+800E3C74 0063
+
+[Level 2 - Infinite Ammo Weapon 2 - Part 2]
+800E0B14 03E7
+800E0B24 0063
+
+[Level 2 - Infinite Ammo Weapon 2 - Part 3]
+800E80D4 03E7
+800E80E4 0063
+
+[Level 2 - Infinite Ammo Weapon 2 - Part 4]
+800E4A64 03E7
+800E4A74 0063
+
+[Level 2 - Infinite Ammo Weapon 2 - Part 5]
+800EF814 03E7
+800EF824 0063
+
+[Level 2 - Infinite Ammo Weapon 2 - Part 6]
+800E84C4 03E7
+800E84D4 0063
+
+[Level 2 - Infinite Ammo Weapon 2 - Part 7]
+800EC994 03E7
+800EC9A4 0063
+
+[Level 2 - Infinite Ammo Weapon 3 - Part 1]
+800E3C66 03E7
+800E3C76 0063
+
+[Level 2 - Infinite Ammo Weapon 3 - Part 2]
+800E0B16 03E7
+800E0B26 0063
+
+[Level 2 - Infinite Ammo Weapon 3 - Part 3]
+800E80D6 03E7
+800E80E6 0063
+
+[Level 2 - Infinite Ammo Weapon 3 - Part 4]
+800E4A66 03E7
+800E4A76 0063
+
+[Level 2 - Infinite Ammo Weapon 3 - Part 5]
+800EF816 03E7
+800EF826 0063
+
+[Level 2 - Infinite Ammo Weapon 3 - Part 6]
+800E84C6 03E7
+800E84D6 0063
+
+[Level 2 - Infinite Ammo Weapon 3 - Part 7]
+800EC996 03E7
+800EC9A6 0063
+
+[Level 2 - Infinite Ammo Weapon 4 - Part 1]
+800E3C68 03E7
+800E3C78 0063
+
+[Level 2 - Infinite Ammo Weapon 4 - Part 2]
+800E0B18 03E7
+800E0B28 0063
+
+[Level 2 - Infinite Ammo Weapon 4 - Part 3]
+800E80D8 03E7
+800E80E8 0063
+
+[Level 2 - Infinite Ammo Weapon 4 - Part 4]
+800E4A68 03E7
+800E4A78 0063
+
+[Level 2 - Infinite Ammo Weapon 4 - Part 5]
+800EF818 03E7
+800EF828 0063
+
+[Level 2 - Infinite Ammo Weapon 4 - Part 6]
+800E84C8 03E7
+800E84D8 0063
+
+[Level 2 - Infinite Ammo Weapon 4 - Part 7]
+800EC998 03E7
+800EC9A8 0063
+
+[Level 2 - Infinite Health - Part 1]
+800E3936 0080
+
+[Level 2 - Infinite Health - Part 2]
+800E07E6 0080
+
+[Level 2 - Infinite Health - Part 3]
+800E7DA6 0080
+
+[Level 2 - Infinite Health - Part 4]
+800E4736 0080
+
+[Level 2 - Infinite Health - Part 5]
+800EF4E6 0080
+
+[Level 2 - Infinite Health - Part 6]
+800E8196 0080
+
+[Level 2 - Infinite Health - Part 7]
+800EC666 0080
+
+[Level 3 - Enable Captain Dye Mode (Gallery Mode)]
+80038640 0001
+
+[Level 3 - Infinite Ammo Weapon 1 - Part 1]
+800E33B2 03E7
+800E33C2 0063
+
+[Level 3 - Infinite Ammo Weapon 1 - Part 2]
+800E4E42 03E7
+800E4E52 0063
+
+[Level 3 - Infinite Ammo Weapon 1 - Part 3]
+800EC3E2 03E7
+800EC3F2 0063
+
+[Level 3 - Infinite Ammo Weapon 1 - Part 4]
+800E69A2 03E7
+800E69B2 0063
+
+[Level 3 - Infinite Ammo Weapon 1 - Part 5]
+800E9692 03E7
+800E96A2 0063
+
+[Level 3 - Infinite Ammo Weapon 1 - Part 6]
+800EB562 03E7
+800EB572 0063
+
+[Level 3 - Infinite Ammo Weapon 1 - Part 7]
+800EAFB2 03E7
+800EAFC2 0063
+
+[Level 3 - Infinite Ammo Weapon 2 - Part 1]
+800E33B4 03E7
+800E33C4 0063
+
+[Level 3 - Infinite Ammo Weapon 2 - Part 2]
+800E4E44 03E7
+800E4E54 0063
+
+[Level 3 - Infinite Ammo Weapon 2 - Part 3]
+800EC3E4 03E7
+800EC3F4 0063
+
+[Level 3 - Infinite Ammo Weapon 2 - Part 4]
+800E69A4 03E7
+800E69B4 0063
+
+[Level 3 - Infinite Ammo Weapon 2 - Part 5]
+800E9694 03E7
+800E96A4 0063
+
+[Level 3 - Infinite Ammo Weapon 2 - Part 6]
+800EB564 03E7
+800EB574 0063
+
+[Level 3 - Infinite Ammo Weapon 2 - Part 7]
+800EAFB4 03E7
+800EAFC4 0063
+
+[Level 3 - Infinite Ammo Weapon 3 - Part 1]
+800E33B6 03E7
+800E33C6 0063
+
+[Level 3 - Infinite Ammo Weapon 3 - Part 2]
+800E4E46 03E7
+800E4E56 0063
+
+[Level 3 - Infinite Ammo Weapon 3 - Part 3]
+800EC3E6 03E7
+800EC3F6 0063
+
+[Level 3 - Infinite Ammo Weapon 3 - Part 4]
+800E69A6 03E7
+800E69B6 0063
+
+[Level 3 - Infinite Ammo Weapon 3 - Part 5]
+800E9696 03E7
+800E96A6 0063
+
+[Level 3 - Infinite Ammo Weapon 3 - Part 6]
+800EB566 03E7
+800EB576 0063
+
+[Level 3 - Infinite Ammo Weapon 3 - Part 7]
+800EAFB6 03E7
+800EAFC6 0063
+
+[Level 3 - Infinite Ammo Weapon 4 - Part 1]
+800E33B8 03E7
+800E33C8 0063
+
+[Level 3 - Infinite Ammo Weapon 4 - Part 2]
+800E4E48 03E7
+800E4E58 0063
+
+[Level 3 - Infinite Ammo Weapon 4 - Part 3]
+800EC3E8 03E7
+800EC3F8 0063
+
+[Level 3 - Infinite Ammo Weapon 4 - Part 4]
+800E69A8 03E7
+800E69B8 0063
+
+[Level 3 - Infinite Ammo Weapon 4 - Part 5]
+800E9698 03E7
+800E96A8 0063
+
+[Level 3 - Infinite Ammo Weapon 4 - Part 6]
+800EB568 03E7
+800EB578 0063
+
+[Level 3 - Infinite Ammo Weapon 4 - Part 7]
+800EAFB8 03E7
+800EAFC8 0063
+
+[Level 3 - Infinite Health - Part 1]
+800E3086 0080
+
+[Level 3 - Infinite Health - Part 2]
+800E4B16 0080
+
+[Level 3 - Infinite Health - Part 3]
+800EC0B6 0080
+
+[Level 3 - Infinite Health - Part 4]
+800E6676 0080
+
+[Level 3 - Infinite Health - Part 5]
+800E9366 0080
+
+[Level 3 - Infinite Health - Part 6]
+800EB236 0080
+
+[Level 3 - Infinite Health - Part 7]
+800EAC86 0080
+
+[Level 3 - Unlock All Multi-Player Characters]
+80038646 FFFF
+
+[Level 3 - Victory (Gallery Mode)]
+80038CA8 0001
+
+[Level 4 - Infinite Ammo Weapon 1 - Part 1]
+800EF442 03E7
+800EF452 0063
+
+[Level 4 - Infinite Ammo Weapon 1 - Part 2]
+800EF252 03E7
+800EF262 0063
+
+[Level 4 - Infinite Ammo Weapon 1 - Part 3]
+800EB772 03E7
+800EB782 0063
+
+[Level 4 - Infinite Ammo Weapon 2 - Part 1]
+800EF444 03E7
+800EF454 0063
+
+[Level 4 - Infinite Ammo Weapon 2 - Part 2]
+800EF254 03E7
+800EF264 0063
+
+[Level 4 - Infinite Ammo Weapon 2 - Part 3]
+800EB774 03E7
+800EB784 0063
+
+[Level 4 - Infinite Ammo Weapon 3 - Part 1]
+800EF446 03E7
+800EF456 0063
+
+[Level 4 - Infinite Ammo Weapon 3 - Part 2]
+800EF256 03E7
+800EF266 0063
+
+[Level 4 - Infinite Ammo Weapon 3 - Part 3]
+800EB776 03E7
+800EB786 0063
+
+[Level 4 - Infinite Ammo Weapon 4 - Part 1]
+800EF448 03E7
+800EF458 0063
+
+[Level 4 - Infinite Ammo Weapon 4 - Part 2]
+800EF258 03E7
+800EF268 0063
+
+[Level 4 - Infinite Ammo Weapon 4 - Part 3]
+800EB778 03E7
+800EB788 0063
+
+[Level 4 - Infinite Health - Part 1]
+800EF116 0080
+
+[Level 4 - Infinite Health - Part 2]
+800EEF26 0080
+
+[Level 4 - Infinite Health - Part 3]
+800EB446 0080
+
+[Mission 1 - Level 1]
+80038778 0001
+
+[Mission 1 - Level 2]
+8003879C 0001
+
+[Mission 1 - Level 3]
+800387C0 0001
+
+[Mission 2 - Level 1]
+80038810 0001
+
+[Mission 2 - Level 2]
+80038834 0001
+
+[Mission 2 - Level 3]
+80038858 0001
+
+[Mission 2 - Level 4]
+8003887C 0001
+
+[Mission 3 - Level 1]
+800388A8 0001
+
+[Mission 3 - Level 2]
+800388CC 0001
+
+[Mission 3 - Level 3]
+800388F0 0001
+
+[Mission 3 - Level 4]
+80038914 0001
+
+[Mission 4 - Level 1]
+80038940 0001
+
+[Mission 4 - Level 2]
+80038964 0001
+
+[Mission 4 - Level 3]
+80038988 0001
+
+[Mission 5 - Level 1]
+800389D8 0001
+
+[Mission 5 - Level 2]
+800389FC 0001
+
+[Mission 5 - Level 3]
+80038A20 0001
+
+[Mission 5 - Level 4]
+80038A44 0001
+
+[Mission 6 - Level 1]
+80038B08 0001
+
+[Mission 6 - Level 2]
+80038B2C 0001
+
+[Mission 6 - Level 3]
+80038B50 0001
+
+[Mission 7 - Level 1]
+80038C38 0001
+
+[Mission 7 - Level 2]
+80038C5C 0001
+
+[Mission 7 - Level 3]
+80038C80 0001
+
+[Moon Jump - ~Mission 1, Level 1]
+800EEA7E FFE9
+
+[Moon Jump - ~Mission 1, Level 2]
+800E3A5E FFE9
+
+[Moon Jump - ~Mission 1, Level 3]
+800E31AE FFE9
+
+[Moon Jump - ~Mission 2, Level 1]
+800F809E FFE9
+
+[Moon Jump - ~Mission 2, Level 2]
+800E090E FFE9
+
+[Moon Jump - ~Mission 2, Level 3]
+800E4C3E FFE9
+
+[Moon Jump - ~Mission 2, Level 4]
+800EF23E FFE9
+
+[Moon Jump - ~Mission 3, Level 1]
+800E648E FFE9
+
+[Moon Jump - ~Mission 3, Level 2]
+800E7ECE FFE9
+
+[Moon Jump - ~Mission 3, Level 3]
+800EC1DE FFE9
+
+[Moon Jump - ~Mission 3, Level 4]
+800EF04E FFE9
+
+[Moon Jump - ~Mission 4, Level 1]
+800E2DEE FFE9
+
+[Moon Jump - ~Mission 4, Level 2]
+800E485E FFE9
+
+[Moon Jump - ~Mission 4, Level 3]
+800E679E FFE9
+
+[Moon Jump - ~Mission 5, Level 1]
+800E6A3E FFE9
+
+[Moon Jump - ~Mission 5, Level 2]
+800EF60E FFE9
+
+[Moon Jump - ~Mission 5, Level 3]
+800E948E FFE9
+
+[Moon Jump - ~Mission 5, Level 4]
+800EB56E FFE9
+
+[Moon Jump - ~Mission 6, Level 1]
+800F3DDE FFE9
+
+[Moon Jump - ~Mission 6, Level 2]
+800E82BE FFE9
+
+[Moon Jump - ~Mission 6, Level 3]
+800EB35E FFE9
+
+[Moon Jump - ~Mission 7, Level 1]
+800EFAFE FFE9
+
+[Moon Jump - ~Mission 7, Level 2]
+800EC78E FFE9
+
+[Moon Jump - ~Mission 7, Level 3]
+800FADAE FFE9
+
+[Performance Modifier - 0 Enemies Killed]
+800385EC 0000
+800385EE 0000
+
+[Performance Modifier - 0 Hits]
+800385E0 0000
+800385E2 0000
+
+[Performance Modifier - 0 Hits Taken]
+800385E4 0000
+800385E6 0000
+
+[Performance Modifier - 0 Objects Destroyed]
+800385E8 0000
+800385EA 0000
+
+[Performance Modifier - 0 Shots Fired]
+800385DC 0000
+800385DE 0000
+
+[Performance Modifier - Max # of Enemies Killed]
+800385EC 967F
+800385EE 0098
+
+[Performance Modifier - Max # of Hits]
+800385E0 967F
+800385E2 0098
+
+[Performance Modifier - Max # of Hits Taken]
+800385E4 967F
+800385E6 0098
+
+[Performance Modifier - Max # of Objects Destroyed]
+800385E8 967F
+800385EA 0098
+
+[Performance Modifier - Max # of Shots Fired]
+800385DC 967F
+800385DE 0098
+
+[Right Arm - Max Hits]
+80038608 967F
+8003860A 0098
+
+[Right Arm - No Hits]
+80038608 0000
+8003860A 0000
+
+[Right Leg - Max Hits]
+80038604 967F
+80038606 0098
+
+[Right Leg - No Hits]
+80038604 0000
+80038606 0000
+
+[Torso - Max Hits]
+800385F4 967F
+800385F6 0098
+
+[Torso - No Hits]
+800385F4 0000
+800385F6 0000
+
+[Unlock Missions In Gallery - Mission 1]
+800387E8 0001
+
+[Unlock Missions In Gallery - Mission 2]
+80038880 0001
+
+[Unlock Missions In Gallery - Mission 3]
+80038918 0001
+
+[Unlock Missions In Gallery - Mission 4]
+800389B0 0001
+
+[Unlock Missions In Gallery - Mission 5]
+80038A48 0001
+
+[Unlock Missions In Gallery - Mission 6 & 7]
+80038B78 0001

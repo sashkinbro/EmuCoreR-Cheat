@@ -1,0 +1,291 @@
+# Twisted Metal 2 (SCUS-94306)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Twisted%20Metal%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[by Police NYPD]
+8017C420 003B
+8017C424 003B
+
+[Axel Has No Wheels]
+8008CB82 F8A2
+8008D486 F127
+80090B30 0221
+80090B32 F025
+80090B38 F990
+
+[Can't use anything, but your guns.]
+801882FE 0001
+
+[Drive Anywhere]
+8014F216 1000
+
+[Ice Burst looks COOLER when shot.]
+8019EC68 0001
+
+[Infinite Energy]
+80187D00 006E
+
+[Invisible Car (All Characters)]
+801A11EE 4472
+
+[Invisible Green Shield]
+8019B860 0001
+
+[Makes Your Special Weapon]
+800880B4 0000
+
+[Player 1's Shield is Always Active]
+80187BBA 0001
+
+[Player 2 has Cruise Control]
+801883CA 0100
+
+[Player 2's Shield is Always Active]
+801883CE 0001
+
+[Select & Circle to Kill Enemy 7 Instantly]
+D0180D34 0120
+8018C2F4 0000
+
+[Select & L1 to Kill Enemy 4 Instantly]
+D0180D34 0104
+8018A9F8 0000
+
+[Select & L2 to Kill Enemy 2 Instantly]
+D0180D34 0101
+80189950 0000
+
+[Select & R1 to Kill Enemy 5 Instantly]
+D0180D34 0108
+8018B24C 0000
+
+[Select & R2 to Kill Enemy 3 Instantly]
+D0180D34 0102
+8018A1A4 0000
+
+[Select & Square to Kill Enemy 9 Instantly]
+D0180D34 0180
+8018D39C 0000
+
+[Select & Triangle to Kill Enemy 6 Instantly]
+D0180D34 0110
+8018BAA0 0000
+
+[Select & X to Kill Enemy 8 Instantly]
+D0180D34 0140
+8018CB48 0000
+
+[Select to Kill Enemy 1 Instantly]
+D0180D34 0100
+801890FC 0000
+
+[Skip Intro Movie]
+8012DDA6 2400
+
+[Skip Single Trac Movie]
+8012CB52 2400
+
+[Your Car gives off BLUE exauhst]
+80187BC6 0000
+
+[Your Car Is always on FIRE]
+8019EC68 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - 1-Hit Death P1]
+D0187D00 0078
+80187D00 0001
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - 1-Hit Death P2]
+D0188514 0078
+80188514 0001
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - 25% Energy P1]
+D0187D00 0078
+80187D00 001E
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - 25% Energy P2]
+D0188514 0078
+80188514 001E
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - 50% Energy P1]
+D0187D00 0078
+80187D00 003C
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - 50% Energy P2]
+D0188514 0078
+80188514 003C
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - 75% Energy P1]
+D0187D00 0078
+80187D00 005A
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - 75% Energy P2]
+D0188514 0078
+80188514 005A
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Always Frozen P1]
+80187BB8 0001
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Always Frozen P2]
+801883CC 0001
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Always On Fire P1 (Use Infinite Health Code!)]
+80187BC6 0002
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Any Napalm Picked Up Turns To Homing Napalm]
+801882E0 0100
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Auto-Pilot P1]
+80187BB6 0101
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Axel Has No Wheels]
+8008CB82 F8A2
+8008D486 F127
+80090B30 0221
+80090B32 F025
+80090B38 F990
+80099E5A F027
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Disable Rearview Mirror]
+801809DC 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Disable Weapons P1 (Except Gun)]
+801882E4 0F0F
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Disable Weapons P2 (Except Gun)]
+80188AF8 0F0F
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Display Rearview Mirror]
+801809DC 0001
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Drive Through Walls]
+8011E4F6 2400
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Enable Minion]
+30180D05 0001
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Enable Sweet Tooth]
+30180D04 0001
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - God Mode P1]
+801882D8 0001
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - God Mode P2]
+80188AEC 0001
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Energy P1]
+80187D00 0078
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Energy P2]
+80188514 0078
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Fire Missiles P1]
+801882E8 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Fire Missiles P2]
+80188AFC 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Homing Missiles P1]
+801882EA 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Homing Missiles P2]
+80188AFE 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Lightning P1]
+801882F4 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Lightning P2]
+80188B08 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Lives P1]
+80164770 FF03
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Napalms P1]
+801882F0 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Napalms P2]
+80188B04 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Power Missiles P1]
+801882EE 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Power Missiles P2]
+80188B02 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Remote Bombs P1]
+801882EC 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Remote Bombs P2]
+80188B00 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Richochet Bombs P1]
+801882F2 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Richochet Bombs P2]
+80188B06 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Specials P1]
+801882E6 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Infinite Specials P2]
+80188AFA 0063
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Invisible/Quake Zone]
+801A1168 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Low Gravity P1]
+801880CC 0001
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Never Frozen P1]
+80187BBA 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Never Frozen P2]
+801883CC 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - No Advanced Attack Energy Bar P1]
+80188308 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - No Advanced Attack Energy Bar P2]
+80188B1C 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - No Energy P1]
+80187D00 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - No Energy P2]
+80188514 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - No Turbo P1]
+8018830A 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - No Turbo P1 (Alt)]
+80188B1E 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - P1 Mega Rapid Fire Machine Guns]
+80188300 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - P1 Weird Invisibility]
+8018830C 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - P2 Mega Rapid Fire Machine Guns]
+80188B14 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - P2 Weird Invisibility]
+80188B20 0000
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Player 2 Freezes Shoot Backwards (Surrounded by Blue Aura)]
+80188AF0 0F0F
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Player 2 Left Gun Disabled]
+80188AF2 0F0F
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Run Over 1 Person To Get Demented Bonus]
+80180BBC 0009
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Turbo Mode (Alt)]
+8017EC06 FFFF
+
+[You Can't Normally Be Dark Tooth, Which Is Why Our Code Is Glitchy - Wierd Blue Turbo]
+80187BC6 0001

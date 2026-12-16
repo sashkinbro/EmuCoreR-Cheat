@@ -1,0 +1,1871 @@
+# Breath of Fire III (SLUS-00422)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20III%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Use Skill Bonebreak]
+8009F744 0000
+
+[Most Skills In the Skill Notebook]
+50008001 0001
+3014546C 0001
+
+[Immune to Status Changes - 1st Character]
+30145F10 0000
+
+[Immune to Status Changes - 2nd Character]
+30146050 0000
+
+[Immune to Status Changes - 3rd Character]
+30146190 0000
+
+[Infinite Armor In Slots - Slot 1]
+3014534C 0063
+
+[Infinite Armor In Slots - Slot 10]
+30145355 0063
+
+[Infinite Armor In Slots - Slot 100]
+301453AF 0063
+
+[Infinite Armor In Slots - Slot 101]
+301453B0 0063
+
+[Infinite Armor In Slots - Slot 102]
+301453B1 0063
+
+[Infinite Armor In Slots - Slot 103]
+301453B2 0063
+
+[Infinite Armor In Slots - Slot 104]
+301453B3 0063
+
+[Infinite Armor In Slots - Slot 105]
+301453B4 0063
+
+[Infinite Armor In Slots - Slot 106]
+301453B5 0063
+
+[Infinite Armor In Slots - Slot 107]
+301453B6 0063
+
+[Infinite Armor In Slots - Slot 108]
+301453B7 0063
+
+[Infinite Armor In Slots - Slot 109]
+301453B8 0063
+
+[Infinite Armor In Slots - Slot 11]
+30145356 0063
+
+[Infinite Armor In Slots - Slot 110]
+301453B9 0063
+
+[Infinite Armor In Slots - Slot 111]
+301453BA 0063
+
+[Infinite Armor In Slots - Slot 112]
+301453BB 0063
+
+[Infinite Armor In Slots - Slot 113]
+301453BC 0063
+
+[Infinite Armor In Slots - Slot 114]
+301453BD 0063
+
+[Infinite Armor In Slots - Slot 115]
+301453BE 0063
+
+[Infinite Armor In Slots - Slot 116]
+301453BF 0063
+
+[Infinite Armor In Slots - Slot 117]
+301453C0 0063
+
+[Infinite Armor In Slots - Slot 118]
+301453C1 0063
+
+[Infinite Armor In Slots - Slot 119]
+301453C2 0063
+
+[Infinite Armor In Slots - Slot 12]
+30145357 0063
+
+[Infinite Armor In Slots - Slot 120]
+301453C3 0063
+
+[Infinite Armor In Slots - Slot 121]
+301453C4 0063
+
+[Infinite Armor In Slots - Slot 122]
+301453C5 0063
+
+[Infinite Armor In Slots - Slot 123]
+301453C6 0063
+
+[Infinite Armor In Slots - Slot 124]
+301453C7 0063
+
+[Infinite Armor In Slots - Slot 125]
+301453C8 0063
+
+[Infinite Armor In Slots - Slot 126]
+301453C9 0063
+
+[Infinite Armor In Slots - Slot 127]
+301453CA 0063
+
+[Infinite Armor In Slots - Slot 128]
+301453CB 0063
+
+[Infinite Armor In Slots - Slot 13]
+30145358 0063
+
+[Infinite Armor In Slots - Slot 14]
+30145359 0063
+
+[Infinite Armor In Slots - Slot 15]
+3014535A 0063
+
+[Infinite Armor In Slots - Slot 16]
+3014535B 0063
+
+[Infinite Armor In Slots - Slot 17]
+3014535C 0063
+
+[Infinite Armor In Slots - Slot 18]
+3014535D 0063
+
+[Infinite Armor In Slots - Slot 19]
+3014535E 0063
+
+[Infinite Armor In Slots - Slot 2]
+3014534D 0063
+
+[Infinite Armor In Slots - Slot 20]
+3014535F 0063
+
+[Infinite Armor In Slots - Slot 21]
+30145360 0063
+
+[Infinite Armor In Slots - Slot 22]
+30145361 0063
+
+[Infinite Armor In Slots - Slot 23]
+30145362 0063
+
+[Infinite Armor In Slots - Slot 24]
+30145363 0063
+
+[Infinite Armor In Slots - Slot 25]
+30145364 0063
+
+[Infinite Armor In Slots - Slot 26]
+30145365 0063
+
+[Infinite Armor In Slots - Slot 27]
+30145366 0063
+
+[Infinite Armor In Slots - Slot 28]
+30145367 0063
+
+[Infinite Armor In Slots - Slot 29]
+30145368 0063
+
+[Infinite Armor In Slots - Slot 3]
+3014534E 0063
+
+[Infinite Armor In Slots - Slot 30]
+30145369 0063
+
+[Infinite Armor In Slots - Slot 31]
+3014536A 0063
+
+[Infinite Armor In Slots - Slot 32]
+3014536B 0063
+
+[Infinite Armor In Slots - Slot 33]
+3014536C 0063
+
+[Infinite Armor In Slots - Slot 34]
+3014536D 0063
+
+[Infinite Armor In Slots - Slot 35]
+3014536E 0063
+
+[Infinite Armor In Slots - Slot 36]
+3014536F 0063
+
+[Infinite Armor In Slots - Slot 37]
+30145370 0063
+
+[Infinite Armor In Slots - Slot 38]
+30145371 0063
+
+[Infinite Armor In Slots - Slot 39]
+30145372 0063
+
+[Infinite Armor In Slots - Slot 4]
+3014534F 0063
+
+[Infinite Armor In Slots - Slot 40]
+30145373 0063
+
+[Infinite Armor In Slots - Slot 41]
+30145374 0063
+
+[Infinite Armor In Slots - Slot 42]
+30145375 0063
+
+[Infinite Armor In Slots - Slot 43]
+30145376 0063
+
+[Infinite Armor In Slots - Slot 44]
+30145377 0063
+
+[Infinite Armor In Slots - Slot 45]
+30145378 0063
+
+[Infinite Armor In Slots - Slot 46]
+30145379 0063
+
+[Infinite Armor In Slots - Slot 47]
+3014537A 0063
+
+[Infinite Armor In Slots - Slot 48]
+3014537B 0063
+
+[Infinite Armor In Slots - Slot 49]
+3014537C 0063
+
+[Infinite Armor In Slots - Slot 5]
+30145350 0063
+
+[Infinite Armor In Slots - Slot 50]
+3014537D 0063
+
+[Infinite Armor In Slots - Slot 51]
+3014537E 0063
+
+[Infinite Armor In Slots - Slot 52]
+3014537F 0063
+
+[Infinite Armor In Slots - Slot 53]
+30145380 0063
+
+[Infinite Armor In Slots - Slot 54]
+30145381 0063
+
+[Infinite Armor In Slots - Slot 55]
+30145382 0063
+
+[Infinite Armor In Slots - Slot 56]
+30145383 0063
+
+[Infinite Armor In Slots - Slot 57]
+30145384 0063
+
+[Infinite Armor In Slots - Slot 58]
+30145385 0063
+
+[Infinite Armor In Slots - Slot 59]
+30145386 0063
+
+[Infinite Armor In Slots - Slot 6]
+30145351 0063
+
+[Infinite Armor In Slots - Slot 60]
+30145387 0063
+
+[Infinite Armor In Slots - Slot 61]
+30145388 0063
+
+[Infinite Armor In Slots - Slot 62]
+30145389 0063
+
+[Infinite Armor In Slots - Slot 63]
+3014538A 0063
+
+[Infinite Armor In Slots - Slot 64]
+3014538B 0063
+
+[Infinite Armor In Slots - Slot 65]
+3014538C 0063
+
+[Infinite Armor In Slots - Slot 66]
+3014538D 0063
+
+[Infinite Armor In Slots - Slot 67]
+3014538E 0063
+
+[Infinite Armor In Slots - Slot 68]
+3014538F 0063
+
+[Infinite Armor In Slots - Slot 69]
+30145390 0063
+
+[Infinite Armor In Slots - Slot 7]
+30145352 0063
+
+[Infinite Armor In Slots - Slot 70]
+30145391 0063
+
+[Infinite Armor In Slots - Slot 71]
+30145392 0063
+
+[Infinite Armor In Slots - Slot 72]
+30145393 0063
+
+[Infinite Armor In Slots - Slot 73]
+30145394 0063
+
+[Infinite Armor In Slots - Slot 74]
+30145395 0063
+
+[Infinite Armor In Slots - Slot 75]
+30145396 0063
+
+[Infinite Armor In Slots - Slot 76]
+30145397 0063
+
+[Infinite Armor In Slots - Slot 77]
+30145398 0063
+
+[Infinite Armor In Slots - Slot 78]
+30145399 0063
+
+[Infinite Armor In Slots - Slot 79]
+3014539A 0063
+
+[Infinite Armor In Slots - Slot 8]
+30145353 0063
+
+[Infinite Armor In Slots - Slot 80]
+3014539B 0063
+
+[Infinite Armor In Slots - Slot 81]
+3014539C 0063
+
+[Infinite Armor In Slots - Slot 82]
+3014539D 0063
+
+[Infinite Armor In Slots - Slot 83]
+3014539E 0063
+
+[Infinite Armor In Slots - Slot 84]
+3014539F 0063
+
+[Infinite Armor In Slots - Slot 85]
+301453A0 0063
+
+[Infinite Armor In Slots - Slot 86]
+301453A1 0063
+
+[Infinite Armor In Slots - Slot 87]
+301453A2 0063
+
+[Infinite Armor In Slots - Slot 88]
+301453A3 0063
+
+[Infinite Armor In Slots - Slot 89]
+301453A4 0063
+
+[Infinite Armor In Slots - Slot 9]
+30145354 0063
+
+[Infinite Armor In Slots - Slot 90]
+301453A5 0063
+
+[Infinite Armor In Slots - Slot 91]
+301453A6 0063
+
+[Infinite Armor In Slots - Slot 92]
+301453A7 0063
+
+[Infinite Armor In Slots - Slot 93]
+301453A8 0063
+
+[Infinite Armor In Slots - Slot 94]
+301453A9 0063
+
+[Infinite Armor In Slots - Slot 95]
+301453AA 0063
+
+[Infinite Armor In Slots - Slot 96]
+301453AB 0063
+
+[Infinite Armor In Slots - Slot 97]
+301453AC 0063
+
+[Infinite Armor In Slots - Slot 98]
+301453AD 0063
+
+[Infinite Armor In Slots - Slot 99]
+301453AE 0063
+
+[Infinite Item In Slots - Slot 1]
+3014524C 0063
+
+[Infinite Item In Slots - Slot 10]
+30145255 0063
+
+[Infinite Item In Slots - Slot 100]
+301452AF 0063
+
+[Infinite Item In Slots - Slot 101]
+301452B0 0063
+
+[Infinite Item In Slots - Slot 102]
+301452B1 0063
+
+[Infinite Item In Slots - Slot 103]
+301452B2 0063
+
+[Infinite Item In Slots - Slot 104]
+301452B3 0063
+
+[Infinite Item In Slots - Slot 105]
+301452B4 0063
+
+[Infinite Item In Slots - Slot 106]
+301452B5 0063
+
+[Infinite Item In Slots - Slot 107]
+301452B6 0063
+
+[Infinite Item In Slots - Slot 108]
+301452B7 0063
+
+[Infinite Item In Slots - Slot 109]
+301452B8 0063
+
+[Infinite Item In Slots - Slot 11]
+30145256 0063
+
+[Infinite Item In Slots - Slot 110]
+301452B9 0063
+
+[Infinite Item In Slots - Slot 111]
+301452BA 0063
+
+[Infinite Item In Slots - Slot 112]
+301452BB 0063
+
+[Infinite Item In Slots - Slot 113]
+301452BC 0063
+
+[Infinite Item In Slots - Slot 114]
+301452BD 0063
+
+[Infinite Item In Slots - Slot 115]
+301452BE 0063
+
+[Infinite Item In Slots - Slot 116]
+301452BF 0063
+
+[Infinite Item In Slots - Slot 117]
+301452C0 0063
+
+[Infinite Item In Slots - Slot 118]
+301452C1 0063
+
+[Infinite Item In Slots - Slot 119]
+301452C2 0063
+
+[Infinite Item In Slots - Slot 12]
+30145257 0063
+
+[Infinite Item In Slots - Slot 120]
+301452C3 0063
+
+[Infinite Item In Slots - Slot 121]
+301452C4 0063
+
+[Infinite Item In Slots - Slot 122]
+301452C5 0063
+
+[Infinite Item In Slots - Slot 123]
+301452C6 0063
+
+[Infinite Item In Slots - Slot 124]
+301452C7 0063
+
+[Infinite Item In Slots - Slot 125]
+301452C8 0063
+
+[Infinite Item In Slots - Slot 126]
+301452C9 0063
+
+[Infinite Item In Slots - Slot 127]
+301452CA 0063
+
+[Infinite Item In Slots - Slot 128]
+301452CB 0063
+
+[Infinite Item In Slots - Slot 13]
+30145258 0063
+
+[Infinite Item In Slots - Slot 14]
+30145259 0063
+
+[Infinite Item In Slots - Slot 15]
+3014525A 0063
+
+[Infinite Item In Slots - Slot 16]
+3014525B 0063
+
+[Infinite Item In Slots - Slot 17]
+3014525C 0063
+
+[Infinite Item In Slots - Slot 18]
+3014525D 0063
+
+[Infinite Item In Slots - Slot 19]
+3014525E 0063
+
+[Infinite Item In Slots - Slot 2]
+3014524D 0063
+
+[Infinite Item In Slots - Slot 20]
+3014525F 0063
+
+[Infinite Item In Slots - Slot 21]
+30145260 0063
+
+[Infinite Item In Slots - Slot 22]
+30145261 0063
+
+[Infinite Item In Slots - Slot 23]
+30145262 0063
+
+[Infinite Item In Slots - Slot 24]
+30145263 0063
+
+[Infinite Item In Slots - Slot 25]
+30145264 0063
+
+[Infinite Item In Slots - Slot 26]
+30145265 0063
+
+[Infinite Item In Slots - Slot 27]
+30145266 0063
+
+[Infinite Item In Slots - Slot 28]
+30145267 0063
+
+[Infinite Item In Slots - Slot 29]
+30145268 0063
+
+[Infinite Item In Slots - Slot 3]
+3014524E 0063
+
+[Infinite Item In Slots - Slot 30]
+30145269 0063
+
+[Infinite Item In Slots - Slot 31]
+3014526A 0063
+
+[Infinite Item In Slots - Slot 32]
+3014526B 0063
+
+[Infinite Item In Slots - Slot 33]
+3014526C 0063
+
+[Infinite Item In Slots - Slot 34]
+3014526D 0063
+
+[Infinite Item In Slots - Slot 35]
+3014526E 0063
+
+[Infinite Item In Slots - Slot 36]
+3014526F 0063
+
+[Infinite Item In Slots - Slot 37]
+30145270 0063
+
+[Infinite Item In Slots - Slot 38]
+30145271 0063
+
+[Infinite Item In Slots - Slot 39]
+30145272 0063
+
+[Infinite Item In Slots - Slot 4]
+3014524F 0063
+
+[Infinite Item In Slots - Slot 40]
+30145273 0063
+
+[Infinite Item In Slots - Slot 41]
+30145274 0063
+
+[Infinite Item In Slots - Slot 42]
+30145275 0063
+
+[Infinite Item In Slots - Slot 43]
+30145276 0063
+
+[Infinite Item In Slots - Slot 44]
+30145277 0063
+
+[Infinite Item In Slots - Slot 45]
+30145278 0063
+
+[Infinite Item In Slots - Slot 46]
+30145279 0063
+
+[Infinite Item In Slots - Slot 47]
+3014527A 0063
+
+[Infinite Item In Slots - Slot 48]
+3014527B 0063
+
+[Infinite Item In Slots - Slot 49]
+3014527C 0063
+
+[Infinite Item In Slots - Slot 5]
+30145250 0063
+
+[Infinite Item In Slots - Slot 50]
+3014527D 0063
+
+[Infinite Item In Slots - Slot 51]
+3014527E 0063
+
+[Infinite Item In Slots - Slot 52]
+3014527F 0063
+
+[Infinite Item In Slots - Slot 53]
+30145280 0063
+
+[Infinite Item In Slots - Slot 54]
+30145281 0063
+
+[Infinite Item In Slots - Slot 55]
+30145282 0063
+
+[Infinite Item In Slots - Slot 56]
+30145283 0063
+
+[Infinite Item In Slots - Slot 57]
+30145284 0063
+
+[Infinite Item In Slots - Slot 58]
+30145285 0063
+
+[Infinite Item In Slots - Slot 59]
+30145286 0063
+
+[Infinite Item In Slots - Slot 6]
+30145251 0063
+
+[Infinite Item In Slots - Slot 60]
+30145287 0063
+
+[Infinite Item In Slots - Slot 61]
+30145288 0063
+
+[Infinite Item In Slots - Slot 62]
+30145289 0063
+
+[Infinite Item In Slots - Slot 63]
+3014528A 0063
+
+[Infinite Item In Slots - Slot 64]
+3014528B 0063
+
+[Infinite Item In Slots - Slot 65]
+3014528C 0063
+
+[Infinite Item In Slots - Slot 66]
+3014528D 0063
+
+[Infinite Item In Slots - Slot 67]
+3014528E 0063
+
+[Infinite Item In Slots - Slot 68]
+3014528F 0063
+
+[Infinite Item In Slots - Slot 69]
+30145290 0063
+
+[Infinite Item In Slots - Slot 7]
+30145252 0063
+
+[Infinite Item In Slots - Slot 70]
+30145291 0063
+
+[Infinite Item In Slots - Slot 71]
+30145292 0063
+
+[Infinite Item In Slots - Slot 72]
+30145293 0063
+
+[Infinite Item In Slots - Slot 73]
+30145294 0063
+
+[Infinite Item In Slots - Slot 74]
+30145295 0063
+
+[Infinite Item In Slots - Slot 75]
+30145296 0063
+
+[Infinite Item In Slots - Slot 76]
+30145297 0063
+
+[Infinite Item In Slots - Slot 77]
+30145298 0063
+
+[Infinite Item In Slots - Slot 78]
+30145299 0063
+
+[Infinite Item In Slots - Slot 79]
+3014529A 0063
+
+[Infinite Item In Slots - Slot 8]
+30145253 0063
+
+[Infinite Item In Slots - Slot 80]
+3014529B 0063
+
+[Infinite Item In Slots - Slot 81]
+3014529C 0063
+
+[Infinite Item In Slots - Slot 82]
+3014529D 0063
+
+[Infinite Item In Slots - Slot 83]
+3014529E 0063
+
+[Infinite Item In Slots - Slot 84]
+3014529F 0063
+
+[Infinite Item In Slots - Slot 85]
+301452A0 0063
+
+[Infinite Item In Slots - Slot 86]
+301452A1 0063
+
+[Infinite Item In Slots - Slot 87]
+301452A2 0063
+
+[Infinite Item In Slots - Slot 88]
+301452A3 0063
+
+[Infinite Item In Slots - Slot 89]
+301452A4 0063
+
+[Infinite Item In Slots - Slot 9]
+30145254 0063
+
+[Infinite Item In Slots - Slot 90]
+301452A5 0063
+
+[Infinite Item In Slots - Slot 91]
+301452A6 0063
+
+[Infinite Item In Slots - Slot 92]
+301452A7 0063
+
+[Infinite Item In Slots - Slot 93]
+301452A8 0063
+
+[Infinite Item In Slots - Slot 94]
+301452A9 0063
+
+[Infinite Item In Slots - Slot 95]
+301452AA 0063
+
+[Infinite Item In Slots - Slot 96]
+301452AB 0063
+
+[Infinite Item In Slots - Slot 97]
+301452AC 0063
+
+[Infinite Item In Slots - Slot 98]
+301452AD 0063
+
+[Infinite Item In Slots - Slot 99]
+301452AE 0063
+
+[Infinite Options In Slots - Slot 1]
+301453CC 0063
+
+[Infinite Options In Slots - Slot 10]
+301453D5 0063
+
+[Infinite Options In Slots - Slot 100]
+3014542F 0063
+
+[Infinite Options In Slots - Slot 101]
+30145430 0063
+
+[Infinite Options In Slots - Slot 102]
+30145431 0063
+
+[Infinite Options In Slots - Slot 103]
+30145432 0063
+
+[Infinite Options In Slots - Slot 104]
+30145433 0063
+
+[Infinite Options In Slots - Slot 105]
+30145434 0063
+
+[Infinite Options In Slots - Slot 106]
+30145435 0063
+
+[Infinite Options In Slots - Slot 107]
+30145436 0063
+
+[Infinite Options In Slots - Slot 108]
+30145437 0063
+
+[Infinite Options In Slots - Slot 109]
+30145438 0063
+
+[Infinite Options In Slots - Slot 11]
+301453D6 0063
+
+[Infinite Options In Slots - Slot 110]
+30145439 0063
+
+[Infinite Options In Slots - Slot 111]
+3014543A 0063
+
+[Infinite Options In Slots - Slot 112]
+3014543B 0063
+
+[Infinite Options In Slots - Slot 113]
+3014543C 0063
+
+[Infinite Options In Slots - Slot 114]
+3014543D 0063
+
+[Infinite Options In Slots - Slot 115]
+3014543E 0063
+
+[Infinite Options In Slots - Slot 116]
+3014543F 0063
+
+[Infinite Options In Slots - Slot 117]
+30145440 0063
+
+[Infinite Options In Slots - Slot 118]
+30145441 0063
+
+[Infinite Options In Slots - Slot 119]
+30145442 0063
+
+[Infinite Options In Slots - Slot 12]
+301453D7 0063
+
+[Infinite Options In Slots - Slot 120]
+30145443 0063
+
+[Infinite Options In Slots - Slot 121]
+30145444 0063
+
+[Infinite Options In Slots - Slot 122]
+30145445 0063
+
+[Infinite Options In Slots - Slot 123]
+30145446 0063
+
+[Infinite Options In Slots - Slot 124]
+30145447 0063
+
+[Infinite Options In Slots - Slot 125]
+30145448 0063
+
+[Infinite Options In Slots - Slot 126]
+30145449 0063
+
+[Infinite Options In Slots - Slot 127]
+3014544A 0063
+
+[Infinite Options In Slots - Slot 128]
+3014544B 0063
+
+[Infinite Options In Slots - Slot 13]
+301453D8 0063
+
+[Infinite Options In Slots - Slot 14]
+301453D9 0063
+
+[Infinite Options In Slots - Slot 15]
+301453DA 0063
+
+[Infinite Options In Slots - Slot 16]
+301453DB 0063
+
+[Infinite Options In Slots - Slot 17]
+301453DC 0063
+
+[Infinite Options In Slots - Slot 18]
+301453DD 0063
+
+[Infinite Options In Slots - Slot 19]
+301453DE 0063
+
+[Infinite Options In Slots - Slot 2]
+301453CD 0063
+
+[Infinite Options In Slots - Slot 20]
+301453DF 0063
+
+[Infinite Options In Slots - Slot 21]
+301453E0 0063
+
+[Infinite Options In Slots - Slot 22]
+301453E1 0063
+
+[Infinite Options In Slots - Slot 23]
+301453E2 0063
+
+[Infinite Options In Slots - Slot 24]
+301453E3 0063
+
+[Infinite Options In Slots - Slot 25]
+301453E4 0063
+
+[Infinite Options In Slots - Slot 26]
+301453E5 0063
+
+[Infinite Options In Slots - Slot 27]
+301453E6 0063
+
+[Infinite Options In Slots - Slot 28]
+301453E7 0063
+
+[Infinite Options In Slots - Slot 29]
+301453E8 0063
+
+[Infinite Options In Slots - Slot 3]
+301453CE 0063
+
+[Infinite Options In Slots - Slot 30]
+301453E9 0063
+
+[Infinite Options In Slots - Slot 31]
+301453EA 0063
+
+[Infinite Options In Slots - Slot 32]
+301453EB 0063
+
+[Infinite Options In Slots - Slot 33]
+301453EC 0063
+
+[Infinite Options In Slots - Slot 34]
+301453ED 0063
+
+[Infinite Options In Slots - Slot 35]
+301453EE 0063
+
+[Infinite Options In Slots - Slot 36]
+301453EF 0063
+
+[Infinite Options In Slots - Slot 37]
+301453F0 0063
+
+[Infinite Options In Slots - Slot 38]
+301453F1 0063
+
+[Infinite Options In Slots - Slot 39]
+301453F2 0063
+
+[Infinite Options In Slots - Slot 4]
+301453CF 0063
+
+[Infinite Options In Slots - Slot 40]
+301453F3 0063
+
+[Infinite Options In Slots - Slot 41]
+301453F4 0063
+
+[Infinite Options In Slots - Slot 42]
+301453F5 0063
+
+[Infinite Options In Slots - Slot 43]
+301453F6 0063
+
+[Infinite Options In Slots - Slot 44]
+301453F7 0063
+
+[Infinite Options In Slots - Slot 45]
+301453F8 0063
+
+[Infinite Options In Slots - Slot 46]
+301453F9 0063
+
+[Infinite Options In Slots - Slot 47]
+301453FA 0063
+
+[Infinite Options In Slots - Slot 48]
+301453FB 0063
+
+[Infinite Options In Slots - Slot 49]
+301453FC 0063
+
+[Infinite Options In Slots - Slot 5]
+301453D0 0063
+
+[Infinite Options In Slots - Slot 50]
+301453FD 0063
+
+[Infinite Options In Slots - Slot 51]
+301453FE 0063
+
+[Infinite Options In Slots - Slot 52]
+301453FF 0063
+
+[Infinite Options In Slots - Slot 53]
+30145400 0063
+
+[Infinite Options In Slots - Slot 54]
+30145401 0063
+
+[Infinite Options In Slots - Slot 55]
+30145402 0063
+
+[Infinite Options In Slots - Slot 56]
+30145403 0063
+
+[Infinite Options In Slots - Slot 57]
+30145404 0063
+
+[Infinite Options In Slots - Slot 58]
+30145405 0063
+
+[Infinite Options In Slots - Slot 59]
+30145406 0063
+
+[Infinite Options In Slots - Slot 6]
+301453D1 0063
+
+[Infinite Options In Slots - Slot 60]
+30145407 0063
+
+[Infinite Options In Slots - Slot 61]
+30145408 0063
+
+[Infinite Options In Slots - Slot 62]
+30145409 0063
+
+[Infinite Options In Slots - Slot 63]
+3014540A 0063
+
+[Infinite Options In Slots - Slot 64]
+3014540B 0063
+
+[Infinite Options In Slots - Slot 65]
+3014540C 0063
+
+[Infinite Options In Slots - Slot 66]
+3014540D 0063
+
+[Infinite Options In Slots - Slot 67]
+3014540E 0063
+
+[Infinite Options In Slots - Slot 68]
+3014540F 0063
+
+[Infinite Options In Slots - Slot 69]
+30145410 0063
+
+[Infinite Options In Slots - Slot 7]
+301453D2 0063
+
+[Infinite Options In Slots - Slot 70]
+30145411 0063
+
+[Infinite Options In Slots - Slot 71]
+30145412 0063
+
+[Infinite Options In Slots - Slot 72]
+30145413 0063
+
+[Infinite Options In Slots - Slot 73]
+30145414 0063
+
+[Infinite Options In Slots - Slot 74]
+30145415 0063
+
+[Infinite Options In Slots - Slot 75]
+30145416 0063
+
+[Infinite Options In Slots - Slot 76]
+30145417 0063
+
+[Infinite Options In Slots - Slot 77]
+30145418 0063
+
+[Infinite Options In Slots - Slot 78]
+30145419 0063
+
+[Infinite Options In Slots - Slot 79]
+3014541A 0063
+
+[Infinite Options In Slots - Slot 8]
+301453D3 0063
+
+[Infinite Options In Slots - Slot 80]
+3014541B 0063
+
+[Infinite Options In Slots - Slot 81]
+3014541C 0063
+
+[Infinite Options In Slots - Slot 82]
+3014541D 0063
+
+[Infinite Options In Slots - Slot 83]
+3014541E 0063
+
+[Infinite Options In Slots - Slot 84]
+3014541F 0063
+
+[Infinite Options In Slots - Slot 85]
+30145420 0063
+
+[Infinite Options In Slots - Slot 86]
+30145421 0063
+
+[Infinite Options In Slots - Slot 87]
+30145422 0063
+
+[Infinite Options In Slots - Slot 88]
+30145423 0063
+
+[Infinite Options In Slots - Slot 89]
+30145424 0063
+
+[Infinite Options In Slots - Slot 9]
+301453D4 0063
+
+[Infinite Options In Slots - Slot 90]
+30145425 0063
+
+[Infinite Options In Slots - Slot 91]
+30145426 0063
+
+[Infinite Options In Slots - Slot 92]
+30145427 0063
+
+[Infinite Options In Slots - Slot 93]
+30145428 0063
+
+[Infinite Options In Slots - Slot 94]
+30145429 0063
+
+[Infinite Options In Slots - Slot 95]
+3014542A 0063
+
+[Infinite Options In Slots - Slot 96]
+3014542B 0063
+
+[Infinite Options In Slots - Slot 97]
+3014542C 0063
+
+[Infinite Options In Slots - Slot 98]
+3014542D 0063
+
+[Infinite Options In Slots - Slot 99]
+3014542E 0063
+
+[Infinite Weapon In Slots - Slot 1]
+301452CC 0063
+
+[Infinite Weapon In Slots - Slot 10]
+301452D5 0063
+
+[Infinite Weapon In Slots - Slot 100]
+3014532F 0063
+
+[Infinite Weapon In Slots - Slot 101]
+30145330 0063
+
+[Infinite Weapon In Slots - Slot 102]
+30145331 0063
+
+[Infinite Weapon In Slots - Slot 103]
+30145332 0063
+
+[Infinite Weapon In Slots - Slot 104]
+30145333 0063
+
+[Infinite Weapon In Slots - Slot 105]
+30145334 0063
+
+[Infinite Weapon In Slots - Slot 106]
+30145335 0063
+
+[Infinite Weapon In Slots - Slot 107]
+30145336 0063
+
+[Infinite Weapon In Slots - Slot 108]
+30145337 0063
+
+[Infinite Weapon In Slots - Slot 109]
+30145338 0063
+
+[Infinite Weapon In Slots - Slot 11]
+301452D6 0063
+
+[Infinite Weapon In Slots - Slot 110]
+30145339 0063
+
+[Infinite Weapon In Slots - Slot 111]
+3014533A 0063
+
+[Infinite Weapon In Slots - Slot 112]
+3014533B 0063
+
+[Infinite Weapon In Slots - Slot 113]
+3014533C 0063
+
+[Infinite Weapon In Slots - Slot 114]
+3014533D 0063
+
+[Infinite Weapon In Slots - Slot 115]
+3014533E 0063
+
+[Infinite Weapon In Slots - Slot 116]
+3014533F 0063
+
+[Infinite Weapon In Slots - Slot 117]
+30145340 0063
+
+[Infinite Weapon In Slots - Slot 118]
+30145341 0063
+
+[Infinite Weapon In Slots - Slot 119]
+30145342 0063
+
+[Infinite Weapon In Slots - Slot 12]
+301452D7 0063
+
+[Infinite Weapon In Slots - Slot 120]
+30145343 0063
+
+[Infinite Weapon In Slots - Slot 121]
+30145344 0063
+
+[Infinite Weapon In Slots - Slot 122]
+30145345 0063
+
+[Infinite Weapon In Slots - Slot 123]
+30145346 0063
+
+[Infinite Weapon In Slots - Slot 124]
+30145347 0063
+
+[Infinite Weapon In Slots - Slot 125]
+30145348 0063
+
+[Infinite Weapon In Slots - Slot 126]
+30145349 0063
+
+[Infinite Weapon In Slots - Slot 127]
+3014534A 0063
+
+[Infinite Weapon In Slots - Slot 128]
+3014534B 0063
+
+[Infinite Weapon In Slots - Slot 13]
+301452D8 0063
+
+[Infinite Weapon In Slots - Slot 14]
+301452D9 0063
+
+[Infinite Weapon In Slots - Slot 15]
+301452DA 0063
+
+[Infinite Weapon In Slots - Slot 16]
+301452DB 0063
+
+[Infinite Weapon In Slots - Slot 17]
+301452DC 0063
+
+[Infinite Weapon In Slots - Slot 18]
+301452DD 0063
+
+[Infinite Weapon In Slots - Slot 19]
+301452DE 0063
+
+[Infinite Weapon In Slots - Slot 2]
+301452CD 0063
+
+[Infinite Weapon In Slots - Slot 20]
+301452DF 0063
+
+[Infinite Weapon In Slots - Slot 21]
+301452E0 0063
+
+[Infinite Weapon In Slots - Slot 22]
+301452E1 0063
+
+[Infinite Weapon In Slots - Slot 23]
+301452E2 0063
+
+[Infinite Weapon In Slots - Slot 24]
+301452E3 0063
+
+[Infinite Weapon In Slots - Slot 25]
+301452E4 0063
+
+[Infinite Weapon In Slots - Slot 26]
+301452E5 0063
+
+[Infinite Weapon In Slots - Slot 27]
+301452E6 0063
+
+[Infinite Weapon In Slots - Slot 28]
+301452E7 0063
+
+[Infinite Weapon In Slots - Slot 29]
+301452E8 0063
+
+[Infinite Weapon In Slots - Slot 3]
+301452CE 0063
+
+[Infinite Weapon In Slots - Slot 30]
+301452E9 0063
+
+[Infinite Weapon In Slots - Slot 31]
+301452EA 0063
+
+[Infinite Weapon In Slots - Slot 32]
+301452EB 0063
+
+[Infinite Weapon In Slots - Slot 33]
+301452EC 0063
+
+[Infinite Weapon In Slots - Slot 34]
+301452ED 0063
+
+[Infinite Weapon In Slots - Slot 35]
+301452EE 0063
+
+[Infinite Weapon In Slots - Slot 36]
+301452EF 0063
+
+[Infinite Weapon In Slots - Slot 37]
+301452F0 0063
+
+[Infinite Weapon In Slots - Slot 38]
+301452F1 0063
+
+[Infinite Weapon In Slots - Slot 39]
+301452F2 0063
+
+[Infinite Weapon In Slots - Slot 4]
+301452CF 0063
+
+[Infinite Weapon In Slots - Slot 40]
+301452F3 0063
+
+[Infinite Weapon In Slots - Slot 41]
+301452F4 0063
+
+[Infinite Weapon In Slots - Slot 42]
+301452F5 0063
+
+[Infinite Weapon In Slots - Slot 43]
+301452F6 0063
+
+[Infinite Weapon In Slots - Slot 44]
+301452F7 0063
+
+[Infinite Weapon In Slots - Slot 45]
+301452F8 0063
+
+[Infinite Weapon In Slots - Slot 46]
+301452F9 0063
+
+[Infinite Weapon In Slots - Slot 47]
+301452FA 0063
+
+[Infinite Weapon In Slots - Slot 48]
+301452FB 0063
+
+[Infinite Weapon In Slots - Slot 49]
+301452FC 0063
+
+[Infinite Weapon In Slots - Slot 5]
+301452D0 0063
+
+[Infinite Weapon In Slots - Slot 50]
+301452FD 0063
+
+[Infinite Weapon In Slots - Slot 51]
+301452FE 0063
+
+[Infinite Weapon In Slots - Slot 52]
+301452FF 0063
+
+[Infinite Weapon In Slots - Slot 53]
+30145300 0063
+
+[Infinite Weapon In Slots - Slot 54]
+30145301 0063
+
+[Infinite Weapon In Slots - Slot 55]
+30145302 0063
+
+[Infinite Weapon In Slots - Slot 56]
+30145303 0063
+
+[Infinite Weapon In Slots - Slot 57]
+30145304 0063
+
+[Infinite Weapon In Slots - Slot 58]
+30145305 0063
+
+[Infinite Weapon In Slots - Slot 59]
+30145306 0063
+
+[Infinite Weapon In Slots - Slot 6]
+301452D1 0063
+
+[Infinite Weapon In Slots - Slot 60]
+30145307 0063
+
+[Infinite Weapon In Slots - Slot 61]
+30145308 0063
+
+[Infinite Weapon In Slots - Slot 62]
+30145309 0063
+
+[Infinite Weapon In Slots - Slot 63]
+3014530A 0063
+
+[Infinite Weapon In Slots - Slot 64]
+3014530B 0063
+
+[Infinite Weapon In Slots - Slot 65]
+3014530C 0063
+
+[Infinite Weapon In Slots - Slot 66]
+3014530D 0063
+
+[Infinite Weapon In Slots - Slot 67]
+3014530E 0063
+
+[Infinite Weapon In Slots - Slot 68]
+3014530F 0063
+
+[Infinite Weapon In Slots - Slot 69]
+30145310 0063
+
+[Infinite Weapon In Slots - Slot 7]
+301452D2 0063
+
+[Infinite Weapon In Slots - Slot 70]
+30145311 0063
+
+[Infinite Weapon In Slots - Slot 71]
+30145312 0063
+
+[Infinite Weapon In Slots - Slot 72]
+30145313 0063
+
+[Infinite Weapon In Slots - Slot 73]
+30145314 0063
+
+[Infinite Weapon In Slots - Slot 74]
+30145315 0063
+
+[Infinite Weapon In Slots - Slot 75]
+30145316 0063
+
+[Infinite Weapon In Slots - Slot 76]
+30145317 0063
+
+[Infinite Weapon In Slots - Slot 77]
+30145318 0063
+
+[Infinite Weapon In Slots - Slot 78]
+30145319 0063
+
+[Infinite Weapon In Slots - Slot 79]
+3014531A 0063
+
+[Infinite Weapon In Slots - Slot 8]
+301452D3 0063
+
+[Infinite Weapon In Slots - Slot 80]
+3014531B 0063
+
+[Infinite Weapon In Slots - Slot 81]
+3014531C 0063
+
+[Infinite Weapon In Slots - Slot 82]
+3014531D 0063
+
+[Infinite Weapon In Slots - Slot 83]
+3014531E 0063
+
+[Infinite Weapon In Slots - Slot 84]
+3014531F 0063
+
+[Infinite Weapon In Slots - Slot 85]
+30145320 0063
+
+[Infinite Weapon In Slots - Slot 86]
+30145321 0063
+
+[Infinite Weapon In Slots - Slot 87]
+30145322 0063
+
+[Infinite Weapon In Slots - Slot 88]
+30145323 0063
+
+[Infinite Weapon In Slots - Slot 89]
+30145324 0063
+
+[Infinite Weapon In Slots - Slot 9]
+301452D4 0063
+
+[Infinite Weapon In Slots - Slot 90]
+30145325 0063
+
+[Infinite Weapon In Slots - Slot 91]
+30145326 0063
+
+[Infinite Weapon In Slots - Slot 92]
+30145327 0063
+
+[Infinite Weapon In Slots - Slot 93]
+30145328 0063
+
+[Infinite Weapon In Slots - Slot 94]
+30145329 0063
+
+[Infinite Weapon In Slots - Slot 95]
+3014532A 0063
+
+[Infinite Weapon In Slots - Slot 96]
+3014532B 0063
+
+[Infinite Weapon In Slots - Slot 97]
+3014532C 0063
+
+[Infinite Weapon In Slots - Slot 98]
+3014532D 0063
+
+[Infinite Weapon In Slots - Slot 99]
+3014532E 0063
+
+[1-Hit Death For Zig]
+801EB7DC 0000
+
+[5 Million Zenny]
+80144F50 F08E
+80144F52 02FA
+
+[Camera Turns Completely]
+80198FB4 F000
+80198FB6 3484
+80199004 F000
+80199006 3484
+80199054 0FFF
+80199056 3084
+801990A4 0FFF
+801990A6 3084
+
+[Electric Gate In Front Entrance of Factory Turned Off]
+80144F32 3E10
+
+[Have All Dragon Genes]
+80145548 FFFF
+8014554A FFFF
+
+[Have Angling Rod]
+801451F4 310E
+
+[Have Bamboo Rod]
+801451F0 2F0E
+
+[Have Deluxe Rod]
+801451F2 300E
+
+[Have Master's Rod]
+801451F8 330E
+
+[Have Spanner]
+801451F6 320E
+
+[Have Wooden Rod]
+801451DE 2E0E
+
+[Infinite Health For Beyd (Battle Against Zig)]
+801EB6C4 004B
+
+[Infinite Items (Character 2)]
+D01D44CE A262
+801D44CE 2400
+D01D3666 A262
+801D3666 2400
+
+[Infinite Tidal Time]
+80144370 1800
+80144372 461E
+
+[Max Fish Casting Power]
+801440BC 0100
+
+[No Random (ASM)]
+301B18DC 0032
+
+[No Random Battles]
+80143F22 0000
+
+[Sell One Item For Max Zenny]
+D01D310C 6050
+801D3118 967F
+D01D310C 6050
+801D311A 2442
+
+[Ship Engine Never Overheats]
+80145E9A 0000
+
+[Skip Capcom Intro]
+D014AAE8 2BB8
+8014AAEA 2400
+
+[Time Always 00:00]
+80144FC0 0000
+
+[Turn Camp Button Into Warp To Last Save Point]
+8014504A 0001
+
+[All Spells Cost 0 AP]
+301463C8 0000
+
+[Extra Items]
+D0099094 FFFF
+80099096 0001
+
+[Infinite Items (Character 1)]
+D009909E A082
+8009909E 2400
+
+[Stat - 65535 Experience]
+80144AB8 FFFF
+
+[Stat - Max Agility]
+80144AD4 03E7
+
+[Stat - Max AP]
+80144AC6 03E7
+80144ACE 03E7
+
+[Stat - Max Defense]
+80144AD2 03E7
+
+[Stat - Max Experience]
+80144ABA 03E7
+
+[Stat - Max HP]
+80144AC4 03E7
+80144ACC 03E7
+
+[Stat - Max Intelligence]
+80144AD6 03E7
+
+[Stat - Max Level]
+80144AB6 0063
+
+[Stat - Max Power]
+80144AD0 03E7
+
+[Stat Modifiers - 65535 Experience (Character 5)]
+80144CA4 FFFF
+
+[Stat Modifiers - 65535 Experience (Character 3)]
+80144B5C FFFF
+
+[Stat Modifiers - 65535 Experience (Character 1)]
+80144970 FFFF
+
+[Stat Modifiers - 65535 Experience (Character 4)]
+80144C00 FFFF
+
+[Stat Modifiers - 65535 Experience (Character 2)]
+80144A14 FFFF
+
+[Stat Modifiers - 65535 Experience (Character 6)]
+80144D48 FFFF
+
+[Stat Modifiers - Max Agility (Character 5)]
+80144CC0 03E7
+
+[Stat Modifiers - Max Agility (Character 3)]
+80144B78 03E7
+
+[Stat Modifiers - Max Agility (Character 1)]
+8014498C 03E7
+
+[Stat Modifiers - Max Agility (Character 4)]
+80144C1C 03E7
+
+[Stat Modifiers - Max Agility (Character 2)]
+80144A30 03E7
+
+[Stat Modifiers - Max Agility (Character 6)]
+80144D64 03E7
+
+[Stat Modifiers - Max AP (Character 5)]
+80144CB2 03E7
+80144CBA 03E7
+
+[Stat Modifiers - Max AP (Character 3)]
+80144B6A 03E7
+80144B72 03E7
+
+[Stat Modifiers - Max AP (Character 1)]
+8014497E 03E7
+80144986 03E7
+
+[Stat Modifiers - Max AP (Character 4)]
+80144C0E 03E7
+80144C16 03E7
+
+[Stat Modifiers - Max AP (Character 2)]
+80144A22 03E7
+80144A2A 03E7
+
+[Stat Modifiers - Max AP (Character 6)]
+80144D56 03E7
+80144D5E 03E7
+
+[Stat Modifiers - Max Defense (Character 5)]
+80144CBE 03E7
+
+[Stat Modifiers - Max Defense (Character 3)]
+80144B76 03E7
+
+[Stat Modifiers - Max Defense (Character 1)]
+8014498A 03E7
+
+[Stat Modifiers - Max Defense (Character 4)]
+80144C1A 03E7
+
+[Stat Modifiers - Max Defense (Character 2)]
+80144A2E 03E7
+
+[Stat Modifiers - Max Defense (Character 6)]
+80144D62 03E7
+
+[Stat Modifiers - Max Experience (Character 5)]
+80144CA6 03E7
+
+[Stat Modifiers - Max Experience (Character 3)]
+80144B5E 03E7
+
+[Stat Modifiers - Max Experience (Character 1)]
+80144972 03E7
+
+[Stat Modifiers - Max Experience (Character 4)]
+80144C02 03E7
+
+[Stat Modifiers - Max Experience (Character 2)]
+80144A16 03E7
+
+[Stat Modifiers - Max Experience (Character 6)]
+80144D4A 03E7
+
+[Stat Modifiers - Max HP (Character 5)]
+80144CB0 03E7
+80144CB8 03E7
+
+[Stat Modifiers - Max HP (Character 3)]
+80144B68 03E7
+80144B70 03E7
+
+[Stat Modifiers - Max HP (Character 1)]
+8014497C 03E7
+80144984 03E7
+
+[Stat Modifiers - Max HP (Character 4)]
+80144C0C 03E7
+80144C14 03E7
+
+[Stat Modifiers - Max HP (Character 2)]
+80144A20 03E7
+80144A28 03E7
+
+[Stat Modifiers - Max HP (Character 6)]
+80144D54 03E7
+80144D5C 03E7
+
+[Stat Modifiers - Max Intelligence (Character 5)]
+80144CC2 03E7
+
+[Stat Modifiers - Max Intelligence (Character 3)]
+80144B7A 03E7
+
+[Stat Modifiers - Max Intelligence (Character 1)]
+8014498E 03E7
+
+[Stat Modifiers - Max Intelligence (Character 4)]
+80144C1E 03E7
+
+[Stat Modifiers - Max Intelligence (Character 2)]
+80144A32 03E7
+
+[Stat Modifiers - Max Intelligence (Character 6)]
+80144D66 03E7
+
+[Stat Modifiers - Max Level (Character 5)]
+80144CA2 0063
+
+[Stat Modifiers - Max Level (Character 3)]
+80144B5A 0063
+
+[Stat Modifiers - Max Level (Character 1)]
+8014496E 0063
+
+[Stat Modifiers - Max Level (Character 4)]
+80144BFE 0063
+
+[Stat Modifiers - Max Level (Character 2)]
+80144A12 0063
+
+[Stat Modifiers - Max Level (Character 6)]
+80144D46 0063
+
+[Stat Modifiers - Max Power (Character 5)]
+80144CBC 03E7
+
+[Stat Modifiers - Max Power (Character 3)]
+80144B74 03E7
+
+[Stat Modifiers - Max Power (Character 1)]
+80144988 03E7
+
+[Stat Modifiers - Max Power (Character 4)]
+80144C18 03E7
+
+[Stat Modifiers - Max Power (Character 2)]
+80144A2C 03E7
+
+[Stat Modifiers - Max Power (Character 6)]
+80144D60 03E7
+
+[All enemies drop all items all the time]
+301EB6CA 0007
+301EB6CE 0007
+301EB7E2 0007
+301EB7E6 0007
+301EB8FA 0007
+301EB8FE 0007
+301EBA12 0007
+301EBA16 0007
+301EBB2A 0007
+301EBB2E 0007
+
+[Press L1 to catch fish instantly]
+D0145AA4 0400
+80144002 003E

@@ -1,0 +1,1182 @@
+# Legend of Legaia (SCUS-94254)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Legend%20of%20Legaia%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Bought Any Item or Find Items You Will Get 99 Quantity]
+800422F4 0001
+
+[Small maps]
+8007B6F4 015B
+
+[Gala - 100 AP]
+8008503E 0064
+
+[Gala - Activate Ozma at Lv9]
+300850C9 001B
+
+[Gala - Have All Art Moves]
+800850B4 1000
+800850B6 0201
+800850B8 0403
+800850BA 0605
+800850BC 0807
+800850BE 0A09
+800850C0 0C0B
+800850C2 0E0D
+800850C4 000F
+
+[Gala - Level 99]
+80085060 0063
+
+[Gala - Magic Slot Activator]
+3008506C 0024
+
+[Gala - Max AGL]
+80085040 03E7
+80085052 03E7
+
+[Gala - Max ATK]
+80085042 03E7
+80085054 03E7
+
+[Gala - Max Exp]
+80084F30 FFFF
+80084F32 0098
+
+[Gala - Max HP]
+80085034 270F
+80085036 270F
+8008504C 270F
+
+[Gala - Max INT]
+8008504A 03E7
+8008505C 03E7
+
+[Gala - Max LDF]
+80085046 03E7
+80085058 03E7
+
+[Gala - Max MP]
+80085038 03E7
+8008503A 03E7
+8008504E 03E7
+
+[Gala - Max SPD]
+80085048 03E7
+8008505A 03E7
+
+[Gala - Max UDF]
+80085044 03E7
+80085056 03E7
+
+[100% Casting Power (Fishing Mini Game)]
+801D9274 100F
+
+[65535 Fishing Points]
+8008444C FFFF
+
+[Access All Towns When You Use Door of Wind]
+8008575C F77F
+8008575E F8FF
+
+[Character Activator]
+80084594 0003
+
+[Computer Has No Life (Baka Fighter Mini Game)]
+801DC06C 0000
+
+[Control Camera (Press L2-Up/R2-Down/L2+R2-Zoom)]
+D007B7C0 0001
+1007B790 0005
+D007B7C0 0002
+1107B790 0005
+D007B7C0 0003
+8007B6F4 00A0
+D007B7C0 0000
+8007B6F4 0230
+
+[Enable Access to The Punch Mode On The Wild Card Slot Machine]
+801D3CAC 0001
+
+[End of Game Stat Page (Push Select)]
+D007B7C0 0100
+8007B450 0085
+
+[Gala Activator]
+3008459A 0002
+
+[Game Time 0:00:00]
+80084570 0000
+
+[Infinite Coins]
+800845A4 E0FF
+800845A6 05F5
+
+[Infinite Items All Slots]
+8004309E 2400
+
+[Infinite Life (Baka Fighter Mini Game)]
+801DBFC4 0C80
+
+[Max Dance Points (Dancing Mini Game)]
+801D53CC FFFF
+
+[Maxed HP for All Characters]
+8007EA96 2400
+
+[Name Modifier For Vahn (Push Select)]
+D007B7C0 0100
+8007B450 0011
+D007B7C0 0001
+8007B450 0000
+
+[No Life (Fishing Mini Game)]
+801D9298 0000
+
+[No Random Battles]
+8007B5FC 0377
+
+[No Tension (Fishing Mini Game)]
+801D9168 0000
+
+[Noa Activator]
+30084599 0001
+
+[Press R2 For Debug Menu]
+D007B7C0 0002
+D007B83C 0003
+8007B83C 0000
+
+[Press Select+R1+R2+L1+L2 For Debug Menu (Cheat Device 2.2 Or Higher Needed!)]
+D007B7C0 010F
+E007B83C 0003
+3007B83C 0000
+
+[Quick Level Gain]
+80084708 FFFF
+
+[Remove Vahn's Chest]
+8004390E 2400
+
+[Slow Motion]
+8007A894 68FB
+
+[Status Modifier Menu (Push Select To Enter Menu, L2 To Exit Menu)]
+D007B7C0 0100
+8007B450 0001
+D007B7C0 0001
+8007B450 0000
+
+[Two Rounds Won In Baka Fighter]
+801DBFF0 0002
+
+[View Credits]
+80084540 030C
+
+[Walk Thru Walls]
+D01D078C 0006
+801D078C 0006
+D01D071C 0028
+801D071C 0006
+D01D065C 0028
+801D065C 0006
+D01D06BC 000D
+801D06BC 0006
+
+[Noa - 100 AP]
+80084C2A 0064
+
+[Noa - Activate Terra at Lv9]
+30084CB4 0012
+
+[Noa - Have All Art Moves]
+80084CA0 1000
+80084CA2 0201
+80084CA4 0403
+80084CA6 0605
+80084CA8 0807
+80084CAA 0A09
+80084CAC 0C0B
+80084CAE 0E0D
+80084CB0 000F
+
+[Noa - Level 99]
+80084C4C 0063
+
+[Noa - Magic Slot Activator]
+30084C58 0024
+
+[Noa - Max AGL]
+80084C2C 03E7
+80084C3E 03E7
+
+[Noa - Max ATK]
+80084C2E 03E7
+80084C40 03E7
+
+[Noa - Max Exp]
+80084B1C FFFF
+80084B1E 0098
+
+[Noa - Max HP]
+80084C20 270F
+80084C22 270F
+80084C38 270F
+
+[Noa - Max INT]
+80084C36 03E7
+80084C48 03E7
+
+[Noa - Max LDF]
+80084C32 03E7
+80084C44 03E7
+
+[Noa - Max MP]
+80084C24 03E7
+80084C26 03E7
+80084C3A 03E7
+
+[Noa - Max SPD]
+80084C34 03E7
+80084C46 03E7
+
+[Noa - Max UDF]
+80084C30 03E7
+80084C42 03E7
+
+[Page 1 - Gala - Level 9 Spell 1]
+30085091 0009
+
+[Page 1 - Gala - Level 9 Spell 2]
+30085092 0009
+
+[Page 1 - Gala - Level 9 Spell 3]
+30085093 0009
+
+[Page 1 - Gala - Level 9 Spell 4]
+30085094 0009
+
+[Page 1 - Gala - Level 9 Spell 5]
+30085095 0009
+
+[Page 1 - Gala - Level 9 Spell 6]
+30085096 0009
+
+[Page 1 - Gala - Level 9 Spell 7]
+30085097 0009
+
+[Page 1 - Gala - Level 9 Spell 8]
+30085098 0009
+
+[Page 1 - Gala - Level 9 Spell 9]
+30085099 0009
+
+[Page 1 - Gala - Level 9 Spell 10]
+3008509A 0009
+
+[Page 1 - Gala - Level 9 Spell 11]
+3008509B 0009
+
+[Page 1 - Gala - Level 9 Spell 12]
+3008509C 0009
+
+[Page 1 - Noa - Level 9 Spell 1]
+30084C7D 0009
+
+[Page 1 - Noa - Level 9 Spell 2]
+30084C7E 0009
+
+[Page 1 - Noa - Level 9 Spell 3]
+30084C7F 0009
+
+[Page 1 - Noa - Level 9 Spell 4]
+30084C80 0009
+
+[Page 1 - Noa - Level 9 Spell 5]
+30084C81 0009
+
+[Page 1 - Noa - Level 9 Spell 6]
+30084C82 0009
+
+[Page 1 - Noa - Level 9 Spell 7]
+30084C83 0009
+
+[Page 1 - Noa - Level 9 Spell 8]
+30084C84 0009
+
+[Page 1 - Noa - Level 9 Spell 9]
+30084C85 0009
+
+[Page 1 - Noa - Level 9 Spell 10]
+30084C86 0009
+
+[Page 1 - Noa - Level 9 Spell 11]
+30084C87 0009
+
+[Page 1 - Noa - Level 9 Spell 12]
+30084C88 0009
+
+[Page 1 - Vahn - Level 9 Spell 1]
+30084869 0009
+
+[Page 1 - Vahn - Level 9 Spell 2]
+3008486A 0009
+
+[Page 1 - Vahn - Level 9 Spell 3]
+3008486B 0009
+
+[Page 1 - Vahn - Level 9 Spell 4]
+3008486C 0009
+
+[Page 1 - Vahn - Level 9 Spell 5]
+3008486D 0009
+
+[Page 1 - Vahn - Level 9 Spell 6]
+3008486E 0009
+
+[Page 1 - Vahn - Level 9 Spell 7]
+3008486F 0009
+
+[Page 1 - Vahn - Level 9 Spell 8]
+30084870 0009
+
+[Page 1 - Vahn - Level 9 Spell 9]
+30084871 0009
+
+[Page 1 - Vahn - Level 9 Spell 10]
+30084872 0009
+
+[Page 1 - Vahn - Level 9 Spell 11]
+30084873 0009
+
+[Page 1 - Vahn - Level 9 Spell 12]
+30084874 0009
+
+[Page 2 - Gala - Level 9 Spell 1]
+3008509D 0009
+
+[Page 2 - Gala - Level 9 Spell 2]
+3008509E 0009
+
+[Page 2 - Gala - Level 9 Spell 3]
+3008509F 0009
+
+[Page 2 - Gala - Level 9 Spell 4]
+300850A0 0009
+
+[Page 2 - Gala - Level 9 Spell 5]
+300850A1 0009
+
+[Page 2 - Gala - Level 9 Spell 6]
+300850A2 0009
+
+[Page 2 - Gala - Level 9 Spell 7]
+300850A3 0009
+
+[Page 2 - Gala - Level 9 Spell 8]
+300850A4 0009
+
+[Page 2 - Gala - Level 9 Spell 9]
+300850A5 0009
+
+[Page 2 - Gala - Level 9 Spell 10]
+300850A6 0009
+
+[Page 2 - Gala - Level 9 Spell 11]
+300850A7 0009
+
+[Page 2 - Gala - Level 9 Spell 12]
+300850A8 0009
+
+[Page 2 - Noa - Level 9 Spell 1]
+30084C89 0009
+
+[Page 2 - Noa - Level 9 Spell 2]
+30084C8A 0009
+
+[Page 2 - Noa - Level 9 Spell 3]
+30084C8B 0009
+
+[Page 2 - Noa - Level 9 Spell 4]
+30084C8C 0009
+
+[Page 2 - Noa - Level 9 Spell 5]
+30084C8D 0009
+
+[Page 2 - Noa - Level 9 Spell 6]
+30084C8E 0009
+
+[Page 2 - Noa - Level 9 Spell 7]
+30084C8F 0009
+
+[Page 2 - Noa - Level 9 Spell 8]
+30084C90 0009
+
+[Page 2 - Noa - Level 9 Spell 9]
+30084C91 0009
+
+[Page 2 - Noa - Level 9 Spell 10]
+30084C92 0009
+
+[Page 2 - Noa - Level 9 Spell 11]
+30084C93 0009
+
+[Page 2 - Noa - Level 9 Spell 12]
+30084C94 0009
+
+[Page 2 - Vahn - Level 9 Spell 1]
+30084875 0009
+
+[Page 2 - Vahn - Level 9 Spell 2]
+30084876 0009
+
+[Page 2 - Vahn - Level 9 Spell 3]
+30084877 0009
+
+[Page 2 - Vahn - Level 9 Spell 4]
+30084878 0009
+
+[Page 2 - Vahn - Level 9 Spell 5]
+30084879 0009
+
+[Page 2 - Vahn - Level 9 Spell 6]
+3008487A 0009
+
+[Page 2 - Vahn - Level 9 Spell 7]
+3008487B 0009
+
+[Page 2 - Vahn - Level 9 Spell 8]
+3008487C 0009
+
+[Page 2 - Vahn - Level 9 Spell 9]
+3008487D 0009
+
+[Page 2 - Vahn - Level 9 Spell 10]
+3008487E 0009
+
+[Page 2 - Vahn - Level 9 Spell 11]
+3008487F 0009
+
+[Page 2 - Vahn - Level 9 Spell 12]
+30084880 0009
+
+[Page 3 - Gala - Level 9 Spell 1]
+300850A9 0009
+
+[Page 3 - Gala - Level 9 Spell 2]
+300850AA 0009
+
+[Page 3 - Gala - Level 9 Spell 3]
+300850AB 0009
+
+[Page 3 - Gala - Level 9 Spell 4]
+300850AC 0009
+
+[Page 3 - Gala - Level 9 Spell 5]
+300850AD 0009
+
+[Page 3 - Gala - Level 9 Spell 6]
+300850AE 0009
+
+[Page 3 - Gala - Level 9 Spell 7]
+300850AF 0009
+
+[Page 3 - Gala - Level 9 Spell 8]
+300850B0 0009
+
+[Page 3 - Gala - Level 9 Spell 9]
+300850B1 0009
+
+[Page 3 - Gala - Level 9 Spell 10]
+300850B2 0009
+
+[Page 3 - Gala - Level 9 Spell 11]
+300850B3 0009
+
+[Page 3 - Gala - Level 9 Spell 12]
+300850B4 0009
+
+[Page 3 - Noa - Level 9 Spell 1]
+30084C95 0009
+
+[Page 3 - Noa - Level 9 Spell 2]
+30084C96 0009
+
+[Page 3 - Noa - Level 9 Spell 3]
+30084C97 0009
+
+[Page 3 - Noa - Level 9 Spell 4]
+30084C98 0009
+
+[Page 3 - Noa - Level 9 Spell 5]
+30084C99 0009
+
+[Page 3 - Noa - Level 9 Spell 6]
+30084C9A 0009
+
+[Page 3 - Noa - Level 9 Spell 7]
+30084C9B 0009
+
+[Page 3 - Noa - Level 9 Spell 8]
+30084C9C 0009
+
+[Page 3 - Noa - Level 9 Spell 9]
+30084C9D 0009
+
+[Page 3 - Noa - Level 9 Spell 10]
+30084C9E 0009
+
+[Page 3 - Noa - Level 9 Spell 11]
+30084C9F 0009
+
+[Page 3 - Noa - Level 9 Spell 12]
+30084CA0 0009
+
+[Page 3 - Vahn - Level 9 Spell 1]
+30084881 0009
+
+[Page 3 - Vahn - Level 9 Spell 2]
+30084882 0009
+
+[Page 3 - Vahn - Level 9 Spell 3]
+30084883 0009
+
+[Page 3 - Vahn - Level 9 Spell 4]
+30084884 0009
+
+[Page 3 - Vahn - Level 9 Spell 5]
+30084885 0009
+
+[Page 3 - Vahn - Level 9 Spell 6]
+30084886 0009
+
+[Page 3 - Vahn - Level 9 Spell 7]
+30084887 0009
+
+[Page 3 - Vahn - Level 9 Spell 8]
+30084888 0009
+
+[Page 3 - Vahn - Level 9 Spell 9]
+30084889 0009
+
+[Page 3 - Vahn - Level 9 Spell 10]
+3008488A 0009
+
+[Page 3 - Vahn - Level 9 Spell 11]
+3008488B 0009
+
+[Page 3 - Vahn - Level 9 Spell 12]
+3008488C 0009
+
+[Slot 1 - Page 1 - Have 99 Items]
+30085959 0063
+
+[Slot 1 - Page 1 - Have Max Items]
+30085959 00FF
+
+[Slot 1 - Page 2 - Have 99 Items]
+30085971 0063
+
+[Slot 1 - Page 2 - Have Max Items]
+30085971 00FF
+
+[Slot 1 - Page 3 - Have 99 Items]
+30085989 0063
+
+[Slot 1 - Page 3 - Have Max Items]
+30085989 00FF
+
+[Slot 1 - Page 4 - Have 99 Items]
+300859A1 0063
+
+[Slot 1 - Page 4 - Have Max Items]
+300859A1 00FF
+
+[Slot 1 - Page 5 - Have 99 Items]
+300859B9 0063
+
+[Slot 1 - Page 5 - Have Max Items]
+300859B9 00FF
+
+[Slot 1 - Page 6 - Have 99 Items]
+300859D1 0063
+
+[Slot 1 - Page 6 - Have Max Items]
+300859D1 00FF
+
+[Slot 10 - Page 1 - Have 99 Items]
+3008596B 0063
+
+[Slot 10 - Page 1 - Have Max Items]
+3008596B 00FF
+
+[Slot 10 - Page 2 - Have 99 Items]
+30085983 0063
+
+[Slot 10 - Page 2 - Have Max Items]
+30085983 00FF
+
+[Slot 10 - Page 3 - Have 99 Items]
+3008599B 0063
+
+[Slot 10 - Page 3 - Have Max Items]
+3008599B 00FF
+
+[Slot 10 - Page 4 - Have 99 Items]
+300859B3 0063
+
+[Slot 10 - Page 4 - Have Max Items]
+300859B3 00FF
+
+[Slot 10 - Page 5 - Have 99 Items]
+300859CB 0063
+
+[Slot 10 - Page 5 - Have Max Items]
+300859CB 00FF
+
+[Slot 10 - Page 6 - Have 99 Items]
+300859E3 0063
+
+[Slot 10 - Page 6 - Have Max Items]
+300859E3 00FF
+
+[Slot 11 - Page 1 - Have 99 Items]
+3008596D 0063
+
+[Slot 11 - Page 1 - Have Max Items]
+3008596D 00FF
+
+[Slot 11 - Page 2 - Have 99 Items]
+30085985 0063
+
+[Slot 11 - Page 2 - Have Max Items]
+30085985 00FF
+
+[Slot 11 - Page 3 - Have 99 Items]
+3008599D 0063
+
+[Slot 11 - Page 3 - Have Max Items]
+3008599D 00FF
+
+[Slot 11 - Page 4 - Have 99 Items]
+300859B5 0063
+
+[Slot 11 - Page 4 - Have Max Items]
+300859B5 00FF
+
+[Slot 11 - Page 5 - Have 99 Items]
+300859CD 0063
+
+[Slot 11 - Page 5 - Have Max Items]
+300859CD 00FF
+
+[Slot 11 - Page 6 - Have 99 Items]
+300859E5 0063
+
+[Slot 11 - Page 6 - Have Max Items]
+300859E5 00FF
+
+[Slot 12 - Page 1 - Have 99 Items]
+3008596F 0063
+
+[Slot 12 - Page 1 - Have Max Items]
+3008596F 00FF
+
+[Slot 12 - Page 2 - Have 99 Items]
+30085987 0063
+
+[Slot 12 - Page 2 - Have Max Items]
+30085987 00FF
+
+[Slot 12 - Page 3 - Have 99 Items]
+3008599F 0063
+
+[Slot 12 - Page 3 - Have Max Items]
+3008599F 00FF
+
+[Slot 12 - Page 4 - Have 99 Items]
+300859B7 0063
+
+[Slot 12 - Page 4 - Have Max Items]
+300859B7 00FF
+
+[Slot 12 - Page 5 - Have 99 Items]
+300859CF 0063
+
+[Slot 12 - Page 5 - Have Max Items]
+300859CF 00FF
+
+[Slot 12 - Page 6 - Have 99 Items]
+300859E7 0063
+
+[Slot 12 - Page 6 - Have Max Items]
+300859E7 00FF
+
+[Slot 2 - Page 1 - Have 99 Items]
+3008595B 0063
+
+[Slot 2 - Page 1 - Have Max Items]
+3008595B 00FF
+
+[Slot 2 - Page 2 - Have 99 Items]
+30085973 0063
+
+[Slot 2 - Page 2 - Have Max Items]
+30085973 00FF
+
+[Slot 2 - Page 3 - Have 99 Items]
+3008598B 0063
+
+[Slot 2 - Page 3 - Have Max Items]
+3008598B 00FF
+
+[Slot 2 - Page 4 - Have 99 Items]
+300859A3 0063
+
+[Slot 2 - Page 4 - Have Max Items]
+300859A3 00FF
+
+[Slot 2 - Page 5 - Have 99 Items]
+300859BB 0063
+
+[Slot 2 - Page 5 - Have Max Items]
+300859BB 00FF
+
+[Slot 2 - Page 6 - Have 99 Items]
+300859D3 0063
+
+[Slot 2 - Page 6 - Have Max Items]
+300859D3 00FF
+
+[Slot 3 - Page 1 - Have 99 Items]
+3008595D 0063
+
+[Slot 3 - Page 1 - Have Max Items]
+3008595D 00FF
+
+[Slot 3 - Page 2 - Have 99 Items]
+30085975 0063
+
+[Slot 3 - Page 2 - Have Max Items]
+30085975 00FF
+
+[Slot 3 - Page 3 - Have 99 Items]
+3008598D 0063
+
+[Slot 3 - Page 3 - Have Max Items]
+3008598D 00FF
+
+[Slot 3 - Page 4 - Have 99 Items]
+300859A5 0063
+
+[Slot 3 - Page 4 - Have Max Items]
+300859A5 00FF
+
+[Slot 3 - Page 5 - Have 99 Items]
+300859BD 0063
+
+[Slot 3 - Page 5 - Have Max Items]
+300859BD 00FF
+
+[Slot 3 - Page 6 - Have 99 Items]
+300859D5 0063
+
+[Slot 3 - Page 6 - Have Max Items]
+300859D5 00FF
+
+[Slot 4 - Page 1 - Have 99 Items]
+3008595F 0063
+
+[Slot 4 - Page 1 - Have Max Items]
+3008595F 00FF
+
+[Slot 4 - Page 2 - Have 99 Items]
+30085977 0063
+
+[Slot 4 - Page 2 - Have Max Items]
+30085977 00FF
+
+[Slot 4 - Page 3 - Have 99 Items]
+3008598F 0063
+
+[Slot 4 - Page 3 - Have Max Items]
+3008598F 00FF
+
+[Slot 4 - Page 4 - Have 99 Items]
+300859A7 0063
+
+[Slot 4 - Page 4 - Have Max Items]
+300859A7 00FF
+
+[Slot 4 - Page 5 - Have 99 Items]
+300859BF 0063
+
+[Slot 4 - Page 5 - Have Max Items]
+300859BF 00FF
+
+[Slot 4 - Page 6 - Have 99 Items]
+300859D7 0063
+
+[Slot 4 - Page 6 - Have Max Items]
+300859D7 00FF
+
+[Slot 5 - Page 1 - Have 99 Items]
+30085961 0063
+
+[Slot 5 - Page 1 - Have Max Items]
+30085961 00FF
+
+[Slot 5 - Page 2 - Have 99 Items]
+30085979 0063
+
+[Slot 5 - Page 2 - Have Max Items]
+30085979 00FF
+
+[Slot 5 - Page 3 - Have 99 Items]
+30085991 0063
+
+[Slot 5 - Page 3 - Have Max Items]
+30085991 00FF
+
+[Slot 5 - Page 4 - Have 99 Items]
+300859A9 0063
+
+[Slot 5 - Page 4 - Have Max Items]
+300859A9 00FF
+
+[Slot 5 - Page 5 - Have 99 Items]
+300859C1 0063
+
+[Slot 5 - Page 5 - Have Max Items]
+300859C1 00FF
+
+[Slot 5 - Page 6 - Have 99 Items]
+300859D9 0063
+
+[Slot 5 - Page 6 - Have Max Items]
+300859D9 00FF
+
+[Slot 6 - Page 1 - Have 99 Items]
+30085963 0063
+
+[Slot 6 - Page 1 - Have Max Items]
+30085963 00FF
+
+[Slot 6 - Page 2 - Have 99 Items]
+3008597B 0063
+
+[Slot 6 - Page 2 - Have Max Items]
+3008597B 00FF
+
+[Slot 6 - Page 3 - Have 99 Items]
+30085993 0063
+
+[Slot 6 - Page 3 - Have Max Items]
+30085993 00FF
+
+[Slot 6 - Page 4 - Have 99 Items]
+300859AB 0063
+
+[Slot 6 - Page 4 - Have Max Items]
+300859AB 00FF
+
+[Slot 6 - Page 5 - Have 99 Items]
+300859C3 0063
+
+[Slot 6 - Page 5 - Have Max Items]
+300859C3 00FF
+
+[Slot 6 - Page 6 - Have 99 Items]
+300859DB 0063
+
+[Slot 6 - Page 6 - Have Max Items]
+300859DB 00FF
+
+[Slot 7 - Page 1 - Have 99 Items]
+30085965 0063
+
+[Slot 7 - Page 1 - Have Max Items]
+30085965 00FF
+
+[Slot 7 - Page 2 - Have 99 Items]
+3008597D 0063
+
+[Slot 7 - Page 2 - Have Max Items]
+3008597D 00FF
+
+[Slot 7 - Page 3 - Have 99 Items]
+30085995 0063
+
+[Slot 7 - Page 3 - Have Max Items]
+30085995 00FF
+
+[Slot 7 - Page 4 - Have 99 Items]
+300859AD 0063
+
+[Slot 7 - Page 4 - Have Max Items]
+300859AD 00FF
+
+[Slot 7 - Page 5 - Have 99 Items]
+300859C5 0063
+
+[Slot 7 - Page 5 - Have Max Items]
+300859C5 00FF
+
+[Slot 7 - Page 6 - Have 99 Items]
+300859DD 0063
+
+[Slot 7 - Page 6 - Have Max Items]
+300859DD 00FF
+
+[Slot 8 - Page 1 - Have 99 Items]
+30085967 0063
+
+[Slot 8 - Page 1 - Have Max Items]
+30085967 00FF
+
+[Slot 8 - Page 2 - Have 99 Items]
+3008597F 0063
+
+[Slot 8 - Page 2 - Have Max Items]
+3008597F 00FF
+
+[Slot 8 - Page 3 - Have 99 Items]
+30085997 0063
+
+[Slot 8 - Page 3 - Have Max Items]
+30085997 00FF
+
+[Slot 8 - Page 4 - Have 99 Items]
+300859AF 0063
+
+[Slot 8 - Page 4 - Have Max Items]
+300859AF 00FF
+
+[Slot 8 - Page 5 - Have 99 Items]
+300859C7 0063
+
+[Slot 8 - Page 5 - Have Max Items]
+300859C7 00FF
+
+[Slot 8 - Page 6 - Have 99 Items]
+300859DF 0063
+
+[Slot 8 - Page 6 - Have Max Items]
+300859DF 00FF
+
+[Slot 9 - Page 1 - Have 99 Items]
+30085969 0063
+
+[Slot 9 - Page 1 - Have Max Items]
+30085969 00FF
+
+[Slot 9 - Page 2 - Have 99 Items]
+30085981 0063
+
+[Slot 9 - Page 2 - Have Max Items]
+30085981 00FF
+
+[Slot 9 - Page 3 - Have 99 Items]
+30085999 0063
+
+[Slot 9 - Page 3 - Have Max Items]
+30085999 00FF
+
+[Slot 9 - Page 4 - Have 99 Items]
+300859B1 0063
+
+[Slot 9 - Page 4 - Have Max Items]
+300859B1 00FF
+
+[Slot 9 - Page 5 - Have 99 Items]
+300859C9 0063
+
+[Slot 9 - Page 5 - Have Max Items]
+300859C9 00FF
+
+[Slot 9 - Page 6 - Have 99 Items]
+300859E1 0063
+
+[Slot 9 - Page 6 - Have Max Items]
+300859E1 00FF
+
+[Vahn - 100 AP]
+80084816 0064
+
+[Vahn - Activate Meta at Lv9]
+300848A1 0009
+
+[Vahn - Have All Art Moves]
+8008488C 1000
+8008488E 0201
+80084890 0403
+80084892 0605
+80084894 0807
+80084896 0A09
+80084898 0C0B
+8008489A 0E0D
+8008489C 000F
+
+[Vahn - Level 99]
+80084838 0063
+
+[Vahn - Magic Slot Activator]
+30084844 0024
+
+[Vahn - Max AGL]
+80084818 03E7
+8008482A 03E7
+
+[Vahn - Max ATK]
+8008481A 03E7
+8008482C 03E7
+
+[Vahn - Max Exp]
+80084708 FFFF
+8008470A 0098
+
+[Vahn - Max HP]
+8008480C 270F
+8008480E 270F
+80084824 270F
+
+[Vahn - Max INT]
+80084822 03E7
+80084834 03E7
+
+[Vahn - Max LDF]
+8008481E 03E7
+80084830 03E7
+
+[Vahn - Max MP]
+80084810 03E7
+80084812 03E7
+80084826 03E7
+
+[Vahn - Max SPD]
+80084820 03E7
+80084832 03E7
+
+[Vahn - Max UDF]
+8008481C 03E7
+8008482E 03E7
+
+[Name Modifier for Gala]
+D007B7C0 0100
+8007B450 000D
+D007B7C0 0001
+8007B450 0000
+
+[Save Anywhere]
+D007B7C0 0100
+8007B450 4097
+D007B7C0 0001
+8007B450 0000
+
+[Noa - All Summons Level 9]
+30084C7D 0009
+80084C7E 0909
+80084C80 0909
+80084C82 0909
+80084C84 0909
+80084C86 0909
+80084C88 0909
+80084C8A 0909
+80084C8C 0909
+80084C8E 0909
+80084C90 0909
+80084C92 0909
+80084C94 0909
+80084C96 0909
+80084C98 0909
+80084C9A 0909
+
+[Noa - Best Equipment]
+80084CB2 3E51
+30084CB5 002D
+30084CB6 0064
+
+[Noa - Has all Arts]
+30084CA1 000F
+80084CA2 0F10
+80084CA4 0D0E
+80084CA6 0B0C
+80084CA8 090A
+80084CAA 0708
+80084CAC 0506
+80084CAE 0104
+
+[Noa - Have all Summons]
+80084C58 811F
+80084C5A 8C86
+80084C5C 829E
+80084C5E 9587
+80084C60 88A0
+80084C62 8F8B
+80084C64 8D9F
+80084C66 9390
+80084C68 849A
+80084C6A 928A
+80084C6C 859B
+80084C6E 948E
+80084C70 839D
+80084C72 9189
+80084C74 969C
+80084C76 9997
+
+[Noa - Terra Max Level]
+30084CB4 0011
+
+[Vahn - All Summons Level 9]
+30084869 0009
+8008486A 0909
+8008486C 0909
+8008486E 0909
+80084870 0909
+80084872 0909
+80084874 0909
+80084876 0909
+80084878 0909
+8008487A 0909
+8008487C 0909
+8008487E 0909
+80084880 0909
+80084882 0909
+80084884 0909
+80084886 0909
+
+[Vahn - Best Equipment]
+8008489E 384B
+300848A0 001B
+300848A2 005F
+
+[Vahn - Has all Arts]
+3008488D 000F
+8008488E 0D0E
+80084890 0B0C
+80084892 090A
+80084894 0708
+80084896 0506
+80084898 0304
+8008489A 0102
+
+[Vahn - Have all Summons]
+80084844 811F
+80084846 8C86
+80084848 829E
+8008484A 9587
+8008484C 88A0
+8008484E 8F8B
+80084850 8D9F
+80084852 9390
+80084854 849A
+80084856 928A
+80084858 859B
+8008485A 948E
+8008485C 839D
+8008485E 9189
+80084860 969C
+80084862 9997

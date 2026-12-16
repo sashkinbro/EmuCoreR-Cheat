@@ -479,22 +479,6 @@
       "blockCount": 4
     },
     {
-      "id": "chtdb-cheats-sces-00009-cht",
-      "title": "3D Lemmings",
-      "serials": [
-        "SCES-00009"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, Minimum Rate = 1, Only 1 Lemming",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00009.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00009.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 13
-    },
-    {
       "id": "chtdb-cheats-scus-94601-cht",
       "title": "3D Lemmings",
       "serials": [
@@ -788,22 +772,6 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00003.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-a-train-trains-power-money-usa-game-buster-cht",
-      "title": "A-Train - Trains, Power, Money",
-      "serials": [
-        "SLUS-00003"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Money",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/A-Train%20-%20Trains%2C%20Power%2C%20Money%20%28USA%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/A-Train%20-%20Trains%2C%20Power%2C%20Money%20%28USA%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
       "blockCount": 1
     },
     {
@@ -1109,38 +1077,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 28
-    },
-    {
-      "id": "chtdb-cheats-sces-02066-cht",
-      "title": "Ace Combat 3 - Electrosphere",
-      "serials": [
-        "SCES-02066"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Invincibility, Infinite Missiles",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-02066.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-02066.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
-      "id": "chtdb-cheats-slus-00972-cht",
-      "title": "Ace Combat 3 - Electrosphere",
-      "serials": [
-        "SLUS-00972"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Plane Never Takes Damage, Infinite Normal (Ground Range) Missiles, Rapid Fire Missiles",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00972.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00972.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 8
     },
     {
       "id": "crashgg-chtdb-cheats-slps-02020-cht",
@@ -1483,22 +1419,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-sles-01647-cht",
-      "title": "Actua Pool",
-      "serials": [
-        "SLES-01647"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Turn Aiming Line On, Turn Aiming Line Off, Turn Sight Line On",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01647.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01647.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-actua-pool-europe-game-buster-cht",
       "title": "Actua Pool",
       "serials": [
@@ -1673,22 +1593,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 10
-    },
-    {
-      "id": "chtdb-cheats-scus-94906-cht",
-      "title": "Adventures of Lomax, The",
-      "serials": [
-        "SCUS-94906"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Always Have Helmet, Infinite Bridges",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94906.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94906.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-adventures-of-lomax-the-usa-game-buster-cht",
@@ -2065,22 +1969,6 @@
       "blockCount": 17
     },
     {
-      "id": "chtdb-cheats-sles-01298-cht",
-      "title": "Akuji the Heartless",
-      "serials": [
-        "SLES-01298"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Infinite Lives, Infinite Spells",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01298.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01298.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
       "id": "chtdb-cheats-slus-00715-cht",
       "title": "Akuji the Heartless",
       "serials": [
@@ -2410,22 +2298,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-sles-03933-cht",
-      "title": "All Star Racing 2",
-      "serials": [
-        "SLES-03933"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Always First Place, Turbo Boost (Press Circle For Boost)",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03933.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03933.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-all-star-racing-2-usa-europe-gameshark-cht",
@@ -3290,22 +3162,6 @@
       "blockCount": 12
     },
     {
-      "id": "chtdb-cheats-slus-01010-cht",
-      "title": "Animorphs - Shattered Reality",
-      "serials": [
-        "SLUS-01010"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Infinite Health, All Levels Unlocked",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01010.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01010.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-animorphs-shattered-reality-usa-gameshark-cht",
       "title": "Animorphs - Shattered Reality",
       "serials": [
@@ -3599,22 +3455,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-sles-00835-cht",
-      "title": "Apocalypse",
-      "serials": [
-        "SLES-00835"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unendlich Leben, Unverwundbar(.benutzt eingebauten Cheat, also Vorsicht), Alle Waffen AnwäHlbar",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00835.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00835.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 8
     },
     {
       "id": "chtdb-cheats-slus-00373-cht",
@@ -4091,22 +3931,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 9
-    },
-    {
-      "id": "chtdb-cheats-sles-00578-cht",
-      "title": "Area 51",
-      "serials": [
-        "SLES-00578"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Energy, P2 Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00578.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00578.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slus-00164-cht",
@@ -4955,22 +4779,6 @@
       "blockCount": 19
     },
     {
-      "id": "chtdb-cheats-slus-01202-cht",
-      "title": "Army Men - Sarge's Heroes 2",
-      "serials": [
-        "SLUS-01202"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, All Levels Unlocked, Have All Weapons + Ammo",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01202.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01202.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-army-men-sarge-s-heroes-2-usa-europe-gameshark-cht",
       "title": "Army Men - Sarge's Heroes 2",
       "serials": [
@@ -5002,22 +4810,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 8
-    },
-    {
-      "id": "chtdb-cheats-slus-01079-cht",
-      "title": "Army Men - World War",
-      "serials": [
-        "SLUS-01079"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Always have Infinite Grenades, Always have Infinite Mortar, Always have Infinite Bazooka",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01079.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01079.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 14
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-army-men-world-war-usa-gameshark-cht",
@@ -5114,38 +4906,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 10
-    },
-    {
-      "id": "chtdb-cheats-sles-02378-cht",
-      "title": "Army Men 3D",
-      "serials": [
-        "SLES-02378"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Ammo All Weapons/Items, Infinite Health",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02378.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02378.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-slus-00491-cht",
-      "title": "Army Men 3D",
-      "serials": [
-        "SLUS-00491"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Infinite Ammo, Infinite Flamethrower Fuel",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00491.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00491.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-army-men-3d-usa-europe-game-buster-cht",
@@ -5403,22 +5163,6 @@
       "description": "Complete all the minigameS (.Deactivate after complete the minigame or you complete all the games without playing)",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02473.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02473.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-sles-02475-cht",
-      "title": "Asterix & Obelix Take on Caesar",
-      "serials": [
-        "SLES-02475"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Press L2 To Clear Current Scene",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02475.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02475.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
@@ -5724,22 +5468,6 @@
       "blockCount": 5
     },
     {
-      "id": "chtdb-cheats-slus-01137-cht",
-      "title": "ATV - Quad Power Racing",
-      "serials": [
-        "SLUS-01137"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unlock Everything, Time Always 0.00.00",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01137.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01137.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-atv-quad-power-racing-world-gameshark-cht",
       "title": "ATV - Quad Power Racing",
       "serials": [
@@ -5756,22 +5484,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 8
-    },
-    {
-      "id": "chtdb-cheats-slus-01545-cht",
-      "title": "ATV Mania",
-      "serials": [
-        "SLUS-01545"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Time Always 0.00, Infinite Health, Infinite Grenades",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01545.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01545.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-atv-mania-usa-europe-gameshark-cht",
@@ -5937,22 +5649,6 @@
       "blockCount": 5
     },
     {
-      "id": "chtdb-cheats-sles-02341-cht",
-      "title": "Autobahn Raser II",
-      "serials": [
-        "SLES-02341"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Ne Menge Geld, 0 Schaden, Erster Sein",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02341.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02341.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-autobahn-raser-ii-germany-game-buster-cht",
       "title": "Autobahn Raser II",
       "serials": [
@@ -6079,22 +5775,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 26
-    },
-    {
-      "id": "chtdb-cheats-sles-03052-cht",
-      "title": "Aztec - The Curse in the Heart of the City of Gold",
-      "serials": [
-        "SLES-03052"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Habe 99 Kakaobohnen",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03052.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03052.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-aztec-the-curse-in-the-heart-of-the-city-of-gold-europe-game-buster-cht",
@@ -6942,22 +6622,6 @@
       "blockCount": 4
     },
     {
-      "id": "chtdb-cheats-slus-01207-cht",
-      "title": "Batman Beyond - Return of the Joker",
-      "serials": [
-        "SLUS-01207"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Stop Timer",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01207.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01207.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-batman-beyond-return-of-the-joker-usa-gameshark-cht",
       "title": "Batman Beyond - Return of the Joker",
       "serials": [
@@ -7204,22 +6868,6 @@
       "blockCount": 11
     },
     {
-      "id": "chtdb-cheats-sces-00700-cht",
-      "title": "Battle Arena Toshinden 3",
-      "serials": [
-        "SCES-00700"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Enable Zola, Enable Adam, Enable Cuiling",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00700.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00700.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 19
-    },
-    {
       "id": "chtdb-cheats-slus-00483-cht",
       "title": "Battle Arena Toshinden 3",
       "serials": [
@@ -7426,22 +7074,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-sles-00662-cht",
-      "title": "Battle Stations",
-      "serials": [
-        "SLES-00662"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinity Life",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00662.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00662.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-battle-stations-usa-europe-game-buster-cht",
       "title": "Battle Stations",
       "serials": [
@@ -7490,22 +7122,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 6
-    },
-    {
-      "id": "chtdb-cheats-slus-00389-cht",
-      "title": "BattleSport",
-      "serials": [
-        "SLUS-00389"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Energy, P2 Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00389.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00389.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-battlesport-usa-europe-gameshark-cht",
@@ -7706,22 +7322,6 @@
       "blockCount": 25
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-beatmania-europe-game-buster-cht",
-      "title": "Beatmania",
-      "serials": [
-        "SLES-02096"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "PAL2NTSC, Y-Fix",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Beatmania%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Beatmania%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-beatmania-europe-gameshark-cht",
       "title": "Beatmania",
       "serials": [
@@ -7768,22 +7368,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 11
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-bedlam-europe-game-buster-cht",
-      "title": "Bedlam",
-      "serials": [
-        "SLES-00334"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "No Damage, No Overheating, Infinite money",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Bedlam%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Bedlam%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slps-00581-cht",
@@ -8127,22 +7711,6 @@
       "blockCount": 6
     },
     {
-      "id": "chtdb-cheats-slus-00502-cht",
-      "title": "Bio F.R.E.A.K.S.",
-      "serials": [
-        "SLUS-00502"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Extra Health, P1 Infinite Shields, P1 Shields Always Active",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00502.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00502.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-bio-f-r-e-a-k-s-usa-europe-game-buster-cht",
       "title": "Bio F.R.E.A.K.S.",
       "serials": [
@@ -8387,22 +7955,6 @@
       "blockCount": 3
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-black-bass-with-blue-marlin-usa-gameshark-cht",
-      "title": "Black Bass with Blue Marlin",
-      "serials": [
-        "SLUS-00648"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Stop Time, Infinite Lures",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Black%20Bass%20with%20Blue%20Marlin%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Black%20Bass%20with%20Blue%20Marlin%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
-    },
-    {
       "id": "chtdb-cheats-slus-00321-cht",
       "title": "Black Dawn",
       "serials": [
@@ -8549,22 +8101,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
-    },
-    {
-      "id": "chtdb-cheats-slus-01215-cht",
-      "title": "Blade",
-      "serials": [
-        "SLUS-01215"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy, Always have Full Power, Infinite Money",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01215.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01215.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 31
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-blade-usa-europe-game-buster-cht",
@@ -9131,22 +8667,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 8
-    },
-    {
-      "id": "chtdb-cheats-sces-01443-cht",
-      "title": "Blood Lines",
-      "serials": [
-        "SCES-01443"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, P1 Infinite Health, All Extras",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01443.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01443.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-blood-lines-europe-game-buster-cht",
@@ -10087,22 +9607,6 @@
       "blockCount": 3
     },
     {
-      "id": "chtdb-cheats-slus-01309-cht",
-      "title": "Boxing",
-      "serials": [
-        "SLUS-01309"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Extra Points, Unlock All Characters, Infinite Health",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01309.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01309.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-boxing-usa-gameshark-cht",
       "title": "Boxing",
       "serials": [
@@ -10181,22 +9685,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 64
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-brahma-force-the-assault-on-beltlogger-9-usa-gameshark-cht",
-      "title": "Brahma Force - The Assault on Beltlogger 9",
-      "serials": [
-        "SLUS-00444"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Durability, Max Durabilty, Max Shield Rifle",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Brahma%20Force%20-%20The%20Assault%20on%20Beltlogger%209%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Brahma%20Force%20-%20The%20Assault%20on%20Beltlogger%209%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 58
     },
     {
       "id": "chtdb-cheats-slus-00083-cht",
@@ -10586,22 +10074,6 @@
       "blockCount": 15
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-breath-of-fire-iv-usa-gameshark-cht",
-      "title": "Breath of Fire IV",
-      "serials": [
-        "SLUS-01324"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "No Random Battles, Slot 1-Max Infinite HP, Slot 2-Max Infinite HP",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20IV%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20IV%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 5
-    },
-    {
       "id": "libretro-ps1-novel-slus-01324-8f7991b6",
       "title": "Breath of Fire IV",
       "serials": [
@@ -10698,38 +10170,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 14
-    },
-    {
-      "id": "chtdb-cheats-sles-00962-cht",
-      "title": "Broken Helix",
-      "serials": [
-        "SLES-00962"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unendlich Energie, Unendlich Munition, Unendlich Zeit",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00962.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00962.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
-    },
-    {
-      "id": "chtdb-cheats-slus-00289-cht",
-      "title": "Broken Helix",
-      "serials": [
-        "SLUS-00289"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Ammo, Infinite Time, Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00289.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00289.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-broken-helix-world-game-buster-cht",
@@ -11517,22 +10957,6 @@
       "blockCount": 25
     },
     {
-      "id": "chtdb-cheats-scus-94263-cht",
-      "title": "Bust A Groove",
-      "serials": [
-        "SCUS-94263"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Max Dance Points, P1 Infinite Attacks, P1 Max Enthusiasm",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94263.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94263.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 10
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-bust-a-groove-usa-europe-game-buster-cht",
       "title": "Bust A Groove",
       "serials": [
@@ -11567,22 +10991,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 21
-    },
-    {
-      "id": "chtdb-cheats-slus-01159-cht",
-      "title": "Bust A Groove 2",
-      "serials": [
-        "SLUS-01159"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Max Dance Score, P1 Infinite Specials, P2 No Dance Score",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01159.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01159.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 8
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-bust-a-groove-2-usa-game-buster-cht",
@@ -12744,22 +12152,6 @@
       "blockCount": 4
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-cart-world-series-usa-gameshark-cht",
-      "title": "CART World Series",
-      "serials": [
-        "SCUS-94416"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Maximum Speed, Always No 1, Always Start On Lap 4",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/CART%20World%20Series%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/CART%20World%20Series%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 3
-    },
-    {
       "id": "chtdb-cheats-sles-00045-cht",
       "title": "Casper",
       "serials": [
@@ -13428,22 +12820,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slus-00886-cht",
-      "title": "Chessmaster II",
-      "serials": [
-        "SLUS-00886"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Time Always 00.00.00 For Black, Time Always 00.00.00 For White",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00886.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00886.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-chessmaster-ii-usa-europe-gameshark-cht",
@@ -14927,22 +14303,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-slus-00722-cht",
-      "title": "Colony Wars - Vengeance",
-      "serials": [
-        "SLUS-00722"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Assign Power Points, Infinite Shields, Anti Shield Lasers Never Overheat",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00722.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00722.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 12
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-colony-wars-vengeance-usa-europe-gameshark-cht",
       "title": "Colony Wars - Vengeance",
       "serials": [
@@ -15010,22 +14370,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-slus-00379-cht",
-      "title": "Command & Conquer",
-      "serials": [
-        "SLUS-00379"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Money (GDI Disc Only)",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00379.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00379.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-command-conquer-usa-europe-gameshark-cht",
@@ -15598,22 +14942,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 8
-    },
-    {
-      "id": "chtdb-cheats-scus-94251-cht",
-      "title": "Cool Boarders 3",
-      "serials": [
-        "SCUS-94251"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Have 50000 Points, Always Place First + Infinite Time, Have All Mountains",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94251.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94251.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
     },
     {
       "id": "chtdb-cheats-slps-01698-cht",
@@ -16854,22 +16182,6 @@
       "blockCount": 7
     },
     {
-      "id": "chtdb-cheats-slus-00268-cht",
-      "title": "Crusader - No Remorse",
-      "serials": [
-        "SLUS-00268"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Infinite Batteries + Energy Cells, Infinite Datalinks",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00268.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00268.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-crusader-no-remorse-usa-europe-gameshark-cht",
       "title": "Crusader - No Remorse",
       "serials": [
@@ -16935,22 +16247,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-slus-00799-cht",
-      "title": "Crusaders of Might and Magic",
-      "serials": [
-        "SLUS-00799"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Max Health, Infinite Mana",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00799.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00799.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-crusaders-of-might-and-magic-usa-europe-gameshark-cht",
@@ -19022,22 +18318,6 @@
       "blockCount": 3
     },
     {
-      "id": "chtdb-cheats-slus-00037-cht",
-      "title": "Descent",
-      "serials": [
-        "SLUS-00037"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Shield, Infinite Energy, Infinite Homing Missiles",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00037.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00037.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-descent-world-gameshark-cht",
       "title": "Descent",
       "serials": [
@@ -19104,22 +18384,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 16
-    },
-    {
-      "id": "chtdb-cheats-slus-00460-cht",
-      "title": "Descent Maximum",
-      "serials": [
-        "SLUS-00460"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Select Cheat\\Have All Key Cards (All Levels), Select Cheat\\Have All Key Cards, Headlight Booster, Auto-Map (All Levels), Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00460.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00460.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 23
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-descent-maximum-usa-gameshark-cht",
@@ -21329,22 +20593,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-slus-00529-cht",
-      "title": "Disney's Hercules Action Game",
-      "serials": [
-        "SLUS-00529"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Infinite Energy, 100% Coins",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00529.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00529.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
-    },
-    {
       "id": "chtdb-cheats-slus-01029-cht",
       "title": "Disney's Hercules Action Game",
       "serials": [
@@ -21392,22 +20640,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-disney-s-lilo-stitch-usa-gameshark-cht",
-      "title": "Disney's Lilo & Stitch",
-      "serials": [
-        "SCUS-94646"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Health, Max Flowers, Infinite Lives",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Disney%27s%20Lilo%20_%20Stitch%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Disney%27s%20Lilo%20_%20Stitch%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-disney-s-lilo-stitch-usa-gameshark-diff-cht",
@@ -21524,22 +20756,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 42
-    },
-    {
-      "id": "chtdb-cheats-scus-94571-cht",
-      "title": "Disney's The Emperor's New Groove",
-      "serials": [
-        "SCUS-94571"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Infinite Grapes, Unlock All Levels",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94571.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94571.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-disney-s-the-emperor-s-new-groove-usa-europe-gameshark-cht",
@@ -22276,22 +21492,6 @@
       "blockCount": 8
     },
     {
-      "id": "chtdb-cheats-sces-00893-cht",
-      "title": "Disneys Hercules Action-Spiel",
-      "serials": [
-        "SCES-00893"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unendlich Energie, Unendlich Feuerschwert-Energie, Alle Buchstaben",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00893.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00893.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-disneys-hercules-action-spiel-germany-game-buster-cht",
       "title": "Disneys Hercules Action-Spiel",
       "serials": [
@@ -22486,22 +21686,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 4
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-divide-the-enemies-within-usa-gameshark-cht",
-      "title": "Divide, The - Enemies Within",
-      "serials": [
-        "SLUS-00317"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Gatling Gun Ammo, Infinite Grenades, Have All Powerups Maps And Armor",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Divide%2C%20The%20-%20Enemies%20Within%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Divide%2C%20The%20-%20Enemies%20Within%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 3
     },
     {
       "id": "chtdb-cheats-sles-01082-cht",
@@ -23241,22 +22425,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
-    },
-    {
-      "id": "chtdb-cheats-slus-01550-cht",
-      "title": "Dragon Ball Z - Ultimate Battle 22",
-      "serials": [
-        "SLUS-01550"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite HP, Level 999 (All Characters), P2 No HP",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01550.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01550.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-dragon-ball-z-ultimate-battle-22-world-gameshark-cht",
@@ -24055,22 +23223,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-slus-01002-cht",
-      "title": "Duke Nukem - Land of the Babes",
-      "serials": [
-        "SLUS-01002"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Infinite Armor, Infinite Air",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01002.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01002.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 60
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-duke-nukem-land-of-the-babes-usa-europe-gameshark-cht",
       "title": "Duke Nukem - Land of the Babes",
       "serials": [
@@ -24662,22 +23814,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-slus-01319-cht",
-      "title": "EA Sports Supercross",
-      "serials": [
-        "SLUS-01319"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unlock All Tracks, Unlock All Characters",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01319.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01319.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-ea-sports-supercross-usa-europe-game-buster-cht",
@@ -25326,22 +24462,6 @@
       "blockCount": 11
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-elemental-gearbolt-usa-gameshark-cht",
-      "title": "Elemental Gearbolt",
-      "serials": [
-        "SLUS-00654"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Have All Options Unlocked, Infinite Credits, P1 - Infinite Health",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Elemental%20Gearbolt%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Elemental%20Gearbolt%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 10
-    },
-    {
       "id": "chtdb-cheats-sles-04038-cht",
       "title": "Elemental Pinball",
       "serials": [
@@ -25728,22 +24848,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-espn-mls-gamenight-usa-gameshark-cht",
-      "title": "ESPN MLS Gamenight",
-      "serials": [
-        "SLUS-01186"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Home Team Scores 99, Home Team Scores 00, Away Team Scores 99",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/ESPN%20MLS%20Gamenight%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/ESPN%20MLS%20Gamenight%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-sles-02270-cht",
@@ -26253,22 +25357,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-slus-01075-cht",
-      "title": "Expendable",
-      "serials": [
-        "SLUS-01075"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Lives, P1 Infinite Energy, P2 Infinite Lives",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01075.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01075.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 10
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-expendable-usa-gameshark-cht",
       "title": "Expendable",
       "serials": [
@@ -26317,22 +25405,6 @@
       "blockCount": 5
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-explosive-racing-europe-game-buster-cht",
-      "title": "Explosive Racing",
-      "serials": [
-        "SLES-00716"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite time, Always be 1st",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Explosive%20Racing%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Explosive%20Racing%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
-    },
-    {
       "id": "chtdb-cheats-slps-00625-cht",
       "title": "Extra Bright",
       "serials": [
@@ -26347,22 +25419,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-sles-02220-cht",
-      "title": "Extreme 500",
-      "serials": [
-        "SLES-02220"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "All courses and classes enabled, Infinite Nitro",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02220.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02220.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-extreme-500-europe-game-buster-cht",
@@ -26628,22 +25684,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-slus-01290-cht",
-      "title": "F1 Championship Season 2000",
-      "serials": [
-        "SLUS-01290"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Always First",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01290.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01290.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-f1-championship-season-2000-usa-europe-game-buster-cht",
@@ -27067,22 +26107,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
-    },
-    {
-      "id": "chtdb-cheats-slps-01034-cht",
-      "title": "Fantastic Four",
-      "serials": [
-        "SLPS-01034"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Credits, P1 Infinite Energy, P2 Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01034.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01034.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
     },
     {
       "id": "chtdb-cheats-slus-00395-cht",
@@ -27770,23 +26794,6 @@
       "blockCount": 3
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-fifa-soccer-96-usa-europe-gameshark-cht",
-      "title": "FIFA Soccer 96",
-      "serials": [
-        "SLUS-00038",
-        "SLES-00116"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Time",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/FIFA%20Soccer%2096%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/FIFA%20Soccer%2096%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
-    },
-    {
       "id": "chtdb-static-slus-00269-87dd5737",
       "title": "FIFA Soccer 97",
       "serials": [
@@ -28029,22 +27036,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 17
-    },
-    {
-      "id": "chtdb-cheats-sles-02233-cht",
-      "title": "Fighting Force 2",
-      "serials": [
-        "SLES-02233"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02233.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02233.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sles-02235-cht",
@@ -29131,22 +28122,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-slus-00064-cht",
-      "title": "Final Round, The",
-      "serials": [
-        "SLUS-00064"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Only One Shot Recorded",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00064.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00064.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-final-round-the-usa-gameshark-cht",
       "title": "Final Round, The",
       "serials": [
@@ -29455,22 +28430,6 @@
       "blockCount": 6
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-fisherman-s-bait-bass-challenge-europe-game-buster-cht",
-      "title": "Fisherman's Bait - Bass Challenge",
-      "serials": [
-        "SLES-02085"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Largest caught = 65535g, Every fish caught will weigh 9999g, Max attraction",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Fisherman%27s%20Bait%20-%20Bass%20Challenge%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Fisherman%27s%20Bait%20-%20Bass%20Challenge%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 4
-    },
-    {
       "id": "chtdb-cheats-sles-02596-cht",
       "title": "Fisherman's Bait 2 - Big Ol' Bass",
       "serials": [
@@ -29485,22 +28444,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 8
-    },
-    {
-      "id": "chtdb-cheats-slus-00999-cht",
-      "title": "Fisherman's Bait 2 - Big Ol' Bass",
-      "serials": [
-        "SLUS-00999"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Have All Fish In Livewell-Monster, Press Select For Super Reel, Infinite Time",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00999.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00999.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-fisherman-s-bait-2-big-ol-bass-usa-europe-game-buster-cht",
@@ -30210,25 +29153,6 @@
       "blockCount": 3
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-formula-one-2001-europe-game-buster-diff-cht",
-      "title": "Formula One 2001",
-      "serials": [
-        "SCES-03404",
-        "SCES-03423",
-        "SCES-03424",
-        "SCES-03524"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Start with 50.000 points (questioning game)",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Formula%20One%202001%20%28Europe%29%20%28Game%20Buster%29%20%28diff%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Formula%20One%202001%20%28Europe%29%20%28Game%20Buster%29%20%28diff%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
-    },
-    {
       "id": "chtdb-cheats-sces-01979-cht",
       "title": "Formula One 99",
       "serials": [
@@ -30509,22 +29433,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-fox-sports-golf-99-usa-gameshark-cht",
-      "title": "Fox Sports Golf '99",
-      "serials": [
-        "SLUS-00636"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Skip FMV, Only One Shot Recorded",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/FOX%20Sports%20Golf%20%2799%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/FOX%20Sports%20Golf%20%2799%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-frank-thomas-big-hurt-baseball-world-gameshark-cht",
@@ -31402,22 +30310,6 @@
       "blockCount": 13
     },
     {
-      "id": "chtdb-cheats-slus-00690-cht",
-      "title": "G. Darius",
-      "serials": [
-        "SLUS-00690"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Credits, P1 Infinite Lives, P1 Invincibility",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00690.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00690.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-g-darius-world-gameshark-cht",
       "title": "G. Darius",
       "serials": [
@@ -31646,22 +30538,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 5
-    },
-    {
-      "id": "chtdb-cheats-sces-00269-cht",
-      "title": "Galaxian^3",
-      "serials": [
-        "SCES-00269"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Project Dragoon - Infinite Shield, The Rising Of Gourb - Infinite Shield",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00269.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00269.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slps-00270-cht",
@@ -33018,22 +31894,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-sles-02213-cht",
-      "title": "Glover",
-      "serials": [
-        "SLES-02213"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Infinite Health, Invincibility",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02213.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02213.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
     },
     {
       "id": "chtdb-cheats-slus-00890-cht",
@@ -34705,22 +33565,6 @@
       "blockCount": 6
     },
     {
-      "id": "chtdb-cheats-slus-01150-cht",
-      "title": "Grudge Warriors",
-      "serials": [
-        "SLUS-01150"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Power + Ammo, All Tokens Found, All Generators Destroyed",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01150.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01150.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-grudge-warriors-usa-europe-game-buster-cht",
       "title": "Grudge Warriors",
       "serials": [
@@ -35138,22 +33982,6 @@
       "description": "P1 Infinite Energy, P1 Infinite Energy Alt, P2 Infinite Energy",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03650.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03650.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 12
-    },
-    {
-      "id": "chtdb-cheats-slus-01226-cht",
-      "title": "Gundam Battle Assault",
-      "serials": [
-        "SLUS-01226"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Health, P1 Infinite Ammo, P1 One Hit Kill",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01226.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01226.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 12
@@ -35813,22 +34641,6 @@
       "blockCount": 2
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-hardcore-4x4-europe-game-buster-cht",
-      "title": "Hardcore 4x4",
-      "serials": [
-        "SLES-00261"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Have secret car",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Hardcore%204x4%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Hardcore%204x4%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-hardcore-4x4-europe-gameshark-cht",
       "title": "Hardcore 4x4",
       "serials": [
@@ -35872,22 +34684,6 @@
       "description": "Infinite Energy",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03973.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03973.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-sles-03974-cht",
-      "title": "Harry Potter and the Chamber of Secrets",
-      "serials": [
-        "SLES-03974"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03974.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03974.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
@@ -36648,38 +35444,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-sles-00555-cht",
-      "title": "Hexen",
-      "serials": [
-        "SLES-00555"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Armor, Infinite Shield, Infinite Helmet",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00555.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00555.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-slus-00348-cht",
-      "title": "Hexen",
-      "serials": [
-        "SLUS-00348"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Infinite Blue Mana, Infinite Green Mana",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00348.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00348.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-hexen-usa-europe-game-buster-cht",
       "title": "Hexen",
       "serials": [
@@ -37438,22 +36202,6 @@
       "blockCount": 7
     },
     {
-      "id": "chtdb-cheats-slus-01293-cht",
-      "title": "Hot Wheels - Extreme Racing",
-      "serials": [
-        "SLUS-01293"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unlock All Cups + Tracks, Unlock All Cars, P1 Infinite Health",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01293.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01293.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-hot-wheels-extreme-racing-usa-europe-game-buster-cht",
       "title": "Hot Wheels - Extreme Racing",
       "serials": [
@@ -37836,22 +36584,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 9
-    },
-    {
-      "id": "chtdb-cheats-sles-02337-cht",
-      "title": "Hydro Thunder",
-      "serials": [
-        "SLES-02337"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Always place first, Max cash, Unlock all tracks & boats",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02337.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02337.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
     },
     {
       "id": "chtdb-cheats-slus-00847-cht",
@@ -38246,22 +36978,6 @@
       "blockCount": 5
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-ihra-drag-racing-usa-gameshark-cht",
-      "title": "IHRA Drag Racing",
-      "serials": [
-        "SLUS-01097"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "P1 Infinite Money, P2 Infinite Money",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/IHRA%20Drag%20Racing%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/IHRA%20Drag%20Racing%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
-    },
-    {
       "id": "chtdb-cheats-slps-02606-cht",
       "title": "Ikasama Mahjong",
       "serials": [
@@ -38292,38 +37008,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 23
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-imadoki-no-vampire-bloody-bride-japan-gameshark-cht",
-      "title": "Imadoki no Vampire - Bloody Bride",
-      "serials": [
-        "SLPS-00526"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite HP, Infinite Soul, Have 300 Appearance",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Imadoki%20no%20Vampire%20-%20Bloody%20Bride%20%28Japan%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Imadoki%20no%20Vampire%20-%20Bloody%20Bride%20%28Japan%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 8
-    },
-    {
-      "id": "chtdb-cheats-slus-00225-cht",
-      "title": "Impact Racing",
-      "serials": [
-        "SLUS-00225"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, Infinite Laser, Infinite Front Armor",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00225.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00225.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-impact-racing-world-gameshark-cht",
@@ -38789,22 +37473,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-slus-01267-cht",
-      "title": "Inspector Gadget - Gadget's Crazy Maze",
-      "serials": [
-        "SLUS-01267"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Unlock All Levels",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01267.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01267.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-inspector-gadget-gadget-s-crazy-maze-usa-europe-game-buster-cht",
       "title": "Inspector Gadget - Gadget's Crazy Maze",
       "serials": [
@@ -39128,22 +37796,6 @@
       "blockCount": 6
     },
     {
-      "id": "chtdb-cheats-slus-00709-cht",
-      "title": "Invasion from Beyond",
-      "serials": [
-        "SLUS-00709"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Scientists, Infinite Component 1, Infinite Component 2",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00709.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00709.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 9
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-invasion-from-beyond-usa-gameshark-cht",
       "title": "Invasion from Beyond",
       "serials": [
@@ -39224,22 +37876,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-sles-03250-cht",
-      "title": "Iron Soldier 3",
-      "serials": [
-        "SLES-03250"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "No damage, Timer stopped, Rapid fire",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03250.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03250.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slus-01061-cht",
@@ -39588,22 +38224,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-sles-00480-cht",
-      "title": "Iznogoud",
-      "serials": [
-        "SLES-00480"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, Infinite Health, Infinite Lives",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00480.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00480.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-iznogoud-europe-game-buster-cht",
@@ -40259,22 +38879,6 @@
       "blockCount": 21
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-jet-moto-usa-gameshark-cht",
-      "title": "Jet Moto",
-      "serials": [
-        "SCUS-94309"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Enable All Tracks, Infinite Turbos, Infinite Grapple Set One",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Jet%20Moto%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Jet%20Moto%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 19
-    },
-    {
       "id": "chtdb-cheats-scus-94167-cht",
       "title": "Jet Moto 2",
       "serials": [
@@ -40323,22 +38927,6 @@
       "blockCount": 26
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-jet-moto-3-usa-gameshark-cht",
-      "title": "Jet Moto 3",
-      "serials": [
-        "SCUS-94555"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Always Place 1st, Infinite Turbo P1, Lap Time 0:00.00",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Jet%20Moto%203%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Jet%20Moto%203%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 5
-    },
-    {
       "id": "chtdb-cheats-sces-00566-cht",
       "title": "Jet Rider",
       "serials": [
@@ -40369,22 +38957,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 17
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-jet-rider-2-europe-game-buster-cht",
-      "title": "Jet Rider 2",
-      "serials": [
-        "SCES-01045"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Turbo for all characters, Infinite Grapple Li`l Dave, Infinite Grapple Wild Ride",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Jet%20Rider%202%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Jet%20Rider%202%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 14
     },
     {
       "id": "chtdb-cheats-slps-01428-cht",
@@ -40597,22 +39169,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-sles-00112-cht",
-      "title": "Johnny Bazookatone",
-      "serials": [
-        "SLES-00112"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy, Infinite Lives, Invincibility",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00112.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00112.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
       "id": "chtdb-cheats-slus-00194-cht",
       "title": "Johnny Bazookatone",
       "serials": [
@@ -40677,22 +39233,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 17
-    },
-    {
-      "id": "chtdb-cheats-slus-01060-cht",
-      "title": "JoJo's Bizarre Adventure",
-      "serials": [
-        "SLUS-01060"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Health, Eveything Unlocked, Infinite Health Adventure Mode",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01060.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01060.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-jojo-s-bizarre-adventure-usa-europe-game-buster-cht",
@@ -40888,24 +39428,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-jumping-flash-world-game-buster-cht",
-      "title": "Jumping Flash!",
-      "serials": [
-        "SCUS-94103",
-        "SCES-00003",
-        "SCPS-10022"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Time, Infinite Lives, Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Jumping%20Flash%21%20%28World%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Jumping%20Flash%21%20%28World%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-jumping-flash-world-gameshark-cht",
@@ -41946,22 +40468,6 @@
       "blockCount": 19
     },
     {
-      "id": "chtdb-cheats-slus-01412-cht",
-      "title": "Kickboxing",
-      "serials": [
-        "SLUS-01412"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, P1 Infinite Health, P2 No Health",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01412.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01412.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-kickboxing-usa-gameshark-cht",
       "title": "Kickboxing",
       "serials": [
@@ -42138,22 +40644,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-sces-00035-cht",
-      "title": "Kileak - The Blood",
-      "serials": [
-        "SCES-00035"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy, Infinite Ammo, Infinite Armor",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00035.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00035.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-kileak-the-blood-europe-japan-game-buster-cht",
       "title": "Kileak - The Blood",
       "serials": [
@@ -42230,22 +40720,6 @@
       "description": "Infinite Laser, Infinite Ammo, Infinite Rockets",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00170.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-00170.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
-    },
-    {
-      "id": "chtdb-cheats-sles-01878-cht",
-      "title": "Killer Loop",
-      "serials": [
-        "SLES-01878"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Have All Killer Loop Modes, Unlock All Ships & Tracks, Never Lose Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01878.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01878.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
@@ -42429,22 +40903,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 7
-    },
-    {
-      "id": "chtdb-cheats-scus-94205-cht",
-      "title": "King of Fighters '95, The",
-      "serials": [
-        "SCUS-94205"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Energy, P1 Needs 1 Round To Win, P2 No Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94205.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94205.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
     },
     {
       "id": "chtdb-cheats-slps-00351-cht",
@@ -43148,22 +41606,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-slus-00737-cht",
-      "title": "Knockout Kings",
-      "serials": [
-        "SLUS-00737"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Stamina, P1 Max Power, P2 No Power",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00737.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00737.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-knockout-kings-usa-gameshark-cht",
@@ -45054,23 +43496,6 @@
       "blockCount": 6
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-lego-rock-raiders-europe-xploder-cht",
-      "title": "LEGO Rock Raiders",
-      "serials": [
-        "SLUS-00937",
-        "SLES-01690"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Unendlich Zeit",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/LEGO%20Rock%20Raiders%20%28Europe%29%20%28Xploder%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/LEGO%20Rock%20Raiders%20%28Europe%29%20%28Xploder%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-lego-rock-raiders-usa-europe-game-buster-cht",
       "title": "LEGO Rock Raiders",
       "serials": [
@@ -45119,22 +43544,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 14
-    },
-    {
-      "id": "chtdb-cheats-slus-00760-cht",
-      "title": "Lemmings & Oh No! More Lemmings",
-      "serials": [
-        "SLUS-00760"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "1 Lemming To Complete Level, Infinite Time, Minimum Release Rate of 1",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00760.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00760.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 12
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-lemmings-oh-no-more-lemmings-usa-europe-game-buster-cht",
@@ -45217,22 +43626,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 13
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-lethal-enforcers-i-ii-usa-gameshark-cht",
-      "title": "Lethal Enforcers I & II",
-      "serials": [
-        "SLUS-00293"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Lives P1, Infinite Bullets P1, Infinite Lives P2",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Lethal%20Enforcers%20I%20_%20II%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Lethal%20Enforcers%20I%20_%20II%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 5
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-libero-grande-2-japan-game-buster-cht",
@@ -45572,22 +43965,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
-    },
-    {
-      "id": "chtdb-cheats-sles-00013-cht",
-      "title": "Loaded",
-      "serials": [
-        "SLES-00013"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Lives, P1 Infinite Ammo, P1 Infinite Guns",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00013.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00013.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 8
     },
     {
       "id": "chtdb-cheats-slus-00076-cht",
@@ -47248,22 +45625,6 @@
       "blockCount": 6
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-marble-master-usa-gameshark-cht",
-      "title": "Marble Master",
-      "serials": [
-        "SLUS-01471"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Quick Score Gain, Max Score",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Marble%20Master%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Marble%20Master%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
-    },
-    {
       "id": "chtdb-cheats-slps-01738-cht",
       "title": "Marby Baby Story",
       "serials": [
@@ -47637,23 +45998,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 57
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-marvel-super-heroes-vs-street-fighter-usa-europe-gameshark-cht",
-      "title": "Marvel Super Heroes vs. Street Fighter",
-      "serials": [
-        "SLUS-00793",
-        "SLES-01792"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Time, Infinite Combo Gauge P1, Empty Combo Gauge P1",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Marvel%20Super%20Heroes%20vs.%20Street%20Fighter%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Marvel%20Super%20Heroes%20vs.%20Street%20Fighter%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 11
     },
     {
       "id": "chtdb-cheats-slps-01915-cht",
@@ -48663,22 +47007,6 @@
       "blockCount": 10
     },
     {
-      "id": "chtdb-cheats-sces-01493-cht",
-      "title": "MediEvil",
-      "serials": [
-        "SCES-01493"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unendlich Energie, Unendlich Geld, Unendlich Lebensflaschen",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01493.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01493.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
-    },
-    {
       "id": "chtdb-cheats-sces-01495-cht",
       "title": "MediEvil",
       "serials": [
@@ -49080,22 +47408,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 23
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-mega-man-x3-europe-game-buster-cht",
-      "title": "Mega Man X3",
-      "serials": [
-        "SLES-00503"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite health, Bug Hole, Acid Rush",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Mega%20Man%20X3%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Mega%20Man%20X3%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 9
     },
     {
       "id": "chtdb-cheats-sles-01176-cht",
@@ -49856,22 +48168,6 @@
       "blockCount": 5
     },
     {
-      "id": "chtdb-cheats-sles-01507-cht",
-      "title": "Metal Gear Solid",
-      "serials": [
-        "SLES-01507"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unendlich Leben, Max Leben, Unendlich Luft",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01507.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01507.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 58
-    },
-    {
       "id": "chtdb-cheats-slus-00594-cht",
       "title": "Metal Gear Solid",
       "serials": [
@@ -49886,22 +48182,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 66
-    },
-    {
-      "id": "chtdb-cheats-slus-00594-e0562ca25bf7f417-cht",
-      "title": "Metal Gear Solid",
-      "serials": [
-        "SLUS-00594"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Never Reload, Infinite Health (Torture Scene), Max Life",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00594_E0562CA25BF7F417.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00594_E0562CA25BF7F417.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 63
     },
     {
       "id": "crashgg-chtdb-cheats-sles-01734-cht",
@@ -50458,22 +48738,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-sles-01921-cht",
-      "title": "Micro Maniacs",
-      "serials": [
-        "SLES-01921"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Lives, All Secret Options Selectable",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01921.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01921.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-micro-maniacs-europe-game-buster-cht",
       "title": "Micro Maniacs",
       "serials": [
@@ -50504,22 +48768,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 36
-    },
-    {
-      "id": "chtdb-cheats-sles-02499-cht",
-      "title": "Midnight in Vegas",
-      "serials": [
-        "SLES-02499"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Money, P2 Infinite Money, P3 Infinite Money",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02499.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02499.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-midnight-in-vegas-europe-game-buster-cht",
@@ -50956,22 +49204,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 14
-    },
-    {
-      "id": "chtdb-cheats-slus-01123-cht",
-      "title": "Miss Spider's Tea Party",
-      "serials": [
-        "SLUS-01123"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "All Invitations Received",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01123.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01123.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-miss-spider-s-tea-party-usa-gameshark-cht",
@@ -53213,23 +51445,6 @@
       "blockCount": 4
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-motorhead-usa-europe-game-buster-cht",
-      "title": "Motorhead",
-      "serials": [
-        "SLUS-00717",
-        "SLES-00556"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Finish 1st",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Motorhead%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Motorhead%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-motorhead-usa-europe-gameshark-cht",
       "title": "Motorhead",
       "serials": [
@@ -53578,22 +51793,6 @@
       "blockCount": 7
     },
     {
-      "id": "chtdb-cheats-sles-02353-cht",
-      "title": "MTV Sports - Snowboarding",
-      "serials": [
-        "SLES-02353"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "All qualified for challenge, Max overall challenge points, Start countdown with -10",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02353.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02353.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
       "id": "chtdb-cheats-slus-00990-cht",
       "title": "MTV Sports - Snowboarding",
       "serials": [
@@ -53708,22 +51907,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 34
-    },
-    {
-      "id": "chtdb-cheats-slus-01187-cht",
-      "title": "Mummy, The",
-      "serials": [
-        "SLUS-01187"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Infinite Ammo, Infinite Lives",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01187.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01187.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 13
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-mummy-the-usa-europe-gameshark-cht",
@@ -54179,22 +52362,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 6
-    },
-    {
-      "id": "chtdb-cheats-slus-00637-cht",
-      "title": "N2O - Nitrous Oxide",
-      "serials": [
-        "SLUS-00637"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Lives, P2 Infinite Lives, Driller Counter",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00637.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00637.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 10
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-n2o-nitrous-oxide-usa-gameshark-cht",
@@ -54982,22 +53149,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-slus-00374-cht",
-      "title": "NASCAR Racing",
-      "serials": [
-        "SLUS-00374"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Fuel, Always Have Good Left Rear Tire, Always Have Good Right Rear Tire",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00374.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00374.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-nascar-racing-usa-gameshark-cht",
       "title": "NASCAR Racing",
       "serials": [
@@ -55012,22 +53163,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 8
-    },
-    {
-      "id": "chtdb-cheats-slus-01068-cht",
-      "title": "NASCAR Rumble",
-      "serials": [
-        "SLUS-01068"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Enable All Difficulty Levels, Enable All Secret Cars, Enable Normal Tracks, Locales + Legend Drivers",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01068.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01068.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
     },
     {
       "id": "chtdb-patches-slus-01068-cht",
@@ -55092,22 +53227,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slus-01571-cht",
-      "title": "NASCAR Thunder 2004",
-      "serials": [
-        "SLUS-01571"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Always 1st Place",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01571.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01571.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-nascar-thunder-2004-usa-gameshark-cht",
@@ -57194,22 +55313,6 @@
       "blockCount": 14
     },
     {
-      "id": "chtdb-cheats-sles-02298-cht",
-      "title": "NHL Championship 2000",
-      "serials": [
-        "SLES-02298"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Max Stats With Select, Then Down",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02298.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02298.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-nhl-championship-2000-usa-europe-game-buster-cht",
       "title": "NHL Championship 2000",
       "serials": [
@@ -57669,22 +55772,6 @@
       "blockCount": 18
     },
     {
-      "id": "chtdb-cheats-sles-02523-cht",
-      "title": "Nickelodeon Rugrats - Studio Tour",
-      "serials": [
-        "SLES-02523"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Max Raptor-Riegel, Max SchlüSsel, Unendlich Zeit mit Select ein/mit Select+Hoch aus",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02523.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02523.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
       "id": "chtdb-cheats-sles-02912-cht",
       "title": "Nickelodeon Rugrats - Studio Tour",
       "serials": [
@@ -57899,22 +55986,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 21
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-nickelodeon-spongebob-squarepants-supersponge-usa-europe-gameshark-cht",
-      "title": "Nickelodeon SpongeBob SquarePants - SuperSponge",
-      "serials": [
-        "SLUS-01352"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Max Shell, Infinite Time, Infinite Lives",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Nickelodeon%20SpongeBob%20SquarePants%20-%20SuperSponge%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Nickelodeon%20SpongeBob%20SquarePants%20-%20SuperSponge%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slus-01047-cht",
@@ -58479,22 +56550,6 @@
       "blockCount": 6
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-no-fear-downhill-mountain-biking-europe-game-buster-cht",
-      "title": "No Fear Downhill Mountain Biking",
-      "serials": [
-        "SLES-00849"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Time 0:00:00/1st, Energy bar always full, Have all extra bike parts (ROM-Version 2.2 or higher required)",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/No%20Fear%20Downhill%20Mountain%20Biking%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/No%20Fear%20Downhill%20Mountain%20Biking%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 3
-    },
-    {
       "id": "chtdb-cheats-sles-01354-cht",
       "title": "No One Can Stop Mr. Domino",
       "serials": [
@@ -58851,22 +56906,6 @@
       "description": "Infinite Energy, Infinite Blue Ammo, Infinite Yellow Ammo",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01412.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01412.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
-      "id": "chtdb-cheats-slus-00698-cht",
-      "title": "O.D.T.",
-      "serials": [
-        "SLUS-00698"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Ammo, P1 Infinite Health, Infinite Experience",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00698.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00698.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 6
@@ -61720,22 +59759,6 @@
       "blockCount": 6
     },
     {
-      "id": "chtdb-cheats-sles-02061-cht",
-      "title": "PGA European Tour Golf",
-      "serials": [
-        "SLES-02061"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 always hole in one",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02061.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02061.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-pga-european-tour-golf-europe-game-buster-cht",
       "title": "PGA European Tour Golf",
       "serials": [
@@ -62095,22 +60118,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-pinobee-usa-europe-gameshark-cht",
-      "title": "Pinobee",
-      "serials": [
-        "SLUS-01494"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Time, Infinite Health, Low Times",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Pinobee%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Pinobee%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slps-01587-cht",
@@ -62489,22 +60496,6 @@
       "blockCount": 12
     },
     {
-      "id": "chtdb-cheats-slus-00653-cht",
-      "title": "Pocket Fighter",
-      "serials": [
-        "SLUS-00653"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Energy, P1 Infinite Strength, P2 No Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00653.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00653.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-pocket-fighter-world-game-buster-cht",
       "title": "Pocket Fighter",
       "serials": [
@@ -62798,22 +60789,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 6
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-pong-europe-game-buster-cht",
-      "title": "Pong",
-      "serials": [
-        "SLES-02020"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Have all gold beams, All powerups P1 ROM-Version 2.2 or higher required, P2 no points",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Pong%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Pong%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 5
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-pong-europe-gameshark-cht",
@@ -63424,22 +61399,6 @@
       "blockCount": 14
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-power-spike-pro-beach-volleyball-usa-gameshark-cht",
-      "title": "Power Spike - Pro Beach Volleyball",
-      "serials": [
-        "SLUS-01196"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Max Strength, Max Serve, Max Block",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Power%20Spike%20-%20Pro%20Beach%20Volleyball%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Power%20Spike%20-%20Pro%20Beach%20Volleyball%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 11
-    },
-    {
       "id": "chtdb-cheats-slus-01423-cht",
       "title": "Powerpuff Girls, The - Chemical X-Traction",
       "serials": [
@@ -63552,22 +61511,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 11
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-poy-poy-2-europe-game-buster-cht",
-      "title": "Poy Poy 2",
-      "serials": [
-        "SLES-01536"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "2 Sec Gametime, 65.535.000 Money, Unlimited Energy P1",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Poy%20Poy%202%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Poy%20Poy%202%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 8
     },
     {
       "id": "chtdb-cheats-sles-02292-cht",
@@ -63715,22 +61658,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 9
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-prince-naseem-boxing-europe-game-buster-cht",
-      "title": "Prince Naseem Boxing",
-      "serials": [
-        "SLES-00017"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Freeze round timer",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Prince%20Naseem%20Boxing%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Prince%20Naseem%20Boxing%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slps-01505-cht",
@@ -64008,22 +61935,6 @@
       "blockCount": 3
     },
     {
-      "id": "chtdb-cheats-slus-01260-cht",
-      "title": "Pro Pinball - Big Race USA",
-      "serials": [
-        "SLUS-01260"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Balls",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01260.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01260.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-pro-pinball-big-race-usa-usa-europe-game-buster-cht",
       "title": "Pro Pinball - Big Race USA",
       "serials": [
@@ -64058,22 +61969,6 @@
       "blockCount": 14
     },
     {
-      "id": "chtdb-cheats-sles-02466-cht",
-      "title": "Pro Pinball - Fantastic Journey",
-      "serials": [
-        "SLES-02466"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Balls, P2 Infinite Balls, P3 Infinite Balls",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02466.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02466.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-pro-pinball-fantastic-journey-usa-europe-game-buster-cht",
       "title": "Pro Pinball - Fantastic Journey",
       "serials": [
@@ -64105,22 +62000,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-sles-00606-cht",
-      "title": "Pro Pinball - Timeshock!",
-      "serials": [
-        "SLES-00606"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Balls",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00606.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00606.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slus-00639-cht",
@@ -64188,22 +62067,6 @@
       "blockCount": 7
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-pro-pinball-usa-gameshark-cht",
-      "title": "Pro-Pinball",
-      "serials": [
-        "SLUS-00371"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Balls, Maximum Bonus",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Pro-Pinball%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Pro-Pinball%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-professional-underground-league-of-pain-usa-gameshark-cht",
       "title": "Professional Underground League of Pain",
       "serials": [
@@ -64250,22 +62113,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 8
-    },
-    {
-      "id": "chtdb-cheats-slus-00045-cht",
-      "title": "Project Overkill",
-      "serials": [
-        "SLUS-00045"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite 9mm Shells, Infinite Health, Secret Characters",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00045.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00045.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-project-overkill-usa-europe-game-buster-cht",
@@ -64698,22 +62545,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slus-01371-cht",
-      "title": "Putter Golf",
-      "serials": [
-        "SLUS-01371"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Always One Shot Plater One",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01371.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01371.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-putter-golf-usa-gameshark-cht",
@@ -65523,22 +63354,6 @@
       "blockCount": 6
     },
     {
-      "id": "chtdb-cheats-slus-01461-cht",
-      "title": "Rageball",
-      "serials": [
-        "SLUS-01461"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Max Points, P1 No Points, P1 Max Coins",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01461.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01461.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-rageball-usa-europe-gameshark-cht",
       "title": "Rageball",
       "serials": [
@@ -66141,22 +63956,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-slus-00542-cht",
-      "title": "Rascal",
-      "serials": [
-        "SLUS-00542"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Infinite Lives, Invincibility",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00542.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00542.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 11
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-rascal-usa-europe-game-buster-cht",
@@ -66853,22 +64652,6 @@
       "description": "Infinite Points (Money), Always First (Press L2 & X)",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03068.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03068.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-slus-01285-cht",
-      "title": "RC de Go!",
-      "serials": [
-        "SLUS-01285"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Always Finish 1st, Infinite Money",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01285.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01285.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
@@ -67604,22 +65387,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 17
-    },
-    {
-      "id": "chtdb-cheats-sles-02274-cht",
-      "title": "Renegade Racers",
-      "serials": [
-        "SLES-02274"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unlock All Characters deactivate acter using it and save the game load that gamesave, go to the difficulty-modifier and press so often left, that the words easy, medium or hard are appearing. Then save again and all will be right., Finish 1st, Infinite Health",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02274.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02274.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
     },
     {
       "id": "chtdb-cheats-slus-01012-cht",
@@ -68592,22 +66359,6 @@
       "blockCount": 12
     },
     {
-      "id": "chtdb-cheats-sces-00001-cht",
-      "title": "Ridge Racer",
-      "serials": [
-        "SCES-00001"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Black Car, Infinite Time, More Speed",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00001.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00001.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 9
-    },
-    {
       "id": "chtdb-cheats-scus-94300-cht",
       "title": "Ridge Racer",
       "serials": [
@@ -69015,22 +66766,6 @@
       "blockCount": 1
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-risk-the-game-of-global-domination-usa-gameshark-cht",
-      "title": "Risk - The Game of Global Domination",
-      "serials": [
-        "SLUS-00616"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Press [Start] & [Select] For 100 Men",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Risk%20-%20The%20Game%20of%20Global%20Domination%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Risk%20-%20The%20Game%20of%20Global%20Domination%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
-    },
-    {
       "id": "chtdb-cheats-slps-01272-cht",
       "title": "Rittai Ninja Katsugeki - Tenchu",
       "serials": [
@@ -69429,22 +67164,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-sles-01158-cht",
-      "title": "Road Rash 3D",
-      "serials": [
-        "SLES-01158"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Unendlich Geld, Biker Durability, Unendlich Gesundheit",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01158.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01158.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
       "id": "chtdb-cheats-slus-00524-cht",
       "title": "Road Rash 3D",
       "serials": [
@@ -69691,22 +67410,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-sles-00539-cht",
-      "title": "Robotron X",
-      "serials": [
-        "SLES-00539"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00539.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00539.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slus-00252-cht",
@@ -70706,39 +68409,6 @@
       "blockCount": 15
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-s-c-a-r-s-usa-europe-gameshark-cht",
-      "title": "S.C.A.R.S.",
-      "serials": [
-        "SLUS-00692",
-        "SLES-01286"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Open Challenge Mode, Open Scorpion, Open Cobra",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/S.C.A.R.S.%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/S.C.A.R.S.%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 9
-    },
-    {
-      "id": "chtdb-cheats-sles-03286-cht",
-      "title": "Saban's Power Rangers - Lightspeed Rescue",
-      "serials": [
-        "SLES-03286"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "SuddenDeath enemies Use together with Invincibility-code. Don't collect any health-pickups, Invincibility, Lives don't decrease",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03286.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03286.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
       "id": "chtdb-cheats-slus-01114-cht",
       "title": "Saban's Power Rangers - Lightspeed Rescue",
       "serials": [
@@ -71305,22 +68975,6 @@
       "blockCount": 4
     },
     {
-      "id": "chtdb-cheats-slus-00505-cht",
-      "title": "San Francisco Rush - Extreme Racing",
-      "serials": [
-        "SLUS-00505"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, Always Place First, Max Speed",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00505.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00505.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-san-francisco-rush-extreme-racing-usa-europe-game-buster-cht",
       "title": "San Francisco Rush - Extreme Racing",
       "serials": [
@@ -71465,22 +69119,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 4
-    },
-    {
-      "id": "chtdb-cheats-sles-02919-cht",
-      "title": "Sanvein",
-      "serials": [
-        "SLES-02919"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, Max Energy, Max Attack Power (Press L1 & L2)",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02919.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02919.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-sanvein-europe-game-buster-cht",
@@ -72194,22 +69832,6 @@
       "blockCount": 4
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-shadow-gunner-the-robot-wars-europe-gameshark-cht",
-      "title": "Shadow Gunner - The Robot Wars",
-      "serials": [
-        "SLES-01359"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Health, Shoulder Weapon Upgrade",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Shadow%20Gunner%20-%20The%20Robot%20Wars%20%28Europe%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Shadow%20Gunner%20-%20The%20Robot%20Wars%20%28Europe%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
-    },
-    {
       "id": "chtdb-cheats-sces-02101-cht",
       "title": "Shadow Madness",
       "serials": [
@@ -72476,22 +70098,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 15
-    },
-    {
-      "id": "chtdb-cheats-slus-00863-cht",
-      "title": "Shadow Tower",
-      "serials": [
-        "SLUS-00863"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Duration All Equipped Items, Status Always Normal, Max HP",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00863.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00863.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-shadow-tower-usa-japan-gameshark-cht",
@@ -72773,25 +70379,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 11
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-shellshock-usa-europe-gameshark-diff-cht",
-      "title": "Shellshock",
-      "serials": [
-        "SLUS-00031",
-        "SLES-00026",
-        "SLES-00215",
-        "SLES-00216"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Invulnerable, Infinite money, Gun Never Overheats",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Shellshock%20%28USA%2C%20Europe%29%20%28GameShark%29%20%28diff%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Shellshock%20%28USA%2C%20Europe%29%20%28GameShark%29%20%28diff%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 10
     },
     {
       "id": "chtdb-cheats-slps-00486-cht",
@@ -74626,22 +72213,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-sles-00341-cht",
-      "title": "Skeleton Warriors",
-      "serials": [
-        "SLES-00341"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Lives, Infinite Crystals, Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00341.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00341.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-skeleton-warriors-usa-europe-game-buster-cht",
       "title": "Skeleton Warriors",
       "serials": [
@@ -74824,22 +72395,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-skydiving-extreme-usa-gameshark-cht",
-      "title": "Skydiving Extreme",
-      "serials": [
-        "SLUS-01392"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "P1 Height At Top, P1 Height At Bottom, P2 Height At Top",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Skydiving%20Extreme%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Skydiving%20Extreme%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slps-00246-cht",
@@ -75251,22 +72806,6 @@
       "blockCount": 9
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-smurf-racer-usa-gameshark-cht",
-      "title": "Smurf Racer!",
-      "serials": [
-        "SLUS-01359"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Missles, Everything Unlocked",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Smurf%20Racer%21%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Smurf%20Racer%21%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
-    },
-    {
       "id": "chtdb-cheats-sles-01749-cht",
       "title": "Smurfs, The",
       "serials": [
@@ -75462,22 +73001,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-snowboarding-usa-gameshark-cht",
-      "title": "Snowboarding",
-      "serials": [
-        "SLUS-01287"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Play As A Guy With A Mohawk",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Snowboarding%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Snowboarding%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slus-01519-cht",
@@ -76018,22 +73541,6 @@
       "blockCount": 13
     },
     {
-      "id": "chtdb-cheats-slus-00822-cht",
-      "title": "Soul of the Samurai",
-      "serials": [
-        "SLUS-00822"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite HP, Infinite MP, Infinite Health Kurenai",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00822.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00822.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-soul-of-the-samurai-usa-gameshark-cht",
       "title": "Soul of the Samurai",
       "serials": [
@@ -76501,23 +74008,6 @@
       "blockCount": 5
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-space-griffon-vf-9-usa-japan-game-buster-cht",
-      "title": "Space Griffon VF-9",
-      "serials": [
-        "SLUS-00153",
-        "SLPS-00012"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Flamethrower, Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Space%20Griffon%20VF-9%20%28USA%2C%20Japan%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Space%20Griffon%20VF-9%20%28USA%2C%20Japan%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-space-griffon-vf-9-usa-japan-gameshark-cht",
       "title": "Space Griffon VF-9",
       "serials": [
@@ -76812,22 +74302,6 @@
       "description": "Infinite Health, Infinite Ammo pistol",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03891.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03891.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-slus-01447-cht",
-      "title": "Spec Ops - Airborne Commando",
-      "serials": [
-        "SLUS-01447"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Infinite Run Power",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01447.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01447.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
@@ -77175,22 +74649,6 @@
       "blockCount": 6
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-speed-punks-usa-gameshark-cht",
-      "title": "Speed Punks",
-      "serials": [
-        "SCUS-94563"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Stop Clock, Infinite Speed Boost (On Pickup), Infinite Retries",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Speed%20Punks%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Speed%20Punks%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 5
-    },
-    {
       "id": "chtdb-cheats-slus-00613-cht",
       "title": "Speed Racer",
       "serials": [
@@ -77237,22 +74695,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
-    },
-    {
-      "id": "chtdb-cheats-slus-01218-cht",
-      "title": "Speedball 2100",
-      "serials": [
-        "SLUS-01218"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Have 999 Score, Infinite Money",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01218.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01218.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-speedball-2100-usa-europe-game-buster-cht",
@@ -77303,22 +74745,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-speedster-europe-game-buster-cht",
-      "title": "Speedster",
-      "serials": [
-        "SLES-00575"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Always 1st, Infinite Damage",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Speedster%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Speedster%20%28Europe%29%20%28Game%20Buster%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-spice-world-usa-europe-gameshark-cht",
@@ -77967,22 +75393,6 @@
       "blockCount": 12
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-spyro-2-gateway-to-glimmer-europe-gameshark-cht",
-      "title": "Spyro 2 - Gateway to Glimmer",
-      "serials": [
-        "SCES-02104"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Infinite Lives, Infinite Health, Have Fire Breath",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Spyro%202%20-%20Gateway%20to%20Glimmer%20%28Europe%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Spyro%202%20-%20Gateway%20to%20Glimmer%20%28Europe%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 4
-    },
-    {
       "id": "chtdb-cheats-scus-94425-cht",
       "title": "Spyro 2 - Ripto's Rage!",
       "serials": [
@@ -77997,22 +75407,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 125
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-spyro-2-ripto-s-rage-usa-cht",
-      "title": "Spyro 2 - Ripto's Rage!",
-      "serials": [
-        "SCUS-94425"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Widescreen 16-9",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Spyro%202%20-%20Ripto%27s%20Rage%21%20%28USA%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Spyro%202%20-%20Ripto%27s%20Rage%21%20%28USA%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-spyro-2-ripto-s-rage-usa-gameshark-cht",
@@ -78319,22 +75713,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 29
-    },
-    {
-      "id": "chtdb-cheats-sces-01707-cht",
-      "title": "Star Ixiom",
-      "serials": [
-        "SCES-01707"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy, Infinite Mini-Missiles, Sub-Weapon Doesn't Decrease",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01707.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01707.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slps-01680-cht",
@@ -79377,22 +76755,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-slus-00094-cht",
-      "title": "Starwinder - The Ultimate Space Race",
-      "serials": [
-        "SLUS-00094"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Standard Missiles, Infinite Stun Missiles, Infinite Heat Seeker Missiles",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00094.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00094.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-starwinder-the-ultimate-space-race-world-gameshark-cht",
       "title": "Starwinder - The Ultimate Space Race",
       "serials": [
@@ -79427,22 +76789,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-slus-00093-cht",
-      "title": "Steel Harbinger",
-      "serials": [
-        "SLUS-00093"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy, Infinite Money, Infinite Machine Gun Ammo",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00093.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00093.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 19
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-steel-harbinger-usa-europe-gameshark-cht",
       "title": "Steel Harbinger",
       "serials": [
@@ -79474,22 +76820,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 10
-    },
-    {
-      "id": "chtdb-cheats-scus-94902-cht",
-      "title": "Steel Reign",
-      "serials": [
-        "SCUS-94902"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Shield, Always have Infinite All Tanks Unlocked, Enable Auto Lock On",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94902.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94902.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-steel-reign-usa-europe-gameshark-cht",
@@ -79686,22 +77016,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 14
-    },
-    {
-      "id": "chtdb-cheats-slus-00197-cht",
-      "title": "Street Fighter Alpha - Warriors' Dreams",
-      "serials": [
-        "SLUS-00197"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Health, P2 No Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00197.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00197.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-street-fighter-alpha-warriors-dreams-usa-europe-gameshark-cht",
@@ -80182,22 +77496,6 @@
       "blockCount": 6
     },
     {
-      "id": "chtdb-cheats-sles-00296-cht",
-      "title": "Street Racer",
-      "serials": [
-        "SLES-00296"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Always First Place, Infinite Turbo, Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00296.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00296.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
-    },
-    {
       "id": "chtdb-cheats-slus-00099-cht",
       "title": "Street Racer",
       "serials": [
@@ -80472,22 +77770,6 @@
       "blockCount": 4
     },
     {
-      "id": "chtdb-cheats-slus-01163-cht",
-      "title": "Strider 2",
-      "serials": [
-        "SLUS-01163"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Boost, Enable Boost Option, Enable Hien Mode",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01163.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01163.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 9
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-strider-2-usa-europe-gameshark-cht",
       "title": "Strider 2",
       "serials": [
@@ -80648,22 +77930,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-slus-01337-cht",
-      "title": "Strikers 1945",
-      "serials": [
-        "SLUS-01337"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Lives, P1 Max Infinite Special, P2 Infinite Lives",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01337.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01337.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 4
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-strikers-1945-usa-japan-gameshark-cht",
@@ -81532,22 +78798,6 @@
       "blockCount": 6
     },
     {
-      "id": "libretro-ps1-cht-sony-playstation-supercross-circuit-usa-gameshark-cht",
-      "title": "SuperCross Circuit",
-      "serials": [
-        "SCUS-94453"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Stop Race Timer, 1st Place Freezer (Cheat Device 2.2 Or Higher Needed!)",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/SuperCross%20Circuit%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/SuperCross%20Circuit%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
-    },
-    {
       "id": "chtdb-cheats-slpm-86278-cht",
       "title": "SuperLite 1500 Series - Angolmois 99",
       "serials": [
@@ -81862,22 +79112,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 17
-    },
-    {
-      "id": "chtdb-cheats-sces-01910-cht",
-      "title": "Syphon Filter",
-      "serials": [
-        "SCES-01910"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "All levels unlocked, Max Health Base Bunker, Max Health Base Escape",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01910.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01910.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 22
     },
     {
       "id": "chtdb-cheats-sces-01911-cht",
@@ -83455,22 +80689,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-slus-01348-cht",
-      "title": "Tennis",
-      "serials": [
-        "SLUS-01348"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Max Wins, P2 Never Wins",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01348.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01348.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-tennis-usa-gameshark-cht",
       "title": "Tennis",
       "serials": [
@@ -83796,22 +81014,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 99
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-test-drive-le-mans-usa-gameshark-cht",
-      "title": "Test Drive Le Mans",
-      "serials": [
-        "SLUS-01077"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Car Never Overheats",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Test%20Drive%20Le%20Mans%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Test%20Drive%20Le%20Mans%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slus-00396-cht",
@@ -84368,22 +81570,6 @@
       "blockCount": 5
     },
     {
-      "id": "chtdb-cheats-slus-00935-cht",
-      "title": "Thrasher - Skate and Destroy",
-      "serials": [
-        "SLUS-00935"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, Max Score, Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00935.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00935.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 5
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-thrasher-skate-and-destroy-usa-europe-gameshark-cht",
       "title": "Thrasher - Skate and Destroy",
       "serials": [
@@ -84918,22 +82104,6 @@
       "blockCount": 4
     },
     {
-      "id": "chtdb-cheats-slus-00342-cht",
-      "title": "Time Commando",
-      "serials": [
-        "SLUS-00342"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Energy, Always Have 4 Batteries, Infinite Blue Chips",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00342.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00342.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 7
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-time-commando-world-gameshark-cht",
       "title": "Time Commando",
       "serials": [
@@ -85205,22 +82375,6 @@
       "blockCount": 3
     },
     {
-      "id": "chtdb-cheats-sces-01996-cht",
-      "title": "Tiny Toon Adventures - Buster and the Beanstalk",
-      "serials": [
-        "SCES-01996"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Invincibility",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01996.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01996.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
       "id": "chtdb-cheats-sces-01997-cht",
       "title": "Tiny Toon Adventures - Buster and the Beanstalk",
       "serials": [
@@ -85367,22 +82521,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 19
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-tnn-motorsports-hardcore-tr-usa-gameshark-cht",
-      "title": "TNN Motorsports HardCore TR",
-      "serials": [
-        "SLUS-00980"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Stop Race Timer, Have All Trucks (Arcade Mode)",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/TNN%20Motorsports%20HardCore%20TR%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/TNN%20Motorsports%20HardCore%20TR%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slps-00436-cht",
@@ -85868,22 +83006,6 @@
       "blockCount": 3
     },
     {
-      "id": "chtdb-cheats-sles-01136-cht",
-      "title": "Tom Clancy's Rainbow Six",
-      "serials": [
-        "SLES-01136"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, Infinite Health, Infinite Grenades/Ammo nearly for all weapons",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01136.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01136.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 10
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-tom-clancy-s-rainbow-six-usa-europe-game-buster-cht",
       "title": "Tom Clancy's Rainbow Six",
       "serials": [
@@ -85980,22 +83102,6 @@
       "description": "Infinite Health All - On (Press L1 & Select), Invincibility - On (Press R1 & Up Pad 2), Infinite Ammo all guns",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02696.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02696.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slus-01108-cht",
-      "title": "Tom Clancy's Rainbow Six - Rogue Spear",
-      "serials": [
-        "SLUS-01108"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health, Infinite Ammo, Unlock All Levels (Save Game)",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01108.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01108.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
@@ -88405,22 +85511,6 @@
       "blockCount": 86
     },
     {
-      "id": "chtdb-cheats-scus-94560-cht",
-      "title": "Twisted Metal 4",
-      "serials": [
-        "SCUS-94560"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Access All Characters, P1 Infinite Lives, Enable God Mode",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94560.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94560.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 12
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-twisted-metal-4-usa-gameshark-cht",
       "title": "Twisted Metal 4",
       "serials": [
@@ -89480,22 +86570,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 16
-    },
-    {
-      "id": "chtdb-cheats-slus-01138-cht",
-      "title": "Vampire Hunter D",
-      "serials": [
-        "SLUS-01138"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite HP, Infinite VP, Infinite Left Hand Power",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01138.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01138.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 39
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-vampire-hunter-d-world-gameshark-cht",
@@ -91566,22 +88640,6 @@
       "blockCount": 2
     },
     {
-      "id": "chtdb-cheats-slus-01413-cht",
-      "title": "Weakest Link, The",
-      "serials": [
-        "SLUS-01413"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Time, Max Money",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01413.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01413.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-weakest-link-the-usa-europe-gameshark-cht",
       "title": "Weakest Link, The",
       "serials": [
@@ -91695,22 +88753,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-slus-00683-cht",
-      "title": "Wheel of Fortune",
-      "serials": [
-        "SLUS-00683"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Lots Of Money, P1 Infinite Free Spins",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00683.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00683.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-wheel-of-fortune-usa-gameshark-cht",
       "title": "Wheel of Fortune",
       "serials": [
@@ -91807,22 +88849,6 @@
       "blockCount": 5
     },
     {
-      "id": "chtdb-cheats-scus-94567-cht",
-      "title": "Who Wants to Be a Millionaire - 2nd Edition",
-      "serials": [
-        "SCUS-94567"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Start At Million $ Question, Infinite 50/50, Infinite Ask The Audience",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94567.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94567.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
-    },
-    {
       "id": "chtdb-cheats-sles-03589-cht",
       "title": "Who Wants to Be a Millionaire - 2nd Edition",
       "serials": [
@@ -91854,22 +88880,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 7
-    },
-    {
-      "id": "chtdb-cheats-scus-94644-cht",
-      "title": "Who Wants to Be a Millionaire - 3rd Edition",
-      "serials": [
-        "SCUS-94644"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Start At Million $ Question, Infinite 50/50, Infinite Ask The Audience",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94644.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94644.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 6
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-who-wants-to-be-a-millionaire-3rd-edition-usa-gameshark-cht",
@@ -93314,22 +90324,6 @@
       "blockCount": 10
     },
     {
-      "id": "chtdb-cheats-slus-00336-cht",
-      "title": "Worms",
-      "serials": [
-        "SLUS-00336"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Energy Worm 1, P1 Infinite Energy Worm 2, P1 Infinite Energy Worm 3",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00336.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00336.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 11
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-worms-usa-europe-gameshark-cht",
       "title": "Worms",
       "serials": [
@@ -93743,22 +90737,6 @@
       "blockCount": 28
     },
     {
-      "id": "chtdb-cheats-slus-00246-cht",
-      "title": "WWF In Your House",
-      "serials": [
-        "SLUS-00246"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Energy, P2 No Energy, P1 Needs 1 Match to Win",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00246.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00246.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-wwf-in-your-house-usa-europe-gameshark-cht",
       "title": "WWF In Your House",
       "serials": [
@@ -93907,38 +90885,6 @@
       "blockCount": 5
     },
     {
-      "id": "chtdb-cheats-sles-00103-cht",
-      "title": "WWF WrestleMania - The Arcade Game",
-      "serials": [
-        "SLES-00103"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Energy, P2 No Energy, P2 Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00103.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00103.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 3
-    },
-    {
-      "id": "chtdb-cheats-slus-00013-cht",
-      "title": "WWF WrestleMania - The Arcade Game",
-      "serials": [
-        "SLUS-00013"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 Infinite Energy, P1 No Energy, P2 Infinite Energy",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00013.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00013.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 8
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-wwf-wrestlemania-the-arcade-game-usa-europe-gameshark-cht",
       "title": "WWF WrestleMania - The Arcade Game",
       "serials": [
@@ -93989,24 +90935,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 5
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-x-games-pro-boarder-world-gameshark-cht",
-      "title": "X Games Pro Boarder",
-      "serials": [
-        "SLUS-00704",
-        "SCES-01556",
-        "SLPS-01944"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Enable Circuit Mode",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/X%20Games%20Pro%20Boarder%20%28World%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/X%20Games%20Pro%20Boarder%20%28World%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-x-games-pro-boarder-world-gameshark-diff-cht",
@@ -94741,22 +91669,6 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 6
-    },
-    {
-      "id": "libretro-ps1-cht-sony-playstation-xs-junior-league-dodgeball-usa-gameshark-cht",
-      "title": "XS Junior League Dodgeball",
-      "serials": [
-        "SLUS-01560"
-      ],
-      "authors": [
-        "libretro-database contributors"
-      ],
-      "description": "Start of Final Round",
-      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/XS%20Junior%20League%20Dodgeball%20%28USA%29%20%28GameShark%29.cht",
-      "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/XS%20Junior%20League%20Dodgeball%20%28USA%29%20%28GameShark%29.cht",
-      "sourceName": "libretro PlayStation 1 Cheats",
-      "license": "CC-BY-SA-4.0",
-      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sles-04095-cht",

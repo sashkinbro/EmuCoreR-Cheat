@@ -204,18 +204,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/A-Train - Trains, Power, Money (USA) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 98,
-      "sha256": "CE3FD85D3068B155BFC75C7D1CB59DA62DF9B248DF485E8E9B6B92523AE38965",
-      "serials": [
-        "SLUS-00003"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/A-Train - Trains, Power, Money (USA) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -2076,18 +2064,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Beatmania (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 168,
-      "sha256": "628BC53D0F1DC6D302649232324CAB08A3DA2F971F313E071534773AF8F7A7EF",
-      "serials": [
-        "SLES-02096"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Beatmania (Europe) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -2097,18 +2073,6 @@
         "SLES-02096"
       ],
       "blockCount": 8
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Bedlam (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 385,
-      "sha256": "D23B55AF48CA353114DDF4AFE2334ABFB1802F341C5E9873BFE4239B1FDC11C8",
-      "serials": [
-        "SLES-00334"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "generated",
@@ -2262,18 +2226,6 @@
         "SLPM-86123"
       ],
       "blockCount": 3
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Black Bass with Blue Marlin (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 262,
-      "sha256": "37FE2ED4F9AA944C9EA08918BD6A1F9036983D8AA9DA7208D537D8E385CCF871",
-      "serials": [
-        "SLUS-00648"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "generated",
@@ -2773,18 +2725,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Brahma Force - The Assault on Beltlogger 9 (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 5524,
-      "sha256": "D80785DF5D049B4F39ABDAA5410B46990EDC65A95710193BF7E277F18C8B2515",
-      "serials": [
-        "SLUS-00444"
-      ],
-      "blockCount": 58
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Bratz - Dress Up, Get Down and Be a Bratz Superstar! (USA, Europe) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -2856,18 +2796,6 @@
         "SLPM-86720"
       ],
       "blockCount": 7
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Breath of Fire IV (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 509,
-      "sha256": "1DECE1D58EEC508D7AF034FE7937D99B99BB267FF0AC2E5D6609644E7C1A8174",
-      "serials": [
-        "SLUS-01324"
-      ],
-      "blockCount": 5
     },
     {
       "kind": "generated",
@@ -3322,18 +3250,6 @@
         "SLES-01363"
       ],
       "blockCount": 1
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/CART World Series (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 271,
-      "sha256": "8B1A031CA04A76033BC218BD223C6E57FB8DD10CE0CD09106C75802FBF054DA4",
-      "serials": [
-        "SCUS-94416"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "generated",
@@ -5008,18 +4924,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Disney's Lilo _ Stitch (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 354,
-      "sha256": "6004A421AB04F9B02720C2CC3C7F497010124FC83177DEEFAF6CDA0F563340A6",
-      "serials": [
-        "SCUS-94646"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Disney's Pooh's Party Game - In Search of the Treasure (USA) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -5219,18 +5123,6 @@
         "SLPS-00804"
       ],
       "blockCount": 17
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Divide, The - Enemies Within (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 300,
-      "sha256": "FD08C77D75D370E9DA787DAF6F7395EFF08A3691E7311C5B67E4633C1ED6E1CF",
-      "serials": [
-        "SLUS-00317"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "generated",
@@ -5611,18 +5503,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/ESPN MLS Gamenight (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 745,
-      "sha256": "5F9C3D44A29984EFC1B20BE2B2CA45FD3FC1AC6CB83EBCC3402F4819BE46EFB8",
-      "serials": [
-        "SLUS-01186"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Eagle One - Harrier Attack (USA, Europe) (Game Buster).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -5716,18 +5596,6 @@
         "SLPS-01008"
       ],
       "blockCount": 9
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Elemental Gearbolt (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 879,
-      "sha256": "3E3C7241CCCF90707A8F2F21DFB201CDD15B8CED667EEFD9DAE9DBE84D4B22FF",
-      "serials": [
-        "SLUS-00654"
-      ],
-      "blockCount": 10
     },
     {
       "kind": "generated",
@@ -5959,18 +5827,6 @@
         "SLUS-01075"
       ],
       "blockCount": 83
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Explosive Racing (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 181,
-      "sha256": "EB7B0B938B0319559B65E093ED18E6F7D1CF6536F55BEDED79649C5D4DA569DF",
-      "serials": [
-        "SLES-00716"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "generated",
@@ -6311,19 +6167,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/FIFA Soccer 96 (USA, Europe) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 273,
-      "sha256": "40E964136846BE901BC9AC75FCC9F7F6056E25E12CEE59BA98DB38A4CF88D7C9",
-      "serials": [
-        "SLUS-00038",
-        "SLES-00116"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/FIFA World Cup 98 - France 98 Soushuuhen (Japan) (Game Buster).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -6331,18 +6174,6 @@
       "sha256": "969D5A7B61D6C4D86E80629FE91134B1202E2513FE988EBC2DF4F76F4E6E60E4",
       "serials": [],
       "blockCount": 4
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/FOX Sports Golf '99 (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 291,
-      "sha256": "0FA36FC216F85C68511F787BEF48E182CC7ECEC47C73DF715CB69FE2164685F8",
-      "serials": [
-        "SLUS-00636"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "generated",
@@ -7017,18 +6848,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Fisherman's Bait - Bass Challenge (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 460,
-      "sha256": "14270B9607DBDCF976DDB7BE81F3A8DB3744C2BE7928137C5B72D1B63BDED76F",
-      "serials": [
-        "SLES-02085"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Fisherman's Bait 2 - Big Ol' Bass (USA, Europe) (Game Buster).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -7222,21 +7041,6 @@
         "SCES-02779"
       ],
       "blockCount": 5
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Formula One 2001 (Europe) (Game Buster) (diff).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 222,
-      "sha256": "800E0EE5C7AACC638F22D1B49070189978DC1A2A671A129988FDFE7B02EE1437",
-      "serials": [
-        "SCES-03404",
-        "SCES-03423",
-        "SCES-03424",
-        "SCES-03524"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "generated",
@@ -8481,18 +8285,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Hardcore 4x4 (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 113,
-      "sha256": "633F7B4228B343E52D60BE6FD2AF7EA03A8887908233E21612D7BE3CFC7F1B86",
-      "serials": [
-        "SLES-00261"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Hardcore 4x4 (Europe) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -8922,18 +8714,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/IHRA Drag Racing (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 561,
-      "sha256": "5B91C8B285CF84698D6BAFC0A41C2EF2F4D7BB966F342BC0EB35F11079858C04",
-      "serials": [
-        "SLUS-01097"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/ISS Pro Evolution (USA, Europe) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -8959,18 +8739,6 @@
         "SLES-00746"
       ],
       "blockCount": 33
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Imadoki no Vampire - Bloody Bride (Japan) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 742,
-      "sha256": "8E73AAC3ACD06F3FAE00864EDBCB922803BCD4DA779F86242639178B3F8204C8",
-      "serials": [
-        "SLPS-00526"
-      ],
-      "blockCount": 8
     },
     {
       "kind": "generated",
@@ -9518,18 +9286,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Jet Moto (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 2376,
-      "sha256": "C851704EE6A344B8D481341C8825313AE9364240295C492CFB7B040550D5D11D",
-      "serials": [
-        "SCUS-94309"
-      ],
-      "blockCount": 19
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Jet Moto 2 (USA) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -9539,30 +9295,6 @@
         "SCUS-94167"
       ],
       "blockCount": 29
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Jet Moto 3 (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 1009,
-      "sha256": "E44F3C1C8191EF65EB97D0725708FF1E9937034462C978D63C24015C21B7B4A7",
-      "serials": [
-        "SCUS-94555"
-      ],
-      "blockCount": 5
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Jet Rider 2 (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 1464,
-      "sha256": "433AD94A821561E1A0C3AB6340D6F3B5ACB11B2DB925D8B8042DC9342AB24E33",
-      "serials": [
-        "SCES-01045"
-      ],
-      "blockCount": 14
     },
     {
       "kind": "generated",
@@ -9690,20 +9422,6 @@
         "SLUS-01383"
       ],
       "blockCount": 6
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Jumping Flash! (World) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 730,
-      "sha256": "5B3C399EDCF9DAD6F8695D83EEECB7D639F1F0FAF23645A313C9A915178FDD7F",
-      "serials": [
-        "SCUS-94103",
-        "SCES-00003",
-        "SCPS-10022"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "generated",
@@ -10325,19 +10043,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/LEGO Rock Raiders (Europe) (Xploder).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 685,
-      "sha256": "4315FF7FCCE9A854DB3857B70B4FA057AE0A1D4D84739A456004A731EAE5BF50",
-      "serials": [
-        "SLUS-00937",
-        "SLES-01690"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/LEGO Rock Raiders (USA, Europe) (Game Buster).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -10544,18 +10249,6 @@
         "SLUS-00293"
       ],
       "blockCount": 13
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Lethal Enforcers I _ II (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 456,
-      "sha256": "2027C7E3291344BF572626F626F475E0FB20DD05364521714C617F6320CE4601",
-      "serials": [
-        "SLUS-00293"
-      ],
-      "blockCount": 5
     },
     {
       "kind": "generated",
@@ -11241,18 +10934,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Marble Master (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 194,
-      "sha256": "33208D02D6DA9361A8A9D89508DF2FCCFD2390B81278BA61227F14953AB8CC63",
-      "serials": [
-        "SLUS-01471"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Martian Gothic - Unification (USA, Europe) (Game Buster).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -11317,19 +10998,6 @@
         "SLES-01792"
       ],
       "blockCount": 57
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Marvel Super Heroes vs. Street Fighter (USA, Europe) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 1314,
-      "sha256": "42A478068CD24F8227E2A6A82CDDEF275F7C1696A485572B20097B90CD437564",
-      "serials": [
-        "SLUS-00793",
-        "SLES-01792"
-      ],
-      "blockCount": 11
     },
     {
       "kind": "generated",
@@ -11695,18 +11363,6 @@
         "SLES-03556"
       ],
       "blockCount": 15
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Mega Man X3 (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 761,
-      "sha256": "D792D5302C9917F2216F94A094E31301658965451C97A5558DDCCB75DB03C019",
-      "serials": [
-        "SLES-00503"
-      ],
-      "blockCount": 9
     },
     {
       "kind": "generated",
@@ -12899,19 +12555,6 @@
         "SCPS-10019"
       ],
       "blockCount": 5
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Motorhead (USA, Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 301,
-      "sha256": "B8EFBC5BFF14D68147C631A40C211930C079FDF0B3C04B085A801E439CF9AD6D",
-      "serials": [
-        "SLUS-00717",
-        "SLES-00556"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "generated",
@@ -14631,18 +14274,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Nickelodeon SpongeBob SquarePants - SuperSponge (USA, Europe) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 348,
-      "sha256": "C70728DAC02E5A221D590C52E043FBF6FF11C0DB85B764E2C86408B760EF59F6",
-      "serials": [
-        "SLUS-01352"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Nicktoons Racing (USA, Europe) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -14754,18 +14385,6 @@
         "SLUS-01000"
       ],
       "blockCount": 15
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/No Fear Downhill Mountain Biking (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 424,
-      "sha256": "C4FAD2A34826D51D49E6EF6E9DD463C83DBC1511DCBB2B2602EDD039420836CA",
-      "serials": [
-        "SLES-00849"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "generated",
@@ -15666,18 +15285,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Pinobee (USA, Europe) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 346,
-      "sha256": "7A47C01C07C0378439FAA694E651E5916BD1A859D33BD1F14B6C90189745091B",
-      "serials": [
-        "SLUS-01494"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Pipe Dreams 3D (USA) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -15832,18 +15439,6 @@
         "SLUS-01033"
       ],
       "blockCount": 27
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Pong (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 903,
-      "sha256": "D3D003477D2DCD0BEAFD26DEC547B120C5F89219739566FD35129A818F87FAA0",
-      "serials": [
-        "SLES-02020"
-      ],
-      "blockCount": 5
     },
     {
       "kind": "generated",
@@ -16017,18 +15612,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Power Spike - Pro Beach Volleyball (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 1258,
-      "sha256": "86FB1253BF01E32E62BBDB28DDD36ADAE70DDC55F028C5344BC7F69B69258F40",
-      "serials": [
-        "SLUS-01196"
-      ],
-      "blockCount": 11
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Powerpuff Girls, The - Chemical X-Traction (USA, Europe) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -16050,18 +15633,6 @@
       "serials": [
         "SLUS-00486",
         "SLES-00785"
-      ],
-      "blockCount": 8
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Poy Poy 2 (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 786,
-      "sha256": "1C6CFC86A9E9716BC54B1CFBD4070E681473302FE9F22950D924CEAA38544FAD",
-      "serials": [
-        "SLES-01536"
       ],
       "blockCount": 8
     },
@@ -16103,18 +15674,6 @@
         "SLPS-00543"
       ],
       "blockCount": 5
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Prince Naseem Boxing (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 102,
-      "sha256": "204A21713A1476149155DC7A6FDDDCA2172B01B7F694C1F90F445DD1239E7228",
-      "serials": [
-        "SLES-00017"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "generated",
@@ -16218,18 +15777,6 @@
         "SLES-00606"
       ],
       "blockCount": 3
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Pro-Pinball (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 182,
-      "sha256": "4EC6FF2AF2C7EE06C9DBAE40FA55DD611F1BE360ACB358A7281848715273F62E",
-      "serials": [
-        "SLUS-00371"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "generated",
@@ -17574,18 +17121,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Risk - The Game of Global Domination (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 134,
-      "sha256": "A0DBB0B7130B501BB12F03097F89F06603CE35C9D24C233A6892C39D466481BE",
-      "serials": [
-        "SLUS-00616"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Rival Schools - United by Fate (Evolution) (USA, Europe) (Game Buster) (diff).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -18013,19 +17548,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/S.C.A.R.S. (USA, Europe) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 781,
-      "sha256": "347707058872A4959E820083AC0A731B9AF01B2588887E8C55122D802167C5E8",
-      "serials": [
-        "SLUS-00692",
-        "SLES-01286"
-      ],
-      "blockCount": 9
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Saban's Power Rangers - Lightspeed Rescue (USA, Europe) (Game Buster).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -18317,18 +17839,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Shadow Gunner - The Robot Wars (Europe) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 383,
-      "sha256": "A55FA42741541DC556A3DCD2E039A1F1BD0EA37231854B5DBAE70571921543AA",
-      "serials": [
-        "SLES-01359"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Shadow Madness (USA, Europe) (Game Buster).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -18492,21 +18002,6 @@
         "SLES-00216"
       ],
       "blockCount": 11
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Shellshock (USA, Europe) (GameShark) (diff).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 885,
-      "sha256": "E93B6798F4EFED579DDBD2C96AF08FF21150830F7506AB18A4EC629CCF7FCB28",
-      "serials": [
-        "SLUS-00031",
-        "SLES-00026",
-        "SLES-00215",
-        "SLES-00216"
-      ],
-      "blockCount": 10
     },
     {
       "kind": "generated",
@@ -18761,18 +18256,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Skydiving Extreme (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 367,
-      "sha256": "03B25663B61C53E196FBE415D26B3207E44F3F0456D6E3B2DC909C3F8E1D5DDC",
-      "serials": [
-        "SLUS-01392"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Slamscape (USA, Europe) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -18854,18 +18337,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Smurf Racer! (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 190,
-      "sha256": "B359EEFDA0CBA53D9A0A4A451ABAC25619BDE50FCF2DF5C07C493B600D9D6BC0",
-      "serials": [
-        "SLUS-01359"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Smurfs, The (USA, Europe) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -18902,18 +18373,6 @@
         "SLES-02763"
       ],
       "blockCount": 4
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Snowboarding (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 111,
-      "sha256": "4851762A6CC3C122AAB103544E43953719A2223A170361250D303B0888FF91EE",
-      "serials": [
-        "SLUS-01287"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "generated",
@@ -19138,19 +18597,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Space Griffon VF-9 (USA, Japan) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 205,
-      "sha256": "E403D1F723609E8AE37241B45A4890F9C497D566846F6F88F7448DDE53DC9054",
-      "serials": [
-        "SLUS-00153",
-        "SLPS-00012"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Space Griffon VF-9 (USA, Japan) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -19336,18 +18782,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Speed Punks (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 558,
-      "sha256": "A976B8812B8A387A19BF44D0C124970DA888C5FC8EB641947FF681274A5A05DF",
-      "serials": [
-        "SCUS-94563"
-      ],
-      "blockCount": 5
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Speed Racer (USA) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -19383,18 +18817,6 @@
         "SLES-02782"
       ],
       "blockCount": 16
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Speedster (Europe) (Game Buster).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 194,
-      "sha256": "7516807DE6B01CE423D07E7B044C501FD76B1507608043EC2E9C67293E4BC6F1",
-      "serials": [
-        "SLES-00575"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "generated",
@@ -19640,18 +19062,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Spyro 2 - Gateway to Glimmer (Europe) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 376,
-      "sha256": "A9537D315CBB93C4076D4D313CF3C0F7CDE8018E180F7D8834924A4741CBD019",
-      "serials": [
-        "SCES-02104"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Spyro 2 - Ripto's Rage! (USA) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -19661,18 +19071,6 @@
         "SCUS-94425"
       ],
       "blockCount": 50
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Spyro 2 - Ripto's Rage! (USA).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 369,
-      "sha256": "3C17873B1FDFFA825A6AAEE4C418FBF3BCC6988AA5DD1D982475230EAD232332",
-      "serials": [
-        "SCUS-94425"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "generated",
@@ -20422,18 +19820,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/SuperCross Circuit (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 266,
-      "sha256": "C75D7144E30185615A51A471869FC7D44F11035D18AD31445C10D04D6E0C6B23",
-      "serials": [
-        "SCUS-94453"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/Superstar Dance Club - -1 Hits!!! (USA, Europe) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -20570,18 +19956,6 @@
         "SLUS-00813"
       ],
       "blockCount": 51
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/TNN Motorsports HardCore TR (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 301,
-      "sha256": "A099049716173D44E9936C8CFF4088380840A6BF595FF3D9DD13012237BBEC83",
-      "serials": [
-        "SLUS-00980"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "generated",
@@ -20818,18 +20192,6 @@
         "SLES-02752"
       ],
       "blockCount": 4
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/Test Drive Le Mans (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 173,
-      "sha256": "091F65355B7E4D9313D9F51D264E3F8720F6D8C1299241665F6B63B300E9EA79",
-      "serials": [
-        "SLUS-01077"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "generated",
@@ -22722,20 +22084,6 @@
     },
     {
       "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/X Games Pro Boarder (World) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 103,
-      "sha256": "3153128C8BA2EACC5DA35F6B1C3F4BDE4CD94F6BF71D56AC073943C2245B3AA6",
-      "serials": [
-        "SLUS-00704",
-        "SCES-01556",
-        "SLPS-01944"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "generated",
       "path": "files/libretro-ps1/cht/Sony - PlayStation/X-Bladez - Inline Skater (USA, Europe) (GameShark).cht",
       "source": "libretro/libretro-database",
       "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
@@ -22875,18 +22223,6 @@
         "SLPS-00766"
       ],
       "blockCount": 8
-    },
-    {
-      "kind": "generated",
-      "path": "files/libretro-ps1/cht/Sony - PlayStation/XS Junior League Dodgeball (USA) (GameShark).cht",
-      "source": "libretro/libretro-database",
-      "revision": "ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c",
-      "sizeBytes": 104,
-      "sha256": "B9A4EF821FE4617CEB3A3573EF76DEA4DA2D4B593EFB8C5989C0EDCE9A4CF29E",
-      "serials": [
-        "SLUS-01560"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "generated",
@@ -23413,18 +22749,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCES-00001.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 750,
-      "sha256": "DE23278DC3025D0064287FEAAEEEF4E5FCEF2181F52D89ABFA2CE71A5EA61A2A",
-      "serials": [
-        "SCES-00001"
-      ],
-      "blockCount": 9
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCES-00002.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -23497,18 +22821,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCES-00009.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1073,
-      "sha256": "AFFB19AAD194CA6B330DBED97E13F050B6033397E84B60E13DD24BF16BD4582E",
-      "serials": [
-        "SCES-00009"
-      ],
-      "blockCount": 13
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCES-00010.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -23540,18 +22852,6 @@
       "sha256": "BA09338309A76F89E91260C4BF09AD8B8CCA2FC7CD9881087EEF15DCDB80C277",
       "serials": [
         "SCES-00034"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SCES-00035.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 269,
-      "sha256": "4CD0DAD12C50A671804137EFBEFFBAC25D2200BD6085233247CF9D975898E0CE",
-      "serials": [
-        "SCES-00035"
       ],
       "blockCount": 3
     },
@@ -23734,18 +23034,6 @@
         "SCES-00268"
       ],
       "blockCount": 6
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SCES-00269.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 235,
-      "sha256": "BDEE795E11DF24F09A6E789F017CB967DEE06CB3FB3E7F6003CB4E118B098B1F",
-      "serials": [
-        "SCES-00269"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",
@@ -24001,18 +23289,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCES-00700.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1411,
-      "sha256": "7C12ED2F08D4D7BC93EE8050F82FC27D983BDD4F9B04F1E8D046CDA519DF54FC",
-      "serials": [
-        "SCES-00700"
-      ],
-      "blockCount": 19
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCES-00702.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -24166,18 +23442,6 @@
         "SCES-00891"
       ],
       "blockCount": 1
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SCES-00893.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 382,
-      "sha256": "B5CDFA87DBBD2B5C2BF96D6960B335D0D7842FDC03558728BBBC2664FBA8E402",
-      "serials": [
-        "SCES-00893"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "external",
@@ -24649,18 +23913,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCES-01443.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 396,
-      "sha256": "A6B7EA3AC0ABB0243C1B2DDF766C1FF43F2949A1369C9C57B3822BCB78BB4225",
-      "serials": [
-        "SCES-01443"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCES-01444.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -24694,18 +23946,6 @@
         "SCES-01492"
       ],
       "blockCount": 10
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SCES-01493.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 432,
-      "sha256": "B17FAD70A54A9715CFDA0F4BD2E759B02FD1C4806D69C6EF591D061A9ACD983A",
-      "serials": [
-        "SCES-01493"
-      ],
-      "blockCount": 5
     },
     {
       "kind": "external",
@@ -24877,18 +24117,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCES-01707.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 357,
-      "sha256": "169AC6928D91BFE497CD435C715B19232485B5C834B0610692FB4EF787DB79BF",
-      "serials": [
-        "SCES-01707"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCES-01752.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -24994,18 +24222,6 @@
         "SCES-01909"
       ],
       "blockCount": 13
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SCES-01910.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1935,
-      "sha256": "A9A4778A82360FD3FA8CE7D83D2AD8D9C9913F27AF528DE439FBEA0ADA0C70F4",
-      "serials": [
-        "SCES-01910"
-      ],
-      "blockCount": 22
     },
     {
       "kind": "external",
@@ -25129,18 +24345,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCES-01996.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 235,
-      "sha256": "BD4E39BA1FE900686A215E7BF08A1FFC490791CE5AC1F68B9C14544230A22464",
-      "serials": [
-        "SCES-01996"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCES-01997.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -25198,18 +24402,6 @@
         "SCES-02060"
       ],
       "blockCount": 27
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SCES-02066.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 758,
-      "sha256": "32F1233974811DA6ABDAF7C87A5434E9F302E891678429429BFC7E447F7F037E",
-      "serials": [
-        "SCES-02066"
-      ],
-      "blockCount": 6
     },
     {
       "kind": "external",
@@ -27697,18 +26889,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCUS-94205.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 351,
-      "sha256": "F8B20819FFBC3BA21451068697FA2108FCF3D73E93B82CC3C773A739B330BF86",
-      "serials": [
-        "SCUS-94205"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCUS-94206.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -27853,18 +27033,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCUS-94251.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 651,
-      "sha256": "7F1DBB88AA91CD2D6C78624C38A9C5474610807398F31AA71E3767E63ADA5A7B",
-      "serials": [
-        "SCUS-94251"
-      ],
-      "blockCount": 7
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCUS-94254.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -27874,18 +27042,6 @@
         "SCUS-94254"
       ],
       "blockCount": 30
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SCUS-94263.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1040,
-      "sha256": "8B0B2BE8AC13E355FFB526365DBE455011FDD1FADD0B5869D34A9E563BBADEA3",
-      "serials": [
-        "SCUS-94263"
-      ],
-      "blockCount": 10
     },
     {
       "kind": "external",
@@ -28501,18 +27657,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCUS-94560.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1190,
-      "sha256": "002B870D93FF1216E3ADA96184BD3C30E725E655EFD01DBCD939780E422D8D45",
-      "serials": [
-        "SCUS-94560"
-      ],
-      "blockCount": 12
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCUS-94563.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -28537,18 +27681,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCUS-94567.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 704,
-      "sha256": "EC9113D6967AA0D6C3338D5EF454C8B9A21FD5573DF3ADBEB9D32717ECB0BFF1",
-      "serials": [
-        "SCUS-94567"
-      ],
-      "blockCount": 6
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCUS-94568.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -28570,18 +27702,6 @@
         "SCUS-94569"
       ],
       "blockCount": 8
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SCUS-94571.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 342,
-      "sha256": "BB1ADA06A1B20D6855470B6D8EBDD65438A390587C520F74239FD5F69E15562B",
-      "serials": [
-        "SCUS-94571"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "external",
@@ -28693,18 +27813,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SCUS-94644.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 704,
-      "sha256": "9563BDBA52882C0BE58172B34C3CFDD0952712F9DC598594A53886C819A186CF",
-      "serials": [
-        "SCUS-94644"
-      ],
-      "blockCount": 6
-    },
-    {
-      "kind": "external",
       "path": "cheats/SCUS-94646.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -28748,30 +27856,6 @@
       "sha256": "1A0AE1C051A4EAD548EEB8778826FE49BB9407BD38323200C8C9B8BE7DC149EA",
       "serials": [
         "SCUS-94702"
-      ],
-      "blockCount": 6
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SCUS-94902.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 796,
-      "sha256": "3330BC520EBECFCAD29DC5DF49FBD0296AB8949D9185D7780D8541B2F7ECF206",
-      "serials": [
-        "SCUS-94902"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SCUS-94906.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 537,
-      "sha256": "C14B147D7305011FC2862D474C006A8659B7B4A48B5F3D0FC43A8EA27BBE1407",
-      "serials": [
-        "SCUS-94906"
       ],
       "blockCount": 6
     },
@@ -28942,18 +28026,6 @@
         "SLED-02541"
       ],
       "blockCount": 2
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-00013.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 673,
-      "sha256": "BEFCD1A3164C70E8207D1A89B00F0C5116BF352468A2F75E8CCC63F849CE9427",
-      "serials": [
-        "SLES-00013"
-      ],
-      "blockCount": 8
     },
     {
       "kind": "external",
@@ -29401,18 +28473,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-00103.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 291,
-      "sha256": "ACCB1724C07DA0D3B8EBDBC1FB4746CB6D02B498AF57EB267227FA8A84BEF41C",
-      "serials": [
-        "SLES-00103"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-00105.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -29434,18 +28494,6 @@
         "SLES-00107"
       ],
       "blockCount": 11
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-00112.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 270,
-      "sha256": "A48C03AE6C12D046EB804DAEA57C670D24E8B728428A04CE7BEDE6294602E55A",
-      "serials": [
-        "SLES-00112"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "external",
@@ -30025,18 +29073,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-00296.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 371,
-      "sha256": "C94E06708A8A8531E6B0421A52D5F9741B3CE1D1901E6DD0B17C6E8326AFF3DE",
-      "serials": [
-        "SLES-00296"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-00299.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -30226,18 +29262,6 @@
         "SLES-00340"
       ],
       "blockCount": 10
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-00341.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 273,
-      "sha256": "3D15A832C78627CB533C5C5E56C7949065724DC1E0D4D478C047B9307256DA9B",
-      "serials": [
-        "SLES-00341"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "external",
@@ -30502,18 +29526,6 @@
         "SLES-00477"
       ],
       "blockCount": 16
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-00480.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 426,
-      "sha256": "77B4E2AD7A1ED642B6F47ACB8646DC7C30E6D209AC402E3D39D6EE5B3EB37D87",
-      "serials": [
-        "SLES-00480"
-      ],
-      "blockCount": 5
     },
     {
       "kind": "external",
@@ -30793,18 +29805,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-00539.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 120,
-      "sha256": "B852A21F14A666300EECA61A239C112439E14B75C2B622CF3E49B43744B73B70",
-      "serials": [
-        "SLES-00539"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-00540.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -30850,18 +29850,6 @@
         "SLES-00548"
       ],
       "blockCount": 5
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-00555.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 359,
-      "sha256": "8578ABA0F1C8E15C22A9E25DADB523E6DB3FD0357A5DFC41F6B281335CC5287F",
-      "serials": [
-        "SLES-00555"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "external",
@@ -30922,18 +29910,6 @@
         "SLES-00575"
       ],
       "blockCount": 3
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-00578.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 196,
-      "sha256": "2158237E2F480AD74C9BEA0B5CB4A906E081692CA16DE078D7DFB0445283B54B",
-      "serials": [
-        "SLES-00578"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",
@@ -31054,18 +30030,6 @@
         "SLES-00605"
       ],
       "blockCount": 3
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-00606.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 165,
-      "sha256": "F4E94E6AB645C6C24B99BD23E4831316092568B439DFF23F2D33367888A91C30",
-      "serials": [
-        "SLES-00606"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "external",
@@ -31258,18 +30222,6 @@
         "SLES-00661"
       ],
       "blockCount": 3
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-00662.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 127,
-      "sha256": "20659BFF712E80AA115F26E58EF80AAFEB9172386651597D5CC8D978DD11A499",
-      "serials": [
-        "SLES-00662"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "external",
@@ -31765,18 +30717,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-00835.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 704,
-      "sha256": "E48B0DE8761DEACE6D43F3717E3E8AE2D3C731567466C38C0FEE4E4E4C32F809",
-      "serials": [
-        "SLES-00835"
-      ],
-      "blockCount": 8
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-00837.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -32269,18 +31209,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-00962.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 418,
-      "sha256": "163EEDCBA40C842018ECE42A40F96BF2043AEE01CA5C8670598C9BCA155F2804",
-      "serials": [
-        "SLES-00962"
-      ],
-      "blockCount": 5
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-00964.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -32653,18 +31581,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-01136.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 845,
-      "sha256": "BFB3405330430182D9E52B4F412263D4A1F89BBF3EC9FA4DD3588DF46248F4E8",
-      "serials": [
-        "SLES-01136"
-      ],
-      "blockCount": 10
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-01137.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -32710,18 +31626,6 @@
         "SLES-01157"
       ],
       "blockCount": 1
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-01158.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 481,
-      "sha256": "08FC70C9BC5C114A6A0FF548BAC901E078A529982D98061A85283C49FC0D5DC7",
-      "serials": [
-        "SLES-01158"
-      ],
-      "blockCount": 6
     },
     {
       "kind": "external",
@@ -32998,18 +31902,6 @@
         "SLES-01267"
       ],
       "blockCount": 2
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-01298.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 340,
-      "sha256": "ED9E1541DC7F289A6B44946FA25FB72EA5DAF3D64E5CCE5E76B20F0E7FAC08D3",
-      "serials": [
-        "SLES-01298"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "external",
@@ -33685,18 +32577,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-01507.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 6005,
-      "sha256": "A584DDCF080C4A56861BFE038B4A8120D025AADF4C960C41D51683BC1599FDB3",
-      "serials": [
-        "SLES-01507"
-      ],
-      "blockCount": 58
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-01514.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -33946,18 +32826,6 @@
         "SLES-01628"
       ],
       "blockCount": 13
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-01647.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 353,
-      "sha256": "B7E5537C73CA49CA6E30F586B4D0FB60732E444D7B1D1ECB900785BE6D2951F5",
-      "serials": [
-        "SLES-01647"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "external",
@@ -34477,18 +33345,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-01878.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1000,
-      "sha256": "E9E7329E7216B1E703D100EEEDBB121A663342756A010ADA254C5D818205FA06",
-      "serials": [
-        "SLES-01878"
-      ],
-      "blockCount": 7
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-01879.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -34582,18 +33438,6 @@
         "SLES-01916"
       ],
       "blockCount": 3
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-01921.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 212,
-      "sha256": "54A0C675A2F9AA8582E0C71D0A1942C0445E228A9BEA3A882BE00034FB80A804",
-      "serials": [
-        "SLES-01921"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",
@@ -34930,18 +33774,6 @@
         "SLES-02055"
       ],
       "blockCount": 26
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-02061.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 139,
-      "sha256": "CEB2FB58722B797ED008DBD689C62610E59F738C14A2033F34F9B5DCC94865B4",
-      "serials": [
-        "SLES-02061"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "external",
@@ -35509,18 +34341,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-02213.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 521,
-      "sha256": "59A05ED9662FF55FA10C72E6940366D1542E73FB1D27425D088C08695F3D9681",
-      "serials": [
-        "SLES-02213"
-      ],
-      "blockCount": 6
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-02214.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -35557,18 +34377,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-02220.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 461,
-      "sha256": "CB225EEB2DE4F206980ADA2CC13E0E05426423EB21B1A83643C42F0B31E81C8A",
-      "serials": [
-        "SLES-02220"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-02223.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -35590,18 +34398,6 @@
         "SLES-02227"
       ],
       "blockCount": 6
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-02233.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 197,
-      "sha256": "3CD8089ABFCE61412A64AE86D5AFB185925AEA2887878D932DEBAE2BB13EB647",
-      "serials": [
-        "SLES-02233"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "external",
@@ -35809,18 +34605,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-02274.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1021,
-      "sha256": "0C09EA4685FF8AD04742EF3027D450915C0621BFDA3AD2C60052E816D2FD4B47",
-      "serials": [
-        "SLES-02274"
-      ],
-      "blockCount": 7
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-02281.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -35854,18 +34638,6 @@
         "SLES-02292"
       ],
       "blockCount": 12
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-02298.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 359,
-      "sha256": "FF603E69A6050FEA5AFDD32B2B0870C7FA41039A904C19407FDB563350BF5C99",
-      "serials": [
-        "SLES-02298"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "external",
@@ -35977,18 +34749,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-02337.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 302,
-      "sha256": "BD2BC42F55FD411775A676ED829A3E8BAF8B833886C4E764CA96481A9F841FBD",
-      "serials": [
-        "SLES-02337"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-02338.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -36013,18 +34773,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-02341.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 484,
-      "sha256": "4B39DECD45B97C5F5A2E12097C974EDE8B9555711FB6D81354A674535EC63B8A",
-      "serials": [
-        "SLES-02341"
-      ],
-      "blockCount": 6
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-02343.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -36046,18 +34794,6 @@
         "SLES-02352"
       ],
       "blockCount": 4
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-02353.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 555,
-      "sha256": "C2DFE9AC80F6FEADFFDCB45607817F54361A9DF5EA58A08C27E16018859D9709",
-      "serials": [
-        "SLES-02353"
-      ],
-      "blockCount": 6
     },
     {
       "kind": "external",
@@ -36106,18 +34842,6 @@
         "SLES-02376"
       ],
       "blockCount": 115
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-02378.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 238,
-      "sha256": "DFA5861631558E9029D337F054AAEA1050ED607B171D06F40AE9FD51FB7E016C",
-      "serials": [
-        "SLES-02378"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",
@@ -36313,18 +35037,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-02466.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 365,
-      "sha256": "01E16B77FC8A14D5AB54611A3CCE9996CA2E4929E6BD82B24ED1A70AEADB6CD8",
-      "serials": [
-        "SLES-02466"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-02468.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -36380,18 +35092,6 @@
       "sha256": "E62D840FD37743D317DA5FF09A29CCEF4A04A254C8EAA92F810EC848DB91DF9E",
       "serials": [
         "SLES-02473"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-02475.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 174,
-      "sha256": "5B15668607AADE26153B1228D4BFE8E15A6618C17A51149E128CE7DB74760279",
-      "serials": [
-        "SLES-02475"
       ],
       "blockCount": 1
     },
@@ -36457,18 +35157,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-02499.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 352,
-      "sha256": "F8AC6700F98A4A57AA0E41231CE7DB568CB5C5B96FA6DA97A04B1D3FE7FC36F5",
-      "serials": [
-        "SLES-02499"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-02501.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -36476,18 +35164,6 @@
       "sha256": "AC04459E5BD87D5D12173D742616B4877A63C368BDECCC4A7BE77FA1843C35E2",
       "serials": [
         "SLES-02501"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-02523.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 466,
-      "sha256": "20C4F46953D6DD26D436BC50EA2F27E7DD1F67B4C3CB097532D33F25E3691EA9",
-      "serials": [
-        "SLES-02523"
       ],
       "blockCount": 4
     },
@@ -38017,18 +36693,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-02919.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 377,
-      "sha256": "76782D2458BBAB35CBB1A1B9224FF281BEBB4625E2EFFDA616F9C37C7CA831DC",
-      "serials": [
-        "SLES-02919"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-02921.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -38314,18 +36978,6 @@
         "SLES-02998"
       ],
       "blockCount": 6
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-03052.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 174,
-      "sha256": "40CABCF522B626F460FD3D20DC48BAA8877E8699681DB6A8B01F2EBF2AF8A9DF",
-      "serials": [
-        "SLES-03052"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "external",
@@ -38917,18 +37569,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-03250.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 396,
-      "sha256": "D29D504E3E703EDB53333DB34CAF7942A0B7DBD6D1C8232B6C2EC28D169A6151",
-      "serials": [
-        "SLES-03250"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-03251.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -39082,18 +37722,6 @@
         "SLES-03285"
       ],
       "blockCount": 10
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-03286.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 592,
-      "sha256": "A1265F2ED3D4998DC0D51E1CB94F7B81772D2F300DA9E8185E18BA66202B6C80",
-      "serials": [
-        "SLES-03286"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "external",
@@ -40633,18 +39261,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-03933.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 238,
-      "sha256": "783FD6C6747C8B57CD36C810DF2818DCBC4B2D64654A6093C5ED4732462C971B",
-      "serials": [
-        "SLES-03933"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-03934.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -40748,18 +39364,6 @@
       "sha256": "9C0AA6F487EDFB830632353F994018309F1E41AA13C73F1C5022AB08BC637562",
       "serials": [
         "SLES-03973"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-03974.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 150,
-      "sha256": "ED161D8DAFAE9918642B86C45A7CEBEC2363E4B2FE243D2B70BE5845CD83E119",
-      "serials": [
-        "SLES-03974"
       ],
       "blockCount": 1
     },
@@ -49082,18 +47686,6 @@
         "SLPS-01031"
       ],
       "blockCount": 9
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLPS-01034.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 683,
-      "sha256": "99F4F028D28445417A5B6E92917E228AB762587D4E16BD83CF5DA7CBE5F94E76",
-      "serials": [
-        "SLPS-01034"
-      ],
-      "blockCount": 7
     },
     {
       "kind": "external",
@@ -60209,18 +58801,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00013.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 708,
-      "sha256": "0F977AA2B24E3D84F15A9E852F45E57197A1F567A7F149BCF54A8A671E56DAE1",
-      "serials": [
-        "SLUS-00013"
-      ],
-      "blockCount": 8
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00014.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -60329,18 +58909,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00037.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 678,
-      "sha256": "ACABF765D02B21341F5A856AF0D091ED6F617AA906ECBEF54060D1492C43E4A4",
-      "serials": [
-        "SLUS-00037"
-      ],
-      "blockCount": 7
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00041.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -60374,18 +58942,6 @@
         "SLUS-00044"
       ],
       "blockCount": 11
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00045.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 466,
-      "sha256": "AE844FE9576728AD01C6533FE5912F175AFAC3AFBD741862E4028EA80A82CBA8",
-      "serials": [
-        "SLUS-00045"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "external",
@@ -60446,18 +59002,6 @@
         "SLUS-00061"
       ],
       "blockCount": 5
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00064.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 182,
-      "sha256": "DEC9392C6750FBECAE1AD8D825DD8D60825D11035FE5EA32C687C0FA707C3AB7",
-      "serials": [
-        "SLUS-00064"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "external",
@@ -60542,30 +59086,6 @@
         "SLUS-00089"
       ],
       "blockCount": 2
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00093.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1579,
-      "sha256": "7AF3E4EA3DEC82DDB59004BD943F6FE793F9A241C454F3413323A7F963B69506",
-      "serials": [
-        "SLUS-00093"
-      ],
-      "blockCount": 19
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00094.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 805,
-      "sha256": "8B675724F8FCC676C894D7148D428827031868BB6E0FACD5C865E21956002EF7",
-      "serials": [
-        "SLUS-00094"
-      ],
-      "blockCount": 5
     },
     {
       "kind": "external",
@@ -60881,18 +59401,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00197.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 614,
-      "sha256": "A61A1B345E9B016EC39FC00DA71745D7D212AC74FC7718CCF6EF7FA0D58B8703",
-      "serials": [
-        "SLUS-00197"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00198.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -61022,18 +59530,6 @@
         "SLUS-00224"
       ],
       "blockCount": 13
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00225.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 626,
-      "sha256": "D7C3DB8C821E8D4BCABCBEA6BE8BF2B2BC60F32CFE29353F89B2F0EA174664F6",
-      "serials": [
-        "SLUS-00225"
-      ],
-      "blockCount": 7
     },
     {
       "kind": "external",
@@ -61169,18 +59665,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00246.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 632,
-      "sha256": "D212987DDC554BB4B7B52C53A6BED312B3D361F1E93FC0F2819E28865F8E5064",
-      "serials": [
-        "SLUS-00246"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00252.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -61262,18 +59746,6 @@
         "SLUS-00264"
       ],
       "blockCount": 7
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00268.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 587,
-      "sha256": "E48C41B7EE6988869AEE3CCF92D7302EE47CAA6166C57B28DC7BB74A8C4C84F9",
-      "serials": [
-        "SLUS-00268"
-      ],
-      "blockCount": 6
     },
     {
       "kind": "external",
@@ -61370,18 +59842,6 @@
         "SLUS-00288"
       ],
       "blockCount": 11
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00289.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 380,
-      "sha256": "8C61465CAFC53F0CADE8EB0163343B0071C654606120E5ABE4AD6AD9AD45BE0D",
-      "serials": [
-        "SLUS-00289"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "external",
@@ -61577,18 +60037,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00336.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1153,
-      "sha256": "4834E4EF9B1FE359D436F7A10EAE4D257E41B6C283873BD3379D18AA8F109081",
-      "serials": [
-        "SLUS-00336"
-      ],
-      "blockCount": 11
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00338.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -61622,30 +60070,6 @@
         "SLUS-00340"
       ],
       "blockCount": 23
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00342.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 712,
-      "sha256": "B86753D87F872A6D9D4ABB9A7E6A4E63AE8217A030426B1657F8407DAB9DD2A3",
-      "serials": [
-        "SLUS-00342"
-      ],
-      "blockCount": 7
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00348.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 704,
-      "sha256": "E49B81D17B6F8A205F206D59EC16E76B562D3D5BCB0BA029086F4F7E861EED2E",
-      "serials": [
-        "SLUS-00348"
-      ],
-      "blockCount": 5
     },
     {
       "kind": "external",
@@ -61733,18 +60157,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00374.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 610,
-      "sha256": "F5DFB7F6405C42B11B5B3F426E8291752C945C82B1EA62B86C25B75F15AB83F3",
-      "serials": [
-        "SLUS-00374"
-      ],
-      "blockCount": 6
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00377.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -61766,18 +60178,6 @@
         "SLUS-00378"
       ],
       "blockCount": 20
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00379.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 201,
-      "sha256": "090E676650ADAB101C1B336A31E2087299AA914EF0B265256D5EF2C1C78BB65B",
-      "serials": [
-        "SLUS-00379"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "external",
@@ -61812,18 +60212,6 @@
       "sha256": "0239D48A2CCABC6A02B7E1B18350FEAE420EC8DEA8C699F6CA825C90763473FA",
       "serials": [
         "SLUS-00387"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00389.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 239,
-      "sha256": "91B58B41C1E1301FBBADE05D9C197CD3D70847FD9393C462160B3872F5220B75",
-      "serials": [
-        "SLUS-00389"
       ],
       "blockCount": 2
     },
@@ -62309,18 +60697,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00460.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1999,
-      "sha256": "50723C0F0D411A83DBBEE394286E9495F64B8005069CEE61D021B7ACBCDBAB6D",
-      "serials": [
-        "SLUS-00460"
-      ],
-      "blockCount": 23
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00461.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -62489,18 +60865,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00491.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 322,
-      "sha256": "F0F5896485081B8DD9789F250209AC3079A715C79B42DAB5B3B3F7FC18DBC2B2",
-      "serials": [
-        "SLUS-00491"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00493.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -62546,30 +60910,6 @@
         "SLUS-00500"
       ],
       "blockCount": 1
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00502.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 327,
-      "sha256": "2FB9BE503423241A32008DB40518D35B85CEAB10742D60AE5E15CA176986113C",
-      "serials": [
-        "SLUS-00502"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00505.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 637,
-      "sha256": "C0130F05004398D628C46B54BB133510DB3B600AABC45D6C3483D38B16676628",
-      "serials": [
-        "SLUS-00505"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "external",
@@ -62669,18 +61009,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00529.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 473,
-      "sha256": "CFB920E084A4F02C4BBC370AC860201F3CDF3E7C16ACB735E6995E1A223AF6E0",
-      "serials": [
-        "SLUS-00529"
-      ],
-      "blockCount": 5
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00530.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -62750,18 +61078,6 @@
         "SLUS-00541"
       ],
       "blockCount": 15
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00542.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1118,
-      "sha256": "5F8ABBE873E592E00AA56EF9C92C2C6B71EAD9693CECF7CDE611D20E2016E856",
-      "serials": [
-        "SLUS-00542"
-      ],
-      "blockCount": 11
     },
     {
       "kind": "external",
@@ -63026,18 +61342,6 @@
         "SLUS-00594"
       ],
       "blockCount": 66
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00594_E0562CA25BF7F417.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 7082,
-      "sha256": "FBE88DAE1B983B0214760662D65F754858742E124892BB89DA44A7BFBC05B5B5",
-      "serials": [
-        "SLUS-00594"
-      ],
-      "blockCount": 63
     },
     {
       "kind": "external",
@@ -63377,18 +61681,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00637.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1037,
-      "sha256": "716E03214588A98809438B807FC84827DAAAF73EC77FDAFAA221C5D045BD9EF9",
-      "serials": [
-        "SLUS-00637"
-      ],
-      "blockCount": 10
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00639.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -63482,18 +61774,6 @@
         "SLUS-00648"
       ],
       "blockCount": 3
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00653.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 380,
-      "sha256": "DF9AC087B220DECF11D44AD6D693E14868615D1CA4412AE5A057745C3687A413",
-      "serials": [
-        "SLUS-00653"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "external",
@@ -63701,18 +61981,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00683.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 271,
-      "sha256": "CDC0BE0A564EABB539D050EB59524A4818C0DE0F832B2DBB8D0D91BB95FFFD6D",
-      "serials": [
-        "SLUS-00683"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00684.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -63746,18 +62014,6 @@
         "SLUS-00687"
       ],
       "blockCount": 24
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00690.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 522,
-      "sha256": "1E8AC47E5A3B47CB0C2C497B32BDAF8FA2AF3C374344C88CB0C47DFA1ECBCEF8",
-      "serials": [
-        "SLUS-00690"
-      ],
-      "blockCount": 6
     },
     {
       "kind": "external",
@@ -63833,18 +62089,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00698.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 761,
-      "sha256": "D57129E2A63D08B220511618C2CEB6CA6EBA9BED28C8CDF2AC6E096CD0B04380",
-      "serials": [
-        "SLUS-00698"
-      ],
-      "blockCount": 6
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00699.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -63905,18 +62149,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00709.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 956,
-      "sha256": "738006E0A70864F4B9B170E122F4EFF9F35D2AE639B58FEBC928E6726DFAD269",
-      "serials": [
-        "SLUS-00709"
-      ],
-      "blockCount": 9
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00711.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -63974,18 +62206,6 @@
         "SLUS-00719"
       ],
       "blockCount": 5
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00722.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1030,
-      "sha256": "2020ED481E1D031AA5D925D322BA645CB76F33BEB0B580B8F05AC82FE993F5A9",
-      "serials": [
-        "SLUS-00722"
-      ],
-      "blockCount": 12
     },
     {
       "kind": "external",
@@ -64082,18 +62302,6 @@
         "SLUS-00734"
       ],
       "blockCount": 7
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00737.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 409,
-      "sha256": "BC7B51EDF262D96178F473E6E94AECFFD5C8C11C9994A9ADB7A193EEF0BB08B9",
-      "serials": [
-        "SLUS-00737"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "external",
@@ -64298,18 +62506,6 @@
         "SLUS-00758"
       ],
       "blockCount": 11
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00760.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1007,
-      "sha256": "387ECD908D4CF994283CB17C7B0CDCD61779CA31A03F9B0BD63759A77CCD3398",
-      "serials": [
-        "SLUS-00760"
-      ],
-      "blockCount": 12
     },
     {
       "kind": "external",
@@ -64529,18 +62725,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00799.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 525,
-      "sha256": "86D0B9699BA117F32A3C5A8017F299611C9D8365A8326CE34717CEB800201CA6",
-      "serials": [
-        "SLUS-00799"
-      ],
-      "blockCount": 6
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00801.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -64670,18 +62854,6 @@
         "SLUS-00821"
       ],
       "blockCount": 21
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00822.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 465,
-      "sha256": "35D2E77D7D171C9D371E99B476454A21E4E311BB4009B7962872918DBA82E26F",
-      "serials": [
-        "SLUS-00822"
-      ],
-      "blockCount": 5
     },
     {
       "kind": "external",
@@ -64961,18 +63133,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00863.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 575,
-      "sha256": "80D61B69266CC119910A403C9092AF0BDE0385B5D655CF61216211507EEAD277",
-      "serials": [
-        "SLUS-00863"
-      ],
-      "blockCount": 7
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00864.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -65174,18 +63334,6 @@
         "SLUS-00885"
       ],
       "blockCount": 57
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-00886.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 399,
-      "sha256": "F676FFD8F148913CF796A16CAB939A07212BBE669CD6B5D3844BBE4C9D47084F",
-      "serials": [
-        "SLUS-00886"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",
@@ -65537,18 +63685,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00935.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 474,
-      "sha256": "5A83F9985D802D7F7160E20D1C0AE0B2D62EB62424C65A02F5A9EA85877F521A",
-      "serials": [
-        "SLUS-00935"
-      ],
-      "blockCount": 5
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00936.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -65789,18 +63925,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00972.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 851,
-      "sha256": "9B89B820B60DDB97F306A191AD66ADF7A5F2433982D0FE6F8873342BCC61960A",
-      "serials": [
-        "SLUS-00972"
-      ],
-      "blockCount": 8
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-00973.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -65981,18 +64105,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-00999.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 450,
-      "sha256": "9ADFCC5C4E1DBDEB0FC44BF6F7F92464A346B3895D1058758A12D710C10CE500",
-      "serials": [
-        "SLUS-00999"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01001.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -66002,18 +64114,6 @@
         "SLUS-01001"
       ],
       "blockCount": 18
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01002.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 4797,
-      "sha256": "238527E706C63D265C9D41CD14C44F5AA8F352D6C310884337BABA41C5D0066B",
-      "serials": [
-        "SLUS-01002"
-      ],
-      "blockCount": 60
     },
     {
       "kind": "external",
@@ -66074,18 +64174,6 @@
         "SLUS-01008"
       ],
       "blockCount": 16
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01010.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 315,
-      "sha256": "E8E0B8F2FDF15762E935D729D5767C9474E9F8939F1B3A832A73F0AF4FD095E9",
-      "serials": [
-        "SLUS-01010"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "external",
@@ -66497,18 +64585,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01060.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 469,
-      "sha256": "A3289B23FD6AE79B352BEB30FCAFB90D4C5B126069255E6B6D19E18EF4755B1A",
-      "serials": [
-        "SLUS-01060"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01061.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -66566,18 +64642,6 @@
         "SLUS-01067"
       ],
       "blockCount": 20
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01068.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 498,
-      "sha256": "650B44E1AA88D8B3E990EC51CF90EA046C6740EC4C264C2D2613B7435E0E65F0",
-      "serials": [
-        "SLUS-01068"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "external",
@@ -66641,18 +64705,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01075.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 917,
-      "sha256": "EDF72DBCC5E0B059B28FD34A4AE57E35588FC2F88114C8AEA8684D886BC1A376",
-      "serials": [
-        "SLUS-01075"
-      ],
-      "blockCount": 10
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01077.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -66662,18 +64714,6 @@
         "SLUS-01077"
       ],
       "blockCount": 99
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01079.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1623,
-      "sha256": "42B257BB2CCFCA31BDE825AE7DE371115B9B165006B2480B5776F29F9784ECC6",
-      "serials": [
-        "SLUS-01079"
-      ],
-      "blockCount": 14
     },
     {
       "kind": "external",
@@ -66833,18 +64873,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01108.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 430,
-      "sha256": "7CB6C8C2B98C29E42AA84DA49BC59E5FDEB07C5B12F1FF971439AEB3367726F1",
-      "serials": [
-        "SLUS-01108"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01109.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -66953,18 +64981,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01123.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 273,
-      "sha256": "8A79C7E772ED468E298AB4229910998203BB8F87BE03682B441447EB6F806918",
-      "serials": [
-        "SLUS-01123"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01124.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -67034,30 +65050,6 @@
         "SLUS-01135"
       ],
       "blockCount": 123
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01137.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 419,
-      "sha256": "4120D084411BD0E557055AA46732B08286297405D5C700D6A4D458CEFE0A040B",
-      "serials": [
-        "SLUS-01137"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01138.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 2975,
-      "sha256": "D25A902C752B36B663722D5DF1FF200F89390066D8A3909110D852E6D0D27920",
-      "serials": [
-        "SLUS-01138"
-      ],
-      "blockCount": 39
     },
     {
       "kind": "external",
@@ -67157,18 +65149,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01150.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 406,
-      "sha256": "23C57ED9FCB91555B9D75EB4296D9127B54664B70DBB648A54F3F1F940835D2D",
-      "serials": [
-        "SLUS-01150"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01151.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -67229,18 +65209,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01159.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 738,
-      "sha256": "71B697A8C5D9014F9F395FF0C499F357E6AFABB860424E07542C228CEE79C329",
-      "serials": [
-        "SLUS-01159"
-      ],
-      "blockCount": 8
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01160.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -67274,18 +65242,6 @@
         "SLUS-01162"
       ],
       "blockCount": 15
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01163.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 830,
-      "sha256": "A4635389B29C0291D162107B25F293F64D89E48009F8B271D72859260DB18BAE",
-      "serials": [
-        "SLUS-01163"
-      ],
-      "blockCount": 9
     },
     {
       "kind": "external",
@@ -67469,18 +65425,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01187.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 1072,
-      "sha256": "5B0953CD85E6520518CB448FD3D6EA1E332128C8DB2A1F1894A663DCB155CB2B",
-      "serials": [
-        "SLUS-01187"
-      ],
-      "blockCount": 13
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01189.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -67589,18 +65533,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01202.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 411,
-      "sha256": "E8D571951BDA304DBA5F5A42BDEA05A6CB0FAC18F98C30FADFD13014A555D25D",
-      "serials": [
-        "SLUS-01202"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01203.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -67634,18 +65566,6 @@
         "SLUS-01206"
       ],
       "blockCount": 16
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01207.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 262,
-      "sha256": "760E0E3DAAA19AD3EF0F02FE2BB893C26E4D6EC642BAC4538218286F37DAD2C2",
-      "serials": [
-        "SLUS-01207"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",
@@ -67721,18 +65641,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01215.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 2662,
-      "sha256": "FCDCAD8F494B06B115C10FBF1D9E769E3B4F4184EB17B623277E71696B1C2FB1",
-      "serials": [
-        "SLUS-01215"
-      ],
-      "blockCount": 31
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01216.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -67754,18 +65662,6 @@
         "SLUS-01217"
       ],
       "blockCount": 7
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01218.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 287,
-      "sha256": "7837B7A1FA8BB38C07A535DDDC076286BE58C6B6669780B2C8F3EC85FBD62C22",
-      "serials": [
-        "SLUS-01218"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",
@@ -67814,18 +65710,6 @@
         "SLUS-01225"
       ],
       "blockCount": 2
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01226.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 995,
-      "sha256": "5E8E9E8A1D7844C39F5CF5C3B002348CBA9D0BAC3503AA419614BD00DB819DD2",
-      "serials": [
-        "SLUS-01226"
-      ],
-      "blockCount": 12
     },
     {
       "kind": "external",
@@ -68081,18 +65965,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01260.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 188,
-      "sha256": "056A70DE185E5A095F0F2C201120F25FFD1E32284CCEC331C0B05AB26FAA2FA0",
-      "serials": [
-        "SLUS-01260"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01263.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -68126,18 +65998,6 @@
         "SLUS-01266"
       ],
       "blockCount": 6
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01267.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 271,
-      "sha256": "7ED48AA489F3E9C593A8E76C07F079A744097151C6C89CB4E09123356443DF1F",
-      "serials": [
-        "SLUS-01267"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",
@@ -68261,18 +66121,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01285.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 230,
-      "sha256": "2FDAF5FC7815F4A510A655C17F439127DB3035F33DCD9019DA708E5386DC6DF1",
-      "serials": [
-        "SLUS-01285"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01286.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -68321,18 +66169,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01290.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 180,
-      "sha256": "211369C4CE23817BF48FA1035FCFC6B4A63EEEFE5B69057549D643A24FDCBBA2",
-      "serials": [
-        "SLUS-01290"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01291.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -68354,18 +66190,6 @@
         "SLUS-01292"
       ],
       "blockCount": 2
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01293.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 386,
-      "sha256": "9CEAD065E35B39B3E4B028D7FF82C3BC50228731DA49C082899B69C8E91CCA2B",
-      "serials": [
-        "SLUS-01293"
-      ],
-      "blockCount": 4
     },
     {
       "kind": "external",
@@ -68477,18 +66301,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01309.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 468,
-      "sha256": "A2701AF7CBD3E9865E76955A64D2FEAA8118C4E7D37C094C6251E72F34759D41",
-      "serials": [
-        "SLUS-01309"
-      ],
-      "blockCount": 5
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01311.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -68522,18 +66334,6 @@
         "SLUS-01317"
       ],
       "blockCount": 9
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01319.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 340,
-      "sha256": "4F538E8835C8AE8894E5EBBC89A132D62A9532F67FA29FEEDF5BD989F19B5D05",
-      "serials": [
-        "SLUS-01319"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",
@@ -68669,18 +66469,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01337.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 381,
-      "sha256": "5D167DB64A8805BE1C449F69CE65D26C58BC2D9BE56A304D37E810C506783B16",
-      "serials": [
-        "SLUS-01337"
-      ],
-      "blockCount": 4
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01342.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -68726,18 +66514,6 @@
         "SLUS-01347"
       ],
       "blockCount": 30
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01348.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 205,
-      "sha256": "C2D1590E63E1A938973176F881A89775389126EE2129CD2F1DBF854FAF22DEAB",
-      "serials": [
-        "SLUS-01348"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",
@@ -68870,18 +66646,6 @@
         "SLUS-01369"
       ],
       "blockCount": 10
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01371.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 157,
-      "sha256": "47A88C87580FF59C7FE246804AA12773D30B5F5B0B8D5A99F730BF8C45CEA34E",
-      "serials": [
-        "SLUS-01371"
-      ],
-      "blockCount": 1
     },
     {
       "kind": "external",
@@ -69209,30 +66973,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01412.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 297,
-      "sha256": "0443422431EE2348BE47A83727FBDB1BA8FA8B5AB6AE329671D8FBD56B340372",
-      "serials": [
-        "SLUS-01412"
-      ],
-      "blockCount": 3
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01413.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 219,
-      "sha256": "4FAAD7EF3BACA966B40894E54C0CE7A3AD37D1C6ACBC1584A9746F749EF982F1",
-      "serials": [
-        "SLUS-01413"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01414.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -69425,18 +67165,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01447.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 244,
-      "sha256": "D709444EC3C78036EEA33B43B618A3AD49C70F3A6A1676CA95ADFC161E52C318",
-      "serials": [
-        "SLUS-01447"
-      ],
-      "blockCount": 2
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01448.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -69506,18 +67234,6 @@
         "SLUS-01460"
       ],
       "blockCount": 1
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01461.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 497,
-      "sha256": "23A2933E1B73E30ABC0BBC61929C53D96B37837CD16C4FCC6C8C11B582CDB378",
-      "serials": [
-        "SLUS-01461"
-      ],
-      "blockCount": 6
     },
     {
       "kind": "external",
@@ -69953,18 +67669,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLUS-01545.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 587,
-      "sha256": "B32302720ECEC75A3A804D8D21F5B68B97A2FF05AD82CB6E621390E9EE5EA8C6",
-      "serials": [
-        "SLUS-01545"
-      ],
-      "blockCount": 7
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLUS-01547.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -69974,18 +67678,6 @@
         "SLUS-01547"
       ],
       "blockCount": 1
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01550.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 319,
-      "sha256": "8806C58F1924413417E65FB2A223403A62A48F9AA971770D3229EDE91922E8BD",
-      "serials": [
-        "SLUS-01550"
-      ],
-      "blockCount": 3
     },
     {
       "kind": "external",
@@ -70092,18 +67784,6 @@
       "sha256": "3F7EF60D641A34BC5514B9C3B2E42A0F0C73B1B08735298AE38E1813F7D76731",
       "serials": [
         "SLUS-01566"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLUS-01571.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 164,
-      "sha256": "5E7895B1A7601E5007ED6E4701681E6A3EAC21081C0FB97D83EAAF7387B7B2F2",
-      "serials": [
-        "SLUS-01571"
       ],
       "blockCount": 1
     },

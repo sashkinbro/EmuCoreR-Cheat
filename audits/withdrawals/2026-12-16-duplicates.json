@@ -1,0 +1,2982 @@
+{
+  "withdrawnAt": "2026-12-16",
+  "reason": "Duplicate audit: every active code line of each withdrawn pack is already in (or >= 90 percent Jaccard-identical to) a larger catalog pack for each of its serials. Code lines normalised for whitespace, separators and case; compared as sets.",
+  "entries": [
+    {
+      "id": "chtdb-cheats-sces-00009-cht",
+      "title": "3D Lemmings",
+      "serials": [
+        "SCES-00009"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00009.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-00009",
+          "id": "libretro-ps1-cht-sony-playstation-3d-lemmings-world-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-a-train-trains-power-money-usa-game-buster-cht",
+      "title": "A-Train - Trains, Power, Money",
+      "serials": [
+        "SLUS-00003"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/A-Train%20-%20Trains%2C%20Power%2C%20Money%20%28USA%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00003",
+          "id": "libretro-ps1-cht-sony-playstation-a-train-trains-power-money-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-02066-cht",
+      "title": "Ace Combat 3 - Electrosphere",
+      "serials": [
+        "SCES-02066"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-02066.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-02066",
+          "id": "libretro-ps1-cht-sony-playstation-ace-combat-3-electrosphere-world-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00972-cht",
+      "title": "Ace Combat 3 - Electrosphere",
+      "serials": [
+        "SLUS-00972"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00972.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00972",
+          "id": "libretro-ps1-cht-sony-playstation-ace-combat-3-electrosphere-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-01647-cht",
+      "title": "Actua Pool",
+      "serials": [
+        "SLES-01647"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01647.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-01647",
+          "id": "libretro-ps1-cht-sony-playstation-actua-pool-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-scus-94906-cht",
+      "title": "Adventures of Lomax, The",
+      "serials": [
+        "SCUS-94906"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94906.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94906",
+          "id": "libretro-ps1-cht-sony-playstation-adventures-of-lomax-the-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-01298-cht",
+      "title": "Akuji the Heartless",
+      "serials": [
+        "SLES-01298"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01298.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-01298",
+          "id": "libretro-ps1-cht-sony-playstation-akuji-the-heartless-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-03933-cht",
+      "title": "All Star Racing 2",
+      "serials": [
+        "SLES-03933"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03933.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-03933",
+          "id": "libretro-ps1-cht-sony-playstation-all-star-racing-2-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01010-cht",
+      "title": "Animorphs - Shattered Reality",
+      "serials": [
+        "SLUS-01010"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01010.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01010",
+          "id": "libretro-ps1-cht-sony-playstation-animorphs-shattered-reality-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00835-cht",
+      "title": "Apocalypse",
+      "serials": [
+        "SLES-00835"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00835.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00835",
+          "id": "libretro-ps1-cht-sony-playstation-apocalypse-world-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00578-cht",
+      "title": "Area 51",
+      "serials": [
+        "SLES-00578"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00578.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00578",
+          "id": "libretro-ps1-cht-sony-playstation-area-51-world-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01202-cht",
+      "title": "Army Men - Sarge's Heroes 2",
+      "serials": [
+        "SLUS-01202"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01202.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01202",
+          "id": "libretro-ps1-cht-sony-playstation-army-men-sarge-s-heroes-2-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01079-cht",
+      "title": "Army Men - World War",
+      "serials": [
+        "SLUS-01079"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01079.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01079",
+          "id": "libretro-ps1-cht-sony-playstation-army-men-world-war-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02378-cht",
+      "title": "Army Men 3D",
+      "serials": [
+        "SLES-02378"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02378.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02378",
+          "id": "libretro-ps1-cht-sony-playstation-army-men-3d-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00491-cht",
+      "title": "Army Men 3D",
+      "serials": [
+        "SLUS-00491"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00491.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00491",
+          "id": "libretro-ps1-cht-sony-playstation-army-men-3d-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02475-cht",
+      "title": "Asterix & Obelix Take on Caesar",
+      "serials": [
+        "SLES-02475"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02475.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02475",
+          "id": "libretro-ps1-cht-sony-playstation-asterix-obelix-take-on-caesar-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01137-cht",
+      "title": "ATV - Quad Power Racing",
+      "serials": [
+        "SLUS-01137"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01137.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01137",
+          "id": "libretro-ps1-cht-sony-playstation-atv-quad-power-racing-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01545-cht",
+      "title": "ATV Mania",
+      "serials": [
+        "SLUS-01545"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01545.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01545",
+          "id": "libretro-ps1-cht-sony-playstation-atv-mania-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02341-cht",
+      "title": "Autobahn Raser II",
+      "serials": [
+        "SLES-02341"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02341.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02341",
+          "id": "libretro-ps1-cht-sony-playstation-autobahn-raser-ii-germany-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-03052-cht",
+      "title": "Aztec - The Curse in the Heart of the City of Gold",
+      "serials": [
+        "SLES-03052"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03052.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-03052",
+          "id": "libretro-ps1-cht-sony-playstation-aztec-the-curse-in-the-heart-of-the-city-of-gold-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01207-cht",
+      "title": "Batman Beyond - Return of the Joker",
+      "serials": [
+        "SLUS-01207"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01207.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01207",
+          "id": "libretro-ps1-cht-sony-playstation-batman-beyond-return-of-the-joker-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-00700-cht",
+      "title": "Battle Arena Toshinden 3",
+      "serials": [
+        "SCES-00700"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00700.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-00700",
+          "id": "libretro-ps1-cht-sony-playstation-battle-arena-toshinden-3-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00662-cht",
+      "title": "Battle Stations",
+      "serials": [
+        "SLES-00662"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00662.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00662",
+          "id": "libretro-ps1-cht-sony-playstation-battle-stations-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00389-cht",
+      "title": "BattleSport",
+      "serials": [
+        "SLUS-00389"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00389.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00389",
+          "id": "libretro-ps1-cht-sony-playstation-battlesport-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-beatmania-europe-game-buster-cht",
+      "title": "Beatmania",
+      "serials": [
+        "SLES-02096"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Beatmania%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02096",
+          "id": "libretro-ps1-cht-sony-playstation-beatmania-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-bedlam-europe-game-buster-cht",
+      "title": "Bedlam",
+      "serials": [
+        "SLES-00334"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Bedlam%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00334",
+          "id": "chtdb-cheats-sles-00334-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00502-cht",
+      "title": "Bio F.R.E.A.K.S.",
+      "serials": [
+        "SLUS-00502"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00502.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00502",
+          "id": "libretro-ps1-cht-sony-playstation-bio-f-r-e-a-k-s-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-black-bass-with-blue-marlin-usa-gameshark-cht",
+      "title": "Black Bass with Blue Marlin",
+      "serials": [
+        "SLUS-00648"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Black%20Bass%20with%20Blue%20Marlin%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00648",
+          "id": "chtdb-cheats-slus-00648-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01215-cht",
+      "title": "Blade",
+      "serials": [
+        "SLUS-01215"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01215.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01215",
+          "id": "libretro-ps1-cht-sony-playstation-blade-usa-europe-gameshark-cht",
+          "relation": "near-identical (0.91)"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-01443-cht",
+      "title": "Blood Lines",
+      "serials": [
+        "SCES-01443"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01443.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-01443",
+          "id": "libretro-ps1-cht-sony-playstation-blood-lines-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01309-cht",
+      "title": "Boxing",
+      "serials": [
+        "SLUS-01309"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01309.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01309",
+          "id": "libretro-ps1-cht-sony-playstation-boxing-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-brahma-force-the-assault-on-beltlogger-9-usa-gameshark-cht",
+      "title": "Brahma Force - The Assault on Beltlogger 9",
+      "serials": [
+        "SLUS-00444"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Brahma%20Force%20-%20The%20Assault%20on%20Beltlogger%209%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00444",
+          "id": "chtdb-cheats-slus-00444-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-breath-of-fire-iv-usa-gameshark-cht",
+      "title": "Breath of Fire IV",
+      "serials": [
+        "SLUS-01324"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20IV%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01324",
+          "id": "chtdb-cheats-slus-01324-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00962-cht",
+      "title": "Broken Helix",
+      "serials": [
+        "SLES-00962"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00962.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00962",
+          "id": "libretro-ps1-cht-sony-playstation-broken-helix-world-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00289-cht",
+      "title": "Broken Helix",
+      "serials": [
+        "SLUS-00289"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00289.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00289",
+          "id": "libretro-ps1-cht-sony-playstation-broken-helix-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-scus-94263-cht",
+      "title": "Bust A Groove",
+      "serials": [
+        "SCUS-94263"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94263.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94263",
+          "id": "libretro-ps1-cht-sony-playstation-bust-a-groove-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01159-cht",
+      "title": "Bust A Groove 2",
+      "serials": [
+        "SLUS-01159"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01159.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01159",
+          "id": "libretro-ps1-cht-sony-playstation-bust-a-groove-2-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-cart-world-series-usa-gameshark-cht",
+      "title": "CART World Series",
+      "serials": [
+        "SCUS-94416"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/CART%20World%20Series%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94416",
+          "id": "chtdb-cheats-scus-94416-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00886-cht",
+      "title": "Chessmaster II",
+      "serials": [
+        "SLUS-00886"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00886.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00886",
+          "id": "libretro-ps1-cht-sony-playstation-chessmaster-ii-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00722-cht",
+      "title": "Colony Wars - Vengeance",
+      "serials": [
+        "SLUS-00722"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00722.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00722",
+          "id": "libretro-ps1-cht-sony-playstation-colony-wars-vengeance-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00379-cht",
+      "title": "Command & Conquer",
+      "serials": [
+        "SLUS-00379"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00379.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00379",
+          "id": "libretro-ps1-cht-sony-playstation-command-conquer-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-scus-94251-cht",
+      "title": "Cool Boarders 3",
+      "serials": [
+        "SCUS-94251"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94251.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94251",
+          "id": "libretro-ps1-cht-sony-playstation-cool-boarders-3-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00268-cht",
+      "title": "Crusader - No Remorse",
+      "serials": [
+        "SLUS-00268"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00268.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00268",
+          "id": "libretro-ps1-cht-sony-playstation-crusader-no-remorse-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00799-cht",
+      "title": "Crusaders of Might and Magic",
+      "serials": [
+        "SLUS-00799"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00799.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00799",
+          "id": "libretro-ps1-cht-sony-playstation-crusaders-of-might-and-magic-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00037-cht",
+      "title": "Descent",
+      "serials": [
+        "SLUS-00037"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00037.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00037",
+          "id": "libretro-ps1-cht-sony-playstation-descent-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00460-cht",
+      "title": "Descent Maximum",
+      "serials": [
+        "SLUS-00460"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00460.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00460",
+          "id": "libretro-ps1-cht-sony-playstation-descent-maximum-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00529-cht",
+      "title": "Disney's Hercules Action Game",
+      "serials": [
+        "SLUS-00529"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00529.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00529",
+          "id": "libretro-ps1-cht-sony-playstation-disney-s-hercules-action-game-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-disney-s-lilo-stitch-usa-gameshark-cht",
+      "title": "Disney's Lilo & Stitch",
+      "serials": [
+        "SCUS-94646"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Disney%27s%20Lilo%20_%20Stitch%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94646",
+          "id": "chtdb-cheats-scus-94646-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-scus-94571-cht",
+      "title": "Disney's The Emperor's New Groove",
+      "serials": [
+        "SCUS-94571"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94571.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94571",
+          "id": "libretro-ps1-cht-sony-playstation-disney-s-the-emperor-s-new-groove-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-00893-cht",
+      "title": "Disneys Hercules Action-Spiel",
+      "serials": [
+        "SCES-00893"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00893.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-00893",
+          "id": "libretro-ps1-cht-sony-playstation-disneys-hercules-action-spiel-germany-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-divide-the-enemies-within-usa-gameshark-cht",
+      "title": "Divide, The - Enemies Within",
+      "serials": [
+        "SLUS-00317"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Divide%2C%20The%20-%20Enemies%20Within%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00317",
+          "id": "chtdb-cheats-slus-00317-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01550-cht",
+      "title": "Dragon Ball Z - Ultimate Battle 22",
+      "serials": [
+        "SLUS-01550"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01550.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01550",
+          "id": "libretro-ps1-cht-sony-playstation-dragon-ball-z-ultimate-battle-22-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01002-cht",
+      "title": "Duke Nukem - Land of the Babes",
+      "serials": [
+        "SLUS-01002"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01002.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01002",
+          "id": "libretro-ps1-cht-sony-playstation-duke-nukem-land-of-the-babes-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01319-cht",
+      "title": "EA Sports Supercross",
+      "serials": [
+        "SLUS-01319"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01319.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01319",
+          "id": "libretro-ps1-cht-sony-playstation-ea-sports-supercross-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-elemental-gearbolt-usa-gameshark-cht",
+      "title": "Elemental Gearbolt",
+      "serials": [
+        "SLUS-00654"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Elemental%20Gearbolt%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00654",
+          "id": "chtdb-cheats-slus-00654-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-espn-mls-gamenight-usa-gameshark-cht",
+      "title": "ESPN MLS Gamenight",
+      "serials": [
+        "SLUS-01186"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/ESPN%20MLS%20Gamenight%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01186",
+          "id": "chtdb-cheats-slus-01186-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01075-cht",
+      "title": "Expendable",
+      "serials": [
+        "SLUS-01075"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01075.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01075",
+          "id": "libretro-ps1-cht-sony-playstation-expendable-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-explosive-racing-europe-game-buster-cht",
+      "title": "Explosive Racing",
+      "serials": [
+        "SLES-00716"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Explosive%20Racing%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00716",
+          "id": "chtdb-cheats-sles-00716-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02220-cht",
+      "title": "Extreme 500",
+      "serials": [
+        "SLES-02220"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02220.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02220",
+          "id": "libretro-ps1-cht-sony-playstation-extreme-500-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01290-cht",
+      "title": "F1 Championship Season 2000",
+      "serials": [
+        "SLUS-01290"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01290.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01290",
+          "id": "libretro-ps1-cht-sony-playstation-f1-championship-season-2000-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slps-01034-cht",
+      "title": "Fantastic Four",
+      "serials": [
+        "SLPS-01034"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01034.cht",
+      "keptInstead": [
+        {
+          "serial": "SLPS-01034",
+          "id": "libretro-ps1-cht-sony-playstation-fantastic-four-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-fifa-soccer-96-usa-europe-gameshark-cht",
+      "title": "FIFA Soccer 96",
+      "serials": [
+        "SLUS-00038",
+        "SLES-00116"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/FIFA%20Soccer%2096%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00038",
+          "id": "libretro-ps1-cht-sony-playstation-fifa-soccer-96-usa-europe-game-buster-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SLES-00116",
+          "id": "libretro-ps1-cht-sony-playstation-fifa-soccer-96-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02233-cht",
+      "title": "Fighting Force 2",
+      "serials": [
+        "SLES-02233"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02233.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02233",
+          "id": "libretro-ps1-cht-sony-playstation-fighting-force-2-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00064-cht",
+      "title": "Final Round, The",
+      "serials": [
+        "SLUS-00064"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00064.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00064",
+          "id": "libretro-ps1-cht-sony-playstation-final-round-the-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-fisherman-s-bait-bass-challenge-europe-game-buster-cht",
+      "title": "Fisherman's Bait - Bass Challenge",
+      "serials": [
+        "SLES-02085"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Fisherman%27s%20Bait%20-%20Bass%20Challenge%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02085",
+          "id": "chtdb-cheats-sles-02085-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00999-cht",
+      "title": "Fisherman's Bait 2 - Big Ol' Bass",
+      "serials": [
+        "SLUS-00999"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00999.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00999",
+          "id": "libretro-ps1-cht-sony-playstation-fisherman-s-bait-2-big-ol-bass-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-formula-one-2001-europe-game-buster-diff-cht",
+      "title": "Formula One 2001",
+      "serials": [
+        "SCES-03404",
+        "SCES-03423",
+        "SCES-03424",
+        "SCES-03524"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Formula%20One%202001%20%28Europe%29%20%28Game%20Buster%29%20%28diff%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-03404",
+          "id": "libretro-ps1-cht-sony-playstation-formula-one-2001-europe-game-buster-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SCES-03423",
+          "id": "libretro-ps1-cht-sony-playstation-formula-one-2001-europe-game-buster-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SCES-03424",
+          "id": "libretro-ps1-cht-sony-playstation-formula-one-2001-europe-game-buster-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SCES-03524",
+          "id": "libretro-ps1-cht-sony-playstation-formula-one-2001-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-fox-sports-golf-99-usa-gameshark-cht",
+      "title": "Fox Sports Golf '99",
+      "serials": [
+        "SLUS-00636"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/FOX%20Sports%20Golf%20%2799%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00636",
+          "id": "chtdb-cheats-slus-00636-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00690-cht",
+      "title": "G. Darius",
+      "serials": [
+        "SLUS-00690"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00690.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00690",
+          "id": "libretro-ps1-cht-sony-playstation-g-darius-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-00269-cht",
+      "title": "Galaxian^3",
+      "serials": [
+        "SCES-00269"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00269.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-00269",
+          "id": "libretro-ps1-cht-sony-playstation-galaxian-3-europe-japan-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02213-cht",
+      "title": "Glover",
+      "serials": [
+        "SLES-02213"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02213.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02213",
+          "id": "libretro-ps1-cht-sony-playstation-glover-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01150-cht",
+      "title": "Grudge Warriors",
+      "serials": [
+        "SLUS-01150"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01150.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01150",
+          "id": "libretro-ps1-cht-sony-playstation-grudge-warriors-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01226-cht",
+      "title": "Gundam Battle Assault",
+      "serials": [
+        "SLUS-01226"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01226.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01226",
+          "id": "libretro-ps1-cht-sony-playstation-gundam-battle-assault-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-hardcore-4x4-europe-game-buster-cht",
+      "title": "Hardcore 4x4",
+      "serials": [
+        "SLES-00261"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Hardcore%204x4%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00261",
+          "id": "chtdb-cheats-sles-00261-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-03974-cht",
+      "title": "Harry Potter and the Chamber of Secrets",
+      "serials": [
+        "SLES-03974"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03974.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-03974",
+          "id": "libretro-ps1-cht-sony-playstation-harry-potter-and-the-chamber-of-secrets-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00555-cht",
+      "title": "Hexen",
+      "serials": [
+        "SLES-00555"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00555.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00555",
+          "id": "libretro-ps1-cht-sony-playstation-hexen-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00348-cht",
+      "title": "Hexen",
+      "serials": [
+        "SLUS-00348"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00348.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00348",
+          "id": "libretro-ps1-cht-sony-playstation-hexen-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01293-cht",
+      "title": "Hot Wheels - Extreme Racing",
+      "serials": [
+        "SLUS-01293"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01293.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01293",
+          "id": "libretro-ps1-cht-sony-playstation-hot-wheels-extreme-racing-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02337-cht",
+      "title": "Hydro Thunder",
+      "serials": [
+        "SLES-02337"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02337.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02337",
+          "id": "libretro-ps1-cht-sony-playstation-hydro-thunder-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-ihra-drag-racing-usa-gameshark-cht",
+      "title": "IHRA Drag Racing",
+      "serials": [
+        "SLUS-01097"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/IHRA%20Drag%20Racing%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01097",
+          "id": "chtdb-cheats-slus-01097-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-imadoki-no-vampire-bloody-bride-japan-gameshark-cht",
+      "title": "Imadoki no Vampire - Bloody Bride",
+      "serials": [
+        "SLPS-00526"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Imadoki%20no%20Vampire%20-%20Bloody%20Bride%20%28Japan%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLPS-00526",
+          "id": "chtdb-cheats-slps-00526-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00225-cht",
+      "title": "Impact Racing",
+      "serials": [
+        "SLUS-00225"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00225.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00225",
+          "id": "libretro-ps1-cht-sony-playstation-impact-racing-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01267-cht",
+      "title": "Inspector Gadget - Gadget's Crazy Maze",
+      "serials": [
+        "SLUS-01267"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01267.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01267",
+          "id": "libretro-ps1-cht-sony-playstation-inspector-gadget-gadget-s-crazy-maze-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00709-cht",
+      "title": "Invasion from Beyond",
+      "serials": [
+        "SLUS-00709"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00709.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00709",
+          "id": "libretro-ps1-cht-sony-playstation-invasion-from-beyond-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-03250-cht",
+      "title": "Iron Soldier 3",
+      "serials": [
+        "SLES-03250"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03250.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-03250",
+          "id": "libretro-ps1-cht-sony-playstation-iron-soldier-3-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00480-cht",
+      "title": "Iznogoud",
+      "serials": [
+        "SLES-00480"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00480.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00480",
+          "id": "libretro-ps1-cht-sony-playstation-iznogoud-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-jet-moto-usa-gameshark-cht",
+      "title": "Jet Moto",
+      "serials": [
+        "SCUS-94309"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Jet%20Moto%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94309",
+          "id": "chtdb-cheats-scus-94309-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-jet-moto-3-usa-gameshark-cht",
+      "title": "Jet Moto 3",
+      "serials": [
+        "SCUS-94555"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Jet%20Moto%203%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94555",
+          "id": "chtdb-cheats-scus-94555-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-jet-rider-2-europe-game-buster-cht",
+      "title": "Jet Rider 2",
+      "serials": [
+        "SCES-01045"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Jet%20Rider%202%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-01045",
+          "id": "chtdb-cheats-sces-01045-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00112-cht",
+      "title": "Johnny Bazookatone",
+      "serials": [
+        "SLES-00112"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00112.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00112",
+          "id": "libretro-ps1-cht-sony-playstation-johnny-bazookatone-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01060-cht",
+      "title": "JoJo's Bizarre Adventure",
+      "serials": [
+        "SLUS-01060"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01060.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01060",
+          "id": "libretro-ps1-cht-sony-playstation-jojo-s-bizarre-adventure-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-jumping-flash-world-game-buster-cht",
+      "title": "Jumping Flash!",
+      "serials": [
+        "SCUS-94103",
+        "SCES-00003",
+        "SCPS-10022"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Jumping%20Flash%21%20%28World%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94103",
+          "id": "chtdb-cheats-scus-94103-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SCES-00003",
+          "id": "libretro-ps1-cht-sony-playstation-jumping-flash-world-gameshark-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SCPS-10022",
+          "id": "libretro-ps1-cht-sony-playstation-jumping-flash-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01412-cht",
+      "title": "Kickboxing",
+      "serials": [
+        "SLUS-01412"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01412.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01412",
+          "id": "libretro-ps1-cht-sony-playstation-kickboxing-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-00035-cht",
+      "title": "Kileak - The Blood",
+      "serials": [
+        "SCES-00035"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00035.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-00035",
+          "id": "libretro-ps1-cht-sony-playstation-kileak-the-blood-europe-japan-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-01878-cht",
+      "title": "Killer Loop",
+      "serials": [
+        "SLES-01878"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01878.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-01878",
+          "id": "libretro-ps1-cht-sony-playstation-killer-loop-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-scus-94205-cht",
+      "title": "King of Fighters '95, The",
+      "serials": [
+        "SCUS-94205"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94205.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94205",
+          "id": "libretro-ps1-cht-sony-playstation-king-of-fighters-95-the-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00737-cht",
+      "title": "Knockout Kings",
+      "serials": [
+        "SLUS-00737"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00737.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00737",
+          "id": "libretro-ps1-cht-sony-playstation-knockout-kings-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-lego-rock-raiders-europe-xploder-cht",
+      "title": "LEGO Rock Raiders",
+      "serials": [
+        "SLUS-00937",
+        "SLES-01690"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/LEGO%20Rock%20Raiders%20%28Europe%29%20%28Xploder%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00937",
+          "id": "libretro-ps1-cht-sony-playstation-lego-rock-raiders-usa-europe-game-buster-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SLES-01690",
+          "id": "chtdb-cheats-sles-01690-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00760-cht",
+      "title": "Lemmings & Oh No! More Lemmings",
+      "serials": [
+        "SLUS-00760"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00760.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00760",
+          "id": "libretro-ps1-cht-sony-playstation-lemmings-oh-no-more-lemmings-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-lethal-enforcers-i-ii-usa-gameshark-cht",
+      "title": "Lethal Enforcers I & II",
+      "serials": [
+        "SLUS-00293"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Lethal%20Enforcers%20I%20_%20II%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00293",
+          "id": "chtdb-cheats-slus-00293-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00013-cht",
+      "title": "Loaded",
+      "serials": [
+        "SLES-00013"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00013.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00013",
+          "id": "libretro-ps1-cht-sony-playstation-loaded-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-marble-master-usa-gameshark-cht",
+      "title": "Marble Master",
+      "serials": [
+        "SLUS-01471"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Marble%20Master%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01471",
+          "id": "chtdb-cheats-slus-01471-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-marvel-super-heroes-vs-street-fighter-usa-europe-gameshark-cht",
+      "title": "Marvel Super Heroes vs. Street Fighter",
+      "serials": [
+        "SLUS-00793",
+        "SLES-01792"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Marvel%20Super%20Heroes%20vs.%20Street%20Fighter%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00793",
+          "id": "libretro-ps1-cht-sony-playstation-marvel-super-heroes-vs-street-fighter-usa-europe-game-buster-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SLES-01792",
+          "id": "libretro-ps1-cht-sony-playstation-marvel-super-heroes-vs-street-fighter-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-01493-cht",
+      "title": "MediEvil",
+      "serials": [
+        "SCES-01493"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01493.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-01493",
+          "id": "libretro-ps1-cht-sony-playstation-medievil-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-mega-man-x3-europe-game-buster-cht",
+      "title": "Mega Man X3",
+      "serials": [
+        "SLES-00503"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Mega%20Man%20X3%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00503",
+          "id": "chtdb-cheats-sles-00503-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00594-e0562ca25bf7f417-cht",
+      "title": "Metal Gear Solid",
+      "serials": [
+        "SLUS-00594"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00594_E0562CA25BF7F417.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00594",
+          "id": "chtdb-cheats-slus-00594-cht",
+          "relation": "near-identical (0.96)"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-01507-cht",
+      "title": "Metal Gear Solid",
+      "serials": [
+        "SLES-01507"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01507.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-01507",
+          "id": "libretro-ps1-cht-sony-playstation-metal-gear-solid-world-game-buster-cht",
+          "relation": "near-identical (0.91)"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-01921-cht",
+      "title": "Micro Maniacs",
+      "serials": [
+        "SLES-01921"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01921.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-01921",
+          "id": "libretro-ps1-cht-sony-playstation-micro-maniacs-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02499-cht",
+      "title": "Midnight in Vegas",
+      "serials": [
+        "SLES-02499"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02499.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02499",
+          "id": "libretro-ps1-cht-sony-playstation-midnight-in-vegas-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01123-cht",
+      "title": "Miss Spider's Tea Party",
+      "serials": [
+        "SLUS-01123"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01123.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01123",
+          "id": "libretro-ps1-cht-sony-playstation-miss-spider-s-tea-party-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-motorhead-usa-europe-game-buster-cht",
+      "title": "Motorhead",
+      "serials": [
+        "SLUS-00717",
+        "SLES-00556"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Motorhead%20%28USA%2C%20Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00717",
+          "id": "chtdb-cheats-slus-00717-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SLES-00556",
+          "id": "chtdb-cheats-sles-00556-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02353-cht",
+      "title": "MTV Sports - Snowboarding",
+      "serials": [
+        "SLES-02353"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02353.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02353",
+          "id": "libretro-ps1-cht-sony-playstation-mtv-sports-snowboarding-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01187-cht",
+      "title": "Mummy, The",
+      "serials": [
+        "SLUS-01187"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01187.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01187",
+          "id": "libretro-ps1-cht-sony-playstation-mummy-the-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00637-cht",
+      "title": "N2O - Nitrous Oxide",
+      "serials": [
+        "SLUS-00637"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00637.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00637",
+          "id": "libretro-ps1-cht-sony-playstation-n2o-nitrous-oxide-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00374-cht",
+      "title": "NASCAR Racing",
+      "serials": [
+        "SLUS-00374"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00374.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00374",
+          "id": "libretro-ps1-cht-sony-playstation-nascar-racing-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01068-cht",
+      "title": "NASCAR Rumble",
+      "serials": [
+        "SLUS-01068"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01068.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01068",
+          "id": "libretro-ps1-cht-sony-playstation-nascar-rumble-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01571-cht",
+      "title": "NASCAR Thunder 2004",
+      "serials": [
+        "SLUS-01571"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01571.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01571",
+          "id": "libretro-ps1-cht-sony-playstation-nascar-thunder-2004-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02298-cht",
+      "title": "NHL Championship 2000",
+      "serials": [
+        "SLES-02298"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02298.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02298",
+          "id": "libretro-ps1-cht-sony-playstation-nhl-championship-2000-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02523-cht",
+      "title": "Nickelodeon Rugrats - Studio Tour",
+      "serials": [
+        "SLES-02523"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02523.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02523",
+          "id": "libretro-ps1-cht-sony-playstation-nickelodeon-rugrats-studio-tour-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-nickelodeon-spongebob-squarepants-supersponge-usa-europe-gameshark-cht",
+      "title": "Nickelodeon SpongeBob SquarePants - SuperSponge",
+      "serials": [
+        "SLUS-01352"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Nickelodeon%20SpongeBob%20SquarePants%20-%20SuperSponge%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01352",
+          "id": "chtdb-cheats-slus-01352-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-no-fear-downhill-mountain-biking-europe-game-buster-cht",
+      "title": "No Fear Downhill Mountain Biking",
+      "serials": [
+        "SLES-00849"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/No%20Fear%20Downhill%20Mountain%20Biking%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00849",
+          "id": "chtdb-cheats-sles-00849-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00698-cht",
+      "title": "O.D.T.",
+      "serials": [
+        "SLUS-00698"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00698.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00698",
+          "id": "libretro-ps1-cht-sony-playstation-o-d-t-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02061-cht",
+      "title": "PGA European Tour Golf",
+      "serials": [
+        "SLES-02061"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02061.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02061",
+          "id": "libretro-ps1-cht-sony-playstation-pga-european-tour-golf-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-pinobee-usa-europe-gameshark-cht",
+      "title": "Pinobee",
+      "serials": [
+        "SLUS-01494"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Pinobee%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01494",
+          "id": "chtdb-cheats-slus-01494-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00653-cht",
+      "title": "Pocket Fighter",
+      "serials": [
+        "SLUS-00653"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00653.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00653",
+          "id": "libretro-ps1-cht-sony-playstation-pocket-fighter-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-pong-europe-game-buster-cht",
+      "title": "Pong",
+      "serials": [
+        "SLES-02020"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Pong%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02020",
+          "id": "chtdb-cheats-sles-02020-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-power-spike-pro-beach-volleyball-usa-gameshark-cht",
+      "title": "Power Spike - Pro Beach Volleyball",
+      "serials": [
+        "SLUS-01196"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Power%20Spike%20-%20Pro%20Beach%20Volleyball%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01196",
+          "id": "chtdb-cheats-slus-01196-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-poy-poy-2-europe-game-buster-cht",
+      "title": "Poy Poy 2",
+      "serials": [
+        "SLES-01536"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Poy%20Poy%202%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-01536",
+          "id": "chtdb-cheats-sles-01536-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-prince-naseem-boxing-europe-game-buster-cht",
+      "title": "Prince Naseem Boxing",
+      "serials": [
+        "SLES-00017"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Prince%20Naseem%20Boxing%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00017",
+          "id": "chtdb-cheats-sles-00017-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01260-cht",
+      "title": "Pro Pinball - Big Race USA",
+      "serials": [
+        "SLUS-01260"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01260.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01260",
+          "id": "libretro-ps1-cht-sony-playstation-pro-pinball-big-race-usa-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02466-cht",
+      "title": "Pro Pinball - Fantastic Journey",
+      "serials": [
+        "SLES-02466"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02466.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02466",
+          "id": "libretro-ps1-cht-sony-playstation-pro-pinball-fantastic-journey-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00606-cht",
+      "title": "Pro Pinball - Timeshock!",
+      "serials": [
+        "SLES-00606"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00606.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00606",
+          "id": "libretro-ps1-cht-sony-playstation-pro-pinball-timeshock-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-pro-pinball-usa-gameshark-cht",
+      "title": "Pro-Pinball",
+      "serials": [
+        "SLUS-00371"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Pro-Pinball%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00371",
+          "id": "chtdb-cheats-slus-00371-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00045-cht",
+      "title": "Project Overkill",
+      "serials": [
+        "SLUS-00045"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00045.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00045",
+          "id": "libretro-ps1-cht-sony-playstation-project-overkill-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01371-cht",
+      "title": "Putter Golf",
+      "serials": [
+        "SLUS-01371"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01371.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01371",
+          "id": "libretro-ps1-cht-sony-playstation-putter-golf-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01461-cht",
+      "title": "Rageball",
+      "serials": [
+        "SLUS-01461"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01461.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01461",
+          "id": "libretro-ps1-cht-sony-playstation-rageball-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00542-cht",
+      "title": "Rascal",
+      "serials": [
+        "SLUS-00542"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00542.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00542",
+          "id": "libretro-ps1-cht-sony-playstation-rascal-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01285-cht",
+      "title": "RC de Go!",
+      "serials": [
+        "SLUS-01285"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01285.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01285",
+          "id": "libretro-ps1-cht-sony-playstation-rc-de-go-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02274-cht",
+      "title": "Renegade Racers",
+      "serials": [
+        "SLES-02274"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02274.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02274",
+          "id": "libretro-ps1-cht-sony-playstation-renegade-racers-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-00001-cht",
+      "title": "Ridge Racer",
+      "serials": [
+        "SCES-00001"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-00001.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-00001",
+          "id": "libretro-ps1-cht-sony-playstation-ridge-racer-world-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-risk-the-game-of-global-domination-usa-gameshark-cht",
+      "title": "Risk - The Game of Global Domination",
+      "serials": [
+        "SLUS-00616"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Risk%20-%20The%20Game%20of%20Global%20Domination%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00616",
+          "id": "chtdb-cheats-slus-00616-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-01158-cht",
+      "title": "Road Rash 3D",
+      "serials": [
+        "SLES-01158"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01158.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-01158",
+          "id": "libretro-ps1-cht-sony-playstation-road-rash-3d-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00539-cht",
+      "title": "Robotron X",
+      "serials": [
+        "SLES-00539"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00539.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00539",
+          "id": "libretro-ps1-cht-sony-playstation-robotron-x-world-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-s-c-a-r-s-usa-europe-gameshark-cht",
+      "title": "S.C.A.R.S.",
+      "serials": [
+        "SLUS-00692",
+        "SLES-01286"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/S.C.A.R.S.%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00692",
+          "id": "libretro-ps1-cht-sony-playstation-s-c-a-r-s-usa-europe-game-buster-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SLES-01286",
+          "id": "libretro-ps1-cht-sony-playstation-s-c-a-r-s-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-03286-cht",
+      "title": "Saban's Power Rangers - Lightspeed Rescue",
+      "serials": [
+        "SLES-03286"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03286.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-03286",
+          "id": "libretro-ps1-cht-sony-playstation-saban-s-power-rangers-lightspeed-rescue-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00505-cht",
+      "title": "San Francisco Rush - Extreme Racing",
+      "serials": [
+        "SLUS-00505"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00505.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00505",
+          "id": "libretro-ps1-cht-sony-playstation-san-francisco-rush-extreme-racing-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-02919-cht",
+      "title": "Sanvein",
+      "serials": [
+        "SLES-02919"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-02919.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-02919",
+          "id": "libretro-ps1-cht-sony-playstation-sanvein-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-shadow-gunner-the-robot-wars-europe-gameshark-cht",
+      "title": "Shadow Gunner - The Robot Wars",
+      "serials": [
+        "SLES-01359"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Shadow%20Gunner%20-%20The%20Robot%20Wars%20%28Europe%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-01359",
+          "id": "chtdb-cheats-sles-01359-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00863-cht",
+      "title": "Shadow Tower",
+      "serials": [
+        "SLUS-00863"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00863.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00863",
+          "id": "libretro-ps1-cht-sony-playstation-shadow-tower-usa-japan-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-shellshock-usa-europe-gameshark-diff-cht",
+      "title": "Shellshock",
+      "serials": [
+        "SLUS-00031",
+        "SLES-00026",
+        "SLES-00215",
+        "SLES-00216"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Shellshock%20%28USA%2C%20Europe%29%20%28GameShark%29%20%28diff%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00031",
+          "id": "libretro-ps1-cht-sony-playstation-shellshock-usa-europe-game-buster-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SLES-00026",
+          "id": "libretro-ps1-cht-sony-playstation-shellshock-usa-europe-game-buster-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SLES-00215",
+          "id": "libretro-ps1-cht-sony-playstation-shellshock-usa-europe-game-buster-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SLES-00216",
+          "id": "libretro-ps1-cht-sony-playstation-shellshock-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00341-cht",
+      "title": "Skeleton Warriors",
+      "serials": [
+        "SLES-00341"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00341.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00341",
+          "id": "libretro-ps1-cht-sony-playstation-skeleton-warriors-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-skydiving-extreme-usa-gameshark-cht",
+      "title": "Skydiving Extreme",
+      "serials": [
+        "SLUS-01392"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Skydiving%20Extreme%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01392",
+          "id": "chtdb-cheats-slus-01392-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-smurf-racer-usa-gameshark-cht",
+      "title": "Smurf Racer!",
+      "serials": [
+        "SLUS-01359"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Smurf%20Racer%21%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01359",
+          "id": "chtdb-cheats-slus-01359-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-snowboarding-usa-gameshark-cht",
+      "title": "Snowboarding",
+      "serials": [
+        "SLUS-01287"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Snowboarding%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01287",
+          "id": "chtdb-cheats-slus-01287-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00822-cht",
+      "title": "Soul of the Samurai",
+      "serials": [
+        "SLUS-00822"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00822.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00822",
+          "id": "libretro-ps1-cht-sony-playstation-soul-of-the-samurai-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-space-griffon-vf-9-usa-japan-game-buster-cht",
+      "title": "Space Griffon VF-9",
+      "serials": [
+        "SLUS-00153",
+        "SLPS-00012"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Space%20Griffon%20VF-9%20%28USA%2C%20Japan%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00153",
+          "id": "chtdb-cheats-slus-00153-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SLPS-00012",
+          "id": "libretro-ps1-cht-sony-playstation-space-griffon-vf-9-usa-japan-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01447-cht",
+      "title": "Spec Ops - Airborne Commando",
+      "serials": [
+        "SLUS-01447"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01447.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01447",
+          "id": "libretro-ps1-cht-sony-playstation-spec-ops-airborne-commando-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-speed-punks-usa-gameshark-cht",
+      "title": "Speed Punks",
+      "serials": [
+        "SCUS-94563"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Speed%20Punks%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94563",
+          "id": "chtdb-cheats-scus-94563-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01218-cht",
+      "title": "Speedball 2100",
+      "serials": [
+        "SLUS-01218"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01218.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01218",
+          "id": "libretro-ps1-cht-sony-playstation-speedball-2100-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-speedster-europe-game-buster-cht",
+      "title": "Speedster",
+      "serials": [
+        "SLES-00575"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Speedster%20%28Europe%29%20%28Game%20Buster%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00575",
+          "id": "chtdb-cheats-sles-00575-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-spyro-2-gateway-to-glimmer-europe-gameshark-cht",
+      "title": "Spyro 2 - Gateway to Glimmer",
+      "serials": [
+        "SCES-02104"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Spyro%202%20-%20Gateway%20to%20Glimmer%20%28Europe%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-02104",
+          "id": "chtdb-cheats-sces-02104-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-spyro-2-ripto-s-rage-usa-cht",
+      "title": "Spyro 2 - Ripto's Rage!",
+      "serials": [
+        "SCUS-94425"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Spyro%202%20-%20Ripto%27s%20Rage%21%20%28USA%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94425",
+          "id": "chtdb-cheats-scus-94425-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-01707-cht",
+      "title": "Star Ixiom",
+      "serials": [
+        "SCES-01707"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01707.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-01707",
+          "id": "libretro-ps1-cht-sony-playstation-star-ixiom-europe-japan-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00094-cht",
+      "title": "Starwinder - The Ultimate Space Race",
+      "serials": [
+        "SLUS-00094"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00094.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00094",
+          "id": "libretro-ps1-cht-sony-playstation-starwinder-the-ultimate-space-race-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00093-cht",
+      "title": "Steel Harbinger",
+      "serials": [
+        "SLUS-00093"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00093.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00093",
+          "id": "libretro-ps1-cht-sony-playstation-steel-harbinger-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-scus-94902-cht",
+      "title": "Steel Reign",
+      "serials": [
+        "SCUS-94902"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94902.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94902",
+          "id": "libretro-ps1-cht-sony-playstation-steel-reign-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00197-cht",
+      "title": "Street Fighter Alpha - Warriors' Dreams",
+      "serials": [
+        "SLUS-00197"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00197.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00197",
+          "id": "libretro-ps1-cht-sony-playstation-street-fighter-alpha-warriors-dreams-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00296-cht",
+      "title": "Street Racer",
+      "serials": [
+        "SLES-00296"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00296.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00296",
+          "id": "libretro-ps1-cht-sony-playstation-street-racer-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01163-cht",
+      "title": "Strider 2",
+      "serials": [
+        "SLUS-01163"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01163.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01163",
+          "id": "libretro-ps1-cht-sony-playstation-strider-2-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01337-cht",
+      "title": "Strikers 1945",
+      "serials": [
+        "SLUS-01337"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01337.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01337",
+          "id": "libretro-ps1-cht-sony-playstation-strikers-1945-usa-japan-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-supercross-circuit-usa-gameshark-cht",
+      "title": "SuperCross Circuit",
+      "serials": [
+        "SCUS-94453"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/SuperCross%20Circuit%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94453",
+          "id": "chtdb-cheats-scus-94453-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-01910-cht",
+      "title": "Syphon Filter",
+      "serials": [
+        "SCES-01910"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01910.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-01910",
+          "id": "libretro-ps1-cht-sony-playstation-syphon-filter-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01348-cht",
+      "title": "Tennis",
+      "serials": [
+        "SLUS-01348"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01348.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01348",
+          "id": "libretro-ps1-cht-sony-playstation-tennis-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-test-drive-le-mans-usa-gameshark-cht",
+      "title": "Test Drive Le Mans",
+      "serials": [
+        "SLUS-01077"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Test%20Drive%20Le%20Mans%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01077",
+          "id": "chtdb-cheats-slus-01077-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00935-cht",
+      "title": "Thrasher - Skate and Destroy",
+      "serials": [
+        "SLUS-00935"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00935.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00935",
+          "id": "libretro-ps1-cht-sony-playstation-thrasher-skate-and-destroy-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00342-cht",
+      "title": "Time Commando",
+      "serials": [
+        "SLUS-00342"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00342.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00342",
+          "id": "libretro-ps1-cht-sony-playstation-time-commando-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sces-01996-cht",
+      "title": "Tiny Toon Adventures - Buster and the Beanstalk",
+      "serials": [
+        "SCES-01996"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCES-01996.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-01996",
+          "id": "libretro-ps1-cht-sony-playstation-tiny-toon-adventures-buster-and-the-beanstalk-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-tnn-motorsports-hardcore-tr-usa-gameshark-cht",
+      "title": "TNN Motorsports HardCore TR",
+      "serials": [
+        "SLUS-00980"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/TNN%20Motorsports%20HardCore%20TR%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00980",
+          "id": "chtdb-cheats-slus-00980-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-01136-cht",
+      "title": "Tom Clancy's Rainbow Six",
+      "serials": [
+        "SLES-01136"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-01136.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-01136",
+          "id": "libretro-ps1-cht-sony-playstation-tom-clancy-s-rainbow-six-usa-europe-game-buster-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01108-cht",
+      "title": "Tom Clancy's Rainbow Six - Rogue Spear",
+      "serials": [
+        "SLUS-01108"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01108.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01108",
+          "id": "libretro-ps1-cht-sony-playstation-tom-clancy-s-rainbow-six-rogue-spear-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-scus-94560-cht",
+      "title": "Twisted Metal 4",
+      "serials": [
+        "SCUS-94560"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94560.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94560",
+          "id": "libretro-ps1-cht-sony-playstation-twisted-metal-4-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01138-cht",
+      "title": "Vampire Hunter D",
+      "serials": [
+        "SLUS-01138"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01138.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01138",
+          "id": "libretro-ps1-cht-sony-playstation-vampire-hunter-d-world-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-01413-cht",
+      "title": "Weakest Link, The",
+      "serials": [
+        "SLUS-01413"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-01413.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01413",
+          "id": "libretro-ps1-cht-sony-playstation-weakest-link-the-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00683-cht",
+      "title": "Wheel of Fortune",
+      "serials": [
+        "SLUS-00683"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00683.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00683",
+          "id": "libretro-ps1-cht-sony-playstation-wheel-of-fortune-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-scus-94567-cht",
+      "title": "Who Wants to Be a Millionaire - 2nd Edition",
+      "serials": [
+        "SCUS-94567"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94567.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94567",
+          "id": "libretro-ps1-cht-sony-playstation-who-wants-to-be-a-millionaire-2nd-edition-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-scus-94644-cht",
+      "title": "Who Wants to Be a Millionaire - 3rd Edition",
+      "serials": [
+        "SCUS-94644"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SCUS-94644.cht",
+      "keptInstead": [
+        {
+          "serial": "SCUS-94644",
+          "id": "libretro-ps1-cht-sony-playstation-who-wants-to-be-a-millionaire-3rd-edition-usa-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00336-cht",
+      "title": "Worms",
+      "serials": [
+        "SLUS-00336"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00336.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00336",
+          "id": "libretro-ps1-cht-sony-playstation-worms-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00246-cht",
+      "title": "WWF In Your House",
+      "serials": [
+        "SLUS-00246"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00246.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00246",
+          "id": "libretro-ps1-cht-sony-playstation-wwf-in-your-house-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-slus-00013-cht",
+      "title": "WWF WrestleMania - The Arcade Game",
+      "serials": [
+        "SLUS-00013"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00013.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00013",
+          "id": "libretro-ps1-cht-sony-playstation-wwf-wrestlemania-the-arcade-game-usa-europe-gameshark-diff-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-00103-cht",
+      "title": "WWF WrestleMania - The Arcade Game",
+      "serials": [
+        "SLES-00103"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-00103.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-00103",
+          "id": "libretro-ps1-cht-sony-playstation-wwf-wrestlemania-the-arcade-game-usa-europe-gameshark-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-x-games-pro-boarder-world-gameshark-cht",
+      "title": "X Games Pro Boarder",
+      "serials": [
+        "SLUS-00704",
+        "SCES-01556",
+        "SLPS-01944"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/X%20Games%20Pro%20Boarder%20%28World%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-00704",
+          "id": "chtdb-cheats-slus-00704-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SCES-01556",
+          "id": "libretro-ps1-cht-sony-playstation-x-games-pro-boarder-world-gameshark-diff-cht",
+          "relation": "subset"
+        },
+        {
+          "serial": "SLPS-01944",
+          "id": "libretro-ps1-cht-sony-playstation-x-games-pro-boarder-world-gameshark-diff-cht",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "libretro-ps1-cht-sony-playstation-xs-junior-league-dodgeball-usa-gameshark-cht",
+      "title": "XS Junior League Dodgeball",
+      "serials": [
+        "SLUS-01560"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/XS%20Junior%20League%20Dodgeball%20%28USA%29%20%28GameShark%29.cht",
+      "keptInstead": [
+        {
+          "serial": "SLUS-01560",
+          "id": "chtdb-cheats-slus-01560-cht",
+          "relation": "subset"
+        }
+      ]
+    }
+  ]
+}

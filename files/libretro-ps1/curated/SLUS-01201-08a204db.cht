@@ -1,0 +1,282 @@
+# Alone in the Dark - The New Nightmare (SLUS-01201)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alone%20in%20the%20Dark%20-%20The%20New%20Nightmare%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max Item - Slot 1]
+801451C6 0063
+
+[Max Item - Slot 10]
+801451EA 0063
+
+[Max Item - Slot 11]
+801451EE 0063
+
+[Max Item - Slot 12]
+801451F2 0063
+
+[Max Item - Slot 13]
+801451F6 0063
+
+[Max Item - Slot 14]
+801451FA 0063
+
+[Max Item - Slot 15]
+801451FE 0063
+
+[Max Item - Slot 16]
+80145202 0063
+
+[Max Item - Slot 17]
+80145206 0063
+
+[Max Item - Slot 18]
+8014520A 0063
+
+[Max Item - Slot 19]
+8014520E 0063
+
+[Max Item - Slot 2]
+801451CA 0063
+
+[Max Item - Slot 20]
+80145212 0063
+
+[Max Item - Slot 21]
+80145216 0063
+
+[Max Item - Slot 22]
+8014521A 0063
+
+[Max Item - Slot 23]
+8014521E 0063
+
+[Max Item - Slot 24]
+80145222 0063
+
+[Max Item - Slot 25]
+80145226 0063
+
+[Max Item - Slot 26]
+8014522A 0063
+
+[Max Item - Slot 27]
+8014522E 0063
+
+[Max Item - Slot 28]
+80145232 0063
+
+[Max Item - Slot 29]
+80145236 0063
+
+[Max Item - Slot 3]
+801451CE 0063
+
+[Max Item - Slot 30]
+8014523A 0063
+
+[Max Item - Slot 31]
+8014523E 0063
+
+[Max Item - Slot 32]
+80145242 0063
+
+[Max Item - Slot 33]
+80145246 0063
+
+[Max Item - Slot 34]
+8014524A 0063
+
+[Max Item - Slot 35]
+8014524E 0063
+
+[Max Item - Slot 36]
+80145252 0063
+
+[Max Item - Slot 37]
+80145256 0063
+
+[Max Item - Slot 38]
+8014525A 0063
+
+[Max Item - Slot 39]
+8014525E 0063
+
+[Max Item - Slot 4]
+801451D2 0063
+
+[Max Item - Slot 40]
+80145262 0063
+
+[Max Item - Slot 41]
+80145266 0063
+
+[Max Item - Slot 42]
+8014526A 0063
+
+[Max Item - Slot 43]
+8014526E 0063
+
+[Max Item - Slot 44]
+80145272 0063
+
+[Max Item - Slot 45]
+80145276 0063
+
+[Max Item - Slot 46]
+8014527A 0063
+
+[Max Item - Slot 47]
+8014527E 0063
+
+[Max Item - Slot 48]
+80145282 0063
+
+[Max Item - Slot 49]
+80145286 0063
+
+[Max Item - Slot 5]
+801451D6 0063
+
+[Max Item - Slot 50]
+8014528A 0063
+
+[Max Item - Slot 51]
+8014528E 0063
+
+[Max Item - Slot 52]
+80145292 0063
+
+[Max Item - Slot 53]
+80145296 0063
+
+[Max Item - Slot 54]
+8014529A 0063
+
+[Max Item - Slot 55]
+8014529E 0063
+
+[Max Item - Slot 56]
+801452A2 0063
+
+[Max Item - Slot 57]
+801452A6 0063
+
+[Max Item - Slot 58]
+801452AA 0063
+
+[Max Item - Slot 59]
+801452AE 0063
+
+[Max Item - Slot 6]
+801451DA 0063
+
+[Max Item - Slot 60]
+801452B2 0063
+
+[Max Item - Slot 61]
+801452B6 0063
+
+[Max Item - Slot 62]
+801452BA 0063
+
+[Max Item - Slot 63]
+801452BE 0063
+
+[Max Item - Slot 64]
+801452C2 0063
+
+[Max Item - Slot 65]
+801452C6 0063
+
+[Max Item - Slot 66]
+801452CA 0063
+
+[Max Item - Slot 67]
+801452CE 0063
+
+[Max Item - Slot 68]
+801452D2 0063
+
+[Max Item - Slot 69]
+801452D6 0063
+
+[Max Item - Slot 7]
+801451DE 0063
+
+[Max Item - Slot 70]
+801452DA 0063
+
+[Max Item - Slot 71]
+801452DE 0063
+
+[Max Item - Slot 72]
+801452E2 0063
+
+[Max Item - Slot 73]
+801452E6 0063
+
+[Max Item - Slot 74]
+801452EA 0063
+
+[Max Item - Slot 75]
+801452EE 0063
+
+[Max Item - Slot 76]
+801452F2 0063
+
+[Max Item - Slot 77]
+801452F6 0063
+
+[Max Item - Slot 78]
+801452FA 0063
+
+[Max Item - Slot 79]
+801452FE 0063
+
+[Max Item - Slot 8]
+801451E2 0063
+
+[Max Item - Slot 80]
+80145302 0063
+
+[Max Item - Slot 81]
+80145306 0063
+
+[Max Item - Slot 82]
+8014530A 0063
+
+[Max Item - Slot 83]
+8014530E 0063
+
+[Max Item - Slot 84]
+80145312 0063
+
+[Max Item - Slot 85]
+80145316 0063
+
+[Max Item - Slot 86]
+8014531A 0063
+
+[Max Item - Slot 87]
+8014531E 0063
+
+[Max Item - Slot 88]
+80145322 0063
+
+[Max Item - Slot 89]
+80145326 0063
+
+[Max Item - Slot 9]
+801451E6 0063
+
+[Max Item - Slot 90]
+8014532A 0063
+
+[Max Item - Slot 91]
+8014532E 0063
+
+[Max Item - Slot 92]
+80145332 0063

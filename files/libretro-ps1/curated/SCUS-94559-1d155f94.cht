@@ -1,0 +1,21 @@
+# Cool Boarders 4 (SCUS-94559)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Cool%20Boarders%204%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Just press X to Jump]
+800A21C6 05DC
+
+[Opponent 1 Character Modifier]
+30067953 0000
+3006796F 0000
+
+[Opponent 2 Character Modifier]
+30067952 0000
+3006796E 0000
+
+[Opponent 3 Character Modifier]
+30067951 0000
+3006796D 0000

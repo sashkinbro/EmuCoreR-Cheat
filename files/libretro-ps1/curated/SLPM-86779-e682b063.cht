@@ -1,0 +1,50 @@
+# Tomb Raider V - Chronicles (SLPM-86779)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tomb%20Raider%20V%20-%20Chronicles%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Climb Any Wall]
+800A7D6E 0001
+
+[Have All Ammo]
+50000602 0000
+800A7EAA FFFF
+
+[Have All Items]
+50000302 0000
+800A7EA2 FFFF
+
+[Inf. Air]
+800A7D76 0A8C
+
+[Inf. Health (All Levels)]
+800480F4 03E8
+800480F6 3402
+80048104 0022
+80048106 A4C2
+
+[Inf. Run Gauge]
+800A4608 0080
+
+[OK Status]
+800A7D90 0000
+800A7D92 0000
+
+[Perfect Stage Results]
+50000402 0000
+800ADAE8 0000
+800ADAF6 0046
+
+[Total Time = 00:00]
+800A45B4 0000
+800A45B6 0000
+
+[Unlock All Extras]
+8003CB78 0001
+8003CB90 0001
+8003CBC8 0001
+8003CBE0 0001
+800ADB0E 0909
+800ADB10 0909

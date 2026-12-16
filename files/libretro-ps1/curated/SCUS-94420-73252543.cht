@@ -1,0 +1,109 @@
+# NFL Xtreme 2 (SCUS-94420)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NFL%20Xtreme%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Time]
+300CF0A5 0046
+
+[Press L1 & Select to Reset the Quarter]
+D00EA5C0 0104
+300CF0A5 0046
+
+[Press L2 & Select to End the Quarter]
+D00EA5C0 0101
+300CF0A5 0000
+
+[Character Creation - Max Accuracy/Moves/Aggression]
+8008B3BC 0063
+
+[Character Creation - Max Arm Strength/Hands/Tackling]
+8008B3B4 0063
+
+[Character Creation - Max Intelligence/Blocking/Strength]
+8008B3C4 0063
+
+[Character Creation - Max Quickness]
+8008B3AC 0063
+
+[Character Creation - Max Speed]
+8008B39C 0063
+
+[Character Creation - Max Stamina]
+8008B3A4 0063
+
+[Character Creation - Max Tackle Breaking/Covers]
+8008B3CC 0063
+
+[Big Head Mode]
+30011250 0001
+
+[Big Players Mode]
+30011254 0001
+
+[Crazy Mode]
+30011252 0001
+
+[Flat Head Mode]
+30011251 0001
+
+[Long Arms Mode]
+30011256 0001
+
+[Long Neck Mode]
+30011253 0001
+
+[P1 Away Has Control of Ball]
+D00EA5C0 0100
+800CF314 0001
+
+[P1 First Down]
+D00EA5C0 0004
+800CEF4E 0000
+
+[P1 Fourth Down]
+D00EA5C0 0008
+800CEF4E 0300
+
+[P1 Home Has Control of Ball]
+D00EA5C0 0100
+800CF314 0000
+
+[P2 Away Has Control of Ball]
+D00EA5D0 0100
+800CF314 0001
+
+[P2 First Down]
+D00EA5D0 0004
+800CEF4E 0000
+
+[P2 Fourth Down]
+D00EA5D0 0008
+800CEF4E 0300
+
+[P2 Home Has Control of Ball]
+D00EA5D0 0100
+800CF314 0000
+
+[Play in Egypt]
+3001125B 0001
+
+[Play on Aircraft Carrier]
+30011258 0001
+
+[Play on City Scape]
+3001125A 0001
+
+[Play on Pool Table]
+3001125C 0001
+
+[Play on The Moon]
+30011259 0001
+
+[Short Arms Mode]
+30011257 0001
+
+[Tiny Players Mode]
+30011255 0001

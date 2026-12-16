@@ -1,0 +1,38 @@
+# Trap Gunner (SLPS-01494)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Trap%20Gunner%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Guns P1]
+80125724 0900
+
+[Infinite Guns P2]
+8012612C 0900
+
+[Infinite HP P1]
+801256E2 03E8
+801256E4 03E8
+
+[Infinite HP P2]
+801260EA 03E8
+801260EC 03E8
+
+[Infinite Weapons P1]
+801256C8 0163
+801256CA 6302
+801256CE 0563
+801256D0 6307
+801256D4 0F63
+801256D6 630A
+
+[Infinite Weapons P2]
+801260CE 6302
+801260D0 0463
+801260D2 6304
+801260D4 0404
+801260D6 0663
+
+[Move Faster]
+801256F8 021C

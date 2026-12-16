@@ -1,0 +1,270 @@
+# Destruction Derby Raw (SLUS-00912)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Destruction%20Derby%20Raw%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Smash 4 $ Mode - Buy Any Car (Garage)]
+D00344A8 0076
+800344AA 2400
+
+[Smash 4 $ Mode - Buy Cars Without Money (Garage)]
+D003448C 007C
+8003448E 2400
+
+[Smash 4 $ Mode - Infinite Money (Garage)]
+80066AFC FFFF
+
+[Smash 4 $ Mode - Max Money (Garage)]
+80066AFC FFFF
+80066AFE 7FFF
+
+[Smash 4 $ Mode - Unlock Bullet (Garage)]
+D003448C 007C
+80067014 000A
+
+[Smash 4 $ Mode - Unlock Bullet 2 (Garage)]
+D003448C 007C
+800670EC 004A
+
+[Smash 4 $ Mode - Unlock Bullhead (Garage)]
+D003448C 007C
+80066CD8 000B
+
+[Smash 4 $ Mode - Unlock Bullhead 2 (Garage)]
+D003448C 007C
+80066D44 004B
+
+[Smash 4 $ Mode - Unlock Cheetah (Garage)]
+D003448C 007C
+80066CB4 0005
+
+[Smash 4 $ Mode - Unlock Cheetah 2 (Garage)]
+D003448C 007C
+80066DD4 0045
+
+[Smash 4 $ Mode - Unlock Colorado (Garage)]
+D003448C 007C
+80066C48 0001
+
+[Smash 4 $ Mode - Unlock Colorado 2 (Garage)]
+D003448C 007C
+80066EF4 0041
+
+[Smash 4 $ Mode - Unlock Grizzler (Garage)]
+D003448C 007C
+80066EAC 000E
+
+[Smash 4 $ Mode - Unlock Grizzler 2 (Garage)]
+D003448C 007C
+80066F84 004E
+
+[Smash 4 $ Mode - Unlock Lightning (Garage)]
+D003448C 007C
+80066DF8 0006
+
+[Smash 4 $ Mode - Unlock Lightning 2 (Garage)]
+D003448C 007C
+80067080 0046
+
+[Smash 4 $ Mode - Unlock Monsterwheel (Garage)]
+D003448C 007C
+80066FF0 000D
+
+[Smash 4 $ Mode - Unlock Monsterwheel 2 (Garage)]
+D003448C 007C
+80067134 004D
+
+[Smash 4 $ Mode - Unlock Police (Garage)]
+D003448C 007C
+80067038 0010
+
+[Smash 4 $ Mode - Unlock Police 2 (Garage)]
+D003448C 007C
+80067110 0050
+
+[Smash 4 $ Mode - Unlock Raven (Garage)]
+D003448C 007C
+80066CFC 0007
+
+[Smash 4 $ Mode - Unlock Raven 2 (Garage)]
+D003448C 007C
+80066FCC 0047
+
+[Smash 4 $ Mode - Unlock Raw Van (Garage)]
+D003448C 007C
+80066C90 0004
+
+[Smash 4 $ Mode - Unlock Raw Van 2 (Garage)]
+D003448C 007C
+80066DB0 004C
+
+[Smash 4 $ Mode - Unlock Razorback (Garage)]
+D003448C 007C
+80066D20 0004
+
+[Smash 4 $ Mode - Unlock Razorback 2 (Garage)]
+D003448C 007C
+80066FA8 0044
+
+[Smash 4 $ Mode - Unlock Ricochet (Garage)]
+D003448C 007C
+80066C6C 0003
+
+[Smash 4 $ Mode - Unlock Ricochet 2 (Garage)]
+D003448C 007C
+80066ED0 0043
+
+[Smash 4 $ Mode - Unlock Rockstar (Garage)]
+D003448C 007C
+80066E64 000F
+
+[Smash 4 $ Mode - Unlock Rockstar 2 (Garage)]
+D003448C 007C
+80066F3C 004F
+
+[Smash 4 $ Mode - Unlock Scorpion (Garage)]
+D003448C 007C
+80066E40 0008
+
+[Smash 4 $ Mode - Unlock Scorpion 2 (Garage)]
+D003448C 007C
+800670C8 0048
+
+[Smash 4 $ Mode - Unlock Stinger (Garage)]
+D003448C 007C
+80066D8C 0000
+
+[Smash 4 $ Mode - Unlock Stinger 2 (Garage)]
+D003448C 007C
+80066F18 0040
+
+[Smash 4 $ Mode - Unlock Supernova (Garage)]
+D003448C 007C
+80066D68 0009
+
+[Smash 4 $ Mode - Unlock Supernova 2 (Garage)]
+D003448C 007C
+8006705C 0049
+
+[Smash 4 $ Mode - Unlock Taxi Cab (Garage)]
+D003448C 007C
+80066E88 0011
+
+[Smash 4 $ Mode - Unlock Taxi Cab 2 (Garage)]
+D003448C 007C
+80066F60 0051
+
+[Smash 4 $ Mode - Unlock Thunderhawk (Garage)]
+D003448C 007C
+80066E1C 0002
+
+[Smash 4 $ Mode - Unlock Thunderhawk 2 (Garage)]
+D003448C 007C
+800670A4 0042
+
+[Wreckin' Racing Mode - Alway Start On Last Lap]
+D00BEB1C FFFF
+C20AA40C 0004
+800BEB1C 0000
+
+[Wreckin' Racing Mode - Avalanche 2 Max Points Achieved]
+800C0EA8 FFFF
+800C0EAA 7FFF
+
+[Wreckin' Racing Mode - Avalanche Max Points Achieved]
+800C0DB8 FFFF
+800C0DBA 7FFF
+
+[Wreckin' Racing Mode - Axe Head 2 Max Points Achieved]
+800C0F20 FFFF
+800C0F22 7FFF
+
+[Wreckin' Racing Mode - Axe Head Max Points Achieved]
+800C0C78 FFFF
+800C0C7A 7FFF
+
+[Wreckin' Racing Mode - Carpark Max Points Achieved]
+800C0E58 FFFF
+800C0E5A 7FFF
+
+[Wreckin' Racing Mode - Cyclone Max Points Achieved]
+800C0FC0 FFFF
+800C0FC2 7FFF
+
+[Wreckin' Racing Mode - Dragonfly 2 Max Points Achieved]
+800C0ED0 FFFF
+800C0ED2 7FFF
+
+[Wreckin' Racing Mode - Dragonfly Max Points Achieved]
+800C0C28 FFFF
+800C0C2A 7FFF
+
+[Wreckin' Racing Mode - Fall Out 2 Max Points Achieved]
+800C0D68 FFFF
+800C0D6A 7FFF
+
+[Wreckin' Racing Mode - Fall Out Max Points Achieved]
+800C0CA0 FFFF
+800C0CA2 7FFF
+
+[Wreckin' Racing Mode - Four Max Points Achieved]
+800C0F98 FFFF
+800C0F9A 7FFF
+
+[Wreckin' Racing Mode - Jagged Edge Max Points Achieved]
+800C0E30 FFFF
+800C0E32 7FFF
+
+[Wreckin' Racing Mode - Jagged Edge Max Points Achieved (Alt)]
+800C0E80 FFFF
+800C0E82 7FFF
+
+[Wreckin' Racing Mode - Karsutra Max Points Achieved]
+800C0D40 FFFF
+800C0D42 7FFF
+
+[Wreckin' Racing Mode - Leap Of Faith Max Points Achieved]
+800C0F70 FFFF
+800C0F72 7FFF
+
+[Wreckin' Racing Mode - Loops Of Fury 2 Max Points Achieved]
+800C0F48 FFFF
+800C0F4A 7FFF
+
+[Wreckin' Racing Mode - Loops Of Fury Max Points Achieved]
+800C0E08 FFFF
+800C0E0A 7FFF
+
+[Wreckin' Racing Mode - Oilslick Max Points Achieved]
+800C0C50 FFFF
+800C0C52 7FFF
+
+[Wreckin' Racing Mode - Overflow 2 Max Points Achieved]
+800C0D90 FFFF
+800C0D92 7FFF
+
+[Wreckin' Racing Mode - Overflow Max Points Achieved]
+800C0CC8 FFFF
+800C0CCA 7FFF
+
+[Wreckin' Racing Mode - Sidewinder Max Points Achieved]
+800C0D18 FFFF
+800C0D1A 7FFF
+
+[Wreckin' Racing Mode - Slammer Max Points Achieved]
+800C0FE8 FFFF
+800C0FEA 7FFF
+
+[Wreckin' Racing Mode - Stadium Max Points Achieved]
+800C0EF8 FFFF
+800C0EFA 7FFF
+
+[Wreckin' Racing Mode - Up N Over 2 Max Points Achieved]
+800C0DE0 FFFF
+800C0DE2 7FFF
+
+[Wreckin' Racing Mode - Up N Over Max Points Achieved]
+800C0CF0 FFFF
+800C0CF2 7FFF

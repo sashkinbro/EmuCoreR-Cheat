@@ -1,0 +1,162 @@
+# Dead or Alive (SLUS-00606)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dead%20or%20Alive%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Aerial Camera View]
+800F656C 0200
+
+[Hit Anywhere Both Players]
+800DC092 1000
+800DC386 2400
+800DC432 2400
+
+[Hit Anywhere P1]
+800DC092 1000
+800DC250 1D80
+800DC252 0C00
+80007600 0000
+80007602 9042
+80007604 0002
+80007606 12C0
+8000760A 2000
+8000760C 01E0
+8000760E 23FF
+80007610 0008
+80007612 03E0
+
+[Matrix Mode P1]
+D008E390 0100
+800FD4E2 0000
+
+[Matrix Mode P2]
+D008E398 0100
+800FD4E6 0000
+
+[Moon Jump P1]
+D008E390 0100
+800F71C2 0000
+
+[Moon Jump P2]
+D008E398 0100
+800F71C6 0000
+
+[RF / Rapid Fire (Boob Jiggle) P1]
+800F7F28 0000
+800F7F30 0000
+
+[RF / Rapid Fire (Boob Jiggle) P2]
+800F7F74 0000
+800F7F7C 0000
+
+[Start Off Seated / P1 & P2]
+800EF934 0101
+800EF936 0101
+
+[Enable Extra Costumes - Ayane]
+30092F8D 000F
+
+[Enable Extra Costumes - Bayman]
+30092F8A 000F
+
+[Enable Extra Costumes - Enable Ayane]
+30092CC9 0001
+
+[Enable Extra Costumes - Enable Raidou]
+30092CC8 0001
+
+[Enable Extra Costumes - Extra Voices (Cheat Device 2.2 or Higher Needed!)]
+50000802 0000
+80092F90 0001
+
+[Enable Extra Costumes - Gen Fu]
+30092F89 000F
+
+[Enable Extra Costumes - Hayabusa]
+30092F87 000F
+
+[Enable Extra Costumes - Jann Lee]
+30092F86 000F
+
+[Enable Extra Costumes - Kasumi]
+30092F88 000F
+
+[Enable Extra Costumes - Lei Fang]
+30092F8B 000F
+
+[Enable Extra Costumes - P1 Needs One Win To Beat P2]
+80093C12 0200
+
+[Enable Extra Costumes - Raidou]
+30092F8C 000F
+
+[Enable Extra Costumes - Tina]
+30092F85 000F
+
+[Enable Extra Costumes - Total Run Time Is 00:00'00']
+80092F58 0000
+
+[Enable Extra Costumes - Zack]
+30092F84 000F
+
+[Enable Extra Voices - Ayane]
+80092FAA 0001
+
+[Enable Extra Voices - Bayman]
+80092FA4 0001
+
+[Enable Extra Voices - Gen Fu]
+80092FA2 0001
+
+[Enable Extra Voices - Jann Lee]
+80092F9C 0001
+
+[Enable Extra Voices - Kasumi]
+80092FA0 0001
+
+[Enable Extra Voices - Lei Fang]
+80092FA6 0001
+
+[Enable Extra Voices - Raidou]
+80092FA8 0001
+
+[Enable Extra Voices - Tina]
+80092F9A 0001
+
+[Enable Extra Voices - Zack]
+80092F98 0001
+
+[All Attacks Hurt P1 & P2 Is Stronger]
+8009A35C 0000
+8009A35E 2473
+800D8CB4 0000
+800D8CB6 2450
+
+[All Attacks Hurt P2 & P1 Is Stronger]
+8009A35C 0058
+8009A35E 2473
+800D8CB4 0058
+800D8CB6 2450
+
+[Bouncin' Breasts Mode]
+800A20CA 2400
+
+[Breasts Never Bounce]
+800A2412 1000
+
+[Grandma Mode]
+800F7EF0 0118
+
+[New Arena]
+80085A14 0001
+
+[No Skirt Mode]
+800F4ED0 0000
+
+[P1 Never Wins]
+80093C12 0000
+
+[Slow Motion]
+8001EF5E 2400

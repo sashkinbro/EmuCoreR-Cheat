@@ -1,0 +1,163 @@
+# Thrill Kill (SLUS-00752)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Thrill%20Kill%20%28USA%29%20%28Proto%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All arenas]
+801E6D20 FFFF
+
+[All FMVs]
+801E6D22 FFFF
+
+[Enable all characters in all modes]
+801A7548 07FF
+801A754A 2411
+801A7570 000B
+801A7578 07FF
+8009EE6A 07FF
+8009EE6C 07FF
+
+[Infinite time for Thrill Kill]
+800A11B8 01F4
+300C25C0 0032
+
+[Kain & Judas unlocked]
+301E6D1F 0007
+
+[P1 25% Kill Meter]
+D00DDDD4 0064
+800DDDD4 0010
+
+[P1 50% Kill Meter]
+D00DDDD4 0064
+800DDDD4 0032
+
+[P1 75 % Kill Meter]
+D00DDDD4 0064
+800DDDD4 004B
+
+[P1 empty Kill Meter]
+800DDDD4 0000
+
+[P1 full Kill Meter]
+800DDDD4 0064
+
+[P2 25% Kill Meter]
+D00DE03C 0064
+800DE03C 0010
+
+[P2 50% Kill Meter]
+D00DE03C 0064
+800DE03C 0032
+
+[P2 75 % Kill Meter]
+D00DE03C 0064
+800DE03C 004B
+
+[P2 empty Kill Meter]
+800DE03C 0000
+
+[P2 full Kill Meter]
+800DE03C 0064
+
+[P3 25% Kill Meter]
+D00DE2A4 0064
+800DE2A4 0010
+
+[P3 50% Kill Meter]
+D00DE2A4 0064
+800DE2A4 0032
+
+[P3 75 % Kill Meter]
+D00DE2A4 0064
+800DE2A4 004B
+
+[P3 empty Kill Meter]
+800DE2A4 0000
+
+[P3 full Kill Meter]
+800DE2A4 0064
+
+[P4 25% Kill Meter]
+D00DE50C 0064
+800DE50C 0010
+
+[P4 50% Kill Meter]
+D00DE50C 0064
+800DE50C 0032
+
+[P4 75 % Kill Meter]
+D00DE50C 0064
+800DE50C 004B
+
+[P4 empty Kill Meter]
+800DE50C 0000
+
+[P4 full Kill Meter]
+800DE50C 0064
+
+[PAL2NTSC]
+801E610C 0000
+
+[All Moves Done - Belladonna]
+800C0096 FFFF
+800C0098 FFFF
+300C009A 0001
+
+[All Moves Done - Cain]
+800C00CE FFFF
+800C00D0 FFFF
+
+[All Moves Done - Cleetus]
+800C00AE FFFF
+800C00B0 FFFF
+300C00B2 0003
+
+[All Moves Done - Dr. Faustus]
+800C008E FFFF
+800C0090 FFFF
+
+[All Moves Done - Judas]
+800C00B6 FFFF
+800C00B8 FFFF
+300C00BA 0001
+
+[All Moves Done - Mammoth]
+800C00C6 FFFF
+800C00C8 FFFF
+300C00CA 0007
+
+[All Moves Done - Marukka]
+800C009E FFFF
+800C00A0 FFFF
+
+[All Moves Done - Oddball]
+800C0086 FFFF
+800B0088 FFFF
+300B008A 0007
+
+[All Moves Done - The Imp]
+800C00A6 FFFF
+800C00A8 FFFF
+300C00AA 0007
+
+[All Moves Done - Tormentor]
+800C007E FFFF
+800C0080 FFFF
+300C0082 0007
+
+[All Moves Done - Violet]
+800C00BE FFFF
+800C00C0 FFFF
+300C00C2 001F
+
+[Practice Mode - 99 Damage]
+800F47B8 0063
+
+[Practice Mode - 99 Hits]
+800F47B4 0063
+
+[Practice Mode - 999 Total]
+800F47BC 03E7

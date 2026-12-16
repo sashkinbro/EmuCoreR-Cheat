@@ -1,0 +1,18 @@
+# Breath of Fire IV (SLPM-87159, SLPS-02728)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20IV%20-%20Utsurowazaru%20Mono%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite AP When Ryu Transforms To A Dragon]
+D01D8FEE 8CC2
+801D8FEE 8CC0
+
+[Infinite Money]
+80112D80 9671
+80112D82 0098
+
+[Quick Level Up]
+80115F48 FFFF
+80115F4A 7FFF

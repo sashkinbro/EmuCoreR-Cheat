@@ -1,0 +1,226 @@
+# NASCAR Thunder 2002 (SLUS-01403)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NASCAR%20Thunder%202002%20%28USA%2C%20Canada%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Thunder Card - Card 1]
+300C1005 0063
+
+[Have Thunder Card - Card 10]
+300C1029 0063
+
+[Have Thunder Card - Card 11]
+300C102D 0063
+
+[Have Thunder Card - Card 12]
+300C1031 0063
+
+[Have Thunder Card - Card 13]
+300C1035 0063
+
+[Have Thunder Card - Card 14]
+300C1039 0063
+
+[Have Thunder Card - Card 15]
+300C103D 0063
+
+[Have Thunder Card - Card 16]
+300C1041 0063
+
+[Have Thunder Card - Card 17]
+300C1045 0063
+
+[Have Thunder Card - Card 18]
+300C1049 0063
+
+[Have Thunder Card - Card 19]
+300C104D 0063
+
+[Have Thunder Card - Card 2]
+300C1009 0063
+
+[Have Thunder Card - Card 20]
+300C1051 0063
+
+[Have Thunder Card - Card 21]
+300C1055 0063
+
+[Have Thunder Card - Card 22]
+300C1059 0063
+
+[Have Thunder Card - Card 23]
+300C105D 0063
+
+[Have Thunder Card - Card 24]
+300C1061 0063
+
+[Have Thunder Card - Card 25]
+300C1065 0063
+
+[Have Thunder Card - Card 26]
+300C1069 0063
+
+[Have Thunder Card - Card 27]
+300C106D 0063
+
+[Have Thunder Card - Card 28]
+300C1071 0063
+
+[Have Thunder Card - Card 29]
+300C1075 0063
+
+[Have Thunder Card - Card 3]
+300C100D 0063
+
+[Have Thunder Card - Card 30]
+300C1079 0063
+
+[Have Thunder Card - Card 31]
+300C107D 0063
+
+[Have Thunder Card - Card 32]
+300C1081 0063
+
+[Have Thunder Card - Card 33]
+300C1085 0063
+
+[Have Thunder Card - Card 34]
+300C1089 0063
+
+[Have Thunder Card - Card 35]
+300C108D 0063
+
+[Have Thunder Card - Card 36]
+300C1091 0063
+
+[Have Thunder Card - Card 37]
+300C1095 0063
+
+[Have Thunder Card - Card 38]
+300C1099 0063
+
+[Have Thunder Card - Card 39]
+300C109D 0063
+
+[Have Thunder Card - Card 4]
+300C1011 0063
+
+[Have Thunder Card - Card 40]
+300C10A1 0063
+
+[Have Thunder Card - Card 41]
+300C10A5 0063
+
+[Have Thunder Card - Card 42]
+300C10A9 0063
+
+[Have Thunder Card - Card 43]
+300C10AD 0063
+
+[Have Thunder Card - Card 44]
+300C10B1 0063
+
+[Have Thunder Card - Card 45]
+300C10B5 0063
+
+[Have Thunder Card - Card 46]
+300C10B9 0063
+
+[Have Thunder Card - Card 47]
+300C10BD 0063
+
+[Have Thunder Card - Card 48]
+300C10C1 0063
+
+[Have Thunder Card - Card 49]
+300C10C5 0063
+
+[Have Thunder Card - Card 5]
+300C1015 0063
+
+[Have Thunder Card - Card 50]
+300C10C9 0063
+
+[Have Thunder Card - Card 51]
+300C10CD 0063
+
+[Have Thunder Card - Card 52]
+300C10D1 0063
+
+[Have Thunder Card - Card 53]
+300C10D5 0063
+
+[Have Thunder Card - Card 54]
+300C10D9 0063
+
+[Have Thunder Card - Card 55]
+300C10DD 0063
+
+[Have Thunder Card - Card 56]
+300C10E1 0063
+
+[Have Thunder Card - Card 57]
+300C10E5 0063
+
+[Have Thunder Card - Card 58]
+300C10E9 0063
+
+[Have Thunder Card - Card 59]
+300C10ED 0063
+
+[Have Thunder Card - Card 6]
+300C1019 0063
+
+[Have Thunder Card - Card 60]
+300C10F1 0063
+
+[Have Thunder Card - Card 61]
+300C10F5 0063
+
+[Have Thunder Card - Card 62]
+300C10F9 0063
+
+[Have Thunder Card - Card 63]
+300C10FD 0063
+
+[Have Thunder Card - Card 64]
+300C1101 0063
+
+[Have Thunder Card - Card 65]
+300C1105 0063
+
+[Have Thunder Card - Card 66]
+300C1109 0063
+
+[Have Thunder Card - Card 67]
+300C110D 0063
+
+[Have Thunder Card - Card 68]
+300C1111 0063
+
+[Have Thunder Card - Card 69]
+300C1115 0063
+
+[Have Thunder Card - Card 7]
+300C101D 0063
+
+[Have Thunder Card - Card 70]
+300C1119 0063
+
+[Have Thunder Card - Card 71]
+300C111D 0063
+
+[Have Thunder Card - Card 72]
+300C1121 0063
+
+[Have Thunder Card - Card 8]
+300C1021 0063
+
+[Have Thunder Card - Card 9]
+300C1025 0063
+
+[Have Thunder Card - All Cards (GS 2.2 Or Higher Needed!)]
+50004804 0000
+300C1005 0063

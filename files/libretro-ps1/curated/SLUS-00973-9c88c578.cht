@@ -1,0 +1,118 @@
+# Dune 2000 (SLUS-00973)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dune%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Atreides Building Options Instantly Available]
+800E1048 0001
+800E104C 0100
+800E1050 0100
+800E1054 0001
+800E1058 0001
+800E105A 0001
+800E105E 0001
+800E1060 0001
+800E1062 0100
+800E1066 0001
+800E1068 0100
+800E106E 0001
+800E1072 0001
+800E1076 0001
+800E1078 0001
+
+[All Harkonnen Building Options Instantly Available]
+800E1CF4 0001
+800E1CFA 0001
+800E1CFE 0001
+800E1D00 0001
+800E1D04 0001
+800E1D06 0001
+800E1D0A 0001
+800E1D0C 0001
+800E1D10 0001
+800E1D12 0001
+800E1D16 0001
+800E1D1A 0001
+800E1D1E 0001
+800E1D22 0001
+800E1D26 0001
+
+[All Harkonnen Building Upgrades Instantly Available]
+800E1C88 0001
+800E1C8C 0001
+800E1C94 0101
+800E1C96 0100
+
+[All Ordos Building Options Instantly Available]
+800E29A0 0001
+800E29A4 0100
+800E29A8 0100
+800E29AC 0001
+800E29B0 0001
+800E29B2 0001
+800E29B6 0001
+800E29B8 0001
+800E29BA 0100
+800E29BE 0001
+800E29C0 0100
+800E29C6 0001
+800E29CA 0001
+800E29CE 0001
+800E29D0 0001
+
+[Build structures almost anywhere]
+30101E34 0001
+
+[Instant Build Cheat Enabled]
+D0176E18 6425
+30176E1C 0001
+
+[Press L1 & R1 to Train Engineers]
+D0176F64 000C
+801220E0 002D
+
+[Press L1 & R2 to Build Stealth Raiders]
+D0176F64 0006
+801220E8 0041
+
+[Press L2 & Down to Build a Devastator Tank]
+D0176F64 4001
+801220E8 003A
+
+[Press L2 & Left to Build a Deviator Tank]
+D0176F64 8001
+801220E8 0037
+
+[Press L2 & R1 to Build Quads]
+D0176F64 0009
+801220E8 0032
+
+[Press L2 & R2 to Train Troopers]
+D0176F64 0003
+801220E0 002C
+
+[Press L2 & Right to Build a Sonic Tank]
+D0176F64 2001
+801220E8 0039
+
+[Press L2 & Up to Build Siege Tanks]
+D0176F64 1001
+801220E8 0038
+
+[Press Select & L1 to Build a Construction Yard]
+D0176F64 0104
+801220D8 0019
+
+[Press Select & L2 to train Thumper Infantry]
+D0176F64 0101
+801220E0 002E
+
+[Press Select & R1 to train Grenadiers]
+D0176F64 0108
+801220E0 0040
+
+[Press Select & R2 to train Sardaukar]
+D0176F64 0102
+801220E0 002F

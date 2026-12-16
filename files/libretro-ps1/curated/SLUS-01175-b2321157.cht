@@ -1,0 +1,63 @@
+# World Destruction League - Thunder Tanks (SLUS-01175)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/World%20Destruction%20League%20-%20Thunder%20Tanks%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Fix Camera P1]
+800D42B4 FE09
+800D42B6 004A
+800D42B8 012C
+800D42BC 0040
+
+[Fix Camera P2]
+800D4350 FE09
+800D4352 004A
+800D4354 012C
+800D4348 0040
+
+[Cheats Enabled - All Weapons]
+300B2B0D 0005
+
+[Cheats Enabled - Armored Buddies]
+300B2B1B 0005
+
+[Cheats Enabled - Back Fire]
+300B2B1D 0005
+
+[Cheats Enabled - Bigger Guns]
+300B2B16 0005
+
+[Cheats Enabled - Fast Tanks]
+300B2B14 0005
+
+[Cheats Enabled - Free Ammo]
+300B2B0E 0005
+
+[Cheats Enabled - Invulnerability]
+300B2B0C 0005
+
+[Cheats Enabled - Laser Guns]
+300B2B18 0005
+
+[Cheats Enabled - Level Select]
+300A9700 0005
+
+[Cheats Enabled - Random Stars]
+300B2B19 0005
+
+[Cheats Enabled - Rapid Fire]
+300B2B17 0005
+
+[Cheats Enabled - Shredder]
+300B2B13 0005
+
+[Cheats Enabled - Stronger Buddies]
+300B2B1C 0005
+
+[Cheats Enabled - Thick Armor]
+300B2B15 0005
+
+[Cheats Enabled - Thin Armor]
+300B2B1A 0005

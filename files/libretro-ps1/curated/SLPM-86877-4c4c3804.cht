@@ -1,0 +1,203 @@
+# Street Fighter Zero 3 (SLPM-86877, SLPS-01777)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20Zero%203%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Death P1]
+D0194078 0090
+80194078 0001
+
+[1-Hit Death P2]
+D01944C0 0090
+801944C0 0001
+
+[25% Energy P1]
+D0194078 0090
+80194078 0024
+
+[25% Energy P2]
+D01944C0 0090
+801944C0 0024
+
+[50% Energy P1]
+D0194078 0090
+80194078 0048
+
+[50% Energy P2]
+D01944C0 0090
+801944C0 0048
+
+[75% Energy P1]
+D0194078 0090
+80194078 006C
+
+[75% Energy P2]
+D01944C0 0090
+801944C0 006C
+
+[Air Special Moves P1]
+30194051 0000
+
+[Air Special Moves P2]
+30194499 0000
+
+[Enable All Modes & Characters]
+8017DD16 FFFF
+
+[Infinite Energy P1]
+80194078 0090
+
+[Infinite Energy P2]
+801944C0 0090
+
+[P1 Max Guard Bar]
+80194228 0050
+
+[P1 Max Power Bar]
+8019416A 0090
+
+[P1 No Guard Bar]
+80194228 0000
+
+[P1 No Power Bar]
+8019416A 0000
+
+[P2 Max Guard Bar]
+80194670 0050
+
+[P2 Max Power Bar]
+801945B2 0090
+
+[P2 No Guard Bar]
+80194670 0000
+
+[P2 No Power Bar]
+801945B2 0000
+
+[World Tour Mode - All Character]
+801143B8 0001
+801143D8 0001
+801143F8 0001
+
+[World Tour Mode - All Specials After One Fight]
+801427A8 0000
+801427AA 0000
+80142904 0006
+80142906 1000
+80142920 0005
+80142922 1000
+
+[World Tour Mode - Boss Character P1]
+301941A6 0000
+D019414E 000A
+301941A6 0001
+D01941A6 0001
+801941A6 0F00
+801B9B4C 4F4A
+801B9B4E 454B
+801B9B50 2052
+801B9B52 4D20
+801B9B54 444F
+801B9B56 0045
+
+[World Tour Mode - Boss Character P2]
+301945EE 0000
+D0194596 000A
+301945EE 0001
+D01945EE 0001
+801945EE 0F00
+
+[World Tour Mode - Hit Anywhere]
+80130B8A 3C00
+
+[World Tour Mode - Infinite Health (Both Players)]
+80132F8A 3C00
+
+[World Tour Mode - Infinite Time]
+801989E0 6302
+
+[World Tour Mode - Instant Specials (Cheat Device 2.2 Or Higher Needed!)]
+D1194350 0000
+50000608 0000
+80194350 0502
+
+[World Tour Mode - Max Exp For Character]
+80193EC8 967F
+80193ECA 0098
+80193ECC 967F
+80193ECE 0098
+80193ED0 967F
+80193ED2 0098
+80193ED4 967F
+80193ED6 0098
+
+[World Tour Mode - Max Exp For VISM]
+80193ED4 967F
+80193ED6 0098
+
+[World Tour Mode - Max Exp For XISM]
+80193ECC 967F
+80193ECE 0098
+
+[World Tour Mode - Max Exp For ZISM]
+80193ED0 967F
+80193ED2 0098
+
+[World Tour Mode - No Charge on Attacks (Cheat Device 2.2 Or Higher Needed!)]
+D1194340 0000
+50000208 0000
+80194340 0102
+
+[World Tour Mode - One Hit Death]
+80132F7A 3C00
+
+[World Tour Mode - Opponent Gets Knocked Forward Instead Of Backwards When Hit]
+80132436 3C00
+
+[World Tour Mode - P1 Can Do More Than One Projectile At A Time]
+80194214 0000
+
+[World Tour Mode - P1 No Charge Needed For Attacks]
+80194340 0102
+80194348 0102
+80194350 0102
+80194358 0102
+80194360 0102
+80194368 0102
+80194370 0102
+
+[World Tour Mode - P2 Can Do More Than One Projectile At A Time]
+8019465C 0000
+
+[World Tour Mode - P2 No Charge Needed For Attacks]
+80194788 0102
+80194790 0102
+80194798 0102
+801947A0 0102
+801947A8 0102
+801947B0 0102
+801947B8 0102
+801947A0 0102
+
+[World Tour Mode - Super Hit]
+80130EF2 3C00
+
+[World Tour Mode - Use All Ism Attack P1 (Press R2+Square/Triangle/Circle)]
+8019416A 0090
+D01985C2 0082
+8019417E 0000
+D01985C2 0012
+8019417E 0001
+D01985C2 0022
+8019417E 00FF
+
+[World Tour Mode - Use All Ism Attack P2 (Press R2+Square/Triangle/Circle)]
+801945B2 0090
+D01985D2 0082
+801945C6 0000
+D01985D2 0012
+801945C6 0001
+D01985D2 0022
+801945C6 00FF

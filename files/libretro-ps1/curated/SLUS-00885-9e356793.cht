@@ -1,0 +1,536 @@
+# Tomb Raider - The Last Revelation (SLUS-00885)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tomb%20Raider%20-%20The%20Last%20Revelation%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Secrets]
+800B3416 0046
+
+[Amulet Of Horace]
+800AC43A 0001
+
+[Flying Lara: Trianing Mode]
+D00AB146 7FFF
+801BB8B4 FFB0
+
+[Jesus Mode Hold X]
+80029618 20C0
+8002961A 0C00
+80008300 000B
+80008302 3C03
+80008304 A3B4
+80008306 2463
+80008308 0000
+8000830A 8463
+80008310 0040
+80008312 3063
+80008314 0002
+80008316 1060
+8000831C 0000
+8000831E 3411
+80008320 0008
+80008322 03E0
+
+[Monkey Lara]
+D00AC33C 0004
+800AC33C 0044
+
+[Spider Lara]
+800AC306 0001
+
+[Unlimited Explosive Crossbow Ammo]
+800AC456 FFFF
+
+[Unlimited Flash Grenade Ammo]
+800AC450 FFFF
+
+[Unlimited Normal Crossbow Ammo]
+800AC452 FFFF
+
+[Unlimited Normal Grenade Ammo]
+800AC44C FFFF
+
+[Unlimited Normal Shotgun Ammo]
+800AC448 FFFF
+
+[Unlimited Poison Crossbow Ammo]
+800AC454 FFFF
+
+[Unlimited Small Medipacks]
+800AC43C FFFF
+
+[Unlimited Wideshot Shotgun Ammo]
+800AC44A FFFF
+
+[Alexandria - Jumps Go a Helluva Lot Further]
+801B94C2 00C0
+
+[Alexandria - Jumps Go Further]
+801B94C2 0040
+
+[Alexandria - Jumps Go Much Further]
+801B94C2 0080
+
+[Alexandria - Moon Jump (Press Square)]
+D00AB146 7FFF
+801B94C4 FFA0
+
+[Angkor Wat - Jumps Go a Helluva Lot Further]
+801BB8B2 00C0
+
+[Angkor Wat - Jumps Go Further]
+801BB8B2 0040
+
+[Angkor Wat - Jumps Go Much Further]
+801BB8B2 0080
+
+[Angkor Wat - Moon Jump (Press Square)]
+D00AB146 7FFF
+801BB8B4 FFA0
+
+[Burial Chambers - Jumps Go a Helluva Lot Further]
+801C339A 00C0
+
+[Burial Chambers - Jumps Go Further]
+801C339A 0040
+
+[Burial Chambers - Jumps Go Much Further]
+801C339A 0080
+
+[Burial Chambers - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C339C FFA0
+
+[Catacombs - Jumps Go a Helluva Lot Further]
+801CAA62 00C0
+
+[Catacombs - Jumps Go Further]
+801CAA62 0040
+
+[Catacombs - Jumps Go Much Further]
+801CAA62 0080
+
+[Catacombs - Moon Jump (Press Square)]
+D00AB146 7FFF
+801CAA64 FFA0
+
+[Chambers Of Tulun - Jumps Go a Helluva Lot Further]
+801D147A 00C0
+
+[Chambers Of Tulun - Jumps Go Further]
+801D147A 0040
+
+[Chambers Of Tulun - Jumps Go Much Further]
+801D147A 0080
+
+[Chambers Of Tulun - Moon Jump (Press Square)]
+D00AB146 7FFF
+801D147C FFA0
+
+[Citadel - Jumps Go a Helluva Lot Further]
+801D94BA 00C0
+
+[Citadel - Jumps Go Further]
+801D94BA 0040
+
+[Citadel - Jumps Go Much Further]
+801D94BA 0080
+
+[Citadel - Moon Jump (Press Square)]
+D00AB146 7FFF
+801D94BC FFA0
+
+[Citadel Gate - Jumps Go a Helluva Lot Further]
+801CFCCA 00C0
+
+[Citadel Gate - Jumps Go Further]
+801CFCCA 0040
+
+[Citadel Gate - Jumps Go Much Further]
+801CFCCA 0080
+
+[Citadel Gate - Moon Jump (Press Square)]
+D00AB146 7FFF
+801CFCCC FFA0
+
+[City Of The Dead - Jumps Go a Helluva Lot Further]
+801CBAAE 00C0
+
+[City Of The Dead - Jumps Go Further]
+801CBAAE 0040
+
+[City Of The Dead - Jumps Go Much Further]
+801CBAAE 0080
+
+[City Of The Dead - Moon Jump (Press Square)]
+D00AB146 7FFF
+801CBAB0 FFA0
+
+[Cleopatra's Palaces - Jumps Go a Helluva Lot Further]
+801C524E 00C0
+
+[Cleopatra's Palaces - Jumps Go Further]
+801C524E 0040
+
+[Cleopatra's Palaces - Jumps Go Much Further]
+801C524E 0080
+
+[Cleopatra's Palaces - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C5250 FFA0
+
+[Coastal Ruins - Jumps Go a Helluva Lot Further]
+801CF552 00C0
+
+[Coastal Ruins - Jumps Go Further]
+801CF552 0040
+
+[Coastal Ruins - Jumps Go Much Further]
+801CF552 0080
+
+[Coastal Ruins - Moon Jump (Press Square)]
+D00AB146 7FFF
+801CF554 FFA0
+
+[Desert Railroad - Jumps Go a Helluva Lot Further]
+801BBDEE 00C0
+
+[Desert Railroad - Jumps Go Further]
+801BBDEE 0040
+
+[Desert Railroad - Jumps Go Much Further]
+801BBDEE 0080
+
+[Desert Railroad - Moon Jump (Press Square)]
+D00AB146 7FFF
+801BBDF0 FFA0
+
+[Guardian Of Semerkhet - Jumps Go a Helluva Lot Further]
+801AC866 00C0
+
+[Guardian Of Semerkhet - Jumps Go Further]
+801AC866 0040
+
+[Guardian Of Semerkhet - Jumps Go Much Further]
+801AC866 0080
+
+[Guardian Of Semerkhet - Moon Jump (Press Square)]
+D00AB146 7FFF
+801AC868 FFA0
+
+[Hall Of Demetrius - Jumps Go a Helluva Lot Further]
+801B683A 00C0
+
+[Hall Of Demetrius - Jumps Go Further]
+801B683A 0040
+
+[Hall Of Demetrius - Jumps Go Much Further]
+801B683A 0080
+
+[Hall Of Demetrius - Moon Jump (Press Square)]
+D00AB146 7FFF
+801B683C FFA0
+
+[Inside Menkaure's Pyramid - Jumps Go a Helluva Lot Further]
+801D5FD2 00C0
+
+[Inside Menkaure's Pyramid - Jumps Go Further]
+801D5FD2 0040
+
+[Inside Menkaure's Pyramid - Jumps Go Much Further]
+801D5FD2 0080
+
+[Inside Menkaure's Pyramid - Moon Jump (Press Square)]
+D00AB146 7FFF
+801D5FD4 FFA0
+
+[Inside The Great Pyramid - Jumps Go a Helluva Lot Further]
+801C947E 00C0
+
+[Inside The Great Pyramid - Jumps Go Further]
+801C947E 0040
+
+[Inside The Great Pyramid - Jumps Go Much Further]
+801C947E 0080
+
+[Inside The Great Pyramid - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C9480 FFA0
+
+[Khufu's Queens Pyramids - Jumps Go a Helluva Lot Further]
+801D5316 00C0
+
+[Khufu's Queens Pyramids - Jumps Go Further]
+801D5316 0040
+
+[Khufu's Queens Pyramids - Jumps Go Much Further]
+801D5316 0080
+
+[Khufu's Queens Pyramids - Moon Jump (Press Square)]
+D00AB146 7FFF
+801D5318 FFA0
+
+[KV5 - Jumps Go a Helluva Lot Further]
+801C25DE 00C0
+
+[KV5 - Jumps Go Further]
+801C25DE 0040
+
+[KV5 - Jumps Go Much Further]
+801C25DE 0080
+
+[KV5 - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C25E0 FFA0
+
+[Menkaure's Pyramid - Jumps Go a Helluva Lot Further]
+801BDCBA 00C0
+
+[Menkaure's Pyramid - Jumps Go Further]
+801BDCBA 0040
+
+[Menkaure's Pyramid - Jumps Go Much Further]
+801BDCBA 0080
+
+[Menkaure's Pyramid - Moon Jump (Press Square)]
+D00AB146 7FFF
+801BDCBC FFA0
+
+[Pharos, Temple Of Isis - Jumps Go a Helluva Lot Further]
+801C8656 00C0
+
+[Pharos, Temple Of Isis - Jumps Go Further]
+801C8656 0040
+
+[Pharos, Temple Of Isis - Jumps Go Much Further]
+801C8656 0080
+
+[Pharos, Temple Of Isis - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C8658 FFA0
+
+[Race For The Iris - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C6010 FFA0
+
+[Sacred Lake - Jumps Go a Helluva Lot Further]
+801B3ACE 00C0
+
+[Sacred Lake - Jumps Go Further]
+801B3ACE 0040
+
+[Sacred Lake - Jumps Go Much Further]
+801B3ACE 0080
+
+[Sacred Lake - Moon Jump (Press Square)]
+D00AB146 7FFF
+801B3AD0 FFA0
+
+[Street Bazaar - Jumps Go a Helluva Lot Further]
+801C2B5E 00C0
+
+[Street Bazaar - Jumps Go Further]
+801C2B5E 0040
+
+[Street Bazaar - Jumps Go Much Further]
+801C2B5E 0080
+
+[Street Bazaar - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C2B60 FFA0
+
+[Temple Of Horus - Jumps Go a Helluva Lot Further]
+801CE726 00C0
+
+[Temple Of Horus - Jumps Go Further]
+801CE726 0040
+
+[Temple Of Horus - Jumps Go Much Further]
+801CE726 0080
+
+[Temple Of Horus - Moon Jump (Press Square)]
+D00AB146 7FFF
+801CE728 FFA0
+
+[Temple Of Horus (Final Battle) - Jumps Go a Helluva Lot Further]
+801C52CA 00C0
+
+[Temple Of Horus (Final Battle) - Jumps Go Further]
+801C52CA 0040
+
+[Temple Of Horus (Final Battle) - Jumps Go Much Further]
+801C52CA 0080
+
+[Temple Of Horus (Final Battle) - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C52CC FFA0
+
+[Temple Of Karnak - Jumps Go a Helluva Lot Further]
+801D1E9A 00C0
+
+[Temple Of Karnak - Jumps Go Further]
+801D1E9A 0040
+
+[Temple Of Karnak - Jumps Go Much Further]
+801D1E9A 0080
+
+[Temple Of Karnak - Moon Jump (Press Square)]
+D00AB146 7FFF
+801D1E9C FFA0
+
+[Temple Of Poseidon - Jumps Go a Helluva Lot Further]
+801C0A46 00C0
+
+[Temple Of Poseidon - Jumps Go Further]
+801C0A46 0040
+
+[Temple Of Poseidon - Jumps Go Much Further]
+801C0A46 0080
+
+[Temple Of Poseidon - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C0A48 FFA0
+
+[The Great Hypostyle Hall - Jumps Go a Helluva Lot Further]
+801CF54E 00C0
+
+[The Great Hypostyle Hall - Jumps Go Further]
+801CF54E 0040
+
+[The Great Hypostyle Hall - Jumps Go Much Further]
+801CF54E 0080
+
+[The Great Hypostyle Hall - Moon Jump (Press Square)]
+D00AB146 7FFF
+801CF550 FFA0
+
+[The Great Pyramid - Jumps Go a Helluva Lot Further]
+801C557A 00C0
+
+[The Great Pyramid - Jumps Go Further]
+801C557A 0040
+
+[The Great Pyramid - Jumps Go Much Further]
+801C557A 0080
+
+[The Great Pyramid - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C557C FFA0
+
+[The Lost Library - Jumps Go a Helluva Lot Further]
+801DDCAE 00C0
+
+[The Lost Library - Jumps Go Further]
+801DDCAE 0040
+
+[The Lost Library - Jumps Go Much Further]
+801DDCAE 0080
+
+[The Lost Library - Moon Jump (Press Square)]
+D00AB146 7FFF
+801DDCB0 FFA0
+
+[The Mastabas - Jumps Go a Helluva Lot Further]
+801D2916 00C0
+
+[The Mastabas - Jumps Go Further]
+801D2916 0040
+
+[The Mastabas - Jumps Go Much Further]
+801D2916 0080
+
+[The Mastabas - Moon Jump (Press Square)]
+D00AB146 7FFF
+801D2918 FFA0
+
+[The Sphinx Complex - Jumps Go a Helluva Lot Further]
+801C1EAA 00C0
+
+[The Sphinx Complex - Jumps Go Further]
+801C1EAA 0040
+
+[The Sphinx Complex - Jumps Go Much Further]
+801C1EAA 0080
+
+[The Sphinx Complex - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C1EAC FFA0
+
+[The Tomb Of Seth - Jumps Go a Helluva Lot Further]
+801C8DAA 00C0
+
+[The Tomb Of Seth - Jumps Go Further]
+801C8DAA 0040
+
+[The Tomb Of Seth - Jumps Go Much Further]
+801C8DAA 0080
+
+[The Tomb Of Seth - Moon Jump (Press Square)]
+D00AB146 7FFF
+801C8DAC FFA0
+
+[Tomb Of Semerkhet - Infinite Health]
+801D4162 03E8
+
+[Tomb Of Semerkhet - Jumps Go a Helluva Lot Further]
+801D415E 00C0
+
+[Tomb Of Semerkhet - Jumps Go Further]
+801D415E 0040
+
+[Tomb Of Semerkhet - Jumps Go Much Further]
+801D415E 0080
+
+[Tomb Of Semerkhet - Moon Jump (Press Square)]
+D00AB146 7FFF
+801D4160 FFA0
+
+[Trenches - Infinite Health]
+801CFA8A 03E8
+
+[Trenches - Jumps Go a Helluva Lot Further]
+801CFA86 00C0
+
+[Trenches - Jumps Go Further]
+801CFA86 0040
+
+[Trenches - Jumps Go Much Further]
+801CFA86 0080
+
+[Trenches - Moon Jump (Press Square)]
+D00AB146 7FFF
+801CFA88 FFA0
+
+[Underneath The Sphinx - Infinite Health]
+801D042E 03E8
+
+[Underneath The Sphinx - Jumps Go a Helluva Lot Further]
+801D042A 00C0
+
+[Underneath The Sphinx - Jumps Go Further]
+801D042A 0040
+
+[Underneath The Sphinx - Jumps Go Much Further]
+801D042A 0080
+
+[Underneath The Sphinx - Moon Jump (Press Square)]
+D00AB146 7FFF
+801D042C FFA0
+
+[Valley Of The Kings - Infinite Health]
+801B5776 03E8
+
+[Valley Of The Kings - Jumps Go a Helluva Lot Further]
+801B5772 00C0
+
+[Valley Of The Kings - Jumps Go Further]
+801B5772 0040
+
+[Valley Of The Kings - Jumps Go Much Further]
+801B5772 0080
+
+[Valley Of The Kings - Moon Jump (Press Square)]
+D00AB146 7FFF
+801B5774 FFA0

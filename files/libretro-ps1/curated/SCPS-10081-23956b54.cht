@@ -1,0 +1,11 @@
+# MediEvil - Yomigaetta Gallowmere no Yuusha (SCPS-10081)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MediEvil%20-%20Yomigaetta%20Gallowmere%20no%20Yuusha%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Get Items From Anywhere]
+80091D5A 2400
+80092E06 2400
+80097DD6 2400

@@ -1,0 +1,32 @@
+# Twisted Metal EX - World Tour (SIPS-60021)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Twisted%20Metal%20EX%20-%20World%20Tour%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite HP (P1)]
+80187BEC 00C8
+
+[Infinite HP (P2)]
+80188400 00C8
+
+[Infinite Missiles (P1)]
+50000802 0000
+801881D2 0063
+
+[Infinite Missiles (P2)]
+50000802 0000
+801889E6 0063
+
+[Infinite Turbo (P1)]
+801881F6 00C8
+
+[Max Gauge (P1)]
+801881F4 0400
+
+[Max Gauge (P2)]
+80188A08 0400
+
+[Unlock Extras]
+80180BF0 0101

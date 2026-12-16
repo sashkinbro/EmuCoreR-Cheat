@@ -1,0 +1,306 @@
+# Gran Turismo (SCUS-94194)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gran%20Turismo%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[A License In Garage]
+80058634 007C
+
+[Always Buy Concept Car Body]
+800806F4 DC84
+
+[Always Buy Concept Car Logo]
+801F3C9C DC84
+
+[Always Have Picture of Viper At Car Dealership]
+80058634 003D
+
+[Auto Pilot]
+D00B6F18 0600
+300B6F18 0001
+D00B6F18 0100
+300B6F18 0001
+
+[B License In Garage]
+80058634 007D
+
+[Cruise Control]
+D00D6F18 0600
+300B6F18 0001
+D00B6F18 0100
+300B6F18 0001
+
+[Drive through the Background]
+800243A2 1000
+
+[Have Bronze GT Logo In Garage]
+80058634 0000
+
+[IA License In Garage]
+80058634 007E
+
+[No Car Image (In Garage)]
+80058640 0000
+
+[P1 Press R3 For Nitrous Boost]
+D00BC1C6 0004
+800B6F3E 0006
+D00BC1C6 0004
+800B6F42 0006
+
+[P2 Press R3 For Nitrous Boost]
+D00BC286 0004
+800B7C72 0006
+D00BC286 0004
+800B7C76 0006
+
+[Press Start & Select At 'Home' For '67 427 Coupe Corvette]
+D009AACE 0009
+8007DA48 0001
+D009AACE 0009
+8009B87A 0001
+D009AACE 0009
+8009BA0C 00B0
+
+[R3 For Improved Nitro (320 mph)]
+D00BC1C6 0004
+800B6F3E 0009
+D00BC1C6 0004
+800B6F42 0009
+
+[Stop Timer]
+80093D78 048C
+
+[A-Class License Gold - Test 1]
+3009E3BC 0003
+
+[A-Class License Gold - Test 2]
+3009E3BD 0003
+
+[A-Class License Gold - Test 3]
+3009E3BE 0003
+
+[A-Class License Gold - Test 4]
+3009E3BF 0003
+
+[A-Class License Gold - Test 5]
+3009E3C0 0003
+
+[A-Class License Gold - Test 6]
+3009E3C1 0003
+
+[A-Class License Gold - Test 7]
+3009E3C2 0003
+
+[A-Class License Gold - Test 8]
+3009E3C3 0003
+
+[Always Place 1st (Arcade Mode)]
+D00B6F18 0600
+800B6F18 0100
+
+[Arcade Mode - Start On 2nd Lap]
+D00B68B0 0000
+800B68B0 0002
+
+[Arcade Mode - Start With Bonus Items A]
+D00816D8 0000
+800816D8 0405
+D00816DA 0000
+800816DA 0004
+D00816DC 0000
+800816DC 0405
+D00816DE 0000
+800816DE 0004
+D00816E0 0000
+800816E0 0405
+D00816E2 0000
+800816E2 0004
+
+[Arcade Mode - Start With Bonus Items B]
+D00816E4 0000
+800816E4 0404
+D00816E6 0000
+800816E6 0004
+D00816E8 0000
+800816E8 0404
+D00816EA 0000
+800816EA 0004
+D00816EC 0000
+800816EC 0404
+D00816EE 0000
+800816EE 0004
+
+[Arcade Mode - Start With Bonus Items C]
+D00816F0 0000
+800816F0 0404
+D00816F2 0000
+800816F2 0004
+D00816F4 0000
+800816F4 0404
+D00816F6 0000
+800816F6 0004
+
+[Autumn Ring - A]
+300816E8 0004
+
+[Autumn Ring - B]
+300816E9 0004
+
+[Autumn Ring - C]
+300816EA 0004
+
+[B-Class License Gold - Test 1]
+3009E3B4 0003
+
+[B-Class License Gold - Test 2]
+3009E3B5 0003
+
+[B-Class License Gold - Test 3]
+3009E3B6 0003
+
+[B-Class License Gold - Test 4]
+3009E3B7 0003
+
+[B-Class License Gold - Test 5]
+3009E3B8 0003
+
+[B-Class License Gold - Test 6]
+3009E3B9 0003
+
+[B-Class License Gold - Test 7]
+3009E3BA 0003
+
+[B-Class License Gold - Test 8]
+3009E3BB 0003
+
+[Clubman Stage 5 - A]
+300816E4 0004
+
+[Clubman Stage 5 - B]
+300816E5 0004
+
+[Clubman Stage 5 - C]
+300816E6 0004
+
+[Deep Forest - A]
+300816EC 0004
+
+[Deep Forest - B]
+300816ED 0004
+
+[Deep Forest - C]
+300816EE 0004
+
+[Garage Space Car Modifier - **Must Be Used!]
+8007DA48 0064
+8009B87A 0064
+
+[Grand Valley - A]
+300816E0 0004
+
+[Grand Valley - B]
+300816E1 0004
+
+[Grand Valley - C]
+300816E2 0004
+
+[Grand Valley Speedway - A]
+300816F4 0004
+
+[Grand Valley Speedway - B]
+300816F5 0004
+
+[Grand Valley Speedway - C]
+300816F6 0004
+
+[High Speed Ring - B]
+300816D9 0004
+
+[High Speed Ring - C]
+300816DA 0004
+
+[International A-Class License Gold - Test 1]
+3009E3C4 0003
+
+[International A-Class License Gold - Test 2]
+3009E3C5 0003
+
+[International A-Class License Gold - Test 3]
+3009E3C6 0003
+
+[International A-Class License Gold - Test 4]
+3009E3C7 0003
+
+[International A-Class License Gold - Test 5]
+3009E3C8 0003
+
+[International A-Class License Gold - Test 6]
+3009E3C9 0003
+
+[International A-Class License Gold - Test 7]
+3009E3CA 0003
+
+[International A-Class License Gold - Test 8]
+3009E3CB 0003
+
+[Simulation Mode - 1 Billion Dollars]
+8009B864 CA00
+8009B866 3B9A
+
+[Simulation Mode - Press Start & Select For Cash]
+D009AACE 0009
+8009B866 00FF
+
+[Simulation Mode - Start & Select For A License]
+D009AACE 0009
+8009E3BC 0303
+D009AACE 0009
+8009E3BE 0303
+D009AACE 0009
+8009E3C0 0303
+D009AACE 0009
+8009E3C2 0303
+
+[Simulation Mode - Start & Select For B License]
+D009AACE 0009
+8009E3B4 0303
+D009AACE 0009
+8009E3B6 0303
+D009AACE 0009
+8009E3B8 0303
+D009AACE 0009
+8009E3BA 0303
+
+[Simulation Mode - Start & Select For Int. License]
+D009AACE 0009
+8009E3C4 0303
+D009AACE 0009
+8009E3C6 0303
+D009AACE 0009
+8009E3C8 0303
+D009AACE 0009
+8009E3CA 0303
+
+[SS R5 - A]
+300816F0 0004
+
+[SS R5 - B]
+300816F1 0004
+
+[SS R5 - C]
+300816F2 0004
+
+[Trial Mountain - A]
+300816DC 0004
+
+[Trial Mountain - B]
+300816DD 0004
+
+[Trial Mountain - C]
+300816DE 0004
+
+[Able To Buy Concept Car]
+800806FC 0000

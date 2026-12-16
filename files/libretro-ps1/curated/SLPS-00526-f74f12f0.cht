@@ -1,0 +1,102 @@
+# Imadoki no Vampire - Bloody Bride (SLPS-00526)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Imadoki%20no%20Vampire%20-%20Bloody%20Bride%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[255 Appearance]
+8011240A 00FF
+
+[255 Intel]
+80112406 00FF
+
+[255 Magic up]
+80112402 00FF
+
+[255 Poise]
+8011240E 00FF
+
+[255 Power up (Str)]
+801123FE 00FF
+
+[255 Sense]
+80112412 00FF
+
+[Desire]
+8011241A 00FF
+
+[Ghost]
+8011241E 00FF
+
+[Infinite Moon Berries Available After Battle]
+800F9A00 0009
+
+[No Random Battles]
+800F9D38 0000
+
+[Spirit]
+80112416 00FF
+
+[Bany - Max Elect]
+80103B6A 0063
+
+[Bany - Max Flame]
+80103B62 0063
+
+[Bany - Max Freeze]
+80103B66 0063
+
+[Bany - Max Recover]
+80103B6E 0063
+
+[Bany - Max Scout]
+80103B72 0063
+
+[Coly - Max Flame]
+80103B5E 0063
+
+[Lezer - Max Elect]
+80103B52 0063
+
+[Lezer - Max Flame]
+80103B4A 0063
+
+[Lezer - Max Freeze]
+80103B4E 0063
+
+[Lezer - Max Recover]
+80103B56 0063
+
+[Lezer - Max Scout]
+80103B5A 0063
+
+[Misty - Max Elect]
+80103B3E 0063
+
+[Misty - Max Flame]
+80103B36 0063
+
+[Misty - Max Freeze]
+80103B3A 0063
+
+[Misty - Max Recover]
+80103B42 0063
+
+[Misty - Max Scout]
+80103B46 0063
+
+[Nina - Max Elect]
+80103B7E 0063
+
+[Nina - Max Flame]
+80103B76 0063
+
+[Nina - Max Freeze]
+80103B7A 0063
+
+[Nina - Max Recover]
+80103B82 0063
+
+[Nina - Max Scout]
+80103B86 0063

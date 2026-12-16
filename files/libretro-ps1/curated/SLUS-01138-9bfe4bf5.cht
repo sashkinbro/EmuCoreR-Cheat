@@ -1,0 +1,135 @@
+# Vampire Hunter D (SLUS-01138)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vampire%20Hunter%20D%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite all items]
+8002626C 0000
+8002626E 0000
+
+[Infinite HP (Alt)]
+80024908 0000
+8002490A 0000
+
+[Infinite Left Hand]
+8001BBE0 0000
+8001BBE2 0000
+80021A00 0000
+80021A02 0000
+
+[Infinite VP (Alt)]
+800248E4 0000
+800248E6 0000
+
+[Invincibility (ASM)]
+800252F2 1000
+
+[Max HP]
+800A4994 00C8
+
+[Max L-Hand]
+800A49B0 0048
+
+[Max VP]
+800A49AC 0020
+
+[Moon Jumps]
+E00A28A0 0040
+800A292A FFFE
+
+[PAL2NTSC]
+80096928 0000
+
+[Total Time = 00:00]
+8009ED38 0000
+8009ED3A 0000
+
+[VP increases]
+800248D8 0001
+
+[Y-Fix]
+8006B628 0000
+
+[Have - Blue key]
+300A4DD5 0001
+
+[Have - Dart of plainwood]
+300A4DB9 0001
+
+[Have - Gold plate]
+300A4DCB 0001
+
+[Have - Green gem]
+300A4DD3 0001
+
+[Have - Key for musicbox]
+300A4DDB 0001
+
+[Have - Key-mirror room]
+300A4DD0 0001
+
+[Have - Key-tower of the moon]
+300A4DD2 0001
+
+[Have - Key-tower of the sun]
+300A4DD1 0001
+
+[Have - Leila's gun]
+300A4DD7 0001
+
+[Have - Plate of earth]
+300A4DCF 0001
+
+[Have - Plate of fire]
+300A4DCC 0001
+
+[Have - Plate of water]
+300A4DCD 0001
+
+[Have - Plate of wind]
+300A4DCE 0001
+
+[Have - Power plug]
+300A4DC8 0001
+
+[Have - Purple gem]
+300A4DD4 0001
+
+[Have - Red key]
+300A4DD6 0001
+
+[Have - Silver plate]
+300A4DCA 0001
+
+[Have - Wrench]
+300A4DDA 0001
+
+[Have Map of - All locations (ROM-Version 2.2 or higher required)]
+50000402 0000
+800A4DC0 0101
+
+[Have Map of - Level 1]
+300A4DC0 0001
+
+[Have Map of - Level 2]
+300A4DC1 0001
+
+[Have Map of - Level 3]
+300A4DC4 0001
+
+[Have Map of - Level 4]
+300A4DC5 0001
+
+[Have Map of - Tower of the moon]
+300A4DC7 0001
+
+[Have Map of - Tower of the sun]
+300A4DC6 0001
+
+[Have Map of - Underground 1]
+300A4DC3 0001
+
+[Have Map of - Underground 2]
+300A4DC2 0001

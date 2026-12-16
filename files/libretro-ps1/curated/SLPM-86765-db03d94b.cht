@@ -1,0 +1,31 @@
+# X-Men - Mutant Academy (SLPM-86765, SLPM-87081)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-Men%20-%20Mutant%20Academy%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Inf. HP (P1)]
+800AA8B0 B400
+800AA8B2 B400
+
+[Inf. HP (P2)]
+800AAE84 B400
+800AAE86 B400
+
+[Inf. Match Time]
+800A7728 0063
+
+[Max Power Gauge (P1)]
+800AA98C 1400
+800AA98E 1E00
+800AA990 2800
+
+[Max Power Gauge (P2)]
+800AAF60 1400
+800AAF62 1E00
+800AAF64 2800
+
+[Unlock All Extras]
+50000402 0000
+800CA9A4 FFFF

@@ -1,0 +1,73 @@
+# Official U.S. PlayStation Magazine Demo Disc 23 (SCUS-94431)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Official%20U.S.%20PlayStation%20Magazine%20Demo%20Disc%2023%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[3Xtreme - Always Place First]
+8015B538 0001
+801F5B0A 0001
+
+[3Xtreme - Mega Score]
+801F5AFC FFFF
+
+[3Xtreme - Mega Trick Points]
+801F5B00 FFFF
+
+[Centipede - Infinite Lives]
+800C1910 0005
+
+[Jade Cocoon - First Monster Infinite HP]
+8008AD7C 002A
+
+[Jade Cocoon - First Monster Infinite MP]
+8008AD80 0018
+
+[Jade Cocoon - Infinite HP Levant]
+8008AB38 0064
+
+[Jade Cocoon - Second Monster Infinite HP]
+8008AE74 0020
+
+[Jade Cocoon - Second Monster Infinite MP]
+8008AE78 0013
+
+[Jade Cocoon - Third Monster Infinite HP]
+8008AF6C 003D
+
+[Jade Cocoon - Third Monster Infinite MP]
+8008AF70 0016
+
+[Macross VFX 2 - Infinite Gun Pod]
+80084238 25F1
+
+[Macross VFX 2 - Infinite Normal Missles]
+800850F8 012C
+
+[Macross VFX 2 - Infinite Secondary Missles]
+80085178 0014
+
+[Macross VFX 2 - Infinite Shield Power]
+800863DC 012C
+
+[Macross VFX 2 - Infinite Time]
+800860A8 0000
+
+[You Don't Know Jack - 3 Way Worth A Lot Of Money P1]
+8007B204 FFFF
+
+[You Don't Know Jack - 3 Way Worth A Lot Of Money P2]
+8007B208 FFFF
+
+[You Don't Know Jack - P1 Has Worth A Lot Of Money]
+8007A880 FFFF
+
+[You Don't Know Jack - P2 & 3 Worth A Lot Of Money]
+8007A208 FFFF
+
+[You Don't Know Jack - P2 Has Worth A Lot Of Money]
+8007A888 FFFF
+
+[You Don't Know Jack - Questions Are Worth A Lot Of Money]
+8007B1AE 7FFF

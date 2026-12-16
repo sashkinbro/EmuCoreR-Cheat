@@ -1,0 +1,46 @@
+# WarGames - Defcon 1 (SLUS-00599)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WarGames%20-%20Defcon%201%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Levels (NORAD) (Alt)]
+800AA370 0101
+800AA372 0101
+800AA374 0101
+800AA376 0101
+800AA378 0101
+800AA37A 0101
+800AA37C 0101
+
+[All Levels (W.O.P.R.)]
+800AA3A0 0101
+800AA3A2 0101
+800AA3A4 0101
+800AA3A6 0101
+800AA3A8 0101
+800AA3AA 0101
+800AA3AC 0101
+
+[Always DEFCON 5]
+800A92DC 2F30
+
+[Infinite Ammo]
+800EF5C4 0064
+800EF674 0064
+800EF724 0064
+800EF7D4 0064
+800EF884 0064
+800EF514 0064
+800EF934 0064
+800EF9E4 0064
+
+[Infinite Energy]
+800EF4AC 1500
+800EF55C 1500
+800EF6BC 1500
+800EF60C 1500
+800EF76C 1500
+800EF81C 1500
+800EF8CC 1500

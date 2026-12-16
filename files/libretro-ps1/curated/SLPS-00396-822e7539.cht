@@ -1,0 +1,96 @@
+# CyberSpeed (SLPS-00396)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/CyberSpeed%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Australia Spaceship (The Bat) - Infinite Bombs]
+800986A0 0009
+
+[Australia Spaceship (The Bat) - Infinite Missiles]
+8009869C 0009
+
+[Australia Spaceship (The Bat) - Infinite Speed Boost]
+80098694 0009
+
+[Daisy The Cow - Infinite Bombs]
+80098A00 0009
+
+[Daisy The Cow - Infinite Missiles]
+800989FC 0009
+
+[Daisy The Cow - Infinite Speed Boost]
+800989F4 0009
+
+[England Spaceship (Cherokee) - Infinite Bombs]
+80097FE0 0009
+
+[England Spaceship (Cherokee) - Infinite Missiles]
+80097FDC 0009
+
+[England Spaceship (Cherokee) - Infinite Speed Boost]
+80097FD4 0009
+
+[France Spaceship (Eiffel) - Infinite Bombs]
+800984F0 0009
+
+[France Spaceship (Eiffel) - Infinite Missiles]
+800984EC 0009
+
+[France Spaceship (Eiffel) - Infinite Speed Boost]
+800984E4 0009
+
+[Germany Spaceship (Condor) - Infinite Bombs]
+80098190 0009
+
+[Germany Spaceship (Condor) - Infinite Missiles]
+8009818C 0009
+
+[Germany Spaceship (Condor) - Infinite Speed Boost]
+80098184 0009
+
+[Jamaica Spaceship (Vampire) - Infinite Bombs]
+80098850 0009
+
+[Jamaica Spaceship (Vampire) - Infinite Missiles]
+8009884C 0009
+
+[Jamaica Spaceship (Vampire) - Infinite Speed Boost]
+80098844 0009
+
+[Japan Spaceship (AX4B MKZ) - Infinite Bombs]
+80098340 0009
+
+[Japan Spaceship (AX4B MKZ) - Infinite Missiles]
+8009833C 0009
+
+[Japan Spaceship (AX4B MKZ) - Infinite Speed Boost]
+80098334 0009
+
+[Russia Spaceship (Blocker) - Infinite Bombs]
+80097E30 0009
+
+[Russia Spaceship (Blocker) - Infinite Missiles]
+80097E2C 0009
+
+[Russia Spaceship (Blocker) - Infinite Speed Boost]
+80097E24 0009
+
+[Supership - Infinite Bombs]
+80098BB0 0009
+
+[Supership - Infinite Missiles]
+80098BAC 0009
+
+[Supership - Infinite Speed Boost]
+80098BA4 0009
+
+[USA Spaceship (Eagle) - Infinite Bombs]
+80097C80 0009
+
+[USA Spaceship (Eagle) - Infinite Missiles]
+80097C7C 0009
+
+[USA Spaceship (Eagle) - Infinite Speed Boost]
+80097C74 0009

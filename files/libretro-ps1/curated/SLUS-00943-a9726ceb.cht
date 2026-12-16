@@ -1,0 +1,32 @@
+# Eagle One - Harrier Attack (SLUS-00943)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Eagle%20One%20-%20Harrier%20Attack%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have All Missions - All Islands' 1st Mission]
+8010E7D0 0005
+
+[Have All Missions - All Missions Unlocked (Cheat Device 2.2 Or Higher Needed!)]
+8010E7D0 0005
+50000580 0000
+8010E2D0 0005
+
+[Have All Missions - Have Extra Armor]
+80038A44 2400
+
+[Have All Missions - Hawaii]
+8010E2D0 0005
+
+[Have All Missions - Kauai]
+8010E4D0 0005
+
+[Have All Missions - Maui]
+8010E350 0005
+
+[Have All Missions - Molokai]
+8010E3D0 0005
+
+[Have All Missions - Oahu]
+8010E450 0005

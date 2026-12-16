@@ -1,0 +1,16 @@
+# Clock Tower II - The Struggle Within (SLUS-00695)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Clock%20Tower%20II%20-%20The%20Struggle%20Within%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Score Attack Modes - Infinite Limit Gage]
+800D84F8 0700
+
+[Score Attack Modes - Maximum Score]
+800D9990 E0FF
+800D9992 05F5
+
+[Score Attack Modes - Rate x10000]
+800D84F0 000A

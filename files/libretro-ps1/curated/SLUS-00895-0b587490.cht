@@ -1,0 +1,227 @@
+# Shadow Man (SLUS-00895)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Shadow%20Man%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have 0.9-SMG]
+800BC034 0003
+800BC036 0000
+
+[Have Accumulator]
+800BC028 0003
+800BC02A 0000
+
+[Have All Secrets Asylum Lavaducts]
+8009D0A2 0909
+
+[Have All Secrets Asylum: Cageways]
+8009D09C 0B0B
+
+[Have All Secrets Asylum: Cathedral of Pain]
+8009D096 0202
+
+[Have All Secrets Asylum: Engine Block]
+8009D098 0B0B
+
+[Have All Secrets Asylum: Gateway]
+8009D094 0C0C
+
+[Have All Secrets Asylum: Playrooms]
+8009D09E 0A0A
+
+[Have All Secrets Asylum: Undercity]
+8009D0A6 0303
+
+[Have All Secrets Bayou Paradis, Louisiana]
+8009D088 0808
+
+[Have All Secrets Deadside: Marrow Gates/Paths of Shadows Prophecy Chambers]
+8009D090 0404
+
+[Have All Secrets Down Street Station, London]
+8009D08E 0101
+
+[Have All Secrets Mordant Street, Queens, NY]
+8009D08A 0101
+
+[Have All Secrets Temple of Blood]
+8009D0A4 0808
+
+[Have All Secrets Temple of Life]
+8009D09A 0B0B
+
+[Have All Secrets Temple of Prophecy]
+8009D0A0 0D0D
+
+[Have All Secrets Wasteland: Temple of Life]
+8009D092 0D0D
+
+[Have Asson]
+800BC030 0003
+800BC032 0000
+
+[Have Baton]
+800BC058 0003
+800BC05A 0000
+
+[Have Book of Shadows]
+800BC020 0003
+800BC022 0000
+
+[Have Cadeaux]
+800BC088 0003
+800BC08A 0000
+
+[Have Calabash]
+800BC06C 0003
+800BC06E 0000
+
+[Have Engineer's Key]
+800BC03C 0003
+800BC03E 0000
+
+[Have Enseigne]
+800BC02C 0003
+800BC02E 0000
+
+[Have Flamebeau]
+800BC040 0003
+800BC042 0000
+
+[Have Flashlight]
+800BC038 0003
+800BC03A 0000
+
+[Have Handgun/Shadowgun]
+800BC044 0003
+800BC046 0000
+
+[Have Jack's Journal]
+800BC01C 0003
+800BC01E 0000
+
+[Have Key Card]
+800BC04C 0003
+800BC04E 0000
+
+[Have L'Eclipser: La Lame]
+800BC084 0003
+800BC086 0000
+
+[Have L'Eclipser: La Lune]
+800BC07C 0003
+800BC07E 0000
+
+[Have L'Eclipser: La Soleil]
+800BC080 0003
+800BC082 0000
+
+[Have Marteau]
+800BC054 0003
+800BC056 0000
+
+[Have MP-909]
+800BC05C 0003
+800BC05E 0000
+
+[Have Prism]
+800BC078 0003
+800BC07A 0000
+
+[Have Retractor]
+800BC064 0003
+800BC066 0000
+
+[Have Shotgun]
+800BC048 0003
+800BC04A 0000
+
+[Have Shotgun (Alt)]
+800BC060 0003
+800BC062 0000
+
+[Have Spare]
+800BC068 0003
+800BC06A 0000
+
+[Have Spare (Alt)]
+800BC070 0003
+800BC072 0000
+
+[Have Spare (Alt 2)]
+800BC074 0003
+800BC076 0000
+
+[Have Teddy Bear]
+800BC024 0003
+800BC026 0000
+
+[Have The Prophecy]
+800BC018 0003
+800BC01A 0000
+
+[Have Violator]
+800BC050 0003
+800BC052 0000
+
+[Infinite Accumulator Ammo]
+800B44E8 0003
+
+[Infinite Air]
+800C13C8 2710
+800C13CA 0000
+
+[Infinite Cadeaux]
+800C13E0 00FF
+800C13E2 0000
+
+[Infinite Handgun Ammo]
+800C13E4 0032
+800C13E6 0000
+
+[Infinite Health]
+800C13C4 2710
+800C13C6 0000
+
+[Infinite Prisms]
+800B44E4 0003
+
+[Infinite Retractor Ammo]
+800B44E6 0005
+
+[Infinite Shotgun Ammo]
+800C13D8 0032
+800C13DA 0000
+
+[Infinite Violator Ammo]
+800C13DC 0032
+800C13DE 0000
+
+[Infinite Voodoo]
+800C13D4 2710
+800C13D6 0000
+
+[Max Health]
+800C13C0 2710
+800C13C2 0000
+
+[Max Shadow Level]
+800C13CC 2710
+800C13CE 0000
+
+[Max Shadow Power]
+800C13D0 2710
+800C13D2 0000
+
+[Moon Jump (L2 + Triangle)]
+D00BB69A EEFF
+800C129A FFFF
+
+[Time is 0:00:00]
+800B5588 0000
+800B558A 0000
+
+[Have All Secrets Gardelle County Jail, Texas]
+3009D08C 0303

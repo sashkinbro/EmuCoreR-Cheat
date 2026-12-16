@@ -1,0 +1,41 @@
+# Qix Neo (SLUS-01561)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Qix%20Neo%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Arranged Mode - Always Have Infinite Shield Power-Up]
+300C0E90 0001
+
+[Arranged Mode - Always Speed Power-Up]
+300C0E91 0001
+
+[Arranged Mode - Have Lots of Lives (Press L2)]
+D00834C0 0001
+80087E38 00FF
+
+[Original Mode - Always Have C Laser Power-Up]
+300C23D5 0001
+
+[Original Mode - Always Have Infinite Shield Power-Up]
+300C23D0 0001
+
+[Original Mode - Always Have Laser Power-Up]
+300C23D2 0001
+
+[Original Mode - Always Have Speed Up Power-Up]
+300C23D1 0001
+
+[Original Mode - Always Have Time Stopper Power-Up]
+300C23D3 0001
+
+[Original Mode - Have 99% Complete]
+800A4FBC 03E7
+
+[Original Mode - Have Lots of Lives (Press L1)]
+D00834C0 0004
+80089378 00FF
+
+[Original Mode - Infinite Shields]
+800BDD54 26AC

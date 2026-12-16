@@ -1,0 +1,16 @@
+# Monkey Magic (SLUS-00930)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Monkey%20Magic%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Debug 2 (L1+L2: On; R1+R2: Off)]
+D0054F50 0005
+80026D9E 1440
+D0054F50 000A
+80026D9E 1040
+
+[Hard Reset (press L1+L2+R1+R2 in-game)]
+D0054F50 000F
+30054DB8 0001

@@ -1,0 +1,150 @@
+# Jet Moto 2 (SCUS-94167)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jet%20Moto%202%20-%20Championship%20Edition%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Awards]
+8016EBA0 0101
+8016EBA2 0100
+8016EBA4 0101
+8016EBA6 0505
+8016EBA8 0101
+8016EBAA 0101
+8016EBAC 0101
+8016EBAE 0101
+8016EBB0 0101
+8016EBB2 0101
+8016EBB4 0101
+8016EBB6 0101
+8016EBB8 0101
+8016EBBA 0101
+8016EBBC 0101
+
+[Cyber Camera]
+801E45E4 0001
+
+[Flipped Camera]
+801E41AC 0001
+
+[Infinite Grapple Blade]
+80171ABE 0006
+
+[Infinite Grapple Bomber]
+801786B2 0006
+
+[Infinite Grapple Enigma]
+8017961E 0006
+
+[Infinite Grapple Gadget]
+8017586E 0006
+
+[Infinite Grapple Li'l Dave]
+8016FBE6 0006
+
+[Infinite Grapple Steele]
+801767DA 0006
+
+[Infinite Grapple Technician]
+80172A2A 0006
+
+[Infinite Grapple The Hun]
+80177746 0006
+
+[Infinite Grapple The Max]
+80173996 0006
+
+[Infinite Grapple Vampeera]
+80174902 0006
+
+[Infinite Grapple Wild Ride]
+80170B52 0006
+
+[Infinite Turbo Blade]
+80171792 4000
+
+[Infinite Turbo Bomber]
+80178386 4000
+
+[Infinite Turbo Enigma]
+801792F2 4000
+
+[Infinite Turbo Gadget]
+80175542 4000
+
+[Infinite Turbo Li'l Dave]
+8016F8BA 4000
+
+[Infinite Turbo Steele]
+801764AE 4000
+
+[Infinite Turbo Technician]
+801726FE 4000
+
+[Infinite Turbo The Hun]
+8017741A 4000
+
+[Infinite Turbo The Max]
+8017366A 4000
+
+[Infinite Turbo Vampeera]
+801745D6 4000
+
+[Infinite Turbo Wild Ride]
+80170826 4000
+
+[TV Cam Activated]
+8017ED34 0001
+
+[Unlock Insane Difficulty Setting]
+80018DE6 0405
+80018F86 0405
+
+[FAKE Place Modifiers - Fake Fifth Place]
+80181224 0005
+
+[FAKE Place Modifiers - Fake First Place]
+80181224 0001
+
+[FAKE Place Modifiers - Fake Fourth Place]
+80181224 0004
+
+[FAKE Place Modifiers - Fake Second Place]
+80181224 0002
+
+[FAKE Place Modifiers - Fake Sixth Place]
+80181224 0006
+
+[FAKE Place Modifiers - Fake Third Place]
+80181224 0003
+
+[Blade 199 Points]
+8016EA08 00C7
+
+[Bomber 199 Points]
+8016EA94 00C7
+
+[Gadget 199 Points]
+8016EA58 00C7
+
+[Lil' Dave 199 Points]
+8016E9E0 00C7
+
+[Steele 199 Points]
+8016EA6C 00C7
+
+[Technician 199 Points]
+8016EA1C 00C7
+
+[The Hun 199 Points]
+8016EA80 00C7
+
+[The Max 199 Points]
+8016EA30 00C7
+
+[Vampeera 199 Points]
+8016EA44 00C7
+
+[Wild Ride 199 Points]
+8016E9F4 00C7

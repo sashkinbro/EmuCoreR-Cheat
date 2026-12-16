@@ -1,0 +1,1664 @@
+# Spec Ops - Stealth Patrol (SLUS-01131)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Spec%20Ops%20-%20Stealth%20Patrol%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Extra Ammo-All Guns]
+80026768 0001
+
+[Extra Grenades]
+80032F04 0001
+
+[Extra Supply-Plastic]
+80032FB4 0001
+
+[Start/Stop Timer]
+D0065CDE 0005
+80015ED4 9CDC
+D0065CDE 0005
+80015ED6 AF83
+D0065CDE 000A
+80015ED6 2400
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo AK74]
+30149591 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo BarretM82A1]
+30149597 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo HKG11]
+3014958F 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo HKMP5SD]
+30149590 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo Ithaca37]
+30149595 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo M16]
+3014958E 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo M203]
+30149598 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo M249]
+30149593 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo M4]
+3014958D 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo M60]
+30149594 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo RPK]
+30149592 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Ammo SSG]
+30149596 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Frag Grenades]
+301495A0 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite HE Grenades]
+301495A2 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Health]
+80149482 0100
+
+[Mission 1-Phase 1-Ranger 1 - Infinite M203 Grenades]
+301495A8 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Plastic]
+301495AA 00FF
+
+[Mission 1-Phase 1-Ranger 1 - Infinite Smoke Grenades]
+301495A6 00FF
+
+[Mission 1-Phase 1-Ranger 1 - White Phosphorus Grenades]
+301495A4 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo AK74]
+3014975D 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo BarretM82A1]
+30149763 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo HKG11]
+3014975B 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo HKMP5SD]
+3014975C 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo Ithaca37]
+30149761 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo M16]
+3014975A 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo M203]
+30149764 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo M249]
+3014975F 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo M4]
+30149759 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo M60]
+30149760 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo RPK]
+3014975E 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Ammo SSG]
+30149762 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Frag Grenades]
+3014976C 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite HE Grenades]
+3014976E 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Health]
+8014964E 0100
+
+[Mission 1-Phase 1-Ranger 2 - Infinite M203 Grenades]
+30149774 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Plastic]
+30149776 00FF
+
+[Mission 1-Phase 1-Ranger 2 - Infinite Smoke Grenades]
+30149772 00FF
+
+[Mission 1-Phase 1-Ranger 2 - White Phosphorus Grenades]
+30149770 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo AK74]
+30143790 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo BarretM82A1]
+30143796 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo HKG11]
+3014378E 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo HKMP5SD]
+3014378F 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo Ithaca37]
+30143794 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo M16]
+3014378D 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo M203]
+30143797 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo M249]
+30143792 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo M4]
+3014378C 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo M60]
+30143793 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo RPK]
+30143791 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Ammo SSG]
+30143795 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Frag Grenades]
+301437A0 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite HE Grenades]
+301437A2 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Health]
+80143682 0100
+
+[Mission 1-Phase 2-Ranger 1 - Infinite M203 Grenades]
+301437A8 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Plastic]
+301437AA 00FF
+
+[Mission 1-Phase 2-Ranger 1 - Infinite Smoke Grenades]
+301437A6 00FF
+
+[Mission 1-Phase 2-Ranger 1 - White Phosphorus Grenades]
+301437A4 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo AK74]
+301435C4 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo BarretM82A1]
+301435CA 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo HKG11]
+301435C2 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo HKMP5SD]
+301435C3 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo Ithaca37]
+301435C8 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo M16]
+301435C1 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo M203]
+301435CB 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo M249]
+301435C6 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo M4]
+301435C0 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo M60]
+301435C7 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo RPK]
+301435C5 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Ammo SSG]
+301435C9 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Frag Grenades]
+301435D4 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite HE Grenades]
+301435D6 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Health]
+801434B6 0100
+
+[Mission 1-Phase 2-Ranger 2 - Infinite M203 Grenades]
+301435DC 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Plastic]
+301435DE 00FF
+
+[Mission 1-Phase 2-Ranger 2 - Infinite Smoke Grenades]
+301435DA 00FF
+
+[Mission 1-Phase 2-Ranger 2 - White Phosphorus Grenades]
+301435D8 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo AK74]
+3013F20D 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo BarretM82A1]
+3013F213 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo HKG11]
+3013F20B 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo HKMP5SD]
+3013F20C 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo Ithaca37]
+3013F211 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo M16]
+3013F20A 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo M203]
+3013F214 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo M249]
+3013F20F 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo M4]
+3013F209 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo M60]
+3013F210 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo RPK]
+3013F20E 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Ammo SSG]
+3013F212 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Frag Grenades]
+3013F21D 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite HE Grenades]
+3013F21F 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Health]
+8013F0FE 0100
+
+[Mission 2-Phase 1-Ranger 1 - Infinite M203 Grenades]
+3013F225 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Plastic]
+3013F227 00FF
+
+[Mission 2-Phase 1-Ranger 1 - Infinite Smoke Grenades]
+3013F223 00FF
+
+[Mission 2-Phase 1-Ranger 1 - White Phosphorus Grenades]
+3013F221 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo AK74]
+3013F041 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo BarretM82A1]
+3013F047 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo HKG11]
+3013F03F 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo HKMP5SD]
+3013F040 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo Ithaca37]
+3013F045 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo M16]
+3013F03E 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo M203]
+3013F048 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo M249]
+3013F043 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo M4]
+3013F03D 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo M60]
+3013F044 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo RPK]
+3013F042 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Ammo SSG]
+3013F046 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Frag Grenades]
+3013F050 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite HE Grenades]
+3013F052 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Health]
+8013EF32 0100
+
+[Mission 2-Phase 1-Ranger 2 - Infinite M203 Grenades]
+3013F058 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Plastic]
+3013F05A 00FF
+
+[Mission 2-Phase 1-Ranger 2 - Infinite Smoke Grenades]
+3013F056 00FF
+
+[Mission 2-Phase 1-Ranger 2 - White Phosphorus Grenades]
+3013F054 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo AK74]
+30147769 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo BarretM82A1]
+3014776F 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo HKG11]
+30147767 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo HKMP5SD]
+30147768 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo Ithaca37]
+3014776D 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo M16]
+30147766 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo M203]
+30147770 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo M249]
+3014776B 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo M4]
+30147765 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo M60]
+3014776C 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo RPK]
+3014776A 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Ammo SSG]
+3014776E 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Frag Grenades]
+30147778 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite HE Grenades]
+3014777A 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Health]
+8014765A 0100
+
+[Mission 2-Phase 2-Ranger 1 - Infinite M203 Grenades]
+30147780 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Plastic]
+30147782 00FF
+
+[Mission 2-Phase 2-Ranger 1 - Infinite Smoke Grenades]
+3014777E 00FF
+
+[Mission 2-Phase 2-Ranger 1 - White Phosphorus Grenades]
+3014777C 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo AK74]
+3014759D 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo BarretM82A1]
+301475A3 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo HKG11]
+3014759B 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo HKMP5SD]
+3014759C 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo Ithaca37]
+301475A1 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo M16]
+3014759A 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo M203]
+301475A4 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo M249]
+3014759F 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo M4]
+30147599 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo M60]
+301475A0 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo RPK]
+3014759E 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Ammo SSG]
+301475A2 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Frag Grenades]
+301475AC 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite HE Grenades]
+301475AE 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Health]
+8014748E 0100
+
+[Mission 2-Phase 2-Ranger 2 - Infinite M203 Grenades]
+301475B4 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Plastic]
+301475B6 00FF
+
+[Mission 2-Phase 2-Ranger 2 - Infinite Smoke Grenades]
+301475B2 00FF
+
+[Mission 2-Phase 2-Ranger 2 - White Phosphorus Grenades]
+301475B0 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo AK74]
+3014804C 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo BarretM82A1]
+30148052 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo HKG11]
+3014804A 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo HKMP5SD]
+3014804B 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo Ithaca37]
+30148050 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo M16]
+30148049 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo M203]
+30148053 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo M249]
+3014804E 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo M4]
+30148048 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo M60]
+3014804F 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo RPK]
+3014804D 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Ammo SSG]
+30148051 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Frag Grenades]
+3014805C 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite HE Grenades]
+3014805E 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Health]
+80147F3E 0100
+
+[Mission 2-Phase 3-Ranger 1 - Infinite M203 Grenades]
+30148064 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Plastic]
+30148066 00FF
+
+[Mission 2-Phase 3-Ranger 1 - Infinite Smoke Grenades]
+30148062 00FF
+
+[Mission 2-Phase 3-Ranger 1 - White Phosphorus Grenades]
+30148060 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo AK74]
+30148219 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo BarretM82A1]
+3014821F 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo HKG11]
+30148217 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo HKMP5SD]
+30148218 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo Ithaca37]
+3014821D 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo M16]
+30148216 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo M203]
+30148220 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo M249]
+3014821B 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo M4]
+30148215 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo M60]
+3014821C 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo RPK]
+3014821A 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Ammo SSG]
+3014821E 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Frag Grenades]
+30148228 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite HE Grenades]
+3014822A 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Health]
+8014810A 0100
+
+[Mission 2-Phase 3-Ranger 2 - Infinite M203 Grenades]
+30148230 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Plastic]
+30148232 00FF
+
+[Mission 2-Phase 3-Ranger 2 - Infinite Smoke Grenades]
+3014822E 00FF
+
+[Mission 2-Phase 3-Ranger 2 - White Phosphorus Grenades]
+3014822C 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo AK74]
+30142971 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo BarretM82A1]
+30142977 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo HKG11]
+3014296F 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo HKMP5SD]
+30142970 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo Ithaca37]
+30142975 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo M16]
+3014296E 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo M203]
+30142978 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo M249]
+30142973 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo M4]
+3014296D 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo M60]
+30142974 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo RPK]
+30142972 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Ammo SSG]
+30142976 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Frag Grenades]
+30142980 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite HE Grenades]
+30142982 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Health]
+80142862 0100
+
+[Mission 3-Phase 1-Ranger 1 - Infinite M203 Grenades]
+30142988 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Plastic]
+3014298A 00FF
+
+[Mission 3-Phase 1-Ranger 1 - Infinite Smoke Grenades]
+30142986 00FF
+
+[Mission 3-Phase 1-Ranger 1 - White Phosphorus Grenades]
+30142984 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo AK74]
+30142B3D 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo BarretM82A1]
+30142B43 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo HKG11]
+30142B3B 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo HKMP5SD]
+30142B3C 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo Ithaca37]
+30142B41 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo M16]
+30142B3A 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo M203]
+30142B44 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo M249]
+30142B3F 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo M4]
+30142B39 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo M60]
+30142B40 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo RPK]
+30142B3E 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Ammo SSG]
+30142B42 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Frag Grenades]
+30142B4C 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite HE Grenades]
+30142B4E 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Health]
+80142A2E 0100
+
+[Mission 3-Phase 1-Ranger 2 - Infinite M203 Grenades]
+30142B54 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Plastic]
+30142B56 00FF
+
+[Mission 3-Phase 1-Ranger 2 - Infinite Smoke Grenades]
+30142B52 00FF
+
+[Mission 3-Phase 1-Ranger 2 - White Phosphorus Grenades]
+30142B50 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo AK74]
+30144A05 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo BarretM82A1]
+30144A0B 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo HKG11]
+30144A03 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo HKMP5SD]
+30144A04 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo Ithaca37]
+30144A09 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo M16]
+30144A02 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo M203]
+30144A0C 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo M249]
+30144A07 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo M4]
+30144A01 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo M60]
+30144A08 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo RPK]
+30144A06 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Ammo SSG]
+30144A0A 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Frag Grenades]
+30144A14 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite HE Grenades]
+30144A16 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Health]
+801448F6 0100
+
+[Mission 3-Phase 2-Ranger 1 - Infinite M203 Grenades]
+30144A1C 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Plastic]
+30144A1E 00FF
+
+[Mission 3-Phase 2-Ranger 1 - Infinite Smoke Grenades]
+30144A1A 00FF
+
+[Mission 3-Phase 2-Ranger 1 - White Phosphorus Grenades]
+30144A18 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo AK74]
+30144BD1 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo BarretM82A1]
+30144BD7 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo HKG11]
+30144BCF 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo HKMP5SD]
+30144BD0 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo Ithaca37]
+30144BD5 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo M16]
+30144BCE 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo M203]
+30144BD8 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo M249]
+30144BD3 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo M4]
+30144BCD 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo M60]
+30144BD4 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo RPK]
+30144BD2 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Ammo SSG]
+30144BD6 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Frag Grenades]
+30144BE0 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite HE Grenades]
+30144BE2 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Health]
+80144AC2 0100
+
+[Mission 3-Phase 2-Ranger 2 - Infinite M203 Grenades]
+30144BE8 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Plastic]
+30144BEA 00FF
+
+[Mission 3-Phase 2-Ranger 2 - Infinite Smoke Grenades]
+30144BE6 00FF
+
+[Mission 3-Phase 2-Ranger 2 - White Phosphorus Grenades]
+30144BE4 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo AK74]
+30138E81 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo BarretM82A1]
+30138E87 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo HKG11]
+30138E7F 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo HKMP5SD]
+30138E80 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo Ithaca37]
+30138E85 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo M16]
+30138E7E 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo M203]
+30138E88 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo M249]
+30138E83 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo M4]
+30138E7D 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo M60]
+30138E84 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo RPK]
+30138E82 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Ammo SSG]
+30138E86 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Frag Grenades]
+30138E90 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite HE Grenades]
+30138E92 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Health]
+80138D72 0100
+
+[Mission 3-Phase 3-Ranger 1 - Infinite M203 Grenades]
+30138E98 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Plastic]
+30138E9A 00FF
+
+[Mission 3-Phase 3-Ranger 1 - Infinite Smoke Grenades]
+30138E96 00FF
+
+[Mission 3-Phase 3-Ranger 1 - White Phosphorus Grenades]
+30138E94 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo AK74]
+3013904C 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo BarretM82A1]
+30139052 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo HKG11]
+3013904A 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo HKMP5SD]
+3013904B 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo Ithaca37]
+30139050 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo M16]
+30139049 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo M203]
+30139053 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo M249]
+3013904E 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo M4]
+30139048 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo M60]
+3013904F 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo RPK]
+3013904D 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Ammo SSG]
+30139051 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Frag Grenades]
+3013905B 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite HE Grenades]
+3013905D 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Health]
+80138F3E 0100
+
+[Mission 3-Phase 3-Ranger 2 - Infinite M203 Grenades]
+30139063 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Plastic]
+30139065 00FF
+
+[Mission 3-Phase 3-Ranger 2 - Infinite Smoke Grenades]
+30139061 00FF
+
+[Mission 3-Phase 3-Ranger 2 - White Phosphorus Grenades]
+3013905F 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo AK74]
+3013B381 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo BarretM82A1]
+3013B387 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo HKG11]
+3013B37F 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo HKMP5SD]
+3013B380 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo Ithaca37]
+3013B385 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo M16]
+3013B37E 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo M203]
+3013B388 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo M249]
+3013B383 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo M4]
+3013B37D 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo M60]
+3013B384 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo RPK]
+3013B382 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Ammo SSG]
+3013B386 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Frag Grenades]
+3013B390 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite HE Grenades]
+3013B392 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Health]
+8013B272 0100
+
+[Mission 4-Phase 1-Ranger 1 - Infinite M203 Grenades]
+3013B398 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Plastic]
+3013B39A 00FF
+
+[Mission 4-Phase 1-Ranger 1 - Infinite Smoke Grenades]
+3013B396 00FF
+
+[Mission 4-Phase 1-Ranger 1 - White Phosphorus Grenades]
+3013B394 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo AK74]
+3013B1B5 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo BarretM82A1]
+3013B13B 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo HKG11]
+3013B1B3 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo HKMP5SD]
+3013B1B4 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo Ithaca37]
+3013B1B9 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo M16]
+3013B1B2 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo M203]
+3013B13C 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo M249]
+3013B1B7 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo M4]
+3013B1B1 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo M60]
+3013B1B8 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo RPK]
+3013B1B6 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Ammo SSG]
+3013B1BA 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Frag Grenades]
+3013B144 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite HE Grenades]
+3013B146 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Health]
+8013B0A6 0100
+
+[Mission 4-Phase 1-Ranger 2 - Infinite M203 Grenades]
+3013B14C 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Plastic]
+3013B14E 00FF
+
+[Mission 4-Phase 1-Ranger 2 - Infinite Smoke Grenades]
+3013B14A 00FF
+
+[Mission 4-Phase 1-Ranger 2 - White Phosphorus Grenades]
+3013B148 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo AK74]
+301482F5 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo BarretM82A1]
+301482FB 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo HKG11]
+301482F3 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo HKMP5SD]
+301482F4 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo Ithaca37]
+301482F9 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo M16]
+301482F2 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo M203]
+301482FC 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo M249]
+301482F7 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo M4]
+301482F1 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo M60]
+301482F8 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo RPK]
+301482F6 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Ammo SSG]
+301482FA 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Frag Grenades]
+30148304 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite HE Grenades]
+30148306 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Health]
+801481E6 0100
+
+[Mission 4-Phase 2-Ranger 1 - Infinite M203 Grenades]
+3014830C 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Plastic]
+3014830E 00FF
+
+[Mission 4-Phase 2-Ranger 1 - Infinite Smoke Grenades]
+3014830A 00FF
+
+[Mission 4-Phase 2-Ranger 1 - White Phosphorus Grenades]
+30148308 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo AK74]
+30147991 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo BarretM82A1]
+30147997 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo HKG11]
+3014798F 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo HKMP5SD]
+30147990 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo Ithaca37]
+30147995 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo M16]
+3014798E 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo M203]
+30147998 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo M249]
+30147993 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo M4]
+3014798D 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo M60]
+30147994 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo RPK]
+30147992 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Ammo SSG]
+30147996 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Frag Grenades]
+301479A0 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite HE Grenades]
+301479A2 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Health]
+80147882 0100
+
+[Mission 4-Phase 2-Ranger 2 - Infinite M203 Grenades]
+301479A8 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Plastic]
+301479AA 00FF
+
+[Mission 4-Phase 2-Ranger 2 - Infinite Smoke Grenades]
+301479A6 00FF
+
+[Mission 4-Phase 2-Ranger 2 - White Phosphorus Grenades]
+301479A4 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo AK74]
+3013FAE9 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo BarretM82A1]
+3013FAEF 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo HKG11]
+3013FAE7 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo HKMP5SD]
+3013FAE8 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo Ithaca37]
+3013FAED 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo M16]
+3013FAE6 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo M203]
+3013FAF0 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo M249]
+3013FAEB 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo M4]
+3013FAE5 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo M60]
+3013FAEC 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo RPK]
+3013FAEA 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Ammo SSG]
+3013FAEE 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Frag Grenades]
+3013FAF8 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite HE Grenades]
+3013FAFA 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Health]
+8013F9DA 0100
+
+[Mission 4-Phase 3-Ranger 1 - Infinite M203 Grenades]
+3013FB00 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Plastic]
+3013FB02 00FF
+
+[Mission 4-Phase 3-Ranger 1 - Infinite Smoke Grenades]
+3013FAFE 00FF
+
+[Mission 4-Phase 3-Ranger 1 - White Phosphorus Grenades]
+3013FAFC 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo AK74]
+3013FCB5 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo BarretM82A1]
+3013FCBB 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo HKG11]
+3013FCB3 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo HKMP5SD]
+3013FCB4 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo Ithaca37]
+3013FCB9 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo M16]
+3013FCB2 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo M203]
+3013FCBC 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo M249]
+3013FCB7 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo M4]
+3013FCB1 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo M60]
+3013FCB8 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo RPK]
+3013FCB6 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Ammo SSG]
+3013FCBA 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Frag Grenades]
+3013FCC4 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite HE Grenades]
+3013FCC6 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Health]
+8013FBA6 0100
+
+[Mission 4-Phase 3-Ranger 2 - Infinite M203 Grenades]
+3013FCCC 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Plastic]
+3013FCCE 00FF
+
+[Mission 4-Phase 3-Ranger 2 - Infinite Smoke Grenades]
+3013FCCA 00FF
+
+[Mission 4-Phase 3-Ranger 2 - White Phosphorus Grenades]
+3013FCC8 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo AK74]
+30141ADD 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo BarretM82A1]
+30141AE3 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo HKG11]
+30141ADB 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo HKMP5SD]
+30141ADC 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo Ithaca37]
+30141AE1 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo M16]
+30141ABA 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo M203]
+30141AE4 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo M249]
+30141ADF 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo M4]
+30141AB9 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo M60]
+30141AE0 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo RPK]
+30141ADE 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Ammo SSG]
+30141AE2 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Frag Grenades]
+30141AEC 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite HE Grenades]
+30141AEE 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Health]
+801419CE 0100
+
+[Mission 4-Phase 4-Ranger 1 - Infinite M203 Grenades]
+30141AF4 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Plastic]
+30141AF6 00FF
+
+[Mission 4-Phase 4-Ranger 1 - Infinite Smoke Grenades]
+30141AF2 00FF
+
+[Mission 4-Phase 4-Ranger 1 - White Phosphorus Grenades]
+30141AF0 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo AK74]
+30141CA9 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo BarretM82A1]
+30141CAF 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo HKG11]
+30141CA7 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo HKMP5SD]
+30141CA8 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo Ithaca37]
+30141CAD 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo M16]
+30141CA6 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo M203]
+30141CB0 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo M249]
+30141CAB 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo M4]
+30141CA5 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo M60]
+30141CAC 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo RPK]
+30141CAA 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Ammo SSG]
+30141CAE 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Frag Grenades]
+30141CB8 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite HE Grenades]
+30141CBA 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Health]
+80141B9A 0100
+
+[Mission 4-Phase 4-Ranger 2 - Infinite M203 Grenades]
+30141CC0 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Plastic]
+30141CC2 00FF
+
+[Mission 4-Phase 4-Ranger 2 - Infinite Smoke Grenades]
+30141CBE 00FF
+
+[Mission 4-Phase 4-Ranger 2 - White Phosphorus Grenades]
+30141CBC 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo AK74]
+30141819 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo BarretM82A1]
+3014181F 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo HKG11]
+30141817 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo HKMP5SD]
+30141818 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo Ithaca37]
+3014181D 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo M16]
+30141816 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo M203]
+30141820 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo M249]
+3014181B 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo M4]
+30141815 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo M60]
+3014181C 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo RPK]
+3014181A 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Ammo SSG]
+3014181E 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Frag Grenades]
+30141828 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite HE Grenades]
+3014182A 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Health]
+8014170A 0100
+
+[Mission 5-Phase 1-Ranger 1 - Infinite M203 Grenades]
+30141830 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Plastic]
+30141832 00FF
+
+[Mission 5-Phase 1-Ranger 1 - Infinite Smoke Grenades]
+3014182E 00FF
+
+[Mission 5-Phase 1-Ranger 1 - White Phosphorus Grenades]
+3014182C 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo AK74]
+301419E5 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo BarretM82A1]
+301419EB 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo HKG11]
+301419E3 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo HKMP5SD]
+301419E4 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo Ithaca37]
+301419E9 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo M16]
+301419E2 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo M203]
+301419EC 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo M249]
+301419E7 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo M4]
+301419E1 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo M60]
+301419E8 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo RPK]
+301419E6 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Ammo SSG]
+301419EA 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Frag Grenades]
+301419F4 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite HE Grenades]
+301419F5 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Health]
+801418D6 0100
+
+[Mission 5-Phase 1-Ranger 2 - Infinite M203 Grenades]
+301419F8 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Plastic]
+301419F9 00FF
+
+[Mission 5-Phase 1-Ranger 2 - Infinite Smoke Grenades]
+301419F7 00FF
+
+[Mission 5-Phase 1-Ranger 2 - White Phosphorus Grenades]
+301419F6 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infi4DBFnite Ammo M203]
+30144BC0 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo AK74]
+30144DB8 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo BarretM82A1]
+30144DBE 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo HKG11]
+30144DB6 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo HKMP5SD]
+30144DB7 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo Ithaca37]
+30144DBC 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo M16]
+30144DB5 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo M249]
+30144DBA 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo M4]
+30144DB4 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo M60]
+30144DBB 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo RPK]
+30144DB9 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Ammo SSG]
+30144DBD 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Frag Grenades]
+30144BC8 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite HE Grenades]
+30144BCA 00FF
+
+[Mission 5-Phase 2-Ranger 1 - Infinite Health]
+80144AAA 0100
+
+[Mission 5-Phase 2-Ranger 1 - White Phosphorus Grenades]
+30144BCC 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo AK74]
+30144D85 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo BarretM82A1]
+30144D8B 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo HKG11]
+30144D83 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo HKMP5SD]
+30144D84 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo Ithaca37]
+30144D89 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo M16]
+30144D82 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo M249]
+30144D87 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo M4]
+30144D81 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo M60]
+30144D88 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo RPK]
+30144D86 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Ammo SSG]
+30144D8A 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Frag Grenades]
+30144DC4 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite HE Grenades]
+30144DC6 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Health]
+80144C76 0100
+
+[Mission 5-Phase 2-Ranger 2 - Infinite M203 Grenades]
+30144DCC 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Plastic]
+30144DCE 00FF
+
+[Mission 5-Phase 2-Ranger 2 - Infinite Smoke Grenades]
+30144DCA 00FF
+
+[Mission 5-Phase 2-Ranger 2 - White Phosphorus Grenades]
+30144DC8 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo AK74]
+30144839 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo BarretM82A1]
+3014483F 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo HKG11]
+30144837 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo HKMP5SD]
+30144838 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo Ithaca37]
+3014483D 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo M16]
+30144836 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo M203]
+30144840 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo M249]
+3014483B 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo M4]
+30144835 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo M60]
+3014483C 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo RPK]
+3014483A 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Ammo SSG]
+3014483E 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Frag Grenades]
+30144848 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite HE Grenades]
+3014484A 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Health]
+8014472A 0100
+
+[Mission 5-Phase 3-Ranger 1 - Infinite M203 Grenades]
+30144850 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Plastic]
+30144852 00FF
+
+[Mission 5-Phase 3-Ranger 1 - Infinite Smoke Grenades]
+3014484E 00FF
+
+[Mission 5-Phase 3-Ranger 1 - White Phosphorus Grenades]
+3014484C 00FF

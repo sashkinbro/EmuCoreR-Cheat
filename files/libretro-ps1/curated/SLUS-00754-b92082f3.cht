@@ -1,0 +1,15 @@
+# Bust-A-Move 4 (SLUS-00754)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bust-A-Move%204%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Time]
+30192EDC 0000
+
+[Infinite Time (ASM)]
+30059356 0000
+
+[More Puzzles (Puzzle, Then Arcade Mode)]
+30167A96 0001

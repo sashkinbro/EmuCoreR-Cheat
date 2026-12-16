@@ -1,0 +1,78 @@
+# Chicken Run (SLUS-01304)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Chicken%20Run%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Debug Menu Unlocked]
+300AA1CE 0001
+
+[Medal Modifier - Infinite Sprouts]
+300AA1D0 0032
+
+[Movies Unlocked - Act 1 Boss Failure]
+300AA17A 0001
+
+[Movies Unlocked - Act 1 Boss Intro]
+300AA179 0001
+
+[Movies Unlocked - Act 1 Complete]
+300AA17B 0001
+
+[Movies Unlocked - Act 2 Boss Intro]
+300AA17D 0001
+
+[Movies Unlocked - Act 2 Complete]
+300AA17E 0001
+
+[Movies Unlocked - Act 2 Intro]
+300AA17C 0001
+
+[Movies Unlocked - Act 3 Boss Intro]
+300AA180 0001
+
+[Movies Unlocked - Act 3 Complete]
+300AA181 0001
+
+[Movies Unlocked - Act 3 Intro]
+300AA17F 0001
+
+[Movies Unlocked - Bonus Ending]
+300AA182 0001
+
+[Unlock Level - Begin Act 2]
+300AA18F 0001
+
+[Unlock Level - Begin Act 3]
+300AA194 0001
+
+[Unlock Level - Chicken Wings]
+300AA198 0001
+
+[Unlock Level - Dog Chase]
+300AA18E 0001
+
+[Unlock Level - Fowl Shot]
+300AA191 0001
+
+[Unlock Level - Hen At Work]
+300AA197 0001
+
+[Unlock Level - Pie Machine]
+300AA193 0001
+
+[Unlock Level - Poultry In Motion]
+300AA196 0001
+
+[Unlock Level - Spring Chicken]
+300AA192 0001
+
+[Unlock Level - The Bunty Eggs-Press]
+300AA195 0001
+
+[Unlock Level - The Crate]
+300AA199 0001
+
+[Unlock Level - Weight Expectations]
+300AA190 0001

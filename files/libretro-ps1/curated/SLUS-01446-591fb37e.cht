@@ -1,0 +1,27 @@
+# Dance Dance Revolution Konamix (SLUS-01446)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dance%20Dance%20Revolution%20Konamix%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max Dance Gauge (P2)]
+800C364E 03E8
+
+[Max Score (P2)]
+800C3658 C9FF
+800C365A 3B9A
+
+[Perfect Stage Results (P1)]
+800C2440 270F
+50000404 0000
+800C2444 0000
+800C2458 270F
+800C245C 270F
+
+[Perfect Stage Results (P2)]
+800C36A4 270F
+50000404 0000
+800C36A8 0000
+800C36BC 270F
+800C36C0 270F

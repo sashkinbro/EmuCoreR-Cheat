@@ -1,0 +1,18 @@
+# Disney-Pixar A Bug's Life (SLUS-01538)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney-Pixar%20A%20Bug%27s%20Life%20%28USA%29%20%28Rerelease%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Grab anything from anywhere 'enhanced' (ASM)]
+D0053C62 1040
+80053C62 2400
+D0054554 8008
+80054554 5174
+D0054556 3C02
+80054556 0801
+
+[Unlimited Jumps (ASM)]
+D0048B96 1440
+80048B96 1000

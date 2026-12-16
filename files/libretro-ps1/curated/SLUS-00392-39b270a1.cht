@@ -1,0 +1,30 @@
+# All-Star Baseball 97 featuring Frank Thomas (SLUS-00392)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/All-Star%20Baseball%2097%20featuring%20Frank%20Thomas%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Hit Homerun (Hold R1)]
+80008300 8004
+80008302 3C03
+80008304 1428
+80008306 9463
+8000830C 0008
+8000830E 3063
+80008310 0002
+80008312 1060
+80008314 7F00
+80008316 3403
+80008318 6522
+8000831A A783
+8000831C 8004
+8000831E 3C03
+80008320 CDE2
+80008322 8063
+80008324 121A
+80008326 0805
+D014481C 13E3
+80144860 20C0
+D014481C 13E3
+80144862 0800

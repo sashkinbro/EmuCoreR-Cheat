@@ -1,0 +1,39 @@
+# Army Men 3D (SLUS-00491)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Army%20Men%203D%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Rifleman, Bazookamen & Grenadiers - Cabin Fever]
+800E69C8 0039
+800E69D0 0039
+800E69D8 0039
+
+[Have Rifleman, Bazookamen & Grenadiers - Clean Up This Mess]
+800E6B60 0039
+800E6B68 0039
+800E6B70 0039
+
+[Have Rifleman, Bazookamen & Grenadiers - Santa Plastico]
+800E6C28 0039
+800E6C30 0039
+800E6C38 0039
+
+[Have Rifleman, Bazookamen & Grenadiers - Snake Canyon]
+800E6A94 0039
+800E6A9C 0039
+800E6AA4 0039
+
+[Walk Thru Walls/Up Hills]
+8002F056 1000
+80042266 2400
+80042276 1000
+800422E2 1000
+80042792 1000
+8002D1CA 1000
+8002D792 1000
+
+[Semi-Rapid Fire (ASM)]
+800582F4 0000
+800582F6 0000

@@ -1,0 +1,56 @@
+# Dance Dance Revolution (SLPM-86222)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dance%20Dance%20Revolution%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[ENABLE CODE (MUST BE ON)]
+D001E160 FFF2
+8001E160 0001
+D01B6F20 0003
+801B6F20 0001
+D01B76A8 DE07
+801B76A8 DDFE
+D004B4C0 0920
+8004B4C0 0900
+D01B6A68 0920
+801B6A68 0900
+D01B6BF0 0920
+801B6BF0 0900
+D01B6414 6424
+800101DA 0101
+
+[All Songs Selection]
+800103F0 FFFF
+
+[Arcade High Score 999999999]
+801F6000 C9FF
+801F6002 3B9A
+
+[Edit Mode Selection]
+3001046D 00FF
+
+[IF You Have Cheat Device Version 2.41 Or Higher), Use This Code]
+C1000000 0000
+
+[Max Stage Score (P1)]
+80092280 C9FF
+80092282 3B9A
+
+[Max Stage Score (P2)]
+80092284 C9FF
+80092286 3B9A
+
+[Training Mode All Songs Selection]
+8001047C FFFF
+3001047E 00FF
+
+[Unlimited Bar P1]
+8008CCFA 03E8
+
+[Unlimited Bar P2]
+8008D5E2 03E8
+
+[Unlock All Secret Modes]
+800103EE 03FF

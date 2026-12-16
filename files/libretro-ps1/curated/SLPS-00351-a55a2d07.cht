@@ -1,0 +1,50 @@
+# King of Fighters '95, The (SLPS-00351, SLPS-91026)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/King%20of%20Fighters%20%2795%2C%20The%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1P Infinite Life]
+800BB454 00CF
+
+[1P Max Power]
+800F03AC 007F
+
+[2P Max Power]
+800F03AE 007F
+
+[All Other Characters' Projectiles Stationary]
+80089AE2 0000
+
+[Hit Anywhere P1]
+80021164 1D80
+80021166 0C00
+80007600 202B
+80007602 0232
+80007604 0002
+80007606 1080
+80007608 2021
+8000760A 0260
+8000760C 0010
+8000760E 23FF
+80007610 0008
+80007612 03E0
+
+[Infinite Time]
+800F03B8 3C38
+
+[Kyo/Lori's Projectiles Much Faster]
+D008988C 0010
+80089C46 000F
+D008988C 4000
+80089C46 FFF0
+
+[Kyo/Lori's Projectiles Stationary]
+80089C46 0000
+
+[P1 Max Power]
+800F0320 0063
+
+[P1 Speed up]
+800897F4 0077

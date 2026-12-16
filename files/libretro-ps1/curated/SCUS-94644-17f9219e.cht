@@ -1,0 +1,12 @@
+# Who Wants to Be a Millionaire - 3rd Edition (SCUS-94644)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Who%20Wants%20to%20Be%20a%20Millionaire%20-%203rd%20Edition%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Answer Correctly]
+8002F1C0 8025
+8002F1C2 0040
+8002EF2E 2400
+80021546 2400

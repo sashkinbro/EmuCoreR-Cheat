@@ -1,0 +1,195 @@
+# Ready 2 Rumble Boxing - Round 2 (SLUS-01147)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ready%202%20Rumble%20Boxing%20-%20Round%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alternate Costume player 1]
+800B0DC0 0001
+
+[Alternate Costume Player 2]
+800B1A00 0001
+
+[Arcade Mode - Start at final fight]
+D00A1238 0000
+300A1238 000B
+
+[Championship Mode - Cash increases]
+D01B9704 1023
+301B9704 0020
+
+[Championship Mode - Start at championship fight (Rank 2)]
+D00B36E4 000C
+300B36E4 0001
+
+[Championship Mode - Start with a lot of cash]
+D00B36F4 0000
+800B36F4 D02C
+D00B36F6 0000
+800B36F6 0160
+
+[Championship Mode - Infinite Money]
+800B3418 FFFF
+
+[Championship Mode - Max Dexterity]
+300B342A 00FF
+
+[Championship Mode - Max Endurance]
+300B3426 00FF
+
+[Championship Mode - Max Experience]
+300B342E 00FF
+
+[Championship Mode - Max Money]
+800B3418 423F
+800B341A 000F
+
+[Championship Mode - Max Stamina]
+300B3422 00FF
+
+[Championship Mode - Max Strength]
+300B341E 00FF
+
+[Championship Mode - Start At Championship Fight]
+D00B3408 000C
+800B3408 0001
+
+[Championship Mode - Unlock All Characters (Cheat Device 2.2 Or Higher Needed!)]
+50000904 0000
+800B5748 0003
+
+[Infinite - Continue time]
+300A12B4 000A
+
+[Infinite - Continues]
+300A126C 0008
+
+[Infinite - Round time]
+800A10C8 0DEB
+
+[Max - Dexterity]
+300B3706 00FF
+
+[Max - Endurance]
+300B3702 00FF
+
+[Max - Experience]
+300B370A 00FF
+
+[Max - Stamina]
+300B36FE 00FF
+
+[Max - Strength]
+300B36FA 00FF
+
+[P1 - 25% health]
+D00B100C 0064
+300B100C 0019
+
+[P1 - 50% health]
+D00B100C 0064
+300B100C 0032
+
+[P1 - 75% health]
+D00B100C 0064
+300B100C 004B
+
+[P1 - Infinite health]
+D20B100C 0064
+300B100C 0064
+
+[P1 - Infinite power]
+D20B1010 0064
+300B1010 0064
+
+[P1 - No power]
+D30B1010 0000
+300B1010 0000
+
+[P1 - No rumble meter]
+D10B1018 0000
+300B1018 0000
+
+[P1 - Rumble meter max]
+D10B1018 0000
+300B1018 0090
+
+[P1 - SuddenDeath]
+D00B100C 0064
+300B100C 0000
+D20B1010 0064
+300B1010 0000
+D004F30C 0821
+3004F30C 0023
+D004F490 0821
+3004F490 0023
+
+[P2 - 25% health]
+D00B1C4C 0064
+300B1C4C 0019
+
+[P2 - 50% health]
+D00B1C4C 0064
+300B1C4C 0032
+
+[P2 - 75% health]
+D00B1C4C 0064
+300B1C4C 004B
+
+[P2 - Infinite health]
+D20B1C4C 0064
+300B1C4C 0064
+
+[P2 - Infinite power]
+D20B1C50 0064
+300B1C50 0064
+
+[P2 - No power]
+D30B1C50 0000
+300B1C50 0000
+
+[P2 - No rumble meter]
+D10B1C58 0000
+300B1C58 0000
+
+[P2 - Rumble meter max]
+D10B1C58 0000
+300B1C58 0090
+
+[P2 - SuddenDeath]
+D00B1C4C 0064
+800B1C4C 0000
+D00B1C50 0064
+800B1C50 0000
+D004F30C 0821
+3004F30C 0023
+D004F490 0821
+3004F490 0023
+
+[Unlocked - First Lady]
+300B5A38 0003
+
+[Unlocked - G.C. Thunder]
+300B5A28 0003
+
+[Unlocked - Michael Jackson]
+300B5A24 0003
+
+[Unlocked - Mr. President]
+300B5A3C 0003
+
+[Unlocked - Random select]
+300B5A44 0003
+
+[Unlocked - Robox Rese4]
+300B5A34 0003
+
+[Unlocked - Rocket Samchav]
+300B5A30 0003
+
+[Unlocked - Rumbleman]
+300B5A40 0003
+
+[Unlocked - Shaquille O'Neal]
+300B5A2C 0003

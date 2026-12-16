@@ -1,0 +1,802 @@
+# Grind Session (SCUS-94568)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Grind%20Session%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Atlanta - Have all points]
+8009F608 4E20
+
+[Atlanta - Have all pro points]
+8009F648 EA60
+
+[Atlanta - Have all roadblocks]
+3009F688 000A
+
+[Atlanta - Have all tech lines]
+3009F6C8 000A
+
+[Burnside - Have all pigeons]
+3009F680 000A
+
+[Burnside - Have all points]
+8009F600 2EE0
+
+[Burnside - Have all pro points]
+8009F640 9C40
+
+[Burnside - Have all tech lines]
+3009F6C0 000A
+
+[Burnside - Have key]
+3009F740 0001
+
+[Da Banks (NYC) - Have all Boom Boxes]
+3009F678 000A
+
+[Da Banks (NYC) - Have all points]
+8009F5F8 2710
+
+[Da Banks (NYC) - Have all pro points]
+8009F638 4E20
+
+[Da Banks (NYC) - Have all tech lines]
+3009F6B8 000A
+
+[Da Banks (NYC) - Have key (East mansion accessable)]
+3009F738 0001
+
+[Detroit - Have all points]
+8009F610 9C40
+
+[Detroit - Have all pro points]
+8009F650 3880
+3009F652 0001
+
+[Detroit - Have all switches]
+3009F690 000A
+
+[Detroit - Have all tech lines]
+3009F6D0 000A
+
+[Detroit - Have key]
+3009F750 0001
+
+[Detroit - Have all pro points (Alt)]
+8009F670 3880
+8009F672 0001
+
+[DriveThroughRails - *Off (Press Select & Right)]
+D00B1EE6 FFDE
+80016D5E 0C00
+
+[DriveThroughRails - *On (Press Select & Left)]
+D00B1EE6 FF7E
+80016D5E 3400
+
+[Huntington - Have key]
+3009F754 0001
+
+[Huntington - Highest rank]
+8009F614 0001
+
+[Level Finished - Character 1 - All]
+50000804 0000
+800A1F0C 0001
+
+[Level Finished - Character 1 - Atlanta]
+300A1F1C 0001
+
+[Level Finished - Character 1 - Burnside]
+300A1F14 0001
+
+[Level Finished - Character 1 - Da Banks (NYC)]
+300A1F0C 0001
+
+[Level Finished - Character 1 - Detroit]
+300A1F24 0001
+
+[Level Finished - Character 1 - Huntington]
+300A1F28 0001
+
+[Level Finished - Character 1 - London]
+300A1F20 0001
+
+[Level Finished - Character 1 - S.F. Mission]
+300A1F10 0001
+
+[Level Finished - Character 1 - Slam City Jam]
+300A1F18 0001
+
+[Level Finished - Character 10 - All]
+50000804 0000
+800A224C 0001
+
+[Level Finished - Character 10 - Atlanta]
+300A225C 0001
+
+[Level Finished - Character 10 - Burnside]
+300A2254 0001
+
+[Level Finished - Character 10 - Da Banks (NYC)]
+300A224C 0001
+
+[Level Finished - Character 10 - Detroit]
+300A2264 0001
+
+[Level Finished - Character 10 - Huntington]
+300A2268 0001
+
+[Level Finished - Character 10 - London]
+300A2260 0001
+
+[Level Finished - Character 10 - S.F. Mission]
+300A2250 0001
+
+[Level Finished - Character 10 - Slam City Jam]
+300A2258 0001
+
+[Level Finished - Character 11 - All]
+50000804 0000
+800A228C 0001
+
+[Level Finished - Character 11 - Atlanta]
+300A229C 0001
+
+[Level Finished - Character 11 - Burnside]
+300A2294 0001
+
+[Level Finished - Character 11 - Da Banks (NYC)]
+300A228C 0001
+
+[Level Finished - Character 11 - Detroit]
+300A22A4 0001
+
+[Level Finished - Character 11 - Huntington]
+300A22A8 0001
+
+[Level Finished - Character 11 - London]
+300A22A0 0001
+
+[Level Finished - Character 11 - S.F. Mission]
+300A2290 0001
+
+[Level Finished - Character 11 - Slam City Jam]
+300A2298 0001
+
+[Level Finished - Character 12 - All]
+50000804 0000
+800A22CC 0001
+
+[Level Finished - Character 12 - Atlanta]
+300A22DC 0001
+
+[Level Finished - Character 12 - Burnside]
+300A22D4 0001
+
+[Level Finished - Character 12 - Da Banks (NYC)]
+300A22CC 0001
+
+[Level Finished - Character 12 - Detroit]
+300A22E4 0001
+
+[Level Finished - Character 12 - Huntington]
+300A22E8 0001
+
+[Level Finished - Character 12 - London]
+300A22E0 0001
+
+[Level Finished - Character 12 - S.F. Mission]
+300A22D0 0001
+
+[Level Finished - Character 12 - Slam City Jam]
+300A22D8 0001
+
+[Level Finished - Character 13 - All]
+50000804 0000
+800A230C 0001
+
+[Level Finished - Character 13 - Atlanta]
+300A231C 0001
+
+[Level Finished - Character 13 - Burnside]
+300A2314 0001
+
+[Level Finished - Character 13 - Da Banks (NYC)]
+300A230C 0001
+
+[Level Finished - Character 13 - Detroit]
+300A2324 0001
+
+[Level Finished - Character 13 - Huntington]
+300A2328 0001
+
+[Level Finished - Character 13 - London]
+300A2320 0001
+
+[Level Finished - Character 13 - S.F. Mission]
+300A2310 0001
+
+[Level Finished - Character 13 - Slam City Jam]
+300A2318 0001
+
+[Level Finished - Character 14 - All]
+50000804 0000
+800A234C 0001
+
+[Level Finished - Character 14 - Atlanta]
+300A235C 0001
+
+[Level Finished - Character 14 - Burnside]
+300A2354 0001
+
+[Level Finished - Character 14 - Da Banks (NYC)]
+300A234C 0001
+
+[Level Finished - Character 14 - Detroit]
+300A2364 0001
+
+[Level Finished - Character 14 - Huntington]
+300A2368 0001
+
+[Level Finished - Character 14 - London]
+300A2360 0001
+
+[Level Finished - Character 14 - S.F. Mission]
+300A2350 0001
+
+[Level Finished - Character 14 - Slam City Jam]
+300A2358 0001
+
+[Level Finished - Character 15 - All]
+50000804 0000
+800A238C 0001
+
+[Level Finished - Character 15 - Atlanta]
+300A239C 0001
+
+[Level Finished - Character 15 - Burnside]
+300A2394 0001
+
+[Level Finished - Character 15 - Da Banks (NYC)]
+300A238C 0001
+
+[Level Finished - Character 15 - Detroit]
+300A23A4 0001
+
+[Level Finished - Character 15 - Huntington]
+300A23A8 0001
+
+[Level Finished - Character 15 - London]
+300A23A0 0001
+
+[Level Finished - Character 15 - S.F. Mission]
+300A2390 0001
+
+[Level Finished - Character 15 - Slam City Jam]
+300A2398 0001
+
+[Level Finished - Character 2 - All]
+50000804 0000
+800A1F4C 0001
+
+[Level Finished - Character 2 - Atlanta]
+300A1F5C 0001
+
+[Level Finished - Character 2 - Burnside]
+300A1F54 0001
+
+[Level Finished - Character 2 - Da Banks (NYC)]
+300A1F4C 0001
+
+[Level Finished - Character 2 - Detroit]
+300A1F64 0001
+
+[Level Finished - Character 2 - Huntington]
+300A1F68 0001
+
+[Level Finished - Character 2 - London]
+300A1F60 0001
+
+[Level Finished - Character 2 - S.F. Mission]
+300A1F50 0001
+
+[Level Finished - Character 2 - Slam City Jam]
+300A1F58 0001
+
+[Level Finished - Character 3 - All]
+50000804 0000
+800A1F8C 0001
+
+[Level Finished - Character 3 - Atlanta]
+300A1F9C 0001
+
+[Level Finished - Character 3 - Burnside]
+300A1F94 0001
+
+[Level Finished - Character 3 - Da Banks (NYC)]
+300A1F8C 0001
+
+[Level Finished - Character 3 - Detroit]
+300A1FA4 0001
+
+[Level Finished - Character 3 - Huntington]
+300A1FA8 0001
+
+[Level Finished - Character 3 - London]
+300A1FA0 0001
+
+[Level Finished - Character 3 - S.F. Mission]
+300A1F90 0001
+
+[Level Finished - Character 3 - Slam City Jam]
+300A1F98 0001
+
+[Level Finished - Character 4 - All]
+50000804 0000
+800A1FCC 0001
+
+[Level Finished - Character 4 - Atlanta]
+300A1FDC 0001
+
+[Level Finished - Character 4 - Burnside]
+300A1FD4 0001
+
+[Level Finished - Character 4 - Da Banks (NYC)]
+300A1FCC 0001
+
+[Level Finished - Character 4 - Detroit]
+300A1FE4 0001
+
+[Level Finished - Character 4 - Huntington]
+300A1FE8 0001
+
+[Level Finished - Character 4 - London]
+300A1FE0 0001
+
+[Level Finished - Character 4 - S.F. Mission]
+300A1FD0 0001
+
+[Level Finished - Character 4 - Slam City Jam]
+300A1FD8 0001
+
+[Level Finished - Character 5 - All]
+50000804 0000
+800A200C 0001
+
+[Level Finished - Character 5 - Atlanta]
+300A201C 0001
+
+[Level Finished - Character 5 - Burnside]
+300A2014 0001
+
+[Level Finished - Character 5 - Da Banks (NYC)]
+300A200C 0001
+
+[Level Finished - Character 5 - Detroit]
+300A2024 0001
+
+[Level Finished - Character 5 - Huntington]
+300A2028 0001
+
+[Level Finished - Character 5 - London]
+300A2020 0001
+
+[Level Finished - Character 5 - S.F. Mission]
+300A2010 0001
+
+[Level Finished - Character 5 - Slam City Jam]
+300A2018 0001
+
+[Level Finished - Character 6 - All]
+50000804 0000
+800A204C 0001
+
+[Level Finished - Character 6 - Atlanta]
+300A205C 0001
+
+[Level Finished - Character 6 - Burnside]
+300A2054 0001
+
+[Level Finished - Character 6 - Da Banks (NYC)]
+300A204C 0001
+
+[Level Finished - Character 6 - Detroit]
+300A2064 0001
+
+[Level Finished - Character 6 - Huntington]
+300A2068 0001
+
+[Level Finished - Character 6 - London]
+300A2060 0001
+
+[Level Finished - Character 6 - S.F. Mission]
+300A2050 0001
+
+[Level Finished - Character 6 - Slam City Jam]
+300A2058 0001
+
+[Level Finished - Character 7 - All]
+50000804 0000
+800A208C 0001
+
+[Level Finished - Character 7 - Atlanta]
+300A209C 0001
+
+[Level Finished - Character 7 - Burnside]
+300A2094 0001
+
+[Level Finished - Character 7 - Da Banks (NYC)]
+300A208C 0001
+
+[Level Finished - Character 7 - Detroit]
+300A20A4 0001
+
+[Level Finished - Character 7 - Huntington]
+300A20A8 0001
+
+[Level Finished - Character 7 - London]
+300A20A0 0001
+
+[Level Finished - Character 7 - S.F. Mission]
+300A2090 0001
+
+[Level Finished - Character 7 - Slam City Jam]
+300A2098 0001
+
+[Level Finished - Character 8 - All]
+50000804 0000
+800A20CC 0001
+
+[Level Finished - Character 8 - Atlanta]
+300A20DC 0001
+
+[Level Finished - Character 8 - Burnside]
+300A20D4 0001
+
+[Level Finished - Character 8 - Da Banks (NYC)]
+300A20CC 0001
+
+[Level Finished - Character 8 - Detroit]
+300A20E4 0001
+
+[Level Finished - Character 8 - Huntington]
+300A20E8 0001
+
+[Level Finished - Character 8 - London]
+300A20E0 0001
+
+[Level Finished - Character 8 - S.F. Mission]
+300A20D0 0001
+
+[Level Finished - Character 8 - Slam City Jam]
+300A20D8 0001
+
+[Level Finished - Character 9 - All]
+50000804 0000
+800A220C 0001
+
+[Level Finished - Character 9 - Atlanta]
+300A221C 0001
+
+[Level Finished - Character 9 - Burnside]
+300A2214 0001
+
+[Level Finished - Character 9 - Da Banks (NYC)]
+300A220C 0001
+
+[Level Finished - Character 9 - Detroit]
+300A2224 0001
+
+[Level Finished - Character 9 - Huntington]
+300A2228 0001
+
+[Level Finished - Character 9 - London]
+300A2220 0001
+
+[Level Finished - Character 9 - S.F. Mission]
+300A2210 0001
+
+[Level Finished - Character 9 - Slam City Jam]
+300A2218 0001
+
+[London - Have all bottles]
+3009F68C 000A
+
+[London - Have all points]
+8009F60C 7530
+
+[London - Have all pro points]
+8009F64C 1170
+3009F64E 0001
+
+[London - Have all tech lines]
+3009F6CC 000A
+
+[London - Have key]
+3009F74C 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Cara-Beth Burnside]
+50000804 0000
+800A1FAC 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Daewon Song]
+50000804 0000
+800A1F6C 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Dave Carnie]
+50000804 0000
+800A22AC 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Demon]
+50000804 0000
+800A22EC 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Ed Templeton]
+50000804 0000
+800A1FEC 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Golgotha]
+50000804 0000
+800A236C 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Hangman]
+50000804 0000
+800A222C 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - John Cardiel]
+50000804 0000
+800A206C 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Master Ao]
+50000804 0000
+800A23AC 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Pigpen]
+50000804 0000
+800A202C 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Rex]
+50000804 0000
+800A20EC 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Skator]
+50000804 0000
+800A20AC 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Stanley]
+50000804 0000
+800A226C 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Stinger]
+50000804 0000
+800A232C 0001
+
+[Max Endurance Codes (A Cheat Device 2.2 Or Higher Is Needed To Use These Codes!) - Willy Santos]
+50000804 0000
+800A1F2C 0001
+
+[*All tricks inserted (Press Select & L1)]
+D00B1EE6 FBFE
+3008F08C 0004
+
+[*DebugMode (Press Select & L2)]
+D00B1EE6 FEFE
+3008F08C 0010
+
+[*Flying (Hold L3)]
+D00B1EE6 FFFD
+8001773A 3400
+D10B1EE6 FFFD
+8001773A 0C02
+
+[A lot of points]
+D00A3F18 0000
+800A3F18 8760
+D00A3F1A 0000
+300A3F1A 0003
+
+[Have All Cameras Unlocked & Completed (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+8009F718 0002
+
+[Have All Cameras Unlocked (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+8009F718 0001
+
+[Have All Keys & Mansion Wings Unlocked (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+8009F758 0001
+
+[Have All Tech Lines Completed]
+8009DD2C 000A
+8009F2C8 000A
+
+[Have All Vandilisms Completed]
+8009DD28 000A
+8009F2C4 000A
+
+[PAL2NTSC]
+3007910E 0040
+
+[Quick Max Points]
+D00A3F38 0000
+800A3F38 FFFF
+D00A3F3A 0000
+800A3F3A 000F
+
+[Shift screen up/down (Press Select & Up/Down Pad 2)]
+8007A9C0 0000
+D00B1F0E FFEE
+1107A9C8 0001
+D00B1F0E FFBE
+1007A9C8 0001
+
+[Start/Stop Timer (Press L1+R1 To Start & Press L1+R2 To Stop)]
+D009362C 000C
+80037252 2400
+D009362C 0006
+80037250 04D0
+D009362C 0006
+80037252 AEA2
+
+[Training mode boards & Master Ao unlocked]
+3009ED84 0076
+
+[Unlock Cara-Beth Bonus (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+800A1BAC 0001
+
+[Unlock Daewon Song Bonus (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+800A1B6C 0001
+
+[Unlock Ed Templeton Bonus (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+800A1BEC 0001
+
+[Unlock John Cardiel Bonus (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+800A1C6C 0001
+
+[Unlock Pig Pen Bonus (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+800A1C2C 0001
+
+[Unlock Skater 1 Bonus (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+800A1CAC 0001
+
+[Unlock Skater 2 Bonus (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+800A1CEC 0001
+
+[Unlock Training Mode Boards & Master Ao]
+8009EDA4 0076
+
+[Unlock Willy Santos Bonus (Cheat Device 2.2 Or Higher Needed!)]
+50000804 0000
+800A1B2C 0001
+
+[Playstation Park London - Have All Pro Points]
+8009F66C 1170
+8009F66E 0001
+
+[S.F.Mission - Have all points]
+8009F5FC 2710
+
+[S.F.Mission - Have all pro points]
+8009F63C 7530
+
+[S.F.Mission - Have all tech lines]
+3009F6BC 000A
+
+[S.F.Mission - Have all trash cans]
+3009F67C 000A
+
+[S.F.Mission - Have key]
+3009F73C 0001
+
+[Slam City Jam - Have all tech lines]
+3009DD0C 000A
+
+[Slam City Jam - Have key]
+3009F744 0001
+
+[Slam City Jam - Highest rank]
+3009F604 0001
+
+[Stopwatch - *Off (Press Select & R1)]
+D00B1EE6 F7FE
+80034BDE 1000
+
+[Stopwatch - *On (Press Select & R2)]
+D00B1EE6 FDFE
+80034BDE 1040
+
+[Unlocked - Dave Carnie & tape]
+300A1C28 0001
+
+[Unlocked - Demon & tape]
+300A1C68 0001
+
+[Unlocked - Golgatha & tape]
+300A1CE8 0001
+
+[Unlocked - Hang Man & tape]
+300A1BA8 0001
+
+[Unlocked - Rex & tape]
+300A1B68 0001
+
+[Unlocked - Skator & tape]
+300A1B28 0001
+
+[Unlocked - Stanley & tape]
+300A1BE8 0001
+
+[Unlocked - Stinger & tape]
+300A1CA8 0001
+
+[Unlocked - Character 1 - Board]
+300A1B24 0001
+
+[Unlocked - Character 1 - Board 1]
+300A1CA0 0001
+
+[Unlocked - Character 1 - Board 2]
+300A1CA4 0001
+
+[Unlocked - Character 1 - Cams]
+50000604 0000
+800A1B0C 0001
+
+[Unlocked - Character 2 - Board]
+300A1B64 0001
+
+[Unlocked - Character 2 - Board 1]
+300A1CE0 0001
+
+[Unlocked - Character 2 - Board 2]
+300A1CE4 0001
+
+[Unlocked - Character 2 - Cams]
+50000604 0000
+800A1B4C 0001
+
+[Unlocked - Character 3 - Board]
+300A1BA4 0001
+
+[Unlocked - Character 3 - Cams]
+50000604 0000
+800A1B8C 0001
+
+[Unlocked - Character 4 - Board]
+300A1BE4 0001
+
+[Unlocked - Character 4 - Cams]
+50000604 0000
+800A1BCC 0001
+
+[Unlocked - Character 5 - Board]
+300A1C24 0001
+
+[Unlocked - Character 5 - Cams]
+50000604 0000
+800A1C0C 0001
+
+[Unlocked - Character 6 - Board]
+300A1C64 0001
+
+[Unlocked - Character 6 - Cams]
+50000604 0000
+800A1C4C 0001
+
+[Unlocked - Character 7 - Cams]
+50000504 0000
+800A1C8C 0001
+
+[Unlocked - Character 8 - Cams]
+50000504 0000
+800A1CCC 0001

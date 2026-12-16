@@ -1,0 +1,24 @@
+# Chase the Express (SCPS-10109, SCPS-45478)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Chase%20the%20Express%20%28Japan%2C%20Asia%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On-Version 1)]
+D00EA6DE 1040
+800EA6DE 1000
+
+[Enable Code (Must Be On-Version 2)]
+D00EAE1A 1040
+800EAE1A 1000
+
+[Infinite All Ammo]
+3001045C 00FF
+3001045E 00FF
+30010460 00FF
+30010462 00FF
+30010464 00FF
+30010466 00FF
+30010468 00FF
+3001046A 00FF

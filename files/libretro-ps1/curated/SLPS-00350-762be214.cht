@@ -1,0 +1,23 @@
+# Samurai Spirits - Zankurou Musouken (SLPS-00350, SLPS-91514)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Samurai%20Spirits%20-%20Zankurou%20Musouken%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Money]
+800FD700 FFFF
+
+[P1 JKC]
+D0007572 FDFF
+300106C8 000C
+
+[P2 Energy]
+800186B4 0080
+
+[P2 JKC]
+D000759A FDFF
+300106C9 000C
+
+[Quick Level Up]
+800F63BC FFFF

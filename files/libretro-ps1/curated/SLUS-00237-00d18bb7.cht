@@ -1,0 +1,57 @@
+# Triple Play 97 (SLUS-00237)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Triple%20Play%2097%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Max Arm Accuracy]
+801FEBBC 0007
+
+[Character Creation - Max Batting Power]
+801FEBB0 0007
+
+[Character Creation - Max Contact Change]
+801FEBAC 0007
+
+[Character Creation - Max Fielding Accuracy]
+801FEBC0 0007
+
+[Character Creation - Max Hit Control]
+801FEBA8 0007
+
+[Character Creation - Max Reaction Time]
+801FEBC4 0007
+
+[Character Creation - Max Running Speed]
+801FEBB4 0007
+
+[Character Creation - Max Throwing Speed]
+801FEBB8 0007
+
+[Character Creation Codes (Pitchers) - Max Changeup]
+801FEBDC 0007
+
+[Character Creation Codes (Pitchers) - Max Curve]
+801FEBD0 0007
+
+[Character Creation Codes (Pitchers) - Max Fastball]
+801FEBC8 0007
+
+[Character Creation Codes (Pitchers) - Max Knuckleball]
+801FEBD4 0007
+
+[Character Creation Codes (Pitchers) - Max Screwball]
+801FEBE4 0007
+
+[Character Creation Codes (Pitchers) - Max Sinker]
+801FEBD8 0007
+
+[Character Creation Codes (Pitchers) - Max Slider]
+801FEBCC 0007
+
+[Character Creation Codes (Pitchers) - Max Splitfinger]
+801FEBE0 0007
+
+[All Batters Bat Right-Handed]
+3001E7D7 0000

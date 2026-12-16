@@ -1,0 +1,42 @@
+# Woody Woodpecker Racing (SLUS-01188)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Woody%20Woodpecker%20Racing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always 1st P1]
+D00205C2 A211
+800305C0 0000
+
+[Championship points]
+80084BE0 0064
+80084BE2 0000
+80084BE4 0000
+
+[Everythings unlocked]
+80084BF2 FFFF
+
+[Hot dogs don't decrease]
+D004A7FA A0A2
+3004A7F8 0000
+
+[Hot dogs increase]
+D004A7F0 FFFF
+8004A7F0 0001
+
+[Lap time 00 00 00]
+D0030280 0001
+30030280 0000
+
+[Only one lap to race]
+D0026640 0001
+30026640 0003
+
+[PAL2NTSC]
+D0033F70 0008
+30033F6E 0040
+
+[Y-Fix]
+D0032004 0010
+80032004 0000

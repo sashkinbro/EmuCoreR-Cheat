@@ -1,0 +1,39 @@
+# VR Baseball 99 (SLUS-00632)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/VR%20Baseball%2099%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Balls]
+80078B14 0000
+
+[Infinite Outs]
+80078B0C 0000
+
+[Infinite Strikes]
+80078B10 0000
+
+[L1 & L2 for No Strikes]
+D00794F8 0005
+80078B10 0000
+
+[L1 & R1 for No Outs]
+D00794F8 000C
+80078B0C 0000
+
+[L1 & R2 for No Balls]
+D00794F8 0006
+80078B14 0000
+
+[L2 & R1 for 4 Balls]
+D00794F8 0009
+80078B14 0004
+
+[L2 & R2 for 3 Outs]
+D00794F8 0003
+80078B0C 0003
+
+[R1 & R2 for 3 Strikes]
+D00794F8 000A
+80078B10 0003

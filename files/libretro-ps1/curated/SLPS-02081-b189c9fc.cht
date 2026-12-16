@@ -1,0 +1,83 @@
+# Lunar 2 - Eternal Blue (SLPS-02081, SLPS-02966)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Lunar%202%20-%20Eternal%20Blue%20%28Japan%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Fight For Level Up]
+800895F4 FFFF
+
+[1 Fight For Max Money]
+800895D8 FFFF
+
+[Infinite Money]
+80088544 967F
+80088546 0098
+
+[No Enemy (Press L2+Select) Running (Press R2+Select)]
+D0088F00 1001
+80000700 0001
+D0088F00 1002
+80000700 0000
+D0000700 0001
+80088FD0 0063
+D0000700 0001
+80088FA0 0063
+
+[NoDamage+1HitKill in battle]
+8005159C 2000
+8005159E 0800
+800515A2 2400
+80008000 00B0
+80008002 8C82
+80008008 005C
+8000800A 9042
+8000800C 0004
+8000800E 1040
+80008014 FFD0
+80008016 27BD
+80008018 4569
+8000801A 0801
+8000801C 0024
+8000801E AFB3
+80008020 0008
+80008022 03E0
+8005173C FFFF
+8005173E 2402
+
+[Win a battle for maximum money]
+80059316 2400
+
+[Win a battle to get maximum EXP]
+800592D6 2400
+
+[Main Character - Max EXP]
+80081DF4 967F
+80081DF6 0098
+
+[Main Character - Max HP]
+80081DFC 03E7
+80081DFE 03E7
+
+[Main Character - Max Level]
+80081DF0 0063
+
+[Main Character - Max MP]
+80081E00 03E7
+80081E02 03E7
+
+[Main Character - Max Status]
+80081E04 03E7
+80081E06 03E7
+80081E08 03E7
+80081E0A 03E7
+80081E0C 03E7
+80081E0E 03E7
+80081E10 03E7
+80081E12 03E7
+80081E14 03E7
+
+[Main Character - Next EXP = 1]
+80081DF8 0001
+80081DFA 0000

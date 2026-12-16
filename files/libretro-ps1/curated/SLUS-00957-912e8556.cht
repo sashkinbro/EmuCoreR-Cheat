@@ -1,0 +1,112 @@
+# Metal Gear Solid - VR Missions (SLUS-00957)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Metal%20Gear%20Solid%20-%20VR%20Missions%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1st Person View-Press Triangle]
+D00AC760 0010
+800AC254 0001
+D00AC760 0010
+800AC860 0040
+
+[99 DIAZEPAM]
+800B5C10 0063
+
+[99 GRENADES]
+800B5BCE 0063
+
+[99 STINGER MISSILES]
+800B5BD2 0063
+
+[Always Have Cold (&) Never Need Diazepam]
+800B5BC2 0005
+
+[Always Have: RADAR]
+300AC1E6 0000
+800AC2E4 0000
+
+[BGM / Background Music Off]
+800C02A0 0000
+
+[Crawl, Foot & Snow Steps Are Silent (except Ninja Levels)]
+300AC860 0000
+
+[Ghost Mode]
+800AC820 0000
+800AC822 0000
+
+[L3:Weak VIBRATION R3:Strong***]
+D00AC760 0200
+800C2618 0001
+D00AC760 0400
+800AC864 00FF
+
+[Music-Tempo: SLOW]
+800C02F0 0000
+
+[Never Need Diazepam]
+800B5BC2 0004
+
+[STEALTH-Default / (press: L2)]
+800B5C06 0001
+800BE6CC 000A
+
+[1 Min. Battle - Vs.Enemy All Levels Open & Complete]
+800E54A8 FFFF
+800E54AA FFFF
+
+[1 Min. Battle - Vs.Target All Levels Open & Complete]
+800E54C0 FFFF
+800E54C2 FFFF
+
+[Gun Modifications - FA-MAS/499/INFINITE AMMO/NO RELOAD]
+800B5BCC 01F3
+800B5BE0 01F4
+800AC7FC 0019
+
+[Gun Modifications - PSG-1/149/INFINITE AMMO/NO RELOAD]
+800B5BDC 0095
+800B5BF0 0095
+
+[Gun Modifications - SOCOM/SILENCED/99/INFINITE AMMO/NO RELOAD]
+800B5BCA 0063
+800B5C20 0000
+800B5BDE 0064
+800AC7FC 0019
+
+[Integral (VR Disc) - BGM / Background Music Off]
+800BD0F0 0000
+
+[Practice - All Weapons All Levels Open]
+800E543E 8FE0
+800E5440 3E0F
+800E5442 F0F8
+800E5444 0F8F
+800E5446 F83E
+
+[Practice - All Weapons All Levels Open (Alt)]
+800E546E 8FE0
+800E5470 3E0F
+800E5472 F0F8
+800E5474 0F8F
+800E5476 F83E
+
+[Special Mode - Ninja All Levels Open & Complete]
+800E54D8 FFFF
+800E54DA FFFF
+
+[Time Attack - All Weapons All Levels Open]
+800E5456 8FE0
+800E5458 3E0F
+800E545A F0F8
+800E545C 0F8F
+800E545E F83E
+
+[Time Attack - All Weapons All Levels Open (Alt)]
+800E5486 8FE0
+800E5488 3E0F
+800E548A F0F8
+800E548C 0F8F
+800E548C F83E

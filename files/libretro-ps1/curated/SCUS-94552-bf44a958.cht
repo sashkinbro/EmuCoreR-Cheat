@@ -1,0 +1,60 @@
+# NBA Shoot Out '97 (SCUS-94552)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NBA%20Shoot%20Out%20%2797%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Max 3 Point]
+800DDF7C 0063
+
+[Character Creation - Max Ball Handling]
+800DDF66 0063
+
+[Character Creation - Max Blocking]
+800DDF74 0063
+
+[Character Creation - Max Clutch]
+800DDF7E 0063
+
+[Character Creation - Max Defensive Awareness]
+800DDF6A 0063
+
+[Character Creation - Max Defensive Rebounding]
+800DDF72 0063
+
+[Character Creation - Max Dunking]
+800DDF78 0063
+
+[Character Creation - Max Free Throws]
+800DDF7A 0063
+
+[Character Creation - Max Inside Shooting]
+800DDF62 0063
+
+[Character Creation - Max Layup]
+800DDF82 0063
+
+[Character Creation - Max Offensive Awareness]
+800DDF6C 0063
+
+[Character Creation - Max Offensive Rebounding]
+800DDF70 0063
+
+[Character Creation - Max Outside Shooting]
+800DDF64 0063
+
+[Character Creation - Max Overall]
+800DDF84 0063
+
+[Character Creation - Max Passing]
+800DDF6E 0063
+
+[Character Creation - Max Speed]
+800DDF68 0063
+
+[Character Creation - Max Stamina]
+800DDF60 0063
+
+[Character Creation - Max Stealing]
+800DDF76 0063

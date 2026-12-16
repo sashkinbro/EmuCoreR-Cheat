@@ -1,0 +1,42 @@
+# Gensou Suikoden (SLPM-87099, SLPS-00097)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gensou%20Suikoden%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Experience Character 1]
+801B82F2 FFFF
+
+[Experience Character 2]
+801B82A2 FFFF
+
+[Experience Character 3]
+801B8342 FFFF
+
+[Experience Character 4]
+801B8432 FFFF
+
+[Experience Character 5]
+801B8392 FFFF
+
+[Experience Character 6]
+801B84D2 FFFF
+
+[Fast Level Up]
+800EE376 1400
+800EF52A 1000
+800EF5E4 03E7
+800EF5E6 3402
+
+[Infinite Money]
+801B801C 967F
+801B801E 0098
+
+[No Enemies]
+8017B890 0000
+80199B08 0000
+
+[Win The Small Game]
+D001C67C 6AEA
+8001C67E A420

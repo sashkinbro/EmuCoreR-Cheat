@@ -1,0 +1,18 @@
+# Motor Toon Grand Prix 2 (SCPS-10018)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Motor%20Toon%20Grand%20Prix%202%20%28Japan%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Have Fire Bomb]
+800E2E80 0001
+
+[Always Have Pandora's Box]
+800E2E80 000A
+
+[Always Have Super Shield]
+800E2E80 000C
+
+[Always Have Wonder Clock]
+800E2E80 000E

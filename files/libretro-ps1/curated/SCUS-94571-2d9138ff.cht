@@ -1,0 +1,126 @@
+# Disney's The Emperor's New Groove (SCUS-94571)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20The%20Emperor%27s%20New%20Groove%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max Coins Collected - Catacombs Codes-Level 21]
+80074728 F000
+8007472A F000
+
+[Max Coins Collected - Catacombs Codes-Level 22]
+8007472C F000
+8007472E F000
+
+[Max Coins Collected - Catacombs Codes-Level 23]
+80074730 F000
+80074732 F000
+
+[Max Coins Collected - Catacombs Codes-Level 24]
+80074734 F000
+80074736 F000
+
+[Max Coins Collected - Catacombs Codes-Level 25]
+80074738 F000
+8007473A F000
+
+[Max Coins Collected - City Codes-Level 18]
+80074710 F000
+80074712 F000
+
+[Max Coins Collected - City Codes-Level 19]
+80074714 F000
+80074716 F000
+
+[Max Coins Collected - City Codes-Level 20]
+80074718 F000
+8007471A F000
+
+[Max Coins Collected - Jungle Day-Level 12]
+800746E0 F000
+800746E2 F000
+
+[Max Coins Collected - Jungle Day-Level 13]
+800746E4 F000
+800746E6 F000
+
+[Max Coins Collected - Jungle Day-Level 14]
+800746E8 F000
+800746EA F000
+
+[Max Coins Collected - Jungle Night-Level 5]
+800746B0 F000
+800746B2 F000
+
+[Max Coins Collected - Jungle Night-Level 6]
+800746B4 F000
+800746B6 F000
+
+[Max Coins Collected - Jungle Night-Level 7]
+800746B8 F000
+800746BA F000
+
+[Max Coins Collected - Mountain Codes-Level 15]
+800746F8 F000
+800746FA F000
+
+[Max Coins Collected - Mountain Codes-Level 16]
+800746FC F000
+800746FE F000
+
+[Max Coins Collected - Mountain Codes-Level 17]
+80074700 F000
+80074702 F000
+
+[Max Coins Collected - River Codes-Level 10]
+800746D0 F000
+800746D2 F000
+
+[Max Coins Collected - River Codes-Level 11]
+800746D4 F000
+800746D6 F000
+
+[Max Coins Collected - River Codes-Level 8]
+800746C8 F000
+800746CA F000
+
+[Max Coins Collected - River Codes-Level 9]
+800746CC F000
+800746CE F000
+
+[Max Coins Collected - The Lab Codes-Level 26]
+80074740 F000
+80074742 F000
+
+[Max Coins Collected - The Lab Codes-Level 27]
+80074744 F000
+80074746 F000
+
+[Max Coins Collected - The Lab Codes-Level 28]
+80074748 F000
+8007474A F000
+
+[Max Coins Collected - The Lab Codes-Level 29]
+8007474C F000
+8007474E F000
+
+[Max Coins Collected - The Lab Codes-Level 30]
+80074750 F000
+80074752 F000
+
+[Max Coins Collected - Village-Level 1]
+80074698 F000
+8007469A F000
+
+[Max Coins Collected - Village-Level 2]
+8007469C F000
+8007469E F000
+
+[Max Coins Collected - Village-Level 3]
+800746A0 F000
+800746A2 F000
+
+[Max Coins Collected - Village-Level 4]
+800746A4 F000
+800746A6 F000

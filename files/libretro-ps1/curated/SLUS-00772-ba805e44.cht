@@ -1,0 +1,58 @@
+# Guilty Gear (SLUS-00772)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Guilty%20Gear%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Infinite Hp P1]
+8007C898 00BC
+
+[P1 - Infinite lifebar]
+30076CE8 00BC
+
+[P1 - Max chaosbar]
+30076D08 0040
+
+[P1 - Never wins]
+D0076F62 0001
+30076F62 0000
+
+[P1 - No chaosbar]
+30076D08 0000
+
+[P1 - Only one fight to win round]
+D0076F62 0000
+30076F62 0002
+
+[P1 Infinite Double Jumps]
+3007C8A8 0001
+
+[P1 - SuddenDeath]
+D0076CE8 00BC
+30076CE8 0001
+
+[P2 - Infinite lifebar]
+30076FB8 00BC
+
+[P2 - Max chaosbar]
+30076FD8 0040
+
+[P2 - Never wins]
+D0077232 0001
+30077232 0000
+
+[P2 - No chaosbar]
+30076FD8 0000
+
+[P2 - Only one fight to win round]
+D0077232 0000
+30077232 0002
+
+[P2 Infinite Double Jumps]
+3007CB78 0001
+
+[P2 - SuddenDeath]
+D0076FB8 00BC
+30076FB8 0001

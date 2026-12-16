@@ -1,0 +1,24 @@
+# Inuyasha - Sengoku Otogi Gassen (SLPS-03504)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Inuyasha%20-%20Sengoku%20Otogi%20Gassen%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite HP (P2)]
+800AC41E 03E7
+
+[Infinite Match Time]
+800AC488 0B80
+
+[Max Combo Gauge (P1)]
+800AC40C 5A00
+
+[Max Combo Gauge (P2)]
+800AC464 5A00
+
+[Max Special Gauge (P1)]
+800AC3D6 03E7
+
+[Max Special Gauge (P2)]
+800AC42E 03E7

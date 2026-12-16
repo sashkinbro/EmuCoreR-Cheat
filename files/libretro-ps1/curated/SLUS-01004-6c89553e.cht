@@ -1,0 +1,105 @@
+# CyberTiger (SLUS-01004)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/CyberTiger%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Power-ups Unlocked]
+800CCD40 0A0A
+800CCD42 0A0A
+800CCD44 0A0A
+800CCD46 0A0A
+
+[Have All Power-Up Balls P2 (Cheat Device 2.2 Or Higher Needed!)]
+50000402 0000
+800CCEAC 6363
+
+[Infinite Eye Balls P2]
+300CCEAD 0063
+
+[Infinite Ghost Balls P2]
+300CCEB1 0063
+
+[Infinite Gum Balls P2]
+300CCEAF 0063
+
+[Infinite Mulligan Balls P2]
+300CCEAE 0063
+
+[Infinite Mystery Balls P2]
+300CCEB3 0063
+
+[Infinite Power Balls P2]
+300CCEB0 0063
+
+[Infinite Spin Balls P2]
+300CCEB2 0063
+
+[Infinite Super Balls P2]
+300CCEAC 0063
+
+[Only Record One Shot P2]
+800C0F30 0000
+
+[Have All Power-Up Balls P3 (Cheat Device 2.2 Or Higher Needed!)]
+50000402 0000
+800CD01A 6363
+
+[Infinite Eye Balls P3]
+300CD019 0063
+
+[Infinite Ghost Balls P3]
+300CD01D 0063
+
+[Infinite Gum Balls P3]
+300CD01B 0063
+
+[Infinite Mulligan Balls P3]
+300CD01A 0063
+
+[Infinite Mystery Balls P3]
+300CD01F 0063
+
+[Infinite Power Balls P3]
+300CD01C 0063
+
+[Infinite Spin Balls P3]
+300CD01E 0063
+
+[Infinite Super Balls P3]
+300CD018 0063
+
+[Only Record One Shot P3]
+800C101C 0000
+
+[Have All Power-Up Balls P4 (Cheat Device 2.2 Or Higher Needed!)]
+50000402 0000
+800CD184 6363
+
+[Infinite Eye Balls P4]
+300CD185 0063
+
+[Infinite Ghost Balls P4]
+300CD189 0063
+
+[Infinite Gum Balls P4]
+300CD187 0063
+
+[Infinite Mulligan Balls P4]
+300CD186 0063
+
+[Infinite Mystery Balls P4]
+300CD18B 0063
+
+[Infinite Power Balls P4]
+300CD188 0063
+
+[Infinite Spin Balls P4]
+300CD18A 0063
+
+[Infinite Super Balls P4]
+300CD184 0063
+
+[Only Record One Shot P4]
+800C1108 0000

@@ -1,0 +1,47 @@
+# Dragon Ball GT - Final Bout (SLUS-00493)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dragon%20Ball%20GT%20-%20Final%20Bout%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[32 Blocks]
+8003BC7C 011F
+
+[CPU controls player 1 'ASM']
+D00549CE 1440
+800549CE 1000
+
+[Hit Anywhere]
+80069BDA 2400
+80069BEE 2400
+80069C02 2400
+
+[Immobilize player 2 CPU 'ASM']
+D00549CE 1440
+800549CE 2400
+
+[Infinite Power Meter Player 1]
+80073270 0000
+
+[Infinite Power Meter Player 2]
+80073272 0000
+
+[Max BP (Build-Up Mode)]
+8003BC94 FFFF
+
+[Max Level P1]
+8003BC84 03E7
+
+[Secret Characters]
+8003BCC4 FFFF
+8003BCC6 FFFF
+D005686C 0180
+8003BCA4 0011
+D005686C 0180
+8003BCA6 0011
+
+[Use Bebi Vegeta]
+3003B85C 0011
+3003BCA4 0004
+30064718 0011

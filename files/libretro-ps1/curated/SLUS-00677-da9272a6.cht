@@ -1,0 +1,233 @@
+# Kagero - Deception II (SLUS-00677)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Kagero%20-%20Deception%20II%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Instant Reset For Traps, Room 1]
+300E5FE9 0004
+300E6065 0004
+300E60E1 0004
+
+[Instant Reset For Traps, Room 2]
+300E615D 0004
+300E61D9 0004
+300E6255 0004
+
+[Instant Reset For Traps, Room 3]
+300E62D1 0004
+300E634D 0004
+300E63C9 0004
+
+[Instant Reset For Traps, Room 4]
+300E6445 0004
+300E64C1 0004
+300E653D 0004
+
+[Instant Reset For Traps, Room 5]
+300E65B9 0004
+300E6635 0004
+300E66B1 0004
+
+[Instant Reset For Traps, Room 6]
+300E672D 0004
+300E67A9 0004
+300E6825 0004
+
+[Instant Reset For Traps, Room 7]
+300E68A1 0004
+300E691D 0004
+300E6999 0004
+
+[Instant Reset For Traps, Room 8]
+300E6A15 0004
+300E6A91 0004
+300E6B0D 0004
+
+[Instant Reset For Traps, Room 9]
+300E6B89 0004
+300E6C05 0004
+300E6C81 0004
+
+[No Damage Bonus (Mission End screen)]
+800E83D0 0000
+
+[Sound Test Unlocked]
+300D734C 0001
+
+[Have Trap - Ardebaran]
+300E7DCB 0040
+
+[Have Trap - Arrow Slit]
+300E7D9E 0040
+
+[Have Trap - Attack Wall]
+300E7D99 0040
+
+[Have Trap - Basin]
+300E7DC7 0040
+
+[Have Trap - Bear Trap]
+300E7DB3 0040
+
+[Have Trap - Berserk Gas]
+300E7DC2 0040
+
+[Have Trap - Blast Bomb]
+300E7DAD 0040
+
+[Have Trap - Buzz Saw]
+300E7DA3 0040
+
+[Have Trap - Catastrophe]
+300E7DB2 0040
+
+[Have Trap - Chain Needle]
+300E7DA0 0040
+
+[Have Trap - Cold Arrow]
+300E7DCD 0040
+
+[Have Trap - Cold Claw]
+300E7DB5 0040
+
+[Have Trap - Confuse Gas]
+300E7DBF 0040
+
+[Have Trap - Evil Breath]
+300E7DC1 0040
+
+[Have Trap - Evil Kick]
+300E7DCC 0040
+
+[Have Trap - Evil Stomp]
+300E7DCA 0040
+
+[Have Trap - Evil Upper]
+300E7DCE 0040
+
+[Have Trap - Fire Arrow]
+300E7DA1 0040
+
+[Have Trap - Fireball]
+300E7DA2 0040
+
+[Have Trap - Flare Rock]
+300E7DBD 0040
+
+[Have Trap - Flash Bomb]
+300E7DAF 0040
+
+[Have Trap - Have Sound Test Option (Main Menu)]
+800D734C 0001
+
+[Have Trap - Heat Breath]
+300E7DC3 0040
+
+[Have Trap - Heavy Claw]
+300E7DB4 0040
+
+[Have Trap - Hell Fire]
+300E7DAE 0040
+
+[Have Trap - Iron Ball]
+300E7DBC 0040
+
+[Have Trap - Judgement]
+300E7DB8 0040
+
+[Have Trap - Landmine]
+300E7DB0 0040
+
+[Have Trap - Laser Arrow]
+300E7DA4 0040
+
+[Have Trap - Lava Vase]
+300E7DC6 0040
+
+[Have Trap - Lift Floor]
+300E7DA6 0040
+
+[Have Trap - Magic Sac]
+300E7DB9 0040
+
+[Have Trap - Magnet]
+300E7D9B 0040
+
+[Have Trap - Magnet Floor]
+300E7DAA 0040
+
+[Have Trap - Mega Rock]
+300E7DBA 0040
+
+[Have Trap - Oil Vase]
+300E7DC5 0040
+
+[Have Trap - Power Magnet]
+300E7D9C 0040
+
+[Have Trap - Press L1 & L2 For No Enemy Health (Top Left Meter)]
+D00E5ED8 0005
+300DD159 0000
+
+[Have Trap - Press L1 & L2 For No Enemy Health (Top Right Meter)]
+D00E5ED8 0005
+300DD205 0000
+
+[Have Trap - Press Wall]
+300E7D98 0040
+
+[Have Trap - Quake Bomb]
+300E7DB1 0040
+
+[Have Trap - Rising Floor]
+300E7DA7 0040
+
+[Have Trap - Rolling Bomb]
+300E7DA5 0040
+
+[Have Trap - Slow Gas]
+300E7DC0 0040
+
+[Have Trap - Small Bomb]
+300E7DAC 0040
+
+[Have Trap - Smash Floor]
+300E7DA9 0040
+
+[Have Trap - Spark Rod]
+300E7DB6 0040
+
+[Have Trap - Spike Rock]
+300E7DBB 0040
+
+[Have Trap - Spike Wall]
+300E7D9A 0040
+
+[Have Trap - Spring Floor]
+300E7DA8 0040
+
+[Have Trap - Suezo]
+300E7DC9 0040
+
+[Have Trap - Thundervolt]
+300E7DB7 0040
+
+[Have Trap - Triple Arrow]
+300E7D9F 0040
+
+[Have Trap - Vacuum Floor]
+300E7DAB 0040
+
+[Have Trap - Vase]
+300E7DC4 0040
+
+[Have Trap - Vat]
+300E7DC8 0040
+
+[Have Trap - Volt Magnet]
+300E7D9D 0040
+
+[Have Trap - Volt Rock]
+300E7DBE 0040

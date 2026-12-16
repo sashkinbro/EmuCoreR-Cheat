@@ -1,0 +1,490 @@
+# Ready 2 Rumble Boxing (SLUS-00857)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ready%202%20Rumble%20Boxing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+['Big' Willy Johnson - Class Champ]
+80097E22 0003
+
+['Big' Willy Johnson - Max Dexterity]
+80097E3A 003F
+
+['Big' Willy Johnson - Max Experience]
+80097E3E 003F
+
+['Big' Willy Johnson - Max Stamina]
+80097E36 003F
+
+['Big' Willy Johnson - Max Strength]
+80097E32 003F
+
+['Big' Willy Johnson - Rank Champ]
+80097E24 0000
+
+['Furious' Faz - Class Champ]
+80097D8A 0003
+
+['Furious' Faz - Max Dexterity]
+80097DA2 003F
+
+['Furious' Faz - Max Experience]
+80097DA6 003F
+
+['Furious' Faz - Max Stamina]
+80097D9E 003F
+
+['Furious' Faz - Max Strength]
+80097D9A 003F
+
+['Furious' Faz - Rank Champ]
+80097D8C 0000
+
+['Raging' Rivera - Class Champ]
+80097C0E 0003
+
+['Raging' Rivera - Max Dexterity]
+80097C26 003F
+
+['Raging' Rivera - Max Experience]
+80097C2A 003F
+
+['Raging' Rivera - Max Stamina]
+80097C22 003F
+
+['Raging' Rivera - Max Strength]
+80097C1E 003F
+
+['Raging' Rivera - Rank Champ]
+80097C10 0000
+
+[Afro Thunder - Class Champ]
+80097B76 0003
+
+[Afro Thunder - Max Dexterity]
+80097B8E 003F
+
+[Afro Thunder - Max Experience]
+80097B92 003F
+
+[Afro Thunder - Max Stamina]
+80097B8A 003F
+
+[Afro Thunder - Max Strength]
+80097B86 003F
+
+[Afro Thunder - Rank Champ]
+80097B78 0000
+
+[All Mode - Add A Continue Instead of Losing One]
+80033D40 0001
+
+[All Mode - Infinite Continue Time]
+80084030 0009
+
+[All Mode - Infinite Continue Time (Alternate Version)]
+80044E7A 2400
+
+[All Mode - Infinite Continues]
+80083FBC 0003
+
+[All Mode - Infinite Continues (Alternate Version)]
+80033D4A 2400
+
+[All Mode - Infinite Health (Both Players)]
+800317C2 2400
+
+[All Mode - Infinite Round Time]
+80083E54 0DF0
+
+[All Mode - Infinite Round Time (Alternate Version)]
+8002CD12 2400
+
+[All Mode - Infinite Stamina (Both Players)]
+8003197E 2400
+
+[All Mode - P1 25% Health]
+D0095BD8 0000
+80095BD8 0019
+
+[All Mode - P1 50% Health]
+D0095BD8 0000
+80095BD8 0032
+
+[All Mode - P1 75% Health]
+D0095BD8 0000
+80095BD8 004B
+
+[All Mode - P1 Infinite Health (Alternate Version)]
+800317B0 0004
+800317B2 1080
+
+[All Mode - P1 Infinite RUMBLE Time]
+80095BE8 0235
+
+[All Mode - P1 Infinite Stamina]
+80095BDC 0064
+
+[All Mode - P1 Never Have RUMBLE]
+80095BE4 0000
+
+[All Mode - P1 No Health]
+80095BD8 0000
+
+[All Mode - P1 No RUMBLE Time]
+80095BE8 0000
+
+[All Mode - P1 No Stamina]
+80095BDC 0000
+
+[All Mode - P2 25% Health]
+D00963F4 0000
+800963F4 0019
+
+[All Mode - P2 50% Health]
+D00963F4 0000
+800963F4 0032
+
+[All Mode - P2 75% Health]
+D00963F4 0000
+800963F4 004B
+
+[All Mode - P2 Have RUMBLE]
+80096400 0030
+
+[All Mode - P2 Infinite Health]
+800963F4 0064
+
+[All Mode - P2 Infinite Health (Alternate Version)]
+800317B0 0004
+800317B2 1480
+
+[All Mode - P2 Infinite Stamina]
+800963F8 0064
+
+[All Mode - P2 Never Have RUMBLE]
+80096400 0000
+
+[All Mode - P2 No Health]
+800963F4 0000
+
+[All Mode - P2 No Stamina]
+800963F8 0000
+
+[Boris Knokimov - Max Dexterity]
+80097AF6 003F
+
+[Boris Knokimov - Max Experience]
+80097AFA 003F
+
+[Boris Knokimov - Max Stamina]
+80097AF2 003F
+
+[Boris Knokimov - Max Strength]
+80097AEE 003F
+
+[Boris Knokimov - Rank Champ]
+80097AE0 0000
+
+[Bruce Blade - Class Champ]
+80097F06 0003
+
+[Bruce Blade - Fights Left Modifier]
+80097F0A 0000
+
+[Bruce Blade - Max Dexterity]
+80097F1E 003F
+
+[Bruce Blade - Max Experience]
+80097F22 003F
+
+[Bruce Blade - Max Stamina]
+80097F1A 003F
+
+[Bruce Blade - Max Strength]
+80097F16 003F
+
+[Bruce Blade - Rank Champ]
+80097F08 0000
+
+[Butcher Brown - Class Champ]
+80097B2A 0003
+
+[Butcher Brown - Max Dexterity]
+80097B42 003F
+
+[Butcher Brown - Max Experience]
+80097B46 003F
+
+[Butcher Brown - Max Stamina]
+80097B3E 003F
+
+[Butcher Brown - Max Strength]
+80097B3A 003F
+
+[Butcher Brown - Rank Champ]
+80097B2C 0000
+
+[Championship Mode - Infinite Cash]
+80097AD8 FFFF
+
+[Championship Mode - Max Cash]
+80097AD8 FFFF
+80097ADA 00FF
+
+[Damien Black - Class Champ]
+80097F9E 0003
+
+[Damien Black - Max Dexterity]
+80097FB6 003F
+
+[Damien Black - Max Experience]
+80097FBA 003F
+
+[Damien Black - Max Stamina]
+80097FB2 003F
+
+[Damien Black - Max Strength]
+80097FAE 003F
+
+[Damien Black - Rank Champ]
+80097FA0 0000
+
+[Gino Stiletto - Class Champ]
+80097E6E 0003
+
+[Gino Stiletto - Max Dexterity]
+80097E86 003F
+
+[Gino Stiletto - Max Experience]
+80097E8A 003F
+
+[Gino Stiletto - Max Stamina]
+80097E82 003F
+
+[Gino Stiletto - Max Strength]
+80097E7E 003F
+
+[Gino Stiletto - Rank Champ]
+80097E70 0000
+
+[Jet 'Iron' Chin - Class Champ]
+80097CF2 0003
+
+[Jet 'Iron' Chin - Max Dexterity]
+80097D0A 003F
+
+[Jet 'Iron' Chin - Max Experience]
+80097D0E 003F
+
+[Jet 'Iron' Chin - Max Stamina]
+80097D06 003F
+
+[Jet 'Iron' Chin - Max Strength]
+80097D02 003F
+
+[Jet 'Iron' Chin - Rank Champ]
+80097CF4 0000
+
+[Kemo Claw - Class Champ]
+80097EBA 0003
+
+[Kemo Claw - Max Dexterity]
+80097ED2 003F
+
+[Kemo Claw - Max Experience]
+80097ED6 003F
+
+[Kemo Claw - Max Stamina]
+80097ECE 003F
+
+[Kemo Claw - Max Strength]
+80097ECA 003F
+
+[Kemo Claw - Rank Champ]
+80097EBC 0000
+
+[Lulu Valentine - Class Champ]
+80097DD6 0003
+
+[Lulu Valentine - Max Dexterity]
+80097DEE 003F
+
+[Lulu Valentine - Max Experience]
+80097DF2 003F
+
+[Lulu Valentine - Max Stamina]
+80097DEA 003F
+
+[Lulu Valentine - Max Strength]
+80097DE6 003F
+
+[Lulu Valentine - Rank Champ]
+80097DD8 0000
+
+[P1 Can Tap 'X' During Count For Instant K.O.]
+D0083B8C 4000
+80083EF4 0009
+
+[P1 Super Easy Wins]
+800963F4 0000
+D0083B8C 4000
+80083EF4 0009
+
+[P1 Takes Damage]
+800317A8 0000
+800317AA 2421
+800317BC 0000
+800317BC 2421
+
+[P2 Can Tap 'X' During Count For Instant K.O.]
+D0083B8E 4000
+80083EF4 0009
+
+[P2 Infinite RUMBLE Timer]
+80096404 0245
+
+[P2 No RUMBLE Timer]
+80096404 0000
+
+[P2 Super Easy Wins]
+80095BD8 0000
+D0083B8E 4000
+80083EF4 0009
+
+[P2 Takes Damage]
+800317A8 081C
+800317AA 2421
+800317BC 081C
+800317BC 2421
+
+[Rumble Master Rating Aerobics]
+801FCA40 000A
+801FCA3C 003C
+801FCA38 0000
+
+[Rumble Master Rating Heavy Bag]
+801FCE3C 012C
+
+[Rumble Master Rating Speed Bag]
+801FD12C 0258
+
+[Rumble Master Rating Sway Bag]
+801FD45C 0129
+
+[Rumble Master Rating Weights]
+801FD5A0 0258
+
+[Unlock Damien Black]
+80097F9E 0002
+
+[Nat Daddy - Class Champ]
+80097F52 0003
+
+[Nat Daddy - Max Dexterity]
+80097F6A 003F
+
+[Nat Daddy - Max Experience]
+80097F6E 003F
+
+[Nat Daddy - Max Stamina]
+80097F66 003F
+
+[Nat Daddy - Max Strength]
+80097F62 003F
+
+[Nat Daddy - Rank Champ]
+80097F54 0000
+
+[Rocket Samchay - Class Champ]
+80097D3E 0003
+
+[Rocket Samchay - Max Dexterity]
+80097D56 003F
+
+[Rocket Samchay - Max Experience]
+80097D5A 003F
+
+[Rocket Samchay - Max Stamina]
+80097D52 003F
+
+[Rocket Samchay - Max Strength]
+80097D4E 003F
+
+[Rocket Samchay - Rank Champ]
+80097D40 0000
+
+[Salua - Class Champ]
+80097BC2 0003
+
+[Salua - Max Dexterity]
+80097BDA 003F
+
+[Salua - Max Experience]
+80097BDE 003F
+
+[Salua - Max Stamina]
+80097BD6 003F
+
+[Salua - Max Strength]
+80097BD2 003F
+
+[Salua - Rank Champ]
+80097BC4 0000
+
+[Selene Strike - Class Champ]
+80097CA6 0003
+
+[Selene Strike - Max Dexterity]
+80097CBE 003F
+
+[Selene Strike - Max Experience]
+80097CC2 003F
+
+[Selene Strike - Max Stamina]
+80097CBA 003F
+
+[Selene Strike - Max Strength]
+80097CB6 003F
+
+[Selene Strike - Rank Champ]
+80097CA8 0000
+
+[Tank Thrasher - Class Champ]
+80097C5A 0003
+
+[Tank Thrasher - Max Dexterity]
+80097C72 003F
+
+[Tank Thrasher - Max Experience]
+80097C76 003F
+
+[Tank Thrasher - Max Stamina]
+80097C6E 003F
+
+[Tank Thrasher - Max Strength]
+80097C6A 003F
+
+[Tank Thrasher - Rank Champ]
+80097C5C 0000
+
+[All Characters - Max Dexterity (Cheat Device 2.2 or Higher Needed!)]
+5011004C 0000
+80097AF6 003F
+
+[All Characters - Max Experience (Cheat Device 2.2 or Higher Needed!)]
+5011004C 0000
+80097AFA 003F
+
+[All Characters - Max Stamina (Cheat Device 2.2 or Higher Needed!)]
+5011004C 0000
+80097AF2 003F
+
+[All Characters - Max Strength (Cheat Device 2.2 or Higher Needed!)]
+5011004C 0000
+80097AEE 003F
+
+[All Characters - Rank Champ (Cheat Device 2.2 or Higher Needed!)]
+5011004C 0000
+80097AE0 0000

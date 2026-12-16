@@ -1,0 +1,102 @@
+# Gex - Enter the Gecko (SLUS-00598)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gex%20-%20Enter%20the%20Gecko%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Debug Menu + Cheats Off (Press Select)]
+D008A992 FFFE
+80090732 0008
+
+[Inf Health (ASM)]
+8004EB28 0000
+
+[Infinite Lives (ASM)]
+8004C90C 0000
+
+[Walk Through Most Gates/Doors]
+80029A12 1000
+
+[Wireframe Gex]
+800954B8 FFD8
+800954BA FFFF
+
+[Have All Red Remotes For.... - Air Walking]
+800A03AC 0000
+
+[Have All Red Remotes For.... - Charged Gex]
+D0089368 0040
+800A039E 0186
+
+[Have All Red Remotes For.... - Feather Gex]
+800A034A 0391
+
+[Have All Red Remotes For.... - Frankensteinfeld & Www.dotcom.com]
+8009755E 0707
+
+[Have All Red Remotes For.... - Have All Tan Remotes]
+80097584 FFFF
+80097582 1F00
+
+[Have All Red Remotes For.... - Have All White Remotes]
+80097580 FFFF
+80097582 0FFF
+
+[Have All Red Remotes For.... - Infinite Air Pain In Asteroids]
+D0168EB6 012A
+80168EB6 012B
+
+[Have All Red Remotes For.... - Infinite Air Umpire Strikes Back]
+D0186856 012A
+80186856 012B
+
+[Have All Red Remotes For.... - Lave Daba Doo]
+80097572 0300
+
+[Have All Red Remotes For.... - Mao Tse Tongue & The Umpire Strikes Out]
+80097560 0707
+
+[Have All Red Remotes For.... - Out of Toon & Smellraiser]
+8009755C 0707
+
+[Have All Red Remotes For.... - Pangaea 90210 & Fine Tooning]
+80097562 0707
+
+[Have All Red Remotes For.... - Poltergex & Pain In The Asteroids]
+80097566 0707
+
+[Have All Red Remotes For.... - Samurai Night Fever & No Weddings and A Funeral]
+80097568 0707
+
+[Have All Red Remotes For.... - Texas Chainsaw Manicure & Mazed and Confused]
+80097574 0707
+
+[Have All Red Remotes For.... - This Old Cave & Honey I Shrunk The Gecko]
+80097564 0707
+
+[Mega Cheats! (Do Not Use Together!) - Debug Menu (Press Select)]
+800975DC 0002
+
+[Mega Cheats! (Do Not Use Together!) - Fly Mode]
+D00868A4 FEFE
+8004221E 2400
+D00868A4 FDFE
+8004221E A4A2
+
+[Mega Cheats! (Do Not Use Together!) - In Level Clock]
+800975DC 0004
+
+[Mega Cheats! (Do Not Use Together!) - One Liner Gex (Press Select)]
+800975DC 0010
+
+[Mega Cheats! (Do Not Use Together!) - Rambling Gex Mode]
+800975DC 0008
+
+[Mega Cheats! (Do Not Use Together!) - Walk Thru Walls]
+D00868A4 FBFE
+8004D8A8 000D
+D00868A4 FBFE
+8004D8AA 1000
+D00868A4 F7FE
+8004D8AA 2400

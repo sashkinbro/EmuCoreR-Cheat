@@ -1,0 +1,15 @@
+# Alundra (SLUS-00553)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alundra%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Mini Game - Easy Roulette (Chose 2nd Color After Glowing Orb)]
+80066C80 0001
+80066C82 2402
+80066FA6 2400
+
+[Mini Game - Slimes Killed Worth 15 Each]
+800814D4 000F

@@ -1,0 +1,44 @@
+# 40 Winks (SLUS-00874)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/40%20Winks%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Cheat Menu]
+30072770 0004
+30072794 0003
+
+[Enable Cheat Menu (Alternate)]
+3008E2DC 0001
+
+[Skip Movies]
+80052CBE 2400
+
+[1-Hit Kill (Castle Boss)]
+D009250E 0009
+3009250E 0001
+
+[1-Hit Kill (Nightmare Boss)]
+D009108E 0005
+3009108E 0001
+
+[1-Hit Kill (Nitekap Boss)]
+D009108E 000F
+3009108E 0001
+
+[1-Hit Kill (Pirate Boss)]
+D00926EE 000A
+300926EE 0001
+
+[1-Hit Kill (Prehistoric Boss)]
+D0091BFE 0008
+30091BFE 0001
+
+[1-Hit Kill (Space Boss)]
+D00910EE 0007
+300910EE 0001
+
+[1-Hit Kill (Underwater Boss)]
+D009346E 0006
+3009346E 0001

@@ -1,0 +1,78 @@
+# Bloody Roar (SCUS-94199)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bloody%20Roar%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Attacks Hurt P1 (When Blocking)]
+8017B8C0 0000
+8017B8C2 3621
+8017B8C8 00F4
+8017B8CA 3611
+8017B8EC 0000
+8017B8EE 3431
+
+[All Attacks Hurt P1 (When Not Blocking)]
+8017B9B0 0000
+8017B9B2 3621
+8017B9B8 00F4
+8017B9BA 3611
+8017B9DC 0000
+8017B9DE 3431
+
+[All Attacks Hurt P1 (When Not Blocking) (Alt)]
+8017B8C0 0000
+8017B8C2 3621
+8017B8C8 01E0
+8017B8CA 3611
+8017B8EC 0000
+8017B8EE 3431
+
+[All Attacks Hurt P2 (When Not Blocking)]
+8017B9B0 0000
+8017B9B2 3621
+8017B9B8 01E0
+8017B9BA 3611
+8017B9DC 0000
+8017B9DE 3431
+
+[Fake Maximum Beast P1]
+801C1AFC 3BFF
+
+[Fake Maximum Beast P2]
+801C1B4A 3BFF
+
+[Hit Opponent Anywhere (Both Players)]
+801505FE 2400
+8015082A 2400
+
+[Infinite Health P1 & P2 (When Blocking)]
+8017B8E6 2400
+
+[Infinite Health P1 & P2 (When Not Blocking)]
+8017B9D6 2400
+
+[Infinite Health P1 ONLY (When Blocking)]
+8017B8D4 0100
+8017B8D6 3221
+8017B8DC 0002
+8017B8DE 1020
+
+[Infinite Health P1 ONLY (When Not Blocking)]
+8017B9C4 0100
+8017B9C6 3221
+8017B9CC 0002
+8017B9CE 1020
+
+[Infinite Health P2 ONLY (When Blocking)]
+8017B8D4 0100
+8017B8D6 3221
+8017B8DC 0002
+8017B8DE 1420
+
+[Infinite Health P2 ONLY (When Not Blocking)]
+8017B9C4 0100
+8017B9C6 3221
+8017B9CC 0002
+8017B9CE 1420

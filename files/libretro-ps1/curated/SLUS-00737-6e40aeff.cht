@@ -1,0 +1,40 @@
+# Knockout Kings (SLUS-00737)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Knockout%20Kings%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Time]
+801FDE78 2AE4
+
+[Select & L1 to End the Round]
+D01FFF78 0401
+801FDE78 0000
+
+[Select & L2 to Reset Timer]
+D01FFF78 0101
+801FDE78 2AE4
+
+[Select & R1 For Instant K.O.]
+D01FFF78 0801
+801F2880 03A2
+
+[Select & R2 To Reset the Referee's 10-Count]
+D01FFF78 0201
+801F2880 0000
+
+[Create A Boxer - Any Created Heavyweight Is 9' Tall With Speed Maxed]
+800B0430 0029
+
+[Create A Boxer - Max Power]
+800C12AC 0064
+800B0A7C 0064
+
+[Create A Boxer - Max Speed]
+800C12B0 0064
+800B0350 0064
+
+[Create A Boxer - Max Stamina]
+800C12B4 0064
+800B09E0 0064

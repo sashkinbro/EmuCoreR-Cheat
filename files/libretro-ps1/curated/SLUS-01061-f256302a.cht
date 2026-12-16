@@ -1,0 +1,26 @@
+# Iron Soldier 3 (SLUS-01061)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Iron%20Soldier%203%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ammo - Increases]
+D0081C74 FFFF
+80081C74 0001
+D00816E8 FFFF
+800816E8 0001
+D00818DC FFFF
+800818DC 0001
+D0081BF4 FFFF
+80081BF4 0001
+
+[Ammo - Never decreases]
+D0081C74 FFFF
+80081C7A 0000
+D00816E8 FFFF
+800816EE 0000
+D00818DC FFFF
+800818E2 0000
+D0081BF4 FFFF
+80081BFE 0000

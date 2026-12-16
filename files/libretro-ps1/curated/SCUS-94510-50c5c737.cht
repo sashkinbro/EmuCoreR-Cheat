@@ -1,0 +1,22 @@
+# NFL GameDay 97 (SCUS-94510)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NFL%20GameDay%2097%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cannot Be Tackled]
+8005A80C 1D80
+8005A80E 0C00
+80007600 F510
+80007602 8425
+80007604 0004
+80007606 30A5
+80007608 0002
+8000760A 10A0
+8000760C 00D0
+8000760E 8662
+80007610 137C
+80007612 23FF
+80007614 0008
+80007616 03E0

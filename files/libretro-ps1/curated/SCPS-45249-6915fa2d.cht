@@ -1,0 +1,162 @@
+# Lunar - Silver Star Story (SCPS-45249, SLPS-01397, SLPS-91129)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Lunar%20-%20Silver%20Star%20Story%20%28Japan%2C%20Asia%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Fast Level Up]
+800B6ED4 967F
+800B6ED6 0098
+
+[Infinite Money]
+801DC37C E0FF
+801DC37E 05F5
+
+[NoDamage+1HitKill in battle]
+80033F24 2000
+80033F26 0800
+80033F2A 2400
+80008000 800B
+80008002 3C02
+80008004 728C
+80008006 9042
+8000800C 0006
+8000800E 2C42
+80008010 0003
+80008012 1440
+80008018 CFCC
+8000801A 0800
+80008020 0008
+80008022 03E0
+8003403E 2400
+
+[Win a battle for maximum money]
+8002C682 2400
+
+[Win a battle to get maximum EXP]
+8002BC22 2400
+
+[2nd Character - Exp. Required to Level up =1]
+801DC13C 0001
+
+[2nd Character - Infinite HP]
+801DC100 03E7
+
+[2nd Character - Infinite MP]
+801DC104 03E7
+
+[2nd Character - Max Attack Ability]
+801DC108 03E7
+
+[2nd Character - Max Attack Round]
+301DC111 00FF
+
+[2nd Character - Max Defense Ability]
+801DC10A 03E7
+
+[2nd Character - Max HP]
+801DC102 03E7
+
+[2nd Character - Max Magic Ability]
+801DC110 03E7
+
+[2nd Character - Max Move Round]
+301DC112 00FF
+
+[2nd Character - Max MP]
+801DC106 03E7
+
+[2nd Character - Max Speed]
+801DC10C 03E7
+
+[2nd Character - Max Stamina]
+801DC10E 03E7
+
+[3rd Character - Exp. Required to Level up =1]
+801DC27C 0001
+
+[3rd Character - Infinite HP]
+801DC240 03E7
+
+[3rd Character - Infinite MP]
+801DC244 03E7
+
+[3rd Character - Max Attack Ability]
+801DC248 03E7
+
+[3rd Character - Max Attack Round]
+301DC251 00FF
+
+[3rd Character - Max Defense Ability]
+801DC24A 03E7
+
+[3rd Character - Max HP]
+801DC242 03E7
+
+[3rd Character - Max Magic Ability]
+801DC250 03E7
+
+[3rd Character - Max Move Round]
+301DC252 00FF
+
+[3rd Character - Max MP]
+801DC246 03E7
+
+[3rd Character - Max Speed]
+801DC24C 03E7
+
+[3rd Character - Max Stamina]
+801DC24E 03E7
+
+[3rd Character - Secret Exotic Photo (Press L1+R1+Start)]
+D00B81F2 F3F7
+801DC300 9291
+D00B81F2 F3F7
+801DC302 9493
+D00B81F2 F3F7
+801DC304 9695
+D00B81F2 F3F7
+801DC306 9897
+D00B81F2 F3F7
+801DC308 9A99
+D00B81F2 F3F7
+801DC30A A59B
+D00B81F2 F3F7
+801DC30C B5A7
+
+[Main Character - Exp. Required to Level up =1]
+801DBFFC 0001
+
+[Main Character - Infinite HP]
+801DBFC0 03E7
+
+[Main Character - Infinite MP]
+801DBFC4 03E7
+
+[Main Character - Max Attack Ability]
+801DBFC8 03E7
+
+[Main Character - Max Attack Round]
+301DBFD1 00FF
+
+[Main Character - Max Defense Ability]
+801DBFCA 03E7
+
+[Main Character - Max HP]
+801DBFC2 03E7
+
+[Main Character - Max Magic Ability]
+801DBFD0 03E7
+
+[Main Character - Max Move Round]
+301DBFD2 00FF
+
+[Main Character - Max MP]
+801DBFC6 03E7
+
+[Main Character - Max Speed]
+801DBFCC 03E7
+
+[Main Character - Max Stamina]
+801DBFCE 03E7

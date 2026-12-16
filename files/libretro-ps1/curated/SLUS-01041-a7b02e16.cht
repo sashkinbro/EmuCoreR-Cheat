@@ -1,0 +1,3627 @@
+# Chrono Cross (SLUS-01041)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Chrono%20Cross%20%28USA%2C%20Canada%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Gold]
+800719A8 FFFF
+
+[Easy Win Dragon Feed]
+D00E5BEA 0001
+800E5BEA 000A
+D00E5BEA 000B
+800E5BEA 0014
+D00E5BEA 0015
+800E5BEA 001E
+D00E5BEA 001F
+800E5BEA 0028
+D00E5BEA 0029
+800E5BEA 0064
+
+[Infinite Element Usage (Cheat Device 2.2 or Higher Needed)]
+D00CB574 0001
+800CB574 0000
+D00CB682 A083
+800CB682 2400
+
+[Use Teleporter & Smith Spirit Anywhere]
+D00E57DC 0000
+800E57DC 0001
+
+[Gain Star Level Every Battle]
+3006EAC0 00FF
+
+[Have All Weapons/Armor/Accessories/Forge Items (Cheat Device 2.2 or Higher Needed)]
+5000FE02 0001
+800712E0 0001
+
+[Max All Weapons/Armor/Accessories/Forge Items (Cheat Device 2.2 or Higher Needed)]
+50007F02 0000
+800715E0 6363
+
+[Debug Room]
+800E6474 0002
+
+[Developer's Room (enter opassa beach)]
+D007E6E8 0038
+8007E6E8 01CE
+D007E6E8 0039
+8007E6E8 01CE
+
+[Disable Battle Music Track]
+8001B0DA 2400
+
+[Equip All]
+D01F4108 0002
+301F36D9 0001
+
+[Equip/use any element at any level (ASM)]
+D00CAEAA 1440
+800CAEAA 2400
+D01E4C5E 1440
+801E4C5E 2400
+D01E4C8E 1040
+D01E4C8E 2400
+
+[Have All Doppleganger Monsters]
+800712B8 FFDF
+800712BA FFFF
+800712BC BFFF
+800712BE FBFB
+800712C0 FFFF
+800712C2 F4E7
+800712C4 FFBF
+800712C6 77FF
+800712C8 E73F
+800712CA 537A
+800712CC F0F0
+800712CE 01F7
+800712D0 BC4E
+800712D2 07C0
+
+[Have Most Characters]
+800719A0 FFFF
+800719A2 FFFF
+800719A4 0FDF
+
+[Make skin textures and objects invisible (ASM)]
+8009D85A 2400
+
+[Save Anywhere]
+800DC108 0000
+
+[Speed up game (Hold L3 for approx 2 seconds to turn On/Off)]
+D007E9F0 0200
+20000001 0001
+E2000001 0032
+30000002 0000
+E3000001 0032
+30000002 0001
+E3000001 0064
+30000001 0000
+E0000002 0001
+1107EE10 0005
+
+[Speed up game while holding (Circle) or holding (L3) for approx 2 seconds to keep On/Off]
+D007E9F0 0200
+20000001 0001
+E2000001 0032
+30000002 0000
+E3000001 0032
+30000002 0001
+E3000001 0064
+30000001 0000
+E0000002 0001
+1107EE10 0005
+E007E9F0 0020
+1107EE10 0005
+
+[Speed up game while running or holding circle]
+E007E9F0 0020
+1107EE10 0005
+
+[Speed Up game/Slow Down Game (Hold R1/L1)]
+E007E9F0 0008
+20000003 0002
+E007E9F0 0028
+20000003 0002
+E107E9F0 0002
+20000003 0000
+E3000003 0004
+1007EE10 0001
+E3000003 0006
+30000003 0000
+E007E9F0 0004
+1107EE10 0005
+E007E9F0 0024
+1107EE10 0005
+
+[Alternate - Elemental Attacks Heal - Character 1]
+D00DAF18 0001
+800DB12C FFFF
+
+[Alternate - Elemental Attacks Heal - Character 2]
+D00DAF18 0001
+800DB564 FFFF
+
+[Alternate - Elemental Attacks Heal - Character 3]
+D00DAF18 0001
+800DB99C FFFF
+
+[Alternate - Infinite Health - Character 1]
+D00DAF18 0001
+800DB130 03E7
+
+[Alternate - Infinite Health - Character 2]
+D00DAF18 0001
+800DB568 03E7
+
+[Alternate - Infinite Health - Character 3]
+D00DAF18 0001
+800DB9A0 03E7
+
+[Alternate - Infinite Stamina - Character 1]
+D00DAF18 0001
+800DB216 0046
+
+[Alternate - Infinite Stamina - Character 2]
+D00DAF18 0001
+800DB64E 0046
+
+[Alternate - Infinite Stamina - Character 3]
+D00DAF18 0001
+800DBA86 0046
+
+[Alternate - Level 8 Elements - Character 1]
+D00DAF18 0001
+800DB1E6 0007
+
+[Alternate - Level 8 Elements - Character 2]
+D00DAF18 0001
+800DB61E 0007
+
+[Alternate - Level 8 Elements - Character 3]
+D00DAF18 0001
+800DBA56 0007
+
+[Alternate - Normal Status - Character 1]
+D00DAF18 0001
+800DB12A 0000
+D00DAF18 0001
+800DB228 0000
+
+[Alternate - Normal Status - Character 2]
+D00DAF18 0001
+800DB562 0000
+D00DAF18 0001
+800DB660 0000
+
+[Alternate - Normal Status - Character 3]
+D00DAF18 0001
+800DB99A 0000
+D00DAF18 0001
+800DBA98 0000
+
+[Doc - Infinite HP]
+80070B94 03E7
+
+[Doc - Max ACC]
+30070AF6 00FF
+
+[Doc - Max AGL]
+30070AF7 00FF
+
+[Doc - Max HP]
+80070AF2 03E7
+
+[Doc - Max M.RES]
+30070AF9 00FF
+
+[Doc - Max MAG]
+30070AF8 00FF
+
+[Doc - Max RES]
+30070AF5 00FF
+
+[Doc - Max Stamina Recovery]
+80070AFA FFFF
+
+[Doc - Max STR]
+30070AF4 00FF
+
+[Draggy - Infinite HP]
+8006FFA0 03E7
+
+[Draggy - Max ACC]
+3006FF02 00FF
+
+[Draggy - Max AGL]
+3006FF03 00FF
+
+[Draggy - Max HP]
+8006FEFE 03E7
+
+[Draggy - Max M.RES]
+3006FF05 00FF
+
+[Draggy - Max MAG]
+3006FF04 00FF
+
+[Draggy - Max RES]
+3006FF01 00FF
+
+[Draggy - Max Stamina Recovery]
+8006FF06 FFFF
+
+[Draggy - Max STR]
+3006FF00 00FF
+
+[Fargo - Infinite HP]
+8006FA0C 03E7
+
+[Fargo - Max ACC]
+3006F96E 00FF
+
+[Fargo - Max AGL]
+3006F96F 00FF
+
+[Fargo - Max HP]
+8006F96A 03E7
+
+[Fargo - Max M.RES]
+3006F971 00FF
+
+[Fargo - Max MAG]
+3006F970 00FF
+
+[Fargo - Max RES]
+3006F96D 00FF
+
+[Fargo - Max Stamina Recovery]
+8006F972 FFFF
+
+[Fargo - Max STR]
+3006F96C 00FF
+
+[Funguy - Infinite HP]
+80070600 03E7
+
+[Funguy - Max ACC]
+30070562 00FF
+
+[Funguy - Max AGL]
+30070563 00FF
+
+[Funguy - Max HP]
+8007055E 03E7
+
+[Funguy - Max M.RES]
+30070565 00FF
+
+[Funguy - Max MAG]
+30070564 00FF
+
+[Funguy - Max RES]
+30070561 00FF
+
+[Funguy - Max Stamina Recovery]
+80070566 FFFF
+
+[Funguy - Max STR]
+30070560 00FF
+
+[Glenn - Infinite HP]
+8006FBA4 03E7
+
+[Glenn - Max ACC]
+3006FB06 00FF
+
+[Glenn - Max AGL]
+3006FB07 00FF
+
+[Glenn - Max HP]
+8006FB02 03E7
+
+[Glenn - Max M.RES]
+3006FB09 00FF
+
+[Glenn - Max MAG]
+3006FB08 00FF
+
+[Glenn - Max RES]
+3006FB05 00FF
+
+[Glenn - Max Stamina Recovery]
+8006FB0A FFFF
+
+[Glenn - Max STR]
+3006FB04 00FF
+
+[Greco - Infinite HP]
+80070468 03E7
+
+[Greco - Max ACC]
+300703CA 00FF
+
+[Greco - Max AGL]
+300703CB 00FF
+
+[Greco - Max HP]
+800703C6 03E7
+
+[Greco - Max M.RES]
+300703CD 00FF
+
+[Greco - Max MAG]
+300703CC 00FF
+
+[Greco - Max RES]
+300703C9 00FF
+
+[Greco - Max Stamina Recovery]
+800703CE FFFF
+
+[Greco - Max STR]
+300703C8 00FF
+
+[Grobyc - Infinite HP]
+80070C60 03E7
+
+[Grobyc - Max ACC]
+30070BC2 00FF
+
+[Grobyc - Max AGL]
+30070BC3 00FF
+
+[Grobyc - Max HP]
+80070BBE 03E7
+
+[Grobyc - Max M.RES]
+30070BC5 00FF
+
+[Grobyc - Max MAG]
+30070BC4 00FF
+
+[Grobyc - Max RES]
+30070BC1 00FF
+
+[Grobyc - Max Stamina Recovery]
+80070BC6 FFFF
+
+[Grobyc - Max STR]
+30070BC0 00FF
+
+[Guile - Infinite HP]
+8006EE18 03E7
+
+[Guile - Max ACC]
+3006ED7A 00FF
+
+[Guile - Max AGL]
+3006ED7B 00FF
+
+[Guile - Max HP]
+8006ED76 03E7
+
+[Guile - Max M.RES]
+3006ED7D 00FF
+
+[Guile - Max MAG]
+3006ED7C 00FF
+
+[Guile - Max RES]
+3006ED79 00FF
+
+[Guile - Max Stamina Recovery]
+8006ED7E FFFF
+
+[Guile - Max STR]
+3006ED78 00FF
+
+[Harle - Infinite HP]
+8006FE08 03E7
+
+[Harle - Max ACC]
+3006FD6A 00FF
+
+[Harle - Max AGL]
+3006FD6B 00FF
+
+[Harle - Max HP]
+8006FD66 03E7
+
+[Harle - Max M.RES]
+3006FD6D 00FF
+
+[Harle - Max MAG]
+3006FD6C 00FF
+
+[Harle - Max RES]
+3006FD69 00FF
+
+[Harle - Max Stamina Recovery]
+8006FD6E FFFF
+
+[Harle - Max STR]
+3006FD68 00FF
+
+[Irenes - Infinite HP]
+800706CC 03E7
+
+[Irenes - Max ACC]
+3007062E 00FF
+
+[Irenes - Max AGL]
+3007062F 00FF
+
+[Irenes - Max HP]
+8007062A 03E7
+
+[Irenes - Max M.RES]
+30070631 00FF
+
+[Irenes - Max MAG]
+30070630 00FF
+
+[Irenes - Max RES]
+3007062D 00FF
+
+[Irenes - Max Stamina Recovery]
+80070632 FFFF
+
+[Irenes - Max STR]
+3007062C 00FF
+
+[Janice - Infinite HP]
+8006FED4 03E7
+
+[Janice - Max ACC]
+3006FE36 00FF
+
+[Janice - Max AGL]
+3006FE37 00FF
+
+[Janice - Max HP]
+8006FE32 03E7
+
+[Janice - Max M.RES]
+3006FE39 00FF
+
+[Janice - Max MAG]
+3006FE38 00FF
+
+[Janice - Max RES]
+3006FE35 00FF
+
+[Janice - Max Stamina Recovery]
+8006FE3A FFFF
+
+[Janice - Max STR]
+3006FE34 00FF
+
+[Karsh - Infinite HP]
+8006F214 03E7
+
+[Karsh - Max ACC]
+3006F176 00FF
+
+[Karsh - Max AGL]
+3006F177 00FF
+
+[Karsh - Max HP]
+8006F172 03E7
+
+[Karsh - Max M.RES]
+3006F179 00FF
+
+[Karsh - Max MAG]
+3006F178 00FF
+
+[Karsh - Max RES]
+3006F175 00FF
+
+[Karsh - Max Stamina Recovery]
+8006F17A FFFF
+
+[Karsh - Max STR]
+3006F174 00FF
+
+[Kidd - Max ACC]
+3006ECAE 00FF
+
+[Kidd - Max AGL]
+3006ECAF 00FF
+
+[Kidd - Max M.RES]
+3006ECB1 00FF
+
+[Kidd - Max MAG]
+3006ECB0 00FF
+
+[Kidd - Max RES]
+3006ECAD 00FF
+
+[Kidd - Max STR]
+3006ECAC 00FF
+
+[Korcha - Infinite HP]
+8006F478 03E7
+
+[Korcha - Max ACC]
+3006F3DA 00FF
+
+[Korcha - Max AGL]
+3006F3DB 00FF
+
+[Korcha - Max HP]
+8006F3D6 03E7
+
+[Korcha - Max M.RES]
+3006F3DD 00FF
+
+[Korcha - Max MAG]
+3006F3DC 00FF
+
+[Korcha - Max RES]
+3006F3D9 00FF
+
+[Korcha - Max Stamina Recovery]
+8006F3DE FFFF
+
+[Korcha - Max STR]
+3006F3D8 00FF
+
+[Leah - Infinite HP]
+80070864 03E7
+
+[Leah - Max ACC]
+300707C6 00FF
+
+[Leah - Max AGL]
+300707C7 00FF
+
+[Leah - Max HP]
+800707C2 03E7
+
+[Leah - Max M.RES]
+300707C9 00FF
+
+[Leah - Max MAG]
+300707C8 00FF
+
+[Leah - Max RES]
+300707C5 00FF
+
+[Leah - Max Stamina Recovery]
+800707CA FFFF
+
+[Leah - Max STR]
+300707C4 00FF
+
+[Leena - Infinite HP]
+8006FC70 03E7
+
+[Leena - Max ACC]
+3006FBD2 00FF
+
+[Leena - Max AGL]
+3006FBD3 00FF
+
+[Leena - Max HP]
+8006FBCE 03E7
+
+[Leena - Max M.RES]
+3006FBD5 00FF
+
+[Leena - Max MAG]
+3006FBD4 00FF
+
+[Leena - Max RES]
+3006FBD1 00FF
+
+[Leena - Max Stamina Recovery]
+8006FBD6 FFFF
+
+[Leena - Max STR]
+3006FBD0 00FF
+
+[Lord Viper - Infinite HP]
+8006F07C 03E7
+
+[Lord Viper - Max ACC]
+3006EFDE 00FF
+
+[Lord Viper - Max AGL]
+3006EFDF 00FF
+
+[Lord Viper - Max HP]
+8006EFDA 03E7
+
+[Lord Viper - Max M.RES]
+3006EFE1 00FF
+
+[Lord Viper - Max MAG]
+3006EFE0 00FF
+
+[Lord Viper - Max RES]
+3006EFDD 00FF
+
+[Lord Viper - Max Stamina Recovery]
+8006EFE2 FFFF
+
+[Lord Viper - Max STR]
+3006EFDC 00FF
+
+[Luccia - Infinite HP]
+8006F544 03E7
+
+[Luccia - Max ACC]
+3006F4A6 00FF
+
+[Luccia - Max AGL]
+3006F4A7 00FF
+
+[Luccia - Max HP]
+8006F4A2 03E7
+
+[Luccia - Max M.RES]
+3006F4A9 00FF
+
+[Luccia - Max MAG]
+3006F4A8 00FF
+
+[Luccia - Max RES]
+3006F4A5 00FF
+
+[Luccia - Max Stamina Recovery]
+8006F4AA FFFF
+
+[Luccia - Max STR]
+3006F4A4 00FF
+
+[Macha - Infinite HP]
+8006FAD8 03E7
+
+[Macha - Max ACC]
+3006FA3A 00FF
+
+[Macha - Max AGL]
+3006FA3B 00FF
+
+[Macha - Max HP]
+8006FA36 03E7
+
+[Macha - Max M.RES]
+3006FA3D 00FF
+
+[Macha - Max MAG]
+3006FA3C 00FF
+
+[Macha - Max RES]
+3006FA39 00FF
+
+[Macha - Max Stamina Recovery]
+8006FA3E FFFF
+
+[Macha - Max STR]
+3006FA38 00FF
+
+[Marcy - Infinite HP]
+8006F3AC 03E7
+
+[Marcy - Max ACC]
+3006F30E 00FF
+
+[Marcy - Max AGL]
+3006F30F 00FF
+
+[Marcy - Max HP]
+8006F30A 03E7
+
+[Marcy - Max M.RES]
+3006F311 00FF
+
+[Marcy - Max MAG]
+3006F310 00FF
+
+[Marcy - Max RES]
+3006F30D 00FF
+
+[Marcy - Max Stamina Recovery]
+8006F312 FFFF
+
+[Marcy - Max STR]
+3006F30C 00FF
+
+[Mel - Infinite HP]
+80070798 03E7
+
+[Mel - Max ACC]
+300706FA 00FF
+
+[Mel - Max AGL]
+300706FB 00FF
+
+[Mel - Max HP]
+800706F6 03E7
+
+[Mel - Max M.RES]
+300706FD 00FF
+
+[Mel - Max MAG]
+300706FC 00FF
+
+[Mel - Max RES]
+300706F9 00FF
+
+[Mel - Max Stamina Recovery]
+800706FE FFFF
+
+[Mel - Max STR]
+300706F8 00FF
+
+[Miki - Infinite HP]
+8006FD3C 03E7
+
+[Miki - Max ACC]
+3006FC9E 00FF
+
+[Miki - Max AGL]
+3006FC9F 00FF
+
+[Miki - Max HP]
+8006FC9A 03E7
+
+[Miki - Max M.RES]
+3006FCA1 00FF
+
+[Miki - Max MAG]
+3006FCA0 00FF
+
+[Miki - Max RES]
+3006FC9D 00FF
+
+[Miki - Max Stamina Recovery]
+8006FCA2 FFFF
+
+[Miki - Max STR]
+3006FC9C 00FF
+
+[Mojo - Infinite HP]
+80070204 03E7
+
+[Mojo - Max ACC]
+30070166 00FF
+
+[Mojo - Max AGL]
+30070167 00FF
+
+[Mojo - Max HP]
+80070162 03E7
+
+[Mojo - Max M.RES]
+30070169 00FF
+
+[Mojo - Max MAG]
+30070168 00FF
+
+[Mojo - Max RES]
+30070165 00FF
+
+[Mojo - Max Stamina Recovery]
+8007016A FFFF
+
+[Mojo - Max STR]
+30070164 00FF
+
+[NeoFio - Infinite HP]
+8007039C 03E7
+
+[NeoFio - Max ACC]
+300702FE 00FF
+
+[NeoFio - Max AGL]
+300702FF 00FF
+
+[NeoFio - Max HP]
+800702FA 03E7
+
+[NeoFio - Max M.RES]
+30070301 00FF
+
+[NeoFio - Max MAG]
+30070300 00FF
+
+[NeoFio - Max RES]
+300702FD 00FF
+
+[NeoFio - Max Stamina Recovery]
+80070302 FFFF
+
+[NeoFio - Max STR]
+300702FC 00FF
+
+[Nikki - Infinite HP]
+8006EFB0 03E7
+
+[Nikki - Max ACC]
+3006EF12 00FF
+
+[Nikki - Max AGL]
+3006EF13 00FF
+
+[Nikki - Max HP]
+8006EF0E 03E7
+
+[Nikki - Max M.RES]
+3006EF15 00FF
+
+[Nikki - Max MAG]
+3006EF14 00FF
+
+[Nikki - Max RES]
+3006EF11 00FF
+
+[Nikki - Max Stamina Recovery]
+8006EF16 FFFF
+
+[Nikki - Max STR]
+3006EF10 00FF
+
+[Norris - Infinite HP]
+8006EEE4 03E7
+
+[Norris - Max ACC]
+3006EE46 00FF
+
+[Norris - Max AGL]
+3006EE47 00FF
+
+[Norris - Max HP]
+8006EE42 03E7
+
+[Norris - Max M.RES]
+3006EE49 00FF
+
+[Norris - Max MAG]
+3006EE48 00FF
+
+[Norris - Max RES]
+3006EE45 00FF
+
+[Norris - Max Stamina Recovery]
+8006EE4A FFFF
+
+[Norris - Max STR]
+3006EE44 00FF
+
+[Orcha - Infinite HP]
+8006F874 03E7
+
+[Orcha - Max ACC]
+3006F7D6 00FF
+
+[Orcha - Max AGL]
+3006F7D7 00FF
+
+[Orcha - Max HP]
+8006F7D2 03E7
+
+[Orcha - Max M.RES]
+3006F7D9 00FF
+
+[Orcha - Max MAG]
+3006F7D8 00FF
+
+[Orcha - Max RES]
+3006F7D5 00FF
+
+[Orcha - Max Stamina Recovery]
+8006F7DA FFFF
+
+[Orcha - Max STR]
+3006F7D4 00FF
+
+[Orlha - Infinite HP]
+80070DF8 03E7
+
+[Orlha - Max ACC]
+30070D5A 00FF
+
+[Orlha - Max AGL]
+30070D5B 00FF
+
+[Orlha - Max HP]
+80070D56 03E7
+
+[Orlha - Max M.RES]
+30070D5D 00FF
+
+[Orlha - Max MAG]
+30070D5C 00FF
+
+[Orlha - Max RES]
+30070D59 00FF
+
+[Orlha - Max Stamina Recovery]
+80070D5E FFFF
+
+[Orlha - Max STR]
+30070D58 00FF
+
+[Pierre - Infinite HP]
+80070D2C 03E7
+
+[Pierre - Max ACC]
+30070C8E 00FF
+
+[Pierre - Max AGL]
+30070C8F 00FF
+
+[Pierre - Max HP]
+80070C8A 03E7
+
+[Pierre - Max M.RES]
+30070C91 00FF
+
+[Pierre - Max MAG]
+30070C90 00FF
+
+[Pierre - Max RES]
+30070C8D 00FF
+
+[Pierre - Max Stamina Recovery]
+80070C92 FFFF
+
+[Pierre - Max STR]
+30070C8C 00FF
+
+[Pip - Infinite HP]
+80070EC4 03E7
+
+[Pip - Max ACC]
+30070E26 00FF
+
+[Pip - Max AGL]
+30070E27 00FF
+
+[Pip - Max HP]
+80070E22 03E7
+
+[Pip - Max M.RES]
+30070E29 00FF
+
+[Pip - Max MAG]
+30070E28 00FF
+
+[Pip - Max RES]
+30070E25 00FF
+
+[Pip - Max Stamina Recovery]
+80070E2A FFFF
+
+[Pip - Max STR]
+30070E24 00FF
+
+[Poshul - Infinite HP]
+8006F610 03E7
+
+[Poshul - Max ACC]
+3006F572 00FF
+
+[Poshul - Max AGL]
+3006F573 00FF
+
+[Poshul - Max HP]
+8006F56E 03E7
+
+[Poshul - Max M.RES]
+3006F575 00FF
+
+[Poshul - Max MAG]
+3006F574 00FF
+
+[Poshul - Max RES]
+3006F571 00FF
+
+[Poshul - Max Stamina Recovery]
+8006F576 FFFF
+
+[Poshul - Max STR]
+3006F570 00FF
+
+[Radius - Infinite HP]
+8006F940 03E7
+
+[Radius - Max ACC]
+3006F8A2 00FF
+
+[Radius - Max AGL]
+3006F8A3 00FF
+
+[Radius - Max HP]
+8006F89E 03E7
+
+[Radius - Max M.RES]
+3006F8A5 00FF
+
+[Radius - Max MAG]
+3006F8A4 00FF
+
+[Radius - Max RES]
+3006F8A1 00FF
+
+[Radius - Max Stamina Recovery]
+8006F8A6 FFFF
+
+[Radius - Max STR]
+3006F8A0 00FF
+
+[Razzly - Infinite HP]
+8006F6DC 03E7
+
+[Razzly - Max ACC]
+3006F63E 00FF
+
+[Razzly - Max AGL]
+3006F63F 00FF
+
+[Razzly - Max HP]
+8006F63A 03E7
+
+[Razzly - Max M.RES]
+3006F641 00FF
+
+[Razzly - Max MAG]
+3006F640 00FF
+
+[Razzly - Max RES]
+3006F63D 00FF
+
+[Razzly - Max Stamina Recovery]
+8006F642 FFFF
+
+[Razzly - Max STR]
+3006F63C 00FF
+
+[Riddel - Infinite HP]
+8006F148 03E7
+
+[Riddel - Max ACC]
+3006F0AA 00FF
+
+[Riddel - Max AGL]
+3006F0AB 00FF
+
+[Riddel - Max HP]
+8006F0A6 03E7
+
+[Riddel - Max M.RES]
+3006F0AD 00FF
+
+[Riddel - Max MAG]
+3006F0AC 00FF
+
+[Riddel - Max RES]
+3006F0A9 00FF
+
+[Riddel - Max Stamina Recovery]
+8006F0AE FFFF
+
+[Riddel - Max STR]
+3006F0A8 00FF
+
+[Serge - Max ACC]
+3006EBE2 00FF
+
+[Serge - Max AGL]
+3006EBE3 00FF
+
+[Serge - Max M.RES]
+3006EBE5 00FF
+
+[Serge - Max MAG]
+3006EBE4 00FF
+
+[Serge - Max RES]
+3006EBE1 00FF
+
+[Serge - Max STR]
+3006EBE0 00FF
+
+[Skelly - Infinite HP]
+80070534 03E7
+
+[Skelly - Max ACC]
+30070496 00FF
+
+[Skelly - Max AGL]
+30070497 00FF
+
+[Skelly - Max HP]
+80070492 03E7
+
+[Skelly - Max M.RES]
+30070499 00FF
+
+[Skelly - Max MAG]
+30070498 00FF
+
+[Skelly - Max RES]
+30070495 00FF
+
+[Skelly - Max Stamina Recovery]
+8007049A FFFF
+
+[Skelly - Max STR]
+30070494 00FF
+
+[Sneff - Infinite HP]
+800709FC 03E7
+
+[Sneff - Max ACC]
+3007095E 00FF
+
+[Sneff - Max AGL]
+3007095F 00FF
+
+[Sneff - Max HP]
+8007095A 03E7
+
+[Sneff - Max M.RES]
+30070961 00FF
+
+[Sneff - Max MAG]
+30070960 00FF
+
+[Sneff - Max RES]
+3007095D 00FF
+
+[Sneff - Max Stamina Recovery]
+80070962 FFFF
+
+[Sneff - Max STR]
+3007095C 00FF
+
+[Sprigg - Infinite HP]
+80070138 03E7
+
+[Sprigg - Max ACC]
+3007009A 00FF
+
+[Sprigg - Max AGL]
+3007009B 00FF
+
+[Sprigg - Max HP]
+80070096 03E7
+
+[Sprigg - Max M.RES]
+3007009D 00FF
+
+[Sprigg - Max MAG]
+3007009C 00FF
+
+[Sprigg - Max RES]
+30070099 00FF
+
+[Sprigg - Max Stamina Recovery]
+8007009E FFFF
+
+[Sprigg - Max STR]
+30070098 00FF
+
+[Starky - Infinite HP]
+8007006C 03E7
+
+[Starky - Max ACC]
+3006FFCE 00FF
+
+[Starky - Max AGL]
+3006FFCF 00FF
+
+[Starky - Max HP]
+8006FFCA 03E7
+
+[Starky - Max M.RES]
+3006FFD1 00FF
+
+[Starky - Max MAG]
+3006FFD0 00FF
+
+[Starky - Max RES]
+3006FFCD 00FF
+
+[Starky - Max Stamina Recovery]
+8006FFD2 FFFF
+
+[Starky - Max STR]
+3006FFCC 00FF
+
+[Steena - Infinite HP]
+80070AC8 03E7
+
+[Steena - Max ACC]
+30070A2A 00FF
+
+[Steena - Max AGL]
+30070A2B 00FF
+
+[Steena - Max HP]
+80070A26 03E7
+
+[Steena - Max M.RES]
+30070A2D 00FF
+
+[Steena - Max MAG]
+30070A2C 00FF
+
+[Steena - Max RES]
+30070A29 00FF
+
+[Steena - Max Stamina Recovery]
+80070A2E FFFF
+
+[Steena - Max STR]
+30070A28 00FF
+
+[Turnip - Infinite HP]
+800702D0 03E7
+
+[Turnip - Max ACC]
+30070232 00FF
+
+[Turnip - Max AGL]
+30070233 00FF
+
+[Turnip - Max HP]
+8007022E 03E7
+
+[Turnip - Max M.RES]
+30070235 00FF
+
+[Turnip - Max MAG]
+30070234 00FF
+
+[Turnip - Max RES]
+30070231 00FF
+
+[Turnip - Max Stamina Recovery]
+80070236 FFFF
+
+[Turnip - Max STR]
+30070230 00FF
+
+[Van - Infinite HP]
+80070930 03E7
+
+[Van - Max ACC]
+30070892 00FF
+
+[Van - Max AGL]
+30070893 00FF
+
+[Van - Max HP]
+8007088E 03E7
+
+[Van - Max M.RES]
+30070895 00FF
+
+[Van - Max MAG]
+30070894 00FF
+
+[Van - Max RES]
+30070891 00FF
+
+[Van - Max Stamina Recovery]
+80070896 FFFF
+
+[Van - Max STR]
+30070890 00FF
+
+[Zappa - Infinite HP]
+8006F7A8 03E7
+
+[Zappa - Max ACC]
+3006F70A 00FF
+
+[Zappa - Max AGL]
+3006F70B 00FF
+
+[Zappa - Max HP]
+8006F706 03E7
+
+[Zappa - Max M.RES]
+3006F70D 00FF
+
+[Zappa - Max MAG]
+3006F70C 00FF
+
+[Zappa - Max RES]
+3006F709 00FF
+
+[Zappa - Max Stamina Recovery]
+8006F70E FFFF
+
+[Zappa - Max STR]
+3006F708 00FF
+
+[Zoah - Infinite HP]
+8006F2E0 03E7
+
+[Zoah - Max ACC]
+3006F242 00FF
+
+[Zoah - Max AGL]
+3006F243 00FF
+
+[Zoah - Max HP]
+8006F23E 03E7
+
+[Zoah - Max M.RES]
+3006F245 00FF
+
+[Zoah - Max MAG]
+3006F244 00FF
+
+[Zoah - Max RES]
+3006F241 00FF
+
+[Zoah - Max Stamina Recovery]
+8006F246 FFFF
+
+[Zoah - Max STR]
+3006F240 00FF
+
+[Always Have 99% Hit % (Cheat Device 2.2 or Higher Needed)]
+D006EBC0 0001
+300DB066 0063
+D006EBC0 0001
+300DB068 0063
+D006EBC0 0001
+300DB06A 0063
+
+[Dreamer's Sarong Equipped (Cheat Device 2.2 or Higher Needed)]
+50002CCC 0000
+8006EBEE 00FE
+
+[Elemental Attacks Heal - Character 1 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB12C FFFF
+
+[Elemental Attacks Heal - Character 2 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB564 FFFF
+
+[Elemental Attacks Heal-Character 3 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB99C FFFF
+
+[Infinite Health - Character 1 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB130 03E7
+
+[Infinite Health - Character 2 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB568 03E7
+
+[Infinite Health - Character 3 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB9A0 03E7
+
+[Infinite Stamina (Cheat Device 2.2 or Higher Needed)]
+D00D0D56 A662
+800D0D56 2400
+D00D0E7E A662
+800D0E7E 2400
+
+[Infinite Stamina - Character 1 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB216 0046
+
+[Infinite Stamina - Character 2 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB64E 0046
+
+[Infinite Stamina - Character 3 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DBA86 0046
+
+[Level 8 Elements - Character 1 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB1E6 0007
+
+[Level 8 Elements - Character 2 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB61E 0007
+
+[Level 8 Elements - Character 3 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DBA56 0007
+
+[Max ACC & AGL (Cheat Device 2.2 or Higher Needed)]
+50002CCC 0000
+8006EBE2 FFFF
+
+[Max MAG & M.RES (Cheat Device 2.2 or Higher Needed)]
+50002CCC 0000
+8006EBE4 FFFF
+
+[Max STR & RES (Cheat Device 2.2 or Higher Needed)]
+50002CCC 0000
+8006EBE0 FFFF
+
+[Normal Status - Character 1 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB12A 0000
+D10DB568 2C03
+800DB228 0000
+
+[Normal Status - Character 2 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB562 0000
+D10DB568 2C03
+800DB660 0000
+
+[Normal Status - Character 3 (Cheat Device 2.2 or Higher Needed)]
+D10DB568 2C03
+800DB99A 0000
+D10DB568 2C03
+800DBA98 0000
+
+[Prism Helmet Equipped (Cheat Device 2.2 or Higher Needed)]
+50002CCC 0000
+8006EBEC 00C7
+
+[Prism Mail Equipped (Cheat Device 2.2 or Higher Needed)]
+50002CCC 0000
+8006EBEA 009B
+
+[Star Fragment Equipped (Cheat Device 2.2 or Higher Needed)]
+50002CCC 0000
+8006EBEE 00FD
+
+[Forms - Transform To Angel Form - Blue Element]
+800712B6 00FF
+
+[Forms - Transform To Angel Form - Green Element]
+800712AC 00FF
+
+[Forms - Transform To Angel Form - White Element]
+800712AE 00FF
+
+[Forms - Transform To ArchAngel Form - Blue Element]
+800712B6 01FF
+
+[Forms - Transform To ArchAngel Form - Green Element]
+800712AC 01FF
+
+[Forms - Transform To ArchAngel Form - White Element]
+800712AE 01FF
+
+[Forms - Transform To ArchDevil Form - Black Element]
+800712B0 01FF
+
+[Forms - Transform To ArchDevil Form - Red Element]
+800712B2 01FF
+
+[Forms - Transform To ArchDevil Form - Yellow Element]
+800712B4 01FF
+
+[Forms - Transform To ArchType Form - Black Element]
+800712B0 00FF
+
+[Forms - Transform To ArchType Form - Red Element]
+800712B2 00FF
+
+[Forms - Transform To ArchType Form - Yellow Element]
+800712B4 00FF
+
+[In Battle - Infinite HP All Characters]
+800D1680 1F20
+
+[Max Element - Slot 1]
+300718E0 0063
+
+[Max Element - Slot 10]
+300718E9 0063
+
+[Max Element - Slot 100]
+30071943 0063
+
+[Max Element - Slot 101]
+30071944 0063
+
+[Max Element - Slot 102]
+30071945 0063
+
+[Max Element - Slot 103]
+30071946 0063
+
+[Max Element - Slot 104]
+30071947 0063
+
+[Max Element - Slot 105]
+30071948 0063
+
+[Max Element - Slot 106]
+30071949 0063
+
+[Max Element - Slot 107]
+3007194A 0063
+
+[Max Element - Slot 108]
+3007194B 0063
+
+[Max Element - Slot 109]
+3007194C 0063
+
+[Max Element - Slot 11]
+300718EA 0063
+
+[Max Element - Slot 110]
+3007194D 0063
+
+[Max Element - Slot 111]
+3007194E 0063
+
+[Max Element - Slot 112]
+3007194F 0063
+
+[Max Element - Slot 113]
+30071950 0063
+
+[Max Element - Slot 114]
+30071951 0063
+
+[Max Element - Slot 115]
+30071952 0063
+
+[Max Element - Slot 116]
+30071953 0063
+
+[Max Element - Slot 117]
+30071954 0063
+
+[Max Element - Slot 118]
+30071955 0063
+
+[Max Element - Slot 119]
+30071956 0063
+
+[Max Element - Slot 12]
+300718EB 0063
+
+[Max Element - Slot 120]
+30071957 0063
+
+[Max Element - Slot 121]
+30071958 0063
+
+[Max Element - Slot 122]
+30071959 0063
+
+[Max Element - Slot 123]
+3007195A 0063
+
+[Max Element - Slot 124]
+3007195B 0063
+
+[Max Element - Slot 125]
+3007195C 0063
+
+[Max Element - Slot 126]
+3007195D 0063
+
+[Max Element - Slot 127]
+3007195E 0063
+
+[Max Element - Slot 128]
+3007195F 0063
+
+[Max Element - Slot 129]
+30071960 0063
+
+[Max Element - Slot 13]
+300718EC 0063
+
+[Max Element - Slot 130]
+30071961 0063
+
+[Max Element - Slot 131]
+30071962 0063
+
+[Max Element - Slot 132]
+30071963 0063
+
+[Max Element - Slot 133]
+30071964 0063
+
+[Max Element - Slot 134]
+30071965 0063
+
+[Max Element - Slot 135]
+30071966 0063
+
+[Max Element - Slot 136]
+30071967 0063
+
+[Max Element - Slot 137]
+30071968 0063
+
+[Max Element - Slot 138]
+30071969 0063
+
+[Max Element - Slot 139]
+3007196A 0063
+
+[Max Element - Slot 14]
+300718ED 0063
+
+[Max Element - Slot 140]
+3007196B 0063
+
+[Max Element - Slot 141]
+3007196C 0063
+
+[Max Element - Slot 142]
+3007196D 0063
+
+[Max Element - Slot 143]
+3007196E 0063
+
+[Max Element - Slot 144]
+3007196F 0063
+
+[Max Element - Slot 145]
+30071970 0063
+
+[Max Element - Slot 146]
+30071971 0063
+
+[Max Element - Slot 147]
+30071972 0063
+
+[Max Element - Slot 148]
+30071973 0063
+
+[Max Element - Slot 149]
+30071974 0063
+
+[Max Element - Slot 15]
+300718EE 0063
+
+[Max Element - Slot 150]
+30071975 0063
+
+[Max Element - Slot 151]
+30071976 0063
+
+[Max Element - Slot 152]
+30071977 0063
+
+[Max Element - Slot 153]
+30071978 0063
+
+[Max Element - Slot 154]
+30071979 0063
+
+[Max Element - Slot 155]
+3007197A 0063
+
+[Max Element - Slot 156]
+3007197B 0063
+
+[Max Element - Slot 157]
+3007197C 0063
+
+[Max Element - Slot 158]
+3007197D 0063
+
+[Max Element - Slot 159]
+3007197E 0063
+
+[Max Element - Slot 16]
+300718EF 0063
+
+[Max Element - Slot 160]
+3007197F 0063
+
+[Max Element - Slot 161]
+30071980 0063
+
+[Max Element - Slot 162]
+30071981 0063
+
+[Max Element - Slot 163]
+30071982 0063
+
+[Max Element - Slot 164]
+30071983 0063
+
+[Max Element - Slot 165]
+30071984 0063
+
+[Max Element - Slot 166]
+30071985 0063
+
+[Max Element - Slot 167]
+30071986 0063
+
+[Max Element - Slot 168]
+30071987 0063
+
+[Max Element - Slot 169]
+30071988 0063
+
+[Max Element - Slot 17]
+300718F0 0063
+
+[Max Element - Slot 170]
+30071989 0063
+
+[Max Element - Slot 171]
+3007198A 0063
+
+[Max Element - Slot 172]
+3007198B 0063
+
+[Max Element - Slot 173]
+3007198C 0063
+
+[Max Element - Slot 174]
+3007198D 0063
+
+[Max Element - Slot 175]
+3007198E 0063
+
+[Max Element - Slot 176]
+3007198F 0063
+
+[Max Element - Slot 177]
+30071990 0063
+
+[Max Element - Slot 178]
+30071991 0063
+
+[Max Element - Slot 179]
+30071992 0063
+
+[Max Element - Slot 18]
+300718F1 0063
+
+[Max Element - Slot 180]
+30071993 0063
+
+[Max Element - Slot 181]
+30071994 0063
+
+[Max Element - Slot 182]
+30071995 0063
+
+[Max Element - Slot 183]
+30071996 0063
+
+[Max Element - Slot 184]
+30071997 0063
+
+[Max Element - Slot 185]
+30071998 0063
+
+[Max Element - Slot 186]
+30071999 0063
+
+[Max Element - Slot 187]
+3007199A 0063
+
+[Max Element - Slot 188]
+3007199B 0063
+
+[Max Element - Slot 189]
+3007199C 0063
+
+[Max Element - Slot 19]
+300718F2 0063
+
+[Max Element - Slot 190]
+3007199D 0063
+
+[Max Element - Slot 191]
+3007199E 0063
+
+[Max Element - Slot 192]
+3007199F 0063
+
+[Max Element - Slot 2]
+300718E1 0063
+
+[Max Element - Slot 20]
+300718F3 0063
+
+[Max Element - Slot 21]
+300718F4 0063
+
+[Max Element - Slot 22]
+300718F5 0063
+
+[Max Element - Slot 23]
+300718F6 0063
+
+[Max Element - Slot 24]
+300718F7 0063
+
+[Max Element - Slot 25]
+300718F8 0063
+
+[Max Element - Slot 26]
+300718F9 0063
+
+[Max Element - Slot 27]
+300718FA 0063
+
+[Max Element - Slot 28]
+300718FB 0063
+
+[Max Element - Slot 29]
+300718FC 0063
+
+[Max Element - Slot 3]
+300718E2 0063
+
+[Max Element - Slot 30]
+300718FD 0063
+
+[Max Element - Slot 31]
+300718FE 0063
+
+[Max Element - Slot 32]
+300718FF 0063
+
+[Max Element - Slot 33]
+30071900 0063
+
+[Max Element - Slot 34]
+30071901 0063
+
+[Max Element - Slot 35]
+30071902 0063
+
+[Max Element - Slot 36]
+30071903 0063
+
+[Max Element - Slot 37]
+30071904 0063
+
+[Max Element - Slot 38]
+30071905 0063
+
+[Max Element - Slot 39]
+30071906 0063
+
+[Max Element - Slot 4]
+300718E3 0063
+
+[Max Element - Slot 40]
+30071907 0063
+
+[Max Element - Slot 41]
+30071908 0063
+
+[Max Element - Slot 42]
+30071909 0063
+
+[Max Element - Slot 43]
+3007190A 0063
+
+[Max Element - Slot 44]
+3007190B 0063
+
+[Max Element - Slot 45]
+3007190C 0063
+
+[Max Element - Slot 46]
+3007190D 0063
+
+[Max Element - Slot 47]
+3007190E 0063
+
+[Max Element - Slot 48]
+3007190F 0063
+
+[Max Element - Slot 49]
+30071910 0063
+
+[Max Element - Slot 5]
+300718E4 0063
+
+[Max Element - Slot 50]
+30071911 0063
+
+[Max Element - Slot 51]
+30071912 0063
+
+[Max Element - Slot 52]
+30071913 0063
+
+[Max Element - Slot 53]
+30071914 0063
+
+[Max Element - Slot 54]
+30071915 0063
+
+[Max Element - Slot 55]
+30071916 0063
+
+[Max Element - Slot 56]
+30071917 0063
+
+[Max Element - Slot 57]
+30071918 0063
+
+[Max Element - Slot 58]
+30071919 0063
+
+[Max Element - Slot 59]
+3007191A 0063
+
+[Max Element - Slot 6]
+300718E5 0063
+
+[Max Element - Slot 60]
+3007191B 0063
+
+[Max Element - Slot 61]
+3007191C 0063
+
+[Max Element - Slot 62]
+3007191D 0063
+
+[Max Element - Slot 63]
+3007191E 0063
+
+[Max Element - Slot 64]
+3007191F 0063
+
+[Max Element - Slot 65]
+30071920 0063
+
+[Max Element - Slot 66]
+30071921 0063
+
+[Max Element - Slot 67]
+30071922 0063
+
+[Max Element - Slot 68]
+30071923 0063
+
+[Max Element - Slot 69]
+30071924 0063
+
+[Max Element - Slot 7]
+300718E6 0063
+
+[Max Element - Slot 70]
+30071925 0063
+
+[Max Element - Slot 71]
+30071926 0063
+
+[Max Element - Slot 72]
+30071927 0063
+
+[Max Element - Slot 73]
+30071928 0063
+
+[Max Element - Slot 74]
+30071929 0063
+
+[Max Element - Slot 75]
+3007192A 0063
+
+[Max Element - Slot 76]
+3007192B 0063
+
+[Max Element - Slot 77]
+3007192C 0063
+
+[Max Element - Slot 78]
+3007192D 0063
+
+[Max Element - Slot 79]
+3007192E 0063
+
+[Max Element - Slot 8]
+300718E7 0063
+
+[Max Element - Slot 80]
+3007192F 0063
+
+[Max Element - Slot 81]
+30071930 0063
+
+[Max Element - Slot 82]
+30071931 0063
+
+[Max Element - Slot 83]
+30071932 0063
+
+[Max Element - Slot 84]
+30071933 0063
+
+[Max Element - Slot 85]
+30071934 0063
+
+[Max Element - Slot 86]
+30071935 0063
+
+[Max Element - Slot 87]
+30071936 0063
+
+[Max Element - Slot 88]
+30071937 0063
+
+[Max Element - Slot 89]
+30071938 0063
+
+[Max Element - Slot 9]
+300718E8 0063
+
+[Max Element - Slot 90]
+30071939 0063
+
+[Max Element - Slot 91]
+3007193A 0063
+
+[Max Element - Slot 92]
+3007193B 0063
+
+[Max Element - Slot 93]
+3007193C 0063
+
+[Max Element - Slot 94]
+3007193D 0063
+
+[Max Element - Slot 95]
+3007193E 0063
+
+[Max Element - Slot 96]
+3007193F 0063
+
+[Max Element - Slot 97]
+30071940 0063
+
+[Max Element - Slot 98]
+30071941 0063
+
+[Max Element - Slot 99]
+30071942 0063
+
+[Max Equipment - Slot 1]
+300715E0 0063
+
+[Max Equipment - Slot 10]
+300715E9 0063
+
+[Max Equipment - Slot 100]
+30071643 0063
+
+[Max Equipment - Slot 101]
+30071644 0063
+
+[Max Equipment - Slot 102]
+30071645 0063
+
+[Max Equipment - Slot 103]
+30071646 0063
+
+[Max Equipment - Slot 104]
+30071647 0063
+
+[Max Equipment - Slot 105]
+30071648 0063
+
+[Max Equipment - Slot 106]
+30071649 0063
+
+[Max Equipment - Slot 107]
+3007164A 0063
+
+[Max Equipment - Slot 108]
+3007164B 0063
+
+[Max Equipment - Slot 109]
+3007164C 0063
+
+[Max Equipment - Slot 11]
+300715EA 0063
+
+[Max Equipment - Slot 110]
+3007164D 0063
+
+[Max Equipment - Slot 111]
+3007164E 0063
+
+[Max Equipment - Slot 112]
+3007164F 0063
+
+[Max Equipment - Slot 113]
+30071650 0063
+
+[Max Equipment - Slot 114]
+30071651 0063
+
+[Max Equipment - Slot 115]
+30071652 0063
+
+[Max Equipment - Slot 116]
+30071653 0063
+
+[Max Equipment - Slot 117]
+30071654 0063
+
+[Max Equipment - Slot 118]
+30071655 0063
+
+[Max Equipment - Slot 119]
+30071656 0063
+
+[Max Equipment - Slot 12]
+300715EB 0063
+
+[Max Equipment - Slot 120]
+30071657 0063
+
+[Max Equipment - Slot 121]
+30071658 0063
+
+[Max Equipment - Slot 122]
+30071659 0063
+
+[Max Equipment - Slot 123]
+3007165A 0063
+
+[Max Equipment - Slot 124]
+3007165B 0063
+
+[Max Equipment - Slot 125]
+3007165C 0063
+
+[Max Equipment - Slot 126]
+3007165D 0063
+
+[Max Equipment - Slot 127]
+3007165E 0063
+
+[Max Equipment - Slot 128]
+3007165F 0063
+
+[Max Equipment - Slot 129]
+30071660 0063
+
+[Max Equipment - Slot 13]
+300715EC 0063
+
+[Max Equipment - Slot 130]
+30071661 0063
+
+[Max Equipment - Slot 131]
+30071662 0063
+
+[Max Equipment - Slot 132]
+30071663 0063
+
+[Max Equipment - Slot 133]
+30071664 0063
+
+[Max Equipment - Slot 134]
+30071665 0063
+
+[Max Equipment - Slot 135]
+30071666 0063
+
+[Max Equipment - Slot 136]
+30071667 0063
+
+[Max Equipment - Slot 137]
+30071668 0063
+
+[Max Equipment - Slot 138]
+30071669 0063
+
+[Max Equipment - Slot 139]
+3007166A 0063
+
+[Max Equipment - Slot 14]
+300715ED 0063
+
+[Max Equipment - Slot 140]
+3007166B 0063
+
+[Max Equipment - Slot 141]
+3007166C 0063
+
+[Max Equipment - Slot 142]
+3007166D 0063
+
+[Max Equipment - Slot 143]
+3007166E 0063
+
+[Max Equipment - Slot 144]
+3007166F 0063
+
+[Max Equipment - Slot 145]
+30071670 0063
+
+[Max Equipment - Slot 146]
+30071671 0063
+
+[Max Equipment - Slot 147]
+30071672 0063
+
+[Max Equipment - Slot 148]
+30071673 0063
+
+[Max Equipment - Slot 149]
+30071674 0063
+
+[Max Equipment - Slot 15]
+300715EE 0063
+
+[Max Equipment - Slot 150]
+30071675 0063
+
+[Max Equipment - Slot 151]
+30071676 0063
+
+[Max Equipment - Slot 152]
+30071677 0063
+
+[Max Equipment - Slot 153]
+30071678 0063
+
+[Max Equipment - Slot 154]
+30071679 0063
+
+[Max Equipment - Slot 155]
+3007167A 0063
+
+[Max Equipment - Slot 156]
+3007167B 0063
+
+[Max Equipment - Slot 157]
+3007167C 0063
+
+[Max Equipment - Slot 158]
+3007167D 0063
+
+[Max Equipment - Slot 159]
+3007167E 0063
+
+[Max Equipment - Slot 16]
+300715EF 0063
+
+[Max Equipment - Slot 160]
+3007167F 0063
+
+[Max Equipment - Slot 161]
+30071680 0063
+
+[Max Equipment - Slot 162]
+30071681 0063
+
+[Max Equipment - Slot 163]
+30071682 0063
+
+[Max Equipment - Slot 164]
+30071683 0063
+
+[Max Equipment - Slot 165]
+30071684 0063
+
+[Max Equipment - Slot 166]
+30071685 0063
+
+[Max Equipment - Slot 167]
+30071686 0063
+
+[Max Equipment - Slot 168]
+30071687 0063
+
+[Max Equipment - Slot 169]
+30071688 0063
+
+[Max Equipment - Slot 17]
+300715F0 0063
+
+[Max Equipment - Slot 170]
+30071689 0063
+
+[Max Equipment - Slot 171]
+3007168A 0063
+
+[Max Equipment - Slot 172]
+3007168B 0063
+
+[Max Equipment - Slot 173]
+3007168C 0063
+
+[Max Equipment - Slot 174]
+3007168D 0063
+
+[Max Equipment - Slot 175]
+3007168E 0063
+
+[Max Equipment - Slot 176]
+3007168F 0063
+
+[Max Equipment - Slot 177]
+30071690 0063
+
+[Max Equipment - Slot 178]
+30071691 0063
+
+[Max Equipment - Slot 179]
+30071692 0063
+
+[Max Equipment - Slot 18]
+300715F1 0063
+
+[Max Equipment - Slot 180]
+30071693 0063
+
+[Max Equipment - Slot 181]
+30071694 0063
+
+[Max Equipment - Slot 182]
+30071695 0063
+
+[Max Equipment - Slot 183]
+30071696 0063
+
+[Max Equipment - Slot 184]
+30071697 0063
+
+[Max Equipment - Slot 185]
+30071698 0063
+
+[Max Equipment - Slot 186]
+30071699 0063
+
+[Max Equipment - Slot 187]
+3007169A 0063
+
+[Max Equipment - Slot 188]
+3007169B 0063
+
+[Max Equipment - Slot 189]
+3007169C 0063
+
+[Max Equipment - Slot 19]
+300715F2 0063
+
+[Max Equipment - Slot 190]
+3007169D 0063
+
+[Max Equipment - Slot 191]
+3007169E 0063
+
+[Max Equipment - Slot 192]
+3007169F 0063
+
+[Max Equipment - Slot 193]
+300716A0 0063
+
+[Max Equipment - Slot 194]
+300716A1 0063
+
+[Max Equipment - Slot 195]
+300716A2 0063
+
+[Max Equipment - Slot 196]
+300716A3 0063
+
+[Max Equipment - Slot 197]
+300716A4 0063
+
+[Max Equipment - Slot 198]
+300716A5 0063
+
+[Max Equipment - Slot 199]
+300716A6 0063
+
+[Max Equipment - Slot 2]
+300715E1 0063
+
+[Max Equipment - Slot 20]
+300715F3 0063
+
+[Max Equipment - Slot 200]
+300716A7 0063
+
+[Max Equipment - Slot 201]
+300716A8 0063
+
+[Max Equipment - Slot 202]
+300716A9 0063
+
+[Max Equipment - Slot 203]
+300716AA 0063
+
+[Max Equipment - Slot 204]
+300716AB 0063
+
+[Max Equipment - Slot 205]
+300716AC 0063
+
+[Max Equipment - Slot 206]
+300716AD 0063
+
+[Max Equipment - Slot 207]
+300716AE 0063
+
+[Max Equipment - Slot 208]
+300716AF 0063
+
+[Max Equipment - Slot 209]
+300716B0 0063
+
+[Max Equipment - Slot 21]
+300715F4 0063
+
+[Max Equipment - Slot 210]
+300716B1 0063
+
+[Max Equipment - Slot 211]
+300716B2 0063
+
+[Max Equipment - Slot 212]
+300716B3 0063
+
+[Max Equipment - Slot 213]
+300716B4 0063
+
+[Max Equipment - Slot 214]
+300716B5 0063
+
+[Max Equipment - Slot 215]
+300716B6 0063
+
+[Max Equipment - Slot 216]
+300716B7 0063
+
+[Max Equipment - Slot 217]
+300716B8 0063
+
+[Max Equipment - Slot 218]
+300716B9 0063
+
+[Max Equipment - Slot 219]
+300716BA 0063
+
+[Max Equipment - Slot 22]
+300715F5 0063
+
+[Max Equipment - Slot 220]
+300716BB 0063
+
+[Max Equipment - Slot 221]
+300716BC 0063
+
+[Max Equipment - Slot 222]
+300716BD 0063
+
+[Max Equipment - Slot 223]
+300716BE 0063
+
+[Max Equipment - Slot 224]
+300716BF 0063
+
+[Max Equipment - Slot 225]
+300716C0 0063
+
+[Max Equipment - Slot 226]
+300716C1 0063
+
+[Max Equipment - Slot 227]
+300716C2 0063
+
+[Max Equipment - Slot 228]
+300716C3 0063
+
+[Max Equipment - Slot 229]
+300716C4 0063
+
+[Max Equipment - Slot 23]
+300715F6 0063
+
+[Max Equipment - Slot 230]
+300716C5 0063
+
+[Max Equipment - Slot 231]
+300716C6 0063
+
+[Max Equipment - Slot 232]
+300716C7 0063
+
+[Max Equipment - Slot 233]
+300716C8 0063
+
+[Max Equipment - Slot 234]
+300716C9 0063
+
+[Max Equipment - Slot 235]
+300716CA 0063
+
+[Max Equipment - Slot 236]
+300716CB 0063
+
+[Max Equipment - Slot 237]
+300716CC 0063
+
+[Max Equipment - Slot 238]
+300716CD 0063
+
+[Max Equipment - Slot 239]
+300716CE 0063
+
+[Max Equipment - Slot 24]
+300715F7 0063
+
+[Max Equipment - Slot 240]
+300716CF 0063
+
+[Max Equipment - Slot 241]
+300716D0 0063
+
+[Max Equipment - Slot 242]
+300716D1 0063
+
+[Max Equipment - Slot 243]
+300716D2 0063
+
+[Max Equipment - Slot 244]
+300716D3 0063
+
+[Max Equipment - Slot 245]
+300716D4 0063
+
+[Max Equipment - Slot 246]
+300716D5 0063
+
+[Max Equipment - Slot 247]
+300716D6 0063
+
+[Max Equipment - Slot 248]
+300716D7 0063
+
+[Max Equipment - Slot 249]
+300716D8 0063
+
+[Max Equipment - Slot 25]
+300715F8 0063
+
+[Max Equipment - Slot 250]
+300716D9 0063
+
+[Max Equipment - Slot 251]
+300716DA 0063
+
+[Max Equipment - Slot 252]
+300716DB 0063
+
+[Max Equipment - Slot 253]
+300716DC 0063
+
+[Max Equipment - Slot 254]
+300716DD 0063
+
+[Max Equipment - Slot 255]
+300716DE 0063
+
+[Max Equipment - Slot 256]
+300716DF 0063
+
+[Max Equipment - Slot 257]
+300716E0 0063
+
+[Max Equipment - Slot 258]
+300716E1 0063
+
+[Max Equipment - Slot 259]
+300716E2 0063
+
+[Max Equipment - Slot 26]
+300715F9 0063
+
+[Max Equipment - Slot 260]
+300716E3 0063
+
+[Max Equipment - Slot 261]
+300716E4 0063
+
+[Max Equipment - Slot 262]
+300716E5 0063
+
+[Max Equipment - Slot 263]
+300716E6 0063
+
+[Max Equipment - Slot 264]
+300716E7 0063
+
+[Max Equipment - Slot 265]
+300716E8 0063
+
+[Max Equipment - Slot 266]
+300716E9 0063
+
+[Max Equipment - Slot 267]
+300716EA 0063
+
+[Max Equipment - Slot 268]
+300716EB 0063
+
+[Max Equipment - Slot 269]
+300716EC 0063
+
+[Max Equipment - Slot 27]
+300715FA 0063
+
+[Max Equipment - Slot 270]
+300716ED 0063
+
+[Max Equipment - Slot 271]
+300716EE 0063
+
+[Max Equipment - Slot 272]
+300716EF 0063
+
+[Max Equipment - Slot 273]
+300716F0 0063
+
+[Max Equipment - Slot 274]
+300716F1 0063
+
+[Max Equipment - Slot 275]
+300716F2 0063
+
+[Max Equipment - Slot 276]
+300716F3 0063
+
+[Max Equipment - Slot 277]
+300716F4 0063
+
+[Max Equipment - Slot 278]
+300716F5 0063
+
+[Max Equipment - Slot 279]
+300716F6 0063
+
+[Max Equipment - Slot 28]
+300715FB 0063
+
+[Max Equipment - Slot 280]
+300716F7 0063
+
+[Max Equipment - Slot 281]
+300716F8 0063
+
+[Max Equipment - Slot 282]
+300716F9 0063
+
+[Max Equipment - Slot 283]
+300716FA 0063
+
+[Max Equipment - Slot 284]
+300716FB 0063
+
+[Max Equipment - Slot 285]
+300716FC 0063
+
+[Max Equipment - Slot 286]
+300716FD 0063
+
+[Max Equipment - Slot 287]
+300716FE 0063
+
+[Max Equipment - Slot 288]
+300716FF 0063
+
+[Max Equipment - Slot 289]
+30071700 0063
+
+[Max Equipment - Slot 29]
+300715FC 0063
+
+[Max Equipment - Slot 290]
+30071701 0063
+
+[Max Equipment - Slot 291]
+30071702 0063
+
+[Max Equipment - Slot 292]
+30071703 0063
+
+[Max Equipment - Slot 293]
+30071704 0063
+
+[Max Equipment - Slot 294]
+30071705 0063
+
+[Max Equipment - Slot 295]
+30071706 0063
+
+[Max Equipment - Slot 296]
+30071707 0063
+
+[Max Equipment - Slot 297]
+30071708 0063
+
+[Max Equipment - Slot 298]
+30071709 0063
+
+[Max Equipment - Slot 299]
+3007170A 0063
+
+[Max Equipment - Slot 3]
+300715E2 0063
+
+[Max Equipment - Slot 30]
+300715FD 0063
+
+[Max Equipment - Slot 300]
+3007170B 0063
+
+[Max Equipment - Slot 301]
+3007170C 0063
+
+[Max Equipment - Slot 302]
+3007170D 0063
+
+[Max Equipment - Slot 303]
+3007170E 0063
+
+[Max Equipment - Slot 304]
+3007170F 0063
+
+[Max Equipment - Slot 305]
+30071710 0063
+
+[Max Equipment - Slot 306]
+30071711 0063
+
+[Max Equipment - Slot 307]
+30071712 0063
+
+[Max Equipment - Slot 308]
+30071713 0063
+
+[Max Equipment - Slot 309]
+30071714 0063
+
+[Max Equipment - Slot 31]
+300715FE 0063
+
+[Max Equipment - Slot 310]
+30071715 0063
+
+[Max Equipment - Slot 311]
+30071716 0063
+
+[Max Equipment - Slot 312]
+30071717 0063
+
+[Max Equipment - Slot 313]
+30071718 0063
+
+[Max Equipment - Slot 314]
+30071719 0063
+
+[Max Equipment - Slot 315]
+3007171A 0063
+
+[Max Equipment - Slot 316]
+3007171B 0063
+
+[Max Equipment - Slot 317]
+3007171C 0063
+
+[Max Equipment - Slot 318]
+3007171D 0063
+
+[Max Equipment - Slot 319]
+3007171E 0063
+
+[Max Equipment - Slot 32]
+300715FF 0063
+
+[Max Equipment - Slot 320]
+3007171F 0063
+
+[Max Equipment - Slot 321]
+30071720 0063
+
+[Max Equipment - Slot 322]
+30071721 0063
+
+[Max Equipment - Slot 323]
+30071722 0063
+
+[Max Equipment - Slot 324]
+30071723 0063
+
+[Max Equipment - Slot 325]
+30071724 0063
+
+[Max Equipment - Slot 326]
+30071725 0063
+
+[Max Equipment - Slot 327]
+30071726 0063
+
+[Max Equipment - Slot 328]
+30071727 0063
+
+[Max Equipment - Slot 329]
+30071728 0063
+
+[Max Equipment - Slot 33]
+30071600 0063
+
+[Max Equipment - Slot 330]
+30071729 0063
+
+[Max Equipment - Slot 331]
+3007172A 0063
+
+[Max Equipment - Slot 332]
+3007172B 0063
+
+[Max Equipment - Slot 333]
+3007172C 0063
+
+[Max Equipment - Slot 334]
+3007172D 0063
+
+[Max Equipment - Slot 335]
+3007172E 0063
+
+[Max Equipment - Slot 336]
+3007172F 0063
+
+[Max Equipment - Slot 337]
+30071730 0063
+
+[Max Equipment - Slot 338]
+30071731 0063
+
+[Max Equipment - Slot 339]
+30071732 0063
+
+[Max Equipment - Slot 34]
+30071601 0063
+
+[Max Equipment - Slot 340]
+30071733 0063
+
+[Max Equipment - Slot 341]
+30071734 0063
+
+[Max Equipment - Slot 342]
+30071735 0063
+
+[Max Equipment - Slot 343]
+30071736 0063
+
+[Max Equipment - Slot 344]
+30071737 0063
+
+[Max Equipment - Slot 345]
+30071738 0063
+
+[Max Equipment - Slot 346]
+30071739 0063
+
+[Max Equipment - Slot 347]
+3007173A 0063
+
+[Max Equipment - Slot 348]
+3007173B 0063
+
+[Max Equipment - Slot 349]
+3007173C 0063
+
+[Max Equipment - Slot 35]
+30071602 0063
+
+[Max Equipment - Slot 350]
+3007173D 0063
+
+[Max Equipment - Slot 351]
+3007173E 0063
+
+[Max Equipment - Slot 352]
+3007173F 0063
+
+[Max Equipment - Slot 353]
+30071740 0063
+
+[Max Equipment - Slot 354]
+30071741 0063
+
+[Max Equipment - Slot 355]
+30071742 0063
+
+[Max Equipment - Slot 356]
+30071743 0063
+
+[Max Equipment - Slot 357]
+30071744 0063
+
+[Max Equipment - Slot 358]
+30071745 0063
+
+[Max Equipment - Slot 359]
+30071746 0063
+
+[Max Equipment - Slot 36]
+30071603 0063
+
+[Max Equipment - Slot 360]
+30071747 0063
+
+[Max Equipment - Slot 361]
+30071748 0063
+
+[Max Equipment - Slot 362]
+30071749 0063
+
+[Max Equipment - Slot 363]
+3007174A 0063
+
+[Max Equipment - Slot 364]
+3007174B 0063
+
+[Max Equipment - Slot 365]
+3007174C 0063
+
+[Max Equipment - Slot 366]
+3007174D 0063
+
+[Max Equipment - Slot 367]
+3007174E 0063
+
+[Max Equipment - Slot 368]
+3007174F 0063
+
+[Max Equipment - Slot 369]
+30071750 0063
+
+[Max Equipment - Slot 37]
+30071604 0063
+
+[Max Equipment - Slot 370]
+30071751 0063
+
+[Max Equipment - Slot 371]
+30071752 0063
+
+[Max Equipment - Slot 372]
+30071753 0063
+
+[Max Equipment - Slot 373]
+30071754 0063
+
+[Max Equipment - Slot 374]
+30071755 0063
+
+[Max Equipment - Slot 375]
+30071756 0063
+
+[Max Equipment - Slot 376]
+30071757 0063
+
+[Max Equipment - Slot 377]
+30071758 0063
+
+[Max Equipment - Slot 378]
+30071759 0063
+
+[Max Equipment - Slot 379]
+3007175A 0063
+
+[Max Equipment - Slot 38]
+30071605 0063
+
+[Max Equipment - Slot 380]
+3007175B 0063
+
+[Max Equipment - Slot 381]
+3007175C 0063
+
+[Max Equipment - Slot 382]
+3007175D 0063
+
+[Max Equipment - Slot 383]
+3007175E 0063
+
+[Max Equipment - Slot 384]
+3007175F 0063
+
+[Max Equipment - Slot 39]
+30071606 0063
+
+[Max Equipment - Slot 4]
+300715E3 0063
+
+[Max Equipment - Slot 40]
+30071607 0063
+
+[Max Equipment - Slot 41]
+30071608 0063
+
+[Max Equipment - Slot 42]
+30071609 0063
+
+[Max Equipment - Slot 43]
+3007160A 0063
+
+[Max Equipment - Slot 44]
+3007160B 0063
+
+[Max Equipment - Slot 45]
+3007160C 0063
+
+[Max Equipment - Slot 46]
+3007160D 0063
+
+[Max Equipment - Slot 47]
+3007160E 0063
+
+[Max Equipment - Slot 48]
+3007160F 0063
+
+[Max Equipment - Slot 49]
+30071610 0063
+
+[Max Equipment - Slot 5]
+300715E4 0063
+
+[Max Equipment - Slot 50]
+30071611 0063
+
+[Max Equipment - Slot 51]
+30071612 0063
+
+[Max Equipment - Slot 52]
+30071613 0063
+
+[Max Equipment - Slot 53]
+30071614 0063
+
+[Max Equipment - Slot 54]
+30071615 0063
+
+[Max Equipment - Slot 55]
+30071616 0063
+
+[Max Equipment - Slot 56]
+30071617 0063
+
+[Max Equipment - Slot 57]
+30071618 0063
+
+[Max Equipment - Slot 58]
+30071619 0063
+
+[Max Equipment - Slot 59]
+3007161A 0063
+
+[Max Equipment - Slot 6]
+300715E5 0063
+
+[Max Equipment - Slot 60]
+3007161B 0063
+
+[Max Equipment - Slot 61]
+3007161C 0063
+
+[Max Equipment - Slot 62]
+3007161D 0063
+
+[Max Equipment - Slot 63]
+3007161E 0063
+
+[Max Equipment - Slot 64]
+3007161F 0063
+
+[Max Equipment - Slot 65]
+30071620 0063
+
+[Max Equipment - Slot 66]
+30071621 0063
+
+[Max Equipment - Slot 67]
+30071622 0063
+
+[Max Equipment - Slot 68]
+30071623 0063
+
+[Max Equipment - Slot 69]
+30071624 0063
+
+[Max Equipment - Slot 7]
+300715E6 0063
+
+[Max Equipment - Slot 70]
+30071625 0063
+
+[Max Equipment - Slot 71]
+30071626 0063
+
+[Max Equipment - Slot 72]
+30071627 0063
+
+[Max Equipment - Slot 73]
+30071628 0063
+
+[Max Equipment - Slot 74]
+30071629 0063
+
+[Max Equipment - Slot 75]
+3007162A 0063
+
+[Max Equipment - Slot 76]
+3007162B 0063
+
+[Max Equipment - Slot 77]
+3007162C 0063
+
+[Max Equipment - Slot 78]
+3007162D 0063
+
+[Max Equipment - Slot 79]
+3007162E 0063
+
+[Max Equipment - Slot 8]
+300715E7 0063
+
+[Max Equipment - Slot 80]
+3007162F 0063
+
+[Max Equipment - Slot 81]
+30071630 0063
+
+[Max Equipment - Slot 82]
+30071631 0063
+
+[Max Equipment - Slot 83]
+30071632 0063
+
+[Max Equipment - Slot 84]
+30071633 0063
+
+[Max Equipment - Slot 85]
+30071634 0063
+
+[Max Equipment - Slot 86]
+30071635 0063
+
+[Max Equipment - Slot 87]
+30071636 0063
+
+[Max Equipment - Slot 88]
+30071637 0063
+
+[Max Equipment - Slot 89]
+30071638 0063
+
+[Max Equipment - Slot 9]
+300715E8 0063
+
+[Max Equipment - Slot 90]
+30071639 0063
+
+[Max Equipment - Slot 91]
+3007163A 0063
+
+[Max Equipment - Slot 92]
+3007163B 0063
+
+[Max Equipment - Slot 93]
+3007163C 0063
+
+[Max Equipment - Slot 94]
+3007163D 0063
+
+[Max Equipment - Slot 95]
+3007163E 0063
+
+[Max Equipment - Slot 96]
+3007163F 0063
+
+[Max Equipment - Slot 97]
+30071640 0063
+
+[Max Equipment - Slot 98]
+30071641 0063
+
+[Max Equipment - Slot 99]
+30071642 0063
+
+[All Attributes All Characters Max]
+50001502 0000
+801F4FE8 0063
+
+[Edited Doppelgang List]
+800712B8 0000
+800712BA FFFF
+800712BC FFFF
+800712BE FFFF
+800712C0 FFFF
+800712C2 FFFF
+800712C6 FFFF
+800712D0 FFFF
+
+[Enable All Characters]
+800719A0 FFFF
+800719A2 FFFF
+800719A4 FFFF
+
+[Gives All Your Characters 9999 HP]
+50002CCC 0000
+8006EBDE 270F
+50002CCC 0000
+8006EC80 270F
+
+[Have All Key Items]
+800712D8 FFFF
+800712DA FFFF
+800712DC FFFF
+800712DE 701F
+
+[Have Most Elements]
+5000C002 0001
+80071760 0001
+
+[Hyper Code]
+8007EE10 87F4
+
+[Infinite Dragon Feed]
+800E5BE8 0003
+
+[Infinite Element Stock]
+D00DD6BC FFFF
+800DD6BC 0000
+
+[Infinite Weapon/Armor/Forge Items]
+D00DDD74 FFFF
+800DDD74 0000
+
+[Max Gold]
+800719A8 E0FF
+800719AA 05F5
+
+[Max Stars]
+80071C74 0063
+80071C76 0063
+
+[No Fading (Everywere) + Fast Door Loading + Fast Menu Loading]
+D00E7026 800E
+800E3BD8 0000
+D00E7026 800E
+800E3BDA 0000
+D00E7026 800E
+800E3BE8 0000
+D00E7026 800E
+800E3BEA 0000
+D00E7026 800E
+800E3BF6 0000
+D00E7026 800E
+800E3BFA 0000
+D00E7026 800E
+800E3BFE 0000
+D00E7026 800E
+800E3D4C 0001
+D00E7026 800E
+800E224A 0306
+D00E7026 800E
+800E224C FCFC
+D00E7026 800E
+800E225A 0306
+D00E7026 800E
+800E225C FFFF
+D00E7026 800E
+800E6408 FFFF
+
+[Sage's Doppelgang List]
+800712B8 7A1E
+800712BA 8DBC
+800712BC 0FF1
+800712BE E3F8
+800712C0 E2DF
+800712C2 70E7
+800712C6 77FB
+800712D0 AC40
+
+[Save Anywhere (Alt)]
+D00E21F8 0001
+800E21F8 0000
+
+[Turn Field Effect Black (Press Select+L2)]
+D007E9F0 0101
+800DA970 0404
+D007E9F0 0101
+800DA972 0404
+D007E9F0 0101
+800DA974 0404
+D007E9F0 0101
+800DA976 0404
+D007E9F0 0101
+800DA978 0404
+D007E9F0 0101
+800DA97A 0404
+
+[Turn Field Effect Blue (Press Select+Triangle+R2+L2)]
+D007E9F0 0113
+800DA970 2020
+D007E9F0 0113
+800DA972 2020
+D007E9F0 0113
+800DA974 2020
+D007E9F0 0113
+800DA976 2020
+D007E9F0 0113
+800DA978 2020
+D007E9F0 0113
+800DA97A 2020
+
+[Turn Field Effect Green (Press Select+Triangle)]
+D007E9F0 0110
+800DA970 0101
+D007E9F0 0110
+800DA972 0101
+D007E9F0 0110
+800DA974 0101
+D007E9F0 0110
+800DA976 0101
+D007E9F0 0110
+800DA978 0101
+D007E9F0 0110
+800DA97A 0101
+
+[Turn Field Effect Red (Press Select+Triangle+R2)]
+D007E9F0 0112
+800DA970 0808
+D007E9F0 0112
+800DA972 0808
+D007E9F0 0112
+800DA974 0808
+D007E9F0 0112
+800DA976 0808
+D007E9F0 0112
+800DA978 0808
+D007E9F0 0112
+800DA97A 0808
+
+[Turn Field Effect White (Press Select+R2)]
+D007E9F0 0102
+800DA970 0202
+D007E9F0 0102
+800DA972 0202
+D007E9F0 0102
+800DA974 0202
+D007E9F0 0102
+800DA976 0202
+D007E9F0 0102
+800DA978 0202
+D007E9F0 0102
+800DA97A 0202
+
+[Turn Field Effect Yellow (Press Select+Triangle+L2)]
+D007E9F0 0111
+800DA970 1010
+D007E9F0 0111
+800DA972 1010
+D007E9F0 0111
+800DA974 1010
+D007E9F0 0111
+800DA976 1010
+D007E9F0 0111
+800DA978 1010
+D007E9F0 0111
+800DA97A 1010
+
+[Walk Thru Walls]
+D007E9F0 0101
+800AF066 2400
+D007E9F0 0104
+800AF066 0040
+
+[World Status On]
+800724E4 0001
+
+[Serge Knows All Omega Techs]
+8006EC1C 01E4
+8006EC1E 01E3
+8006EC20 01E0
+8006EC22 01E5
+8006EC24 01E2
+8006EC26 01E1
+
+[Skip dialog by holding X / Turbo X Code]
+8002BA5C 2C3E
+8002BA5E 0800
+8002BA60 0002
+8002BA62 9622
+8000B0F8 0011
+8000B0FA 02A0
+8000B0FC 0013
+8000B0FE 02C0
+8000B100 8001
+8000B102 3C15
+8000B104 B1A4
+8000B106 AEB7
+8000B108 BFFF
+8000B10A 2415
+8000B10C FFFF
+8000B10E 32B5
+8000B110 0002
+8000B112 12A2
+8000B114 0000
+8000B116 0000
+8000B118 2C52
+8000B11A 0800
+8000B11C 0000
+8000B11E 0000
+8000B120 8001
+8000B122 3C15
+8000B124 B1A0
+8000B126 82B7
+8000B128 0005
+8000B12A 12E0
+8000B12C 0001
+8000B12E 2AF7
+8000B130 4000
+8000B132 2456
+8000B134 8008
+8000B136 3C15
+8000B138 EAAA
+8000B13A AEB6
+8000B13C 0000
+8000B13E 26C2
+8000B140 8001
+8000B142 3C15
+8000B144 B1A0
+8000B146 A2B7
+8000B148 8001
+8000B14A 3C15
+8000B14C B1A4
+8000B14E 8EB7
+8000B150 A810
+8000B152 0000
+8000B154 B012
+8000B156 0000
+8000B158 0011
+8000B15A 0000
+8000B15C 0013
+8000B15E 0000
+8000B160 AE99
+8000B162 0800
+
+[Ultimate Lynx]
+3006EBF5 0031
+D006EBC0 0001
+300DB0A5 0033
+8006EC32 0099
+8006EC4C 0097
+8006EC5C 0098
+3006EBC9 0010
+
+[1-Hit Death (Enemies)]
+800DBDD8 0001
+800DC210 0001
+800DC648 0001
+800DCA80 0001
+
+[Press L2+R2 To Win Any Battle]
+D007E9F0 0003
+800DDF40 0007
+
+[Pip Transformations (All Savable) - Angel]
+300719AE 002B
+30070E39 002D
+80070E84 01E1
+
+[Pip Transformations (All Savable) - Angel/Devil Mix]
+300719AE 002B
+30070E39 002F
+80070E84 012A
+
+[Pip Transformations (All Savable) - Arch Angel]
+300719AE 002B
+30070E39 0030
+80070E84 012D
+
+[Pip Transformations (All Savable) - Arch Devil]
+300719AE 002B
+30070E39 002E
+30070E0D 0013
+80070E84 0127
+
+[Pip Transformations (All Savable) - Devil]
+300719AE 002B
+30070E39 002C
+30070E0D 0013
+80070E84 01E2
+
+[Pip Transformations (All Savable) - Make Pips Element Grid Bigger (Use This Code First)]
+30070E3C 00FF
+30070E3E 00FF
+30070E40 00FF
+30070E42 007F
+30070E44 001F
+30070E46 000F
+30070E48 000F
+30070E4A 000F
+
+[Pip Transformations (All Savable) - Slow Motion (In Battle)]
+300DCAD5 000B
+
+[Play As Enemies - Dario Code]
+8007016C 0026
+30070179 0013
+300719AD 001B
+D006EBC0 0001
+300DB0A5 00D7
+800701A6 01CD
+800701B8 01CE
+800701C8 01CF
+
+[Play As Enemies - DarkSerge Code (Still Needs Some Fixing...)]
+3006EBE8 0000
+3006EBC9 0010
+3006EBF5 0000
+D006EBC0 0001
+300DB0A5 00D9
+8006EC32 0159
+8006EC4C 0097
+8006EC5C 0098
+
+[Play As Enemies - Garai Code]
+3006EBF5 0005
+D006EBC0 0001
+300DB0A5 0092
+8006EC32 01E1
+8006EC4C 01A5
+8006EC5C 01A6
+
+[Play As Enemies - Miguel Code]
+3006EBF5 0011
+D006EBC0 0001
+300DB0A5 0099
+8006EC32 01EA
+8006EC4C 01EB
+8006EC5C 01DE
+
+[Status Screen - 360 degree Tilting]
+D01DD514 42A4
+801DD516 2400
+D01DD52C 42A4
+801DD52E 2400
+
+[Status Screen - Shift Anywhere]
+D01DD460 42A8
+801DD462 2400
+D01DD478 42A8
+801DD47A 2400
+D01DD48C FF56
+801DD492 2400
+D01DD4A8 00AA
+801DD4B2 2400
+
+[Status Screen - Unlimited Zoom (in/out)]
+D01DD690 328C
+801DD692 2400
+D01DD6C0 328C
+801DD6C2 2400

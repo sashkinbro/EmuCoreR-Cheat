@@ -1,0 +1,327 @@
+# Madden NFL 2002 (SLUS-01402)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Madden%20NFL%202002%20%28USA%2C%20Canada%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cannot Be Tackled]
+801267A8 1D80
+801267AA 0C00
+80007600 8007
+80007602 3C02
+80007604 63FE
+80007606 8442
+80007608 0400
+8000760A 3042
+8000760C 0002
+8000760E 1040
+80007610 0003
+80007612 3402
+80007614 0001
+80007616 3402
+80007618 003D
+8000761A A222
+8000761C 0048
+8000761E 8E22
+80007620 0008
+80007622 03E0
+
+[Always Has The Ball - Away Team]
+80062E10 0001
+80062E12 0000
+
+[Always Has The Ball - Home Team]
+80062E10 0000
+80062E12 0001
+
+[Enable Stadium - Big Tent Isle]
+30062530 00FF
+
+[Enable Stadium - Budcat]
+3006252F 00FF
+
+[Enable Stadium - Deep Space]
+30062532 00FF
+
+[Enable Stadium - Giza]
+30062538 00FF
+
+[Enable Stadium - Hoboken]
+30062537 00FF
+
+[Enable Stadium - Industriopolis]
+30062533 00FF
+
+[Enable Stadium - Lost City]
+30062536 00FF
+
+[Enable Stadium - Motor City]
+30062534 00FF
+
+[Enable Stadium - North Pole]
+3006252E 00FF
+
+[Enable Stadium - Pigskin Junct.]
+3006252D 00FF
+
+[Enable Stadium - Redwood City]
+3006252C 00FF
+
+[Enable Stadium - Rome]
+30062535 00FF
+
+[Enable Stadium - Shadow Gate]
+30062531 00FF
+
+[Enable Stadium - Superbowl XXXIX]
+3006253B 00FF
+
+[Enable Stadium - Superbowl XXXVII]
+30062539 00FF
+
+[Enable Stadium - Superbowl XXXVIII]
+3006253A 00FF
+
+[Enable Team - 49ers 1957]
+300F6023 00FF
+
+[Enable Team - 49ers 1981]
+300F6020 00FF
+
+[Enable Team - 49ers 1984]
+300F601D 00FF
+
+[Enable Team - 49ers 1988]
+300F6019 00FF
+
+[Enable Team - 49ers 1989]
+300F6018 00FF
+
+[Enable Team - 49ers 1994]
+300F6013 00FF
+
+[Enable Team - All Madden 1984]
+300F5FF0 00FF
+
+[Enable Team - All Madden 1985]
+300F5FF1 00FF
+
+[Enable Team - All Madden 1986]
+300F5FF2 00FF
+
+[Enable Team - All Madden 1987]
+300F5FF3 00FF
+
+[Enable Team - All Madden 1988]
+300F5FF4 00FF
+
+[Enable Team - All Madden 1989]
+300F5FF5 00FF
+
+[Enable Team - All Madden 1990]
+300F5FF6 00FF
+
+[Enable Team - All Madden 1991]
+300F5FF7 00FF
+
+[Enable Team - All Madden 1992]
+300F5FF8 00FF
+
+[Enable Team - All Madden 1993]
+300F5FF9 00FF
+
+[Enable Team - All Madden 1994]
+300F5FFA 00FF
+
+[Enable Team - All Madden 1995]
+300F5FFB 00FF
+
+[Enable Team - All Madden 1996]
+300F5FFC 00FF
+
+[Enable Team - All Madden 1997]
+300F5FFD 00FF
+
+[Enable Team - All Madden 1998]
+300F5FFE 00FF
+
+[Enable Team - All Madden 1999]
+300F5FFF 00FF
+
+[Enable Team - Audcat (Tiburon?)]
+300F6001 00FF
+
+[Enable Team - Bears 1985]
+300F601C 00FF
+
+[Enable Team - Bills 1992]
+300F603D 00FF
+
+[Enable Team - Broncos 1986]
+300F603C 00FF
+
+[Enable Team - Broncos 1997]
+300F6010 00FF
+
+[Enable Team - Broncos 1998]
+300F600F 00FF
+
+[Enable Team - Browns 1970]
+300F6031 00FF
+
+[Enable Team - Browns 1986]
+300F603B 00FF
+
+[Enable Team - Chargers 1981]
+300F603A 00FF
+
+[Enable Team - Chiefs 1966]
+300F6029 00FF
+
+[Enable Team - Chiefs 1969]
+300F602F 00FF
+
+[Enable Team - Clowns]
+300F6006 00FF
+
+[Enable Team - Colts 1958]
+300F6025 00FF
+
+[Enable Team - Colts 1968]
+300F602D 00FF
+
+[Enable Team - Colts 1995]
+300F6040 00FF
+
+[Enable Team - Comets]
+300F600D 00FF
+
+[Enable Team - Cowboys 1967]
+300F602B 00FF
+
+[Enable Team - Cowboys 1975]
+300F6035 00FF
+
+[Enable Team - Cowboys 1992]
+300F6015 00FF
+
+[Enable Team - Cowboys 1993]
+300F6014 00FF
+
+[Enable Team - Cowboys 1995]
+300F6012 00FF
+
+[Enable Team - Dolphins 1981]
+300F6039 00FF
+
+[Enable Team - EA Sports]
+300F6002 00FF
+
+[Enable Team - Ecko]
+300F6000 00FF
+
+[Enable Team - Giants 1958]
+300F6026 00FF
+
+[Enable Team - Giants 1986]
+300F601B 00FF
+
+[Enable Team - Giants 1990]
+300F6017 00FF
+
+[Enable Team - Industrials]
+300F6009 00FF
+
+[Enable Team - Jets 1968]
+300F602E 00FF
+
+[Enable Team - Jets 1970]
+300F6032 00FF
+
+[Enable Team - Junkyard Dogs]
+300F600B 00FF
+
+[Enable Team - Lions 1957]
+300F6024 00FF
+
+[Enable Team - Madden Millenium]
+300F6022 00FF
+
+[Enable Team - Marshalls]
+300F600C 00FF
+
+[Enable Team - Monsters]
+300F6003 00FF
+
+[Enable Team - Mummies]
+300F6008 00FF
+
+[Enable Team - Oilers 1962]
+300F6028 00FF
+
+[Enable Team - Oilers 1992]
+300F603E 00FF
+
+[Enable Team - Packers 1966]
+300F602A 00FF
+
+[Enable Team - Packers 1967]
+300F602C 00FF
+
+[Enable Team - Packers 1996]
+300F6011 00FF
+
+[Enable Team - Patriots 1976]
+300F6038 00FF
+
+[Enable Team - Praetorians]
+300F6007 00FF
+
+[Enable Team - Raiders 1972]
+300F6034 00FF
+
+[Enable Team - Raiders 1976]
+300F6037 00FF
+
+[Enable Team - Raiders 1980]
+300F6021 00FF
+
+[Enable Team - Raiders 1983]
+300F601E 00FF
+
+[Enable Team - Rams 1999]
+300F600E 00FF
+
+[Enable Team - Redskins 1982]
+300F601F 00FF
+
+[Enable Team - Redskins 1987]
+300F601A 00FF
+
+[Enable Team - Redskins 1991]
+300F6016 00FF
+
+[Enable Team - Steelers 1972]
+300F6033 00FF
+
+[Enable Team - Steelers 1975]
+300F6036 00FF
+
+[Enable Team - Steelers 1995]
+300F603F 00FF
+
+[Enable Team - Sugerbuzz]
+300F6004 00FF
+
+[Enable Team - Texans 1962]
+300F6027 00FF
+
+[Enable Team - Toymakers]
+300F6005 00FF
+
+[Enable Team - Vikings 1969]
+300F6030 00FF
+
+[Enable Team - Vipers]
+300F600A 00FF

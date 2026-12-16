@@ -1,0 +1,54 @@
+# Black Bass with Blue Marlin (SLUS-00648)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Black%20Bass%20with%20Blue%20Marlin%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Lure Max Amount - Baby 1-Minus]
+300FC282 003F
+
+[Lure Max Amount - Buzz Bait]
+300FC287 003F
+
+[Lure Max Amount - Chug-N-Spit]
+300FC284 003F
+
+[Lure Max Amount - Crank Bait]
+300FC280 003F
+
+[Lure Max Amount - Hank's Worm]
+300FC28C 003F
+
+[Lure Max Amount - Jerk Bait]
+300FC283 003F
+
+[Lure Max Amount - Little George]
+300FC286 003F
+
+[Lure Max Amount - Lizard]
+300FC28D 003F
+
+[Lure Max Amount - Loud Mouth]
+300FC281 003F
+
+[Lure Max Amount - Manniac]
+300FC285 003F
+
+[Lure Max Amount - Preacher Jig]
+300FC28A 003F
+
+[Lure Max Amount - Pro-Cut Frog]
+300FC28F 003F
+
+[Lure Max Amount - Rat]
+300FC28B 003F
+
+[Lure Max Amount - Spinner Bait]
+300FC288 003F
+
+[Lure Max Amount - Swimmin Frog]
+300FC28E 003F
+
+[Lure Max Amount - Vampire]
+300FC289 003F

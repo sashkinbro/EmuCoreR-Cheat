@@ -1,0 +1,46 @@
+# Croc 2 (SLUS-00634)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Croc%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Display Position Bar]
+D004F41C 8007
+300710FC 0001
+
+[Invincibility Against Enemies 'Hold L2+R2, let go to be able pick up' (ASM) gems)]
+E00720F9 0003
+80041B5E 1000
+E00720F9 0000
+80041B5E 1040
+
+[No dying when falling from high ledges (ASM)]
+80037D7A 1000
+
+[Skip Argonaut Movie]
+D01000A8 01EF
+801000AA 2400
+
+[Skip Fox Movie]
+D0100084 01EF
+80100086 2400
+
+[Skip Legal Screen]
+D01000DC 1429
+801000DE 2400
+
+[Walk Through Walls Beta 'Hold L2+R2' (ASM)]
+E00720F9 0003
+80032862 2400
+E00720F9 0000
+80032862 0C01
+
+[Moon Jump (ASM) 'Hold X To Go Higher']
+8003600E 2400
+
+[Moon Jump Slow Version (ASM)]
+E00720F9 0040
+80035FDA 2400
+E00720F9 0000
+80035FDA 2442

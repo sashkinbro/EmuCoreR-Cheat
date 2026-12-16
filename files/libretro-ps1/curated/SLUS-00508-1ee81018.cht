@@ -1,0 +1,41 @@
+# Beast Wars - Transformers (SLUS-00508)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Beast%20Wars%20-%20Transformers%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock All Missions Set 1]
+D00D4E3C 0040
+800B2C14 0100
+D00D4E3C 0040
+800B2C18 0005
+D00D4E3C 0040
+800B2C20 0100
+D00D4E3C 0040
+800B2C24 0005
+D00D4E3C 0040
+800B2C2A 0005
+
+[Unlock All Missions Set 2]
+D00D4E3C 0040
+800B2C2C 0100
+D00D4E3C 0040
+800B2C30 0005
+D00D4E3C 0040
+800B2C36 0005
+D00D4E3C 0040
+800B2C38 0100
+D00D4E3C 0040
+800B2C3C 0005
+
+[Weapon Power Up]
+800D3610 0200
+
+[Mission Complete (press L1+L2+R1+R2 in-game)]
+D00D8882 F0FF
+300CC738 0028
+D00D8882 F0FF
+800D7D98 FFFF
+D00D8882 F0FF
+800D7D9A FFFF

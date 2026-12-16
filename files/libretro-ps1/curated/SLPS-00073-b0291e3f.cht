@@ -1,0 +1,16 @@
+# Dragon Ball Z - Ultimate Battle 22 (SLPS-00073, SLPS-91017)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dragon%20Ball%20Z%20-%20Ultimate%20Battle%2022%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Animation: OFF]
+801D7B46 0001
+
+[Max Power Gauge (P2)]
+800BE6FA 0200
+
+[Unlock Ultimate Battle 27]
+D0010120 0000
+80010120 0010

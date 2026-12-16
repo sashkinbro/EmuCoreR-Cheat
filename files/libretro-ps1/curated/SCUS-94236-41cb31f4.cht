@@ -1,0 +1,40 @@
+# Tomba! (SCUS-94236)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tomba%21%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Can Use Wind Jewel At Anytime]
+D00F288C CA48
+800F281C 0000
+D00F288C CA48
+800F27E4 0000
+
+[Disable AP received messages (ASM)]
+D0031BDA 1040
+80031BDA 1000
+
+[Disable event messages]
+D002DF2A 1440
+8002DF2A 1000
+
+[Disable item acquired messages (ASM)]
+D0030F16 1062
+80030F16 2400
+
+[Hit Pigs From Anywhere (ASM)]
+D0052E82 1043
+80052E82 2400
+
+[Access non accessible Funga Hideout behind wall in Old Tree Hill - Don't clip through ground (Part 2) 'Gameshark ASM']
+D004268E 1440
+8004268E 2400
+
+[Access non accessible Funga Hideout behind wall in Old Tree Hill - Left and right scroll is never stationary (Part 1 'Gameshark ASM']
+D002A9AA 1040
+8002A9AA 1000
+D002A9DA 1040
+8002A9DA 1000
+D002A8B6 1040
+8002A8B6 1000

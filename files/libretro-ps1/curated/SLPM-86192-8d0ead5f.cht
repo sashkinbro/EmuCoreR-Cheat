@@ -1,0 +1,70 @@
+# Silent Hill (SLPM-86192)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Silent%20Hill%20%28Japan%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[(M) Mod-Chip Protection Bypass]
+D01E778E 1040
+801E778E 1000
+
+[All UFO Sightings Complete]
+300BF105 00FF
+
+[Bad Ending]
+300BF0FC 0000
+300BF104 0000
+
+[Bad+ Ending]
+300BF0FC 0000
+300BF104 00FF
+
+[Enable 60 FPS]
+300AB38C 0001
+
+[Good Ending]
+300BF0FC 00FF
+300BF104 0000
+
+[Good+ Ending]
+300BF0FC 00FF
+300BF104 00FF
+
+[Have All Maps w/ All Marks]
+800BF0C8 FFFE
+300BF0CA 00FF
+50006201 0000
+300BF138 00FF
+
+[Infinite Ammo]
+800BC538 000F
+
+[Infinite Health]
+800BC5EE 0006
+
+[Map]
+300BF00D 0001
+
+[Never Tired]
+800BC638 0000
+800BC63A 0000
+
+[Rapid-Fire]
+300BC666 0000
+
+[Start New Game at Cafe]
+800BF0CC FFFF
+800BF0CE FFFF
+
+[Super Save (Press L2 & Square)]
+D00BEC9C 8100
+800BF1EC 0010
+
+[Zero Game Time]
+800BF1B4 0000
+800BF1B6 0000
+
+[Zero Save Recorded]
+800BF00A 0000

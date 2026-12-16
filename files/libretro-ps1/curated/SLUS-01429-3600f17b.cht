@@ -1,0 +1,19 @@
+# Delta Force Urban Warfare (SLUS-01429)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Delta%20Force%20Urban%20Warfare%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[60 FPS Patch]
+800C0BA8 0001
+
+[Can Look Straight Up & Down]
+80046BB0 0400
+80046BC0 FC1C
+
+[Infinite Ammo - Heavy Weapons (ASM)]
+80065424 2400
+
+[Stun Grenades Don't Cause Reversed Aim Controls (ASM)]
+80053C4C 2400

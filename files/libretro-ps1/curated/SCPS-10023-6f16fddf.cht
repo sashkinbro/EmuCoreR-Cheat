@@ -1,0 +1,91 @@
+# PoPoLoCrois Monogatari (SCPS-10023, SCPS-91030, SCPS-91305)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/PoPoLoCrois%20Monogatari%20%28Japan%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Infinite HP]
+800E40A0 00FF
+
+[Maximum Gold]
+800F2A64 E0FF
+800F2A66 05F5
+
+[Don - Max Attack]
+800F458E 03E7
+800F4590 03E7
+
+[Don - Max Defense]
+800F4596 03E7
+800F45A6 03E7
+
+[Don - Max Magic]
+800F4592 03E7
+800F4594 03E7
+
+[Don - Max Magic Defense]
+800F4598 03E7
+800F45A8 03E7
+
+[Don - Max Movement]
+800F45C4 03E7
+
+[Don - Max Speed]
+800F45B6 03E7
+800F45B8 03E7
+
+[Don - Quick Level Gain]
+800F45DC FFFF
+
+[Gon - Max Attack]
+800F4506 03E7
+800F4508 03E7
+
+[Gon - Max Defense]
+800F450E 03E7
+800F451E 03E7
+
+[Gon - Max Magic]
+800F540A 03E7
+800F450C 03E7
+
+[Gon - Max Magic Defense]
+800F4510 03E7
+800F4520 03E7
+
+[Gon - Max Movement]
+800F453C 03E7
+
+[Gon - Quick Level Gain]
+800F4554 FFFF
+
+[Pietro - Infinite HP]
+800F42E0 03E7
+
+[Pietro - Mav Magic Defense]
+800F42F0 03E7
+800F4300 03E7
+
+[Pietro - Max Attack]
+800F42E6 03E7
+800F42E8 03E7
+
+[Pietro - Max Defense]
+800F42EE 03E7
+800F42FE 03E7
+
+[Pietro - Max Magic]
+800F42EA 03E7
+800F42EC 03E7
+
+[Pietro - Max Movement]
+800F431C 03E7
+
+[Pietro - Max Speed]
+800F430E 03E7
+800F4310 03E7
+
+[Pietro - Quick Level Gain]
+800F4334 FFFF

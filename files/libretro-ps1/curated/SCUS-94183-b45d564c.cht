@@ -1,0 +1,21 @@
+# PaRappa the Rapper (SCUS-94183)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/PaRappa%20the%20Rapper%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Stage Unlock - Stage 2 Unlocked]
+30087B88 0003
+
+[Stage Unlock - Stage 3 Unlocked]
+30087B8A 0003
+
+[Stage Unlock - Stage 4 Unlocked]
+30087B8C 0003
+
+[Stage Unlock - Stage 5 Unlocked]
+30087B8E 0003
+
+[Stage Unlock - Stage 6 Unlocked]
+30087B90 0003

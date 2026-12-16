@@ -1,0 +1,28 @@
+# WCW-nWo Thunder (SLUS-00779)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WCW-nWo%20Thunder%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Health P1 Tag Partner]
+801FC1C4 03E8
+
+[Infinite Health P2]
+801FBC3C 03E8
+
+[Infinite Health P2 Tag Partner]
+801FC74C 03E8
+
+[No Health Recovery]
+800935FA 1000
+
+[Use Finishers Anytime]
+D00852B4 01E6
+800852B6 2400
+D00852B4 01E6
+80085362 2400
+D00852B4 01E6
+80085E62 2400
+D00852B4 01E6
+80085E76 2400

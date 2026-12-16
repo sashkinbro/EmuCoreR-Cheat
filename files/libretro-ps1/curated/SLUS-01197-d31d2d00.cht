@@ -1,0 +1,34 @@
+# Grinch, The (SLUS-01197)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Grinch%2C%20The%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Skip AM2 Screen]
+800118DE 2400
+800118EA 2400
+
+[Skip Konami Screen]
+8001188E 2400
+8001189A 2400
+
+[Skip Universal Screen]
+800118B6 2400
+800118C2 2400
+
+[Falling Through The Bottom - Off (Press Select & R2)]
+D0097CCA FDFE
+80039F0C 0011
+
+[Falling Through The Bottom - On (Press Select & L2)]
+D0097CCA FEFE
+80039F0C 0000
+
+[Turbo Grinch - Off (Press L2 & R2 & Down)]
+D0097CCA FCBF
+8001724E 0C01
+
+[Turbo Grinch - On (Press L2 & R2 & Up)]
+D0097CCA FCEF
+8001724E 3400

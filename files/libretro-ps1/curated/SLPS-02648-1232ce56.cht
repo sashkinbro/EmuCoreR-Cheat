@@ -1,0 +1,18 @@
+# Jishaku de Tonjau! Phix no Daibouken (SLPS-02648)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jishaku%20de%20Tonjau%21%20Phix%20no%20Daibouken%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Health]
+800E7784 0003
+
+[Infinite Lives]
+800E7786 0004
+
+[Infinite Shield]
+800E8484 0074
+
+[Infinite Time]
+800E7778 07D0

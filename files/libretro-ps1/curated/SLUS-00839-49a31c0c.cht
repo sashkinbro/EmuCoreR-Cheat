@@ -1,0 +1,178 @@
+# Test Drive 6 (SLUS-00839)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Test%20Drive%206%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always first (Display)]
+30018982 0020
+
+[Drive Through Backgounds (ASM)]
+8003DB6A 1000
+800358D2 1000
+80035A72 1000
+
+[Inf checkpoint time]
+800471F4 0000
+
+[Infinite money & all cars and stages unlocked]
+D009EFF8 9C40
+8009EFF8 21B8
+D009EFF8 21B8
+8009EFFA 0DC8
+
+[LapTime 0:00:00]
+800472B4 0000
+800472B6 0000
+
+[PAL2NTSC]
+D007B2CE 8C42
+3007B2CE 0040
+D00F39A6 8C42
+300F39A6 0040
+
+[Play hidden Levels (Press L1 & L2 & R1 & R2) (ROM-Version 2.0 or higher required)]
+D00C1DAA F0FF
+3009F722 000F
+
+[Total Time 00:00:00/Always 1st (Alt)]
+80046FFC 0000
+80046FFE 0000
+
+[Y-Fix]
+D0070E10 0010
+80070E10 0000
+D00F0AB0 0010
+800F0AB0 0000
+
+[3-Axis Camera Modifier - Modify angle (Press Select & L3/R3) (ROM-Version 2.2 or higher required)]
+D00C1DAA FFFC
+110981BE 0001
+D00C1DAA FFFA
+100981BE 0001
+
+[3-Axis Camera Modifier - Modify distance (Press Select & L2/R2) (ROM-Version 2.2 or higher required)]
+D00C1DAA FEFE
+110981B6 0001
+D00C1DAA FDFE
+100981B6 0001
+
+[3-Axis Camera Modifier - Modify Height (Press Select & L1/R1) (ROM-Version 2.2 or higher required)]
+D00C1DAA FBFE
+110981AE 0001
+D00C1DAA F7FE
+100981AE 0001
+
+[All Cameras From Front - Off (Press R3 & R1) (ROM-Version 2.0 or higher required)]
+D00C1DAA F7FB
+3002847F 000C
+
+[All Cameras From Front - On (Press L3 & R1) (ROM-Version 2.0 or higher required)]
+D00C1DAA F7FD
+3002847F 0034
+
+[Pot-Hole Mode - Off (Press R3 & L2) (ROM-Version 2.0 or higher required)]
+D00C1DAA FEFB
+3002EDA4 0002
+
+[Pot-Hole Mode - On (Press L3 & L2) (ROM-Version 2.0 or higher required)]
+D00C1DAA FEFD
+3002EDA4 0000
+
+[Slow Motion - Off (Press R3 & L1) (ROM-Version 2.0 or higher required)]
+D00C1DAA FBFB
+80072784 FFFF
+
+[Slow Motion - On (Press L3 & L1) (ROM-Version 2.0 or higher required)]
+D00C1DAA FBFD
+80072784 0000
+
+[Stop Bomber Mode - Unlock Hidden Levels]
+800AE28E 0101
+800AE290 0101
+800AE292 0101
+
+[Stop Bomber Mode: Track Completed - Hong Kong]
+3009F71A 0001
+
+[Stop Bomber Mode: Track Completed - Hong Kong BWD]
+3009F71F 0001
+
+[Stop Bomber Mode: Track Completed - London]
+3009F71B 0001
+
+[Stop Bomber Mode: Track Completed - London BWD]
+3009F720 0001
+
+[Stop Bomber Mode: Track Completed - New York]
+3009F718 0001
+
+[Stop Bomber Mode: Track Completed - New York BWD]
+3009F71D 0001
+
+[Stop Bomber Mode: Track Completed - Paris]
+3009F717 0001
+
+[Stop Bomber Mode: Track Completed - Paris BWD]
+3009F71C 0001
+
+[Stop Bomber Mode: Track Completed - Rome]
+3009F719 0001
+
+[Stop Bomber Mode: Track Completed - Rome BWD]
+3009F71E 0001
+
+[Stop Racers Mode: Track Completed - Hong Kong]
+3009F710 0005
+
+[Stop Racers Mode: Track Completed - Hong Kong BWD]
+3009F715 0005
+
+[Stop Racers Mode: Track Completed - London]
+3009F711 0005
+
+[Stop Racers Mode: Track Completed - London BWD]
+3009F716 0005
+
+[Stop Racers Mode: Track Completed - New York]
+3009F70E 0005
+
+[Stop Racers Mode: Track Completed - New York BWD]
+3009F713 0005
+
+[Stop Racers Mode: Track Completed - Paris]
+3009F70D 0005
+
+[Stop Racers Mode: Track Completed - Paris BWD]
+3009F712 0005
+
+[Stop Racers Mode: Track Completed - Rome]
+3009F70F 0005
+
+[Stop Racers Mode: Track Completed - Rome BWD]
+3009F714 0005
+
+[Tournament Race Mode: Finished First - Class 1 tour 1]
+8009F0C0 0000
+
+[Tournament Race Mode: Finished First - Class 1 tour 2]
+8009F110 0000
+
+[Tournament Race Mode: Finished First - Class 2 tour 1]
+8009F258 0000
+
+[Tournament Race Mode: Finished First - Class 2 tour 2]
+8009F2A8 0000
+
+[Tournament Race Mode: Finished First - Class 3 tour 1]
+8009F3F0 0000
+
+[Tournament Race Mode: Finished First - Class 3 tour 2]
+8009F440 0000
+
+[Tournament Race Mode: Finished First - Class 4 tour 1]
+8009F588 0000
+
+[Tournament Race Mode: Finished First - Class 4 tour 2]
+8009F5D8 0000

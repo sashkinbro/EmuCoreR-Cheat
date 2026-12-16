@@ -1,0 +1,29 @@
+# Koudelka (SLPS-02460)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Koudelka%20%28Japan%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Fight For Max Exp]
+D0089970 1021
+80089964 7FFF
+D0089970 1021
+80089966 2403
+
+[1 Level Up To Status Max]
+D00DB8D4 2021
+800DB8D0 0063
+D00DB8D4 2021
+800DB8D2 2402
+
+[Infinite Bonus Point For Upgrade]
+801AAD94 270F
+
+[Play Time 0]
+D0060E28 0174
+80060E2A ACA0
+
+[Play Time Max]
+D0060E32 1040
+80060E30 0001

@@ -1,0 +1,54 @@
+# Street Fighter - The Movie (SLUS-00041)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20-%20The%20Movie%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Automatically Kill Opponent]
+801B793A FFFF
+
+[Hit Anywhere (Both Players)]
+8015C6BA 2400
+
+[Infinite 'Super' P2]
+801B7A52 3030
+
+[Infinite Energy P2]
+801B793A 0070
+
+[Infinite Time]
+801DA364 600D
+
+[P1 Can't Charge Up Super Meter]
+801B76B2 0000
+
+[P1 Hyper Mode]
+301B7549 0000
+
+[P1 Super BG Off]
+301DB7A8 0000
+
+[P1 Trails On]
+301B76AE 0002
+
+[P2 Can't Charge Up Super Meter]
+801B7A52 0000
+
+[P2 Hyper Mode]
+301B78E9 0000
+
+[P2 Super BG Off]
+301DB794 0000
+
+[P2 Trails On]
+301B7A4E 0002
+
+[Round Timer Stopped]
+301A245D 0001
+
+[Use Some Moves In Air P1]
+801B7654 0070
+
+[Use Some Moves In Air P2]
+801B79F4 0070

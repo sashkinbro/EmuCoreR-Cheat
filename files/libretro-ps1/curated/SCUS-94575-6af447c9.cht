@@ -1,0 +1,33 @@
+# NFL GameDay 2001 (SCUS-94575)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NFL%20GameDay%202001%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Max Accuracy]
+3013AC40 00FF
+
+[Character Creation - Max Blocking]
+3013AC3A 00FF
+
+[Character Creation - Max Break Tackles]
+3013AC42 00FF
+
+[Character Creation - Max Durability]
+3013AC34 00FF
+
+[Character Creation - Max Endurance]
+3013AC36 00FF
+
+[Character Creation - Max Hands]
+3013AC3E 00FF
+
+[Character Creation - Max Tackling]
+3013AC3C 00FF
+
+[Character Creation - Max Throwing]
+3013AC30 00FF
+
+[Character Creation - Max Vertical]
+3013AC38 00FF

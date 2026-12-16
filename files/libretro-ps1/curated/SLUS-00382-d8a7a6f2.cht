@@ -1,0 +1,98 @@
+# Re-Loaded - The Hardcore Sequel (SLUS-00382)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Re-Loaded%20-%20The%20Hardcore%20Sequel%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Ultra Bombs P1]
+800ADE1C 0003
+
+[Infinite Lives P1]
+800ADE1E 001E
+
+[Infinite Ammo P1]
+800ADE1A 03E8
+
+[Invincible P1]
+800ADE32 00D5
+
+[Infinite Ultra Bombs P2]
+800ADEA8 0003
+
+[Infinite Lives P2]
+800ADEAA 001E
+
+[Infinite Ammo P2]
+800ADEA6 03E8
+
+[Invincible P2]
+800ADEBE 00D5
+
+[Infinite Ammo P1 & P2]
+80081D9C 0000
+80081D9E 0000
+
+[Infinite Bombs P1 & P2]
+80081780 0000
+80081782 0000
+
+[Infinite Lives P1 & P2]
+80081500 0000
+80081502 0000
+
+[Accuracy 100% P1]
+D00E8978 000F
+801FFF40 0064
+
+[Accuracy 100% P2]
+D00E897A 000F
+801FFF48 0064
+
+[Infinite Ammo P1 (Alt)]
+D00ADDE6 0001
+800ADDE6 03E8
+
+[Infinite Ammo P2 (Alt)]
+D00ADEA6 0001
+800ADEA6 03E8
+
+[Infinite Continues (Alt)]
+D00EEBD4 0004
+800EEBD4 0005
+
+[Infinite Lives P1 (Alt)]
+D00ADDEA 0014
+800ADDEA 001E
+
+[Infinite Lives P2 (Alt)]
+D00ADEAA 001E
+800ADEAA 0028
+
+[Infinite Mega Bombs]
+D00ADDE8 0002
+800ADDE8 0003
+
+[Infinite Ultra Bombs P2 (Alt)]
+D00ADEA8 0001
+800ADEA8 0003
+
+[Pulsating Invincibility P1 (Part 1) (Must Be On)]
+D00E8978 0003
+80000002 5555
+D00E8978 000C
+80000002 0000
+
+[Pulsating Invincibility P1 (Part 2)]
+D0000002 5555
+800ADDFE 00CD
+
+[Pulsating Invincibility P2 (Part 1) (Must Be On)]
+D00E897A 0003
+80000002 4444
+D00E897A 000C
+80000002 0000
+
+[Pulsating Invincibility P2 (Part 2)]
+D0000002 4444
+800ADEBE 00CD

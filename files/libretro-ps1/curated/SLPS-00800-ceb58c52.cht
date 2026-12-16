@@ -1,0 +1,90 @@
+# Street Fighter Collection (SLPS-00800)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20Collection%20%28Japan%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 is Akuma]
+3017573D 0001
+
+[P2 is Akuma]
+30175AA9 0001
+
+[Player 1 - Have Level 1 Super Bar]
+80175666 3000
+80175668 0010
+
+[Player 1 - Have Level 1 Super Bar (Alt)]
+801962B6 0030
+
+[Player 1 - Have Level 2 Super Bar]
+80175666 3000
+80175668 0020
+
+[Player 1 - Have Level 2 Super Bar (Alt)]
+801962B6 0060
+
+[Player 1 - Have Level 3 Super Bar (Alt)]
+801962B6 0090
+
+[Player 1 - Have No Super Bar]
+80175666 3000
+80175668 0000
+
+[Player 1 - Have No Super Bar (Alt)]
+801962B6 0000
+
+[Player 1 - Infinite Energy (Alt)]
+8019624C 0090
+
+[Infinite Original Combo Time Player 1]
+80196490 A400
+
+[Player 1 - No Energy]
+80175458 0000
+
+[Player 1 - No Energy (Alt)]
+8019624C 0000
+
+[Player 1 - Special Attack In The Air]
+80175530 0000
+
+[Player 1 - Special Attack In The Air (Alt)]
+80196234 0000
+
+[Player 2 - Have Level 1 Super Bar]
+801759D2 3000
+801759D4 0010
+
+[Player 2 - Have Level 1 Super Bar (Alt)]
+801966B2 0030
+
+[Player 2 - Have Level 2 Super Bar]
+801759D2 3000
+801759D4 0020
+
+[Player 2 - Have Level 2 Super Bar (Alt)]
+801966B2 0060
+
+[Player 2 - Have Level 3 Super Bar (Alt)]
+801966B2 0090
+
+[Player 2 - Have No Super Bar]
+801759D2 3000
+801759D4 0000
+
+[Player 2 - Have No Super Bar (Alt)]
+801966B2 0000
+
+[Player 2 - Infinite Energy (Alt)]
+80196648 0090
+
+[Infinite Original Combo Time Player 2]
+8019688C A400
+
+[Player 2 - Special Attack In The Air]
+8017589C 0000
+
+[Player 2 - Special Attack In The Air (Alt)]
+80196630 0000

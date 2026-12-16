@@ -1,0 +1,276 @@
+# Tomb Raider II - Starring Lara Croft (SLUS-00437)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tomb%20Raider%20II%20-%20Starring%20Lara%20Croft%20%28USA%29%20%28Rev%203%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 3 disc.
+
+[All Items]
+80088AA0 000B
+80088ADC 80C8
+80088AE0 8020
+80088AE4 8218
+80088AE8 850C
+80088AEC 8560
+80088AF0 811C
+80088AF4 8074
+80088AF8 8170
+80088AFC 826C
+80088B00 81C4
+
+[Always Use Flare]
+D008AAD6 0008
+8008C4EE 0008
+
+[Don't Die From Heights or Other Hazards]
+80042B10 0000
+80042B12 0000
+8003E0D4 0000
+8003E0D6 0000
+8003469C 0000
+8003469E 0000
+8003E114 0000
+8003E116 0000
+
+[Enemies Don't Go After You]
+80015D7C 03E8
+
+[Get Items From Anywhere]
+80050372 2400
+8005044E 2400
+80050552 2400
+800506E6 2400
+
+[Have All Levels (You Must Load A Saved Game)]
+D006E678 0821
+8006E67C 0013
+D006E678 0821
+8006E67E 2402
+
+[Health Bar Always Displayed]
+80087FB4 7FFF
+
+[Hit Anywhere]
+80040B66 2400
+80040B7A 2400
+800487BE 2400
+8004117A 2400
+80046BBC 003B
+80046BBE 1000
+80047216 2400
+800472CE 2400
+80047376 2400
+80047922 1000
+80047AAE 2400
+80047AC6 2400
+80047AF2 1000
+
+[Invincibility]
+8001CCFE 1000
+
+[Jesus Mode Hold L2]
+8001B0D4 20C0
+8001B0D6 0C00
+80008300 0009
+80008302 3C05
+80008304 AAD6
+80008306 24A5
+80008308 0000
+8000830A 84A5
+80008310 0008
+80008312 30A5
+80008314 0002
+80008316 10A0
+8000831C 0000
+8000831E 3411
+80008320 0008
+80008322 03E0
+
+[M-16/rocket launcher (must load a completed game save for this to work)]
+D5000000 000C
+D6000000 0003
+8008C4EC 0006
+8008C4EE 0006
+8008C4F0 0006
+
+[Spider Lara]
+8008C4F6 0001
+
+[Use Weapon Code]
+D008AAD4 0021
+8008C4EE 0004
+D008AAD4 0022
+8008C4EE 0005
+D008AAD4 0024
+8008C4EE 0006
+D008AAD4 0028
+8008C4EE 0003
+
+[All Level - Can't Get Crushed by Boulders]
+8005F206 1000
+
+[All Level - Have All 3 Secrets]
+800DE682 000F
+
+[All Level - Infinite Harpoon Ammo]
+8008C5B8 0006
+
+[Infinite Health (All Levels)]
+80014D90 03E8
+80014D92 2404
+80014D9C 0022
+80014D9E A444
+
+[All Level - Infinite Small Medi Packs]
+80088ABA 03E7
+
+[Barkhang Monastery - Moon Jump]
+D008AAD4 0010
+801E31C4 FFE0
+
+[Bartoli's Hideout - Long Jump]
+801D0CBA 006B
+
+[Bartoli's Hideout - Moon Jump]
+D008AAD4 0010
+801D0CBC FFE0
+
+[Catacombs of The Talion - Long Jump]
+801C584E 006B
+
+[Catacombs of The Talion - Moon Jump]
+D008AAD4 0010
+801C5850 FFE0
+
+[Diving Area - Long Jump]
+801BDD9E 006B
+
+[Diving Area - Moon Jump]
+D008AAD4 0010
+801BDDA0 FFE0
+
+[Fathoms - Long Jump]
+801BB47E 006B
+
+[Fathoms - Moon Jump]
+D008AAD4 0010
+801BB480 FFE0
+
+[Floating Islands - Long Jump]
+801D1E3E 006B
+
+[Floating Islands - Moon Jump]
+D008AAD4 0010
+801D1E40 FFE0
+
+[Great Wall - Long Jump]
+8019CF4E 006B
+
+[Great Wall - Moon Jump]
+D008AAD4 0010
+8019CF50 FFE0
+
+[Ice Palace - Long Jump]
+801C8452 006B
+
+[Ice Palace - Moon Jump]
+D008AAD4 0010
+801C8454 FFE0
+
+[Lara's Home - Have Flares]
+80088AA0 0002
+
+[Lara's Home - Moon Jump]
+D008AAD4 0010
+8017C89C FFE0
+
+[Legacy Of Kain 2: Soul Reaver Demo - Infinite Health]
+800DF064 4000
+800DF066 0006
+
+[Living Quarters - Long Jump]
+801B6912 006B
+
+[Living Quarters - Moon Jump]
+D008AAD4 0010
+801B6914 FFE0
+
+[Offshore Rig - Long Jump]
+801BEC82 006B
+
+[Offshore Rig - Moon Jump]
+D008AAD4 0010
+801BEC84 FFE0
+
+[Long Jump - Opera House]
+801CF2F2 006B
+
+[Moon Jump - Opera House]
+D008AAD4 0010
+801CF2F4 FFE0
+
+[Temple of Xian - Long Jump]
+801DB422 006B
+
+[Temple of Xian - Moon Jump]
+D008AAD4 0010
+801DB424 FFE0
+
+[The Deck - Long Jump]
+801DCD16 006B
+
+[The Deck - Moon Jump]
+D008AAD4 0010
+801DCD18 FFE0
+
+[Tibetan Foothills - Moon Jump]
+D008AAD4 0010
+801DB6F0 FFE0
+
+[Tomb Raider 3: Demo - Infinite Flare]
+800A4E6C 0063
+
+[Tomb Raider 3: Demo - Infinite Grenades]
+800A4E66 03E8
+
+[Tomb Raider 3: Demo - Infinite Health]
+801DC24E 03E8
+
+[Tomb Raider 3: Demo - Infinite Large MediPacks]
+800A4E6E 0063
+
+[Tomb Raider 3: Demo - Infinite Rockets]
+800A4E6A 0063
+
+[Tomb Raider 3: Demo - Infinite Shotgun Shells]
+800A4E68 03E8
+
+[Tomb Raider 3: Demo - Infinite Small MediPacks]
+800A4E70 0063
+
+[Tomb Raider 3: Demo - Jumps Go Further]
+801DC24A 0040
+
+[Tomb Raider 3: Demo - Jumps Go Helluva Lot Further]
+801DC24A 00C0
+
+[Tomb Raider 3: Demo - Jumps Go Much Further]
+801DC24A 0080
+
+[Tomb Raider 3: Demo - Time Always 00:00:00]
+800B4D6C 0000
+
+[Venice - Long Jump]
+801C19E2 006B
+
+[Venice - Moon Jump]
+D008AAD4 0010
+801C19E4 FFE0
+
+[Wreck of The Maria Doria - Long Jump]
+801CFE82 006B
+
+[Wreck of The Maria Doria - Moon Jump]
+D008AAD4 0010
+801CFE84 FFE0

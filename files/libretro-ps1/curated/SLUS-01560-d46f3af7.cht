@@ -1,0 +1,21 @@
+# XS Junior League Dodgeball (SLUS-01560)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/XS%20Junior%20League%20Dodgeball%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Player 2 - No Energy Helper 1]
+80067C68 0000
+
+[Player 2 - No Energy Helper 2]
+80067CD4 0000
+
+[Player 2 - No Energy Helper 3]
+80067D40 0000
+
+[Player 2 - No Energy Lead Player]
+80067BFC 0000
+
+[Player 2 - No Magic]
+80066E10 0000

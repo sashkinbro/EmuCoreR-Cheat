@@ -1,0 +1,39 @@
+# Strider Hiryuu 1 & 2 (SLPM-87401, SLPS-02620)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Strider%20Hiryuu%201%20%26%202%20%28Japan%29%20%28Disc%201%29%20%28Strider%20Hiryuu%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On - Version 1)]
+D0011A1A 1040
+80011A1A 1000
+
+[Enable Code (Must Be On - Version 2)]
+D01F4DE6 1040
+801F4DE6 1000
+
+[Strider Hiryu 1 - Infinite Life P2]
+30062B2E 0063
+
+[Strider Hiryu 1 - Physical Doesn't Decrease]
+D004C226 8007
+8004D6EA 0000
+D004C226 8007
+8004D6EC 0192
+
+[Strider Hiryu 1 - Unlock Extras]
+D004D3A4 0000
+8004D3A4 0001
+D004D436 0000
+8004D436 0001
+
+[Strider Hiryu 2 - Alway Max HP]
+800AB99A 000F
+800AB99C 000F
+D00AB99C 000F
+800AB998 0008
+
+[Strider Hiryu 2 - Max Score]
+800D9D54 E0FF
+800D9D56 05F5

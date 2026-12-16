@@ -1,0 +1,152 @@
+# Madden NFL 2000 (SLUS-00961)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Madden%20NFL%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cannot Be Tackled]
+800A6F50 1D80
+800A6F52 0C00
+80007600 8007
+80007602 3C02
+80007604 DEEE
+80007606 8442
+80007608 0400
+8000760A 3042
+8000760C 0002
+8000760E 1040
+80007610 0003
+80007612 3402
+80007614 0001
+80007616 3402
+80007618 0015
+8000761A A082
+8000761C 0024
+8000761E 8C82
+80007620 0008
+80007622 03E0
+
+[Unlock Team - 72 Raiders]
+30065053 00FF
+
+[Unlock Team - 72 Steelers]
+30065052 00FF
+
+[Unlock Team - 76 Raiders]
+30065046 00FF
+
+[Unlock Team - 78 Patriots]
+30065047 00FF
+
+[Unlock Team - 81 Chargers]
+30065045 00FF
+
+[Unlock Team - 81 Dolphins]
+30065044 00FF
+
+[Unlock Team - 85 Bears]
+3006504B 00FF
+
+[Unlock Team - 85 Dolphins]
+3006504A 00FF
+
+[Unlock Team - 86 Broncos]
+3006504F 00FF
+
+[Unlock Team - 86 Browns]
+3006504E 00FF
+
+[Unlock Team - 88 49ers]
+30065050 00FF
+
+[Unlock Team - 88 Bengals]
+30065051 00FF
+
+[Unlock Team - 90 Bills]
+3006504D 00FF
+
+[Unlock Team - 90 Giants]
+3006504C 00FF
+
+[Unlock Team - 92 Bills]
+30065056 00FF
+
+[Unlock Team - 92 Oilers]
+30065057 00FF
+
+[Unlock Team - 95 Colts]
+30065055 00FF
+
+[Unlock Team - 95 Steelers]
+30065054 00FF
+
+[Unlock Team - 97 Broncos]
+30065049 00FF
+
+[Unlock Team - 97 Packers]
+30065048 00FF
+
+[Unlock Team - All 60's]
+30065030 00FF
+
+[Unlock Team - All 70's]
+30065031 00FF
+
+[Unlock Team - All 80's]
+30065032 00FF
+
+[Unlock Team - All 90's]
+30065033 00FF
+
+[Unlock Team - All Teams (Cheat Device 2.2 Or Higher Needed!)]
+50001402 0000
+80065030 FFFF
+
+[Unlock Team - Clowns]
+3006503B 00FF
+
+[Unlock Team - Comets]
+30065043 00FF
+
+[Unlock Team - EA Sports]
+30065037 00FF
+
+[Unlock Team - Industrials]
+3006503E 00FF
+
+[Unlock Team - Junkyard Dogs]
+3006503D 00FF
+
+[Unlock Team - Madden 1999]
+30065034 00FF
+
+[Unlock Team - Madden Millenium]
+30065035 00FF
+
+[Unlock Team - Marshells]
+30065039 00FF
+
+[Unlock Team - Monsters]
+30065042 00FF
+
+[Unlock Team - Mummies]
+30065040 00FF
+
+[Unlock Team - NFL Millenium]
+30065036 00FF
+
+[Unlock Team - Praetorians]
+3006503C 00FF
+
+[Unlock Team - SugarBuzz]
+3006503F 00FF
+
+[Unlock Team - Tiburon]
+30065038 00FF
+
+[Unlock Team - Tomahawks]
+3006503A 00FF
+
+[Unlock Team - Viper]
+30065041 00FF

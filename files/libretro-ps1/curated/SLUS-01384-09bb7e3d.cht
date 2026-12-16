@@ -1,0 +1,24 @@
+# Castlevania Chronicles (SLUS-01384)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Castlevania%20Chronicles%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Invincible and Kill Enemies]
+8001D52C 75F7
+8001D52E 0800
+
+[Jump in Midair]
+8001CDF8 003C
+8001CF72 2400
+8001AEEE 2400
+8001AEEA 2400
+
+[Spikes Can't Kill You]
+80102F92 2400
+801053CE 2400
+8010540A 2400
+
+[Super Jump (ASM)]
+8001DBE0 A980

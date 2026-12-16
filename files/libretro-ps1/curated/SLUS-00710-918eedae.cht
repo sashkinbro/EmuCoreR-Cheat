@@ -1,0 +1,10 @@
+# Oddworld - Abe's Exoddus (SLUS-00710)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Oddworld%20-%20Abe%27s%20Exoddus%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Only Quit & Continue Available]
+801F331C 0007
+801F32F8 0007

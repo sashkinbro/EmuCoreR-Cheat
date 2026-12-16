@@ -1,0 +1,76 @@
+# Tekken 2 (SLUS-00213)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tekken%202%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[1-Hit Death P1]
+D00D0AAE 006E
+800D0AAE 0001
+
+[1-Hit Death P2]
+D00D1CB6 006E
+800D1CB6 0001
+
+[Extra Characters]
+801ED298 1A20
+801ED29A 142A
+801ED29C 1E22
+801ED29E 1816
+801ED2A0 281C
+801ED2AC 0016
+
+[Extra Characters (Fixed)]
+801ED298 1A20
+801ED29A 142A
+801ED29C 1E22
+801ED29E 1816
+801ED2A0 281C
+801ED2A2 102C
+301ED2A4 002E
+801ED2AC 0019
+
+[Infinite Health P1]
+800D0AAE 006E
+
+[Infinite Health P2]
+800D1CB6 006E
+
+[Infinity Time In Character Select]
+801ED288 0000
+801ED284 07B2
+
+[No Health P1]
+800D0AAE 0000
+
+[No Health P2]
+800D1CB6 0000
+
+[P1 Press L1 To Gain Power P1 (Cheat Device 2.2 or Higher Needed!)]
+D00D2D0C 0004
+200D0AAE 0001
+
+[P1 Press L2 To Lose Power P1 (Cheat Device 2.2 or Higher Needed!)]
+D00D2D0C 0001
+210D0AAE 0001
+
+[P1 Press R1 To Gain Power P2 (Cheat Device 2.2 or Higher Needed!)]
+D00D2D0C 0008
+200D1CB6 0001
+
+[P1 Press R2 To Lose Power P2 (Cheat Device 2.2 or Higher Needed!)]
+D00D2D0C 0002
+210D1CB6 0001
+
+[Slow Motion Fighting (Press L1)]
+D00D2D0C 0004
+8003547C 31A9
+
+[Start On Final Stage]
+800D6508 0009
+
+[Unlock all characters on Versus & Team Battle Modes]
+800A36F4 FFFF
+800A36F6 FFFF

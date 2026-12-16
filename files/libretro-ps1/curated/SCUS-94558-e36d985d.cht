@@ -1,0 +1,55 @@
+# NHL FaceOff 2000 (SCUS-94558)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NHL%20FaceOff%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Infinite Creation Points]
+80159578 008E
+8015BFB0 01C2
+
+[Character Creation - Max Aggression/Rebounds]
+8015BF50 0063
+
+[Character Creation - Max Checking]
+8015BF54 0063
+
+[Character Creation - Max Endurance/Recover]
+8015BF4C 0063
+
+[Character Creation - Max Fighting]
+8015BF5C 0063
+
+[Character Creation - Max Passing Ability/Size]
+8015BF44 0063
+
+[Character Creation - Max Puck Handling/Angles]
+8015BF48 0063
+
+[Character Creation - Max Shot Accuracy/Puck Control]
+8015BF40 0063
+
+[Character Creation - Max Skating/Desterity]
+8015BF34 0063
+
+[Character Creation - Max Slap Shot Power/Aggression]
+8015BF3C 0063
+
+[Character Creation - Max Speed/Reflexes]
+8015BF38 0063
+
+[Character Creation - Max Wrist Shot Power]
+8015BF58 0063
+
+[All Goals Count for Away Team]
+800524B0 0002
+800524B2 2403
+
+[All Goals Count for Home Team]
+800524B0 0000
+800524B2 2403
+
+[Max Stats (Cheat Device 2.2 Or Higher Needed!)]
+50000B04 0000
+8015BF34 0063

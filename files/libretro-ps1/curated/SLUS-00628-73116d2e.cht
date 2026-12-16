@@ -1,0 +1,824 @@
+# Lunar - Silver Star Story Complete (SLUS-00628)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Lunar%20-%20Silver%20Star%20Story%20Complete%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[No battles]
+D00B8854 0001
+800B8C1A FFFF
+D00B8854 0002
+800B8C1A 0000
+
+[Ramus has some great spells]
+801DC144 00FF
+801DC146 00FF
+801DC16A 2827
+801DC16E 1110
+801DC170 0826
+801DC14E 03E7
+
+[Secret Pictures (L2+Start)]
+D00B8854 0801
+801DC300 9291
+D00B8854 0801
+801DC302 9493
+D00B8854 0801
+801DC304 9695
+D00B8854 0801
+801DC306 9897
+D00B8854 0801
+801DC308 9A99
+D00B8854 0801
+801DC30A A59B
+D00B8854 0801
+801DC30C B5A7
+
+[Alex - 1 Exp. To Next Level]
+801DBFFC 0001
+801DBFFE 0000
+
+[Alex - Level 99]
+301DBFDC 0063
+
+[Alex - Max # Attack (Left)]
+301DBFD9 00FF
+
+[Alex - Max # Attack (Right)]
+301DBFD2 00FF
+
+[Alex - Max Agility (Left)]
+301DBFD6 00FF
+
+[Alex - Max Agility (Right)]
+801DBFCC 03E7
+
+[Alex - Max Attack (Left)]
+301DBFD4 00FF
+
+[Alex - Max Attack (Right)]
+801DBFC8 03E7
+
+[Alex - Max Defense (Left)]
+301DBFD5 00FF
+
+[Alex - Max Defense (Right)]
+801DBFCA 03E7
+
+[Alex - Max Experience]
+801DBFF8 967F
+801DBFFA 0098
+
+[Alex - Max Luck (Left)]
+301DBFDB 00FF
+
+[Alex - Max Luck (Right)]
+301DBFDD 00FF
+
+[Alex - Max Magic En (Left)]
+301DBFD8 00FF
+
+[Alex - Max Magic En (Right)]
+801DBFD0 03E7
+
+[Alex - Max Range (Left)]
+301DBFDA 00FF
+
+[Alex - Max Range (Right)]
+301DBFD3 00FF
+
+[Alex - Max Wisdom (Left)]
+301DBFD7 00FF
+
+[Alex - Max Wisdom (Right)]
+801DBFCE 03E7
+
+[Dragonmaster Alex - 1 Exp. To Next Level]
+801DC27C 0001
+801DC27E 0000
+
+[Dragonmaster Alex - Infinite HP]
+801DC240 03E7
+
+[Dragonmaster Alex - Infinite MP]
+801DC244 03E7
+
+[Dragonmaster Alex - Level 99]
+301DC25C 0063
+
+[Dragonmaster Alex - Max # Attack (Left)]
+301DC259 00FF
+
+[Dragonmaster Alex - Max # Attack (Right)]
+301DC252 00FF
+
+[Dragonmaster Alex - Max Agility (Left)]
+301DC256 00FF
+
+[Dragonmaster Alex - Max Agility (Right)]
+801DC24C 03E7
+
+[Dragonmaster Alex - Max Attack (Left)]
+301DC254 00FF
+
+[Dragonmaster Alex - Max Attack (Right)]
+801DC248 03E7
+
+[Dragonmaster Alex - Max Defense (Left)]
+301DC255 00FF
+
+[Dragonmaster Alex - Max Defense (Right)]
+801DC24A 03E7
+
+[Dragonmaster Alex - Max Experience]
+801DC278 967F
+801DC27A 0098
+
+[Dragonmaster Alex - Max Luck (Left)]
+301DC25B 00FF
+
+[Dragonmaster Alex - Max Luck (Right)]
+301DC25D 00FF
+
+[Dragonmaster Alex - Max Magic En (Left)]
+301DC258 00FF
+
+[Dragonmaster Alex - Max Magic En (Right)]
+801DC250 03E7
+
+[Dragonmaster Alex - Max MP]
+801DC246 03E7
+
+[Dragonmaster Alex - Max Range (Left)]
+301DC25A 00FF
+
+[Dragonmaster Alex - Max Range (Right)]
+301DC253 00FF
+
+[Dragonmaster Alex - Max Wisdom (Left)]
+301DC257 00FF
+
+[Dragonmaster Alex - Max Wisdom (Right)]
+801DC24E 03E7
+
+[Ghaleon - 1 Exp. To Next Level]
+801DC1BC 0001
+801DC1BE 0000
+
+[Ghaleon - Infinite HP]
+801DC180 03E7
+
+[Ghaleon - Infinite MP]
+801DC184 03E7
+
+[Ghaleon - Level 99]
+301DC19C 0063
+
+[Ghaleon - Max # Attack (Left)]
+301DC199 00FF
+
+[Ghaleon - Max # Attack (Right)]
+301DC192 00FF
+
+[Ghaleon - Max Agility (Left)]
+301DC196 00FF
+
+[Ghaleon - Max Agility (Right)]
+801DC18C 03E7
+
+[Ghaleon - Max Attack (Left)]
+301DC194 00FF
+
+[Ghaleon - Max Attack (Right)]
+801DC188 03E7
+
+[Ghaleon - Max Defense (Right)]
+801DC18A 03E7
+
+[Ghaleon - Max Experience]
+801DC1B8 967F
+801DC1BA 0098
+
+[Ghaleon - Max HP]
+801DC182 03E7
+
+[Ghaleon - Max Luck (Left)]
+301DC19B 00FF
+
+[Ghaleon - Max Luck (Right)]
+301DC19D 00FF
+
+[Ghaleon - Max Magic En (Left)]
+301DC198 00FF
+
+[Ghaleon - Max Magic En (Right)]
+801DC190 03E7
+
+[Ghaleon - Max MP]
+801DC186 03E7
+
+[Ghaleon - Max Range (Left)]
+301DC19A 00FF
+
+[Ghaleon - Max Range (Right)]
+301DC193 00FF
+
+[Ghaleon - Max Wisdom (Left)]
+301DC197 00FF
+
+[Ghaleon - Max Wisdom (Right)]
+801DC18E 03E7
+
+[Jessica - 1 Exp. To Next Level]
+801DC07C 0001
+801DC07E 0000
+
+[Jessica - Infinite HP]
+801DC040 03E7
+
+[Jessica - Infinite MP]
+801DC044 03E7
+
+[Jessica - Level 99]
+301DC05C 0063
+
+[Jessica - Max # Attack (Left)]
+301DC059 00FF
+
+[Jessica - Max # Attack (Right)]
+301DC052 00FF
+
+[Jessica - Max Agility (Left)]
+301DC056 00FF
+
+[Jessica - Max Agility (Right)]
+801DC04C 03E7
+
+[Jessica - Max Attack (Left)]
+301DC054 00FF
+
+[Jessica - Max Attack (Right)]
+801DC048 03E7
+
+[Jessica - Max Defense (Left)]
+301DC055 00FF
+
+[Jessica - Max Defense (Right)]
+801DC04A 03E7
+
+[Jessica - Max Experience]
+801DC078 967F
+801DC1BA 0098
+
+[Jessica - Max HP]
+801DC042 03E7
+
+[Jessica - Max Luck (Left)]
+301DC05B 00FF
+
+[Jessica - Max Luck (Right)]
+301DC05D 00FF
+
+[Jessica - Max Magic En (Left)]
+301DC058 00FF
+
+[Jessica - Max Magic En (Right)]
+801DC050 03E7
+
+[Jessica - Max MP]
+801DC046 03E7
+
+[Jessica - Max Range (Left)]
+301DC05A 00FF
+
+[Jessica - Max Range (Right)]
+301DC053 00FF
+
+[Jessica - Max Wisdom (Left)]
+301DC057 00FF
+
+[Jessica - Max Wisdom (Right)]
+801DC04E 03E7
+
+[Kyle - 1 Exp. To Next Level]
+801DC0FC 0001
+801DC0FE 0000
+
+[Kyle - Infinite HP]
+801DC0C0 03E7
+
+[Kyle - Infinite MP]
+801DC0C4 03E7
+
+[Kyle - Level 99]
+301DC0DC 0063
+
+[Kyle - Max # Attack (Left)]
+301DC0D9 00FF
+
+[Kyle - Max # Attack (Right)]
+301DC0D2 00FF
+
+[Kyle - Max Agility (Left)]
+301DC0D6 00FF
+
+[Kyle - Max Agility (Right)]
+801DC0CC 03E7
+
+[Kyle - Max Attack (Left)]
+301DC0D4 00FF
+
+[Kyle - Max Attack (Right)]
+801DC0C8 03E7
+
+[Kyle - Max Defense (Left)]
+301DC0D5 00FF
+
+[Kyle - Max Defense (Right)]
+801DC0CA 03E7
+
+[Kyle - Max Experience]
+801DC0F8 967F
+801DC0FA 0098
+
+[Kyle - Max HP]
+801DC0C2 03E7
+
+[Kyle - Max Luck (Left)]
+301DC0DB 00FF
+
+[Kyle - Max Luck (Right)]
+301DC0DD 00FF
+
+[Kyle - Max Magic En (Left)]
+301DC0D8 00FF
+
+[Kyle - Max Magic En (Right)]
+801DC0D0 03E7
+
+[Kyle - Max MP]
+801DC0C6 03E7
+
+[Kyle - Max Range (Left)]
+301DC0DA 00FF
+
+[Kyle - Max Range (Right)]
+301DC0D3 00FF
+
+[Kyle - Max Wisdom (Left)]
+301DC0D7 00FF
+
+[Kyle - Max Wisdom (Right)]
+801DC0CE 03E7
+
+[Laike - 1 Exp. To Next Level]
+801DC1FC 0001
+801DC1FE 0000
+
+[Laike - Infinite HP]
+801DC1C0 03E7
+
+[Laike - Infinite MP]
+801DC1C4 03E7
+
+[Laike - Level 99]
+301DC1DC 0063
+
+[Laike - Max # Attack (Left)]
+301DC1D9 00FF
+
+[Laike - Max # Attack (Right)]
+301DC1D2 00FF
+
+[Laike - Max Agility (Left)]
+301DC1D6 00FF
+
+[Laike - Max Agility (Right)]
+801DC1CC 03E7
+
+[Laike - Max Attack (Left)]
+301DC1D4 00FF
+
+[Laike - Max Attack (Right)]
+801DC1C8 03E7
+
+[Laike - Max Defense (Left)]
+301DC1D5 00FF
+
+[Laike - Max Defense (Right)]
+801DC1CA 03E7
+
+[Laike - Max Experience]
+801DC1F8 967F
+801DC1FA 0098
+
+[Laike - Max HP]
+801DC1C2 03E7
+
+[Laike - Max Luck (Left)]
+301DC1DB 00FF
+
+[Laike - Max Luck (Right)]
+301DC1DD 00FF
+
+[Laike - Max Magic En (Left)]
+301DC1D8 00FF
+
+[Laike - Max Magic En (Right)]
+801DC1D0 03E7
+
+[Laike - Max MP]
+801DC1C6 03E7
+
+[Laike - Max Range (Left)]
+301DC1DA 00FF
+
+[Laike - Max Range (Right)]
+301DC1D3 00FF
+
+[Laike - Max Wisdom (Left)]
+301DC1D7 00FF
+
+[Laike - Max Wisdom (Right)]
+801DC1CE 03E7
+
+[Lord's of Lunar - 8-ball code]
+D01353D6 0005
+801FFEA8 0008
+
+[Lord's of Lunar - Warping balls]
+801E6F3A 0001
+801E6F8E 0001
+801E6F66 0001
+801E6F62 0001
+801E6FEE 0001
+801E6FDE 0001
+
+[Luna - 1 Exp. To Next Level]
+801DC13C 0001
+801DC13E 0000
+
+[Luna - Infinite HP]
+801DC100 03E7
+
+[Luna - Infinite MP]
+801DC104 03E7
+
+[Luna - Level 99]
+301DC11C 0063
+
+[Luna - Max # Attack (Left)]
+301DC119 00FF
+
+[Luna - Max # Attack (Right)]
+301DC112 00FF
+
+[Luna - Max Agility (Left)]
+301DC116 00FF
+
+[Luna - Max Agility (Right)]
+801DC10C 03E7
+
+[Luna - Max Attack (Left)]
+301DC114 00FF
+
+[Luna - Max Attack (Right)]
+801DC108 03E7
+
+[Luna - Max Defense (Left)]
+301DC115 00FF
+
+[Luna - Max Defense (Right)]
+801DC10A 03E7
+
+[Luna - Max Experience]
+801DC138 967F
+801DC13A 0098
+
+[Luna - Max HP]
+801DC102 03E7
+
+[Luna - Max Luck (Left)]
+301DC11B 00FF
+
+[Luna - Max Luck (Right)]
+301DC11D 00FF
+
+[Luna - Max Magic En (Left)]
+301DC118 00FF
+
+[Luna - Max Magic En (Right)]
+801DC110 03E7
+
+[Luna - Max MP]
+801DC106 03E7
+
+[Luna - Max Range (Left)]
+301DC11A 00FF
+
+[Luna - Max Range (Right)]
+301DC113 00FF
+
+[Luna - Max Wisdom (Left)]
+301DC117 00FF
+
+[Luna - Max Wisdom (Right)]
+801DC10E 03E7
+
+[Mia - 1 Exp. To Next Level]
+801DC0BC 0001
+801DC0BE 0000
+
+[Mia - Infinite HP]
+801DC080 03E7
+
+[Mia - Infinite MP]
+801DC084 03E7
+
+[Mia - Level 99]
+301DC09C 0063
+
+[Mia - Max # Attack (Left)]
+301DC099 00FF
+
+[Mia - Max # Attack (Right)]
+301DC092 00FF
+
+[Mia - Max Agility (Left)]
+301DC096 00FF
+
+[Mia - Max Agility (Right)]
+801DC08C 03E7
+
+[Mia - Max Attack (Left)]
+301DC094 00FF
+
+[Mia - Max Attack (Right)]
+801DC088 03E7
+
+[Mia - Max Defense (Left)]
+301DC095 00FF
+
+[Mia - Max Defense (Right)]
+801DC08A 03E7
+
+[Mia - Max Experience]
+801DC0B8 967F
+801DC0BA 0098
+
+[Mia - Max HP]
+801DC082 03E7
+
+[Mia - Max Luck (Left)]
+301DC09B 00FF
+
+[Mia - Max Luck (Right)]
+301DC09D 00FF
+
+[Mia - Max Magic En (Left)]
+301DC098 00FF
+
+[Mia - Max Magic En (Right)]
+801DC090 03E7
+
+[Mia - Max MP]
+801DC086 03E7
+
+[Mia - Max Range (Left)]
+301DC09A 00FF
+
+[Mia - Max Range (Right)]
+301DC093 00FF
+
+[Mia - Max Wisdom (Left)]
+301DC097 00FF
+
+[Mia - Max Wisdom (Right)]
+801DC08E 03E7
+
+[All Movies Open In Rememberizer]
+801DC3AC FFFF
+801DC3AE FFFF
+
+[All Towns Open To Travel To With Dragon Wings]
+801DC3DC FFFF
+801DC3DE FFFF
+
+[Instant Level Up To 99]
+800282CE 2400
+
+[Max Money]
+801DC37C 967F
+801DC37E 0098
+
+[People In Towns Can't Move]
+800B87EC FFFF
+800B8848 FFFF
+
+[Walk Thru Walls]
+80066716 2400
+
+[Nash - 1 Exp. To Next Level]
+801DC03C 0001
+801DC03E 0000
+
+[Nash - Infinite HP]
+801DC000 03E7
+
+[Nash - Infinite MP]
+801DC004 03E7
+
+[Nash - Level 99]
+301DC01C 0063
+
+[Nash - Max # Attack (Left)]
+301DC019 00FF
+
+[Nash - Max # Attack (Right)]
+301DC012 00FF
+
+[Nash - Max Agility (Left)]
+301DC016 00FF
+
+[Nash - Max Agility (Right)]
+801DC00C 03E7
+
+[Nash - Max Attack (Left)]
+301DC014 00FF
+
+[Nash - Max Attack (Right)]
+801DC008 03E7
+
+[Nash - Max Defense (Left)]
+301DC015 00FF
+
+[Nash - Max Defense (Right)]
+801DC00A 03E7
+
+[Nash - Max Experience]
+801DC038 967F
+801DC03A 0098
+
+[Nash - Max HP]
+801DC002 03E7
+
+[Nash - Max Luck (Left)]
+301DC01B 00FF
+
+[Nash - Max Luck (Right)]
+301DC01D 00FF
+
+[Nash - Max Magic En (Left)]
+301DC018 00FF
+
+[Nash - Max Magic En (Right)]
+801DC010 03E7
+
+[Nash - Max MP]
+801DC006 03E7
+
+[Nash - Max Range (Left)]
+301DC01A 00FF
+
+[Nash - Max Range (Right)]
+301DC013 00FF
+
+[Nash - Max Wisdom (Left)]
+301DC017 00FF
+
+[Nash - Max Wisdom (Right)]
+801DC00E 03E7
+
+[Ramus - 1 Exp. To Next Level]
+801DC17C 0001
+801DC17E 0000
+
+[Ramus - Infinite HP]
+801DC140 03E7
+
+[Ramus - Infinite MP]
+801DC144 03E7
+
+[Ramus - Level 99]
+301DC15C 0063
+
+[Ramus - Max # Attack (Left)]
+301DC159 00FF
+
+[Ramus - Max # Attack (Right)]
+301DC152 00FF
+
+[Ramus - Max Agility (Left)]
+301DC156 00FF
+
+[Ramus - Max Agility (Right)]
+801DC14C 03E7
+
+[Ramus - Max Attack (Left)]
+301DC154 00FF
+
+[Ramus - Max Attack (Right)]
+801DC148 03E7
+
+[Ramus - Max Defense (Left)]
+301DC155 00FF
+
+[Ramus - Max Defense (Right)]
+801DC14A 03E7
+
+[Ramus - Max Experience]
+801DC178 967F
+801DC17A 0098
+
+[Ramus - Max HP]
+801DC142 03E7
+
+[Ramus - Max Luck (Left)]
+301DC15B 00FF
+
+[Ramus - Max Luck (Right)]
+301DC15D 00FF
+
+[Ramus - Max Magic En (Left)]
+301DC158 00FF
+
+[Ramus - Max Magic En (Right)]
+801DC150 03E7
+
+[Ramus - Max MP]
+801DC146 03E7
+
+[Ramus - Max Range (Left)]
+301DC15A 00FF
+
+[Ramus - Max Range (Right)]
+301DC153 00FF
+
+[Ramus - Max Wisdom (Left)]
+301DC157 00FF
+
+[Ramus - Max Wisdom (Right)]
+801DC14E 03E7
+
+[Tempest - 1 Exp. To Next Level]
+801DC23C 0001
+801DC23E 0000
+
+[Tempest - Infinite HP]
+801DC200 03E7
+
+[Tempest - Infinite MP]
+801DC204 03E7
+
+[Tempest - Level 99]
+301DC21C 0063
+
+[Tempest - Max # Attack (Right)]
+301DC212 00FF
+
+[Tempest - Max Agility (Left)]
+301DC216 00FF
+
+[Tempest - Max Agility (Right)]
+801DC20C 03E7
+
+[Tempest - Max Attack (Left)]
+301DC214 00FF
+
+[Tempest - Max Attack (Right)]
+801DC208 03E7
+
+[Tempest - Max Defense (Left)]
+301DC215 00FF
+
+[Tempest - Max Defense (Right)]
+801DC20A 03E7
+
+[Tempest - Max Experience]
+801DC238 967F
+801DC27A 0098
+
+[Tempest - Max Luck (Left)]
+301DC21B 00FF
+
+[Tempest - Max Luck (Right)]
+301DC21D 00FF
+
+[Tempest - Max Magic En (Right)]
+801DC210 03E7
+
+[Tempest - Max MP]
+801DC206 03E7
+
+[Tempest - Max Range (Left)]
+301DC21A 00FF
+
+[Tempest - Max Range (Right)]
+301DC213 00FF
+
+[Tempest - Max Wisdom (Left)]
+301DC217 00FF
+
+[Tempest - Max Wisdom (Right)]
+801DC20E 03E7

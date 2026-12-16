@@ -1,0 +1,185 @@
+# Road Rash 3D (SLUS-00524)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Road%20Rash%203D%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Winner]
+300B57D0 0000
+300B57DC 0000
+E30B5A7C 0020
+E20B5A7C 002A
+300B5A7C 0025
+
+[Camera Fix For Demo Tracks]
+800C1D9C 1000
+
+[Challenge - Race Ends If You Bump Into Anything]
+D00C2308 63CC
+300C6308 0002
+D20E7458 021F
+D10E7458 0214
+E00D9E39 003E
+300C6308 0002
+
+[No Traffic]
+300CDFB0 0000
+
+[Opponents Don't Move Until You're 1st]
+300C67AA 0000
+300C6C56 0000
+300C7102 0000
+300C75AE 0000
+300C7A5A 0000
+300C7F06 0000
+300C83B2 0000
+300C885E 0000
+300C8D0A 0000
+300C91B6 0000
+300C9662 0000
+300C9B0E 0000
+300C9FBA 0000
+300CA466 0000
+300CA912 0000
+
+[Press L1+X To Finish The Race]
+E00D7040 0044
+300C6308 0002
+
+[Press Triangle To Get Back On Track]
+E00D7040 0010
+300C5FEC 000D
+
+[Qualify In All Level 1 Races]
+50000801 0000
+300B688C 0001
+
+[Qualify In All Level 2 Races]
+50000C01 0000
+300B6894 0001
+
+[Qualify In All Level 3 Races]
+50000C01 0000
+300B68A0 0001
+
+[Race Alone]
+C00C1D44 0011
+E00C2108 0012
+300C2108 0001
+E00C2364 0001
+300C2108 0012
+E00C6308 0002
+300C2108 0012
+
+[Race Alone & No Police (Before Race Press L2 To Enable, R2 To Disable)]
+E00D7040 0001
+E00C1FE0 0000
+800A6B94 1000
+D00A6B94 1000
+E00C1FE0 0001
+100C5FEC 0001
+E00D7040 0008
+800A6B94 0214
+
+[Invisibility - Opponent #01 - Full Invisible]
+300C640A 0001
+
+[Invisibility - Opponent #01 - Invisible Rider]
+300C640F 0001
+
+[Invisibility - Opponent #02 - Full Invisible]
+300C68B6 0001
+
+[Invisibility - Opponent #02 - Invisible Rider]
+300C68BB 0001
+
+[Invisibility - Opponent #03 - Full Invisible]
+300C6D62 0001
+
+[Invisibility - Opponent #03 - Invisible Rider]
+300C6D67 0001
+
+[Invisibility - Opponent #04 - Full Invisible]
+300C720E 0001
+
+[Invisibility - Opponent #04 - Invisible Rider]
+300C7213 0001
+
+[Invisibility - Opponent #05 - Full Invisible]
+300C76BA 0001
+
+[Invisibility - Opponent #05 - Invisible Rider]
+300C76BF 0001
+
+[Invisibility - Opponent #06 - Full Invisible]
+300C7B66 0001
+
+[Invisibility - Opponent #06 - Invisible Rider]
+300C7B6B 0001
+
+[Invisibility - Opponent #07 - Full Invisible]
+300C8012 0001
+
+[Invisibility - Opponent #07 - Invisible Rider]
+300C8017 0001
+
+[Invisibility - Opponent #08 - Full Invisible]
+300C84BE 0001
+
+[Invisibility - Opponent #08 - Invisible Rider]
+300C84C3 0001
+
+[Invisibility - Opponent #09 - Full Invisible]
+300C896A 0001
+
+[Invisibility - Opponent #09 - Invisible Rider]
+300C896F 0001
+
+[Invisibility - Opponent #10 - Full Invisible]
+300C8E16 0001
+
+[Invisibility - Opponent #10 - Invisible Rider]
+300C8E1B 0001
+
+[Invisibility - Opponent #11 - Full Invisible]
+300C92C2 0001
+
+[Invisibility - Opponent #11 - Invisible Rider]
+300C92C7 0001
+
+[Invisibility - Opponent #12 - Full Invisible]
+300C976E 0001
+
+[Invisibility - Opponent #12 - Invisible Rider]
+300C9773 0001
+
+[Invisibility - Opponent #13 - Full Invisible]
+300C9C1A 0001
+
+[Invisibility - Opponent #13 - Invisible Rider]
+300C9C1F 0001
+
+[Invisibility - Opponent #14 - Full Invisible]
+300CA0C6 0001
+
+[Invisibility - Opponent #14 - Invisible Rider]
+300CA0CB 0001
+
+[Invisibility - Opponent #15 - Full Invisible]
+300CA572 0001
+
+[Invisibility - Opponent #15 - Invisible Rider]
+300CA577 0001
+
+[Invisibility - Player 1 - Full Invisible]
+300C5F5E 0001
+
+[Invisibility - Player 1 - Invisible Rider]
+300C5F63 0001
+
+[Invisibility - Police Cop #1 - Full Invisible]
+300CAECA 0001
+
+[Invisibility - Police Cop #2 - Full Invisible]
+300CAA1E 0001

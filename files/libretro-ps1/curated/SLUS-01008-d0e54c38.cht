@@ -1,0 +1,131 @@
+# Smurfs, The (SLUS-01008)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Smurfs%2C%20The%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Moon Jump]
+80028EA8 4000
+
+[30 Quarter Moons]
+800A27FE 001E
+
+[99 Bonus Points (Alt)]
+800A27FA 0063
+
+[GodMode]
+80027464 9E59
+80027466 0800
+
+[Have all Quarter Moons (ROM-Version 2.2 or higher required)]
+50000A01 0000
+300C1B59 0007
+
+[Infinite Baby Bottles (Alt)]
+8009C1D0 0063
+
+[Infinite health]
+D009C950 0004
+800276CA 3C00
+D009C950 0008
+800276CA A472
+D009C950 0008
+800276C8 00F8
+
+[Infinite Lives (Alt)]
+800A2802 0009
+
+[Infinite Rattles (Alt)]
+8009C1D8 0063
+
+[PAL2NTSC]
+80062516 3C00
+
+[Show Special Menu (Alternate)]
+8001BFDE 2400
+
+[Skip Game Intro Movie]
+800454A2 2400
+
+[Skip Gameplay Movies]
+80051BEC 0008
+80051BEE 03E0
+80051BF2 2400
+
+[Skip Heliogame Screen]
+8001BD9A 2400
+
+[Skip Infogrames Movie]
+8001BD7A 2400
+
+[Skip Warning Screen]
+8001BD72 2400
+
+[Unlock all levels (ROM-Version 2.2 or higher required)]
+50000918 0000
+800A1D84 FFFF
+
+[Have All Quarter Moon - All Levels Unlocked (Cheat Device 2.2 Or Higher Needed!)]
+3009C6F4 0009
+50000A18 0000
+800A221C FFFF
+
+[Have All Quarter Moon - Alone In The Dark]
+300C1FF6 0007
+
+[Have All Quarter Moon - Gargamel's Castle]
+300C1FFA 0007
+
+[Have All Quarter Moon - Ice Cave]
+300C1FF7 0007
+
+[Have All Quarter Moon - Infinite Health]
+D009CAC8 0004
+800276CA 2400
+D009CAC8 0008
+800276C8 00F8
+D009CAC8 0008
+800276CA A472
+
+[Have All Quarter Moon - Night Ride]
+300C1FF2 0007
+
+[Have All Quarter Moon - On The Mountain Top]
+300C1FF5 0007
+
+[Have All Quarter Moon - Snowbound]
+300C1FF4 0007
+
+[Have All Quarter Moon - Splish Splash]
+300C1FF9 0007
+
+[Have All Quarter Moon - The Diamond Mine]
+300C1FF8 0007
+
+[Have All Quarter Moon - Underground Exploration]
+300C1FF3 0007
+
+[Unlock Level - Alone In The Dark]
+800A227C FFFF
+
+[Unlock Level - Gargamel's Castle]
+800A22DC FFFF
+
+[Unlock Level - Ice Cave]
+800A2294 FFFF
+
+[Unlock Level - On The Mountain Top]
+800A2264 FFFF
+
+[Unlock Level - Snowbound]
+800A224C FFFF
+
+[Unlock Level - Splish Splash]
+800A22C4 FFFF
+
+[Unlock Level - The Diamond Mine]
+800A22AC FFFF
+
+[Unlock Level - Underground Exploration]
+800A2234 FFFF

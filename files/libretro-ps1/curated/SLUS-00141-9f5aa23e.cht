@@ -1,0 +1,45 @@
+# X-COM - UFO Defense (SLUS-00141)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-COM%20-%20UFO%20Defense%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Energy Soldier 1]
+80019A14 5000
+
+[Infinite Energy Soldier 2]
+80019A90 5000
+
+[Infinite Energy Soldier 3]
+80019B88 5000
+
+[Infinite Energy Soldier 4]
+80019B0C 5000
+
+[Infinite Money]
+800D0F36 0040
+
+[Infinite Moves Soldier 1]
+80019A12 2850
+
+[Infinite Moves Soldier 2]
+80019A8E 2450
+
+[Infinite Moves Soldier 3]
+80019B0A 2850
+
+[Infinite Moves Soldier 4]
+80019B86 1C50
+
+[Infinite Shoots Soldier 1]
+8001466C 0020
+
+[Infinite Shoots Soldier 2]
+8001467C 0020
+
+[Infinite Shoots Soldier 3]
+8001468C 0020
+
+[Infinite Shoots Soldier 4]
+8001469C 0020

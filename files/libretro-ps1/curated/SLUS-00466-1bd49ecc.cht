@@ -1,0 +1,15 @@
+# Norse by Norsewest - The Return of the Lost Vikings (SLUS-00466)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Norse%20by%20Norsewest%20-%20The%20Return%20of%20the%20Lost%20Vikings%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Left Viking (1st) - Fake Infinite Energy]
+800B8F9C 0009
+
+[Middle Viking (2nd) - Fake Infinite Energy]
+800B8FA0 0009
+
+[Right Viking (3rd) - Fake Infinite Energy]
+800B8FA4 0009

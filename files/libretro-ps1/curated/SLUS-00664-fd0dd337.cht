@@ -1,0 +1,655 @@
+# Xenogears (SLUS-00664)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Xenogears%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Analog Mode]
+D3062602 0048
+D2062602 00C5
+8005A0FC 1000
+D3062602 FF2F
+D2062062 FFCC
+8005A0FC 4000
+D3062602 4600
+D2062602 B800
+D0059430 0000
+8005A0FC 8000
+D0059430 00FF
+D3062602 29FF
+D2062602 C9FF
+8005A0FC 2000
+D2062602 29FE
+D3062602 00C6
+D3059430 00C5
+D2056430 00FF
+8005A0FC 3000
+D2062602 FF2E
+D3062602 B7FF
+D3059430 0000
+D2059430 002F
+8005A0FC C000
+D2062602 FFCB
+D3062602 C9FE
+D3059430 00CC
+D2059430 00FF
+8005A0FC 6000
+D2059430 0048
+D3059430 0000
+D3062602 0000
+D2062602 45FF
+8005A0FC 9000
+D0059430 0000
+D3062602 B900
+D2062602 DA00
+8005A0FC C000
+D0059430 0000
+D3062602 2000
+D2062602 4500
+8005A0FC 9000
+
+[Infinite Current BP]
+800C3CB8 7530
+
+[Infinite Ep in battle]
+D008B414 CD38
+8008B416 2400
+
+[Infinite EP out of battle]
+D01DDD88 D8F0
+801DDD8A 2400
+
+[Infinite Fuel all Gears]
+D0083F54 CDC4
+80083F56 2400
+D0083F54 CDC4
+800859FA 2400
+
+[Infinite Item usage (In battle)]
+D008BA54 00FF
+8008BA52 2400
+
+[Infinite Item usage (out of battle)]
+D01DBC34 00FF
+801DBC32 2400
+
+[Infinite Total BP]
+800C3CB6 7530
+
+[No Random Battles (Non-World Map)]
+D008E72E 043C
+3008E72E 0000
+D008E732 2484
+3008E732 0000
+D008E732 2400
+8008E72C 0000
+D008E732 2400
+8008E730 0000
+D008E732 2400
+800B22A0 FFFF
+
+[Number of Items switch (out of battle)]
+D01DBD9C F5C4
+801DBD9E 2400
+
+[Quick Level Gain]
+D01E3234 0044
+801E3236 2400
+
+[Save Anywhere]
+D0059374 0004
+800ADB64 0006
+
+[Switch Characters Anywhere]
+D0059374 0001
+800ADB64 0001
+
+[This code makes Fei turn into Id in battle]
+D00C3EB8 0000
+D01FFE90 0000
+D00D2DE4 0001
+800D2C98 00E2
+
+[Adult Emeralda - Infinite EP]
+8006DF58 03E7
+
+[Adult Emeralda - Infinite HP]
+8006DF54 03E7
+
+[Adult Emeralda - Level Up]
+8006DF4C 0001
+8006DF4E 0000
+
+[Adult Emeralda - Max EP]
+8006DF5A 03E7
+
+[Adult Emeralda - Max HP]
+8006DF56 03E7
+
+[Andvali - Max Fuel]
+8006E64C 270F
+8006E64E 270F
+
+[Andvali - Max HP]
+8006E674 967F
+8006E676 0098
+8006E678 967F
+8006E67A 0098
+
+[Bart - Infinite EP]
+8006DADC 03E7
+
+[Bart - Infinite HP]
+8006DAD8 03E7
+
+[Bart - Level Up]
+8006DAD0 0001
+8006DAD2 0000
+
+[Bart - Max EP]
+8006DADE 03E7
+
+[Bart - Max HP]
+8006DADA 03E7
+
+[Bart Soldier - Max Fuel]
+8006E980 270F
+8006E982 270F
+
+[Bart Soldier - Max HP]
+8006E9A8 967F
+8006E9AA 0098
+8006E9AC 967F
+8006E9AE 0098
+
+[Billy - Infinite EP]
+8006DB80 03E7
+
+[Billy - Infinite HP]
+8006DB7C 03E7
+
+[Billy - Level Up]
+8006DB74 0001
+8006DB76 0000
+
+[Billy - Max EP]
+8006DB82 03E7
+
+[Billy - Max HP]
+8006DB7E 03E7
+
+[Brigander - Max Fuel]
+8006E274 270F
+8006E276 270F
+
+[Brigander - Max HP]
+8006E29C 967F
+8006E29E 0098
+8006E2A0 967F
+8006E2A2 0098
+
+[Camera Modifier - Always Able to Rotate 360°]
+300AF9F5 0000
+
+[Chu-Chu - Infinite EP]
+8006DD6C 03E7
+
+[Chu-Chu - Infinite HP]
+8006DD68 03E7
+
+[Chu-Chu - Level Up]
+8006DD60 0001
+8006DD62 0000
+
+[Chu-Chu - Max EP]
+8006DD6E 03E7
+
+[Chu-Chu - Max HP]
+8006DD6A 03E7
+
+[Citan - Infinite EP]
+8006DA38 03E7
+
+[Citan - Infinite HP]
+8006DA34 03E7
+
+[Citan - Level Up]
+8006DA2C 0001
+8006DA2E 0000
+
+[Citan - Max EP]
+8006DA3A 03E7
+
+[Citan - Max HP]
+8006DA36 03E7
+
+[Citan With Katana - Infinite EP]
+8006DEB4 03E7
+
+[Citan With Katana - Infinite HP]
+8006DEB0 03E7
+
+[Citan With Katana - Level Up]
+8006DEA8 0001
+8006DEAA 0000
+
+[Citan With Katana - Max EP]
+8006DEB6 03E7
+
+[Citan With Katana - Max HP]
+8006DEB2 03E7
+
+[Crescens - Max Fuel]
+8006E460 270F
+8006E462 270F
+
+[Crescens - Max HP]
+8006E488 967F
+8006E48A 0098
+8006E48C 967F
+8006E48E 0098
+
+[El Regrs - Max Fuel]
+8006E504 270F
+8006E506 270F
+
+[El Regrs - Max HP]
+8006E52C 967F
+8006E52E 0098
+8006E530 967F
+8006E532 0098
+
+[Elly - Infinite EP]
+8006D994 03E7
+
+[Elly - Infinite HP]
+8006D990 03E7
+
+[Elly - Level Up]
+8006D988 0001
+8006D98A 0000
+
+[Elly - Max EP]
+8006D996 03E7
+
+[Elly - Max HP]
+8006D992 03E7
+
+[Fei - Infinite EP]
+8006D8F0 03E7
+
+[Fei - Infinite HP]
+8006D8EC 03E7
+
+[Fei - Level Up]
+8006D8E4 0001
+8006D8E6 0000
+
+[Fei - Max EP]
+8006D8F2 03E7
+
+[Fei - Max HP]
+8006D8EE 03E7
+
+[Fenrir - Max Fuel]
+8006E5A8 270F
+8006E5AA 270F
+
+[Fenrir - Max HP]
+8006E5D0 967F
+8006E5D2 0098
+8006E5D4 967F
+8006E5D6 0098
+
+[Heimdal 2 - Max Fuel]
+8006E8DC 270F
+8006E8DE 270F
+
+[Heimdal 2 - Max HP]
+8006E904 967F
+8006E906 0098
+8006E908 967F
+8006E90A 0098
+
+[Heimdal - Max Fuel]
+8006E1D0 270F
+8006E1D2 270F
+
+[Heimdal - Max HP]
+8006E1F8 967F
+8006E1FA 0098
+8006E1FC 967F
+8006E1FE 0098
+
+[Infinite B & J M10 Gun Ammo Codes (Billy Lee Black) - Slot 1]
+3006F390 0063
+
+[Infinite B & J M10 Gun Ammo Codes (Billy Lee Black) - Slot 2]
+3006F391 0063
+
+[Infinite B & J M10 Gun Ammo Codes (Billy Lee Black) - Slot 3]
+3006F392 0063
+
+[Infinite B & J M686 Gun Ammo Codes (Billy Lee Black) - Slot 1]
+3006F393 0063
+
+[Infinite B & J M686 Gun Ammo Codes (Billy Lee Black) - Slot 2]
+3006F394 0063
+
+[Infinite B & J M686 Gun Ammo Codes (Billy Lee Black) - Slot 3]
+3006F395 0063
+
+[Infinite Big Gun Ammo Codes (Billy Lee Black) - Slot 1]
+3006F397 0063
+
+[Infinite Big Gun Ammo Codes (Billy Lee Black) - Slot 2]
+3006F398 0063
+
+[Infinite Big Gun Ammo Codes (Billy Lee Black) - Slot 3]
+3006F399 0063
+
+[Infinite Big Gun Ammo Codes (Billy Lee Black) - Slot 4]
+3006F39A 0063
+
+[Infinite Eth Gun Ammo Codes (Billy Lee Black) - Slot 1]
+3006F3A1 0063
+
+[Infinite Eth Gun Ammo Codes (Billy Lee Black) - Slot 2]
+3006F3A2 0063
+
+[Infinite Eth Gun Ammo Codes (Billy Lee Black) - Slot 3]
+3006F3A3 0063
+
+[Infinite Eth Gun Ammo Codes (Billy Lee Black) - Slot 4]
+3006F3A4 0063
+
+[Infinite Eth Gun Ammo Codes (Billy Lee Black) - Slot 5]
+3006F3A5 0063
+
+[Infinite Godfather Ammo Codes (Billy Lee Black) - Slot 1]
+3006F396 0063
+
+[Infinite Matchlock Ammo Codes (Billy Lee Black) - Slot 1]
+3006F39B 0063
+
+[Infinite Matchlock Ammo Codes (Billy Lee Black) - Slot 2]
+3006F39C 0063
+
+[Infinite Matchlock Ammo Codes (Billy Lee Black) - Slot 3]
+3006F39D 0063
+
+[Infinite Matchlock Ammo Codes (Billy Lee Black) - Slot 4]
+3006F39E 0063
+
+[Infinite Matchlock Ammo Codes (Billy Lee Black) - Slot 5]
+3006F39F 0063
+
+[Infinite Matchlock Ammo Codes (Billy Lee Black) - Slot 6]
+3006F3A0 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 1]
+3006F37B 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 10]
+3006F384 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 11]
+3006F385 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 12]
+3006F386 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 13]
+3006F387 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 2]
+3006F37C 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 3]
+3006F37D 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 4]
+3006F37E 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 5]
+3006F37F 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 6]
+3006F380 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 7]
+3006F381 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 8]
+3006F382 0063
+
+[Infinite Weapon Codes (Bartholomew Fatima) - Slot 9]
+3006F383 0063
+
+[Infinite Weapon Codes (Billy Lee Black) - Slot 1]
+3006F388 0063
+
+[Infinite Weapon Codes (Billy Lee Black) - Slot 2]
+3006F389 0063
+
+[Infinite Weapon Codes (Billy Lee Black) - Slot 3]
+3006F38A 0063
+
+[Infinite Weapon Codes (Billy Lee Black) - Slot 4]
+3006F38B 0063
+
+[Infinite Weapon Codes (Citan Uzuki) - Slot 1]
+3006F38C 0063
+
+[Infinite Weapon Codes (Citan Uzuki) - Slot 2]
+3006F38D 0063
+
+[Infinite Weapon Codes (Citan Uzuki) - Slot 3]
+3006F38E 0063
+
+[Infinite Weapon Codes (Citan Uzuki) - Slot 4]
+3006F38F 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 1]
+3006F36C 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 10]
+3006F375 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 11]
+3006F376 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 12]
+3006F377 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 13]
+3006F378 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 14]
+3006F379 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 15]
+3006F37A 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 2]
+3006F36D 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 3]
+3006F36E 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 4]
+3006F36F 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 5]
+3006F370 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 6]
+3006F371 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 7]
+3006F372 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 8]
+3006F373 0063
+
+[Infinite Weapon Codes (Elhaym Van Houten) - Slot 9]
+3006F374 0063
+
+[Maria - Infinite EP]
+8006DE10 03E7
+
+[Maria - Infinite HP]
+8006DE0C 03E7
+
+[Maria - Level Up]
+8006DE04 0001
+8006DE06 0000
+
+[Maria - Max EP]
+8006DE12 03E7
+
+[Maria - Max HP]
+8006DE0E 03E7
+
+[Always Attack Level 3]
+800CCE30 0003
+800CCFA0 0003
+800CD110 0003
+
+[Always Infinite Attack Level]
+800CCE30 0004
+800CCFA0 0004
+800CD110 0004
+
+[Always Run]
+8005A0FC 0040
+
+[Debug Items & Debug Skills]
+8006F65A 2122
+
+[No Battles (Not The Map)]
+800B22A0 FFFF
+800B2294 0015
+
+[Renmazuo - Max Fuel]
+8006E318 270F
+8006E31A 270F
+
+[Renmazuo - Max HP]
+8006E340 967F
+8006E342 0098
+8006E344 967F
+8006E346 0098
+
+[Renmazuoi - Max Fuel]
+8006E6F0 270F
+8006E6F2 270F
+
+[Renmazuoi - Max HP]
+8006E718 967F
+8006E71A 0098
+8006E71C 967F
+8006E71E 0098
+
+[Rico - Infinite EP]
+8006DC24 03E7
+
+[Rico - Infinite HP]
+8006DC20 03E7
+
+[Rico - Level Up]
+8006DC18 0001
+8006DC1A 0000
+
+[Rico - Max EP]
+8006DC26 03E7
+
+[Rico - Max HP]
+8006DC22 03E7
+
+[Stier 2 - Max Fuel]
+8006E794 270F
+8006E796 270F
+
+[Stier 2 - Max HP]
+8006E7BC 967F
+8006E7BE 0098
+8006E7C0 967F
+8006E7C2 0098
+
+[Stier - Max Fuel]
+8006E3BC 270F
+8006E3BE 270F
+
+[Stier - Max HP]
+8006E3E4 967F
+8006E3E6 0098
+8006E3E8 967F
+8006E3EA 0098
+
+[Vierge - Max Fuel]
+8006E12C 270F
+8006E12E 270F
+
+[Vierge - Max HP]
+8006E154 967F
+8006E156 0098
+8006E158 967F
+8006E15A 0098
+
+[WelTall 2 - Max Fuel]
+8006E088 270F
+8006E08A 270F
+
+[WelTall 2 - Max HP]
+8006E0B0 967F
+8006E0B2 0098
+8006E0B4 967F
+8006E0B6 0098
+
+[WelTall - Max Fuel]
+8006DFE4 270F
+8006DFE6 270F
+
+[WelTall - Max HP]
+8006E00C 967F
+8006E00E 0098
+8006E010 967F
+8006E012 0098
+
+[Xenogears - Max Fuel]
+8006E838 270F
+8006E83A 270F
+
+[Xenogears - Max HP]
+8006E860 967F
+8006E862 0098
+8006E864 967F
+8006E866 0098
+
+[Yggdrasil IV - Max Fuel]
+8006EA24 270F
+8006EA26 270F
+
+[Yggdrasil IV - Max HP]
+8006EA4C 967F
+8006EA4E 0098
+8006EA50 967F
+8006EA52 0098
+
+[Young Emeralda - Infinite EP]
+8006DCC8 03E7
+
+[Young Emeralda - Infinite HP]
+8006DCC4 03E7
+
+[Young Emeralda - Level Up]
+8006DCBC 0001
+8006DCBE 0000
+
+[Young Emeralda - Max EP]
+8006DCCA 03E7
+
+[Young Emeralda - Max HP]
+8006DCC6 03E7

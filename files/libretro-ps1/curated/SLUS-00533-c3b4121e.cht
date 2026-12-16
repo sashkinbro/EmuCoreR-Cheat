@@ -1,0 +1,63 @@
+# Felony 11-79 (SLUS-00533)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Felony%2011-79%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Car - 360 (Use Once Then Save)]
+80070BCC 0001
+
+[Unlock Car - BUS (Use Once Then Save)]
+80070B9C 0001
+
+[Car Windows Never Bust]
+8009AD68 0000
+
+[Unlock Car - CIV (Use Once Then Save)]
+80070B90 0001
+
+[Unlock Car - DBL (Use Once Then Save)]
+80070BBC 0001
+
+[Unlock Car - DTK (Use Once Then Save)]
+80070BA0 0001
+
+[Unlock Car - ELS (Use Once Then Save)]
+80070BC4 0001
+
+[Unlock Car - FML (Use Once Then Save)]
+80070BAC 0001
+
+[Unlock Car - GT1 (Use Once Then Save)]
+80070BB8 0001
+
+[Unlock Car - GT5 (Use Once Then Save)]
+80070B88 0001
+
+[Unlock Car - GTK (Use Once Then Save)]
+80070BD4 0001
+
+[Unlock Car - LIM (Use Once Then Save)]
+80070B96 0001
+
+[Unlock Car - NSR (Use Once Then Save)]
+80070B84 0001
+
+[Unlock Car - PCS (Use Once Then Save)]
+80070BB4 0001
+
+[Unlock Car - PLC (Use Once Then Save)]
+80070BB0 0001
+
+[Unlock Car - RCC (Use Once Then Save)]
+80070BD8 0001
+
+[Unlock Car - SSP (Use Once Then Save)]
+80070BD0 0001
+
+[Unlock Car - TNK (Use Once Then Save)]
+80070BC8 0001
+
+[Unlock Car - VPR (Use Once Then Save)]
+80070BC0 0001

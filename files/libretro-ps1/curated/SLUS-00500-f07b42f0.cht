@@ -1,0 +1,21 @@
+# Jimmy Johnson's VR Football '98 (SLUS-00500)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jimmy%20Johnson%27s%20VR%20Football%20%2798%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Away Team - Infinite Time Outs]
+800C6F16 0003
+
+[Away Team - No Time Outs]
+800C6F16 0000
+
+[Away Team - Scores 99]
+800C6F2A 0063
+
+[Home Team - Infinite Time Outs]
+800C601A 0003
+
+[Home Team - No Time Outs]
+800C601A 0000

@@ -1,0 +1,42 @@
+# NASCAR Racing (SLUS-00374)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NASCAR%20Racing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Tire Temp Left Front Inner is 0 Degrees (May Not Work)]
+800F0380 0000
+
+[Tire Temp Left Front Middle is 0 Degrees (May Not Work)]
+800F037C 0000
+
+[Tire Temp Left Front Outer is 0 Degrees (May Not Work)]
+800F0378 0000
+
+[Tire Temp Left Rear Inner is 0 Degrees (May Not Work)]
+800F0374 0000
+
+[Tire Temp Left Rear Middle is 0 Degrees (May Not Work)]
+800F0370 0000
+
+[Tire Temp Left Rear Outer is 0 Degrees (May Not Work)]
+800F036C 0000
+
+[Tire Temp Right Front Inner is 0 Degrees (May Not Work)]
+800F035C 0000
+
+[Tire Temp Right Front Middle is 0 Degrees (May Not Work)]
+800F0358 0000
+
+[Tire Temp Right Front Outer is 0 Degrees (May Not Work)]
+800F0354 0000
+
+[Tire Temp Right Rear Inner is 0 Degrees (May Not Work)]
+800F0368 0000
+
+[Tire Temp Right Rear Middle is 0 Degrees (May Not Work)]
+800F0364 0000
+
+[Tire Temp Right Rear Outer is 0 Degrees (May Not Work)]
+800F0360 0000

@@ -1,0 +1,26 @@
+# Shadow Tower (SLUS-00863)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Shadow%20Tower%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Equipped Item - Have All Items (Cheat Device 2.2 Or Higher Needed!)]
+5000FF02 0000
+801C7590 0063
+
+[Equipped Item - Have All Items In Bag (Cheat Device 2.2 Or Higher Needed!)]
+5000FF02 0000
+801C7590 00E3
+
+[Status Sub Menu - All 265 Items]
+80198F50 0109
+
+[Status Sub Menu - All 630 Creatures]
+80198F58 0276
+
+[Status Sub Menu - All 99 Cunes]
+30198F4F 0063
+
+[Status Sub Menu - Time 0:00]
+80198F5C 0000

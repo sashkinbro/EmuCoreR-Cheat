@@ -1,0 +1,31 @@
+# Xena - Warrior Princess (SLUS-00977)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Xena%20-%20Warrior%20Princess%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[After Level Stats - Enable All Levels With First Save]
+800F123C 001A
+
+[After Level Stats - Enable All Scrolls With First Save]
+800F26BC FFFF
+800F26BE FFFF
+800F26C0 FFFF
+800F26C2 FFFF
+
+[After Level Stats - Got 255 Items]
+800F2778 FFFF
+
+[After Level Stats - Have 255 Kills]
+300F2775 00FF
+
+[After Level Stats - Have 42 Scrolls]
+300F277B 002A
+
+[After Level Stats - Have Max Ending Stats With First Save (Cheat Device 2.2 Or Higher Needed!)]
+50005002 0000
+800F26C4 FFFF
+
+[After Level Stats - Saved 255 Hostages]
+300F2777 00FF

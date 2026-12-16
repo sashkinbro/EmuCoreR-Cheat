@@ -1,0 +1,153 @@
+# Test Drive Off-Road 3 (SLUS-00840)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Test%20Drive%20Off-Road%203%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Extreme Speed Mode]
+3001464A 0042
+
+[Hide All HUD But Minimap]
+80038368 1000
+
+[Invisible Opponent Vehicles]
+800231A6 1000
+
+[Invisible Player Vehicle]
+80022A22 1000
+
+[Opponents Don't Move]
+80012C42 1000
+
+[Play With 'CHNZ' Leftover Texture]
+3007CC1C 0001
+
+[Player 2 Controlled By CPU]
+3007BF5C 0000
+
+[Press L1+X To Win The Race]
+E0094450 0044
+E009425C 0000
+3007EB20 0001
+E0094450 0044
+E009425C 0000
+3007E230 0001
+
+[Stupid AI]
+80036CFE 2400
+
+[Arcade Mode - Have All Tracks]
+8013DA18 FFFF
+8013DA1A FFFF
+8013DA1C FFFF
+8013DA1E FFFF
+
+[Arcade Mode - Have All Tracks (Alt)]
+50000402 0000
+8013DA18 FFFF
+
+[Arcade Mode - Have All Trucks]
+8013D99C FFFF
+8013D99E FFFF
+8013D9A2 0000
+
+[Have All Modifications (All Modes) - Chenowth DR1-V]
+8013D9FC FFFF
+
+[Have All Modifications (All Modes) - Cherokee]
+8013D9F4 FFFF
+
+[Have All Modifications (All Modes) - Defender 90]
+8013D9C0 FFFF
+
+[Have All Modifications (All Modes) - DPV]
+8013DA00 FFFF
+
+[Have All Modifications (All Modes) - Durango]
+8013D9C4 FFFF
+
+[Have All Modifications (All Modes) - Explorer]
+8013D9C8 FFFF
+
+[Have All Modifications (All Modes) - F-150]
+8013D9D8 FFFF
+
+[Have All Modifications (All Modes) - Frontier]
+8013D9D4 FFFF
+
+[Have All Modifications (All Modes) - Grand Cherokee]
+8013D9D0 FFFF
+
+[Have All Modifications (All Modes)]
+50003602 0000
+8013D9A8 FFFF
+
+[Have All Modifications (All Modes) - Hummer]
+8013D9A8 FFFF
+
+[Have All Modifications (All Modes) - Hummer Wagon]
+8013D9B4 FFFF
+
+[Have All Modifications (All Modes) - Humvee]
+8013D9E4 FFFF
+
+[Have All Modifications (All Modes) - Humvee Carrier]
+8013DA08 FFFF
+
+[Have All Modifications (All Modes) - Outback]
+8013D9F0 FFFF
+
+[Have All Modifications (All Modes) - PathFinder]
+8013D9BC FFFF
+
+[Have All Modifications (All Modes) - Racing F-150]
+8013D9EC FFFF
+
+[Have All Modifications (All Modes) - Ram]
+8013D9B0 FFFF
+
+[Have All Modifications (All Modes) - Ram V10]
+8013D9F8 FFFF
+
+[Have All Modifications (All Modes) - Rover Ambulance]
+8013DA10 FFFF
+
+[Have All Modifications (All Modes) - SA-9 Gaskin]
+8013DA0C FFFF
+
+[Have All Modifications (All Modes) - Saleen Explorer]
+8013D9B8 FFFF
+
+[Have All Modifications (All Modes) - Shelby Durango]
+8013D9E8 FFFF
+
+[Have All Modifications (All Modes) - T-Rex]
+8013D9E0 FFFF
+
+[Have All Modifications (All Modes) - Vehicross]
+8013D9AC FFFF
+
+[Have All Modifications (All Modes) - Wrangler]
+8013D9DC FFFF
+
+[Have All Modifications (All Modes) - Wrangler Sport]
+8013D9CC FFFF
+
+[Have All Modifications (All Modes) - Xterra]
+8013DA04 FFFF
+
+[World Tour - All Trucks in Garage]
+8013D9A4 FFFF
+8013D9A6 FFFF
+
+[World Tour - Have Gold Cups All Divisions]
+8013DA34 0000
+8013DA36 0000
+8013DA38 0000
+8013DA3A 0000
+8013DA3C 0000
+
+[World Tour - Max Credits]
+8013DA24 967F
+8013DA26 0098

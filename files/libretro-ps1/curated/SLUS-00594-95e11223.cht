@@ -1,0 +1,304 @@
+# Metal Gear Solid (SLUS-00594, SLUS-80594)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Metal%20Gear%20Solid%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1st Person View (Alt)]
+800B9F72 0240
+
+[All Weapon]
+800B57A2 03E7
+800B57A4 03E7
+800B57A6 03E7
+800B57A8 03E7
+800B57AA 03E7
+800B57AC 03E7
+800B57AE 03E7
+800B57B0 03E7
+800B57B2 03E7
+800B57B4 03E7
+
+[Always Instantly Snap Necks (Alt)]
+D00AE0D0 00C0
+800AE1C0 0027
+
+[Barrier Unprotect (Before Comm. Tower) (Alt)]
+D0173764 55F0
+80173764 8000
+D0173764 55F0
+80173766 FFFF
+
+[Binding]
+800B5318 0003
+
+[Body Explosion (JKC2=Start)]
+D00AC242 0800
+800B57EE 0001
+
+[Clear Stealth (Alt)]
+8016CA98 20CA
+8016CAB8 20CA
+
+[Closeup Mode (Alt)]
+800B9F70 0240
+
+[Drunk Helicopter Mode (Alt)]
+800B9F70 0040
+
+[Earthquake Mode (Alt)]
+800AE0D8 0004
+
+[Elevator Comes Down Immediately At Dock (Alt)]
+D00ADB3C 3073
+D00ADB3E 6130
+801622B4 0000
+
+[FAMAS Is Rifle (Alt)]
+800ADFD8 6972
+800ADFDA 6C66
+800ADFDC 0065
+800ADFE0 6972
+800ADFE2 6C66
+800ADFE4 2E65
+
+[Fin]
+800B530E 0003
+
+[Fire Multiple Nikita Missiles (Alt)]
+D00A1BBC 0001
+800A1BBC 0000
+D00A1BC0 0001
+800A1BC0 0000
+
+[Gasmask Is FAMAS (Alt)]
+80012920 6166
+80012922 616D
+80012924 0073
+8001292C 6166
+8001292E 616D
+80012930 2E73
+80012932 0063
+80012934 0000
+
+[Get Items From Anywhere]
+80035A9A 2400
+
+[Graphics Scrambler (Alt)]
+C00B2D58 0008
+800BDAEC 2006
+800BDAEE 8005
+
+[Infinite HP]
+800B5796 0600
+
+[Infinite Oxygen]
+800AC342 0400
+
+[Infinite Oxygen (Alt)]
+800AC324 0400
+
+[Invincible (Crouch)]
+D00B57A0 0002
+800AC300 0000
+800AC304 1C40
+
+[Invulnerability (Alt)]
+800AE1D2 0080
+
+[Max HP]
+800B5798 0600
+
+[Meryl has nikita (only in nuke bldg. B1) (Alt)]
+D00D7630 454D
+800D7650 696E
+D00D7630 454D
+800D7652 696B
+D00D7630 454D
+800D7654 6174
+
+[Meryl has Psycho's skin (only in commander room) (Alt)]
+D00E7AF8 656D
+800E7AF0 7370
+D00E7AF8 656D
+800E7AF2 6379
+D00E7AF8 656D
+800E7AF4 6F68
+
+[Meryl has Snake's skin (only in nuke bldg. B1) (Alt)]
+D00D7630 454D
+800D7648 6E73
+D00D7630 454D
+800D764A 6B61
+D00D7630 454D
+800D764C 0065
+
+[Multi Nikita Missile]
+D009FDCC 0001
+8009FDCC 0000
+D009FDD0 0001
+8009FDD0 0000
+
+[Never Need Diazepam (Alt)]
+800B752A 0004
+
+[Ninja has Snake's skin (appearance) in lab (Alt)]
+D00E69A0 494E
+800E69CC 6E73
+D00E69A0 494E
+800E69CE 6B61
+D00E69A0 494E
+800E69D0 0065
+
+[Secret Costume (Press L2/R2)]
+D00AC242 0001
+300B46FE 007E
+D00AC242 0002
+300B46FE 007C
+
+[Secret Mode VR Training]
+D00AC240 0020
+300B499B 0020
+
+[Secret Path]
+800AC258 0041
+800AC290 0181
+
+[SOCOM Is Rifle (Alt)]
+800ADFB0 6972
+800ADFB2 6C66
+800ADFB4 0065
+800ADFB8 6972
+800ADFBA 6C66
+800ADFBC 0065
+800ADFC8 6972
+800ADFCA 6C66
+800ADFCC 2E65
+800ADFCE 0063
+
+[Stealth]
+800B530C 0003
+
+[Super]
+800B532A 0003
+
+[Superman Mode (Alt)]
+80172FCC 0400
+
+[Switchable Walk Through Walls-R2 Up=On, R2 Down=Off.]
+D00B2D60 4008
+80027258 002F
+D00B2D60 4008
+8002725A 1A40
+D00B2D60 1008
+80027258 9CC4
+D00B2D60 1008
+8002725A 0800
+
+[Timer Bomb]
+800B5320 0003
+
+[Upside-Down Mode (Alt)]
+80172FCC 0800
+
+[Use 0 For Any Shot/Bomb]
+80066096 0000
+800666B2 0000
+80066D3A 0000
+80067398 0000
+8006739A 0000
+800678DE 0000
+80067C8E 0000
+80067FDA 0000
+80066D3A 0000
+80066D3A 0000
+8006872E 0000
+
+[Use 0 For Ration]
+8003D060 0000
+8003D062 0000
+80050620 0000
+80050622 0000
+
+[Gun Modifications - FA-MAS/Infinite Ammo/255]
+800B753C 00FF
+800B7550 00FF
+
+[Gun Modifications - Full Auto SOCOM/Infinite Ammo/Silenced/255]
+800B753A 00FF
+800B7590 0000
+800AE16C 000D
+800B754E 00FF
+
+[Gun Modifications - PSG-1/Infinite Ammo/255]
+800B7546 00FF
+800B7560 00FF
+
+[Gun Modifications - Stinger/Infinite Ammo/255]
+800B7542 00FF
+800B7556 00FF
+
+[Item/Weapon - Body Armor]
+800B5308 0003
+
+[Item/Weapon - Camera]
+800B5310 0003
+
+[Item/Weapon - Cardboard Box]
+800B5300 0003
+
+[Item/Weapon - Diazepam]
+800B531A 0003
+
+[Item/Weapon - Disk]
+800B5324 0003
+
+[Item/Weapon - Dog Food]
+800B5314 0003
+
+[Item/Weapon - Gasmask]
+800B5306 0003
+
+[Item/Weapon - Ketchup]
+800B530A 0003
+
+[Item/Weapon - LV.3 Card]
+800B531E 0003
+
+[Item/Weapon - Medicine]
+800B5316 0003
+
+[Item/Weapon - Mine D.]
+800B5322 0003
+
+[Item/Weapon - Night Vision Goggles]
+800B5302 0003
+
+[Item/Weapon - PAL Key]
+800B531C 0003
+
+[Item/Weapon - PSGI Gun With Infinite Bullets]
+800B52E0 000C
+
+[Item/Weapon - Ration]
+800B5312 0003
+
+[Item/Weapon - Ration Don't Freeze]
+800B580A 0000
+
+[Item/Weapon - Rope]
+800B5326 0003
+
+[Item/Weapon - Scarf]
+800B5328 0003
+
+[Item/Weapon - Socom Gun With Infinite Bullets]
+800B52CE 000C
+
+[Item/Weapon - Thermal Goggles]
+800B5304 0003
+
+[Rank - Ending Score Codes Play Time Is 0]
+800AC2D8 0000
+800AC2DA 0000

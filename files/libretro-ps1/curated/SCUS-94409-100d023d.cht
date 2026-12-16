@@ -1,0 +1,28 @@
+# Codename - Tenka (SCUS-94409)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Codename%20-%20Tenka%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Cannot Be Frozen]
+800595D0 FFFF
+
+[Faster Level Warp Menu Navigation]
+800662E2 0000
+
+[Inf Ammo]
+300662D2 0001
+
+[Inf HPS (Health)]
+300662D6 0001
+
+[Infinite Sprint]
+80019DDC 0046
+
+[No Damage Screen Effects]
+80055B50 0000
+8006629A 0000
+8006629C 0000
+8006629E 0000

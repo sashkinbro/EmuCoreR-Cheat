@@ -1,0 +1,107 @@
+# Dance Dance Revolution - Disney Mix (SLUS-01281)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dance%20Dance%20Revolution%20-%20Disney%20Mix%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Dance Magic Mode: Max Power (P1)]
+800E42EC 0002
+800E42EE 00FF
+
+[Dance Magic Mode: Max Power (P2)]
+800E42F8 0002
+800E42FA 00FF
+
+[Max Dance Gauge (P2)]
+80083364 03E8
+
+[Perfect Stage Results (P1)]
+80081816 03E7
+800832C2 03E7
+50000402 0000
+800832C4 0000
+
+[Perfect Stage Results (P2)]
+8008336E 03E7
+80084E1A 03E7
+50000402 0000
+80084E1C 0000
+
+[P1 Statistic - Max Boo]
+800832C8 270F
+
+[P1 Statistic - Max Combo]
+80081816 270F
+
+[P1 Statistic - Max Good]
+800832C6 270F
+
+[P1 Statistic - Max Great]
+800832C4 270F
+
+[P1 Statistic - Max Misses]
+800832CA 270F
+
+[P1 Statistic - No Boo]
+800832C8 0000
+
+[P1 Statistic - No Combo]
+80081816 0000
+
+[P1 Statistic - No Good]
+800832C6 0000
+
+[P1 Statistic - No Great]
+800832C4 0000
+
+[P1 Statistic - No Misses]
+800832CA 0000
+
+[P1 Statistic - No Perfect]
+800832C2 0000
+
+[P1 Statistic - P2 Max Combo]
+8007D186 03E7
+
+[P1 Statistic - P2 No Combo]
+8007D186 0000
+
+[P1 Statistic - P2 No Dance Meter]
+80083364 0000
+
+[P2 Statistic - Max Boo]
+80084E20 270F
+
+[P2 Statistic - Max Combo]
+8008336E 270F
+
+[P2 Statistic - Max Good]
+80084E1E 270F
+
+[P2 Statistic - Max Great]
+80084E1C 270F
+
+[P2 Statistic - Max Misses]
+80084E22 270F
+
+[P2 Statistic - Max Perfect]
+80084E1A 270F
+
+[P2 Statistic - No Boo]
+80084E20 0000
+
+[P2 Statistic - No Combo]
+8008336E 0000
+
+[P2 Statistic - No Good]
+80084E1E 0000
+
+[P2 Statistic - No Great]
+80084E1C 0000
+
+[P2 Statistic - No Misses]
+80084E22 0000
+
+[P2 Statistic - No Perfect]
+80084E1A 0000

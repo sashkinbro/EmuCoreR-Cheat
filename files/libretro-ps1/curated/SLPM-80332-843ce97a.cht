@@ -1,0 +1,25 @@
+# Ehrgeiz - God Bless the Ring (SLPM-80332)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ehrgeiz%20-%20God%20Bless%20the%20Ring%20%28Japan%29%20%28Demo%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[CPU Lose (Press Select)]
+D00E0208 0100
+80115514 0000
+
+[Infinite HP P1]
+80111598 0100
+
+[Infinite HP P1 (Alt)]
+80115514 0100
+
+[Infinite MP P1]
+8011237E 0100
+
+[Infinite MP P1 (Alt)]
+801162FA 0100
+
+[Infinite Time]
+80107BA4 18EA

@@ -1,0 +1,323 @@
+# Fear Effect 2 - Retro Helix (SLUS-01266)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Fear%20Effect%202%20-%20Retro%20Helix%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Big Head Mode]
+3007B4F8 0080
+
+[Game Time (00:00:00)]
+8007B4F4 0000
+8007B4F6 0000
+
+[Infinite Ammo]
+3007B4F8 0001
+
+[Infinite ammo (ASM)]
+D0040146 1040
+80040146 1000
+
+[Infinite Ammo & No-Fear]
+8007B4F8 0003
+
+[Infinite ammo alternative (ASM)]
+D0040150 FFFF
+80040150 0000
+
+[Infinite Ammo, No-Fear, Weapons & Big Head Mode]
+8007B4F8 0183
+
+[Infinite health (ASM)]
+D0049992 1440
+80049992 2400
+
+[Invincibility (ASM)]
+D00468D6 1062
+800468D6 2400
+
+[No-Fear]
+3007B4F8 0002
+
+[SRF / Semi-Rapid Fire]
+80082680 0000
+
+[Hana Tsu-Vachel - Have Bandage]
+3008BBE3 0001
+
+[Hana Tsu-Vachel - Have Bell]
+3008BBE1 0001
+
+[Hana Tsu-Vachel - Have Blasting Caps]
+3008BBDE 0001
+
+[Hana Tsu-Vachel - Have Cellular Phone]
+3008BBDD 0001
+
+[Hana Tsu-Vachel - Have DNA Disk]
+3008BBE0 0001
+
+[Hana Tsu-Vachel - Have Drained Battery]
+3008BBF1 0001
+
+[Hana Tsu-Vachel - Have Empty Slot]
+3008BBF2 0001
+
+[Hana Tsu-Vachel - Have Fixer Battery]
+3008BBF0 0001
+
+[Hana Tsu-Vachel - Have Fixer Chip]
+3008BBE8 0001
+
+[Hana Tsu-Vachel - Have Fixer Head Key]
+3008BBEB 0001
+
+[Hana Tsu-Vachel - Have Fixer Piston]
+3008BBEE 0001
+
+[Hana Tsu-Vachel - Have Flash Disk]
+3008BBDF 0001
+
+[Hana Tsu-Vachel - Have Green Key Card]
+3008BBEA 0001
+
+[Hana Tsu-Vachel - Have Hacking Computer]
+3008BBEC 0001
+
+[Hana Tsu-Vachel - Have Machine Cog]
+3008BBEF 0001
+
+[Hana Tsu-Vachel - Have Metal Hook]
+3008BBED 0001
+
+[Hana Tsu-Vachel - Have Mirror]
+3008BBE5 0001
+
+[Hana Tsu-Vachel - Have Mirror Segment]
+3008BBE2 0001
+
+[Hana Tsu-Vachel - Have Pearl]
+3008BBE4 0001
+
+[Hana Tsu-Vachel - Have Sniper Scope]
+3008BBF6 0001
+
+[Hana Tsu-Vachel - Have Video Tape A]
+3008BBF4 0001
+
+[Hana Tsu-Vachel - Have Video Tape B]
+3008BBF5 0001
+
+[Hana Tsu-Vachel - Have Wires]
+3008BBF3 0001
+
+[Hana Tsu-Vachel - Have Yellow Key Card]
+3008BBE9 0001
+
+[Hana Tsu-Vachel - Infinite Ammo-Assault Rifle]
+8008BC0C 03E7
+
+[Hana Tsu-Vachel - Infinite Ammo-Pistol]
+8008BC08 03E7
+
+[Hana Tsu-Vachel - Infinite Ammo-Shotgun]
+8008BC0E 03E7
+
+[Hana Tsu-Vachel - Infinite Ammo-Uzi]
+8008BC0A 03E7
+
+[Hana Tsu-Vachel - Never Reload-Assault Rifle]
+8008BB54 03E7
+
+[Hana Tsu-Vachel - Never Reload-Pistol]
+8008BB3C 03E7
+
+[Hana Tsu-Vachel - Never Reload-Shotgun]
+8008BB64 03E7
+
+[Hana Tsu-Vachel - Never Reload-Uzi]
+8008BB44 03E7
+
+[Jakob 'Deke' Decourt - Have Ancient Gold Crank]
+3008BDF1 0001
+
+[Jakob 'Deke' Decourt - Have Ancient Red Crank]
+3008BDF0 0001
+
+[Jakob 'Deke' Decourt - Have Archeology Key]
+3008BDEC 0001
+
+[Jakob 'Deke' Decourt - Have Combined Mirror]
+3008BDF3 0001
+
+[Jakob 'Deke' Decourt - Have Diesel Fuel]
+3008BDEB 0001
+
+[Jakob 'Deke' Decourt - Have Dynamite]
+3008BDED 0001
+
+[Jakob 'Deke' Decourt - Have Elevator Lock Key]
+3008BDEF 0001
+
+[Jakob 'Deke' Decourt - Have Genetic Marker]
+3008BDEA 0001
+
+[Jakob 'Deke' Decourt - Have Machine Key]
+3008BDEE 0001
+
+[Jakob 'Deke' Decourt - Have Mirror Segment]
+3008BDF2 0001
+
+[Jakob 'Deke' Decourt - Have Peach]
+3008BDE9 0001
+
+[Jakob 'Deke' Decourt - Have Phoenix Amulet]
+3008BDE8 0001
+
+[Jakob 'Deke' Decourt - Infinite Ammo-Assault Rifle]
+8008BE0C 03E7
+
+[Jakob 'Deke' Decourt - Infinite Ammo-GL 150]
+8008BE12 03E7
+
+[Jakob 'Deke' Decourt - Infinite Ammo-Pistol]
+8008BE08 03E7
+
+[Jakob 'Deke' Decourt - Infinite Ammo-Shotgun]
+8008BE0E 03E7
+
+[Jakob 'Deke' Decourt - Never Reload-Assault Rifle]
+8008BD54 03E7
+
+[Jakob 'Deke' Decourt - Never Reload-GL 150]
+8008BD8C 03E7
+
+[Jakob 'Deke' Decourt - Never Reload-Pistol]
+8008BD4C 03E7
+
+[Jakob 'Deke' Decourt - Never Reload-Shotgun]
+8008BD64 03E7
+
+[Rain Qin - Infinite Ammo-Pistol Ammo]
+8008BF08 03E7
+
+[Rain Qin - Infinite Ammo-Shotgun]
+8008BF0E 03E7
+
+[Rain Qin - Infinite Ammo-Uzi]
+8008BF0A 03E7
+
+[Rain Qin - Infinite Assult Rifle Ammo]
+8008BF0C 03E7
+
+[Rain Qin - Never Reload Assult Rifle]
+8008BE54 03E7
+
+[Rain Qin - Never Reload-Pistol]
+8008BE3C 03E7
+
+[Rain Qin - Never Reload-Shotgun]
+8008BE64 03E7
+
+[Rain Qin - Never Reload-Uzi]
+8008BE44 03E7
+
+[Royce Glas - Have Blood Sample]
+3008BCFD 0001
+
+[Royce Glas - Have Broken Diggin Tool]
+3008BCFB 0001
+
+[Royce Glas - Have C4]
+3008BCF0 0001
+
+[Royce Glas - Have Chinese Fan]
+3008BCFA 0001
+
+[Royce Glas - Have Crowbar]
+3008BCF1 0001
+
+[Royce Glas - Have Diamond]
+3008BD00 0001
+
+[Royce Glas - Have Digging Tool]
+3008BCF8 0001
+
+[Royce Glas - Have Dragon Plaque]
+3008BCF7 0001
+
+[Royce Glas - Have Fresh Water Goblet]
+3008BCFE 0001
+
+[Royce Glas - Have Fresh Water Gourd]
+3008BCFC 0001
+
+[Royce Glas - Have Gate Key]
+3008BCEE 0001
+
+[Royce Glas - Have Gold Crystal]
+3008BCF2 0001
+
+[Royce Glas - Have Grappling Hook]
+3008BCF9 0001
+
+[Royce Glas - Have Paper Doll]
+3008BD01 0001
+
+[Royce Glas - Have Rock Salt]
+3008BCF5 0001
+
+[Royce Glas - Have Salt]
+3008BCF4 0001
+
+[Royce Glas - Have Salt Water Goblet]
+3008BCFF 0001
+
+[Royce Glas - Have Salt Water Goblet (Alt)]
+3008BD02 0001
+
+[Royce Glas - Have Tiger Plaque]
+3008BCF6 0001
+
+[Royce Glas - Have Utility Key]
+3008BCEF 0001
+
+[Royce Glas - Have Water Crystal]
+3008BCF3 0001
+
+[Royce Glas - Infinite Ammo-Assault Rifle]
+8008BD0C 03E7
+
+[Royce Glas - Infinite Ammo-GL 150]
+8008BD12 03E7
+
+[Royce Glas - Infinite Ammo-Pistol]
+8008BD08 03E7
+
+[Royce Glas - Infinite Ammo-R1]
+8008BD14 03E7
+
+[Royce Glas - Infinite Ammo-Uzi]
+8008BD0A 03E7
+
+[Royce Glas - Infinite Shotgun Ammo]
+8008BD0E 03E7
+
+[Royce Glas - Never Reload-Assault Rifle]
+8008BC54 03E7
+
+[Royce Glas - Never Reload-GL 150]
+8008BC8C 03E7
+
+[Royce Glas - Never Reload-Pistol]
+8008BC3C 03E7
+
+[Royce Glas - Never Reload-R1]
+8008BCAC 03E7
+
+[Royce Glas - Never Reload-Shotgun]
+8008BC64 03E7
+
+[Royce Glas - Never Reload-Uzi]
+8008BC44 03E7

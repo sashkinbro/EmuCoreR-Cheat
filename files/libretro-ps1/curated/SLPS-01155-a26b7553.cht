@@ -1,0 +1,51 @@
+# Bomberman World (SLPS-01155)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bomberman%20World%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Battle Mode - Infinite Time]
+80073156 29B0
+
+[Battle Mode - P1 & P2 No Wins]
+80073244 0000
+
+[Battle Mode - P3 & P4 No Wins]
+80073246 0000
+
+[Battle Mode - P5 No Wins]
+80073248 0000
+
+[Normal Mode - Carry Bomb]
+300CE161 0008
+
+[Normal Mode - Infinite Life]
+800CE1D0 0009
+
+[Normal Mode - InfiniteTime]
+80073156 2A31
+
+[Normal Mode - Invincible]
+800CE192 00E4
+
+[Normal Mode - Kick Available]
+300CE161 0002
+
+[Normal Mode - Killer Bomb]
+300CE160 0004
+
+[Normal Mode - Max Bomb]
+800CE184 000A
+
+[Normal Mode - Max Fire]
+800CE1D2 000A
+
+[Normal Mode - Multi Bomb]
+300CE160 0040
+
+[Normal Mode - Punch Available]
+300CE15B 0004
+
+[Normal Mode - Push Available]
+300CE161 0004

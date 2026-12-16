@@ -1,0 +1,397 @@
+# WCW Nitro (SLUS-00397)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WCW%20Nitro%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Don't recover health]
+80074EA0 0000
+
+[Hit Anywhere (Both Players)]
+80075896 2400
+
+[Infinite Decision Timer]
+8008B1E0 0695
+
+[Infinite Health P2]
+D008B190 0100
+801EFBAC 03E8
+
+[PAL2NTSC]
+8001F8AE 3C00
+
+[Secret Rings - 1984]
+80063698 0001
+
+[Secret Rings - Boudoir]
+8006367C 0001
+
+[Secret Rings - Circus]
+80063668 0001
+
+[Secret Rings - Disco]
+8006368C 0001
+
+[Secret Rings - Graveyard]
+80063660 0001
+
+[Secret Rings - Hall of Mirrors]
+80063680 0001
+
+[Secret Rings - Hive]
+8006366C 0001
+
+[Secret Rings - Jungle]
+80063690 0001
+
+[Secret Rings - Psychodelic]
+80063688 0001
+
+[Secret Rings - Quark]
+8006369C 0001
+
+[Secret Rings - Reck Room]
+80063684 0001
+
+[Secret Rings - Spaceship]
+80063664 0001
+
+[Secret Rings - Texas]
+800636A0 0001
+
+[Secret Rings - Turbo]
+80063670 0001
+
+[Secret Rings - Wunderland]
+80063674 0001
+
+[Unlock Secret Character - Annie Mae]
+80063608 0001
+
+[Unlock Secret Character - Bobby the Brain]
+800635A4 0001
+
+[Unlock Secret Character - Bones]
+80063600 0001
+
+[Unlock Secret Character - Brian]
+8006364C 0001
+
+[Unlock Secret Character - Buzz]
+800635F0 0001
+
+[Unlock Secret Character - Cobra]
+80063618 0001
+
+[Unlock Secret Character - Disco Inferno]
+800635A0 0001
+
+[Unlock Secret Character - Donn]
+80063638 0001
+
+[Unlock Secret Character - Dudeman]
+80063640 0001
+
+[Unlock Secret Character - Dweeble]
+8006360C 0001
+
+[Unlock Secret Character - Ecto]
+80063610 0001
+
+[Unlock Secret Character - Eddie the Wire]
+80063634 0001
+
+[Unlock Secret Character - Eric Bischoff]
+80063596 0001
+
+[Unlock Secret Character - Flyboy]
+8006362C 0001
+
+[Unlock Secret Character - Frankensteiner]
+800635FC 0001
+
+[Unlock Secret Character - Fush]
+80063628 0001
+
+[Unlock Secret Character - Greyling]
+800635E0 0001
+
+[Unlock Secret Character - Hulkster]
+800635D4 0001
+
+[Unlock Secret Character - Ivan]
+800635F4 0001
+
+[Unlock Secret Character - Jaquelyn]
+800635C4 0001
+
+[Unlock Secret Character - Jaumbo]
+80063620 0001
+
+[Unlock Secret Character - Jericho]
+8006359C 0001
+
+[Unlock Secret Character - Jimmy Hart]
+800635BC 0001
+
+[Unlock Secret Character - John]
+80063624 0001
+
+[Unlock Secret Character - Kimberly]
+800635CC 0001
+
+[Unlock Secret Character - Konnan]
+800635D0 0001
+
+[Unlock Secret Character - Madusa]
+800635C8 0001
+
+[Unlock Secret Character - Mean Gene]
+8006359A 0001
+
+[Unlock Secret Character - Mike]
+80063644 0001
+
+[Unlock Secret Character - Miss Elizabeth]
+800635A8 0001
+
+[Unlock Secret Character - Pee Wee]
+800635D8 0001
+
+[Unlock Secret Character - Ray Mysterio Jr.]
+800635B8 0001
+
+[Unlock Secret Character - Reanimator]
+8006361C 0001
+
+[Unlock Secret Character - Santa Claws]
+80063604 0001
+
+[Unlock Secret Character - Savage]
+800635E8 0001
+
+[Unlock Secret Character - Schiavone]
+800635E4 0001
+
+[Unlock Secret Character - Sonny Ono]
+800635AC 0001
+
+[Unlock Secret Character - Steve]
+80063648 0001
+
+[Unlock Secret Character - Steve McMichael]
+800635B4 0001
+
+[Unlock Secret Character - Steven Regal]
+800635C0 0001
+
+[Unlock Secret Character - Stinger]
+800635DC 0001
+
+[Unlock Secret Character - Superfan]
+80063650 0001
+
+[Unlock Secret Character - T Rex]
+800635F8 0001
+
+[Unlock Secret Character - Tony the Rod]
+80063630 0001
+
+[Unlock Secret Character - Ultimo Dragon]
+800635B0 0001
+
+[Unlock Secret Character - Uncle Monkey]
+8006363C 0001
+
+[Unlock Secret Character - Virtual Andy]
+80063614 0001
+
+[Unlock Secret Character - Whitey]
+800635EC 0001
+
+[Unlock Secret Character - Enable Annie Mae]
+80063394 0001
+
+[Unlock Secret Character - Enable Bobby The Brain]
+80063330 0001
+
+[Unlock Secret Character - Enable Bones]
+8006338C 0001
+
+[Unlock Secret Character - Enable Brian]
+800633D8 0001
+
+[Unlock Secret Character - Enable Buzz]
+8006337C 0001
+
+[Unlock Secret Character - Enable Cobra]
+800633A4 0001
+
+[Unlock Secret Character - Enable Disco Inferno]
+8006332C 0001
+
+[Unlock Secret Character - Enable Donn]
+800633C4 0001
+
+[Unlock Secret Character - Enable Dudeman]
+800633CC 0001
+
+[Unlock Secret Character - Enable Dweeble]
+80063398 0001
+
+[Unlock Secret Character - Enable Ecto]
+8006339C 0001
+
+[Unlock Secret Character - Enable Eddie The Wire]
+800633C0 0001
+
+[Unlock Secret Character - Enable Flyboy]
+800633B8 0001
+
+[Unlock Secret Character - Enable Frankensteiner]
+80063388 0001
+
+[Unlock Secret Character - Enable FUSH]
+800633B4 0001
+
+[Unlock Secret Character - Enable Greyling]
+8006336C 0001
+
+[Unlock Secret Character - Enable Hulkster]
+80063360 0001
+
+[Unlock Secret Character - Enable Ivan]
+80063380 0001
+
+[Unlock Secret Character - Enable Jacquelyn]
+80063350 0001
+
+[Unlock Secret Character - Enable Jaumbo]
+800633AC 0001
+
+[Unlock Secret Character - Enable Jericho]
+80063328 0001
+
+[Unlock Secret Character - Enable Jimmy Hart]
+80063348 0001
+
+[Unlock Secret Character - Enable John]
+800633B0 0001
+
+[Unlock Secret Character - Enable Kimberly]
+80063358 0001
+
+[Unlock Secret Character - Enable Konnan]
+8006335C 0001
+
+[Unlock Secret Character - Enable Madusa]
+80063354 0001
+
+[Unlock Secret Character - Enable Mean Gene]
+80063324 0001
+
+[Unlock Secret Character - Enable Mike]
+800633D0 0001
+
+[Unlock Secret Character - Enable Miss Elizabeth]
+80063334 0001
+
+[Unlock Secret Character - Enable Pee Wee]
+80063364 0001
+
+[Unlock Secret Character - Enable Reanimator]
+800633A8 0001
+
+[Unlock Secret Character - Enable Rey Mysterio Jr.]
+80063344 0001
+
+[Unlock Secret Character - Enable Santa Claws]
+80063390 0001
+
+[Unlock Secret Character - Enable Savage]
+80063374 0001
+
+[Unlock Secret Character - Enable Schiavone]
+80063370 0001
+
+[Unlock Secret Character - Enable Sonny Onoo]
+80063338 0001
+
+[Unlock Secret Character - Enable Steve]
+800633D4 0001
+
+[Unlock Secret Character - Enable Steve McMichael]
+80063340 0001
+
+[Unlock Secret Character - Enable Steven Regal]
+8006334C 0001
+
+[Unlock Secret Character - Enable Stinger]
+80063368 0001
+
+[Unlock Secret Character - Enable Superfan]
+800633DC 0001
+
+[Unlock Secret Character - Enable T.Rex]
+80063384 0001
+
+[Unlock Secret Character - Enable Tony The Rod]
+800633BC 0001
+
+[Unlock Secret Character - Enable Ultimo Dragon]
+8006333C 0001
+
+[Unlock Secret Character - Enable Uncle Monkey]
+800633C8 0001
+
+[Unlock Secret Character - Enable Virtual Andy]
+800633A0 0001
+
+[Unlock Secret Character - Enable Whitey]
+80063378 0001
+
+[Unlock Secret Rings - 1984]
+80063434 0001
+
+[Unlock Secret Rings - Boudoir]
+80063418 0001
+
+[Unlock Secret Rings - Circus]
+800633F4 0001
+
+[Unlock Secret Rings - Disco]
+80063428 0001
+
+[Unlock Secret Rings - Graveyard]
+800633EC 0001
+
+[Unlock Secret Rings - Hall of Mirrors]
+8006341C 0001
+
+[Unlock Secret Rings - Hive]
+800633F8 0001
+
+[Unlock Secret Rings - Jungle]
+8006342C 0001
+
+[Unlock Secret Rings - Psychodelic]
+80063424 0001
+
+[Unlock Secret Rings - Quark]
+80063438 0001
+
+[Unlock Secret Rings - Reck Room]
+80063420 0001
+
+[Unlock Secret Rings - Spaceship]
+800633F0 0001
+
+[Unlock Secret Rings - Texas]
+8006343C 0001
+
+[Unlock Secret Rings - Turbo]
+800633FC 0001
+
+[Unlock Secret Rings - Wunderland]
+80063400 0001

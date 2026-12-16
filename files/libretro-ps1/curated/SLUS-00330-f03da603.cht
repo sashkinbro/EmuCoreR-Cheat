@@ -1,0 +1,107 @@
+# Mortal Kombat Trilogy (SLUS-00330)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%20Trilogy%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Disable Dark Fatalities]
+800327EC 0000
+
+[Enable Collision Boxes]
+8003C7A4 0001
+
+[Fatality Darkness Modifier]
+D00BA594 1100
+800327EC FF80
+D00BA594 4100
+800327EC 0000
+
+[Fighters Speed Modifier]
+D00BA594 0100
+80053C40 000C
+D00BA594 0104
+80053C40 0000
+D00BA594 0108
+80053C40 0008
+
+[Finish Him/Her In Slow Motion]
+D0032452 0003
+800B5F6C FF1E
+
+[Hit Anywhere (Both Players)]
+8008790E 2400
+8008795A 2400
+
+[Hyper Mode]
+D00A4808 0005
+800A4808 0000
+
+[Infinite Run (Kombat Kode)]
+8003257E 0001
+
+[Infinite Run P1]
+80032148 0030
+
+[Infinite Run P2]
+800322C0 0030
+
+[Level Select Enabled]
+8003C97C 0001
+
+[Only Do Special Moves P1]
+80032138 06E0
+
+[Only Do Special Moves P2]
+80032280 06E8
+
+[P1 Free Movement]
+D0032138 06E0
+80032138 0758
+
+[P1 Needs 1 Round to Win]
+D003214C 0000
+8003214C 0001
+
+[P1 Never Wins]
+8003214C 0000
+
+[P2 Cannot Inflict Damage]
+800325C0 0001
+
+[P2 Free Movement]
+D00322B0 06E0
+800322B0 0758
+
+[P2 Needs 1 Round To Win]
+D00322C4 0000
+800322C4 0001
+
+[P2 Never Wins]
+800322C4 0000
+
+[Pause Does Not Dim Screen]
+800BA5AC 0080
+800BA5C8 0080
+800BA5E8 0080
+
+[Players Can Walk Through Each Other]
+D00BA594 2000
+80032424 0030
+D00BA596 2000
+80032424 0030
+D00BA594 8000
+80032424 0030
+D00BA596 8000
+80032424 0030
+
+[Quick Uppercut Recovery (Kombat Kode)]
+8003257C 0001
+
+[Slow Motion]
+D00A4808 0005
+800A4808 0009
+
+[Throwing Disabled (Kombat Kode)]
+8003255A 0001

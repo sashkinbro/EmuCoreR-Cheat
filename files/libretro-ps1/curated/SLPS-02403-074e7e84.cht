@@ -1,0 +1,21 @@
+# Runabout 2 (SLPS-02403)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Runabout%202%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Fas Max Money]
+8013E460 967F
+8013E462 0098
+
+[Infinite Time]
+80093990 9110
+
+[Max Total Amount]
+8008AE58 967F
+8008AE5A 0098
+
+[Total Time 00:00]
+D0093994 0000
+80093994 0000

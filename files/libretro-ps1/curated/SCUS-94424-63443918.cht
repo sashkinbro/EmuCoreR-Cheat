@@ -1,0 +1,119 @@
+# Bloody Roar II (SCUS-94424)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bloody%20Roar%20II%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Health P1 Only]
+80178A5C 0100
+80178A5E 3221
+80178A64 000D
+80178A66 1020
+
+[Infinite Health P2 Only]
+80178A5C 0100
+80178A5E 3221
+80178A64 000D
+80178A66 1420
+
+[Get All Pictures]
+801C0FFC FFFF
+801C0FFE FFFF
+801C1000 FFFF
+801C1002 FFFF
+801C1004 FFFF
+
+[Have All Custom]
+801C0FEC FFFF
+801C0FEE FFFF
+
+[Infinite Time]
+80151356 2400
+
+[Start With Full Beast Meters P1 & P2]
+8017570C 3A00
+
+[Hit Wherever (Both Players)]
+80145BCE 1000
+
+[Infinite Beast Meter (When Blocking) P1]
+80144B44 0100
+80144B46 3221
+80144B7C 0007
+80144B7E 1020
+
+[Infinite Beast Meter (When Blocking) P2]
+80144B44 0100
+80144B46 3221
+80144B7C 0007
+80144B7E 1420
+
+[Infinite Beast Meter (When Blocking) P1 & P2]
+80144B9A 2400
+
+[Infinite Beast Meter (When Not Blocking) P1]
+80144814 0100
+80144816 3221
+80144868 0007
+8014486A 1020
+
+[Infinite Beast Meter (When Not Blocking) P2]
+80144814 0100
+80144816 3221
+80144868 0007
+8014486A 1420
+
+[Infinite Beast Meter (When Not Blocking) P1 & P2]
+80144882 2400
+
+[Only 1 Fight to Win Game]
+801529EC 0007
+801529EE 2402
+
+[All Attacks Hurt P1 (When Not Blocking)]
+80178A84 1D80
+80178A86 0C00
+80178A8A 2400
+80178A9C 1D85
+80178A9E 0C00
+80178AA2 2400
+80007600 1880
+80007602 0003
+80007604 0018
+80007606 0064
+80007608 0000
+8000760A 3621
+8000760C 0008
+8000760E 03E0
+80007610 00E8
+80007612 36D1
+80007614 00AE
+80007616 9622
+80007618 4010
+8000761A 0000
+8000761C 0008
+8000761E 03E0
+80007620 0000
+80007622 3431
+
+[One Hit Death (Both Players)]
+80017ACE 3229
+80017ACE 0022
+
+[Access Debug Menu]
+8015BA00 BD60
+D01BED52 9FFF
+8015BA00 B130
+8015C7B0 CA48
+D01BED52 9FFF
+8015C7B0 B130
+
+[Freeze Frame Mode (Select + Up: On; Select + Down: Off)]
+D01BED52 FFEE
+301BED39 0001
+D01BED52 FFBE
+301BED39 0000
+
+[Hit Anywhere (ASM)]
+80145566 2400

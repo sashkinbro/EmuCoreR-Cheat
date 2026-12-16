@@ -1,0 +1,31 @@
+# Thrasher - Skate and Destroy (SLUS-00935)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Thrasher%20-%20Skate%20and%20Destroy%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Damage is worth 0 points]
+8008CB2E 0000
+
+[Each trick is worth 4096 points]
+800C8BCA 2463
+800C8BC8 1000
+
+[Infinite Time (Alt)]
+800C4070 0000
+
+[Max Score (Alt)]
+800B25E4 FFFF
+
+[PAL2NTSC]
+800630CE 3C00
+
+[Skip Movies]
+8001BF0A 2400
+
+[Unlock All Levels (Alt)]
+800B263C 0B03
+
+[Y-Fix]
+8005A5EC 0000

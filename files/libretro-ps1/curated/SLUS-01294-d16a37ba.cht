@@ -1,0 +1,160 @@
+# In Cold Blood (SLUS-01294)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/In%20Cold%20Blood%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Movie (Non-Saveable) - All Movies (GS 2.2 Or Higher Needed!)]
+50001902 0000
+801D4A90 0000
+
+[Unlock Movie (Non-Saveable) - Movie 1]
+301D4A90 0000
+
+[Unlock Movie (Non-Saveable) - Movie 10]
+301D4A99 0000
+
+[Unlock Movie (Non-Saveable) - Movie 11]
+301D4A9A 0000
+
+[Unlock Movie (Non-Saveable) - Movie 12]
+301D4A9B 0000
+
+[Unlock Movie (Non-Saveable) - Movie 13]
+301D4A9C 0000
+
+[Unlock Movie (Non-Saveable) - Movie 14]
+301D4A9D 0000
+
+[Unlock Movie (Non-Saveable) - Movie 15]
+301D4A9E 0000
+
+[Unlock Movie (Non-Saveable) - Movie 16]
+301D4A9F 0000
+
+[Unlock Movie (Non-Saveable) - Movie 17]
+301D4AA0 0000
+
+[Unlock Movie (Non-Saveable) - Movie 18]
+301D4AA1 0000
+
+[Unlock Movie (Non-Saveable) - Movie 19]
+301D4AA2 0000
+
+[Unlock Movie (Non-Saveable) - Movie 2]
+301D4A91 0000
+
+[Unlock Movie (Non-Saveable) - Movie 20]
+301D4AA3 0000
+
+[Unlock Movie (Non-Saveable) - Movie 21]
+301D4AA4 0000
+
+[Unlock Movie (Non-Saveable) - Movie 22]
+301D4AA5 0000
+
+[Unlock Movie (Non-Saveable) - Movie 23]
+301D4AA6 0000
+
+[Unlock Movie (Non-Saveable) - Movie 24]
+301D4AA7 0000
+
+[Unlock Movie (Non-Saveable) - Movie 25]
+301D4AA8 0000
+
+[Unlock Movie (Non-Saveable) - Movie 26]
+301D4AA9 0000
+
+[Unlock Movie (Non-Saveable) - Movie 27]
+301D4AAA 0000
+
+[Unlock Movie (Non-Saveable) - Movie 28]
+301D4AAB 0000
+
+[Unlock Movie (Non-Saveable) - Movie 29]
+301D4AAC 0000
+
+[Unlock Movie (Non-Saveable) - Movie 3]
+301D4A92 0000
+
+[Unlock Movie (Non-Saveable) - Movie 30]
+301D4AAD 0000
+
+[Unlock Movie (Non-Saveable) - Movie 31]
+301D4AAE 0000
+
+[Unlock Movie (Non-Saveable) - Movie 32]
+301D4AAF 0000
+
+[Unlock Movie (Non-Saveable) - Movie 33]
+301D4AB0 0000
+
+[Unlock Movie (Non-Saveable) - Movie 34]
+301D4AB1 0000
+
+[Unlock Movie (Non-Saveable) - Movie 35]
+301D4AB2 0000
+
+[Unlock Movie (Non-Saveable) - Movie 36]
+301D4AB3 0000
+
+[Unlock Movie (Non-Saveable) - Movie 37]
+301D4AB4 0000
+
+[Unlock Movie (Non-Saveable) - Movie 38]
+301D4AB5 0000
+
+[Unlock Movie (Non-Saveable) - Movie 39]
+301D4AB6 0000
+
+[Unlock Movie (Non-Saveable) - Movie 4]
+301D4A93 0000
+
+[Unlock Movie (Non-Saveable) - Movie 40]
+301D4AB7 0000
+
+[Unlock Movie (Non-Saveable) - Movie 41]
+301D4AB8 0000
+
+[Unlock Movie (Non-Saveable) - Movie 42]
+301D4AB9 0000
+
+[Unlock Movie (Non-Saveable) - Movie 43]
+301D4ABA 0000
+
+[Unlock Movie (Non-Saveable) - Movie 44]
+301D4ABB 0000
+
+[Unlock Movie (Non-Saveable) - Movie 45]
+301D4ABC 0000
+
+[Unlock Movie (Non-Saveable) - Movie 46]
+301D4ABD 0000
+
+[Unlock Movie (Non-Saveable) - Movie 47]
+301D4ABE 0000
+
+[Unlock Movie (Non-Saveable) - Movie 48]
+301D4ABF 0000
+
+[Unlock Movie (Non-Saveable) - Movie 49]
+301D4AC0 0000
+
+[Unlock Movie (Non-Saveable) - Movie 5]
+301D4A94 0000
+
+[Unlock Movie (Non-Saveable) - Movie 50]
+301D4AC1 0000
+
+[Unlock Movie (Non-Saveable) - Movie 6]
+301D4A95 0000
+
+[Unlock Movie (Non-Saveable) - Movie 7]
+301D4A96 0000
+
+[Unlock Movie (Non-Saveable) - Movie 8]
+301D4A97 0000
+
+[Unlock Movie (Non-Saveable) - Movie 9]
+301D4A98 0000

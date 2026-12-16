@@ -1,0 +1,22 @@
+# Lucky Luke (SLUS-00719)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Lucky%20Luke%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[GodMode]
+80035A18 0000
+80035A1A 0000
+8004611C 0001
+8004611E 3442
+80046120 0008
+80046122 03E0
+
+[Jump Higher]
+30098448 0000
+30098444 0000
+
+[Reset Jump Height]
+30098448 0083
+30098444 0065

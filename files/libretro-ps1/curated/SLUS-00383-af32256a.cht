@@ -1,0 +1,30 @@
+# Machine Head (SLUS-00383)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Machine%20Head%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Big Bombs]
+800C20E8 00FF
+
+[Infinite Big Rockets]
+800C20DC 00FF
+
+[Infinite Energy (Alt)]
+800BF5C4 00FF
+
+[Infinite Flame Thrower (Alt)]
+800C20D4 00FF
+
+[Infinite Flash Bombs]
+800C20EC 00FF
+
+[Infinite Laser]
+800C20E0 00FF
+
+[Infinite Rockets]
+800C20D8 00FF
+
+[Infinite Small Bombs]
+800C20E4 00FF

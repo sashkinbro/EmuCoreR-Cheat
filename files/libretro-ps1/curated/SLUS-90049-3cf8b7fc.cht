@@ -1,0 +1,23 @@
+# Ridge Racer Bonus Turbo Mode Disc (SLUS-90049)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ridge%20Racer%20Bonus%20Turbo%20Mode%20Disc%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ridge Racer Original Mode - Always 1st]
+8006F92C 0001
+
+[Ridge Racer Original Mode - Super Speed]
+8006F912 01FF
+
+[Ridge Racer Turbo Mode - Always First]
+80088948 0001
+
+[Ridge Racer Turbo Mode - Infinite Checkpoint Timer]
+80088488 06C5
+
+[Ridge Racer Turbo Mode - Laps Are 0:00:00]
+80088958 0000
+8008895C 0000
+80088960 0000

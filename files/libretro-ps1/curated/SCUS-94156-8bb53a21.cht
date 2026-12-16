@@ -1,0 +1,299 @@
+# Cardinal Syn (SCUS-94156)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Cardinal%20Syn%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit Anywhere]
+80179CC2 2400
+80179CFA 1000
+
+[Infinite Time]
+80194802 2400
+8019481E 2400
+
+[All Stages - Infinite Time To Choose Fighter]
+801984CC 0000
+
+[All Stages - P1 & P2 Infinite Health (BPC)]
+801946F4 0000
+
+[All Stages - P1 Automatically Loses]
+801EE6A0 0000
+
+[All Stages - P1 Immune To Most Attacks]
+801E9C1A 0001
+
+[All Stages - P1 Infinite Health ONLY (ASM)]
+801946E4 0008
+801946E6 3201
+801946EC 0002
+801946EE 1420
+
+[All Stages - P1 Infinite Potions]
+801E9C90 0009
+
+[All Stages - P1 Infinite Shield]
+801E9C18 02BC
+
+[All Stages - P1 No Potions]
+801E9C90 0000
+
+[All Stages - P1 No Shield]
+801E9C18 0000
+
+[All Stages - P1 Normal]
+801E9C1A 0000
+
+[All Stages - P1 One-Hit Death ONLY (ASM)]
+801946E8 0008
+801946EA 3201
+801946EC 0002
+801946EE 1420
+
+[All Stages - P1 Start With 25% Life]
+801EE6A0 0064
+
+[All Stages - P1 Start With 50% Life]
+801EE6A0 00C8
+
+[All Stages - P1 Start With 75% Life]
+801EE6A0 012C
+
+[All Stages - P2 Automatically Loses]
+801EE6D8 0000
+
+[All Stages - P2 Immune To Most Attacks]
+801EAA06 0001
+
+[All Stages - P2 Infinite Health ONLY (ASM)]
+801946E4 0008
+801946E6 3201
+801946EC 0002
+801946EE 1020
+
+[All Stages - P2 Infinite Potions]
+801EAA7C 0009
+
+[All Stages - P2 Infinite Shield]
+801EAA04 02BC
+
+[All Stages - P2 No Potions]
+801EAA7C 0000
+
+[All Stages - P2 No Shield]
+801EAA04 0000
+
+[All Stages - P2 Normal]
+801EAA06 0000
+
+[All Stages - P2 One-Hit Death ONLY (ASM)]
+801946E8 0008
+801946EA 3201
+801946EC 0002
+801946EE 1020
+
+[All Stages - P2 Start With 25% Life]
+801EE6D8 0064
+
+[All Stages - P2 Start With 50% Life]
+801EE6D8 00C8
+
+[All Stages - P2 Start With 75% Life]
+801EE6D8 012C
+
+[Finkster & McKrieg Stage - P1 Frozen]
+8001E940 0001
+
+[Finkster & McKrieg Stage - P1 Infinite Health]
+8001E930 0190
+
+[Finkster & McKrieg Stage - P1 Invisible]
+8001E93C 0004
+
+[Finkster & McKrieg Stage - P1 Visible]
+8001E93C 0001
+
+[Finkster & McKrieg Stage - P2 Frozen]
+8001E580 0001
+
+[Finkster & McKrieg Stage - P2 Infinite Health]
+8001E570 0190
+
+[Finkster & McKrieg Stage - P2 Invisible]
+8001E57C 0004
+
+[Finkster & McKrieg Stage - P2 Visible]
+8001E57C 0001
+
+[Juni & Orion Stage - P2 Frozen]
+8001EE40 0001
+
+[Juni & Orion Stage - P2 Infinite Health]
+8001EE30 0190
+
+[Juni & Orion Stage - P2 Invisible]
+8001EE3C 0004
+
+[Juni & Orion Stage - P2 Visible]
+8001EE3C 0001
+
+[Kahn Stage - P1 Frozen]
+8001ED00 0001
+
+[Kahn Stage - P1 Infinite Health]
+8001ECF0 0190
+
+[Kahn Stage - P1 Invisible]
+8001ECFC 0004
+
+[Kahn Stage - P1 Visible]
+8001ECFC 0001
+
+[Kahn Stage - P2 Frozen]
+8001EA80 0001
+
+[Kahn Stage - P2 Infinite Health]
+8001EA70 0190
+
+[Kahn Stage - P2 Invisible]
+8001EA7C 0004
+
+[Kahn Stage - P2 Visible]
+8001EA7C 0001
+
+[KRON Stage - P1 Frozen]
+8001B200 0001
+
+[KRON Stage - P1 Infinite Health]
+8001B1F0 0190
+
+[KRON Stage - P1 Invisible]
+8001B1FC 0004
+
+[KRON Stage - P1 Visible]
+8001B1FC 0001
+
+[KRON Stage - P2 Frozen]
+8001AE40 0001
+
+[KRON Stage - P2 Infinite Health]
+8001AE30 0190
+
+[KRON Stage - P2 Invisible]
+8001AE3C 0004
+
+[KRON Stage - P2 Visible]
+8001AE3C 0001
+
+[Moloch Stage - P1 Frozen]
+8001F0C0 0001
+
+[Moloch Stage - P1 Infinite Health]
+8001F0B0 0190
+
+[Moloch Stage - P1 Invisible]
+8001F0BC 0004
+
+[Moloch Stage - P1 Visible]
+8001F0BC 0001
+
+[Mongwan Stage - P1 Frozen]
+8001F340 0001
+
+[Mongwan Stage - P1 Infinite Health]
+8001F330 0190
+
+[Mongwan Stage - P1 Invisible]
+8001F33C 0004
+
+[Mongwan Stage - P1 Visible]
+8001F33C 0001
+
+[Plague Stage - P1 Frozen]
+8001EBC0 0001
+
+[Plague Stage - P1 Infinite Health]
+8001EBB0 0190
+
+[Plague Stage - P1 Invisible]
+8001EBBC 0004
+
+[Plague Stage - P1 Visible]
+8001EBBC 0001
+
+[Stygian Stage - P2 Frozen]
+8001E440 0001
+
+[Stygian Stage - P2 Infinite Health]
+8001E430 0190
+
+[Stygian Stage - P2 Invisible]
+8001E43C 0004
+
+[Stygian Stage - P2 Visible]
+8001E43C 0001
+
+[Unlock Character - Bimorphia]
+801E7B42 0100
+
+[Unlock Character - Juni]
+801E7B36 0100
+
+[Unlock Character - KRON]
+801E7B4A 0100
+
+[Unlock Character - Moloch]
+801E7B46 0100
+
+[Unlock Character - Mongwan]
+801E7B3A 0100
+
+[Unlock Character - Redemptor]
+801E7B32 0100
+
+[Unlock Character - Stygian]
+801E7B2E 0100
+
+[Unlock Character - SYN]
+801E7B48 0100
+
+[Unlock Character - Vodu]
+801E7B3E 0100
+
+[Vanguard & Redemptor Stage - P1 Frozen]
+8001F200 0001
+
+[Vanguard & Redemptor Stage - P1 Infinite Health]
+8001F1F0 0190
+
+[Vanguard & Redemptor Stage - P1 Invisible]
+8001F1FC 0004
+
+[Vanguard & Redemptor Stage - P1 Visible]
+8001F1FC 0001
+
+[Vanguard & Redemptor Stage - P2 Frozen]
+8001EF80 0001
+
+[Vanguard & Redemptor Stage - P2 Infinite Health]
+8001EF70 0190
+
+[Vanguard & Redemptor Stage - P2 Invisible]
+8001EF7C 0004
+
+[Vanguard & Redemptor Stage - P2 Visible]
+8001EF7C 0001
+
+[Vodu Stage - P2 Frozen]
+8001E800 0001
+
+[Vodu Stage - P2 Infinite Health]
+8001E7F0 0190
+
+[Vodu Stage - P2 Invisible]
+8001E7FC 0004
+
+[Vodu Stage - P2 Visible]
+8001E7FC 0001

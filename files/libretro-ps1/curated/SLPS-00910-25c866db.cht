@@ -1,0 +1,15 @@
+# Monster Farm (SLPS-00910, SLPS-91109)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Monster%20Farm%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Max Status]
+800E7D82 03E7
+800E7D86 03E7
+800E7D88 03E7
+800E7D8A 03E7
+800E7D8C 03E7
+800E7D8E 03E7
+800E7D90 03E7

@@ -1,0 +1,48 @@
+# CTR - Crash Team Racing (SCUS-94426)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/CTR%20-%20Crash%20Team%20Racing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Widescreen]
+8002305C 0C00
+8002305E 2404
+800230C6 000E
+800230A0 7300
+800230A2 0003
+80022608 2080
+8002260A 0800
+8002260C 0000
+8002260E 8451
+80008200 0003
+80008202 241B
+80008204 0019
+80008206 0371
+80008208 8812
+8000820A 0000
+8000820C 8883
+8000820E 0011
+80008210 8984
+80008212 0800
+80008214 003A
+80008216 2442
+8006C2F8 0C00
+80043168 0400
+8004316A 2404
+
+[MULTI-TAP - Move screen up / down]
+E0096BC9 0011
+20073854 0001
+E0096BC9 0041
+21073854 0001
+
+[MULTI-TAP - PAL2NTSC]
+80078116 3C00
+
+[MULTI-TAP - Y-Fix]
+80073858 0000
+
+[MULTI-TAP - Y-Fix 2]
+80073A04 0000
+80073A06 0000

@@ -1,0 +1,1747 @@
+# Eternal Eyes (SLUS-01034)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Eternal%20Eyes%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Blue Jewels]
+800909F2 0909
+800909F4 0909
+
+[Infinite Green Jewels]
+800909EE 0909
+800909F0 0909
+
+[Infinite Pink Jewels]
+800909FA 0909
+800909FC 0909
+
+[Infinite Red Jewels]
+800909EA 0909
+800909EC 0909
+
+[Infinite White Jewels]
+800909FE 0909
+80090A00 0909
+
+[Infinite Yellow Jewels]
+800909F6 0909
+800909F8 0909
+
+[Ally 1 - Infinite HP]
+80090F8A 03E7
+
+[Ally 1 - Infinite MP]
+80090F8C 03E7
+
+[Ally 1 - Max HP]
+80090F90 03E7
+
+[Ally 1 - Max MP]
+80090F92 03E7
+
+[Ally 1 - Quick Level Gain]
+80090A22 03E7
+
+[Ally 2 - Infinite HP]
+80090FC6 03E7
+
+[Ally 2 - Infinite MP]
+80090FC8 03E7
+
+[Ally 2 - Max HP]
+80090FCC 03E7
+
+[Ally 2 - Max MP]
+80090FCE 03E7
+
+[Ally 2 - Quick Level Gain]
+80090A6C 03E7
+
+[Ally 3 - Infinite HP]
+80091002 03E7
+
+[Ally 3 - Infinite MP]
+80091004 03E7
+
+[Ally 3 - Max HP]
+80091008 03E7
+
+[Ally 3 - Max MP]
+8009100A 03E7
+
+[Ally 3 - Quick Level Gain]
+80090AB6 03E7
+
+[Have 9 Pieces of... - Ace blade]
+3008DD16 0009
+
+[Have 9 Pieces of... - Angel bow]
+3008DD2E 0009
+
+[Have 9 Pieces of... - Angel robe]
+3008DD45 0009
+
+[Have 9 Pieces of... - Anklet]
+3008DD9B 0009
+
+[Have 9 Pieces of... - Artemis]
+3008DD2D 0009
+
+[Have 9 Pieces of... - B earring]
+3008DDA1 0009
+
+[Have 9 Pieces of... - B-mushroom]
+3008DDD1 0009
+
+[Have 9 Pieces of... - Bamboo pole]
+3008DD29 0009
+
+[Have 9 Pieces of... - Bandana]
+3008DD6F 0009
+
+[Have 9 Pieces of... - Bear claws]
+3008DD55 0009
+
+[Have 9 Pieces of... - Bear suit]
+3008DD7D 0009
+
+[Have 9 Pieces of... - Beret]
+3008DD71 0009
+
+[Have 9 Pieces of... - Big blow]
+3008DD5C 0009
+
+[Have 9 Pieces of... - Black belt]
+3008DD93 0009
+
+[Have 9 Pieces of... - Black blade]
+3008DD13 0009
+
+[Have 9 Pieces of... - Black robe]
+3008DD41 0009
+
+[Have 9 Pieces of... - Black rose thorn]
+3008DDC1 0009
+
+[Have 9 Pieces of... - Bladed teeth]
+3008DD66 0009
+
+[Have 9 Pieces of... - Blizzard essence]
+3008DDC7 0009
+
+[Have 9 Pieces of... - Blood blades]
+3008DD1B 0009
+
+[Have 9 Pieces of... - Book of mastery]
+3008DD8D 0009
+
+[Have 9 Pieces of... - Bowtie]
+3008DD9D 0009
+
+[Have 9 Pieces of... - Boxer shorts]
+3008DD87 0009
+
+[Have 9 Pieces of... - Bracelet of D]
+3008DDAB 0009
+
+[Have 9 Pieces of... - Bracelet of E]
+3008DDAA 0009
+
+[Have 9 Pieces of... - Bracelet of S]
+3008DDA7 0009
+
+[Have 9 Pieces of... - Breakers]
+3008DD12 0009
+
+[Have 9 Pieces of... - Breastplate]
+3008DD37 0009
+
+[Have 9 Pieces of... - Broken bow]
+3008DD30 0009
+
+[Have 9 Pieces of... - Broken sword]
+3008DD1C 0009
+
+[Have 9 Pieces of... - Bronze swords]
+3008DD0D 0009
+
+[Have 9 Pieces of... - Butterfly]
+3008DD17 0009
+
+[Have 9 Pieces of... - Cat claws]
+3008DD52 0009
+
+[Have 9 Pieces of... - cCampion's belt]
+3008DD96 0009
+
+[Have 9 Pieces of... - Chain mail]
+3008DD36 0009
+
+[Have 9 Pieces of... - Chaos blades]
+3008DD19 0009
+
+[Have 9 Pieces of... - Chaos guard]
+3008DD51 0009
+
+[Have 9 Pieces of... - Charm]
+3008DDAD 0009
+
+[Have 9 Pieces of... - Choker]
+3008DD9E 0009
+
+[Have 9 Pieces of... - Cloak]
+3008DD88 0009
+
+[Have 9 Pieces of... - Clover]
+3008DDB9 0009
+
+[Have 9 Pieces of... - Clown costume]
+3008DD84 0009
+
+[Have 9 Pieces of... - Collar of ice]
+3008DD92 0009
+
+[Have 9 Pieces of... - Collar of p]
+3008DD90 0009
+
+[Have 9 Pieces of... - Collar of power]
+3008DD8E 0009
+
+[Have 9 Pieces of... - Collar of t]
+3008DD8F 0009
+
+[Have 9 Pieces of... - Crown of t]
+3008DD6D 0009
+
+[Have 9 Pieces of... - Cufflinks]
+3008DD9F 0009
+
+[Have 9 Pieces of... - Cursed collar]
+3008DD91 0009
+
+[Have 9 Pieces of... - Dad's smack]
+3008DDBE 0009
+
+[Have 9 Pieces of... - Damaged armor]
+3008DD4C 0009
+
+[Have 9 Pieces of... - Death swords]
+3008DD1F 0009
+
+[Have 9 Pieces of... - Demon guard]
+3008DD3F 0009
+
+[Have 9 Pieces of... - Diamond bracelet]
+3008DDA4 0009
+
+[Have 9 Pieces of... - Dragon claws]
+3008DD56 0009
+
+[Have 9 Pieces of... - Dragon fang]
+3008DD6B 0009
+
+[Have 9 Pieces of... - Dragon guard]
+3008DD3E 0009
+
+[Have 9 Pieces of... - Dragon horn]
+3008DD64 0009
+
+[Have 9 Pieces of... - Dragon lances]
+3008DD24 0009
+
+[Have 9 Pieces of... - Druid robe]
+3008DD46 0009
+
+[Have 9 Pieces of... - Earmuffs]
+3008DDB1 0009
+
+[Have 9 Pieces of... - Earth mail]
+3008DD38 0009
+
+[Have 9 Pieces of... - Elven bow]
+3008DD2F 0009
+
+[Have 9 Pieces of... - Elven sword]
+3008DD14 0009
+
+[Have 9 Pieces of... - F bracelet]
+3008DDB5 0009
+
+[Have 9 Pieces of... - Fairy bracelet]
+3008DDA9 0009
+
+[Have 9 Pieces of... - False moustache]
+3008DDB4 0009
+
+[Have 9 Pieces of... - Fighting spirit]
+3008DDCF 0009
+
+[Have 9 Pieces of... - Fighting sticks]
+3008DD58 0009
+
+[Have 9 Pieces of... - Fire guard]
+3008DD3C 0009
+
+[Have 9 Pieces of... - Fireworks]
+3008DDCC 0009
+
+[Have 9 Pieces of... - Fist of rage]
+3008DD57 0009
+
+[Have 9 Pieces of... - Flame fang]
+3008DD68 0009
+
+[Have 9 Pieces of... - Flame lances]
+3008DD22 0009
+
+[Have 9 Pieces of... - Flame swords]
+3008DD0F 0009
+
+[Have 9 Pieces of... - Force mail]
+3008DD48 0009
+
+[Have 9 Pieces of... - Frog pyjamas]
+3008DD4F 0009
+
+[Have 9 Pieces of... - Frost blades]
+3008DD10 0009
+
+[Have 9 Pieces of... - Frost guard]
+3008DD3D 0009
+
+[Have 9 Pieces of... - Full metal]
+3008DD4B 0009
+
+[Have 9 Pieces of... - G earring]
+3008DDA2 0009
+
+[Have 9 Pieces of... - Gas mask]
+3008DD7B 0009
+
+[Have 9 Pieces of... - Gawain's bows]
+3008DD32 0009
+
+[Have 9 Pieces of... - Genie mask]
+3008DD79 0009
+
+[Have 9 Pieces of... - Glamorous armor]
+3008DD50 0009
+
+[Have 9 Pieces of... - Glass mask]
+3008DD76 0009
+
+[Have 9 Pieces of... - Gold bracelet]
+3008DDA5 0009
+
+[Have 9 Pieces of... - Gold hammer]
+3008DD5E 0009
+
+[Have 9 Pieces of... - Gold plate]
+3008DD3A 0009
+
+[Have 9 Pieces of... - Golden apple]
+3008DDC0 0009
+
+[Have 9 Pieces of... - Hair band]
+3008DD70 0009
+
+[Have 9 Pieces of... - Hat]
+3008DD6C 0009
+
+[Have 9 Pieces of... - Hm clothes]
+3008DD82 0009
+
+[Have 9 Pieces of... - Holy lance]
+3008DD28 0009
+
+[Have 9 Pieces of... - Hood]
+3008DD73 0009
+
+[Have 9 Pieces of... - Hornets]
+3008DD23 0009
+
+[Have 9 Pieces of... - Ice fang]
+3008DD69 0009
+
+[Have 9 Pieces of... - Ice horn]
+3008DD61 0009
+
+[Have 9 Pieces of... - Ice javelin]
+3008DD25 0009
+
+[Have 9 Pieces of... - Iron mask]
+3008DD7A 0009
+
+[Have 9 Pieces of... - Iron swords]
+3008DD0E 0009
+
+[Have 9 Pieces of... - Javelins]
+3008DD21 0009
+
+[Have 9 Pieces of... - Jets boots]
+3008DD8A 0009
+
+[Have 9 Pieces of... - Kamikaze boots]
+3008DD8B 0009
+
+[Have 9 Pieces of... - Karate dogi]
+3008DD7F 0009
+
+[Have 9 Pieces of... - Kempo gi]
+3008DD80 0009
+
+[Have 9 Pieces of... - Kitten suit]
+3008DD7C 0009
+
+[Have 9 Pieces of... - Knight mail]
+3008DD49 0009
+
+[Have 9 Pieces of... - Leather armor]
+3008DD35 0009
+
+[Have 9 Pieces of... - Liger mask]
+3008DD78 0009
+
+[Have 9 Pieces of... - Liger suit]
+3008DD43 0009
+
+[Have 9 Pieces of... - Light sabers]
+3008DD11 0009
+
+[Have 9 Pieces of... - Lightning]
+3008DD27 0009
+
+[Have 9 Pieces of... - Long horn]
+3008DD65 0009
+
+[Have 9 Pieces of... - Longbow]
+3008DD2A 0009
+
+[Have 9 Pieces of... - M mushrooms]
+3008DDCB 0009
+
+[Have 9 Pieces of... - Maddening wine]
+3008DDC4 0009
+
+[Have 9 Pieces of... - Magic belt]
+3008DD95 0009
+
+[Have 9 Pieces of... - Magic drug]
+3008DDBA 0009
+
+[Have 9 Pieces of... - Magical muppet]
+3008DDD2 0009
+
+[Have 9 Pieces of... - Magma horn]
+3008DD62 0009
+
+[Have 9 Pieces of... - Mail of darkness]
+3008DD44 0009
+
+[Have 9 Pieces of... - Medal]
+3008DDA0 0009
+
+[Have 9 Pieces of... - Metallic horn]
+3008DD60 0009
+
+[Have 9 Pieces of... - Meteor break]
+3008DD1A 0009
+
+[Have 9 Pieces of... - Mint]
+3008DDBC 0009
+
+[Have 9 Pieces of... - Mirage vest]
+3008DD47 0009
+
+[Have 9 Pieces of... - Mirror bows]
+3008DD33 0009
+
+[Have 9 Pieces of... - Mjornir]
+3008DD5F 0009
+
+[Have 9 Pieces of... - Mocha beans]
+3008DDBF 0009
+
+[Have 9 Pieces of... - Molotov cocktail]
+3008DDC5 0009
+
+[Have 9 Pieces of... - Moon pendant]
+3008DD99 0009
+
+[Have 9 Pieces of... - Moth wing]
+3008DDC2 0009
+
+[Have 9 Pieces of... - Muscle belt]
+3008DD94 0009
+
+[Have 9 Pieces of... - Mythril Blade]
+3008DD18 0009
+
+[Have 9 Pieces of... - Mythril bow]
+3008DD2C 0009
+
+[Have 9 Pieces of... - Mythril plate]
+3008DD39 0009
+
+[Have 9 Pieces of... - Necklace]
+3008DD9A 0009
+
+[Have 9 Pieces of... - Necktie]
+3008DD9C 0009
+
+[Have 9 Pieces of... - Ninja scroll]
+3008DD8C 0009
+
+[Have 9 Pieces of... - Ninja suit]
+3008DD81 0009
+
+[Have 9 Pieces of... - Party hat]
+3008DD6E 0009
+
+[Have 9 Pieces of... - Perfume]
+3008DDB2 0009
+
+[Have 9 Pieces of... - Platinum mail]
+3008DD3B 0009
+
+[Have 9 Pieces of... - Pointy horn]
+3008DD63 0009
+
+[Have 9 Pieces of... - Power rice]
+3008DDB8 0009
+
+[Have 9 Pieces of... - Prisoners suit]
+3008DD83 0009
+
+[Have 9 Pieces of... - Razor sticks]
+3008DD59 0009
+
+[Have 9 Pieces of... - Reflector]
+3008DD4E 0009
+
+[Have 9 Pieces of... - Ribbon]
+3008DD97 0009
+
+[Have 9 Pieces of... - Rice ball]
+3008DDB6 0009
+
+[Have 9 Pieces of... - Rice sandwich]
+3008DDB7 0009
+
+[Have 9 Pieces of... - Rigors of W]
+3008DDCE 0009
+
+[Have 9 Pieces of... - Ruby bracelet]
+3008DDA3 0009
+
+[Have 9 Pieces of... - Sansetsukon]
+3008DD5A 0009
+
+[Have 9 Pieces of... - Sash of strength]
+3008DDB3 0009
+
+[Have 9 Pieces of... - Sea turtle egg]
+3008DDAF 0009
+
+[Have 9 Pieces of... - Seed of morale]
+3008DDC9 0009
+
+[Have 9 Pieces of... - Short bow]
+3008DD2B 0009
+
+[Have 9 Pieces of... - Silver bracelet]
+3008DDA6 0009
+
+[Have 9 Pieces of... - Skull vest]
+3008DD40 0009
+
+[Have 9 Pieces of... - Snipers]
+3008DD31 0009
+
+[Have 9 Pieces of... - Spears]
+3008DD20 0009
+
+[Have 9 Pieces of... - Star fragment]
+3008DDC6 0009
+
+[Have 9 Pieces of... - Star mail]
+3008DD4A 0009
+
+[Have 9 Pieces of... - Star pendant]
+3008DD98 0009
+
+[Have 9 Pieces of... - Stardust]
+3008DDCD 0009
+
+[Have 9 Pieces of... - Statue of evil]
+3008DDD0 0009
+
+[Have 9 Pieces of... - Steel blade]
+3008DD1E 0009
+
+[Have 9 Pieces of... - Stern look]
+3008DDC3 0009
+
+[Have 9 Pieces of... - Stone of purity]
+3008DDCA 0009
+
+[Have 9 Pieces of... - Sumihomura]
+3008DD1D 0009
+
+[Have 9 Pieces of... - T-shirt]
+3008DD7E 0009
+
+[Have 9 Pieces of... - Talisman]
+3008DDAE 0009
+
+[Have 9 Pieces of... - Thunder fang]
+3008DD6A 0009
+
+[Have 9 Pieces of... - Tiara]
+3008DD75 0009
+
+[Have 9 Pieces of... - Tiger claws]
+3008DD54 0009
+
+[Have 9 Pieces of... - Tiger mask]
+3008DD77 0009
+
+[Have 9 Pieces of... - Torn vest]
+3008DD4D 0009
+
+[Have 9 Pieces of... - Tortoise shell]
+3008DDB0 0009
+
+[Have 9 Pieces of... - Trainers]
+3008DD89 0009
+
+[Have 9 Pieces of... - Tunics]
+3008DD34 0009
+
+[Have 9 Pieces of... - TW. towel]
+3008DD72 0009
+
+[Have 9 Pieces of... - Venom bracelet]
+3008DDAC 0009
+
+[Have 9 Pieces of... - W-looking statue]
+3008DDC8 0009
+
+[Have 9 Pieces of... - War hammer]
+3008DD5D 0009
+
+[Have 9 Pieces of... - Whistle]
+3008DDBD 0009
+
+[Have 9 Pieces of... - White fang]
+3008DD67 0009
+
+[Have 9 Pieces of... - White robe]
+3008DD42 0009
+
+[Have 9 Pieces of... - Wig]
+3008DD74 0009
+
+[Have 9 Pieces of... - Wind bracelet]
+3008DDA8 0009
+
+[Have 9 Pieces of... - Wind spear]
+3008DD26 0009
+
+[Have 9 Pieces of... - Wind sword]
+3008DD15 0009
+
+[Have 9 Pieces of... - Wolf claws]
+3008DD53 0009
+
+[Have 9 Pieces of... - Wooden swords]
+3008DD0C 0009
+
+[Have 9 Pieces of... - Wooden wallet]
+3008DD5B 0009
+
+[Have 9 Pieces of... - Wrestler pants]
+3008DD85 0009
+
+[Have 9 Pieces of... - Wrestling pants]
+3008DD86 0009
+
+[Have Defensive Item - Angel Robe]
+3009092D 0063
+
+[Have Defensive Item - Black Robe]
+30090929 0063
+
+[Have Defensive Item - Breastplate]
+3009091F 0063
+
+[Have Defensive Item - Chainmail]
+3009091E 0063
+
+[Have Defensive Item - Chaos Guard]
+30090939 0063
+
+[Have Defensive Item - Damaged Armor]
+30090934 0063
+
+[Have Defensive Item - Dark Mail]
+3009092C 0063
+
+[Have Defensive Item - Demon Guard]
+30090927 0063
+
+[Have Defensive Item - Dragon Guard]
+30090926 0063
+
+[Have Defensive Item - Druid Robe]
+3009092E 0063
+
+[Have Defensive Item - Earth Mail]
+30090920 0063
+
+[Have Defensive Item - Fire Guard]
+30090924 0063
+
+[Have Defensive Item - Force Mail]
+30090930 0063
+
+[Have Defensive Item - Frog Pyjamas]
+30090937 0063
+
+[Have Defensive Item - Frost Guard]
+30090925 0063
+
+[Have Defensive Item - Full Metal]
+30090933 0063
+
+[Have Defensive Item - Glamorous Armor]
+30090938 0063
+
+[Have Defensive Item - Gold Plate]
+30090922 0063
+
+[Have Defensive Item - Knight Mail]
+30090931 0063
+
+[Have Defensive Item - Leather Armor]
+3009091D 0063
+
+[Have Defensive Item - Liger Suit]
+3009092B 0063
+
+[Have Defensive Item - Mirage Vest]
+3009092F 0063
+
+[Have Defensive Item - Mythril Plate]
+30090921 0063
+
+[Have Defensive Item - Platinum Mail]
+30090923 0063
+
+[Have Defensive Item - Reflector]
+30090936 0063
+
+[Have Defensive Item - Skull Vest]
+30090928 0063
+
+[Have Defensive Item - Star Mail]
+30090932 0063
+
+[Have Defensive Item - Torn Vest]
+30090935 0063
+
+[Have Defensive Item - Tunic]
+3009091C 0063
+
+[Have Defensive Item - White Robe]
+3009092A 0063
+
+[Have Item - Bewitch Shroom]
+300909B8 0063
+
+[Have Item - Black Thorn]
+300909A8 0063
+
+[Have Item - BlizzardEssence]
+300909AE 0063
+
+[Have Item - Clover]
+300909A1 0063
+
+[Have Item - Dad's Smack]
+300909A5 0063
+
+[Have Item - Evil Demon]
+300909B7 0063
+
+[Have Item - Fighting Spirit]
+300909B6 0063
+
+[Have Item - Fireworks]
+300909B3 0063
+
+[Have Item - Golden Apple]
+300909A7 0063
+
+[Have Item - Maddening Wine]
+300909AB 0063
+
+[Have Item - Magic Drug]
+300909A2 0063
+
+[Have Item - Magic Pappet]
+300909B9 0063
+
+[Have Item - Mint]
+300909A3 0063
+
+[Have Item - Mocha Bean]
+300909A6 0063
+
+[Have Item - MolotovCocktail]
+300909AC 0063
+
+[Have Item - Morale Seed]
+300909B0 0063
+
+[Have Item - Moth Wing]
+300909A9 0063
+
+[Have Item - Mystery Shroom]
+300909B2 0063
+
+[Have Item - Power Rice]
+300909A0 0063
+
+[Have Item - Rice Sandwich]
+3009099F 0063
+
+[Have Item - Riceball]
+3009099E 0063
+
+[Have Item - Star Dust]
+300909B4 0063
+
+[Have Item - Star Fragment]
+300909AD 0063
+
+[Have Item - Stern Look]
+300909AA 0063
+
+[Have Item - Stone Of Pewtyr]
+300909B1 0063
+
+[Have Item - Whistle]
+300909A4 0063
+
+[Have Item - Winter Rigours]
+300909B5 0063
+
+[Have Item - WretchedLooking]
+300909AF 0063
+
+[Have Ornament Set 1 - Bandana]
+30090957 0063
+
+[Have Ornament Set 1 - Bear Claws]
+3009093D 0063
+
+[Have Ornament Set 1 - Bear Suit]
+30090965 0063
+
+[Have Ornament Set 1 - Beret]
+30090959 0063
+
+[Have Ornament Set 1 - Bigblow]
+30090944 0063
+
+[Have Ornament Set 1 - Bladed Teeth]
+3009094E 0063
+
+[Have Ornament Set 1 - Cat Claws]
+3009093A 0063
+
+[Have Ornament Set 1 - Dragon Claws]
+3009093E 0063
+
+[Have Ornament Set 1 - Dragon Fang]
+30090953 0063
+
+[Have Ornament Set 1 - Dragon Horn]
+3009094C 0063
+
+[Have Ornament Set 1 - Fist Of Rage]
+3009093F 0063
+
+[Have Ornament Set 1 - Flame Fang]
+30090950 0063
+
+[Have Ornament Set 1 - Gas Mask]
+30090963 0063
+
+[Have Ornament Set 1 - Genie Mask]
+30090961 0063
+
+[Have Ornament Set 1 - Glass Mask]
+3009095E 0063
+
+[Have Ornament Set 1 - Gold Hammer]
+30090946 0063
+
+[Have Ornament Set 1 - H. Metal Cloth]
+3009096A 0063
+
+[Have Ornament Set 1 - Hairband]
+30090958 0063
+
+[Have Ornament Set 1 - Hat]
+30090954 0063
+
+[Have Ornament Set 1 - Hood]
+3009095B 0063
+
+[Have Ornament Set 1 - Ice Fang]
+30090951 0063
+
+[Have Ornament Set 1 - Ice Horn]
+30090949 0063
+
+[Have Ornament Set 1 - Iron Mask]
+30090962 0063
+
+[Have Ornament Set 1 - Katate Dogi]
+30090967 0063
+
+[Have Ornament Set 1 - Kempo Gi]
+30090968 0063
+
+[Have Ornament Set 1 - Kitten Suit]
+30090964 0063
+
+[Have Ornament Set 1 - Liger Mask]
+30090960 0063
+
+[Have Ornament Set 1 - Long Horn]
+3009094D 0063
+
+[Have Ornament Set 1 - Magma Horn]
+3009094A 0063
+
+[Have Ornament Set 1 - Metallic Horn]
+30090948 0063
+
+[Have Ornament Set 1 - Mjonir]
+30090947 0063
+
+[Have Ornament Set 1 - Ninja Suit]
+30090969 0063
+
+[Have Ornament Set 1 - Nunchuk]
+30090940 0063
+
+[Have Ornament Set 1 - Party Hat]
+30090956 0063
+
+[Have Ornament Set 1 - Pointy Horn]
+3009094B 0063
+
+[Have Ornament Set 1 - Razor Nunchuk]
+30090941 0063
+
+[Have Ornament Set 1 - Sansetsukon]
+30090942 0063
+
+[Have Ornament Set 1 - T-Shirt]
+30090966 0063
+
+[Have Ornament Set 1 - Thistle Crown]
+30090955 0063
+
+[Have Ornament Set 1 - Thunder Fang]
+30090952 0063
+
+[Have Ornament Set 1 - Tiara]
+3009095D 0063
+
+[Have Ornament Set 1 - Tiger Claws]
+3009093C 0063
+
+[Have Ornament Set 1 - Tiger Mask]
+3009095F 0063
+
+[Have Ornament Set 1 - Twisted Towel]
+3009095A 0063
+
+[Have Ornament Set 1 - Warhammer]
+30090945 0063
+
+[Have Ornament Set 1 - White Fang]
+3009094F 0063
+
+[Have Ornament Set 1 - Wig]
+3009095C 0063
+
+[Have Ornament Set 1 - Wolf Claws]
+3009093B 0063
+
+[Have Ornament Set 1 - Wooden Mallet]
+30090943 0063
+
+[Have Ornament Set 2 - Anklet]
+30090983 0063
+
+[Have Ornament Set 2 - Black Belt]
+3009097B 0063
+
+[Have Ornament Set 2 - Book Of Mastery]
+30090975 0063
+
+[Have Ornament Set 2 - Bowtie]
+30090985 0063
+
+[Have Ornament Set 2 - Boxer Shorts]
+3009096F 0063
+
+[Have Ornament Set 2 - Champion Belt]
+3009097E 0063
+
+[Have Ornament Set 2 - Charm]
+30090995 0063
+
+[Have Ornament Set 2 - Choker]
+30090986 0063
+
+[Have Ornament Set 2 - Clown Costume]
+3009096C 0063
+
+[Have Ornament Set 2 - Cufflinks]
+30090987 0063
+
+[Have Ornament Set 2 - Cursed Collar]
+30090979 0063
+
+[Have Ornament Set 2 - D. Bracelet]
+3009098C 0063
+
+[Have Ornament Set 2 - Death Bracelet]
+30090993 0063
+
+[Have Ornament Set 2 - Earmuffs]
+30090999 0063
+
+[Have Ornament Set 2 - Expel Bracelet]
+30090992 0063
+
+[Have Ornament Set 2 - Fairy Bracelet]
+30090991 0063
+
+[Have Ornament Set 2 - Farmer's Cloak]
+30090970 0063
+
+[Have Ornament Set 2 - Friend Bracelet]
+3009099D 0063
+
+[Have Ornament Set 2 - Gold Bracelet]
+3009098D 0063
+
+[Have Ornament Set 2 - Ice Collar]
+3009097A 0063
+
+[Have Ornament Set 2 - Jet Boots]
+30090972 0063
+
+[Have Ornament Set 2 - Kamikaze Boots]
+30090973 0063
+
+[Have Ornament Set 2 - Magic Belt]
+3009097D 0063
+
+[Have Ornament Set 2 - Medal]
+30090988 0063
+
+[Have Ornament Set 2 - Moon Pendant]
+30090981 0063
+
+[Have Ornament Set 2 - Moustache]
+3009099C 0063
+
+[Have Ornament Set 2 - Muscle Belt]
+3009097C 0063
+
+[Have Ornament Set 2 - Necklace]
+30090982 0063
+
+[Have Ornament Set 2 - Necktie]
+30090984 0063
+
+[Have Ornament Set 2 - Nice Earrings]
+3009098A 0063
+
+[Have Ornament Set 2 - Ninja Scroll]
+30090974 0063
+
+[Have Ornament Set 2 - Perfume]
+3009099A 0063
+
+[Have Ornament Set 2 - Power Collar]
+30090976 0063
+
+[Have Ornament Set 2 - Pretty Earrings]
+30090989 0063
+
+[Have Ornament Set 2 - Prisoner's Suit]
+3009096B 0063
+
+[Have Ornament Set 2 - Protect Collar]
+30090978 0063
+
+[Have Ornament Set 2 - Ribbon]
+3009097F 0063
+
+[Have Ornament Set 2 - Ruby Bracelet]
+3009098B 0063
+
+[Have Ornament Set 2 - S. Bracelet]
+3009098F 0063
+
+[Have Ornament Set 2 - Sea Turtle Egg]
+30090997 0063
+
+[Have Ornament Set 2 - Silver Bracelet]
+3009098E 0063
+
+[Have Ornament Set 2 - Star Pendant]
+30090980 0063
+
+[Have Ornament Set 2 - Strength Sash]
+3009099B 0063
+
+[Have Ornament Set 2 - Talisman]
+30090996 0063
+
+[Have Ornament Set 2 - Thunder Collar]
+30090977 0063
+
+[Have Ornament Set 2 - Tortoise Shell]
+30090998 0063
+
+[Have Ornament Set 2 - Trainers]
+30090971 0063
+
+[Have Ornament Set 2 - Venom Bracelet]
+30090994 0063
+
+[Have Ornament Set 2 - Wind Bracelet]
+30090990 0063
+
+[Have Ornament Set 2 - Wrestler Pants]
+3009096D 0063
+
+[Have Ornament Set 2 - Wrestling Pants]
+3009096E 0063
+
+[Have Weapon - Ace Blade]
+300908FE 0063
+
+[Have Weapon - Angel Bow]
+30090916 0063
+
+[Have Weapon - Artemis]
+30090915 0063
+
+[Have Weapon - Bamboo Pole]
+30090911 0063
+
+[Have Weapon - Black Blade]
+300908FB 0063
+
+[Have Weapon - Blood Blade]
+30090903 0063
+
+[Have Weapon - Breaker]
+300908FA 0063
+
+[Have Weapon - Broken Bow]
+30090918 0063
+
+[Have Weapon - Broken Sword]
+30090904 0063
+
+[Have Weapon - Bronze Sword]
+300908F5 0063
+
+[Have Weapon - Butterfly]
+300908FF 0063
+
+[Have Weapon - Chaos Blade]
+30090901 0063
+
+[Have Weapon - Death Sword]
+30090907 0063
+
+[Have Weapon - Dragon Lance]
+3009090C 0063
+
+[Have Weapon - Elven Bow]
+30090917 0063
+
+[Have Weapon - Elven Sword]
+300908FC 0063
+
+[Have Weapon - Flame Lance]
+3009090A 0063
+
+[Have Weapon - Flame Sword]
+300908F7 0063
+
+[Have Weapon - Frost Blade]
+300908F8 0063
+
+[Have Weapon - Gawain's Bow]
+3009091A 0063
+
+[Have Weapon - Holy Lance]
+30090910 0063
+
+[Have Weapon - Hornet]
+3009090B 0063
+
+[Have Weapon - Ice Javelin]
+3009090D 0063
+
+[Have Weapon - Iron Sword]
+300908F6 0063
+
+[Have Weapon - Javelin]
+30090909 0063
+
+[Have Weapon - Light Blade]
+300908F9 0063
+
+[Have Weapon - Lightning]
+3009090F 0063
+
+[Have Weapon - Longbow]
+30090913 0063
+
+[Have Weapon - Meteor Breaker]
+30090902 0063
+
+[Have Weapon - Mirror Bow]
+3009091B 0063
+
+[Have Weapon - Mythril Blade]
+30090900 0063
+
+[Have Weapon - Mythril Bow]
+30090914 0063
+
+[Have Weapon - Short Bow]
+30090912 0063
+
+[Have Weapon - Sniper]
+30090919 0063
+
+[Have Weapon - Spear]
+30090908 0063
+
+[Have Weapon - Steel Blade]
+30090906 0063
+
+[Have Weapon - Sumihomura]
+30090905 0063
+
+[Have Weapon - Wind Spear]
+3009090E 0063
+
+[Have Weapon - Wind Sword]
+300908FD 0063
+
+[Have Weapon - Wooden Sword]
+300908F4 0063
+
+[In Battle - Always begin with 3rd battle]
+D00DAD03 0000
+300DAD03 0002
+
+[In Battle - Items increase]
+D00EE51A 2442
+800EE518 0001
+
+[In Battle - MP never decreases]
+D00EC3F0 0008
+800EC3F0 0000
+D00EC3F0 0008
+800EC3F2 0000
+
+[In Battle - Players invincible]
+D00F91DC 0000
+800EC5D4 0000
+D00F91DC 0000
+800EC5D6 0000
+D00F91DC 0000
+800EBF88 0000
+D00F91DC 0000
+800EBF8A 0000
+D00F91DC 0000
+800EC5D4 0006
+D00F91DC 0000
+800EC5D6 A455
+D00F91DC 0001
+800EBF88 0006
+D00F91DC 0001
+800EBF8A A48B
+
+[In Battle - Set enemies' HP = zero (Press L1 & L2 & R1 & R2) (ROM-Version 2.2 or higher required)]
+D008D682 F0FF
+5000083C 0000
+8009047E 0000
+
+[In Battle - Set enemies' MP = zero (Press L1 & L2 & R1 & R2) (ROM-Version 2.2 or higher required)]
+D008D682 F0FF
+5000083C 0000
+80090480 0000
+
+[Luke - Infinite health]
+8009038E 03E7
+
+[Luke - Infinite MP]
+80090F50 0400
+
+[Luke - Max Health]
+80090F54 0400
+
+[Luke - Max MP]
+80090F56 0400
+
+[Luke - Max Stats]
+800909DE FFFF
+800909E0 FFFF
+800909E2 FFFF
+800909E4 FFFF
+800909E6 FFFF
+
+[Luke - Quick Level Gain]
+800909D8 03E7
+
+[Max - Mappemon No. 1 - AT]
+3008DE40 00FF
+
+[Max - Mappemon No. 2 - AT]
+3008DE8A 00FF
+
+[Max - Mappemon No. 13 - AT]
+3008E1B8 00FF
+
+[Max - Mappemon No. 3 - AT]
+3008DED4 00FF
+
+[Max - Mappemon No. 4 - AT]
+3008DF1E 00FF
+
+[Max - Mappemon No. 5 - AT]
+3008DF68 00FF
+
+[Max - Mappemon No. 6 - AT]
+3008DFB2 00FF
+
+[Max - Mappemon No. 7 - AT]
+3008DFFC 00FF
+
+[Max - Mappemon No. 8 - AT]
+3008E046 00FF
+
+[Max - Mappemon No. 9 - AT]
+3008E090 00FF
+
+[Max - Mappemon No. 10 - AT]
+3008E0DA 00FF
+
+[Max - Mappemon No. 11 - AT]
+3008E124 00FF
+
+[Max - Mappemon No. 12 - AT]
+3008E16E 00FF
+
+[Max - Luke - AT]
+3008DDF6 00FF
+
+[Max - Mappemon No. 1 - AV]
+3008DE45 00FF
+
+[Max - Mappemon No. 2 - AV]
+3008DE8F 00FF
+
+[Max - Mappemon No. 13 - AV]
+3008E1BD 00FF
+
+[Max - Mappemon No. 3 - AV]
+3008DED9 00FF
+
+[Max - Mappemon No. 4 - AV]
+3008DF23 00FF
+
+[Max - Mappemon No. 5 - AV]
+3008DF6D 00FF
+
+[Max - Mappemon No. 6 - AV]
+3008DFB7 00FF
+
+[Max - Mappemon No. 7 - AV]
+3008E001 00FF
+
+[Max - Mappemon No. 8 - AV]
+3008E04B 00FF
+
+[Max - Mappemon No. 9 - AV]
+3008E095 00FF
+
+[Max - Mappemon No. 10 - AV]
+3008E0DF 00FF
+
+[Max - Mappemon No. 11 - AV]
+3008E129 00FF
+
+[Max - Mappemon No. 12 - AV]
+3008E173 00FF
+
+[Max - Luke - AV]
+3008DDFB 00FF
+
+[Max - Mappemon No. 1 - DF]
+3008DE41 00FF
+
+[Max - Mappemon No. 2 - DF]
+3008DE8B 00FF
+
+[Max - Mappemon No. 13 - DF]
+3008E1B9 00FF
+
+[Max - Mappemon No. 3 - DF]
+3008DED5 00FF
+
+[Max - Mappemon No. 4 - DF]
+3008DF1F 00FF
+
+[Max - Mappemon No. 5 - DF]
+3008DF69 00FF
+
+[Max - Mappemon No. 6 - DF]
+3008DFB3 00FF
+
+[Max - Mappemon No. 7 - DF]
+3008DFFD 00FF
+
+[Max - Mappemon No. 8 - DF]
+3008E047 00FF
+
+[Max - Mappemon No. 9 - DF]
+3008E091 00FF
+
+[Max - Mappemon No. 10 - DF]
+3008E0DB 00FF
+
+[Max - Mappemon No. 11 - DF]
+3008E125 00FF
+
+[Max - Mappemon No. 12 - DF]
+3008E16F 00FF
+
+[Max - Luke - DF]
+3008DDF7 00FF
+
+[Max - Mappemon No. 1 - HR]
+3008DE44 00FF
+
+[Max - Mappemon No. 2 - HR]
+3008DE8E 00FF
+
+[Max - Mappemon No. 13 - HR]
+3008E1BC 00FF
+
+[Max - Mappemon No. 3 - HR]
+3008DED8 00FF
+
+[Max - Mappemon No. 4 - HR]
+3008DF22 00FF
+
+[Max - Mappemon No. 5 - HR]
+3008DF6C 00FF
+
+[Max - Mappemon No. 6 - HR]
+3008DFB6 00FF
+
+[Max - Mappemon No. 7 - HR]
+3008E000 00FF
+
+[Max - Mappemon No. 8 - HR]
+3008E04A 00FF
+
+[Max - Mappemon No. 9 - HR]
+3008E094 00FF
+
+[Max - Mappemon No. 10 - HR]
+3008E0DE 00FF
+
+[Max - Mappemon No. 11 - HR]
+3008E128 00FF
+
+[Max - Mappemon No. 12 - HR]
+3008E172 00FF
+
+[Max - Luke - HR]
+3008DDFA 00FF
+
+[Max - Mappemon No. 1 - LK]
+3008DE47 00FF
+
+[Max - Mappemon No. 2 - LK]
+3008DE91 00FF
+
+[Max - Mappemon No. 13 - LK]
+3008E1BF 00FF
+
+[Max - Mappemon No. 3 - LK]
+3008DEDB 00FF
+
+[Max - Mappemon No. 4 - LK]
+3008DF25 00FF
+
+[Max - Mappemon No. 5 - LK]
+3008DF6F 00FF
+
+[Max - Mappemon No. 6 - LK]
+3008DFB9 00FF
+
+[Max - Mappemon No. 7 - LK]
+3008E003 00FF
+
+[Max - Mappemon No. 8 - LK]
+3008E04D 00FF
+
+[Max - Mappemon No. 9 - LK]
+3008E097 00FF
+
+[Max - Mappemon No. 10 - LK]
+3008E0E1 00FF
+
+[Max - Mappemon No. 11 - LK]
+3008E12B 00FF
+
+[Max - Mappemon No. 12 - LK]
+3008E175 00FF
+
+[Max - Luke - LK]
+3008DDFD 00FF
+
+[Max - Mappemon No. 1 - MA]
+3008DE42 00FF
+
+[Max - Mappemon No. 2 - MA]
+3008DE8C 00FF
+
+[Max - Mappemon No. 13 - MA]
+3008E1BA 00FF
+
+[Max - Mappemon No. 3 - MA]
+3008DED6 00FF
+
+[Max - Mappemon No. 4 - MA]
+3008DF20 00FF
+
+[Max - Mappemon No. 5 - MA]
+3008DF6A 00FF
+
+[Max - Mappemon No. 6 - MA]
+3008DFB4 00FF
+
+[Max - Mappemon No. 7 - MA]
+3008DFFE 00FF
+
+[Max - Mappemon No. 8 - MA]
+3008E048 00FF
+
+[Max - Mappemon No. 9 - MA]
+3008E092 00FF
+
+[Max - Mappemon No. 10 - MA]
+3008E0DC 00FF
+
+[Max - Mappemon No. 11 - MA]
+3008E126 00FF
+
+[Max - Mappemon No. 12 - MA]
+3008E170 00FF
+
+[Max - Luke - MA]
+3008DDF8 00FF
+
+[Max - Mappemon No. 1 - MD]
+3008DE43 00FF
+
+[Max - Mappemon No. 2 - MD]
+3008DE8D 00FF
+
+[Max - Mappemon No. 13 - MD]
+3008E1BB 00FF
+
+[Max - Mappemon No. 3 - MD]
+3008DED7 00FF
+
+[Max - Mappemon No. 4 - MD]
+3008DF21 00FF
+
+[Max - Mappemon No. 5 - MD]
+3008DF6B 00FF
+
+[Max - Mappemon No. 6 - MD]
+3008DFB5 00FF
+
+[Max - Mappemon No. 7 - MD]
+3008DFFF 00FF
+
+[Max - Mappemon No. 8 - MD]
+3008E049 00FF
+
+[Max - Mappemon No. 9 - MD]
+3008E093 00FF
+
+[Max - Mappemon No. 10 - MD]
+3008E0DD 00FF
+
+[Max - Mappemon No. 11 - MD]
+3008E127 00FF
+
+[Max - Mappemon No. 12 - MD]
+3008E171 00FF
+
+[Max - Luke - MD]
+3008DDF9 00FF
+
+[Max - Mappemon No. 1 - MV]
+3008DE48 00FF
+
+[Max - Mappemon No. 2 - MV]
+3008DE92 00FF
+
+[Max - Mappemon No. 13 - MV]
+3008E1C0 00FF
+
+[Max - Mappemon No. 3 - MV]
+3008DEDC 00FF
+
+[Max - Mappemon No. 4 - MV]
+3008DF26 00FF
+
+[Max - Mappemon No. 5 - MV]
+3008DF70 00FF
+
+[Max - Mappemon No. 6 - MV]
+3008DFBA 00FF
+
+[Max - Mappemon No. 7 - MV]
+3008E004 00FF
+
+[Max - Mappemon No. 8 - MV]
+3008E04E 00FF
+
+[Max - Mappemon No. 9 - MV]
+3008E098 00FF
+
+[Max - Mappemon No. 10 - MV]
+3008E0E2 00FF
+
+[Max - Mappemon No. 11 - MV]
+3008E12C 00FF
+
+[Max - Mappemon No. 12 - MV]
+3008E176 00FF
+
+[Max - Luke - MV]
+3008DDFE 00FF
+
+[Max - Mappemon No. 1 - SP]
+3008DE46 00FF
+
+[Max - Mappemon No. 2 - SP]
+3008DE90 00FF
+
+[Max - Mappemon No. 13 - SP]
+3008E1BE 00FF
+
+[Max - Mappemon No. 3 - SP]
+3008DEDA 00FF
+
+[Max - Mappemon No. 4 - SP]
+3008DF24 00FF
+
+[Max - Mappemon No. 5 - SP]
+3008DF6E 00FF
+
+[Max - Mappemon No. 6 - SP]
+3008DFB8 00FF
+
+[Max - Mappemon No. 7 - SP]
+3008E002 00FF
+
+[Max - Mappemon No. 8 - SP]
+3008E04C 00FF
+
+[Max - Mappemon No. 9 - SP]
+3008E096 00FF
+
+[Max - Mappemon No. 10 - SP]
+3008E0E0 00FF
+
+[Max - Mappemon No. 11 - SP]
+3008E12A 00FF
+
+[Max - Mappemon No. 12 - SP]
+3008E174 00FF
+
+[Max - Luke - SP]
+3008DDFC 00FF
+
+[Jewels increase / never decrease]
+D00B0B94 2442
+800B0B96 0001
+
+[Maica increases]
+D00C1FC6 0044
+800C1FC4 0064
+
+[Maica never decreases]
+D00C1FC6 0044
+800C1FC8 0000
+
+[Move faster in town]
+D00D72AE 2402
+800D72AC 0048
+D00D72AC 0048
+800D72AA 2A00
+
+[PAL2NTSC]
+8006F2F4 0000
+
+[Tons of Maica]
+8008DD08 0FFF
+
+[Y-Fix]
+3003BEEC 0000
+
+[Moppemon No. 1 - Infinite health]
+800903CA 03E7
+
+[Moppemon No. 1 - Infinite MP]
+800903CC 03E7
+
+[Moppemon No. 2 - Infinite health]
+80090406 03E7
+
+[Moppemon No. 3 - Infinite health]
+80090442 03E7
+
+[Moppemon No. 3 - Infinite MP]
+80090444 03E7

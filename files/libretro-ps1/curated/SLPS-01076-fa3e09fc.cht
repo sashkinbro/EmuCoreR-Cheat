@@ -1,0 +1,20 @@
+# Transformers - Beast Wars (SLPS-01076, SLPS-02208)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Transformers%20-%20Beast%20Wars%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Energon]
+800DC8B2 0000
+
+[Max Score]
+800DC8A4 E0FF
+800DC8A6 05F5
+
+[Max Weapon]
+800DC948 0200
+
+[Press X For Moon Jump]
+E00E27D3 00BF
+800DC73A 000E

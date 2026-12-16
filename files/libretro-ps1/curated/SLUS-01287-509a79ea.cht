@@ -1,0 +1,88 @@
+# Snowboarding (SLUS-01287)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Snowboarding%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Level Unlocked/Finished - Number 10]
+800537AC 003F
+
+[Have Level Unlocked/Finished - Number 11]
+80053828 003F
+
+[Have Level Unlocked/Finished - Number 12]
+800538A4 003F
+
+[Have Level Unlocked/Finished - Number 13]
+80053920 003F
+
+[Have Level Unlocked/Finished - Number 14]
+8005399C 003F
+
+[Have Level Unlocked/Finished - Number 15]
+80053A18 003F
+
+[Have Level Unlocked/Finished - Number 16]
+80053A94 003F
+
+[Have Level Unlocked/Finished - Number 17]
+80053B10 003F
+
+[Have Level Unlocked/Finished - Number 18]
+80053B8C 003F
+
+[Have Level Unlocked/Finished - Number 19]
+80053C08 003F
+
+[Have Level Unlocked/Finished - Number 2]
+800533CC 003F
+
+[Have Level Unlocked/Finished - Number 20]
+80053C84 003F
+
+[Have Level Unlocked/Finished - Number 21]
+80053D00 003F
+
+[Have Level Unlocked/Finished - Number 22]
+80053D7C 003F
+
+[Have Level Unlocked/Finished - Number 23]
+80053DF8 003F
+
+[Have Level Unlocked/Finished - Number 24]
+80053E74 003F
+
+[Have Level Unlocked/Finished - Number 25]
+80053EF0 003F
+
+[Have Level Unlocked/Finished - Number 26]
+80053F6C 003F
+
+[Have Level Unlocked/Finished - Number 27]
+80053FE8 003F
+
+[Have Level Unlocked/Finished - Number 3]
+80053448 003F
+
+[Have Level Unlocked/Finished - Number 4]
+800534C4 003F
+
+[Have Level Unlocked/Finished - Number 5]
+80053540 003F
+
+[Have Level Unlocked/Finished - Number 6]
+800535BC 003F
+
+[Have Level Unlocked/Finished - Number 7]
+80053638 003F
+
+[Have Level Unlocked/Finished - Number 8]
+800536B4 003F
+
+[Have Level Unlocked/Finished - Number 9]
+80053730 003F
+
+[Race Mode - Total Time Always 0:00:03]
+8005271C 0001
+8005271E 0000

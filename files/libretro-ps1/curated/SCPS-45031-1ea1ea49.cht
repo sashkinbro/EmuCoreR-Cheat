@@ -1,0 +1,31 @@
+# Battle Arena Toushinden 3 (SCPS-45031, SLPS-00650)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Battle%20Arena%20Toushinden%203%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have All Characters-Set 1]
+8017EF6C 0001
+8017EF6E 0001
+8017EF70 0001
+8017EF72 0001
+8017EF74 0001
+8017EF76 0001
+8017EF78 0001
+8017EF7A 0001
+8017EF7C 0001
+8017EF7E 0001
+8017EF80 0001
+8017EF82 0001
+8017EF84 0001
+8017EF86 0001
+
+[Have All Characters-Set 2]
+8017EF88 0001
+8017EF8A 0001
+8017EF8C 0001
+8017EF8E 0001
+
+[Select All Characters]
+800D09EA 008C

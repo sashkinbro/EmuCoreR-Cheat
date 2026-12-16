@@ -1,0 +1,30 @@
+# RPG Maker (SLUS-00640)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/RPG%20Maker%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Goblis Adventure - Infinite HP (All Characters)]
+8012A46C 082B
+8012A46E 0230
+8012A474 0014
+8012A476 1420
+D0128578 0022
+8012857A 2400
+
+[Goblis Adventure - Infinite Money]
+801E84B4 E0FF
+801E84B6 05F5
+
+[Quick Level Gain - Character 1]
+801E87E0 FFFF
+
+[Quick Level Gain - Character 2]
+801E8844 FFFF
+
+[Quick Level Gain - Character 3]
+801E88A8 FFFF
+
+[Quick Level Gain - Character 4]
+801E890C FFFF

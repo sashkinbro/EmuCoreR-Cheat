@@ -1,0 +1,47 @@
+# Silent Hill (SLPM-86498, SLPM-87029)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Silent%20Hill%20%28Japan%29%20%28Rev%202%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 2 disc.
+
+[(M) Mod-Chip Protection Bypass]
+D01E778E 1040
+801E778E 1000
+
+[Have All Maps w/ All Marks]
+800BF1F0 FFFE
+300BF1F2 00FF
+50006201 0000
+300BF260 00FF
+
+[Inf. Ammo]
+800BC660 0063
+
+[Inf. HP]
+800BC716 0006
+
+[Never Tired]
+800BC760 0000
+800BC762 0000
+
+[Perfect Play Results]
+800BF2C8 00CC
+50000702 0000
+800BF2F0 0000
+300BF307 0000
+
+[Rapid-Fire]
+300BC78E 0000
+
+[Saves Used = 0]
+800BF132 0000
+
+[Start New Game at Cafe]
+800BF1F4 FFFF
+800BF1F6 FFFF
+
+[Total Time = 00:00]
+800BF2DC 0000
+800BF2DE 0000

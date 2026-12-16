@@ -1,0 +1,79 @@
+# Gauntlet Legends (SLUS-00624)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gauntlet%20Legends%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1st Person to Pick A Character - Infinite Gold]
+80096DC8 FFFF
+
+[1st Person to Pick A Character - Level 99]
+80096DC4 0063
+
+[1st Person to Pick A Character - Max Armor]
+80096DD4 270F
+
+[1st Person to Pick A Character - Max Fight Power]
+80096DE0 270F
+
+[1st Person to Pick A Character - Max Health]
+80096DC0 270F
+
+[1st Person to Pick A Character - Max Magic]
+80096DDC 270F
+
+[1st Person to Pick A Character - Max Shot Power]
+80096DE8 270F
+
+[1st Person to Pick A Character - Max Speed]
+80096DD8 270F
+
+[1st Person to Pick A Character - Super Weapons/Powerups (Cheat Device 2.2 Or Higher Needed!)]
+D0096E38 0000
+5000210C 0000
+80096E38 000F
+
+[2nd Person to Pick A Character - Have Falconess]
+8009786C 0000
+
+[2nd Person to Pick A Character - Have Jackal]
+80097874 0001
+
+[2nd Person to Pick A Character - Have Minotaur]
+8009787C 0001
+
+[2nd Person to Pick A Character - Have Tigress]
+80097884 0001
+
+[2nd Person to Pick A Character - Infinite Gold]
+80097644 FFFF
+
+[2nd Person to Pick A Character - Infinite Keys]
+80097674 0063
+
+[2nd Person to Pick A Character - Level 99]
+80097640 0063
+
+[2nd Person to Pick A Character - Max Armor]
+80097650 270F
+
+[2nd Person to Pick A Character - Max Fight Power]
+8009765C 270F
+
+[2nd Person to Pick A Character - Max Health]
+8009763C 270F
+
+[2nd Person to Pick A Character - Max Magic]
+80097658 270F
+
+[2nd Person to Pick A Character - Max Shot Power]
+80097664 270F
+
+[2nd Person to Pick A Character - Max Speed]
+80097654 270F
+
+[2nd Person to Pick A Character - Super Weapons/Powerups (Cheat Device 2.2 Or Higher Needed!)]
+D00976B4 0000
+5000210C 0000
+800976B4 000F

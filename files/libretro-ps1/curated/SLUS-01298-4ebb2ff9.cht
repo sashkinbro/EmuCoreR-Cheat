@@ -1,0 +1,38 @@
+# Sheep (SLUS-01298)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Sheep%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Jurassic Level - Have All Sheep]
+D00B5F24 0000
+800B5F24 001E
+
+[Jurassic Level - Max Bonus]
+D00B5F28 0000
+800B5F28 FFFF
+
+[Lost In Space Level - Have All Sheep]
+D00BC05C 001E
+800BC05C 001E
+
+[Lost In Space Level - Max Bonus]
+D00BC05E 0000
+800BC05E FFFF
+
+[Polygon Farm Level - Have All Sheep]
+D00B58A4 0000
+800B58A4 001E
+
+[Polygon Farm Level - Max Bonus]
+D00B58A8 0000
+800B58A8 FFFF
+
+[Village Fete Level - Have All Sheep]
+D00B7984 0000
+800B7984 001E
+
+[Village Fete Level - Max Bonus]
+D00B7988 0000
+800B7988 FFFF

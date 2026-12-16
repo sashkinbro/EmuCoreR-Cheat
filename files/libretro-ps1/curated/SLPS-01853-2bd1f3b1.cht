@@ -1,0 +1,72 @@
+# Adventure of Little Ralph, The (SLPS-01853)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Adventure%20of%20Little%20Ralph%2C%20The%20%28Japan%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Always Have Shield]
+3018874E 0063
+
+[Don't Get Squished]
+800D3F76 3402
+
+[Infinite Time (4000)]
+800B9BF8 4000
+
+[Infinite Life]
+300B9C18 0002
+
+[Invincibility Against Enemies]
+80008350 800E
+80008352 3C0F
+80008354 F284
+80008356 25EF
+80008358 0003
+8000835A 15FF
+8000835C 000B
+8000835E 9182
+80008364 0001
+80008366 3402
+80008368 9020
+8000836A 0803
+800E4078 20D4
+800E407A 0800
+
+[Invincibility Against Spikes]
+800EC8FE 1000
+
+[Jump in Midair]
+80008300 4020
+80008302 0052
+80008304 3F2C
+80008306 9508
+8000830C 0040
+8000830E 3108
+80008310 000B
+80008312 1100
+80008314 009C
+80008316 2628
+80008318 0058
+8000831A A500
+8000831C 0061
+8000831E A100
+80008320 0000
+80008322 8D09
+80008328 0004
+8000832A AD09
+8000832C 0000
+8000832E 8D29
+80008330 0003
+80008332 340A
+80008334 50C0
+80008336 000A
+80008338 5020
+8000833A 0149
+8000833C 0040
+8000833E AD0A
+80008340 6B3B
+80008342 0803
+800DAC54 20C0
+800DAC56 0800

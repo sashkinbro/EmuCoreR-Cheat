@@ -1,0 +1,67 @@
+# Trap Gunner (SLUS-00679)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Trap%20Gunner%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Characters unlocked]
+80126D8E 0101
+80126D90 0101
+
+[All levels unlocked]
+80126D9A 0100
+
+[Infinite Time (Alt)]
+8010B658 5F90
+
+[P1 always in Protect-Mode]
+80127AE6 0066
+
+[P1 Have Unit & Infinite Ammo Press Select]
+D0127190 0100
+80127AA4 0100
+30127B05 000F
+
+[P1 Infinite ammo]
+30127B05 000F
+
+[P1 Infinite Health (Alt)]
+80127AC2 03E8
+80127AC4 03E8
+
+[P1 Infinite weapons]
+80127AA8 0163
+80127AAA 6302
+80127AAE 0563
+80127AB0 6307
+80127AB4 0F63
+80127AB6 630A
+
+[P1 Super Speed]
+80127AD8 FFFF
+
+[P2 always in Protect-Mode]
+801284EE 00EE
+
+[P2 Have Unit & Infinite Ammo Press Select]
+D0127B98 0100
+801284AC 0100
+3012850D 000F
+
+[P2 Infinite ammo]
+3012850D 000F
+
+[P2 Infinite Health (Alt)]
+801284CA 03E8
+801284CC 03E8
+
+[P2 Infinite weapons]
+801284AE 6302
+801284B0 0463
+801284B2 6204
+801284B4 0404
+801284B6 0663
+
+[P2 Super Speed]
+801284E0 FFFF

@@ -1,0 +1,20 @@
+# Syndicate Wars (SLUS-00262)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Syndicate%20Wars%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Fire Power (Mini Gun)]
+80071730 0004
+
+[Infinite Fire Power (UZI 9mm. Machine Gun)]
+80071660 0004
+
+[Infinite Health All Persons]
+8005CA80 0002
+8005CA82 1C40
+
+[Infinite Money (Alt)]
+800E364C E100
+800E364E 05F5

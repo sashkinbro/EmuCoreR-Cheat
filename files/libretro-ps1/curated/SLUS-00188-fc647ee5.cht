@@ -1,0 +1,55 @@
+# Tunnel B1 (SLUS-00188)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tunnel%20B1%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Armor]
+800C4040 03FF
+
+[Infinite Double Laser]
+300C418E 000A
+300C419A 0002
+
+[Infinite Double Rockets]
+300C418C 000A
+300C4198 0002
+
+[Infinite Double Special Rockets]
+300C418D 000A
+300C4199 0002
+
+[Infinite energy]
+800C4144 0320
+
+[Infinite Light Balls]
+300C4190 000A
+300C419C 0001
+
+[Infinite Lives (Alt)]
+800C4038 0009
+
+[Infinite Lives (Alt 2)]
+300C413C 0004
+
+[Infinite Mines]
+300C4191 000A
+300C419D 0001
+
+[Infinite Triple Gun]
+300C4197 0003
+
+[Infinite Turbo Boost]
+800AB790 FFFE
+800C414A 03E8
+
+[Infinite unknown weapon]
+300C418E 000A
+300C419B 0001
+
+[PAL2NTSC]
+80083792 3C00
+
+[Timestop]
+300C41BA 001F

@@ -1,0 +1,114 @@
+# Madden NFL 99 (SLUS-00729)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Madden%20NFL%2099%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Catch The Ball : Hold R1]
+8010471E 0062
+80105F28 002C
+80105F2A 9602
+80105F2C 0000
+80105F2E 0000
+E0064F7B 0008
+8010471E 0060
+E0064F7B 0008
+80105F28 0808
+E0064F7B 0008
+80105F2A 3442
+E0064F7B 0008
+80105F2C 002C
+E0064F7B 0008
+80105F2E A602
+
+[Cannot Be Tackled]
+80079748 1D80
+8007974A 0C00
+80007600 8006
+80007602 3C02
+80007604 4F5A
+80007606 8442
+80007608 0400
+8000760A 3042
+8000760C 0002
+8000760E 1040
+80007610 0003
+80007612 3402
+80007614 0001
+80007616 3402
+80007618 0015
+8000761A A062
+8000761C 0024
+8000761E 8C62
+80007620 0008
+80007622 03E0
+
+[Max Acc]
+8015FF5C 0064
+
+[Max Agi]
+8015FF58 0064
+
+[Max Awr]
+8015FF5E 0064
+
+[Max Btk]
+8015FF6C 0064
+
+[Max Car]
+8015FF62 0064
+
+[Max Cth]
+8015FF60 0064
+
+[Max Imp]
+8015FF70 0064
+
+[Max Kac]
+8015FF6A 0064
+
+[Max Kpw]
+8015FF68 0064
+
+[Max Pbk]
+8015FF72 0064
+
+[Max Rbk]
+8015FF74 0064
+
+[Max Spd]
+8015FF5A 0064
+
+[Max Str]
+8015FF56 0064
+
+[Max Tak]
+8015FF6E 0064
+
+[Max Tha]
+8015FF66 0064
+
+[Max Thp]
+8015FF64 0064
+
+[Player Creation - Have All Teams]
+D0081650 005E
+80081650 006C
+D0081760 005E
+80081760 006C
+
+[Player Creation - Max Agility]
+8015FF3E 0064
+
+[Player Creation - Max Awareness]
+8015FF42 0064
+
+[Player Creation - Max Speed]
+8015FF40 0064
+
+[Player Creation - Max Throw Accuracy]
+8015FF46 0064
+
+[Player Creation - Max Throw Power]
+8015FF44 0064

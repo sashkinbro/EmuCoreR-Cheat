@@ -1,0 +1,44 @@
+# Gekitotsu Toma L'Arc - Tomarunner vs L'Arc-en-Ciel (SCPS-10134, SCPS-91320)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gekitotsu%20Toma%20L%27Arc%20-%20Tomarunner%20vs%20L%27Arc-en-Ciel%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) Mod-Chip Protection Bypass]
+C1000000 0000
+D01638E6 1040
+801638E6 1000
+
+[Enable Code (Must Be On)]
+D016240E 1040
+8016240E 1000
+
+[Always 1st Place (P1)]
+800C73BC 0001
+
+[Always 1st Place (P2)]
+800C73E8 0001
+
+[Flag Hell - Max Gauge]
+800DA088 1000
+
+[Max Gauge (P1)]
+800C760A 1000
+
+[Max Gauge (P2)]
+800C9D96 1000
+
+[Unlock Extras]
+800CBCE2 0200
+50000802 0000
+800CBCEA 9F9F
+50000402 0000
+800CBD00 0606
+50000502 0000
+800CBD0A 0606
+800CBD28 0101
+800CBD2A 0101
+300CBD30 00FF
+50001514 0000
+800CBD8E FF04

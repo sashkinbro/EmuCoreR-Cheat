@@ -1,0 +1,148 @@
+# Chocobo's Dungeon 2 (SLUS-00814)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Chocobo%27s%20Dungeon%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[0 Knock Outs and Teleports]
+800D8AFA 0000
+
+[All Feathers]
+80104014 FFFF
+80104016 FFFF
+80104018 FFFF
+3010401A 00FF
+
+[Break Through Walls]
+80102702 0001
+
+[Debug Room]
+800D8B04 00FF
+
+[Dungeon Shops Cost Nothing]
+8010402C 0000
+
+[Gain HP Every 1 Turn]
+80105604 0001
+
+[Loose Energy Every 127 Turns]
+80105600 007F
+
+[Max Item Capacity]
+30103FB0 0040
+
+[Max Steps]
+800D8B14 FFFF
+
+[Walk Through Water]
+80102700 4090
+
+[Infinite Chocobo Energy]
+80103FAE 6464
+
+[Chocobo - Max Atk]
+801055FA 0063
+
+[Chocobo - Max Def]
+801055FC 0063
+
+[Chocobo - Max HP]
+80103FB2 03E7
+
+[Chocobo - Max Level]
+301026BB 0063
+
+[Chocobo - Max Level Aero Spell]
+3010401E 0062
+
+[Chocobo - Max Level Blizzard Spell]
+3010401D 0062
+
+[Chocobo - Max Level Drain Spell]
+30104021 0062
+
+[Chocobo - Max Level Fire Spell]
+3010401C 0062
+
+[Chocobo - Max Level Quake Spell]
+30104020 0062
+
+[Chocobo - Max Level Thunder Spell]
+3010401F 0062
+
+[Chocobo - Max SpDef]
+801055FE 0063
+
+[Chocobo - Max Stats (Cheat Device 2.2 Or Higher Needed!)]
+50000302 0000
+801055FA 0063
+
+[Chocobo - Quick Level Gain]
+801026D6 0000
+
+[Chocobo - Quick Level Up Aero Spell]
+30104024 0000
+
+[Chocobo - Quick Level Up All Spells (Cheat Device 2.2 Or Higher Needed!)]
+50000302 0000
+80104022 0000
+
+[Chocobo - Quick Level Up Blizzard Spell]
+30104023 0000
+
+[Chocobo - Quick Level Up Drain Spell]
+30104027 0000
+
+[Chocobo - Quick Level Up Fire Spell]
+30104022 0000
+
+[Chocobo - Quick Level Up Quake Spell]
+30104026 0000
+
+[Chocobo - Quick Level Up Thunder Spell]
+30104025 0000
+
+[1st Debug Floor]
+800D8B04 00FC
+
+[2nd Debug Floor]
+800D8B04 00FD
+
+[All + Infinite Spells]
+50000808 0000
+801045A4 6300
+50000808 0100
+801045A6 0100
+
+[All Items Active]
+50000802 0000
+801101E8 0000
+
+[Infinite Spell Books/Stones (On Pickup)]
+800282D2 2400
+800282E6 2400
+
+[Max Gil]
+80103FA8 967F
+80103FAA 0098
+
+[Max Item Capacity (Alt)]
+80103FB0 01FF
+
+[Partner - Max HP]
+80102860 03E7
+
+[Kill Enemies in 1 Hit]
+30102B5C 0000
+30102CE8 0000
+30102E74 0000
+30103000 0000
+3010318C 0000
+30103318 0000
+301034A4 0000
+30103630 0000
+301037BC 0000
+30103948 0000
+30103AD4 0000
+30103C60 0000

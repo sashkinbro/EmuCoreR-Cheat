@@ -1,0 +1,51 @@
+# Disney's Dinosaur (SLUS-01167)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20Dinosaur%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Aladar - Max Exp]
+80061188 7000
+
+[Aladar - Max Health]
+80061190 03E7
+
+[Aladar - Max Level]
+80061184 0009
+
+[Aladar - Max Stats]
+80061194 03E7
+80061198 03E7
+8006119C 03E7
+800611A0 03E7
+
+[Flia - Max Exp]
+800611C4 7000
+
+[Flia - Max Health]
+800611CC 03E7
+
+[Flia - Max Level]
+800611C0 0009
+
+[Flia - Max Stats]
+800611D0 03E7
+800611D4 03E7
+800611D8 03E7
+800611DC 03E7
+
+[Zini - Max Exp]
+8006114C 7000
+
+[Zini - Max Health]
+80061154 03E7
+
+[Zini - Max Level]
+80061148 0009
+
+[Zini - Max Stats]
+80061158 03E7
+8006115C 03E7
+80061160 03E7
+80061164 03E7

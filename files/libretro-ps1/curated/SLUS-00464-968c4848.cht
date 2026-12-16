@@ -1,0 +1,15 @@
+# OverBlood (SLUS-00464)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/OverBlood%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Debug Mode]
+300CF7A4 0001
+
+[Skip Movies]
+8002104E 2400
+
+[Walk Through Walls]
+8001C07E 1000

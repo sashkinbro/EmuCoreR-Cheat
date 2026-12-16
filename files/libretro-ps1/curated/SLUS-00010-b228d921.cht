@@ -1,0 +1,43 @@
+# Frank Thomas Big Hurt Baseball (SLUS-00010)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Frank%20Thomas%20Big%20Hurt%20Baseball%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Ball And You Walk]
+D0044084 0000
+80044084 0003
+
+[1 Out And You Are Out]
+D0043BA6 0000
+80043BA6 0002
+
+[1 Strike And You Are Out]
+D004353E 0000
+8004353E 0002
+
+[2 Balls And You Walk]
+D0044084 0000
+80044084 0002
+
+[2 Outs And You Are Out]
+D0043BA6 0000
+80043BA6 0001
+
+[2 Strikes And You Are Out]
+D004353E 0000
+8004353E 0001
+
+[3 Balls And You Walk]
+D0044084 0000
+80044084 0001
+
+[Infinite Balls (Alt)]
+80044084 0000
+
+[Infinite Outs (Alt)]
+80043BA6 0000
+
+[Infinite Strikes (Alt)]
+8004353E 0000

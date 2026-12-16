@@ -1,0 +1,62 @@
+# Colin McRae Rally (SCUS-94474)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Colin%20McRae%20Rally%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Rally School Mode - Enable Expert Difficulity]
+D00D50E8 0100
+800D50E8 0101
+
+[Rally School Mode - Enable Intermediate Difficuity]
+D00D50B4 0100
+800D50B4 0101
+
+[Rally School Mode - Expert Figure of 8 Complete]
+D0085828 0024
+800D5870 0101
+
+[Rally School Mode - Expert Loop Complete]
+D0085828 0024
+800D583C 0101
+
+[Rally School Mode - Expert Night Stage Complete]
+D0085828 0024
+800D590C 0101
+
+[Rally School Mode - Expert Stage Complete]
+D0085828 0024
+800D58A4 0101
+
+[Rally School Mode - Expert Wet Stage Complete]
+D0085828 0024
+800D58D8 0101
+
+[Rally School Mode - Intermediate Figure of 8 Complete]
+D0085828 0024
+800D55DC 0101
+
+[Rally School Mode - Intermediate Loop Complete]
+D0085828 0024
+800D55A8 0101
+
+[Rally School Mode - Intermediate Stage Complete]
+D0085828 0024
+800D5610 0101
+
+[Rally School Mode - Intermediate Wet Stage Complete]
+D0085828 0024
+800D5644 0101
+
+[Rally School Mode - Novice Basic Loop Complete]
+D0085828 0024
+800D5348 0101
+
+[Rally School Mode - Novice Simple Stage Complete]
+D0085828 0024
+800D537C 0101
+
+[Rally School Mode - Perfect Score/Always Pass]
+80010358 AAAA
+8001035A AAAA

@@ -1,0 +1,682 @@
+# King's Field II (SLUS-00255)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/King%27s%20Field%20II%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Uncap game at 30 FPS (GS) '200 OC for stable 30 FPS']
+80019656 2400
+
+[Uncap Game at 60 FPS (GS) '160 OC for stable 60 FPS']
+80019656 2400
+80079272 1000
+
+[Separated Have Item - Have 'A']
+300C85FA 0063
+
+[Separated Have Item - Have 'A' (Alt)]
+300C85FB 0063
+
+[Separated Have Item - Have 'A' (Alt 2)]
+300C8601 0063
+
+[Separated Have Item - Have 'A' (Alt 3)]
+300C8602 0063
+
+[Separated Have Item - Have 'A' (Alt 4)]
+300C861A 0063
+
+[Separated Have Item - Have 'A' (Alt 5)]
+300C8625 0063
+
+[Separated Have Item - Have 'A' (Alt 6)]
+300C8626 0063
+
+[Separated Have Item - Have 'A' (Alt 7)]
+300C862F 0063
+
+[Separated Have Item - Have 'A' (Alt 8)]
+300C8638 0063
+
+[Separated Have Item - Have 'A' (Alt 9)]
+300C863F 0063
+
+[Separated Have Item - Have 'A' (Alt 10)]
+300C8645 0063
+
+[Separated Have Item - Have 'A' (Alt 11)]
+300C8646 0063
+
+[Separated Have Item - Have 'A' (Alt 12)]
+300C8649 0063
+
+[Separated Have Item - Have 'A' (Alt 13)]
+300C864A 0063
+
+[Separated Have Item - Have 'A' (Alt 14)]
+300C864F 0063
+
+[Separated Have Item - Have 'A' (Alt 15)]
+300C8661 0063
+
+[Separated Have Item - Have 'A' (Alt 16)]
+300C8662 0063
+
+[Separated Have Item - Have 'A' (Alt 17)]
+300C8679 0063
+
+[Separated Have Item - Have 'A' (Alt 18)]
+300C867D 0063
+
+[Separated Have Item - Have Anorium Sword]
+300C85F3 0063
+
+[Separated Have Item - Have Antidote]
+300C8651 0063
+
+[Separated Have Item - Have Aquarian Boots]
+300C8633 0063
+
+[Separated Have Item - Have Arrows]
+300C867B 0063
+
+[Separated Have Item - Have Battle Axe]
+300C85FC 0063
+
+[Separated Have Item - Have Black Jewel]
+300C8642 0063
+
+[Separated Have Item - Have Blood Herb]
+300C8667 0063
+
+[Separated Have Item - Have Blood Star]
+300C8607 0063
+
+[Separated Have Item - Have Blood Stone]
+300C8654 0063
+
+[Separated Have Item - Have Blue Potion]
+300C865F 0063
+
+[Separated Have Item - Have Broad Sword]
+300C85ED 0063
+
+[Separated Have Item - Have Capricorn Sword]
+300C85F1 0063
+
+[Separated Have Item - Have Copper Key]
+300C8671 0063
+
+[Separated Have Item - Have Crescent Axe]
+300C85FD 0063
+
+[Separated Have Item - Have Crystal Flask]
+300C865E 0063
+
+[Separated Have Item - Have Dark Slayer Sword]
+300C85F6 0063
+
+[Separated Have Item - Have Demon's Key]
+300C8677 0063
+
+[Separated Have Item - Have Dragon Crystal]
+300C8653 0063
+
+[Separated Have Item - Have Dragon Head]
+300C860F 0063
+
+[Separated Have Item - Have Dwarve's Key]
+300C8676 0063
+
+[Separated Have Item - Have Earth Crystal]
+300C865A 0063
+
+[Separated Have Item - Have Earth Herb]
+300C8650 0063
+
+[Separated Have Item - Have Earth Shield]
+300C861D 0063
+
+[Separated Have Item - Have Ebony Bracelet]
+300C863D 0063
+
+[Separated Have Item - Have Elchris Bow]
+300C8604 0063
+
+[Separated Have Item - Have Evil Crescent]
+300C85FE 0063
+
+[Separated Have Item - Have Evil Ring]
+300C863A 0063
+
+[Separated Have Item - Have Excellector (2nd)]
+300C85E9 0063
+
+[Separated Have Item - Have Excellector (3rd)]
+300C85EA 0063
+
+[Separated Have Item - Have Fair Fossil]
+300C8666 0063
+
+[Separated Have Item - Have Fire Crystal]
+300C8659 0063
+
+[Separated Have Item - Have Fire Knuckles]
+300C862B 0063
+
+[Separated Have Item - Have Fire Mail]
+300C8615 0063
+
+[Separated Have Item - Have Flame Rod]
+300C8609 0063
+
+[Separated Have Item - Have Flame Sword]
+300C85EC 0063
+
+[Separated Have Item - Have Fu-Jin]
+300C8635 0063
+
+[Separated Have Item - Have Globe Amulet]
+300C8640 0063
+
+[Separated Have Item - Have Gold Coin]
+300C867A 0063
+
+[Separated Have Item - Have Gold Potion]
+300C8660 0063
+
+[Separated Have Item - Have Gold Ring]
+300C863E 0063
+
+[Separated Have Item - Have Great Helm]
+300C860C 0063
+
+[Separated Have Item - Have Green Bracelet]
+300C8639 0063
+
+[Separated Have Item - Have Groundal Arms]
+300C862C 0063
+
+[Separated Have Item - Have Groundal Blade]
+300C85F2 0063
+
+[Separated Have Item - Have Groundal Boots]
+300C8634 0063
+
+[Separated Have Item - Have Groundal Crown]
+300C860E 0063
+
+[Separated Have Item - Have Groundal Mail]
+300C8618 0063
+
+[Separated Have Item - Have Groundal Shield]
+300C8622 0063
+
+[Separated Have Item - Have Herbal Liquid]
+300C8652 0063
+
+[Separated Have Item - Have High Elves Guard]
+300C861E 0063
+
+[Separated Have Item - Have High Metal Armor]
+300C8614 0063
+
+[Separated Have Item - Have Ichrius Shield]
+300C8624 0063
+
+[Separated Have Item - Have Ichrius' Armor]
+300C8619 0063
+
+[Separated Have Item - Have Ichrius' Boots]
+300C8637 0063
+
+[Separated Have Item - Have Ichrius' Gloves]
+300C862E 0063
+
+[Separated Have Item - Have Ichrius' Helm]
+300C8611 0063
+
+[Separated Have Item - Have Ichrius's Crown]
+300C866C 0063
+
+[Separated Have Item - Have Ichrius's Eys]
+300C866A 0063
+
+[Separated Have Item - Have Ichrius's Key]
+300C866D 0063
+
+[Separated Have Item - Have Ichrius's Wings]
+300C866B 0063
+
+[Separated Have Item - Have Iron Boots]
+300C8630 0063
+
+[Separated Have Item - Have Iron Gloves]
+300C8628 0063
+
+[Separated Have Item - Have Iron Helm]
+300C860B 0063
+
+[Separated Have Item - Have Iron Plate]
+300C8613 0063
+
+[Separated Have Item - Have Iron Shield]
+300C861C 0063
+
+[Separated Have Item - Have Ivory Bracelet]
+300C863C 0063
+
+[Separated Have Item - Have Key of The Corridor]
+300C866E 0063
+
+[Separated Have Item - Have Large Bow]
+300C8603 0063
+
+[Separated Have Item - Have Leather Gloves]
+300C8627 0063
+
+[Separated Have Item - Have Leather Helm]
+300C860A 0063
+
+[Separated Have Item - Have Leather Plate]
+300C8612 0063
+
+[Separated Have Item - Have Leather Shield]
+300C861B 0063
+
+[Separated Have Item - Have Leg Guards]
+300C8631 0063
+
+[Separated Have Item - Have Leon's Note]
+300C864C 0063
+
+[Separated Have Item - Have Light Arrows]
+300C867C 0063
+
+[Separated Have Item - Have Light Crystal]
+300C865D 0063
+
+[Separated Have Item - Have Long Sword]
+300C85EB 0063
+
+[Separated Have Item - Have Luster Wing]
+300C8643 0063
+
+[Separated Have Item - Have Lyn's Key]
+300C8678 0063
+
+[Separated Have Item - Have Lyn's Note]
+300C864B 0063
+
+[Separated Have Item - Have Lyn's Ring]
+300C8669 0063
+
+[Separated Have Item - Have Mace]
+300C8600 0063
+
+[Separated Have Item - Have Magicians Key]
+300C8673 0063
+
+[Separated Have Item - Have Map of Verdite]
+300C8647 0063
+
+[Separated Have Item - Have Marilyn's Charm]
+300C8663 0063
+
+[Separated Have Item - Have Moon Stone]
+300C8655 0063
+
+[Separated Have Item - Have Moonlight Sword]
+300C85F8 0063
+
+[Separated Have Item - Have Moonlight Sword (Alt)]
+300C8665 0063
+
+[Separated Have Item - Have Moonlight Sword (Alfred)]
+300C85F9 0063
+
+[Separated Have Item - Have Morguline Axe]
+300C85FF 0063
+
+[Separated Have Item - Have Morning Star]
+300C8605 0063
+
+[Separated Have Item - Have Orladin's Guard]
+300C8620 0063
+
+[Separated Have Item - Have Orladin's Guard (With Eyes)]
+300C8621 0063
+
+[Separated Have Item - Have Orladin's Mail]
+300C8616 0063
+
+[Separated Have Item - Have Orlandin's Hood]
+300C860D 0063
+
+[Separated Have Item - Have Orlandin's Key]
+300C8670 0063
+
+[Separated Have Item - Have Orlandin's Pic]
+300C8668 0063
+
+[Separated Have Item - Have Phanton Crown]
+300C8644 0063
+
+[Separated Have Item - Have Pirate Key]
+300C8674 0063
+
+[Separated Have Item - Have Pixy's Map]
+300C8648 0063
+
+[Separated Have Item - Have Power Fruit]
+300C8657 0063
+
+[Separated Have Item - Have Promeus]
+300C8664 0063
+
+[Separated Have Item - Have Promeus Armor]
+300C8617 0063
+
+[Separated Have Item - Have Promeus Boots]
+300C8636 0063
+
+[Separated Have Item - Have Promeus Hands]
+300C862D 0063
+
+[Separated Have Item - Have Promeus Helm]
+300C8610 0063
+
+[Separated Have Item - Have Promeus Shield]
+300C8623 0063
+
+[Separated Have Item - Have Rai Jin]
+300C862A 0063
+
+[Separated Have Item - Have Rapier]
+300C85EF 0063
+
+[Separated Have Item - Have Royal Key]
+300C866F 0063
+
+[Separated Have Item - Have Ryu-Ga Sword]
+300C85F0 0063
+
+[Separated Have Item - Have Ryu-Jin]
+300C861F 0063
+
+[Separated Have Item - Have Seth's Sword]
+300C85F5 0063
+
+[Separated Have Item - Have Silence Rod]
+300C8608 0063
+
+[Separated Have Item - Have Silvarion Sword]
+300C85EE 0063
+
+[Separated Have Item - Have Silver Arms]
+300C8629 0063
+
+[Separated Have Item - Have Silver Boots]
+300C8632 0063
+
+[Separated Have Item - Have Silver Key]
+300C8672 0063
+
+[Separated Have Item - Have Silver Ring]
+300C863B 0063
+
+[Separated Have Item - Have Silvera's Key]
+300C8675 0063
+
+[Separated Have Item - Have Triple Fang Sword]
+300C85F7 0063
+
+[Separated Have Item - Have Truth Glass]
+300C864D 0063
+
+[Separated Have Item - Have Vaculacia Sword]
+300C85F4 0063
+
+[Separated Have Item - Have Varde's Key]
+300C864E 0063
+
+[Separated Have Item - Have Verdite]
+300C8656 0063
+
+[Separated Have Item - Have Volguard]
+300C8606 0063
+
+[Separated Have Item - Have Water Crystal]
+300C865B 0063
+
+[Separated Have Item - Have Wind Crystal]
+300C865C 0063
+
+[Separated Have Item - Have Wind Necklace]
+300C8641 0063
+
+[Separated Have Item - Have Wisdom Fruit]
+300C8658 0063
+
+[Together Have Item - Have 'A And A']
+800C85FA 6363
+
+[Together Have Item - Have 'A' And Gold Potion]
+800C8660 6363
+
+[Together Have Item - Have 'A' And Gold Ring]
+800C863E 6363
+
+[Together Have Item - Have 'A' And Ichrius Shield]
+800C8624 6363
+
+[Together Have Item - Have 'A' And Ichrius' Gloves]
+800C862E 6363
+
+[Together Have Item - Have 'A' And Light Arrows]
+800C867C 6363
+
+[Together Have Item - Have 'A' And Lyn's Key]
+800C8678 6363
+
+[Together Have Item - Have 'A' And Mace]
+800C8600 6363
+
+[Together Have Item - Have 'A' And Phantom Crown]
+800C8644 6363
+
+[Together Have Item - Have 'A' And Pixy's Map]
+800C8648 6363
+
+[Together Have Item - Have 'A' And Varde's Key]
+800C864E 6363
+
+[Together Have Item - Have Anorium Sword And Groundal Blade]
+800C85F2 6363
+
+[Together Have Item - Have Antidote And Earth Herb]
+800C8650 6363
+
+[Together Have Item - Have Aquarian Boots And Silver Boots]
+800C8632 6363
+
+[Together Have Item - Have Arrows And Gold Coin]
+800C867A 6363
+
+[Together Have Item - Have Blood Herb And Fairy Fossil]
+800C8666 6363
+
+[Together Have Item - Have Blood Star And Volguard]
+800C8606 6363
+
+[Together Have Item - Have Blue Potion And Crystal Flask]
+800C865E 6363
+
+[Together Have Item - Have Broad Sword And Flame Sword]
+800C85EC 6363
+
+[Together Have Item - Have Capricorn Sword And Ryu-Ga Sword]
+800C85F0 6363
+
+[Together Have Item - Have Copper Key And Orlandin's Key]
+800C8670 6363
+
+[Together Have Item - Have Crescent Axe And Battle Axe]
+800C85FC 6363
+
+[Together Have Item - Have Demon's Key And Dwarve's Key]
+800C8676 6363
+
+[Together Have Item - Have Dragon Crystal And Herbal Liquid]
+800C8652 6363
+
+[Together Have Item - Have Dragon Head And Groundal Crown]
+800C860E 6363
+
+[Together Have Item - Have Earth Shield And Iron Shield]
+800C861C 6363
+
+[Together Have Item - Have Ebony Bracelet And Ivory Bracelet]
+800C863C 6363
+
+[Together Have Item - Have Excellector (2nd) And Excellector (1st)]
+800C85E8 6363
+
+[Together Have Item - Have Fire Crystal And Wisdom Fruit]
+800C8658 6363
+
+[Together Have Item - Have Fire Knuckles And Rai Jin]
+800C862A 6363
+
+[Together Have Item - Have Fire Mail And High Metal Armor]
+800C8614 6363
+
+[Together Have Item - Have Flame Rod And Silence Rod]
+800C8608 6363
+
+[Together Have Item - Have Fu-Jin And Groundal Boots]
+800C8634 6363
+
+[Together Have Item - Have Green Bracelet And 'A']
+800C8638 6363
+
+[Together Have Item - Have Ichrius' Armor And Groundal Mail]
+800C8618 6363
+
+[Together Have Item - Have Ichrius' Boots And Promeus Boots]
+800C8636 6363
+
+[Together Have Item - Have Ichrius' Helm And Promeus Helm]
+800C8610 6363
+
+[Together Have Item - Have Ichrius's Key And Ichrius's Crown]
+800C866C 6363
+
+[Together Have Item - Have Ichrius's Wings And Ichrius's Eye]
+800C866A 6363
+
+[Together Have Item - Have Iron Helm And Leather Helm]
+800C860A 6363
+
+[Together Have Item - Have Iron Plate And Leather Plate]
+800C8612 6363
+
+[Together Have Item - Have Large Bow And 'A']
+800C8602 6363
+
+[Together Have Item - Have Leather Gloves And 'A']
+800C8626 6363
+
+[Together Have Item - Have Leather Shield And 'A']
+800C861A 6363
+
+[Together Have Item - Have Leg Guards And Iron Boots]
+800C8630 6363
+
+[Together Have Item - Have Light Crystal And Wind Crystal]
+800C865C 6363
+
+[Together Have Item - Have Long Sword And Excellector (3rd)]
+800C85EA 6363
+
+[Together Have Item - Have Luster Wing And Black Jewel]
+800C8642 6363
+
+[Together Have Item - Have Lyn's note And 'A']
+800C864A 6363
+
+[Together Have Item - Have Lyn's Ring And Orlandins Pic]
+800C8668 6363
+
+[Together Have Item - Have Magicians Key And Silver Key]
+800C8672 6363
+
+[Together Have Item - Have Map of Verdite And 'A']
+800C8646 6363
+
+[Together Have Item - Have Marilyn's Charm And 'A']
+800C8662 6363
+
+[Together Have Item - Have Moon Stone And Blood Stone]
+800C8654 6363
+
+[Together Have Item - Have Moonlight Sword (Alfred) And Moonlight Sword]
+800C85F8 6363
+
+[Together Have Item - Have Moonlight Sword And Promeus]
+800C8664 6363
+
+[Together Have Item - Have Morguline Axe And Evil Crescent]
+800C85FE 6363
+
+[Together Have Item - Have Morning Star And Elchris Bow]
+800C8604 6363
+
+[Together Have Item - Have Orladin's Guard (w/eyes) And Orladin's Guard]
+800C8620 6363
+
+[Together Have Item - Have Orlandin's Hood And Great Helm]
+800C860C 6363
+
+[Together Have Item - Have Power Fruit And Verdite]
+800C8656 6363
+
+[Together Have Item - Have Promeus Armor And Orladin's Mail]
+800C8616 6363
+
+[Together Have Item - Have Promeus Hands And Groundal Arms]
+800C862C 6363
+
+[Together Have Item - Have Promeus Shield And Groundal Shield]
+800C8622 6363
+
+[Together Have Item - Have Rapier And Silvarion Sword]
+800C85EE 6363
+
+[Together Have Item - Have Royal Key And Key of The Corridor]
+800C866E 6363
+
+[Together Have Item - Have Ryu-Jin And High Elves Guard]
+800C861E 6363
+
+[Together Have Item - Have Seth's Sword And Vaculacia Sword]
+800C85F4 6363
+
+[Together Have Item - Have Silver Arms And Iron Gloves]
+800C8628 6363
+
+[Together Have Item - Have Silver Ring And Evil Ring]
+800C863A 6363
+
+[Together Have Item - Have Silvera's Key And Pirate Key]
+800C8674 6363
+
+[Together Have Item - Have Triple Fang Sword And Dark Slayer Sword]
+800C85F6 6363
+
+[Together Have Item - Have Truth Glass And Leon's Note]
+800C864C 6363
+
+[Together Have Item - Have Wind Necklace And Globe Amulet]
+800C8640 6363

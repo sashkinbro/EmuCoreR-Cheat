@@ -1,0 +1,524 @@
+# Koudelka (SLUS-01051)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Koudelka%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Edward - +99 AGL]
+301CF9EF 0063
+
+[Edward - +99 DEX]
+301CF9EE 0063
+
+[Edward - +99 INT]
+301CF9F0 0063
+
+[Edward - +99 LUC]
+301CF9F3 0063
+
+[Edward - +99 MND]
+301CF9F2 0063
+
+[Edward - +99 PIE]
+301CF9F1 0063
+
+[Edward - +99 STR]
+301CF9EC 0063
+
+[Edward - +99 VIT]
+301CF9ED 0063
+
+[Edward - Level 99]
+301CFA37 0063
+
+[Edward - Max AGL]
+301CF9E7 0063
+
+[Edward - Max DEX]
+301CF9E6 0063
+
+[Edward - Max Experience Level]
+801CFB0C FFFF
+801CFB0E 7FFF
+
+[Edward - Max Hit Points]
+801CF9D2 7FFF
+
+[Edward - Max INT]
+301CF9E8 0063
+
+[Edward - Max LUC]
+301CF9EB 0063
+
+[Edward - Max MND]
+301CF9EA 0063
+
+[Edward - Max Magic Points]
+801CF9E2 7FFF
+
+[Edward - Max PIE]
+301CF9E9 0063
+
+[Edward - Max STR]
+301CF9E4 0063
+
+[Edward - Max VIT]
+301CF9E5 0063
+
+[Item Name Modifiers - Infinite Bonus Points]
+D00B6D4A FBFE
+800DCEEA 1000
+D00B6D4A FBFE
+800DCF0A 2400
+D00B6D4A FEFE
+800DCEEA 2400
+
+[Item Name Modifiers - Max Ammo (Weapons Only)]
+801D9610 FFFF
+
+[Item Name Modifiers - Max Ammo(Weapons Only)]
+801D957C FFFF
+
+[Item Name Modifiers - Item 1 - Item Absorbs All]
+301D9573 00FF
+
+[Item Name Modifiers - Item 1 - Item Halves All]
+301D9577 00FF
+
+[Item Name Modifiers - Item 1 - Item Has No Weakness]
+301D9579 0000
+
+[Item Name Modifiers - Item 1 - Item Nullifies All]
+301D9575 00FF
+
+[Item Name Modifiers - Item 1 - Item Reflects All]
+301D9571 00FF
+
+[Item Name Modifiers - Item 1 - Unknown]
+801D9520 40CE
+801D9524 2000
+
+[Item Name Modifiers - Item 2 - Item Absorbs All]
+301D9607 00FF
+
+[Item Name Modifiers - Item 2 - Item Halves All]
+301D960B 00FF
+
+[Item Name Modifiers - Item 2 - Item Has No Weakness]
+301D960D 0000
+
+[Item Name Modifiers - Item 2 - Item Nullifies All]
+301D9609 00FF
+
+[Item Name Modifiers - Item 2 - Item Reflects All]
+301D9605 00FF
+
+[Item Name Modifiers - Item 2 - Unknown]
+801D95B4 40CE
+801D95B8 2000
+
+[James - +99 AGL]
+301CDFF7 0063
+
+[James - +99 DEX]
+301CDFF6 0063
+
+[James - +99 INT]
+301CDFF8 0063
+
+[James - +99 LUC]
+301CDFFB 0063
+
+[James - +99 MND]
+301CDFFA 0063
+
+[James - +99 PIE]
+301CDFF9 0063
+
+[James - +99 STR]
+301CDFF4 0063
+
+[James - +99 VIT]
+301CDFF5 0063
+
+[James - Level 99]
+301CE03F 0063
+
+[James - Max AGL]
+301CDFEF 0063
+
+[James - Max DEX]
+301CDFEE 0063
+
+[James - Max Experience Level]
+801CE114 FFFF
+801CE116 7FFF
+
+[James - Max Hit Points]
+801CDFDA 7FFF
+
+[James - Max INT]
+301CDFF0 0063
+
+[James - Max LUC]
+301CDFF3 0063
+
+[James - Max MND]
+301CDFF2 0063
+
+[James - Max Magic Points]
+801CDFEA 7FFF
+
+[James - Max PIE]
+301CDFF1 0063
+
+[James - Max STR]
+301CDFEC 0063
+
+[James - Max VIT]
+301CDFED 0063
+
+[Koudelka - +99 AGL]
+301D13E7 0063
+
+[Koudelka - +99 DEX]
+301D13E6 0063
+
+[Koudelka - +99 INT]
+301D13E8 0063
+
+[Koudelka - +99 LUC]
+301D13EB 0063
+
+[Koudelka - +99 MND]
+301D13EA 0063
+
+[Koudelka - +99 PIE]
+301D13E9 0063
+
+[Koudelka - +99 STR]
+301D13E4 0063
+
+[Koudelka - +99 VIT]
+301D13E5 0063
+
+[Koudelka - Level 99]
+301D142F 0063
+
+[Koudelka - Max AGL]
+301D13DF 0063
+
+[Koudelka - Max DEX]
+301D13DE 0063
+
+[Koudelka - Max Experience Level]
+801D1504 FFFF
+801D1506 7FFF
+
+[Koudelka - Max Hit Points]
+801D13CA 7FFF
+
+[Koudelka - Max INT]
+301D13E0 0063
+
+[Koudelka - Max LUC]
+301D13E3 0063
+
+[Koudelka - Max MND]
+301D13E2 0063
+
+[Koudelka - Max Magic Points]
+801D13DA 7FFF
+
+[Koudelka - Max PIE]
+301D13E1 0063
+
+[Koudelka - Max STR]
+301D13DC 0063
+
+[Koudelka - Max VIT]
+301D13DD 0063
+
+[Magic - Max Experience With Fortify INT]
+301CFB46 00FF
+
+[Magic - Max Experience With Slot 2]
+301CE142 00FF
+
+[Magic - Max Experience With Slot 3]
+301CE144 00FF
+
+[Magic - Max Experience With Slot 4]
+301CE146 00FF
+
+[Magic - Max Experience With Slot 5]
+301CE148 00FF
+
+[Magic - Max Experience With Slot 6]
+301CE14A 00FF
+
+[Magic - Max Experience With Slot 7]
+301CE14C 00FF
+
+[Magic - Edward - Max Experience With Fortify AGL]
+301CFB3E 00FF
+
+[Magic - Edward - Max Experience With Fortify DEX]
+301CFB40 00FF
+
+[Magic - Edward - Max Experience With Fortify LUC]
+301CFB48 00FF
+
+[Magic - Edward - Max Experience With Fortify MND]
+301CFB44 00FF
+
+[Magic - Edward - Max Experience With Fortify PIE]
+301CFB42 00FF
+
+[Magic - Edward - Max Experience With Fortify STR]
+301CFB3A 00FF
+
+[Magic - Edward - Max Experience With Fortify VIT]
+301CFB3C 00FF
+
+[Magic - Edward - Max Experience With Slot 1]
+301CFB38 00FF
+
+[Magic - Edward - Max Experience With Slot 2]
+301CFB4A 00FF
+
+[Magic - Edward - Max Experience With Slot 3]
+301CFB4C 00FF
+
+[Magic - Edward - Max Experience With Slot 4]
+301CFB4E 00FF
+
+[Magic - Edward - Max Experience With Slot 5]
+301CFB50 00FF
+
+[Magic - Edward - Max Experience With Slot 6]
+301CFB52 00FF
+
+[Magic - Edward - Max Experience With Slot 7]
+301CFB54 00FF
+
+[Magic - James - Max Experience For Fortify INT]
+301CE14E 00FF
+
+[Magic - James - Max Experience With Fortify LUC]
+301CE150 00FF
+
+[Magic - James - Max Experience With Slot 1]
+301CE140 00FF
+
+[Magic - Koudelka - Max Experience For Fortify INT]
+301D153E 00FF
+
+[Magic - Koudelka - Max Experience With Fortify AGL]
+301D1536 00FF
+
+[Magic - Koudelka - Max Experience With Fortify DEX]
+301D1538 00FF
+
+[Magic - Koudelka - Max Experience With Fortify LUC]
+301D1540 00FF
+
+[Magic - Koudelka - Max Experience With Fortify MND]
+301D153C 00FF
+
+[Magic - Koudelka - Max Experience With Fortify PIE]
+301D153A 00FF
+
+[Magic - Koudelka - Max Experience With Fortify STR]
+301D1532 00FF
+
+[Magic - Koudelka - Max Experience With Fortify VIT]
+301D1534 00FF
+
+[Magic - Koudelka - Max Experience With Slot 1]
+301D1530 00FF
+
+[Magic - Koudelka - Max Experience With Slot 2]
+301D1542 00FF
+
+[Magic - Koudelka - Max Experience With Slot 3]
+301D1544 00FF
+
+[Magic - Koudelka - Max Experience With Slot 4]
+301D1546 00FF
+
+[Magic - Koudelka - Max Experience With Slot 5]
+301D1548 00FF
+
+[Magic - Koudelka - Max Experience With Slot 6]
+301D154A 00FF
+
+[Magic - Koudelka - Max Experience With Slot 7]
+301D154C 00FF
+
+[Battle Every Inch]
+801D11D0 0000
+
+[Game Time Is 0:00]
+800A4540 0000
+800A4542 0000
+
+[Infinite Items/Ammo]
+8008AFB6 2400
+
+[Infinite Shots For SA Pistol]
+301D9610 0005
+
+[Max Shots For SA Pistol]
+301D9611 0006
+
+[Stop Game Timer]
+800621CE 2400
+
+[Time Always 0:00:00 (Variation)]
+801D9490 0000
+
+[Slot 1 - Activated In Battle]
+301D9506 0001
+
+[Slot 1 - Max AGL]
+301D94F3 0063
+
+[Slot 1 - Max DEX]
+301D94F2 0063
+
+[Slot 1 - Max INT]
+301D94F4 0063
+
+[Slot 1 - Max LUC]
+301D94F8 0063
+
+[Slot 1 - Max MND]
+301D94F7 0063
+
+[Slot 1 - Max PIE]
+301D94F6 0063
+
+[Slot 1 - Max STR]
+301D94F0 0063
+
+[Slot 1 - Max VIT]
+301D94F1 0063
+
+[Slot 2 - Item #]
+301D959B 0002
+
+[Slot 2 - Max AGL]
+301D9587 0063
+
+[Slot 2 - Max DEX]
+301D9586 0063
+
+[Slot 2 - Max INT]
+301D9588 0063
+
+[Slot 2 - Max LUC]
+301D958B 0063
+
+[Slot 2 - Max MND]
+301D958A 0063
+
+[Slot 2 - Max PIE]
+301D9589 0063
+
+[Slot 2 - Max STR]
+301D9584 0063
+
+[Slot 2 - Max VIT]
+301D9585 0063
+
+[Weapons - Max Experience With Hand Gun Level]
+301D152A 00FF
+
+[Weapons - Edward - Max Experience With Bare Hands]
+301CFB20 00FF
+
+[Weapons - Edward - Max Experience With Club]
+301CFB22 00FF
+
+[Weapons - Edward - Max Experience With Fork]
+301CFB2A 00FF
+
+[Weapons - Edward - Max Experience With Knife Level]
+301CFB24 00FF
+
+[Weapons - Edward - Max Experience With Long Sword]
+301CFB28 00FF
+
+[Weapons - Edward - Max Experience With Pill Looking Thing]
+301CFB2E 00FF
+
+[Weapons - Edward - Max Experience With Rifle]
+301CFB30 00FF
+
+[Weapons - Edward - Max Experience With Short Sword]
+301CFB26 00FF
+
+[Weapons - Edward - Max Experience With Single Action Pistol Level]
+301CFB32 00FF
+
+[Weapons - Edward - Max Experience With Spear]
+301CFB2C 00FF
+
+[Weapons - James - Max Experience With Bare Hands]
+301CE128 00FF
+
+[Weapons - James - Max Experience With Club]
+301CE12A 00FF
+
+[Weapons - James - Max Experience With Fork]
+301CE132 00FF
+
+[Weapons - James - Max Experience With Knife Level]
+301CE12C 00FF
+
+[Weapons - James - Max Experience With Long Sword]
+301CE130 00FF
+
+[Weapons - James - Max Experience With Pill Looking Thing]
+301CE136 00FF
+
+[Weapons - James - Max Experience With Rifle]
+301CE138 00FF
+
+[Weapons - James - Max Experience With Short Sword]
+301CE12E 00FF
+
+[Weapons - James - Max Experience With Single Action Pistol Level]
+301CE13A 00FF
+
+[Weapons - James - Max Experience With Spear]
+301CE134 00FF
+
+[Weapons - Koudelka - Max Experience With Bare Hands]
+301D1518 00FF
+
+[Weapons - Koudelka - Max Experience With Club]
+301D151A 00FF
+
+[Weapons - Koudelka - Max Experience With Fork]
+301D1522 00FF
+
+[Weapons - Koudelka - Max Experience With Knife Level]
+301D151C 00FF
+
+[Weapons - Koudelka - Max Experience With Long Sword]
+301D1520 00FF
+
+[Weapons - Koudelka - Max Experience With Pill Looking Thing]
+301D1526 00FF
+
+[Weapons - Koudelka - Max Experience With Rifle]
+301D1528 00FF
+
+[Weapons - Koudelka - Max Experience With Short Sword]
+301D151E 00FF
+
+[Weapons - Koudelka - Max Experience With Spear]
+301D1524 00FF

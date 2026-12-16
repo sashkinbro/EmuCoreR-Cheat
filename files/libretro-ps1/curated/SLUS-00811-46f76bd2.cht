@@ -1,0 +1,657 @@
+# Guardian's Crusade (SLUS-00811)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Guardian%27s%20Crusade%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have 99999 Rubies]
+801B5518 869F
+801B551A 0001
+
+[255 Armor of Ra]
+301B549F 00FF
+
+[255 Artesian Armor]
+301B54AB 00FF
+
+[Armor - 255 Bar Mail]
+301B54A5 00FF
+
+[Armor - 255 Black Plate]
+301B54A6 00FF
+
+[Armor - 255 Bone Plate]
+301B549A 00FF
+
+[255 Brigand Armor]
+301B548E 00FF
+
+[Armor - 255 Bronze Mail]
+301B54AE 00FF
+
+[Armor - 255 Buccaneer Mail]
+301B54AF 00FF
+
+[Armor - 255 Celtic Plate]
+301B54A7 00FF
+
+[Armor - 255 Chain Mail]
+301B54A4 00FF
+
+[255 Cobra Armor]
+301B549E 00FF
+
+[255 Crusader Armor]
+301B54A2 00FF
+
+[255 Crystal Armor]
+301B54B1 00FF
+
+[Armor - 255 Dark Plate]
+301B54B7 00FF
+
+[255 Dragon Armor]
+301B5495 00FF
+
+[Armor - 255 Dwarven Mail]
+301B5497 00FF
+
+[Armor - 255 Eagle Plate]
+301B54A1 00FF
+
+[255 Eelskin Armor]
+301B5491 00FF
+
+[255 Elven Armor]
+301B5494 00FF
+
+[255 Fire Armor]
+301B549C 00FF
+
+[Armor - 255 Full Plate]
+301B54B4 00FF
+
+[255 Hawk Armor]
+301B54A3 00FF
+
+[255 Holy Armor]
+301B54AA 00FF
+
+[255 Iron Armor]
+301B548C 00FF
+
+[255 Jousting Armor]
+301B549D 00FF
+
+[255 Laminated Armor]
+301B548D 00FF
+
+[255 Leather Armor]
+301B5489 00FF
+
+[255 Leopard Armor]
+301B54A8 00FF
+
+[255 Miracle Armor]
+301B54B3 00FF
+
+[255 Neptune's Armor]
+301B5493 00FF
+
+[255 Obro Armor]
+301B54B6 00FF
+
+[255 Onyx Armor]
+301B54AC 00FF
+
+[255 Padded Armor]
+301B548A 00FF
+
+[Armor - 255 Platinum Plate]
+301B54AD 00FF
+
+[255 Quilted Armor]
+301B54B5 00FF
+
+[255 Relic Armor]
+301B54B8 00FF
+
+[Armor - 255 Rock Plate]
+301B5492 00FF
+
+[255 Roman Armor]
+301B5498 00FF
+
+[255 Royal Armor]
+301B54A9 00FF
+
+[Armor - 255 Scorpion Plate]
+301B5496 00FF
+
+[Armor - 255 Splint Mail]
+301B54B2 00FF
+
+[Armor - 255 Thunder Plate]
+301B549B 00FF
+
+[255 Viking Armor]
+301B5490 00FF
+
+[255 White Armor]
+301B5499 00FF
+
+[Armor - Character 1 - 255 Kuldian Armor]
+301B54A0 00FF
+
+[Armor - Character 1 - 255 Studded Armor]
+301B548B 00FF
+
+[Armor - Character 2 - 255 Kuldian Armor]
+301B54B0 00FF
+
+[Armor - Character 2 - 255 Studded Armor]
+301B548F 00FF
+
+[Extra Items - 255 AFM324]
+301B54FA 00FF
+
+[Extra Items - 255 Bug]
+301B54FC 00FF
+
+[Extra Items - 255 Chester Flute]
+301B54F8 00FF
+
+[Extra Items - 255 Headless Doll]
+301B54FB 00FF
+
+[Extra Items - 255 Long-legged Bug]
+301B54FE 00FF
+
+[Extra Items - 255 Strange Bug]
+301B54FD 00FF
+
+[Extra Items - 255 Warp Gate Key]
+301B54F9 00FF
+
+[Helmets - 255 Holy Helmet]
+301B54BE 00FF
+
+[Helmets - 255 Iron Helmet]
+301B54BA 00FF
+
+[Helmets - 255 Platinum Helmet]
+301B54BC 00FF
+
+[Helmets - 255 Viking Helmet]
+301B54BB 00FF
+
+[Helmets - 255 Wooden Helmet]
+301B54B9 00FF
+
+[Helmets - 255 Zeppetto Helmet]
+301B54BD 00FF
+
+[Hero - Normal Status In Battle]
+801CD1D0 0000
+
+[Items - 255 Angel's Tear]
+301B5449 00FF
+
+[Items - 255 Apple]
+301B5446 00FF
+
+[Items - 255 Bubble Gum]
+301B544F 00FF
+
+[Items - 255 Candy Bar]
+301B5441 00FF
+
+[Items - 255 Cheeseburger]
+301B5443 00FF
+
+[Items - 255 Freedom Root]
+301B544D 00FF
+
+[Items - 255 Go Go Bean]
+301B5451 00FF
+
+[Items - 255 Hamburger]
+301B5442 00FF
+
+[Items - 255 Lily]
+301B5448 00FF
+
+[Items - 255 Mind Berry]
+301B544B 00FF
+
+[Items - 255 Peach Potion]
+301B5445 00FF
+
+[Items - 255 Rose]
+301B5447 00FF
+
+[Items - 255 Rotten Weed]
+301B544C 00FF
+
+[Items - 255 Sick Weed]
+301B544A 00FF
+
+[Items - 255 Snoozeweed]
+301B5452 00FF
+
+[Items - 255 Spinach Snack]
+301B5444 00FF
+
+[Items - 255 Terror Seed]
+301B5450 00FF
+
+[Items - 255 Toadstool]
+301B544E 00FF
+
+[Rings - 255 Brave Ring]
+301B54F0 00FF
+
+[Rings - 255 Cobra Ring]
+301B54F2 00FF
+
+[Rings - 255 Earth Ring]
+301B54F7 00FF
+
+[Rings - 255 Fire Ring]
+301B54F5 00FF
+
+[Rings - 255 Freedom Ring]
+301B54EF 00FF
+
+[Rings - 255 Heat Ring]
+301B54F3 00FF
+
+[Rings - 255 Ring of Calm]
+301B54EE 00FF
+
+[Rings - 255 Wake Ring]
+301B54F1 00FF
+
+[Rings - 255 Water Ring]
+301B54F4 00FF
+
+[Rings - 255 Wind Ring]
+301B54F6 00FF
+
+[Shields - 255 Artesian Shield]
+301B54E1 00FF
+
+[Shields - 255 Black Shield]
+301B54DC 00FF
+
+[Shields - 255 Bronze Shield]
+301B54E4 00FF
+
+[Shields - 255 Celtic Shield]
+301B54DD 00FF
+
+[Shields - 255 Cobra Shield]
+301B54D4 00FF
+
+[Shields - 255 Cooper Shield]
+301B54C1 00FF
+
+[Shields - 255 Crusader Shield]
+301B54D8 00FF
+
+[Shields - 255 Crystal Shield]
+301B54E7 00FF
+
+[Shields - 255 Dark Shield]
+301B54ED 00FF
+
+[Shields - 255 Devil's Shield]
+301B54E8 00FF
+
+[Shields - 255 Dragon Shield]
+301B54CB 00FF
+
+[Shields - 255 Dwarven Shield]
+301B54CD 00FF
+
+[Shields - 255 Eagle Shield]
+301B54D7 00FF
+
+[Shields - 255 Eelskin Shield]
+301B54C7 00FF
+
+[Shields - 255 Elven Shield]
+301B54CA 00FF
+
+[Shields - 255 Fire Shield]
+301B54D2 00FF
+
+[Shields - 255 Full Shield]
+301B54C3 00FF
+
+[Shields - 255 Granite Shield]
+301B54DA 00FF
+
+[Shields - 255 Hawk Shield]
+301B54D9 00FF
+
+[Shields - 255 Holy Shield]
+301B54E0 00FF
+
+[Shields - 255 Iron Shield]
+301B54C2 00FF
+
+[Shields - 255 Jousting Shield]
+301B54D3 00FF
+
+[Shields - 255 Kuldian Shield]
+301B54D6 00FF
+
+[Shields - 255 Leopard Shield]
+301B54DE 00FF
+
+[Shields - 255 Miracle Shield]
+301B54E9 00FF
+
+[Shields - 255 Obro Shield]
+301B54EC 00FF
+
+[Shields - 255 Onyx Shield]
+301B54E2 00FF
+
+[Shields - 255 Oyster Shield]
+301B54C9 00FF
+
+[Shields - 255 Pirate Shield]
+301B54C4 00FF
+
+[Shields - 255 Platinum Shield]
+301B54E3 00FF
+
+[Shields - 255 Royal Shield]
+301B54DF 00FF
+
+[Shields - 255 Scorpion Shield]
+301B54CC 00FF
+
+[Shields - 255 Shield of Ra]
+301B54D5 00FF
+
+[Shields - 255 Steel Shield]
+301B54EA 00FF
+
+[Shields - 255 Studded Shield]
+301B54C5 00FF
+
+[Shields - 255 Thunder Shield]
+301B54D1 00FF
+
+[Shields - 255 Tower Shield]
+301B54E5 00FF
+
+[Shields - 255 Twisted Shield]
+301B54EB 00FF
+
+[Shields - 255 Viking Shield]
+301B54C6 00FF
+
+[Shields - 255 White Shield]
+301B54CF 00FF
+
+[Shields - 255 Wicker Shield]
+301B54C0 00FF
+
+[Shields - 255 Wood Shield]
+301B54BF 00FF
+
+[Shields - 255 Zeus' Shield]
+301B54CE 00FF
+
+[Shields - Character 1 - 255 Bone Shield]
+301B54D0 00FF
+
+[Shields - Character 1 - 255 Marble Shield]
+301B54C8 00FF
+
+[Shields - Character 2 - 255 Bone Shield]
+301B54E6 00FF
+
+[Shields - Character 2 - 255 Marble Shield]
+301B54DB 00FF
+
+[Status - Enable Baby]
+801CE82E 0208
+
+[Status - Have All Tranformations]
+801CDC04 7FFF
+
+[Status - Have Strongest Armor]
+301B540F 0078
+
+[Status - Have Strongest Helmet]
+301B5411 007C
+
+[Status - Have Strongest Shield]
+301B5413 00A3
+
+[Status - Have Strongest Sword]
+301B540D 0042
+
+[Status - Infinite PP]
+801CD79E FFFF
+
+[Status - Max PP]
+801CD7A2 FFFF
+
+[Status - Character 1 - Great Luck]
+801CD7AE FFFF
+
+[Status - Character 1 - Highest Level]
+801CD7A4 FFFF
+
+[Status - Character 1 - Infinite HP]
+801CD79C FFFF
+
+[Status - Character 1 - Max Agility]
+801CD7A6 FFFF
+
+[Status - Character 1 - Max Exp]
+801CD7B4 CA00
+801CD7B6 3B9A
+
+[Status - Character 1 - Max HP]
+801CD7A0 FFFF
+
+[Status - Character 1 - Max Power]
+801CD7AA FFFF
+
+[Status - Character 1 - Max Strength]
+801CD7A8 FFFF
+
+[Status - Character 2 - Great Luck]
+801CD7D6 FFFF
+
+[Status - Character 2 - Highest Level]
+801CD7CC FFFF
+
+[Status - Character 2 - Infinite HP]
+801CD7C4 FFFF
+
+[Status - Character 2 - Max Agility]
+801CD7CE FFFF
+
+[Status - Character 2 - Max Exp]
+801CD7DC CA00
+801CD7DE 3B9A
+
+[Status - Character 2 - Max HP]
+801CD7C8 FFFF
+
+[Status - Character 2 - Max Power]
+801CD7D2 FFFF
+
+[Status - Character 2 - Max Strength]
+801CD7D0 FFFF
+
+[Swords - 255 Artesian Sword]
+301B5475 00FF
+
+[Swords - 255 Attack Sword]
+301B547C 00FF
+
+[Swords - 255 Avian Sword]
+301B5486 00FF
+
+[Swords - 255 Aztec Sword]
+301B5480 00FF
+
+[Swords - 255 Black Sword]
+301B5470 00FF
+
+[Swords - 255 Broad Sword]
+301B5464 00FF
+
+[Swords - 255 Bronze Sword]
+301B5478 00FF
+
+[Swords - 255 Buccaneer Sword]
+301B5479 00FF
+
+[Swords - 255 Celtic Sword]
+301B5471 00FF
+
+[Swords - 255 Cleaver Sword]
+301B546F 00FF
+
+[Swords - 255 Cobra Sword]
+301B5468 00FF
+
+[Swords - 255 Copper Sword]
+301B5455 00FF
+
+[Swords - 255 Crusader Sword]
+301B546C 00FF
+
+[Swords - 255 Crusher Sword]
+301B546E 00FF
+
+[Swords - 255 Crystal Sword]
+301B547B 00FF
+
+[Swords - 255 Dark Sword]
+301B5481 00FF
+
+[Swords - 255 Demon Sword]
+301B5472 00FF
+
+[Swords - 255 Dragon Sword]
+301B545F 00FF
+
+[Swords - 255 Dwarf Sword]
+301B5461 00FF
+
+[Swords - 255 Eagle Sword]
+301B546B 00FF
+
+[Swords - 255 Elven Sword]
+301B545E 00FF
+
+[Swords - 255 Fire Sword]
+301B5466 00FF
+
+[Swords - 255 Flame Sword]
+301B5483 00FF
+
+[Swords - 255 Gaian Sword]
+301B5485 00FF
+
+[Swords - 255 Great Sword]
+301B547E 00FF
+
+[Swords - 255 Hawk Sword]
+301B546D 00FF
+
+[Swords - 255 Holy Sword]
+301B5474 00FF
+
+[255 Iron Swords]
+301B5456 00FF
+
+[Swords - 255 Jousting Sword]
+301B5467 00FF
+
+[Swords - 255 Kuldian Sword]
+301B546A 00FF
+
+[Swords - 255 Long Sword]
+301B5454 00FF
+
+[Swords - 255 Miracle Sword]
+301B547D 00FF
+
+[Swords - 255 Mystical Sword]
+301B545B 00FF
+
+[Swords - 255 Onyx Sword]
+301B5476 00FF
+
+[Swords - 255 Pirates Sword]
+301B5458 00FF
+
+[Swords - 255 Platinum Sword]
+301B5477 00FF
+
+[Swords - 255 Raid Sword]
+301B545D 00FF
+
+[Swords - 255 Relic Sword]
+301B5482 00FF
+
+[Swords - 255 Royal Sword]
+301B5473 00FF
+
+[Swords - 255 Sage Sword]
+301B5459 00FF
+
+[Swords - 255 Scorpion Sword]
+301B5460 00FF
+
+[Swords - 255 Short Sword]
+301B5453 00FF
+
+[Swords - 255 Smash Sword]
+301B545C 00FF
+
+[Swords - 255 Steel Sword]
+301B5457 00FF
+
+[Swords - 255 Sword of Chaos]
+301B5487 00FF
+
+[Swords - 255 Sword of Might]
+301B547A 00FF
+
+[Swords - 255 Sword of Order]
+301B5488 00FF
+
+[Swords - 255 Sword of Ra]
+301B5469 00FF
+
+[Swords - 255 Thunder Sword]
+301B5465 00FF
+
+[Swords - 255 Twisted Sword]
+301B547F 00FF
+
+[Swords - 255 Viking Sword]
+301B545A 00FF
+
+[Swords - 255 Water Sword]
+301B5484 00FF
+
+[Swords - 255 White Sword]
+301B5463 00FF
+
+[Swords - 255 Zeus' Sword]
+301B5462 00FF

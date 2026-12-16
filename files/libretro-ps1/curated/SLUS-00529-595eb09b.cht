@@ -1,0 +1,14 @@
+# Disney's Hercules Action Game (SLUS-00529)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20Hercules%20Action%20Game%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[GodMode]
+80058E68 0001
+80058E6A 3C02
+D00589E8 0000
+D00589EA 0000
+800589EC 0008
+800589EE 03E0

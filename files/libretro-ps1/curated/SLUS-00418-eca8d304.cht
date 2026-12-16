@@ -1,0 +1,71 @@
+# Super Puzzle Fighter II Turbo (SLUS-00418)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Super%20Puzzle%20Fighter%20II%20Turbo%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Time To Select Character P1 & P2]
+801E0BE4 1EEE
+801E0C9C 1EEE
+
+[Open All Prizes, Modes etc..]
+50001102 0000
+8017C5F8 FFFF
+
+[P1 Press L2 For Instant Win]
+D01CAD2A 0001
+801BA366 0046
+
+[P1 throws 99 stones to other P2]
+301BA366 0063
+301BA536 0063
+
+[P2 Press R2 For Instant Win]
+D01CAD36 0002
+801BA616 0046
+
+[P2 throws 99 stones to other P1]
+301BA286 0063
+301BA616 0063
+301BA65C 0063
+
+[All Mode - Drops 0 Blocks on P1]
+801AE9D6 0000
+
+[All Mode - Drops 0 Blocks on P2]
+801AE72A 0000
+
+[All Mode - Drops 99 Blocks on P1]
+801AE9D6 0064
+
+[All Mode - P1 FAKE Score Modifier]
+801AE552 0099
+
+[All Mode - P1 Infinite Time to Select a Fighter]
+801D4EAC 1326
+
+[All Mode - P1 Needs 1 Win to Win]
+D01AE570 0000
+801AE570 0100
+
+[All Mode - P1 Never Wins]
+801AE570 0000
+
+[All Mode - P2 Infinite Time to Select a Fighter]
+801D4F64 1326
+
+[All Mode - P2 Needs 1 Win to Win]
+D01AE81C 0000
+801AE81C 0100
+
+[Super Puzzle Mode Only - Open All Prizes]
+8016CAE4 FFFF
+8016CAE8 FFFF
+8016CAEC FFFF
+8016CAF0 FFFF
+8016CAF4 FFFF
+8016CAF8 FFFF
+8016CAFA FFFF
+8016CAFC FFFF
+8016CAFE FFFF

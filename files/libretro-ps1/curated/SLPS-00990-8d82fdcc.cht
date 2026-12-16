@@ -1,0 +1,183 @@
+# Breath of Fire III (SLPS-00990)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Breath%20of%20Fire%20III%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Money]
+80144F4C 423F
+80144F4E 000F
+
+[Deepo - Current Ap]
+80144B66 03E7
+
+[Deepo - Current Hp]
+80144B64 03E7
+
+[Deepo - Max Ap]
+80144B6E 03E7
+80144B8E 03E7
+
+[Deepo - Max Attack]
+80144B90 03E7
+
+[Deepo - Max Defense]
+80144B92 03E7
+
+[Deepo - Max Hp]
+80144B6C 03E7
+80144B8C 03E7
+
+[Deepo - Max Knowledge]
+80144B96 03E7
+
+[Deepo - Max Speed]
+80144B94 03E7
+
+[Hero - Current Ap]
+8014497A 03E7
+
+[Hero - Current Hp]
+80144978 03E7
+
+[Hero - Max Ap]
+80144982 03E7
+801449A2 03E7
+
+[Hero - Max Attack]
+801449A4 03E7
+
+[Hero - Max Defense]
+801449A6 03E7
+
+[Hero - Max Hp]
+80144980 03E7
+801449A0 03E7
+
+[Hero - Max Knowledge]
+801449AA 03E7
+
+[Hero - Max Speed]
+801449A8 03E7
+
+[Kaland - Current Ap]
+80144AC2 03E7
+
+[Kaland - Current Hp]
+80144AC0 03E7
+
+[Kaland - Max Ap]
+80144ACA 03E7
+80144AEA 03E7
+
+[Kaland - Max Attack]
+80144AEC 03E7
+
+[Kaland - Max Defense]
+80144AEE 03E7
+
+[Kaland - Max Hp]
+80144AC8 03E7
+80144AE8 03E7
+
+[Lei - Current Hp]
+80144C08 03E7
+
+[Lei - Max Ap]
+80144C12 03E7
+80144C32 03E7
+
+[Lei - Max Attack]
+80144C34 03E7
+
+[Lei - Max Defense]
+80144C36 03E7
+
+[Lei - Max Hp]
+80144C10 03E7
+80144C30 03E7
+
+[Lei - Max Knowledge]
+80144C3A 03E7
+
+[Lei - Max Speed]
+80144C38 03E7
+
+[Momo - Current Ap]
+80144CAE 03E7
+
+[Momo - Current Hp]
+80144CAC 03E7
+
+[Momo - Max Ap]
+80144CB6 03E7
+80144CD6 03E7
+
+[Momo - Max Attack]
+80144CD8 03E7
+
+[Momo - Max Defense]
+80144CDA 03E7
+
+[Momo - Max Hp]
+80144CB4 03E7
+80144CD4 03E7
+
+[Momo - Max Knowledge]
+80144CDE 03E7
+
+[Momo - Max Speed]
+80144CDC 03E7
+
+[Nina - Current Ap]
+80144A1E 03E7
+
+[Nina - Current Hp]
+80144A1C 03E7
+
+[Nina - Max Ap]
+80144A26 03E7
+80144A46 03E7
+
+[Nina - Max Attack]
+80144A48 03E7
+
+[Nina - Max Defense]
+80144A4A 03E7
+
+[Nina - Max Hp]
+80144A24 03E7
+80144A44 03E7
+
+[Nina - Max Knowledge]
+80144A4E 03E7
+
+[Nina - Max Speed]
+80144A4C 03E7
+
+[Picolos - Current Ap]
+80144D52 03E7
+
+[Picolos - Current Hp]
+80144D50 03E7
+
+[Picolos - Max Ap]
+80144D5A 03E7
+80144D7A 03E7
+
+[Picolos - Max Attack]
+80144D7C 03E7
+
+[Picolos - Max Defense]
+80144D7E 03E7
+
+[Picolos - Max Hp]
+80144D58 03E7
+80144D78 03E7
+
+[Picolos - Max Knowledge]
+80144D82 03E7
+
+[Picolos - Max Speed]
+80144D80 03E7

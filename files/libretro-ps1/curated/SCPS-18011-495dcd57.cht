@@ -1,0 +1,26 @@
+# Um Jammer Lammy (SCPS-18011, SCPS-91226, SCPS-91325)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Um%20Jammer%20Lammy%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P2 High Score]
+80071DC6 7FFF
+
+[Scoring & 9,999 Point (Press Circle) (Alt)]
+D007885E 0040
+80071CD8 D8F1
+
+[Unlock Code For Modified PSX]
+D01DA762 1040
+801DA762 1000
+
+[Stage - All Effect Possession (Press Select)]
+301A5317 003F
+
+[All Stage Selection]
+301A5329 0001
+801A532A 3F3F
+801A532C 3F3F
+801A532E 3F3F

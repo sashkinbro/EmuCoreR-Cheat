@@ -1,0 +1,36 @@
+# Army Men - Sarge's Heroes (SLUS-00914)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Army%20Men%20-%20Sarge%27s%20Heroes%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hold Triangle To Moon Jump]
+D014ADDA EFFF
+8013FEB4 0048
+D014ADDA EFFF
+8013FEB6 0000
+
+[Infinite Ammo (ASM)]
+80074DF8 0000
+80074DFC 0000
+
+[No Instant Death From Colliding Into Tanks (ASM)]
+80061FC4 0000
+80061FC6 0000
+
+[No Instant Death From Colliding Onto Tanks (ASM)]
+80074644 0000
+80074646 0000
+
+[No Instant Death From Falling Into Death Pits (ASM)]
+80041FA0 0000
+80041FA2 0000
+
+[No Instant Death From Falling Into Water (ASM)]
+80061388 0000
+8006138A 0000
+
+[No Instant Death From Falling Too Far (ASM)]
+800649EC 0000
+800649EE 0000

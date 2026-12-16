@@ -1,0 +1,763 @@
+# Parasite Eve II (SLUS-01042)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Parasite%20Eve%20II%20%28USA%2C%20Canada%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[100 red targets killed in training (best score in every level)]
+30091ABB 0064
+
+[9mm P.B. rounds in inventory always full]
+E0072314 00A0
+80072316 01F4
+E0072318 00A0
+8007231A 01F4
+E007231C 00A0
+8007231E 01F4
+E0072320 00A0
+80072322 01F4
+E0072324 00A0
+80072326 01F4
+E0072328 00A0
+8007232A 01F4
+E007232C 00A0
+8007232E 01F4
+E0072330 00A0
+80072332 01F4
+E0072334 00A0
+80072336 01F4
+E0072338 00A0
+8007233A 01F4
+E007233C 00A0
+8007233E 01F4
+E0072340 00A0
+80072342 01F4
+E0072344 00A0
+80072346 01F4
+E0072348 00A0
+8007234A 01F4
+E007234C 00A0
+8007234E 01F4
+E0072350 00A0
+80072352 01F4
+E0072354 00A0
+80072356 01F4
+E0072358 00A0
+8007235A 01F4
+E007235C 00A0
+8007235E 01F4
+E0072360 00A0
+80072362 01F4
+
+[Activate strange overhead camera view]
+D0071624 0001
+3007216C 0001
+
+[Aim assist]
+D010946E 1040
+8010946E 2400
+
+[All Music Available In Training]
+8018533A 0317
+
+[Change Size of Aya anytime]
+D0071624 0001
+D3092F58 0200
+11092F58 0010
+D0071624 0004
+D2092F58 3000
+10092F58 0010
+D0071624 0001
+D3092F60 0200
+11092F60 0010
+D0071624 0004
+D2092F60 3000
+10092F60 0010
+D0071624 0001
+D3092F68 0200
+11092F68 0010
+D0071624 0004
+D2092F68 3000
+10092F68 0010
+
+[Disable hud out of battle 'ASM']
+D00A4472 1462
+800A4472 2400
+
+[Display ammo even out of battle 'ASM']
+D00A34DA 1462
+800A34DA 2400
+
+[Energy shot, Antibody&Metabolism effects never run out]
+80114C18 09C4
+80114C1A 09C4
+80114C1C 09C4
+
+[Have 90 Slots in Inventory]
+30072725 005A
+
+[Have All Key Items]
+80072714 FFFF
+80072716 FFFF
+80072718 FFFF
+
+[Hide aiming crosshair 'ASM']
+D00D9ED6 1040
+800D9ED6 1000
+
+[Hit anywhere (Weapons) 'ASM']
+D00DC04A 1E20
+800DC04A 1000
+D00DBAF6 1062
+800DBAF6 1000
+D00DBFFE 1C40
+800DBFFE 2400
+D00DC40A 1040
+800DC40A 2400
+
+[Hyper Mode]
+8005C3A4 2400
+8005C3A8 2400
+
+[Hyper Mode-2]
+D0071624 0001
+8005EC68 0001
+D0071624 0004
+8005EC68 0002
+
+[Infinite Health]
+D010A978 0018
+8010A97A 2400
+
+[Make game think you beat it in Bounty Mode]
+30072177 0001
+
+[Make game think you beat it in Nightmare Mode]
+30072177 0003
+
+[Make game think you beat it in Scavenger Mode (Will unlock Nightmare Mode)]
+30072177 0002
+
+[Psychedelic Mode]
+D0071624 0001
+80071068 0000
+
+[Quick draw weapon 'ASM']
+D0105876 1440
+80105876 1000
+
+[Rapid fire 'Use together with infinite ammo code']
+D0106B06 1440
+80106B06 2400
+D00B3646 1440
+800B3646 1000
+
+[Skip battle intro animation 'ASM']
+D00A3F42 1482
+800A3F42 1000
+
+[Spawn Unlimited Energy Balls]
+80115724 0000
+
+[Walk Thru Walls]
+801012B2 2400
+801012DE 2400
+8010169C 0002
+
+[Character - All Key Items (Cheat Device 2.2 Or Higher Needed!)]
+50000302 0000
+80072714 FFFF
+8007271A 0001
+
+[Character - All Key Items]
+80072714 FFFF
+80072716 FFFF
+80072718 FFFF
+8007271A 0001
+
+[Character - Max Exp]
+80073B90 967F
+80073B92 0098
+
+[Character - Max BP]
+80073B94 967F
+80073B96 0098
+
+[Character - Infinite BP]
+80073B94 FFFF
+
+[Character - Infinite HP]
+80073BA0 03E7
+
+[Character - Max HP]
+80073BA2 03E7
+
+[Character - Infinite MP]
+80073BA4 03E7
+
+[Character - Max MP]
+80073BA6 03E7
+
+[Infinite Ammo (and no more reload) - P08(W/Snail Magazine)]
+30072731 0063
+
+[Infinite Ammo (and no more reload) - M93R]
+30072739 0063
+
+[Infinite Ammo (and no more reload) - M950]
+30072741 0063
+
+[Infinite Ammo (and no more reload) - P08]
+30072749 0063
+
+[Infinite Ammo (and no more reload) - P229]
+30072751 0063
+
+[Infinite Ammo (and no more reload) - Battery for P229]
+30072753 0063
+
+[Infinite Ammo (and no more reload) - Mongoose(.44 Magnum)]
+30072771 0063
+
+[Infinite Ammo (and no more reload) - Grenade Pistol]
+30072781 0063
+
+[Infinite Ammo (and no more reload) - MM1]
+30072789 0063
+
+[Infinite Ammo (and no more reload) - PA3]
+30072791 0063
+
+[Infinite Ammo (and no more reload) - SP12]
+30072799 0063
+
+[Infinite Ammo (and no more reload) - AS12]
+300727A1 0063
+
+[Infinite Ammo (and no more reload) - M249]
+300727B1 0063
+
+[Infinite Ammo (and no more reload) - M4A1]
+300727C1 0063
+
+[Infinite Ammo (and no more reload) - M4A1(+1)]
+300727C9 0063
+
+[Infinite Ammo (and no more reload) - M4A1(+2)]
+300727D1 0063
+
+[Infinite Ammo (and no more reload) - Hypervelocity]
+300727D9 0063
+
+[Infinite Ammo (and no more reload) - Gunblade]
+300727E1 0063
+
+[Infinite Ammo (and no more reload) - M4A1-Hammer]
+300727F1 0063
+
+[Infinite Ammo (and no more reload) - Battery for M4A1-Hammer]
+300727F3 0063
+
+[Infinite Ammo (and no more reload) - M4A1-Bayonet]
+300727F9 0063
+
+[Infinite Ammo (and no more reload) - M4A1-Grenade]
+30072801 0063
+
+[Infinite Ammo (and no more reload) - Grenades for M4A1-Grenade]
+30072803 0063
+
+[Infinite Ammo (and no more reload) - M4A1-Pyke]
+30072809 0063
+
+[Infinite Ammo (and no more reload) - Fuel for M4A1-Pyke]
+3007280B 0063
+
+[Infinite Ammo (and no more reload) - M4A1-Javelin]
+30072811 0063
+
+[Infinite Ammo (and no more reload) - Battery for M4A1-Javelin]
+30072813 0063
+
+[Infinite Ammo (and no more reload) - MP5A5]
+30072819 0063
+
+[Infinite Ammo (and no more reload) - Battery for MP5A5]
+3007281B 0063
+
+[Infinite Ammo (and no more reload) - MP5A5(+1)]
+30072821 0063
+
+[Infinite Ammo (and no more reload) - Battery for MP5A5(+1)]
+30072823 0063
+
+[Infinite Ammo (and no more reload) - MP5A5(+2)]
+30072829 0063
+
+[Infinite Ammo (and no more reload) - Battery for MP5A5(+2)]
+3007282B 0063
+
+[Max Item - Slot 1]
+80072316 03E7
+
+[Max Item - Slot 2]
+8007231A 03E7
+
+[Max Item - Slot 3]
+8007231E 03E7
+
+[Max Item - Slot 4]
+80072322 03E7
+
+[Max Item - Slot 5]
+80072326 03E7
+
+[Max Item - Slot 6]
+8007232A 03E7
+
+[Max Item - Slot 7]
+8007232E 03E7
+
+[Max Item - Slot 8]
+80072332 03E7
+
+[Max Item - Slot 9]
+80072336 03E7
+
+[Max Item - Slot 10]
+8007233A 03E7
+
+[Max Item - Slot 11]
+8007233E 03E7
+
+[Max Item - Slot 12]
+80072342 03E7
+
+[Max Item - Slot 13]
+80072346 03E7
+
+[Max Item - Slot 14]
+8007234A 03E7
+
+[Max Item - Slot 15]
+8007234E 03E7
+
+[Max Item - Slot 16]
+80072352 03E7
+
+[Max Item - Slot 17]
+80072356 03E7
+
+[Max Item - Slot 18]
+8007235A 03E7
+
+[Max Item - Slot 19]
+8007235E 03E7
+
+[Max Item - Slot 20]
+80072362 03E7
+
+[Max Item - Slot 21]
+80072366 03E7
+
+[Max Item - Slot 22]
+8007236A 03E7
+
+[Max Item - Slot 23]
+8007236E 03E7
+
+[Max Item - Slot 24]
+80072372 03E7
+
+[Max Item - Slot 25]
+80072376 03E7
+
+[Max Item - Slot 26]
+8007237A 03E7
+
+[Max Item - Slot 27]
+8007237E 03E7
+
+[Max Item - Slot 28]
+80072382 03E7
+
+[Max Item - Slot 29]
+80072386 03E7
+
+[Max Item - Slot 30]
+8007238A 03E7
+
+[Max Item - Slot 31]
+8007238E 03E7
+
+[Max Item - Slot 32]
+80072392 03E7
+
+[Max Item - Slot 33]
+80072396 03E7
+
+[Max Item - Slot 34]
+8007239A 03E7
+
+[Max Item - Slot 35]
+8007239E 03E7
+
+[Max Item - Slot 36]
+800723A2 03E7
+
+[Max Item - Slot 37]
+800723A6 03E7
+
+[Max Item - Slot 38]
+800723AA 03E7
+
+[Max Item - Slot 39]
+800723AE 03E7
+
+[Max Item - Slot 40]
+800723B2 03E7
+
+[Max Item - Slot 41]
+800723B6 03E7
+
+[Max Item - Slot 42]
+800723BA 03E7
+
+[Max Item - Slot 43]
+800723BE 03E7
+
+[Max Item - Slot 44]
+800723C2 03E7
+
+[Max Item - Slot 45]
+800723C6 03E7
+
+[Max Item - Slot 46]
+800723CA 03E7
+
+[Max Item - Slot 47]
+800723CE 03E7
+
+[Max Item - Slot 48]
+800723D2 03E7
+
+[Max Item - Slot 49]
+800723D6 03E7
+
+[Max Item - Slot 50]
+800723DA 03E7
+
+[Max Item - Slot 51]
+800723DE 03E7
+
+[Max Item - Slot 52]
+800723E2 03E7
+
+[Max Item - Slot 53]
+800723E6 03E7
+
+[Max Item - Slot 54]
+800723EA 03E7
+
+[Max Item - Slot 55]
+800723EE 03E7
+
+[Max Item - Slot 56]
+800723F2 03E7
+
+[Max Item - Slot 57]
+800723F6 03E7
+
+[Max Item - Slot 58]
+800723FA 03E7
+
+[Max Item - Slot 59]
+800723FE 03E7
+
+[Max Item - Slot 60]
+80072402 03E7
+
+[Max Item - Slot 61]
+80072406 03E7
+
+[Max Item - Slot 62]
+8007240A 03E7
+
+[Max Item - Slot 63]
+8007240E 03E7
+
+[Max Item - Slot 64]
+80072412 03E7
+
+[Max Item - Slot 65]
+80072416 03E7
+
+[Max Item - Slot 66]
+8007241A 03E7
+
+[Max Item - Slot 67]
+8007241E 03E7
+
+[Max Item - Slot 68]
+80072422 03E7
+
+[Max Item - Slot 69]
+80072426 03E7
+
+[Max Item - Slot 70]
+8007242A 03E7
+
+[Max Item - Slot 71]
+8007242E 03E7
+
+[Max Item - Slot 72]
+80072432 03E7
+
+[Max Item - Slot 73]
+80072436 03E7
+
+[Max Item - Slot 74]
+8007243A 03E7
+
+[Max Item - Slot 75]
+8007243E 03E7
+
+[Max Item - Slot 76]
+80072442 03E7
+
+[Max Item - Slot 77]
+80072446 03E7
+
+[Max Item - Slot 78]
+8007244A 03E7
+
+[Max Item - Slot 79]
+8007244E 03E7
+
+[Max Item - Slot 80]
+80072452 03E7
+
+[Max Item - Slot 81]
+80072456 03E7
+
+[Max Item - Slot 82]
+8007245A 03E7
+
+[Max Item - Slot 83]
+8007245E 03E7
+
+[Max Item - Slot 84]
+80072462 03E7
+
+[Max Item - Slot 85]
+80072466 03E7
+
+[Max Item - Slot 86]
+8007246A 03E7
+
+[Max Item - Slot 87]
+8007246E 03E7
+
+[Max Item - Slot 88]
+80072472 03E7
+
+[Max Item - Slot 89]
+80072476 03E7
+
+[Max Item - Slot 90]
+8007247A 03E7
+
+[Max Item - Slot 91]
+8007247E 03E7
+
+[Max Item - Slot 92]
+80072482 03E7
+
+[Max Item - Slot 93]
+80072486 03E7
+
+[Max Item - Slot 94]
+8007248A 03E7
+
+[Max Item - Slot 95]
+8007248E 03E7
+
+[Max Item - Slot 96]
+80072492 03E7
+
+[Max Item - Slot 97]
+80072496 03E7
+
+[Max Item - Slot 98]
+8007249A 03E7
+
+[Max Item - Slot 99]
+8007249E 03E7
+
+[Max Item - Slot 100]
+800724A2 03E7
+
+[Max Item - Slot 101]
+800724A6 03E7
+
+[Max Item - Slot 102]
+800724AA 03E7
+
+[Max Item - Slot 103]
+800724AE 03E7
+
+[Max Item - Slot 104]
+800724B2 03E7
+
+[Max Item - Slot 105]
+800724B6 03E7
+
+[Max Item - Slot 106]
+800724BA 03E7
+
+[Max Item - Slot 107]
+800724BE 03E7
+
+[Max Item - Slot 108]
+800724C2 03E7
+
+[Max Item - Slot 109]
+800724C6 03E7
+
+[Max Item - Slot 110]
+800724CA 03E7
+
+[Max Item - Slot 111]
+800724CE 03E7
+
+[Max Item - Slot 112]
+800724D2 03E7
+
+[Max Item - Slot 113]
+800724D6 03E7
+
+[Max Item - Slot 114]
+800724DA 03E7
+
+[Max Item - Slot 115]
+800724DE 03E7
+
+[Max Item - Slot 116]
+800724E2 03E7
+
+[Max Item - Slot 117]
+800724E6 03E7
+
+[Max Item - Slot 118]
+800724EA 03E7
+
+[Max Item - Slot 119]
+800724EE 03E7
+
+[Max Item - Slot 120]
+800724F2 03E7
+
+[Max Item - Slot 121]
+800724F6 03E7
+
+[Max Item - Slot 122]
+800724FA 03E7
+
+[Max Item - Slot 123]
+800724FE 03E7
+
+[Max Item - Slot 124]
+80072502 03E7
+
+[Max Item - Slot 125]
+80072506 03E7
+
+[Max Item - Slot 126]
+8007250A 03E7
+
+[Max Item - Slot 127]
+8007250E 03E7
+
+[Max Item - Slot 128]
+80072512 03E7
+
+[Max Item - Slot 129]
+80072516 03E7
+
+[Max Item - Slot 130]
+8007251A 03E7
+
+[Max Item - Slot 131]
+8007251E 03E7
+
+[Max Item - Slot 132]
+80072522 03E7
+
+[Max Parasite Energy Level - Max Item Slots]
+30072725 0084
+
+[Max Parasite Energy Level - Pyrokinesis]
+300729B8 0003
+
+[Max Parasite Energy Level - Combustion]
+300729B9 0003
+
+[Max Parasite Energy Level - Inferno]
+300729BA 0003
+
+[Max Parasite Energy Level - Necrosis]
+300729BB 0003
+
+[Max Parasite Energy Level - Plasma]
+300729BC 0003
+
+[Max Parasite Energy Level - Apobiosis]
+300729BD 0003
+
+[Max Parasite Energy Level - Metabolism]
+300729BE 0003
+
+[Max Parasite Energy Level - Healing]
+300729BF 0003
+
+[Max Parasite Energy Level - Lifedrain]
+300729C0 0003
+
+[Max Parasite Energy Level - Antibody]
+300729C1 0003
+
+[Max Parasite Energy Level - Energyshot]
+300729C2 0003
+
+[Max Parasite Energy Level - Energyball]
+300729C3 0003
+
+[Max Parasite Energy Levels (Cheat Device 2.2 Or Higher Needed!)]
+50000602 0000
+800729B8 0303
+
+[Max Items All Slots (Cheat Device 2.2 Or Higher Needed!)]
+50008404 0000
+80072316 03E7
+
+[Have 999999999 Max EXP]
+80072A94 C9FF
+80072A96 3B9A
+
+[Have 999999999 Max BP]
+80072A98 C9FF
+80072A9A 3B9A
+
+[Play Data Stats - Zero Saves]
+30072A93 0000
+
+[Play Data Stats - Time Is 0:00]
+80072174 0000
+
+[Play Data Stats - Zero Escapes]
+80072836 0000
+
+[All Parasite Abilities & They Are At LVL.3 Power]
+50000C01 0000
+300729B8 0003

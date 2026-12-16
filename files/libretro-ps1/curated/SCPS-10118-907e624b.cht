@@ -1,0 +1,13 @@
+# Crash Bandicoot Racing (SCPS-10118, SCPS-45470, SCPS-91230, SCPS-91328)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bandicoot%20Racing%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) Mod-Chip Protection Bypass]
+D001259A 1040
+8001259A 1000
+
+[Have All Characters]
+8008E6EC FFFF

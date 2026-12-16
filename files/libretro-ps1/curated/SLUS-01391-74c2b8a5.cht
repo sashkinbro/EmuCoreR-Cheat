@@ -1,0 +1,32 @@
+# Cabela's Big Game Hunter - Ultimate Challenge (SLUS-01391)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Cabela%27s%20Big%20Game%20Hunter%20-%20Ultimate%20Challenge%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Items Cost Nothing]
+50003E2C 0000
+8013B684 0000
+
+[Complete Hunt (press L1+L2+R1+R2)]
+D012A4FC 000F
+300A2BC2 0001
+
+[Instant Finish! Cheat]
+300A2C40 0001
+
+[Skip Activision Movie]
+80039A16 2400
+
+[Skip Coresoft Movie]
+80039A2E 2400
+
+[Skip Intro Movie]
+80039A7A 2400
+
+[Special Camera (Pad 2)]
+300A2BD4 0001
+
+[XRAY Mode Cheat]
+300A2B68 0001

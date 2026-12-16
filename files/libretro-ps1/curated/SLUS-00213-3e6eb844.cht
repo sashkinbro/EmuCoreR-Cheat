@@ -1,0 +1,113 @@
+# Tekken 2 (SLUS-00213)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tekken%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Hit Death P1]
+D00D09EA 006E
+800D09EA 0001
+
+[1 Hit Death P2]
+D00D1BF2 006E
+800D1BF2 0001
+
+[Disable 'Free Play'/'Credit 0' Text]
+8008AF8A 2400
+
+[Disable 'Game Over' Text (Attract Mode)]
+8009384A 2400
+
+[Disable 'Namco Presents' Text]
+8008D512 2400
+
+[Disable 'Push P1 And/Or P2 Button' Text]
+8008B092 2400
+
+[Disable 'Ready?' Text]
+800613AA 2400
+
+[Disable 'Replay' Text]
+8006CEC2 2400
+
+[Disable 'Round #' Text]
+80061376 2400
+
+[Disable Camera Switch (Throws)]
+300C44FC 0000
+300C4500 0000
+
+[Extra Characters]
+801ED1D4 1A20
+801ED1D6 142A
+801ED1D8 1E22
+801ED1DA 1816
+801ED1DC 281C
+801ED1E8 0016
+801ED250 0016
+
+[Extra Characters (Fixed)]
+801ED1D4 1A20
+801ED1D6 142A
+801ED1D8 1E22
+801ED1DA 1816
+801ED1DC 281C
+801ED1DE 102C
+301ED1E0 002E
+801ED1E8 0019
+
+[Have All 26 Players]
+800A3630 FFFF
+800A3632 00FF
+
+[Hit Anywhere Both Players]
+80062FE6 2400
+
+[P1 Big Head Mode]
+D00D2C49 0000
+300D2C49 0001
+
+[P1 Disappears (Push SELECT And UP)]
+D00CA534 1100
+800D081A 0001
+
+[P1 Invulnerable]
+800D0856 2000
+
+[P1 Reappears (Push SELECT And DOWN]
+D00CA534 4100
+800D081A 0000
+
+[P1 Skin/Move Modifier]
+300D2C44 0018
+
+[P2 Big Head Mode]
+D00D2C4B 0000
+300D2C4B 0001
+
+[P2 Has Disappeared]
+800D1A22 0001
+
+[P2 Invulnerable]
+800D1A5E 2000
+
+[P2 Is Computer Controlled (Not In Practice)]
+800D07F8 0100
+
+[P2 Skin/Move Modifier]
+300D2C45 0018
+
+[Players Can Select Same Character (Arcade Mode)]
+D01EB7C4 0000
+801EB7C6 2400
+
+[Players Can Select Same Character (Practice Mode)]
+D01EBA34 0000
+801EBA36 2400
+
+[Players Can Select Same Character (Team Battle Mode)]
+8008F932 2400
+
+[Players Can Select Same Character (VS Mode)]
+8008F8EA 2400

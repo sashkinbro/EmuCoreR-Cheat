@@ -1,0 +1,219 @@
+# Muppet Monster Adventure (SLUS-01238)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Muppet%20Monster%20Adventure%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Arabian Frights - Max Bonus]
+300CD0CE 00FF
+
+[Arabian Frights - Max Coins]
+800CD0D0 0029
+
+[Arabian Frights - Max Evil Energy]
+800CD0D2 01E0
+
+[Arabian Frights - Max Muppet Tokens]
+300CD0CF 0005
+
+[Croak-Lahoma - Max Bonus]
+300CD066 00FF
+
+[Croak-Lahoma - Max Coins]
+800CD068 001F
+
+[Croak-Lahoma - Max Evil Energy]
+800CD06A 01C2
+
+[Croak-Lahoma - Max Muppet Tokens]
+300CD067 0005
+
+[Escape Claws - Max Bonus]
+300CCF96 00FF
+
+[Escape Claws - Max Coins]
+800CCF98 0016
+
+[Escape Claws - Max Evil Energy]
+800CCF9A 01C2
+
+[Escape Claws - Max Muppet Tokens]
+300CCF97 0005
+
+[Feeling Flushed - Max Bonus]
+300CD136 00FF
+
+[Feeling Flushed - Max Coins]
+800CD138 0010
+
+[Feeling Flushed - Max Evil Energy]
+800CD13A 01F4
+
+[Feeling Flushed - Max Muppet Tokens]
+300CD137 0005
+
+[For Peton's Sake - Max Bonus]
+300CD476 00FF
+
+[For Peton's Sake - Max Coins]
+800CD478 0017
+
+[For Peton's Sake - Max Evil Energy]
+800CD47A 0258
+
+[For Peton's Sake - Max Muppet Tokens]
+300CD477 0005
+
+[Grave Matters - Max Bonus]
+300CCD26 00FF
+
+[Grave Matters - Max Coins]
+800CCD28 001A
+
+[Grave Matters - Max Evil Energy]
+800CCD2A 015E
+
+[Grave Matters - Max Muppet Tokens]
+300CCD27 0005
+
+[Hallways Of Doom - Max Bonus]
+300CCBEE 00FF
+
+[Hallways Of Doom - Max Coins]
+800CCBF0 0017
+
+[Hallways Of Doom - Max Evil Energy]
+800CCBF2 0140
+
+[Hallways Of Doom - Max Muppet Tokens]
+300CCBEF 0005
+
+[Hike Of The Haunted - Max Bonus]
+300CCEC6 00FF
+
+[Hike Of The Haunted - Max Coins]
+800CCEC8 001B
+
+[Hike Of The Haunted - Max Evil Energy]
+800CCECA 0190
+
+[Hike Of The Haunted - Max Muppet Tokens]
+300CCEC7 0005
+
+[Hut, Hut, Hike! - Max Bonus]
+300CD206 00FF
+
+[Hut, Hut, Hike! - Max Coins]
+800CD208 0019
+
+[Hut, Hut, Hike! - Max Evil Energy]
+800CD20A 01F4
+
+[Hut, Hut, Hike! - Max Muppet Tokens]
+300CD207 0005
+
+[Ice To Meetcha! - Max Bonus]
+300CD40E 00FF
+
+[Ice To Meetcha! - Max Coins]
+800CD410 0025
+
+[Ice To Meetcha! - Max Evil Energy]
+800CD412 0244
+
+[Ice To Meetcha! - Max Muppet Tokens]
+300CD40F 0005
+
+[Molten Mayhem - Max Bonus]
+300CCD8E 00FF
+
+[Molten Mayhem - Max Coins]
+800CCD90 002A
+
+[Molten Mayhem - Max Evil Energy]
+800CCD92 017C
+
+[Molten Mayhem - Max Muppet Tokens]
+300CCD8F 0005
+
+[Peacock Purgatory - Max Coins]
+800CCB88 0005
+
+[Peacock Purgatory - Max Evil Energy]
+800CCB8A 012C
+
+[Peacock Purgatory - Max Muppet Tokens]
+300CCB87 0005
+
+[Poker Faces - Max Bonus]
+300CCC56 00FF
+
+[Poker Faces - Max Coins]
+800CCC58 0017
+
+[Poker Faces - Max Evil Energy]
+800CCC5A 015E
+
+[Poker Faces - Max Muppet Tokens]
+300CCC57 0005
+
+[Shivering Timber Shoals - Max Bonus]
+300CCDF6 00FF
+
+[Shivering Timber Shoals - Max Coins]
+800CCDF8 0025
+
+[Shivering Timber Shoals - Max Evil Energy]
+800CCDFA 0190
+
+[Shivering Timber Shoals - Max Muppet Tokens]
+300CCDF7 0005
+
+[Temple Of Pork - Max Bonus]
+300CD26E 00FF
+
+[Temple Of Pork - Max Coins]
+800CD270 0018
+
+[Temple Of Pork - Max Evil Energy]
+800CD272 0208
+
+[Temple Of Pork - Max Muppet Tokens]
+300CD26F 0005
+
+[The Bluest Bayou - Max Bonus]
+300CD2D6 00FF
+
+[The Bluest Bayou - Max Coins]
+800CD2D8 001C
+
+[The Bluest Bayou - Max Evil Energy]
+800CD2DA 0226
+
+[The Bluest Bayou - Max Muppet Tokens]
+300CD2D7 0005
+
+[The Monstery Manastery - Max Bonus]
+300CD3A6 00FF
+
+[The Monstery Manastery - Max Coins]
+800CD3A8 0020
+
+[The Monstery Manastery - Max Evil Energy]
+800CD3AA 0226
+
+[The Monstery Manastery - Max Muppet Tokens]
+300CD3A7 0005
+
+[The River Vile - Max Bonus]
+300CCF2E 00FF
+
+[The River Vile - Max Coins]
+800CCF30 0016
+
+[The River Vile - Max Evil Energy]
+800CCF32 01A4
+
+[The River Vile - Max Muppet Tokens]
+300CCF2F 0005

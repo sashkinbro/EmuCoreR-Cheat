@@ -1,0 +1,186 @@
+# Independence Day (SLUS-00221)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Independence%20Day%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Antarctic - Infinite Missiles]
+D00D5F0C 0040
+800D0F86 0014
+
+[Antarctic - Infinite Missiles P1]
+D00D5900 0009
+800D0F86 0414
+
+[Antarctic - Infinite Missiles P2]
+D00D5900 0009
+800D10D2 0814
+
+[Antarctic - No Damage]
+D00D5F0C 0040
+800D0F68 015C
+
+[Antarctic - No Damage P1]
+D00D5900 0009
+800D0F68 055C
+
+[Antarctic - No Damage P2]
+D00D5900 0009
+800D10B4 095C
+
+[Area 51 - Infinite Missiles]
+D00D5F0C 0040
+800D0062 0014
+
+[Area 51 - No Damage]
+D00D5F0C 0040
+800D0044 015C
+
+[Cape Canaveral - Infinite Missiles]
+D00D5F0C 0040
+800D185A 0014
+
+[Cape Canaveral - Infinite Missiles P1]
+D00D5900 0007
+800D185A 5214
+
+[Cape Canaveral - Infinite Missiles P2]
+D00D5900 0007
+800D19A6 5614
+
+[Cape Canaveral - No Damage]
+D00D5F0C 0040
+800D183C 015C
+
+[Cape Canaveral - No Damage P1]
+D00D5900 0007
+800D183C 535C
+
+[Cape Canaveral - No Damage P2]
+D00D5900 0007
+800D1988 4F5C
+
+[Grand Canyon - Infinite Missiles]
+D00D5F0C 0040
+800D1772 0014
+
+[Grand Canyon - Infinite Missiles P1]
+D00D5900 0006
+800D1772 6014
+
+[Grand Canyon - Infinite Missiles P2]
+D00D5900 0006
+800D18BE 5C14
+
+[Grand Canyon - No Damage]
+D00D5F0C 0040
+800D1754 015C
+
+[Grand Canyon - No Damage P1]
+D00D5900 0006
+800D1754 615C
+
+[Grand Canyon - No Damage P2]
+D00D5900 0006
+800D18A0 655C
+
+[Las Vegas - Infinite Missiles]
+D00D5F0C 0040
+800CE8AA 0014
+
+[Las Vegas - No Damage]
+D00D5F0C 0040
+800CE88C 015C
+
+[Moscow - Infinite Missiles]
+D00D5F0C 0040
+800C4FCE 0014
+
+[Moscow - No Damage]
+D00D5F0C 0040
+800C4FB0 015C
+
+[Mothership - No Damage]
+D00D5F0C 0040
+800D1E14 01C5
+
+[Nakhoda - Infinite Missiles]
+D00D5F0C 0040
+800D0E9E 0014
+
+[Nakhoda - Infinite Missiles P1]
+D00D5900 0008
+800D0E9E 0214
+
+[Nakhoda - Infinite Missiles P2]
+D00D5900 0008
+800D0FEA 0614
+
+[Nakhoda - No Damage]
+D00D5F0C 0040
+800D0E80 015C
+
+[Nakhoda - No Damage P1]
+D00D5900 0008
+800D0E80 035C
+
+[Nakhoda - No Damage P2]
+D00D5900 0008
+800D0FCC 075C
+
+[New York - Infinite Missiles]
+D00D5F0C 0040
+800CEC9A 0014
+
+[New York - No Damage]
+D00D5F0C 0040
+800CEC7C 015C
+
+[Oahu - Infinite Missiles]
+D00D5F0C 0040
+800CC542 0014
+
+[Oahu - Infinite Missiles P1]
+D00D5900 000A
+800CFCB2 5214
+
+[Oahu - Infinite Missiles P2]
+D00D5900 000A
+800DFDFE 5614
+
+[Oahu - No Damage]
+D00D5F0C 0040
+800CC524 015C
+
+[Oahu - No Damage P1]
+D00D5900 000A
+800CFC94 535C
+
+[Oahu - No Damage P2]
+D00D5900 000A
+800DFDE0 4F5C
+
+[Paris - Infinite Missiles]
+D00D5F0C 0040
+800CC382 0063
+
+[Paris - No Damage]
+D00D5F0C 0040
+800CC364 015C
+
+[Tokyo - Infinite Missiles]
+D00D5F0C 0040
+800CF0D6 0014
+
+[Tokyo - No Damage]
+D00D5F0C 0040
+800CF0B8 015C
+
+[Washington D.C. - Infinite Missiles]
+D00D5F0C 0040
+800CC39E 0014
+
+[Washington D.C. - No Damage]
+D00D5F0C 0040
+800CC380 015C

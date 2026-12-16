@@ -22,6 +22,7 @@ installed for a game instead of overwriting them.
 - `scripts/validate_catalog.py` - dependency-free catalog validator.
 - `scripts/validate_app_contract.py` - mirrors EmuCoreR's catalog parser; `--remote` also downloads every linked file, `--catalog-url` parses published copies.
 - `scripts/curate_libretro_batch.py` - reproducible curated batch from a pinned libretro-database revision.
+- `scripts/curate_libretro_sweep.py` - applies the batch 011 rules to every libretro PS1 list at the same pinned revision, matching list names to redump DAT serials.
 - `scripts/curate_chtdb_batch.py` - reproducible link-only batches from a newer duckstation/chtdb revision and from unmerged chtdb fork contributions (strict parser, code-type, setting-override and per-serial novelty checks).
 - `scripts/validate_audits.py` - verifies pinned batches and content-hash deduplication.
 - `scripts/verify_audit_live.py` - downloads and strictly checks every external file in an audit.

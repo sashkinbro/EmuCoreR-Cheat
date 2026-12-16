@@ -1,0 +1,35 @@
+# Chrono Cross (SCPS-45447, SLPM-87395, SLPS-02364, SLPS-02777, SLPS-91464)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Chrono%20Cross%20%28Japan%2C%20Asia%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Equip All]
+D01F4108 0002
+301F36D9 0001
+
+[Max Stars]
+800789BC 0063
+800789BE 0063
+
+[Main Character - Infinite HP]
+800759C8 03E7
+
+[Main Character - Infinite Money]
+800786F0 423F
+800786F2 000F
+
+[Main Character - Max HP]
+80075926 03E7
+
+[Main Character - Max Stats (Cheat Device 2.2 Or Higher Needed!)]
+50000302 0000
+80075928 FFFF
+
+[Main Character - Save Anywhere]
+D00E8510 0001
+300E8510 0000
+
+[Main Character - Stop Timer]
+8007210C 1000

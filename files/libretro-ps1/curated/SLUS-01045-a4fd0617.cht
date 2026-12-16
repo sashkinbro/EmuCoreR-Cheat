@@ -1,0 +1,191 @@
+# ECW Hardcore Revolution (SLUS-01045)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/ECW%20Hardcore%20Revolution%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Can't Be Counted Out (All Players)]
+D0038EC0 0098
+80038EC2 2400
+
+[Can't Be Pinned (All Players)]
+D003857C 0128
+8003857E 2400
+
+[Infinite Health (All Players)]
+D0039254 01A0
+80039256 2400
+
+[Infinite Move List Space]
+800607E4 0001
+
+[Unlock Everything]
+800B18A0 00FF
+800B18A2 1000
+800B18A4 FFFF
+800B18A6 FFFF
+
+[P1 - Can't Be Pinned]
+D003857C 0128
+800E1038 0000
+
+[P1 - Infinite Time Out of Ring]
+D0038EC0 0098
+800E0FA8 0350
+
+[P1 - No Health]
+D00E0EC2 8006
+800E10B2 00FF
+
+[P1 - Quick Countout on P2 (Press Select)]
+D00C6260 0100
+800E2E20 0000
+
+[P1 - Quick Countout on P3 (Press Select)]
+D00C6260 0100
+800E4C1C 0000
+
+[P1 - Quick Countout on P4 (Press Select)]
+D00C6260 0100
+800E6A18 0000
+
+[P1 - Quick Pin on P2 (Press X)]
+D00C6260 0040
+800E2EB0 0086
+
+[P1 - Quick Pin on P3 (Press X)]
+D00C6260 0040
+800E4CAC 0086
+
+[P1 - Quick Pin on P4 (Press X)]
+D00C6260 0040
+800E6AA8 0086
+
+[Super Strength P1]
+D00E0EC2 8006
+800E1108 FFFF
+
+[P2 - Can't Be Pinned]
+D003857C 0128
+800E2EB0 0000
+
+[P2 - Infinite Health]
+D00E2DA2 800E
+800E2F2A 0000
+
+[P2 - Infinite Time Out of Ring]
+D0038EC0 0098
+800E2E20 0350
+
+[P2 - No Health]
+D00E2DA2 800E
+800E2F2A 00FF
+
+[P2 - Quick Countout on P1 (Press Select)]
+D00C6264 0100
+800E0FA8 0000
+
+[P2 - Quick Countout on P3 (Press Select)]
+D00C6264 0100
+800E4C1C 0000
+
+[P2 - Quick Countout on P4 (Press Select)]
+D00C6264 0100
+800E6A18 0000
+
+[P2 - Quick Pin on P1 (Press X)]
+D00C6264 0040
+800E1038 0086
+
+[P2 - Quick Pin on P3 (Press X)]
+D00C6264 0040
+800E4CAC 0086
+
+[P2 - Quick Pin on P4 (Press X)]
+D00C6264 0040
+800E6AA8 0086
+
+[Super Strength P2]
+D00E2DA2 800E
+800E2F90 FFFF
+
+[P3 - Can't Be Pinned]
+D003857C 0128
+800E4CAC 0000
+
+[P3 - Infinite Health]
+D00E4BA6 800C
+800E4D26 0000
+
+[P3 - Infinite Time Out of Ring]
+D0038EC0 0098
+800E4C1C 0350
+
+[P3 - No Health]
+D00E4BA6 800C
+800E4D26 00FF
+
+[P3 - Quick Countout on P1 (Press Select)]
+D00C6268 0100
+800E0FA8 0000
+
+[P3 - Quick Countout on P2 (Press Select)]
+D00C6268 0100
+800E2E20 0000
+
+[P3 - Quick Countout on P4 (Press Select)]
+D00C6268 0100
+800E6A18 0000
+
+[P3 - Quick Pin on P1 (Press X)]
+D00C6268 0040
+800E1038 0086
+
+[P3 - Quick Pin on P2 (Press X)]
+D00C6268 0040
+800E2EB0 0086
+
+[P3 - Quick Pin on P4 (Press X)]
+D00C6268 0040
+800E6AA8 0086
+
+[P4 - Can't Be Pinned]
+D003857C 0128
+800E6AA8 0000
+
+[P4 - Infinite Health]
+D00E69A2 800C
+800E6B22 0000
+
+[P4 - Infinite Time Out of Ring]
+D0038EC0 0098
+800E6A18 0350
+
+[P4 - No Health]
+D00E69A2 800C
+800E6B22 00FF
+
+[P4 - Quick Countout on P1 (Press Select)]
+D00C626C 0100
+800E0FA8 0000
+
+[P4 - Quick Countout on P2 (Press Select)]
+D00C626C 0100
+800E2E20 0000
+
+[P4 - Quick Countout on P3 (Press Select)]
+D00C626C 0100
+800E4C1C 0000
+
+[P4 - Quick Pin on P1 (Press X)]
+D00C626C 0040
+800E1038 0086
+
+[P4 - Quick Pin on P2 (Press X)]
+D00C626C 0040
+800E2EB0 0086
+
+[P4 - Quick Pin on P3 (Press X)]
+D00C626C 0040
+800E4CAC 0086

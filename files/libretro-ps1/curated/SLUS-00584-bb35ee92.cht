@@ -1,0 +1,74 @@
+# Street Fighter Collection (SLUS-00584)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20Collection%20%28USA%29%20%28Disc%202%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Hop]
+80197608 0001
+
+[Neon Colours]
+80197632 0001
+
+[Blocky Guys]
+80197632 FF0A
+
+[Invisibility]
+80196732 FFFF
+
+[P1 Disable Fireballs]
+301977F8 0001
+
+[P2 Disable Fireballs]
+30197BF4 0001
+
+[Enable Cammy in Versus Mode]
+8016D77E 0101
+
+[Player 1 Has Infinite Custom Combos]
+80197858 9000
+8019785A 0090
+
+[Player 2 Has Infinite Custom Combos]
+80197BEC 9000
+80197BEE 0090
+
+[Street Fighter Alpha 2 Gold - Hit Anywhere (Both Players)]
+8013916A 2400
+
+[Street Fighter Alpha 2 Gold - Infinite Health P1]
+80197614 0090
+
+[Street Fighter Alpha 2 Gold - Infinite Health P2]
+80197A10 0090
+
+[Street Fighter Alpha 2 Gold - Infinite Taunts P1]
+8019772E 0100
+
+[Street Fighter Alpha 2 Gold - Infinite Taunts P2]
+80197B2A 0100
+
+[Street Fighter Alpha 2 Gold - Infinite Time]
+3018F701 0063
+
+[Street Fighter Alpha 2 Gold - Max Super Bar P1]
+8019767E 0090
+
+[Street Fighter Alpha 2 Gold - Max Super Bar P2]
+80197A7A 0090
+
+[Street Fighter Alpha 2 Gold - One Hit Kill P1]
+D0197A10 0090
+80197A10 0000
+
+[Street Fighter Alpha 2 Gold - Super Bar Always Empty]
+80197A7A 0000
+
+[Street Fighter Alpha 2 Gold - Super Bar Always Empty P1]
+8019767E 0000
+
+[Street Fighter Alpha 2 Gold - VS Mode Everyone Has 99 For Stats (Open Secret Ending Picture) (Cheat Device 2.2 Or Higher Needed!)]
+50003C02 0000
+801A8540 6363

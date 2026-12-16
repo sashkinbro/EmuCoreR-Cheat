@@ -1,0 +1,21 @@
+# International Track & Field (SCPS-45197)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/International%20Track%20%26%20Field%20%28Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Full Power-100m Sprint, Pole Vault, Hurdles]
+80102326 4174
+
+[Full Power-100m Swim]
+80102326 4040
+
+[Full Power-High Jump, Hammer, Discus, Shot Put]
+801023EA 42A4
+
+[Full Power-Javelin]
+800B1DEA 4136
+
+[Full Power-Triple Jump]
+800B1A22 4170

@@ -1,0 +1,28 @@
+# Disney Presents Tigger's Honey Hunt (SLUS-01210)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%20Presents%20Tigger%27s%20Honey%20Hunt%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Skip Bootup Screens]
+8004271E 2400
+
+[Skip Disney Movie]
+80043C36 2400
+
+[Skip Doki Denki Movie]
+80043CAA 2400
+
+[Skip Game Intro Movie]
+80043CE2 2400
+
+[Skip Movies]
+800409BC 0008
+800409BE 03E0
+800409C2 2400
+
+[Skip NewKidCo Screen]
+80043C46 2400
+80043C4E 2400
+80043C6E 2400

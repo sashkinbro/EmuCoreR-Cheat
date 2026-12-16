@@ -1,0 +1,61 @@
+# Crisis Beat (SLPS-01430)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crisis%20Beat%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Change Character Mid-Game (P1)]
+D00585E4 0101
+3005859C 0001
+D00585E4 0102
+3005859C 0002
+D00585E4 0104
+3005859C 0003
+D00585E4 0108
+3005859C 0004
+
+[Change Character Mid-Game (P2)]
+D00585E8 0101
+3005859D 0001
+D00585E8 0102
+3005859D 0002
+D00585E8 0104
+3005859D 0003
+D00585E8 0108
+3005859D 0004
+
+[Infinite Health Player 1]
+800AEF4E 0064
+
+[Infinite Health Player 2]
+800AF08E 0064
+
+[Infinite Lives (P1)]
+300585A0 0009
+
+[Infinite Lives (P2)]
+300585A1 0009
+
+[Infinite Time]
+800ACE20 0909
+800ACE22 0909
+
+[One-Hit Kills]
+D0085AA2 0043
+80085AA2 0000
+D007D49E 0045
+8007D49E 0000
+
+[Stop Time]
+800AAAC2 0800
+
+[Super Jump]
+D006E8A8 FEA2
+8006E8A8 FC00
+D006E890 FEA2
+8006E890 FC00
+
+[Using Super Move Doesn't Use HP]
+D006C5EC FFFA
+8006C5EC 0000

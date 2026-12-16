@@ -1,0 +1,95 @@
+# Disney-Pixar Toy Story Racer (SLUS-01214)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney-Pixar%20Toy%20Story%20Racer%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Force Full Screen In Split Mode]
+300A92D4 0000
+
+[Always Boosted - Car 2]
+800C1052 3C01
+
+[Always Boosted - Car 3]
+800C137E 3C01
+
+[Always Boosted - Car 4]
+800C16AA 3C01
+
+[Always Boosted - Car 5]
+800C19D6 3C01
+
+[Always Boosted - Car 6]
+800C1D02 3C01
+
+[Always Boosted - Car 7]
+800C202E 3C01
+
+[Always Boosted - Car 8]
+800C235A 3C01
+
+[Cars Out Instantly - Car 1]
+E00C0D2E 0000
+300C0D2E 0001
+
+[Cars Out Instantly - Car 2]
+E00C105A 0000
+300C105A 0001
+
+[Cars Out Instantly - Car 3]
+E00C1386 0000
+300C1386 0001
+
+[Cars Out Instantly - Car 4]
+E00C16B2 0000
+300C16B2 0001
+
+[Cars Out Instantly - Car 5]
+E00C19DE 0000
+300C19DE 0001
+
+[Cars Out Instantly - Car 6]
+E00C1D0A 0000
+300C1D0A 0001
+
+[Cars Out Instantly - Car 7]
+E00C2036 0000
+300C2036 0001
+
+[Cars Out Instantly - Car 8]
+E00C2362 0000
+300C2362 0001
+
+[Cars Out Instantly - Unlock Babyface]
+800D79E4 0001
+
+[Cars Out Instantly - Unlock Bo Peep]
+800D79CC 0001
+
+[Cars Out Instantly - Unlock Hamm]
+800D79A4 0001
+
+[Cars Out Instantly - Unlock Lenny]
+800D79EC 0001
+
+[Cars Out Instantly - Unlock Little Green Man]
+800D799C 0001
+
+[Cars Out Instantly - Unlock Mr Potato Head]
+800D79BC 0001
+
+[Cars Out Instantly - Unlock RC]
+800D79B4 0001
+
+[Cars Out Instantly - Unlock Rex]
+800D79D4 0001
+
+[Cars Out Instantly - Unlock Rocky Gilbratar]
+800D79DC 0001
+
+[Cars Out Instantly - Unlock Slinky Dog]
+800D79C4 0001
+
+[Cars Out Instantly - Unlock Woody]
+800D79AC 0001

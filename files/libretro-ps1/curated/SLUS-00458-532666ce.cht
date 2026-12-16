@@ -1,0 +1,27 @@
+# Forsaken (SLUS-00458)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Forsaken%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[255 Kills]
+8008629A 00FF
+
+[7 Powerpods]
+800862B0 0007
+
+[99 Pine Mines]
+800862E0 0063
+
+[99 Purge Mines]
+800862DE 0063
+
+[99 Solaris Missles]
+800862D8 0063
+
+[Press Select to Stop Enemies from Shooting]
+D00CB84C 0100
+300CCA3C 009E
+D00CB84C 0800
+300CCA3C 001E

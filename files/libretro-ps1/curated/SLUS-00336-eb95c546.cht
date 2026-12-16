@@ -1,0 +1,179 @@
+# Worms (SLUS-00336)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Worms%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Exploding Rusty (Press L1)]
+D0077F8C 0001
+80144462 0002
+
+[Infinite Airstrikes P1]
+80144E78 0001
+
+[Infinite Airstrikes P2]
+80144ECC 0064
+
+[Infinite Blow Torches P]
+80144ED4 0002
+
+[Infinite Blow Torches P1]
+80144E80 0002
+
+[Infinite Bungees P1]
+80144E8C 0002
+
+[Infinite Bungees P2]
+80144940 0002
+
+[Infinite Cluster Bombs P1]
+80144E5C 0005
+
+[Infinite Cluster Bombs P2]
+80144EB0 0005
+
+[Infinite Dragonballs P1]
+80144E6C 0002
+
+[Infinite Dragonballs P2]
+80144EC0 0002
+
+[Infinite Drills P1]
+80144E84 0002
+
+[Infinite Drills P2]
+80144ED8 0002
+
+[Infinite Dynamite P1]
+80144E70 0002
+
+[Infinite Dynamite Player 2]
+80144EC4 0002
+
+[Infinite Energy Worm 1 P1]
+801441FC 0064
+
+[Infinite Energy Worm 1 P2]
+801444AC 0064
+
+[Infinite Energy Worm 2 P1]
+801442A8 0064
+
+[Infinite Energy Worm 2 P2]
+80144558 0064
+
+[Infinite Energy Worm 3 P1]
+80144354 0064
+
+[Infinite Energy Worm 3 P2]
+80144604 0064
+
+[Infinite Energy Worm 4 P1]
+80144400 0064
+
+[Infinite Energy Worm 4 P2]
+80144680 0064
+
+[Infinite Fire Punches P1]
+80144E68 0002
+
+[Infinite Fire Punches P2]
+80144EBC 0002
+
+[Infinite Grenades P1]
+80144E58 0002
+
+[Infinite Grenades P2]
+80144EAC 0002
+
+[Infinite Homing Missiles P1]
+80144E54 0002
+
+[Infinite Homing Missiles P2]
+80144EA8 0002
+
+[Infinite Kamikazes P1]
+80144E94 0002
+
+[Infinite Kamikazes P2]
+80144EE8 0002
+
+[Infinite Mines P1]
+80144E74 0002
+
+[Infinite Mines Player 2]
+80144EC8 0064
+
+[Infinite Ninja Ropes P1]
+80144E88 0002
+
+[Infinite Ninja Ropes P2]
+80144EDC 0002
+
+[Infinite Sheep Bombs P1]
+80144E9C 0001
+
+[Infinite Sheep Bombs P2]
+80144EF0 0001
+
+[Infinite Shot Gun P1]
+80144E60 0002
+
+[Infinite Shot Gun P2]
+80144EB4 0002
+
+[Infinite Teleporter P1]
+80144E7C 0002
+
+[Infinite UZI P1]
+80144E64 0002
+
+[Infinite UZI Player 2]
+80144EB8 0002
+
+[Infinite weapons for all worms]
+8003A40A 3C00
+
+[Overlay Disable {ASM)]
+D0044996 0C00
+80044996 2400
+
+[Overlay Enable {ASM)]
+D0044996 2400
+80044996 0C00
+
+[Stops timer]
+801454AC 0B89
+
+[Sudden Death Worm 1 P1]
+D01441FC 0064
+801441FC 0001
+
+[Sudden Death Worm 1 P2]
+D01444AC 0064
+801444AC 0001
+
+[Sudden Death Worm 2 P1]
+801442A8 0064
+801442A8 0001
+
+[Sudden Death Worm 2 P2]
+D0144558 0064
+80144558 0001
+
+[Sudden Death Worm 3 P1]
+D0144354 0064
+80144354 0001
+
+[Sudden Death Worm 3 P2]
+D0144604 0064
+80144604 0001
+
+[Sudden Death Worm 4 P1]
+D0144400 0064
+80144400 0001
+
+[Sudden Death Worm 4 P2]
+D0144680 0064
+80144680 0001

@@ -1,0 +1,24 @@
+# NBA Hangtime (SLUS-00329)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NBA%20Hangtime%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Dunk From Anywhere]
+D008E1E4 E24D
+8008E214 0005
+D008E1E4 E24D
+8008E216 1000
+D008E1E4 E24D
+8008E52A 1000
+
+[Never Miss A Shot | Hold R1 and shoot]
+8009502C 002C
+8009502E 8E44
+E3087893 0004
+8009502C FFFF
+E3087893 0004
+8009502E 2006
+E3087893 0004
+8009640E 2400

@@ -1,0 +1,150 @@
+# Bugs Bunny & Taz - Time Busters (SLUS-01144)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bugs%20Bunny%20%26%20Taz%20-%20Time%20Busters%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Access Hidden Level And Scene Select Screen (Granwich Pause Menu)]
+3009395D 0006
+
+[All Moves Unlocked]
+300100A2 0004
+300100AD 00FD
+300100AE 00FF
+
+[Bugs's helicopter ability can fly (ASM)]
+D00198E4 1023
+800198E4 FFF0
+D00198E6 0052
+800198E6 2442
+
+[Disable summon restrictions (ASM)]
+D0012B3A 1440
+80012B3A 2400
+
+[High Quality LOD (ASM)]
+D005AA0A 1040
+8005AA0A 2400
+
+[In-game Reset (press Square+Circle)]
+D001000E 00A0
+3008DE74 0001
+
+[Babba's Cave - All Acme Boxes]
+300100C9 0005
+
+[Babba's Cave - All Characters Found]
+300100EE 0001
+
+[Baboon Realm - All Acme Boxes]
+300100BF 0005
+
+[Baboon Realm - All Characters Found]
+300100E7 0002
+
+[Baboon Realm - Have Boss Token]
+300100D3 0001
+
+[Carpet Chase - All Acme Boxes]
+300100C8 0005
+
+[Carpet Chase - Have Boss Token]
+300100DA 0001
+
+[Count's Castle - All Acme Boxes]
+300100CD 0005
+
+[Count's Castle - All Characters Found]
+300100F1 0001
+
+[Elmer's Domain - All Acme Boxes]
+300100C5 0005
+
+[Elmer's Domain - All Characters Found]
+300100EB 0001
+
+[Ghost Town - All Acme Boxes]
+300100CA 0005
+
+[Ghost Town - All Characters Found]
+300100EF 0002
+
+[Ghost Town - Have Boss Token]
+300100DB 0001
+
+[Golden City - All Characters Found]
+300100E6 0002
+
+[Granwich - Only Need 1 Gear]
+D0010086 0001
+80010086 000A
+
+[Haunted River - All Acme Boxes]
+300100CC 0005
+
+[Haunted River - Have Boss Token]
+300100DD 0001
+
+[Moon Valley - All Acme Boxes]
+300100C3 0005
+
+[Moon Valley - All Characters Found]
+300100EA 0002
+
+[Moon Valley - Have Boss Token]
+300100D6 0001
+
+[Royal Gardens - All Acme Boxes]
+300100C7 0005
+
+[Royal Gardens - All Characters Found]
+300100ED 0002
+
+[Royal Gardens - Have Boss Token]
+300100D9 0001
+
+[Sacred Ride - All Acme Boxes]
+300100C0 0005
+
+[Sacred Ride - Have Boss Token]
+300100D4 0001
+
+[Sam's Temple - All Acme Boxes]
+300100C1 0005
+
+[Sam's Temple - All Characters Found]
+300100E8 0001
+
+[Shield Race - All Acme Boxes]
+300100C4 0005
+
+[Shield Race - Have Boss Token]
+300100D7 0001
+
+[Shore Village - All Acme Boxes]
+300100C2 0005
+
+[Shore Village - All Characters Found]
+300100E9 0002
+
+[Shore Village - Have Boss Token]
+300100D5 0001
+
+[Sunset Alleys - All Acme Boxes]
+300100C6 0005
+
+[Sunset Alleys - All Characters Found]
+300100EC 0002
+
+[Sunset Alleys - Have Boss Token]
+300100D8 0001
+
+[Zoovania - All Acme Boxes]
+300100CB 0005
+
+[Zoovania - All Characters Found]
+300100F0 0002
+
+[Zoovania - Have Boss Token]
+300100DC 0001

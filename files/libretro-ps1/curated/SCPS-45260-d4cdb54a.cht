@@ -1,0 +1,68 @@
+# Sol Divide (SCPS-45260, SLPS-01463)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Sol%20Divide%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Arcade Mode - All Magic-P1]
+800AD8E2 01FF
+800AD8E6 0606
+800AD8E8 0606
+800AD8EA 0606
+800AD8EC 0606
+
+[Arcade Mode - All Magic-P2]
+800AD99A 01FF
+800AD99E 0606
+800AD9A0 0606
+800AD9A2 0606
+800AD9A4 0606
+
+[Arcade Mode - Infinite Special Attack Bar-P1]
+800AD89E 0030
+
+[Arcade Mode - Infinite Special Attack Bar-P2]
+800AD956 0030
+
+[Arcade Mode - Max HP-P1]
+800AD88A 07D0
+
+[Arcade Mode - Max HP-P2]
+800AD942 07D0
+
+[Arcade Mode - Now HP-P1]
+800AD88E 07D0
+
+[Arcade Mode - Now HP-P2]
+800AD946 07D0
+
+[RPG Mode (original mode) - Max Defense Ability When Level up]
+D00CD76C 0002
+800CD77C 0063
+
+[RPG Mode (original mode) - Max HP When Level up]
+D00CD76C 0002
+800AD88A 1000
+
+[RPG Mode (original mode) - Max Level 99 When Level up]
+D00CD76C 0002
+800CD76C 0063
+
+[RPG Mode (original mode) - Max Shooting Ability When Level up]
+D00CD76C 0002
+800CD778 0003
+
+[RPG Mode (original mode) - Max Weapon Ability When Level up]
+D00CD76C 0002
+800CD774 0063
+
+[RPG Mode (original mode) - Next EXP-Level up]
+800CD784 0001
+
+[RPG Mode (original mode) - Now EXP]
+800CD780 FFFF
+
+[RPG Mode (original mode) - Refill HP (Press X & O)]
+D00883DC 0A00
+800AD88E 1000

@@ -1,0 +1,25 @@
+# Blast Radius (SLUS-00642)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Blast%20Radius%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Complete Mission : Press R2+L2+Triangle]
+D00AB460 1300
+300AB650 0008
+D00AB460 1300
+300AB478 0000
+D00AB460 1300
+300AB450 0008
+
+[Skip Intro Movie]
+80021802 2400
+
+[Skip Movies]
+80036A20 0008
+80036A22 03E0
+80036A26 2400
+
+[Skip Psygnosis Movie]
+8002160E 2400

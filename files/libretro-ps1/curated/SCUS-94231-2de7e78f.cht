@@ -1,0 +1,171 @@
+# 3Xtreme (SCUS-94231)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/3Xtreme%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cale Nappi - Have ST8 Skates]
+300100F9 0001
+
+[Cale Nappi - Have ST9 Skates]
+300100FA 0001
+
+[Cale Nappi - Have TR7 Skates]
+300100F6 0001
+
+[Cale Nappi - Have TR8 Skates]
+300100F7 0001
+
+[Cale Nappi - Have TR9 Skates]
+300100F8 0001
+
+[Frank Corsetti - Have Demon Skate Board]
+300100A8 0001
+
+[Frank Corsetti - Have Engine Skate Board]
+300100A7 0001
+
+[Frank Corsetti - Have Magician Skate Board]
+300100A9 0001
+
+[Frank Corsetti - Have Snac Skate Board]
+300100AA 0001
+
+[Joe Carberry - Have Barfer Skate Board]
+300100B4 0001
+
+[Joe Carberry - Have Devil Cat Skate Board]
+300100B5 0001
+
+[Joe Carberry - Have Fists Skate Board]
+300100B7 0001
+
+[Joe Carberry - Have Monster Skate Board]
+300100B8 0001
+
+[Joe Carberry - Have Robot Skate Board]
+300100B6 0001
+
+[Karac Jones - Have DMC Bike]
+300100DD 0001
+
+[Karac Jones - Have Maintime Bike]
+300100DB 0001
+
+[Karac Jones - Have The Gambler Bike]
+300100DC 0001
+
+[Karac Jones - Have The Pick Bike]
+300100DA 0001
+
+[Kendra Jackson - Have Team Issue 3 Bike]
+300100D5 0001
+
+[Kendra Jackson - Have TR20 Bike]
+300100D4 0001
+
+[Kendra Jackson - Have TR30 Bike]
+300100D7 0001
+
+[Kendra Jackson - Have Vert 3 Bike]
+300100D3 0001
+
+[Kendra Jackson - Have Vert 4 Bike]
+300100D6 0001
+
+[Meg Tipre - Have ST8 Skates]
+300100EB 0001
+
+[Meg Tipre - Have ST9 Skates]
+300100EC 0001
+
+[Meg Tipre - Have TR7 Skates]
+300100E8 0001
+
+[Meg Tipre - Have TR8 Skates]
+300100E9 0001
+
+[Meg Tipre - Have TR9 Skates]
+300100EA 0001
+
+[Michelle Carlson - Have Circle F Skate Board]
+300100B1 0001
+
+[Michelle Carlson - Have F Sk8er Skate Board]
+300100AD 0001
+
+[Michelle Carlson - Have O.G. Star + Moon Skate Board]
+300100B0 0001
+
+[Michelle Carlson - Have Skull + Bones Skate Board]
+300100AF 0001
+
+[Michelle Carlson - Have Yuck Fou Skate Board]
+300100AE 0001
+
+[Paul Dillon - Have Bump Bike]
+300100C5 0001
+
+[Paul Dillon - Have Fueler Bike]
+300100C7 0001
+
+[Paul Dillon - Have Power Series 3.0 Bike]
+300100C8 0001
+
+[Paul Dillon - Have Pro Series Bike]
+300100C6 0001
+
+[Paul Dillon - Have Speed Series Bike]
+300100C9 0001
+
+[Sam Marubayashi - Have ST8 Skates]
+300100F2 0001
+
+[Sam Marubayashi - Have ST9 Skates]
+300100F3 0001
+
+[Sam Marubayashi - Have TR7 Skates]
+300100EF 0001
+
+[Sam Marubayashi - Have TR8 Skates]
+300100F0 0001
+
+[Sam Marubayashi - Have TR9 Skates]
+300100F1 0001
+
+[Spunkmeyer - Have King 55 Skates]
+300100FD 0001
+
+[Steve Olsan - Have F5 860 Bike]
+300100CC 0001
+
+[Steve Olsan - Have F5 880 Bike]
+300100CE 0001
+
+[Steve Olsan - Have Proline Team]
+300100CF 0001
+
+[Steve Olsan - Have Triple X Bike]
+300100CD 0001
+
+[Steve Olsan - Have XLR8R Bike]
+300100D0 0001
+
+[Yukio Osaka - Have AL 3.0 Bike]
+300100E1 0001
+
+[Yukio Osaka - Have Monocoque Bike]
+300100E2 0001
+
+[Yukio Osaka - Have Supra Deluxe Bike]
+300100E0 0001
+
+[Zach Cruz - Have Big Skull Skate Board]
+300100BF 0001
+
+[Zach Cruz - Have Zero Bird Skate Board]
+300100BE 0001
+
+[Zach Cruz - Have Zero Bold Skate Board]
+300100BD 0001

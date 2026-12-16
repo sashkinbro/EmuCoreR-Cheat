@@ -1,0 +1,200 @@
+# Alundra (SLUS-00553)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alundra%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Skip the Intro Movie]
+80152C18 FFFF
+
+[Have Book Of Elna]
+301DD730 0001
+
+[Have Book Of Runes]
+301DD72C 0001
+
+[Have Curious Key]
+301DD734 0001
+
+[Have Diamond Crest]
+301DD6E0 0001
+
+[Have Fiend Blade]
+301DD5DC 0001
+
+[Have Holy Sword]
+301DD5E0 0001
+
+[Have Hunter's Bow]
+301DD5E4 0001
+
+[Have Jess' Letter]
+301DD700 0001
+
+[Have Sluice Key]
+301DD6F4 0001
+
+[Have Small Key]
+301DD6FC 0001
+
+[Have Strength Tonic]
+301DD674 0001
+
+[Have Sword]
+301DD5D8 0001
+
+[Have Tree Gem]
+301DD704 0001
+
+[Have Zolist's Stone]
+301DD708 0001
+
+[Infinite Gilded Falcons]
+801EAB84 00C7
+
+[Infinite Keys]
+801EAC7C 00C7
+
+[One Hit Kills]
+8003A66C 0001
+8003A66E 3402
+
+[Possess Aqua Cape]
+801EAC28 0001
+
+[Possess Bomb]
+801EAC14 0001
+
+[Possess Earth Book]
+801EAC38 0001
+
+[Possess Earth Scroll]
+801EAC34 0001
+
+[Possess Fiend Blade]
+801EAB94 0001
+
+[Possess Fire Book]
+801EAC48 0001
+
+[Possess Fire Scroll]
+801EAC44 0001
+
+[Possess Fire Wand]
+801EABC8 0001
+
+[Possess Holy Sword]
+801EAB98 0001
+
+[Possess Hunters Bow]
+801EAB9C 0001
+
+[Possess Ice Wand]
+801EABC0 0001
+
+[Possess Infinite Herbs]
+801EAC18 0009
+
+[Possess Iron Flail]
+801EABAC 0001
+
+[Possess Legend Sword]
+801EABA8 0001
+
+[Possess Magic Elixir]
+801EAC20 0001
+
+[Possess Navas Charm]
+801EAC60 0001
+
+[Possess Oaks Ring]
+801EAC58 0001
+
+[Possess Olgas Ring]
+801EAC54 0001
+
+[Possess Power Glove]
+801EAC74 0001
+
+[Possess Recovery Ring]
+801EAC64 0001
+
+[Possess Refresher]
+801EAC68 0001
+
+[Possess Sand Cape]
+801EAC08 0001
+
+[Possess Silver Armlet]
+801EAC5C 0001
+
+[Possess Spirit Wand]
+801EABA4 0001
+
+[Possess Spring Bean]
+801EAC04 0001
+
+[Possess Steel Flail]
+801EABB0 0001
+
+[Possess Strength Elixir]
+801EAC1C 0001
+
+[Possess Strength Tonic]
+801EAC2C 0001
+
+[Possess Sword]
+801EAB90 0001
+
+[Possess Water Book]
+801EAC40 0001
+
+[Possess Water Scroll]
+801EAC3C 0001
+
+[Possess Willow Bow]
+801EABA0 0001
+
+[Possess Wind Book]
+801EAC50 0001
+
+[Possess Wind Scroll]
+801EAC4C 0001
+
+[Possess Wonder Esscence]
+801EAC24 0001
+
+[Walk Through Walls (R1=On/L1=Off)]
+D01DD7E8 0008
+80037EFA 2400
+D01DD7E8 0008
+80038136 2400
+D01DD7E8 0008
+8003813A 2400
+D01DD7E8 0004
+80037EF8 AE02
+D01DD7E8 0004
+80038136 AE17
+D01DD7E8 0004
+8003813A AE1E
+
+[(Unused Weapon) Have Unusable Flail 1]
+301DD5FC 0001
+
+[(Unused Weapon) Have Unusable Flail 2]
+301DD600 0001
+
+[(Unused Weapon) Have Unusable Wand]
+301DD60C 0001
+
+[Mini Game - 1 Kill is Equal to 15]
+800813F8 000F
+
+[Mini Game - Roulette Easy Win (Choose Blue)]
+D0066BA6 2442
+80066BAC 0001
+D0066BA6 2442
+80066BAE 2404
+D0066BA6 2442
+80066E7E 2400

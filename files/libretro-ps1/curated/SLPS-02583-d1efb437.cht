@@ -1,0 +1,16 @@
+# Monkey Magic (SLPS-02583)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Monkey%20Magic%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have 1000 Marble Points & Infinite Super Attacks]
+80060E88 0E37
+
+[Infinite Energy]
+80060D7C 0060
+80072A64 0060
+
+[Invincibility - All Characters]
+80060E48 004F

@@ -1,0 +1,27 @@
+# Jumping Flash! (SCUS-94103)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jumping%20Flash%21%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Stop Timer Time Attack Mode World 6]
+300E6767 0023
+
+[Stop Timer Time Attack Mode World 3]
+300EB35B 0023
+
+[Game Start Stop Timer]
+300EB4F4 0000
+
+[Stop Timer Time Attack Mode Wolrd 1]
+300EB477 0023
+
+[Stop Timer Time Attack Mode World 2]
+300EB0F7 0023
+
+[Stop Timer Time Attack Mode World 4]
+300EAB83 0023
+
+[Stop Timer Time Attack Mode World 5]
+300F0147 0023

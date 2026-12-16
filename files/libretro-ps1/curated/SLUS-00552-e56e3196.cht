@@ -1,0 +1,76 @@
+# Ghost in the Shell (SLUS-00552)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ghost%20in%20the%20Shell%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Mission 1 - Infinite Grenades]
+8012025C 0001
+
+[Mission 10 - Infinite Grenades]
+80125088 0001
+
+[Mission 11 - Infinite Grenades]
+80122F88 0001
+
+[Mission 12 - Infinite Grenades]
+8012BD54 0001
+
+[Mission 2 - Infinite Grenades]
+8011F394 0001
+
+[Mission 3 - Infinite Grenades]
+80120C34 0001
+
+[Mission 4 - Infinite Grenades]
+801227A8 0001
+
+[Mission 5 - Infinite Grenades]
+8011FD50 0001
+
+[Mission 6 - Infinite Grenades]
+801276E8 0001
+
+[Mission 7 - Infinite Grenades]
+80125D08 0001
+
+[Mission 8 - Infinite Grenades]
+801204AC 0001
+
+[Mission 9 - Infinite Grenades]
+801249D8 0001
+
+[Training Mission - Freeze Timer]
+80117CC4 0DF7
+
+[Training Mission - Have All Movies]
+80112736 0001
+80112738 0001
+8011273A 0001
+8011273C 0001
+8011273E 0001
+80112740 0001
+80112742 0001
+80112744 0001
+80112746 0001
+80112748 0001
+8011274A 0001
+8011274C 0001
+8011274E 0001
+80112750 0001
+80112752 0001
+80112754 0001
+
+[Training Mission - Have All Movies (Cheat Device 2.2 Or Higher Needed!)]
+50001002 0000
+80112736 0001
+
+[Training Mission - Infinite Energy]
+80117CD0 00C8
+
+[Training Mission - Infinite Grenades]
+80117CD4 0001
+
+[Training Mission - Stage Select]
+800140B8 000D

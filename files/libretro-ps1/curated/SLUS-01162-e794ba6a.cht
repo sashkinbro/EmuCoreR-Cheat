@@ -1,0 +1,347 @@
+# Mike Tyson Boxing (SLUS-01162)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mike%20Tyson%20Boxing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1st Set - Give P2 3 K.O.-lamps (Press Select & Right)]
+D012B52E FFDE
+301A31C4 0003
+
+[1st Set - Have 10 points (Press Select & Left)]
+D012B52E FF7E
+3017E352 000A
+
+[1st Set - K.O.-Bar always at max]
+D317E36C 0000
+8017E36C 0000
+
+[1st Set - K.O.-lamps always off]
+D017E35C 0001
+3017E35C 0000
+
+[1st Set - P2 has no points (Press Select & Left)]
+D012B52E FF7E
+301A31BA 0000
+
+[1st Set - Point bar completely red (Press Select & Right)]
+D012B52E FFDE
+8017E360 0A28
+
+[1st Set - Set P2's K.O.-bar to zero (Press Select & Right)]
+D012B52E FFDE
+301A31D5 000F
+
+[2nd Set - Give P2 3 K.O.-lamps (Press Select & Right)]
+D012B52E FFDE
+301A01C4 0003
+
+[2nd Set - Have 10 points (Press Select & Left)]
+D012B52E FF7E
+3017B352 000A
+
+[2nd Set - K.O.-Bar always at max]
+D317B36C 0000
+8017B36C 0000
+
+[2nd Set - K.O.-lamps always off]
+D017B35C 0001
+3017B35C 0000
+
+[2nd Set - P2 has no points (Press Select & Left)]
+D012B52E FF7E
+301A01BA 0000
+
+[2nd Set - Point bar completely red (Press Select & Right)]
+D012B52E FFDE
+8017B360 0A28
+
+[2nd Set - Set P2's K.O.-bar to zero (Press Select & Right)]
+D012B52E FFDE
+301A01D5 000F
+
+[3rd Set - Give P2 3 K.O.-lamps (Press Select & Right)]
+D012B52E FFDE
+301A21C4 0003
+
+[3rd Set - Have 10 points (Press Select & Left)]
+D012B52E FF7E
+3017D352 000A
+
+[3rd Set - K.O.-Bar always at max]
+D317D36C 0000
+8017D36C 0000
+
+[3rd Set - K.O.-lamps always off]
+D017D35C 0001
+3017D35C 0000
+
+[3rd Set - P2 has no points (Press Select & Left)]
+D012B52E FF7E
+301A21BA 0000
+
+[3rd Set - Point bar completely red (Press Select & Right)]
+D012B52E FFDE
+8017D360 0A28
+
+[3rd Set - Set P2's K.O.-bar to zero (Press Select & Right)]
+D012B52E FFDE
+301A21D5 000F
+
+[4th Set - Give P2 3 K.O.-lamps (Press Select & Right)]
+D012B52E FFDE
+301A09C4 0003
+
+[4th Set - Have 10 points (Press Select & Left)]
+D012B52E FF7E
+3017BB52 000A
+
+[4th Set - K.O.-Bar always at max]
+D317BB6C 0000
+8017BB6C 0000
+
+[4th Set - K.O.-lamps always off]
+D017BB5C 0001
+3017BB5C 0000
+
+[4th Set - P2 has no points (Press Select & Left)]
+D012B52E FF7E
+301A09BA 0000
+
+[4th Set - Point bar completely red (Press Select & Right)]
+D012B52E FFDE
+8017BB60 0A28
+
+[4th Set - Set P2's K.O.-bar to zero (Press Select & Right)]
+D012B52E FFDE
+301A09D5 000F
+
+[5th Set - Give P2 3 K.O.-lamps (Press Select & Right)]
+D012B52E FFDE
+301A39C4 0003
+
+[5th Set - Have 10 points (Press Select & Left)]
+D012EB2E FF7E
+3017EB52 000A
+
+[5th Set - K.O.-Bar always at max]
+D317EB6C 0000
+8017EB6C 0000
+
+[5th Set - K.O.-lamps always off]
+D017EB5C 0001
+3017EB5C 0000
+
+[5th Set - P2 has no points (Press Select & Left)]
+D012B52E FF7E
+301A39BA 0000
+
+[5th Set - Point bar completely red (Press Select & Right)]
+D012B52E FFDE
+8017EB60 0A28
+
+[5th Set - Set P2's K.O.-bar to zero (Press Select & Right)]
+D012B52E FFDE
+301A39D5 000F
+
+[6th Set - Give P2 3 K.O.-lamps (Press Select & Right)]
+D012B52E FFDE
+3019F9C4 0003
+
+[6th Set - Have 10 points (Press Select & Left)]
+D012AB2E FF7E
+3017AB52 000A
+
+[6th Set - K.O.-Bar always at max]
+D317AB6C 0000
+8017AB6C 0000
+
+[6th Set - K.O.-lamps always off]
+D017AB5C 0001
+3017AB5C 0000
+
+[6th Set - P2 has no points (Press Select & Left)]
+D012B52E FF7E
+3019F9BA 0000
+
+[6th Set - Point bar completely red (Press Select & Right)]
+D012B52E FFDE
+8017AB60 0A28
+
+[6th Set - Set P2's K.O.-bar to zero (Press Select & Right)]
+D012B52E FFDE
+3019F9D5 000F
+
+[7th Set - Give P2 3 K.O.-lamps (Press Select & Right)]
+D012B52E FFDE
+301A29C4 0003
+
+[7th Set - Have 10 points (Press Select & Left)]
+D012E32E FF7E
+3017DB52 000A
+
+[7th Set - K.O.-Bar always at max]
+D317DB6C 0000
+8017DB6C 0000
+
+[7th Set - K.O.-lamps always off]
+D017DB5C 0001
+3017DB5C 0000
+
+[7th Set - P2 has no points (Press Select & Left)]
+D012B52E FF7E
+301A29BA 0000
+
+[7th Set - Point bar completely red (Press Select & Right)]
+D012B52E FFDE
+8017DB60 0A28
+
+[7th Set - Set P2's K.O.-bar to zero (Press Select & Right)]
+D012B52E FFDE
+301A29D5 000F
+
+[All Modes - PAL2NTSC]
+D00D8124 0008
+300D8122 0040
+
+[All Modes - Y-Fix]
+800CB8E0 0000
+
+[Gym - Have Max - Circuits]
+30144CB4 0018
+
+[Gym - Have Max - Earnings]
+D0144D50 0000
+80144D50 8760
+D0144D52 0000
+80144D52 0003
+
+[Gym - Have Max - Food Intake]
+30144CC8 000A
+
+[Gym - Have Max - Punchbag]
+30144CB8 0018
+
+[Gym - Have Max - Rest]
+30144CC4 0064
+
+[Gym - Have Max - Skipping]
+30144CAC 0018
+
+[Gym - Have Max - Sparring]
+30144CC0 0018
+
+[Gym - Have Max - Speedball]
+30144CB0 0018
+
+[Gym - Have Max - Weights]
+30144CBC 0018
+
+[P1 - Set K.O.-timer on 10 (Press Select & Up)]
+D012B52E FFEE
+30118D64 000A
+
+[P1 - Set K.O.-timer on zero (Press Select & Down)]
+D012B52E FFBE
+30118D64 0000
+
+[P2 - Set K.O.-timer on 10 (Press Select & Up)]
+D012212C FFEE
+30118D64 000A
+
+[P2 - Set K.O.-timer on zero (Press Select & Down)]
+D012212C FFBE
+30118D64 0000
+
+[Round Timer - Counting fast (Press Select & R1)]
+D012B52E F7FE
+80069B90 0000
+
+[Round Timer - Counting fast (Press Select & R1) (Alt)]
+D012212C F7FE
+80069B90 0000
+
+[Round Timer - Default (Press Select & R2)]
+D012B52E FDFE
+80069B8C FFFF
+D012B52E FDFE
+80069B9A A4A2
+D012B52E FDFE
+80069B90 0DD0
+
+[Round Timer - Default (Press Select & R2) (Alt)]
+D012212C FDFE
+80069B8C FFFF
+D012212C FDFE
+80069B9A A4A2
+D012212C FDFE
+80069B90 0DD0
+
+[Round Timer - Increases (Press Select & L1)]
+D012B52E FBFE
+80069B8C 0001
+
+[Round Timer - Increases (Press Select & L1) (Alt)]
+D012212C FBFE
+80069B8C 0001
+
+[Round Timer - Stopped (Press Select & L2)]
+D012B52E FEFE
+80069B9A 0000
+
+[Round Timer - Stopped (Press Select & L2) (Alt)]
+D012212C FEFE
+80069B9A 0000
+
+[Single Player - Give P2 3 K.O.-lamps (Press Select & Right)]
+D012B52E FFDE
+301A0C5C 0003
+
+[Single Player - Have 10 points (Press Select & Left)]
+D012B52E FF7E
+3017BD5E 000A
+
+[Single Player - K.O.-Bar always at max]
+D317BD78 0000
+8017BD78 0000
+
+[Single Player - K.O.-lamps always off]
+D017BD68 0001
+3017BD68 0000
+
+[Single Player - P2 has no points (Press Select & Left)]
+D012B52E FF7E
+301A0C52 0000
+
+[Single Player - Point bar completely red (Press Select & Right)]
+D012B52E FFDE
+8017BD6C 0A28
+
+[Single Player - Set P2's K.O.-bar to zero (Press Select & Right)]
+D012B52E FFDE
+301A0C6D 000F
+
+[Unlocked - Fabian Van Hilten]
+300FFA70 0001
+
+[Unlocked - Frankie Zamboni]
+300FFA88 0001
+
+[Unlocked - Jimmy Silk]
+300FFA94 0001
+
+[Unlocked - Johnny Roberts]
+300FFA8C 0001
+
+[Unlocked - Mick Oshea]
+300FFA90 0001
+
+[Unlocked - Patrice Demanger]
+300FFA74 0001
+
+[Unlocked - Samuel Jefferson]
+300FFA6C 0001
+
+[Unlocked - Tao Zhu]
+300FFA68 0001

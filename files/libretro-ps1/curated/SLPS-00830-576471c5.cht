@@ -1,0 +1,30 @@
+# Ace Combat 2 (SLPS-00830, SLPS-91146)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ace%20Combat%202%20%28Japan%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Infinite Energy]
+8002CEEC 0000
+80039E94 0018
+80039E96 AE23
+
+[Infinite Fuel All]
+80039E1E 2400
+
+[Infinite Missiles All]
+8002D636 2400
+
+[Unlock All Hidden Aircrafts]
+8008FF82 1400
+800801DA A084
+80010C44 0101
+80010C46 0101
+80010C48 0101
+80010C4A 0101
+80010C4C 0101
+80010C4E 0101
+80010C50 0101
+80010C52 0101

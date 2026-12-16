@@ -1,0 +1,36 @@
+# Gunfighter - The Legend of Jesse James (SLUS-01398)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gunfighter%20-%20The%20Legend%20of%20Jesse%20James%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hanging - Infinite Health]
+800B84C4 0005
+
+[Hanging - Never Reload]
+800B84C8 0006
+
+[Mine - Infinite Health]
+80117FA4 0005
+
+[Mine - Never Reload]
+80117FA8 0006
+
+[Saloon - Infinite Health]
+800E6CC4 0005
+
+[Saloon - Never Reload]
+800E6CC8 0006
+
+[Town - Infinite Health]
+800B23D4 0005
+
+[Town - Never Reload]
+800B23D8 0006
+
+[Train - Infinite Health]
+800EE8B4 0005
+
+[Train - Never Reload]
+800EE8B8 0006

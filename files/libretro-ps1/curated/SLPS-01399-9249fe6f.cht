@@ -1,0 +1,43 @@
+# Frogger (SLPS-01399)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Frogger%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have All Gold Frogs]
+800B01F0 0FFF
+
+[Have Super Tongue]
+E00B3600 0000
+300B3600 0001
+300B3608 00FF
+
+[Infinite 1-Up]
+800B6C50 0003
+
+[Infinite Lives]
+800B34D0 0009
+
+[Infinite Time]
+800B3D78 021B
+
+[Infinite Time (Alt)]
+800AFF28 FFFF
+800AFF2A FFFF
+
+[Invincible]
+800AFF24 FFFF
+800AFF26 FFFF
+
+[Max Score]
+800B34C4 E0FF
+800B34C6 05F5
+
+[Press L1 to Complete Stage]
+E00B95DF 0001
+800B0368 001F
+
+[Unlock All Stages]
+5000215C 0000
+800A0F1C 0007

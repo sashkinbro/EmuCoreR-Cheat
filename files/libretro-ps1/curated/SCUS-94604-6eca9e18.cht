@@ -1,0 +1,24 @@
+# Carnage Heart (SCUS-94604)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Carnage%20Heart%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Base 1 - Enables All 3 Lines]
+80135144 0303
+
+[Base 2 - Enables All 3 Lines]
+801351A0 0303
+
+[Base 3 - Enables All 3 Lines]
+801351FC 0303
+
+[Base 4 - Enables All 3 Lines]
+80135258 0303
+
+[Base 5 - Enables All 3 Lines]
+801352B4 0303
+
+[Base 6 - Enables All 3 Lines]
+80135310 0303

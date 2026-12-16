@@ -1,0 +1,159 @@
+# Covert Ops - Nuclear Dawn (SLUS-01151)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Covert%20Ops%20-%20Nuclear%20Dawn%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max Item Box - All Maps Complete]
+30010A80 0080
+30010A84 0080
+30010A88 0080
+30010A8C 0080
+30010A90 0080
+30010A94 0080
+30010A98 0080
+30010AA0 0080
+30010AA4 0080
+30010AA8 0080
+30010AAC 0080
+30010AB0 0080
+30010AB4 0080
+30010AB8 0080
+30010ABC 0080
+30010AD0 0080
+30010AD4 0080
+30010AD8 0080
+30010ADC 0080
+30010AE4 0080
+30010AE8 0080
+30010B14 0080
+30010B18 0080
+30010B1C 0080
+30010B20 0080
+30010B24 0080
+30010B28 0080
+
+[Max Item Box - Always Low Timer]
+800103F0 0000
+800103F2 0000
+
+[Max Item Box - Slot 1]
+30010470 00FF
+
+[Max Item Box - Slot 10]
+30010482 00FF
+
+[Max Item Box - Slot 11]
+30010484 00FF
+
+[Max Item Box - Slot 12]
+30010486 00FF
+
+[Max Item Box - Slot 13]
+30010488 00FF
+
+[Max Item Box - Slot 14]
+3001048A 00FF
+
+[Max Item Box - Slot 15]
+3001048C 00FF
+
+[Max Item Box - Slot 16]
+3001048E 00FF
+
+[Max Item Box - Slot 17]
+30010490 00FF
+
+[Max Item Box - Slot 18]
+30010492 00FF
+
+[Max Item Box - Slot 19]
+30010494 00FF
+
+[Max Item Box - Slot 2]
+30010472 00FF
+
+[Max Item Box - Slot 20]
+30010496 00FF
+
+[Max Item Box - Slot 21]
+30010498 00FF
+
+[Max Item Box - Slot 22]
+3001049A 00FF
+
+[Max Item Box - Slot 23]
+3001049C 00FF
+
+[Max Item Box - Slot 24]
+3001049E 00FF
+
+[Max Item Box - Slot 25]
+300104A0 00FF
+
+[Max Item Box - Slot 26]
+300104A2 00FF
+
+[Max Item Box - Slot 27]
+300104A4 00FF
+
+[Max Item Box - Slot 28]
+300104A6 00FF
+
+[Max Item Box - Slot 29]
+300104A8 00FF
+
+[Max Item Box - Slot 3]
+30010474 00FF
+
+[Max Item Box - Slot 30]
+300104AA 00FF
+
+[Max Item Box - Slot 31]
+300104AC 00FF
+
+[Max Item Box - Slot 32]
+300104AE 00FF
+
+[Max Item Box - Slot 4]
+30010476 00FF
+
+[Max Item Box - Slot 5]
+30010478 00FF
+
+[Max Item Box - Slot 6]
+3001047A 00FF
+
+[Max Item Box - Slot 7]
+3001047C 00FF
+
+[Max Item Box - Slot 8]
+3001047E 00FF
+
+[Max Item Box - Slot 9]
+30010480 00FF
+
+[Max Item - Slot 1]
+3001045C 00FF
+
+[Max Item - Slot 2]
+3001045E 00FF
+
+[Max Item - Slot 3]
+30010460 00FF
+
+[Max Item - Slot 4]
+30010462 00FF
+
+[Max Item - Slot 5]
+30010464 00FF
+
+[Max Item - Slot 6]
+30010466 00FF
+
+[Max Item - Slot 7]
+30010468 00FF
+
+[Max Item - Slot 8]
+3001046A 00FF

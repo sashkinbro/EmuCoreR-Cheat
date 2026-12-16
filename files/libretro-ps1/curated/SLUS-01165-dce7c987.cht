@@ -1,0 +1,18 @@
+# World's Scariest Police Chases (SLUS-01165)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/World%27s%20Scariest%20Police%20Chases%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite health all levels/modes (P1 only)]
+800707E4 3000
+800707E6 0C00
+8000C000 0002
+8000C002 A7C2
+8000C004 0000
+8000C006 3402
+8000C008 0000
+8000C00A AFC2
+8000C00C 0008
+8000C00E 03E0

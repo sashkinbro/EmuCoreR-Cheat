@@ -1,0 +1,13 @@
+# Macross Digital Mission VF-X (SLPS-00386)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Macross%20Digital%20Mission%20VF-X%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Health]
+8013045C 0480
+
+[Infinite Missile]
+801A5B08 0180
+8017E308 0144

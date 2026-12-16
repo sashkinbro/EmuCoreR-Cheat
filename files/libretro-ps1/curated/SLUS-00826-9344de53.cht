@@ -1,0 +1,117 @@
+# Need for Speed - High Stakes (SLUS-00826)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Need%20for%20Speed%20-%20High%20Stakes%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Change 'game options' to 'view vram']
+80181848 0000
+
+[Have 'view vram' text on main menu]
+80181874 0000
+
+[Lots! of cash]
+80115DA4 FFFF
+80115DA6 7FFF
+
+[Allow Any Unlocked Police Car To Race On Any Track]
+3013E555 0008
+
+[All Cars Super Fast]
+80111EEC 000F
+
+[Opponents Don't Move (No Cop Mode)]
+C011487C 0001
+E0114930 0002
+30114930 0009
+E01149E4 0002
+301149E4 0009
+E0114A98 0002
+30114A98 0009
+E0114B4C 0002
+30114B4C 0009
+E0114C00 0002
+30114C00 0009
+
+[Race Alone & No Police (No Cop Mode)]
+E111487C 0041
+30114868 0001
+
+[Slot #1 - Max Upgrade]
+30115535 000F
+
+[Slot #10 - Max Upgrade]
+30115559 000F
+
+[Slot #11 - Max Upgrade]
+3011555D 000F
+
+[Slot #12 - Max Upgrade]
+30115561 000F
+
+[Slot #13 - Max Upgrade]
+30115565 000F
+
+[Slot #14 - Max Upgrade]
+30115569 000F
+
+[Slot #15 - Max Upgrade]
+3011556D 000F
+
+[Slot #16 - Max Upgrade]
+30115571 000F
+
+[Slot #17 - Max Upgrade]
+30115575 000F
+
+[Slot #18 - Max Upgrade]
+30115579 000F
+
+[Slot #19 - Max Upgrade]
+3011557D 000F
+
+[Slot #2 - Max Upgrade]
+30115539 000F
+
+[Slot #20 - Max Upgrade]
+30115581 000F
+
+[Slot #21 - Max Upgrade]
+30115585 000F
+
+[Slot #22 - Max Upgrade]
+30115589 000F
+
+[Slot #23 - Max Upgrade]
+3011558D 000F
+
+[Slot #24 - Max Upgrade]
+30115591 000F
+
+[Slot #25 - Max Upgrade]
+30115595 000F
+
+[Slot #26 - Max Upgrade]
+30115599 000F
+
+[Slot #3 - Max Upgrade]
+3011553D 000F
+
+[Slot #4 - Max Upgrade]
+30115541 000F
+
+[Slot #5 - Max Upgrade]
+30115545 000F
+
+[Slot #6 - Max Upgrade]
+30115549 000F
+
+[Slot #7 - Max Upgrade]
+3011554D 000F
+
+[Slot #8 - Max Upgrade]
+30115551 000F
+
+[Slot #9 - Max Upgrade]
+30115555 000F

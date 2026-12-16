@@ -1,0 +1,138 @@
+# Soul Blade (SLUS-00240)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Soul%20Blade%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Weapons For - All characters (ROM-Version 2.2 or higher required)]
+50000A02 0000
+800E9B3C 00FF
+50000A02 0000
+800EA38C 00FF
+50000A02 0000
+800EA3A0 00FF
+
+[All Weapons For - Hwang]
+800E9B4C 00FF
+800EA39C 00FF
+800EA3B0 00FF
+
+[All Weapons For - Li Long]
+800E9B42 00FF
+800EA392 00FF
+800EA3A6 00FF
+
+[All Weapons For - Mitsurugi]
+800E9B3C 00FF
+800EA38C 00FF
+800EA3A0 00FF
+
+[All Weapons For - Rock]
+800E9B4A 00FF
+800EA39A 00FF
+800EA3AE 00FF
+
+[All Weapons For - Seung Mina]
+800E9B3E 00FF
+800EE38E 00FF
+800EA3A2 00FF
+
+[All Weapons For - Siegfried]
+800E9B48 00FF
+800EA398 00FF
+800EA3AC 00FF
+
+[All Weapons For - Sophitia]
+800E9B46 00FF
+800EA396 00FF
+800EA3AA 00FF
+
+[All Weapons For - Taki]
+800E9B40 00FF
+800EA390 00FF
+800EA3A4 00FF
+
+[All Weapons For - Voldo]
+800E9B44 00FF
+800EA394 00FF
+800EA3A8 00FF
+
+[All Weapons For - Voldo (Alt)]
+800E9B4E 00FF
+800EA39E 00FF
+800EA3B2 00FF
+
+[Character Enable - Han Myong]
+3009ABEA 0004
+
+[Character Enable - SoulEdge]
+3009ABEA 0001
+
+[Character Enable - SoulEdge & Han Myong]
+3009ABEA 0005
+
+[Modify - Character change at continue]
+3009ABD9 0001
+
+[Modify - Character select mode]
+3009ABDA 0001
+
+[Modify - CPU character's weapon]
+3009ABE6 0001
+
+[P1 - 25% health]
+D00C0006 00F0
+800C0006 003C
+
+[P1 - 50% health]
+D00C0006 00F0
+800C0006 0078
+
+[P1 - 75% health]
+D00C0006 00F0
+800C0006 00B4
+
+[P1 - Infinite health]
+800C0006 00F1
+
+[P1 - Maximum weapon strength]
+800C309A 0060
+
+[P1 - No health]
+800C0006 0000
+
+[P1 - No sword power]
+800C0162 0000
+
+[P1 - SuddenDeath]
+D00C0006 00F0
+800C0006 0001
+
+[P2 - 25% health]
+D00C2F3E 00F0
+800C2F3E 003C
+
+[P2 - 50% health]
+D00C2F3E 00F0
+800C2F3E 0078
+
+[P2 - 75% health]
+D00C2F3E 00F0
+800C2F3E 00B4
+
+[P2 - Infinite health]
+800C2F3E 00F1
+
+[P2 - Maximum weapon strength]
+800C0162 0060
+
+[P2 - No health]
+800C2F3E 0000
+
+[P2 - No sword power]
+800C309A 0000
+
+[P2 - SuddenDeath]
+D00C2F3E 00F0
+800C2F3E 0001

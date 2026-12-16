@@ -1,0 +1,29 @@
+# Nekketsu Oyako (SLPS-00006)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Nekketsu%20Oyako%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Inf. Time]
+801CEBCC 0063
+
+[Max Score (P1)]
+801DA0CC 423F
+801DA0CE 000F
+
+[Max Score (P2)]
+801DA0D0 423F
+801DA0D2 000F
+
+[Press L1 For Fill HP 1P]
+D01DA0BC 0004
+301DA072 0068
+
+[Press R1 For Fill HP 2P]
+D01DA0BC 0008
+801DA176 0068
+
+[Press Space For Fill Max Time]
+D01DA0BC 0100
+301CEBCC 0063

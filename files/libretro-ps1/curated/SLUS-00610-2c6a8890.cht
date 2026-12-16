@@ -1,0 +1,270 @@
+# Test Drive 5 (SLUS-00610)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Test%20Drive%205%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always place 1st]
+800A172A 0000
+
+[Enable Challenge Cup]
+800A6A6E 0100
+
+[Enable Cop Chase Mode]
+300A6A73 0001
+
+[Enable Masters Cup]
+300A6A71 0001
+
+[Enable Pitbull Cup]
+300A6A70 0001
+
+[Enable Ultimate Cup]
+30096A72 0001
+
+[Infinite Checkpoint Time]
+800A16EC 6000
+
+[Opponents don't move]
+D0024F46 0C00
+80024F46 2400
+
+[Enable Cars - 68 Ford Mustang Hotrod]
+300A6A91 0002
+
+[Enable Cars - 69 Chev. Camero Hotrod]
+300A6A90 0002
+
+[Enable Cars - 69 Dodge Charger Daytona]
+300A6A8F 0002
+
+[Enable Cars - 69 Police Dodge Charger]
+300A6A97 0002
+
+[Enable Cars - 94 Jaguar XJ220]
+300A6A8A 0002
+
+[Enable Cars - 97 Police Chev. Camero]
+300A6A98 0002
+
+[Enable Cars - 98 Dodge Viper GTS-R]
+300A6A89 0002
+
+[Enable Cars - 98 Ford Mustang]
+300A6A94 0002
+
+[Enable Cars - 98 Police Ford Mustang]
+300A6A96 0002
+
+[Enable Cars - 98 Shelby Series 1]
+300A6A87 0002
+
+[Enable Cars - 99 Aston Martin]
+300A6A86 0002
+
+[Enable Cars - Behold the Mighty Maul]
+300A6A92 0002
+
+[Enable Cars - Caterham 21]
+300A6A8D 0002
+
+[Enable Cars - Caterham Super 7]
+300A6A8B 0002
+
+[Enable Cars - Chris Beast]
+300A6A8C 0002
+
+[Enable Cars - Fear Factory Wagon]
+300A6A93 0002
+
+[Enable Cars - Nissan R390 GT-1]
+300A6A95 0002
+
+[Enable Cars - Pitbull Special]
+300A6A99 0002
+
+[Enable Cars - Police TVR Cerbera]
+300A6A8E 0002
+
+[Enable Cars - TVR Speed 12]
+300A6A88 0002
+
+[Enable Tracks - Bei Bez]
+300A6AC6 0002
+
+[Enable Tracks - Bern 1]
+300A6AA4 0002
+
+[Enable Tracks - Bern 2]
+300A6AAA 0002
+
+[Enable Tracks - Blue Ridge Parkway NC]
+300A6AB2 0002
+
+[Enable Tracks - Blue Ridge Parkway NC 2]
+300A6AB7 0002
+
+[Enable Tracks - Cheddar George]
+300A6ABA 0002
+
+[Enable Tracks - Courmayeur]
+300A6ABC 0002
+
+[Enable Tracks - Edinburgh 1]
+300A6AB1 0002
+
+[Enable Tracks - Edinburgh 2]
+300A6AB6 0002
+
+[Enable Tracks - Honolulu 1]
+300A6AAE 0002
+
+[Enable Tracks - Honolulu 2]
+300A6AB3 0002
+
+[Enable Tracks - Jarash]
+300A6ABB 0002
+
+[Enable Tracks - Keswick 1]
+300A6AA2 0002
+
+[Enable Tracks - Kewswick 2]
+300A6AA8 0002
+
+[Enable Tracks - Kyoto 1]
+300A6AA5 0002
+
+[Enable Tracks - Kyoto 2]
+300A6AAB 0002
+
+[Enable Tracks - Maui]
+300A6ABD 0002
+
+[Enable Tracks - Montego Bay]
+300A6AC8 0002
+
+[Enable Tracks - Moskau]
+300A6AB8 0002
+
+[Enable Tracks - Moskau Night]
+300A6AB9 0002
+
+[Enable Tracks - Muenchen 1]
+300A6AA7 0002
+
+[Enable Tracks - Muenchen 2]
+300A6AAD 0002
+
+[Enable Tracks - Newcastle Circuit]
+300A6ABE 0002
+
+[Enable Tracks - San Francisco 1]
+300A6AA3 0002
+
+[Enable Tracks - San Francisco 2]
+300A6AA9 0002
+
+[Enable Tracks - Sydney 1]
+300A6AAF 0002
+
+[Enable Tracks - Sydney 2]
+300A6AB4 0002
+
+[Enable Tracks - Tokio 1]
+300A6AB0 0002
+
+[Enable Tracks - Tokio 2]
+300A6AB5 0002
+
+[Enable Tracks - Washington DC 1]
+300A6AA6 0002
+
+[Enable Tracks - Washington DC 2]
+300A6AAC 0002
+
+[Unlock Hidden Cars - 68 Ford Mustang Hotrod]
+3009DB61 0002
+
+[Unlock Hidden Cars - 69 Chev. Camero Hotrod]
+3009DB60 0002
+
+[Unlock Hidden Cars - 69 Dodge Charger Daytona]
+3009DB5F 0002
+
+[Unlock Hidden Cars - 69 Police Dodge Charger]
+3009DB67 0002
+
+[Unlock Hidden Cars - 94 Jaguar X J220]
+3009DB5A 0002
+
+[Unlock Hidden Cars - 97 Police Chev. Camero]
+3009DB68 0002
+
+[Unlock Hidden Cars - 98 Dodge Viper GTS-R]
+3009DB59 0002
+
+[Unlock Hidden Cars - 98 Ford Mustang]
+3009DB64 0002
+
+[Unlock Hidden Cars - 98 Police Ford Mustang]
+3009DB66 0002
+
+[Unlock Hidden Cars - 98 Shelby Series 1]
+3009DB57 0002
+
+[Unlock Hidden Cars - 99 Aston Martin]
+3009DB56 0002
+
+[Always place 1st (Alt)]
+800987FA 0000
+
+[Unlock Hidden Cars - Behold The Mighty Maul]
+3009DB62 0002
+
+[Unlock Hidden Cars - Caterham 21]
+3009DB5D 0002
+
+[Unlock Hidden Cars - Caterham Super 7]
+3009DB5B 0002
+
+[Unlock Hidden Cars - Chris's Beast]
+3009DB5C 0002
+
+[Enable Challenge Cup (Alt)]
+8009DB3E 0100
+
+[Enable Cop Chase Mode (Alt)]
+3009DB43 0001
+
+[Enable Masters Cup (Alt)]
+3009DB41 0001
+
+[Enable Pitbull Cup (Alt)]
+3009DB40 0001
+
+[Enable Ultimate Cup (Alt)]
+3009DB42 0001
+
+[Extra Cars (Cheat Device 2.2 or Higher Needed!)]
+50000A02 0000
+8009DB56 0202
+
+[Extra Tracks (Cheat Device 2.2 or Higher Needed!)]
+50001402 0000
+8009DB72 0202
+
+[Unlock Hidden Cars - Fear Factory Wagon]
+3009DB63 0002
+
+[Unlock Hidden Cars - Nissan R390 GT-1]
+3009DB65 0002
+
+[Unlock Hidden Cars - Pitbull Special]
+3009DB69 0002
+
+[Unlock Hidden Cars - Police TVR Cerbera]
+3009DB5E 0002
+
+[Unlock Hidden Cars - TVR Speed 12]
+3009DB58 0002

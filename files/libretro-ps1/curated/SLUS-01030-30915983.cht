@@ -1,0 +1,142 @@
+# Armored Core - Master of Arena (SLUS-01030)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Armored%20Core%20-%20Master%20of%20Arena%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Arm - Unlock All Arms (Cheat Device 2.2 Or Higher Needed!)]
+30037009 0001
+50000402 0000
+8003700A 0101
+30037015 0001
+50000402 0000
+80037016 0101
+
+[Arm - Unlock An-101]
+30037009 0001
+
+[Arm - Unlock An-201]
+3003700A 0001
+
+[Arm - Unlock An-25]
+30037010 0001
+
+[Arm - Unlock An-3001]
+3003700D 0001
+
+[Arm - Unlock An-863-B]
+3003700F 0001
+
+[Arm - Unlock An-891-S]
+30037011 0001
+
+[Arm - Unlock An-D-7001]
+3003700C 0001
+
+[Arm - Unlock An-K1]
+3003700B 0001
+
+[Arm - Unlock Anks-1A46J]
+3003700E 0001
+
+[Arm - Unlock Aw-30/3]
+30037018 0001
+
+[Arm - Unlock Aw-DC/2]
+3003701D 0001
+
+[Arm - Unlock Aw-GT2000]
+30037016 0001
+
+[Arm - Unlock Aw-M625/2]
+30037015 0001
+
+[Arm - Unlock Aw-RF105]
+30037017 0001
+
+[Arm - Unlock Aw-RF120]
+30037019 0001
+
+[Arm - Unlock Aw-S60/2]
+3003701A 0001
+
+[Arm - Unlock Aw-XC5500]
+3003701B 0001
+
+[Arm - Unlock Aw-XC65]
+3003701C 0001
+
+[Back Weapon - Have All Back Weapons (Cheat Device 2.2 Or Higher Needed!)]
+30037089 0002
+50000702 0000
+8003708A 0202
+30037098 0002
+3003709B 0002
+8003709C 0202
+8003709E 0202
+300370A5 0002
+50000402 0000
+800370A6 0202
+300370B1 0002
+50000302 0000
+800370B2 0202
+300370B8 0002
+300370BD 0001
+800370BE 0101
+
+[Leg - FCS-Back Weapons (Widest Lock on)]
+800454CA 00FF
+800454CC 00FF
+80045508 00FF
+8004550A 00FF
+
+[Leg - FCS-Hand Weapon (Widest Lock on)]
+8004548C 00FF
+8004548E 00FF
+
+[Leg - FCS-Missile Locks Max / All Weapons Autofire]
+80045492 0006
+800454D0 0106
+8004550E 0106
+
+[Leg - Hand Weapon Max Range]
+80045484 7D00
+80045486 7D00
+
+[Leg - Have Build Overweight Ability]
+8003EACA 0001
+
+[Leg - Human Plus Activator (Max Level)]
+3003EAC8 000F
+
+[Leg - Max Capacity-Back Weapons Ammo]
+800454FA 01F4
+800454BC 01F4
+
+[Leg - Max Range-Back Weapons]
+800454C4 7D00
+800454C6 7D00
+80045500 7D00
+
+[Leg - Superfast Lock On (All Weapons)]
+80045488 00FF
+800454C8 00FF
+
+[Leg - Unlock LB-H230 (Leg)]
+30037039 0001
+
+[Leg - Unlock LC-HTP-H5 (Leg)]
+30037041 0001
+
+[Leg - Unlock LF-TF-0 (Leg)]
+30037035 0001
+
+[Leg - Unlock P77 ST]
+300370C2 0001
+
+[Leg - Unlock SP-ABS/RE (Optional-New ABS)]
+30037074 0001
+
+[Leg - Unlock WG FG100]
+300370DC 0001

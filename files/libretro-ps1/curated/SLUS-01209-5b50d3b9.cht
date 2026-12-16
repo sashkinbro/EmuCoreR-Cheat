@@ -1,0 +1,186 @@
+# Disney's Goofy's Fun House (SLUS-01209)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20Goofy%27s%20Fun%20House%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Film Cam - Cam 1]
+301F5C04 0005
+
+[Have Film Cam - Cam 10]
+301F5C0D 0005
+
+[Have Film Cam - Cam 11]
+301F5C0E 0005
+
+[Have Film Cam - Cam 12]
+301F5C0F 0005
+
+[Have Film Cam - Cam 13]
+301F5C10 0005
+
+[Have Film Cam - Cam 14]
+301F5C11 0005
+
+[Have Film Cam - Cam 15]
+301F5C12 0005
+
+[Have Film Cam - Cam 16]
+301F5C13 0005
+
+[Have Film Cam - Cam 17]
+301F5C14 0005
+
+[Have Film Cam - Cam 18]
+301F5C15 0005
+
+[Have Film Cam - Cam 19]
+301F5C16 0005
+
+[Have Film Cam - Cam 2]
+301F5C05 0005
+
+[Have Film Cam - Cam 20]
+301F5C17 0005
+
+[Have Film Cam - Cam 21]
+301F5C18 0005
+
+[Have Film Cam - Cam 22]
+301F5C19 0005
+
+[Have Film Cam - Cam 23]
+301F5C1A 0005
+
+[Have Film Cam - Cam 24]
+301F5C1B 0005
+
+[Have Film Cam - Cam 25]
+301F5C1C 0005
+
+[Have Film Cam - Cam 26]
+301F5C1D 0005
+
+[Have Film Cam - Cam 27]
+301F5C1E 0005
+
+[Have Film Cam - Cam 28]
+301F5C1F 0005
+
+[Have Film Cam - Cam 29]
+301F5C20 0005
+
+[Have Film Cam - Cam 3]
+301F5C06 0005
+
+[Have Film Cam - Cam 30]
+301F5C21 0005
+
+[Have Film Cam - Cam 31]
+301F5C22 0005
+
+[Have Film Cam - Cam 32]
+301F5C23 0005
+
+[Have Film Cam - Cam 33]
+301F5C24 0005
+
+[Have Film Cam - Cam 34]
+301F5C25 0005
+
+[Have Film Cam - Cam 35]
+301F5C26 0005
+
+[Have Film Cam - Cam 36]
+301F5C27 0005
+
+[Have Film Cam - Cam 37]
+301F5C28 0005
+
+[Have Film Cam - Cam 38]
+301F5C29 0005
+
+[Have Film Cam - Cam 39]
+301F5C2A 0005
+
+[Have Film Cam - Cam 4]
+301F5C07 0005
+
+[Have Film Cam - Cam 40]
+301F5C2B 0005
+
+[Have Film Cam - Cam 41]
+301F5C2C 0005
+
+[Have Film Cam - Cam 42]
+301F5C2D 0005
+
+[Have Film Cam - Cam 43]
+301F5C2E 0005
+
+[Have Film Cam - Cam 44]
+301F5C2F 0005
+
+[Have Film Cam - Cam 45]
+301F5C30 0005
+
+[Have Film Cam - Cam 46]
+301F5C31 0005
+
+[Have Film Cam - Cam 47]
+301F5C32 0005
+
+[Have Film Cam - Cam 48]
+301F5C33 0005
+
+[Have Film Cam - Cam 49]
+301F5C34 0005
+
+[Have Film Cam - Cam 5]
+301F5C08 0005
+
+[Have Film Cam - Cam 50]
+301F5C35 0005
+
+[Have Film Cam - Cam 51]
+301F5C36 0005
+
+[Have Film Cam - Cam 52]
+301F5C37 0005
+
+[Have Film Cam - Cam 53]
+301F5C38 0005
+
+[Have Film Cam - Cam 54]
+301F5C39 0005
+
+[Have Film Cam - Cam 55]
+301F5C3A 0005
+
+[Have Film Cam - Cam 56]
+301F5C3B 0005
+
+[Have Film Cam - Cam 57]
+301F5C3C 0005
+
+[Have Film Cam - Cam 58]
+301F5C3D 0005
+
+[Have Film Cam - Cam 59]
+301F5C3E 0005
+
+[Have Film Cam - Cam 6]
+301F5C09 0005
+
+[Have Film Cam - Cam 60]
+301F5C3F 0005
+
+[Have Film Cam - Cam 7]
+301F5C0A 0005
+
+[Have Film Cam - Cam 8]
+301F5C0B 0005
+
+[Have Film Cam - Cam 9]
+301F5C0C 0005

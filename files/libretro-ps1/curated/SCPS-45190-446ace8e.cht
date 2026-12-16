@@ -1,0 +1,53 @@
+# Dead or Alive (SCPS-45190, SLPS-01289)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dead%20or%20Alive%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Hit Death Player 1]
+80093860 0001
+
+[1 Hit Death Player 2]
+800938B8 0001
+
+[Hit Anywhere (ASM)]
+800DC536 1000
+800DC64E 2400
+800DC6FA 2400
+
+[No Health Player 1]
+80093860 0000
+
+[Total Run Time is 99:59'59']
+80092B88 FFFF
+
+[Enable Extra Voices - Ayane]
+80092BDA 0001
+
+[Enable Extra Voices - Bayman]
+80092BD4 0001
+
+[Enable Extra Voices - Gen-Fu]
+80092BD2 0001
+
+[Enable Extra Voices - Hayabusa]
+80092BCE 0001
+
+[Enable Extra Voices - Jann-Lee]
+80092BCC 0001
+
+[Enable Extra Voices - Kasumi]
+80092BD0 0001
+
+[Enable Extra Voices - Lei-Fang]
+80092BD6 0001
+
+[Enable Extra Voices - Raidou]
+80092BD8 0001
+
+[Enable Extra Voices - Tina]
+80092BCA 0001
+
+[Enable Extra Voices - Zack]
+80092BC8 0001

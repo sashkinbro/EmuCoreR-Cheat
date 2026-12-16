@@ -1,0 +1,32 @@
+# Gran Turismo (SCPS-10045, SCPS-45147, SCPS-45149, SCPS-91128, SCPS-91301)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gran%20Turismo%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Idiot A.I.]
+D0053ADC 000F
+80053ADE 1000
+
+[Unlock All Trophies for Licences - A International License]
+80090864 0303
+80090866 0303
+80090868 0303
+8009086A 0303
+
+[Unlock All Trophies for Licences - A License]
+8009085C 0303
+8009085E 0303
+80090860 0303
+80090862 0303
+
+[Unlock All Trophies for Licences - B License]
+80090854 0303
+80090856 0303
+80090858 0303
+8009085A 0303
+
+[Unlock All Trophies for Licences - High Racing Points]
+8008DD04 E100
+8008DD06 05F5

@@ -1,0 +1,147 @@
+# WWF War Zone (SLUS-00495)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WWF%20War%20Zone%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Infinite Match Time]
+800791EC 0A80
+
+[Infinite Outer Ring Time]
+800B59A6 2400
+
+[Unlock Cheats In Cheat Menu - All Can't Be Pinned]
+800B6064 0004
+800B6066 1000
+
+[Unlock Cheats In Cheat Menu - All Invulnerable]
+800BD332 2400
+800B5D5C 004C
+800B5D5E 1000
+
+[Unlock Cheats In Cheat Menu - All Never Stunned]
+800B5F6E 2400
+
+[Unlock Cheats In Cheat Menu - All Pinned Quickly]
+800B6064 0005
+800B6066 1000
+
+[Unlock Cheats In Cheat Menu - Create Topless Female Wrestler]
+800B60F8 0001
+800B60FA 0F06
+800B7638 0005
+
+[Unlock Cheats In Cheat Menu - Fake Cage In Other Matches]
+800790C8 0001
+
+[Unlock Cheats In Cheat Menu - Infinite Attributes Points]
+800B7B14 0000
+
+[Unlock Cheats In Cheat Menu - Invisible Cage In Cage Matches]
+800790C8 0000
+
+[Unlock Cheats In Cheat Menu - P1 Can't Be Pinned]
+800B71E8 0000
+800B71EA 2419
+800B6064 0004
+800B6066 1279
+
+[Unlock Cheats In Cheat Menu - P1 Invulnerable]
+800BDBA0 0000
+800BDBA2 240D
+800BD32C 0008
+800BD32E 11B0
+800BD332 2400
+800B7198 0000
+800B719A 240D
+800B71A0 0008
+800B71A2 11B3
+
+[Unlock Cheats In Cheat Menu - P1 Pinned Quickly]
+800B71E8 0000
+800B71EA 2419
+800B6064 0005
+800B6066 1279
+
+[Unlock Cheats In Cheat Menu - P2 Can't Be Pinned]
+800B71E8 0001
+800B71EA 2419
+800B6064 0004
+800B6066 1279
+
+[Unlock Cheats In Cheat Menu - P2 Invulnerable]
+800BDBA0 0001
+800BDBA2 240D
+800BD32C 0008
+800BD32E 11B0
+800BD332 2400
+800B7198 0001
+800B719A 240D
+800B71A0 0008
+800B71A2 11B3
+
+[Unlock Cheats In Cheat Menu - P2 Pinned Quickly]
+800B71E8 0001
+800B71EA 2419
+800B6064 0005
+800B6066 1279
+
+[Unlock Cheats In Cheat Menu - P3 Can't Be Pinned]
+800B71E8 0002
+800B71EA 2419
+800B6064 0004
+800B6066 1279
+
+[Unlock Cheats In Cheat Menu - P3 Invulnerable]
+800BDBA0 0002
+800BDBA2 240D
+800BD32C 0008
+800BD32E 11B0
+800BD332 2400
+800B7198 0002
+800B719A 240D
+800B71A0 0008
+800B71A2 11B3
+
+[Unlock Cheats In Cheat Menu - P3 Pinned Quickly]
+800B71E8 0002
+800B71EA 2419
+800B6064 0005
+800B6066 1279
+
+[Unlock Cheats In Cheat Menu - P4 Can't Be Pinned]
+800B71E8 0003
+800B71EA 2419
+800B6064 0004
+800B6066 1279
+
+[Unlock Cheats In Cheat Menu - P4 Invulnerable]
+800BDBA0 0003
+800BDBA2 240D
+800BD32C 0008
+800BD32E 11B0
+800BD332 2400
+800B7198 0003
+800B719A 240D
+800B71A0 0008
+800B71A2 11B3
+
+[Unlock Cheats In Cheat Menu - P4 Pinned Quickly]
+800B71E8 0003
+800B71EA 2419
+800B6064 0005
+800B6066 1279
+
+[Unlock Cheats In Cheat Menu - Super Ridiculous Code (Use Steve Austin In Training & Press L2)]
+D007D9A2 FEFF
+80105B64 0001
+
+[Unlock Cheats In Cheat Menu - Unlock All Features]
+8007B6C0 07FF
+8007B6C2 1000
+
+[Unlock Cheats In Cheat Menu - Unlock All Modes]
+8007B6C4 3FFF
+8007B6C6 2000

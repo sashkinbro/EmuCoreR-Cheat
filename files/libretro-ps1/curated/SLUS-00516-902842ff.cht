@@ -1,0 +1,87 @@
+# Madden NFL 98 (SLUS-00516)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Madden%20NFL%2098%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cannot Be Tackled]
+80092EA0 1D80
+80092EA2 0C00
+80007600 8009
+80007602 3C02
+80007604 B38A
+80007606 8442
+80007608 0400
+8000760A 3042
+8000760C 0002
+8000760E 1040
+80007610 0030
+80007612 8642
+80007614 0000
+80007616 3402
+80007618 0008
+8000761A 03E0
+
+[Character Creation - Infinite Points (In Pool)]
+80163660 00C8
+
+[Character Creation - Max AGI]
+80154E3C 0064
+
+[Character Creation - Max Agility]
+30163674 0063
+
+[Character Creation - Max AWA]
+80154E40 0064
+
+[Character Creation - Max Aware]
+30163676 0063
+
+[Character Creation - Max BTK]
+80154E4E 0064
+
+[Character Creation - Max CAR]
+80154E44 0064
+
+[Character Creation - Max CTH]
+80154E42 0064
+
+[Character Creation - Max IMP]
+80154E52 0064
+
+[Character Creation - Max INJ]
+80154E58 0064
+
+[Character Creation - Max KAC]
+80154E4C 0064
+
+[Character Creation - Max KPW]
+80154E4A 0064
+
+[Character Creation - Max PBK]
+80154E54 0064
+
+[Character Creation - Max RBK]
+80154E56 0064
+
+[Character Creation - Max SPD]
+80154E3E 0064
+
+[Character Creation - Max Speed]
+30163675 0063
+
+[Character Creation - Max TAK]
+80154E50 0064
+
+[Character Creation - Max THA]
+80154E48 0064
+
+[Character Creation - Max THP]
+80154E46 0064
+
+[Character Creation - Max Thw Acc]
+30163678 0063
+
+[Character Creation - Max Thw Pwr]
+30163677 0063

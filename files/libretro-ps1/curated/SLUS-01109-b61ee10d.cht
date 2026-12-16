@@ -1,0 +1,280 @@
+# Vanishing Point (SLUS-01109)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vanishing%20Point%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Freeze items in the background]
+80012AEC 0000
+80012AEE 0000
+
+[No back to track delay]
+D007898A A7C2
+3007898A 00C0
+
+[PAL2NTSC]
+3001DD1A 0040
+
+[Stage time 00:00:00 / always first]
+3002BDC6 0000
+
+[Turbo (Press Up)]
+D00472E2 FFEF
+8011DE40 4268
+
+[Y-Fix]
+8001A29C 0000
+
+[All Events - Have 100 points (ROM-Version 2.2 or higher required)]
+50000F04 0000
+8003FE32 6400
+
+[All Events - Time 0'00'00 (ROM-Version 2.2 or higher required)]
+50000F04 0000
+8003FE30 0000
+
+[All Events Completed - Alfa Romeo GTV 3.0]
+3003CEB4 0007
+
+[All Events Completed - Aston Martin DB7]
+3003CEBE 0007
+
+[All Events Completed - Aston Martin V6]
+3003CEBF 0007
+
+[All Events Completed - Audi TT]
+3003CEB5 0007
+
+[All Events Completed - BMW 325i]
+3003CEB3 0007
+
+[All Events Completed - Dodge Viper GTS]
+3003CEBC 0007
+
+[All Events Completed - Ford Explorer]
+3003CEB0 0007
+
+[All Events Completed - Ford Focus]
+3003CEB8 0007
+
+[All Events Completed - Ford Mustang Cobra]
+3003CEB6 0007
+
+[All Events Completed - Ford Ranger]
+3003CEB1 0007
+
+[All Events Completed - Jaguar XKR]
+3003CEB7 0007
+
+[All Events Completed - Lotus Elise]
+3003CEB2 0007
+
+[All Events Completed - Lotus Esprit]
+3003CEBD 0007
+
+[All Events Completed - Shelby Cobra]
+3003CEBA 0007
+
+[All Events Completed - Toyota Supra]
+3003CEB9 0007
+
+[All Events Completed - TVR Griffith]
+3003CEBB 0007
+
+[Auto Pilot - Off (Press X & Down)]
+D00472E2 BFBF
+80010CB0 0005
+
+[Auto Pilot - On (Press X & Up)]
+D00472E2 BFEF
+80010CB0 0004
+
+[Balloon Slalom - Have 100 points]
+8003FE52 6400
+
+[Balloon Slalom - Time 0'00'00]
+8003FE50 0000
+
+[Barrel Roll Relay - Have 100 points]
+8003FE62 6400
+
+[Barrel Roll Relay - Time 0'00'00]
+8003FE60 0000
+
+[Bumps 'n' Balloons - Have 100 points]
+8003FE5A 6400
+
+[Bumps 'n' Balloons - Time 0'00'00]
+8003FE58 0000
+
+[Cam - Bonet view]
+80010EB4 FF14
+
+[Cam - Chase view]
+80010EB4 0BB8
+
+[Double Criss Cross - Have 100 points]
+8003FE56 6400
+
+[Double Criss Cross - Time 0'00'00]
+8003FE54 0000
+
+[Drive In - 2nd lap (Press Select & R1)]
+D00472E2 F7FE
+3011E2D4 0001
+
+[Drive In - 3rd lap (Press Select & R2)]
+D00472E2 FDFE
+3011E2D4 0002
+
+[Drive Through Walls - Off (Press Select & L2)]
+D00472E2 FEFE
+80078B2A 0C02
+
+[Drive Through Walls - On (Press Select & L1)]
+D00472E2 FBFE
+80078B2A 3400
+
+[Have All Heats - Alfa Romero]
+3003CBFC 0007
+
+[Have All Heats - Aston Martin DB7]
+3003CC06 0007
+
+[Have All Heats - Aston Martin V8]
+3003CC07 0007
+
+[Have All Heats - Audi TT]
+3003CBFD 0007
+
+[Have All Heats - BMW 325i]
+3003CBFB 0007
+
+[Have All Heats - Dodge Viper GTS]
+3003CC04 0007
+
+[Have All Heats - Ford Explorer]
+3003CBF8 0007
+
+[Have All Heats - Ford Focus]
+3003CC00 0007
+
+[Have All Heats - Ford Mustang Cobra]
+3003CBFE 0007
+
+[Have All Heats - Ford Ranger]
+3003CBF9 0007
+
+[Have All Heats - Jaguar XKR]
+3003CBFF 0007
+
+[Have All Heats - Lotus Elise]
+3003CBFA 0007
+
+[Have All Heats - Lotus Esprit]
+3003CC05 0007
+
+[Have All Heats - Shelby Cobra]
+3003CC02 0007
+
+[Have All Heats - Toyota Supra]
+3003CC01 0007
+
+[Hump Back Relay - Have 100 points]
+8003FE3E 6400
+
+[Hump Back Relay - Time 0'00'00]
+8003FE3C 0000
+
+[Single Criss Cross - Have 100 points]
+8003FE3A 6400
+
+[Single Criss Cross - Time 0'00'00]
+8003FE38 0000
+
+[Stunt Driver - Always get 100 points (even when failed)]
+D0094634 1021
+80094638 0064
+D0094634 1021
+8009463A 3403
+
+[Table Top Balloons - Have 100 points]
+8003FE46 6400
+
+[Table Top Balloons - Time 0'00'00]
+8003FE44 0000
+
+[The Balloon Bowl - Have 100 points]
+8003FE66 6400
+
+[The Balloon Bowl - Time 0'00'00]
+8003FE64 0000
+
+[The Barrel Roll - Have 100 points]
+8003FE4A 6400
+
+[The Barrel Roll - Time 0'00'00]
+8003FE48 0000
+
+[The Long Jump - Have 100 points]
+8003FE32 6400
+
+[The Long Jump - Time 0'00'00]
+8003FE30 0000
+
+[Triple Criss Cross - Have 100 points]
+8003FE6A 6400
+
+[Triple Criss Cross - Time 0'00'00]
+8003FE68 0000
+
+[Twists & Turns 1 - Have 100 points]
+8003FE36 6400
+
+[Twists & Turns 1 - Time 0'00'00]
+8003FE34 0000
+
+[Twists & Turns 2 - Have 100 points]
+8003FE42 6400
+
+[Twists & Turns 2 - Time 0'00'00]
+8003FE40 0000
+
+[Twists & Turns 3 - Have 100 points]
+8003FE4E 6400
+
+[Twists & Turns 3 - Time 0'00'00]
+8003FE4C 0000
+
+[Twists & Turns 4 - Have 100 points]
+8003FE5E 6400
+
+[Twists & Turns 4 - Time 0'00'00]
+8003FE5C 0000
+
+[Unlocked - Aggressive traffic]
+3003CEAA 0002
+
+[Unlocked - All cars (ROM-Version 2.2 or higher required)]
+50000202 0000
+8003CE94 FFFF
+
+[Unlocked - All intros, FMVs & dias]
+8003CEAE 3FFF
+
+[Unlocked - All stages (ROM-Version 2.2 or higher required)]
+50000402 0000
+8003CEA0 FFFF
+
+[Unlocked - Both]
+3003CEAA 0003
+
+[Unlocked - CWG-Rally]
+3003CDA0 0001
+
+[Unlocked - Series-option]
+3003CEAA 0001
+
+[Unlocked - Tune up shop]
+8003CEAC FFFF

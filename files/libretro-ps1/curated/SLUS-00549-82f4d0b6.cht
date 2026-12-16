@@ -1,0 +1,66 @@
+# Rampage - World Tour (SLUS-00549)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rampage%20-%20World%20Tour%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[George - Damage Always 100%]
+800DC474 0064
+
+[George - High Score]
+800D6FA4 0FFF
+800D6FA6 00CF
+
+[George - Infinite Health]
+800D6F86 0064
+
+[George - Invincibility]
+800D706E 0239
+
+[George - More Power-Mode]
+800D7070 0181
+800D70B8 0000
+
+[George - Play as V.E.R.N.]
+800D70BC 0001
+
+[Lizzy - Damage Always 100%]
+800DC640 0064
+
+[Lizzy - High Score]
+800D7170 0FFF
+800D7172 00CF
+
+[Lizzy - Infinite Health]
+800D7152 0064
+
+[Lizzy - Invincibility]
+800D723A 0239
+
+[Lizzy - Super Strength]
+800D723C 0181
+800D7284 0000
+
+[Lizzy - Turn Into V.E.R.N.]
+800D7288 0001
+
+[Ralph - Damage Always 100%]
+800DC80C 0064
+
+[Ralph - High Score]
+800D733C 0FFF
+800D733E 00CF
+
+[Ralph - Infinite Health]
+800D731E 0063
+
+[Ralph - Invinciblity]
+800D7406 0239
+
+[Ralph - More Power-Mode]
+800D7408 0181
+800D7450 0000
+
+[Ralph - Turn Into V.E.R.N.]
+800D7454 0001

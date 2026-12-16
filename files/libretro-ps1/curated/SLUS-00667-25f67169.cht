@@ -1,0 +1,439 @@
+# Command & Conquer - Red Alert - Retaliation (SLUS-00667)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Command%20%26%20Conquer%20-%20Red%20Alert%20-%20Retaliation%20%28USA%29%20%28Disc%202%29%20%28Soviet%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Build Anywhere (Press Select)]
+D01B5270 0100
+801A9616 01FF
+
+[Build Costs Nothing]
+D001008A 0004
+8002985C 0000
+
+[Enable Stealth APC (All Modes)]
+8015698A 0102
+
+[Instant Build]
+D001008A 0004
+8002984C 0000
+
+[Maximum Power (Ant Levels)]
+D002A038 FFFF
+8002A02E FFFF
+
+[Money Doesn't Decrease]
+801030D4 0009
+801030D6 1420
+
+[Quick Build (Ant Levels)]
+C002A038 FFFF
+8002A01B 00FF
+8002A01F 00FF
+8002A023 00FF
+8002A027 00FF
+8002A028 00FF
+
+[Unlimited Money (Ant Levels)]
+D002A038 FFFF
+8002A010 FFFF
+
+[CPU #2 Infinite Money (Skirmish)]
+D002D128 FFFF
+8002D106 0001
+
+[CPU #2 Infinite Power (Skirmish)]
+D002D120 00C8
+3002D122 00FF
+
+[CPU #2 Quick Build (Skirmish)]
+C002D128 FFFF
+3002D10C 00FF
+3002D110 00FF
+3002D114 00FF
+3002D118 00FF
+3002D11C 00FF
+
+[CPU #3 Infinite Money (Skirmish)]
+D002D4EC FFFF
+3002D4C6 0001
+
+[CPU #3 Infinite Power (Skirmish)]
+D002D4E4 00C8
+3002D4C6 0001
+
+[CPU #3 Quick Build (Skirmish)]
+C002D4EC FFFF
+3002D4C4 00FF
+3002D4D0 00FF
+3002D4D4 00FF
+3002D4D8 00FF
+3002D4DC 00FF
+
+[CPU #4 Infinite Money]
+D002D8B0 FFFF
+3002D88A 0001
+
+[CPU #4 Infinite Power]
+D002D8A8 00C8
+3002D8AA 00FF
+
+[CPU #4 Quick Build]
+C002D8B0 FFFF
+3002D890 00FF
+3002D894 00FF
+3002D898 00FF
+3002D89C 00FF
+3002D8A0 00FF
+
+[Enable Glitch Infantry Units]
+80158130 012B
+80158132 0131
+80158134 0132
+80158136 0102
+80158138 0106
+
+[Infinite Energy]
+8011E6F0 C000
+8011E6F2 0C07
+801F0000 007C
+801F0002 9201
+801F0006 2400
+801F0008 FF88
+801F000A 2421
+801F000C 0002
+801F000E 1420
+801F0012 2400
+801F0014 0004
+801F0016 27FF
+801F0018 0008
+801F001A 03E0
+801F001E 2400
+
+[Infinite Money (Allied)]
+D002A3F8 FFFF
+3002A3D1 00FF
+
+[Infinite Money (Soviet)]
+D002A7BC FFFF
+3002A796 0001
+
+[Infinite Power (Allied)]
+D002A3F8 FFFF
+3002A3F1 00FF
+
+[Infinite Power (Soviet)]
+D002A7BC FFFF
+3002A7B6 00FF
+
+[Instant Build (Alt)]
+D01BB9D8 0100
+80029850 0000
+
+[Instant Build Skirmish Mode]
+D01BB9D8 0100
+800298C8 0000
+D01BB9D8 0100
+800298F0 0000
+
+[Ore Looks Like Coins]
+801BB308 0001
+
+[Ore Looks Like People]
+801BB304 0001
+
+[Quick Build (Allied)]
+C002A3F8 FFFF
+3002A3E0 00FF
+3002A3E4 00FF
+3002A3E8 00FF
+3002A3DC 00FF
+3002A3EC 00FF
+
+[Quick Build (Soviet)]
+C002A7BC FFFF
+3002A7A0 00FF
+3002A7A4 00FF
+3002A7A8 00FF
+3002A7AC 00FF
+3002A7B0 00FF
+
+[Reveal Map]
+801BB030 0001
+
+[Start Off With 60 Units (Skirmish Mode)]
+801B0C28 003C
+
+[Build Modifier - Main Menu Activator Codes]
+801B4670 0202
+801B4672 0202
+801B4674 0202
+801B4676 0202
+801B5008 0202
+801B500A 0202
+
+[Build Modifier - Special Weapons Menu Activator]
+801B4670 0001
+
+[Build Option Modifiers - Main Menu Activator Codes]
+801BB078 0404
+801BB07A 0404
+801BB07C 0404
+801BB07E 0404
+
+[Quick Change - Quick Charge Atomic Bomb (Skirmish)]
+3002CBF1 0000
+3002CBF9 0000
+
+[Quick Change - Quick Charge Chronoshift (Skirmish)]
+3002CC09 0000
+3002CC11 0000
+
+[Quick Change - Quick Charge G.P.S (Skirmish)]
+3002CC81 0000
+3002CC89 0000
+
+[Quick Change - Quick Charge Iron Curtain (Skirmish)]
+3002CC69 0000
+3002CC71 0000
+
+[Quick Change - Quick Charge Parabombs (Skirmish)]
+3002CC21 0000
+3002CC29 0000
+
+[Quick Change - Quick Charge Paratroopers (Skirmish)]
+3002CC39 0000
+3002CC41 0000
+
+[Quick Change - Quick Charge Sonar Ping (Skirmish)]
+3002CBD9 0000
+3002CBE1 0000
+
+[Quick Change - Quick Charge Spyplane (Skirmish)]
+3002CC51 0000
+3002CC59 0000
+
+[Skirmish Mode - Infinite Money]
+8002CD40 FFFF
+
+[Skirmish Mode - Infinite Power]
+8002CD5C FFFF
+
+[Skirmish Mode - CPU #2 Maximum Power (Skirmish)]
+D002D120 00C8
+3002D123 0001
+
+[Skirmish Mode - CPU #2 Quick Build (Skirmish)]
+C002D128 FFFF
+3002D10F 00FF
+3002D113 00FF
+3002D117 00FF
+3002D11B 00FF
+3002D11F 00FF
+
+[Skirmish Mode - CPU #2 Unlimited Money (Skirmish)]
+D002D128 FFFF
+8002D104 FFFF
+
+[Skirmish Mode - Everyone Starts With 0 Credits]
+801A9FD0 0000
+
+[Skirmish Mode - Everyone Starts With 0 Units]
+801A9F68 0000
+
+[Skirmish Mode - Everyone Starts With 50 Units]
+801A9F68 0032
+
+[Skirmish Mode - Everyone Starts With 65535 Credits]
+801A9FD0 FFFF
+
+[Skirmish Mode - Infinite Money (Alternative)]
+D001008A 0004
+8002CD40 FFFF
+D001008A 0004
+8002CD42 03FF
+
+[Skirmish Mode - Infinite Power (Alternative)]
+D001008A 0004
+8002CD5C FFFF
+D001008A 0004
+8002CD5E 00FF
+
+[Skirmish Mode - Instant Atomic Bombs]
+D001008A 0004
+8002CC00 00FF
+
+[Skirmish Mode - Instant ChronoShift]
+D001008A 0004
+8002CC18 00FF
+
+[Skirmish Mode - Instant Iron Curtain]
+D001008A 0004
+8002CC78 00FF
+
+[Skirmish Mode - Instant Parabombs]
+D001008A 0004
+8002CC30 00FF
+
+[Skirmish Mode - Instant Paratroopers]
+D001008A 0004
+8002CC48 00FF
+
+[Skirmish Mode - Instant Sonar Ping]
+D001008A 0004
+8002CBE8 00FF
+
+[Skirmish Mode - Instant Spy Plane]
+D001008A 0004
+8002CC60 00FF
+
+[Skirmish Mode - Invincible]
+8002CE2A 0000
+
+[Skirmish Mode - Maximum Power (Skirmish)]
+D002CD64 FFFF
+3002CD5F 0001
+
+[Skirmish Mode - No Power Usage]
+D001008A 0004
+8002CD60 0000
+
+[Skirmish Mode - No Silos Needed]
+D001008A 0004
+8002CD3C 0000
+
+[Skirmish Mode - Quick Build (Skirmish)]
+C002CD64 FFFF
+3002CD5B 00FF
+3002CD57 00FF
+3002CD53 00FF
+3002CD4F 00FF
+3002CD4B 00FF
+
+[Skirmish Mode - Reveal Map]
+301B4628 000F
+
+[Skirmish Mode - Start With 0 AI Teams]
+801AA004 0000
+
+[Skirmish Mode - Unlimited Money (Skirmish)]
+D002CD64 FFFF
+3002CD3D 0001
+
+[Infinite Money]
+8002A798 FFFF
+
+[Infinite Power]
+8002A7B4 FFFF
+
+[Infinite Power With Joker Command]
+D01BB9D8 0002
+8002A7B4 FFFF
+
+[Infinite Health]
+8011B258 C000
+8011B25A 0C07
+8011B25E 2400
+801F0000 007C
+801F0002 9201
+801F0006 2400
+801F0008 FF88
+801F000A 2421
+801F000C 0002
+801F000E 1020
+801F0012 2400
+801F0014 001E
+801F0016 A602
+801F0018 1400
+801F001A 0002
+801F001C 0008
+801F001E 03E0
+801F0022 2400
+
+[Infinite Money (Alternative)]
+D001008A 0004
+8002A798 FFFF
+D001008A 0004
+8002A79A 03FF
+
+[Infinite Money (Soviet) (Alt)]
+D002A7C6 FFFF
+3002A795 00FF
+
+[Infinite Power (Alternative)]
+D001008A 0004
+8002A7B4 FFFF
+D001008A 0004
+8002A7B6 00FF
+
+[Infinite Power (Soviet) (Alt)]
+D002A7C6 FFFF
+3002A7B5 00FF
+
+[Instant Atomic Bombs]
+D001008A 0004
+8002A658 00FF
+
+[Instant ChronoShift]
+D001008A 0004
+8002A670 00FF
+
+[Instant Iron Curtain]
+D001008A 0004
+8002A6D0 00FF
+
+[Instant Parabombs]
+D001008A 0004
+8002A688 00FF
+
+[Instant Paratroopers]
+D001008A 0004
+8002A6A0 00FF
+
+[Instant Sonar Ping]
+D001008A 0004
+8002A640 00FF
+
+[Instant Spy Plane]
+D001008A 0004
+8002A6B8 00FF
+
+[No Power Usage]
+D001008A 0004
+8002A7B8 0000
+
+[No Silos Needed]
+D001008A 0004
+8002A794 0000
+
+[Quick Build (Soviet) (Alt)]
+C002A7C6 FFFF
+3002A7A3 00FF
+3002A7A7 00FF
+3002A7AB 00FF
+3002A7AF 00FF
+3002A7B3 00FF
+
+[Special Weapons - Build Anywhere]
+D01BB9D8 0008
+801B03A6 01FF
+
+[Special Weapons - Infinite ChronoShift]
+8002A670 000A
+
+[Special Weapons - Infinite Iron Curtain]
+8002A6D0 000B
+
+[Special Weapons - Infinite Parabombs]
+8002A688 000A
+
+[Special Weapons - Infinite Paratroopers]
+8002A6A0 000A
+
+[Special Weapons - Infinite Sonar Ping]
+8002A640 000A
+
+[Special Weapons - Infinite Spyplane]
+8002A6B8 000A

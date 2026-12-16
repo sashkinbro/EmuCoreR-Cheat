@@ -1,0 +1,2239 @@
+# Star Ocean - The Second Story (SCUS-94421)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Ocean%20-%20The%20Second%20Story%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On) All Lines Required]
+C1000000 0000
+D0061CA4 0010
+80061CAC 0004
+D0061CA4 0010
+80061CAE AC62
+D0061CA4 0010
+80061CB0 0001
+D0061CA4 0010
+80061CB2 2442
+D0061CA4 0010
+80061CB4 000C
+D0061CA4 0010
+80061CB6 AC62
+D0061CA4 0010
+80061CB8 0001
+D0061CA4 0010
+80061CBA 2442
+D0061CA4 0010
+80061CBC 0008
+D0061CA4 0010
+80061CBE AC62
+D0061CA4 0010
+80061CC0 0009
+D0061CA4 0010
+80061CC2 1000
+D0061CA4 0010
+80061CC4 0010
+D0061CA4 0010
+80061CC6 AC60
+
+[Always under influence of Orchestra 1]
+800A416C 0132
+300A416E 0032
+
+[Get 2 x Exp, Fol and Better Drop Rate After Battle]
+3006FBA6 0007
+
+[Max Fol]
+8009B068 C9FF
+8009B06A 3B9A
+
+[Own All Inns]
+3009CBC1 00F8
+3009CBC2 00FF
+
+[Change menu hand into flag (ASM)]
+D002235A 1480
+8002235A 1000
+
+[Disable text frames (ASM)]
+D005A842 1040
+8005A842 1000
+
+[Don't use this code if you like hearing (ASM)]
+80017A5A 1000
+
+[Enemies won't attack (ASM)]
+D003D382 1440
+8003D382 1000
+
+[Enhance reverb (ASM)]
+D001C6E2 112B
+8001C6E2 1000
+
+[Force high quality (Disables LOD) Overworld (ASM)]
+D0080F2E 1440
+80080F2E 1000
+D0080A72 1440
+80080A72 1000
+
+[Force high quality textures In-field (ASM)]
+D007E75A 1040
+8007E75A 2400
+D0083E56 16C0
+80083E56 1000
+
+[Hide battle overlays (ASM)]
+D00230D2 0040
+800230D2 2400
+
+[Invisible mode 1 (Hides all npc + objects) (ASM)]
+D004414A 1440
+8004414A 2400
+
+[Invisible mode 2 (Hides all npc + objects except your player) (ASM)]
+D004414A 1440
+8004414A 2400
+D0043E56 1040
+80043E56 1000
+
+[Jumbo mode (ASM)]
+D007E906 1040
+8007E906 2400
+
+[No clip in-field (ASM)]
+D00834B6 1040
+800834B6 1000
+D0082EBA 0461
+80082EBA 1000
+D008309A 1222
+8008309A 1000
+D0082F36 1040
+80082F36 1000
+D00869C2 0441
+800869C2 1000
+D00869EA 1040
+800869EA 1000
+D00868A2 0441
+800868A2 1000
+D00868CA 1040
+800868CA 1000
+D0040216 1440
+80040216 1000
+
+[Overworld no clip (ASM)]
+D0087A1A 15F9
+80087A1A 2400
+D008CDCA 108C
+8008CDCA 1000
+D0086BEA 1051
+80086BEA 1000
+D008CED6 108C
+8008CED6 1000
+D008D982 1082
+8008D982 1000
+
+[Re-open chests infinitely (Can farm infinite items) (ASM)]
+D006CD56 1440
+8006CD56 1000
+
+[Semi dark (Disables some layers) (ASM)]
+D0087382 1040
+80087382 1000
+
+[Seppuku (In-battle) (ASM)]
+D003B05A 0040
+8003B05A 2400
+
+[Sequence break code (ASM)]
+D006D44E 1040
+8006D44E 1000
+D006D40E 1080
+8006D40E 1000
+
+[Skip dialogue (ASM)]
+800585D2 2400
+
+[Skip dialogue naturally (ASM)]
+8005983A 1000
+
+[Slo-mo (ASM)]
+8001FEAA 1000
+
+[Turbo mode (Game is faster) (ASM)]
+800561FE 2400
+
+[Uncap fps (ASM)]
+D001FFE6 1040
+8001FFE6 1000
+
+[999 SP Character 1]
+8009A9DA 03E7
+
+[Character 1 - Max Proficiency Slot 1]
+8009AA4C 270F
+
+[Character 1 - Max Proficiency Slot 10]
+8009AA5E 270F
+
+[Character 1 - Max Proficiency Slot 11]
+8009AA60 270F
+
+[Character 1 - Max Proficiency Slot 12]
+8009AA62 270F
+
+[Character 1 - Max Proficiency Slot 13]
+8009AA64 270F
+
+[Character 1 - Max Proficiency Slot 14]
+8009AA66 270F
+
+[Character 1 - Max Proficiency Slot 15]
+8009AA68 270F
+
+[Character 1 - Max Proficiency Slot 16]
+8009AA6A 270F
+
+[Character 1 - Max Proficiency Slot 17]
+8009AA6C 270F
+
+[Character 1 - Max Proficiency Slot 18]
+8009AA6E 270F
+
+[Character 1 - Max Proficiency Slot 19]
+8009AA70 270F
+
+[Character 1 - Max Proficiency Slot 2]
+8009AA4E 270F
+
+[Character 1 - Max Proficiency Slot 20]
+8009AA72 270F
+
+[Character 1 - Max Proficiency Slot 21]
+8009AA74 270F
+
+[Character 1 - Max Proficiency Slot 22]
+8009AA76 270F
+
+[Character 1 - Max Proficiency Slot 23]
+8009AA78 270F
+
+[Character 1 - Max Proficiency Slot 24]
+8009AA7A 270F
+
+[Character 1 - Max Proficiency Slot 3]
+8009AA50 270F
+
+[Character 1 - Max Proficiency Slot 4]
+8009AA52 270F
+
+[Character 1 - Max Proficiency Slot 5]
+8009AA54 270F
+
+[Character 1 - Max Proficiency Slot 6]
+8009AA56 270F
+
+[Character 1 - Max Proficiency Slot 7]
+8009AA58 270F
+
+[Character 1 - Max Proficiency Slot 8]
+8009AA5A 270F
+
+[Character 1 - Max Proficiency Slot 9]
+8009AA5C 270F
+
+[999 SP Character 2]
+8009AAAA 03E7
+
+[Character 2 - Max Proficiency Slot 1]
+8009AB1C 270F
+
+[Character 2 - Max Proficiency Slot 10]
+8009AB2E 270F
+
+[Character 2 - Max Proficiency Slot 11]
+8009AB30 270F
+
+[Character 2 - Max Proficiency Slot 12]
+8009AB32 270F
+
+[Character 2 - Max Proficiency Slot 13]
+8009AB34 270F
+
+[Character 2 - Max Proficiency Slot 14]
+8009AB36 270F
+
+[Character 2 - Max Proficiency Slot 15]
+8009AB38 270F
+
+[Character 2 - Max Proficiency Slot 16]
+8009AB3A 270F
+
+[Character 2 - Max Proficiency Slot 17]
+8009AB3C 270F
+
+[Character 2 - Max Proficiency Slot 18]
+8009AB3E 270F
+
+[Character 2 - Max Proficiency Slot 19]
+8009AB40 270F
+
+[Character 2 - Max Proficiency Slot 2]
+8009AB1E 270F
+
+[Character 2 - Max Proficiency Slot 20]
+8009AB42 270F
+
+[Character 2 - Max Proficiency Slot 21]
+8009AB44 270F
+
+[Character 2 - Max Proficiency Slot 22]
+8009AB46 270F
+
+[Character 2 - Max Proficiency Slot 23]
+8009AB48 270F
+
+[Character 2 - Max Proficiency Slot 24]
+8009AB4A 270F
+
+[Character 2 - Max Proficiency Slot 3]
+8009AB20 270F
+
+[Character 2 - Max Proficiency Slot 4]
+8009AB22 270F
+
+[Character 2 - Max Proficiency Slot 5]
+8009AB24 270F
+
+[Character 2 - Max Proficiency Slot 6]
+8009AB26 270F
+
+[Character 2 - Max Proficiency Slot 7]
+8009AB28 270F
+
+[Character 2 - Max Proficiency Slot 8]
+8009AB2A 270F
+
+[Character 2 - Max Proficiency Slot 9]
+8009AB2C 270F
+
+[999 SP Character 3]
+8009AB7A 03E7
+
+[Character 3 - Max Proficiency Slot 1]
+8009ABEC 270F
+
+[Character 3 - Max Proficiency Slot 10]
+8009ABFE 270F
+
+[Character 3 - Max Proficiency Slot 11]
+8009AC00 270F
+
+[Character 3 - Max Proficiency Slot 12]
+8009AC02 270F
+
+[Character 3 - Max Proficiency Slot 13]
+8009AC04 270F
+
+[Character 3 - Max Proficiency Slot 14]
+8009AC06 270F
+
+[Character 3 - Max Proficiency Slot 15]
+8009AC08 270F
+
+[Character 3 - Max Proficiency Slot 16]
+8009AC0A 270F
+
+[Character 3 - Max Proficiency Slot 17]
+8009AC0C 270F
+
+[Character 3 - Max Proficiency Slot 18]
+8009AC0E 270F
+
+[Character 3 - Max Proficiency Slot 19]
+8009AC10 270F
+
+[Character 3 - Max Proficiency Slot 2]
+8009ABEE 270F
+
+[Character 3 - Max Proficiency Slot 20]
+8009AC12 270F
+
+[Character 3 - Max Proficiency Slot 21]
+8009AC14 270F
+
+[Character 3 - Max Proficiency Slot 22]
+8009AC16 270F
+
+[Character 3 - Max Proficiency Slot 23]
+8009AC18 270F
+
+[Character 3 - Max Proficiency Slot 24]
+8009AC1A 270F
+
+[Character 3 - Max Proficiency Slot 3]
+8009ABF0 270F
+
+[Character 3 - Max Proficiency Slot 4]
+8009ABF2 270F
+
+[Character 3 - Max Proficiency Slot 5]
+8009ABF4 270F
+
+[Character 3 - Max Proficiency Slot 6]
+8009ABF6 270F
+
+[Character 3 - Max Proficiency Slot 7]
+8009ABF8 270F
+
+[Character 3 - Max Proficiency Slot 8]
+8009ABFA 270F
+
+[Character 3 - Max Proficiency Slot 9]
+8009ABFC 270F
+
+[999 SP Character 4]
+8009AC4A 03E7
+
+[Character 4 - Max Proficiency Slot 1]
+8009ACBC 270F
+
+[Character 4 - Max Proficiency Slot 10]
+8009ACCE 270F
+
+[Character 4 - Max Proficiency Slot 11]
+8009ACD0 270F
+
+[Character 4 - Max Proficiency Slot 12]
+8009ACD2 270F
+
+[Character 4 - Max Proficiency Slot 13]
+8009ACD4 270F
+
+[Character 4 - Max Proficiency Slot 14]
+8009ACD6 270F
+
+[Character 4 - Max Proficiency Slot 15]
+8009ACD8 270F
+
+[Character 4 - Max Proficiency Slot 16]
+8009ACDA 270F
+
+[Character 4 - Max Proficiency Slot 17]
+8009ACDC 270F
+
+[Character 4 - Max Proficiency Slot 18]
+8009ACDE 270F
+
+[Character 4 - Max Proficiency Slot 19]
+8009ACE0 270F
+
+[Character 4 - Max Proficiency Slot 2]
+8009ACBE 270F
+
+[Character 4 - Max Proficiency Slot 20]
+8009ACE2 270F
+
+[Character 4 - Max Proficiency Slot 21]
+8009ACE4 270F
+
+[Character 4 - Max Proficiency Slot 22]
+8009ACE6 270F
+
+[Character 4 - Max Proficiency Slot 23]
+8009ACE8 270F
+
+[Character 4 - Max Proficiency Slot 24]
+8009ACEA 270F
+
+[Character 4 - Max Proficiency Slot 3]
+8009ACC0 270F
+
+[Character 4 - Max Proficiency Slot 4]
+8009ACC2 270F
+
+[Character 4 - Max Proficiency Slot 5]
+8009ACC4 270F
+
+[Character 4 - Max Proficiency Slot 6]
+8009ACC6 270F
+
+[Character 4 - Max Proficiency Slot 7]
+8009ACC8 270F
+
+[Character 4 - Max Proficiency Slot 8]
+8009ACCA 270F
+
+[Character 4 - Max Proficiency Slot 9]
+8009ACCC 270F
+
+[999 SP Character 5]
+8009AD1A 03E7
+
+[Character 5 - Max Proficiency Slot 1]
+8009AD8C 270F
+
+[Character 5 - Max Proficiency Slot 10]
+8009AD9E 270F
+
+[Character 5 - Max Proficiency Slot 11]
+8009ADA0 270F
+
+[Character 5 - Max Proficiency Slot 12]
+8009ADA2 270F
+
+[Character 5 - Max Proficiency Slot 13]
+8009ADA4 270F
+
+[Character 5 - Max Proficiency Slot 14]
+8009ADA6 270F
+
+[Character 5 - Max Proficiency Slot 15]
+8009ADA8 270F
+
+[Character 5 - Max Proficiency Slot 16]
+8009ADAA 270F
+
+[Character 5 - Max Proficiency Slot 17]
+8009ADAC 270F
+
+[Character 5 - Max Proficiency Slot 18]
+8009ADAE 270F
+
+[Character 5 - Max Proficiency Slot 19]
+8009ADB0 270F
+
+[Character 5 - Max Proficiency Slot 2]
+8009AD8E 270F
+
+[Character 5 - Max Proficiency Slot 20]
+8009ADB2 270F
+
+[Character 5 - Max Proficiency Slot 21]
+8009ADB4 270F
+
+[Character 5 - Max Proficiency Slot 22]
+8009ADB6 270F
+
+[Character 5 - Max Proficiency Slot 23]
+8009ADB8 270F
+
+[Character 5 - Max Proficiency Slot 24]
+8009ADBA 270F
+
+[Character 5 - Max Proficiency Slot 3]
+8009AD90 270F
+
+[Character 5 - Max Proficiency Slot 4]
+8009AD92 270F
+
+[Character 5 - Max Proficiency Slot 5]
+8009AD94 270F
+
+[Character 5 - Max Proficiency Slot 6]
+8009AD96 270F
+
+[Character 5 - Max Proficiency Slot 7]
+8009AD98 270F
+
+[Character 5 - Max Proficiency Slot 8]
+8009AD9A 270F
+
+[Character 5 - Max Proficiency Slot 9]
+8009AD9C 270F
+
+[Enable Max Skill Level - Animal Training]
+3009BBE8 000A
+
+[Enable Max Skill Level - Animal Training (Alt)]
+3009BCB7 000A
+
+[Enable Max Skill Level - Animal Training (Alt 2)]
+3009BD88 000A
+
+[Enable Max Skill Level - Animal Training (Alt 3)]
+3009BE58 000A
+
+[Enable Max Skill Level - Animal Training (Alt 4)]
+3009BF28 000A
+
+[Enable Max Skill Level - Animal Training (Alt 5)]
+3009B978 000A
+
+[Enable Max Skill Level - Animal Training (Alt 6)]
+3009BA48 000A
+
+[Enable Max Skill Level - Animal Training (Alt 7)]
+3009BB18 000A
+
+[Enable Max Skill Level - Below the Belt]
+3009BBF5 000A
+
+[Enable Max Skill Level - Below the Belt (Alt)]
+3009BCC4 000A
+
+[Enable Max Skill Level - Below the Belt (Alt 2)]
+3009BD95 000A
+
+[Enable Max Skill Level - Below the Belt (Alt 3)]
+3009BE65 000A
+
+[Enable Max Skill Level - Below the Belt (Alt 4)]
+3009BF35 000A
+
+[Enable Max Skill Level - Below the Belt (Alt 5)]
+3009B985 000A
+
+[Enable Max Skill Level - Below the Belt (Alt 6)]
+3009BA55 000A
+
+[Enable Max Skill Level - Below the Belt (Alt 7)]
+3009BB25 000A
+
+[Enable Max Skill Level - Biology]
+3009BBE2 000A
+
+[Enable Max Skill Level - Biology (Alt)]
+3009BCB2 000A
+
+[Enable Max Skill Level - Biology (Alt 2)]
+3009BD82 000A
+
+[Enable Max Skill Level - Biology (Alt 3)]
+3009BE52 000A
+
+[Enable Max Skill Level - Biology (Alt 4)]
+3009BF22 000A
+
+[Enable Max Skill Level - Biology (Alt 5)]
+3009B972 000A
+
+[Enable Max Skill Level - Biology (Alt 6)]
+3009BA42 000A
+
+[Enable Max Skill Level - Biology (Alt 7)]
+3009BB12 000A
+
+[Enable Max Skill Level - Body Control]
+3009BBFC 000A
+
+[Enable Max Skill Level - Body Control (Alt)]
+3009BCCB 000A
+
+[Enable Max Skill Level - Body Control (Alt 2)]
+3009BD9C 000A
+
+[Enable Max Skill Level - Body Control (Alt 3)]
+3009BE6C 000A
+
+[Enable Max Skill Level - Body Control (Alt 4)]
+3009BF3C 000A
+
+[Enable Max Skill Level - Body Control (Alt 5)]
+3009B98C 000A
+
+[Enable Max Skill Level - Body Control (Alt 6)]
+3009BA5C 000A
+
+[Enable Max Skill Level - Body Control (Alt 7)]
+3009BB2C 000A
+
+[Enable Max Skill Level - Cancel]
+3009BBFF 000A
+
+[Enable Max Skill Level - Cancel (Alt)]
+3009BCCE 000A
+
+[Enable Max Skill Level - Cancel (Alt 2)]
+3009BD9F 000A
+
+[Enable Max Skill Level - Cancel (Alt 3)]
+3009BE6F 000A
+
+[Enable Max Skill Level - Cancel (Alt 4)]
+3009BF3F 000A
+
+[Enable Max Skill Level - Cancel (Alt 5)]
+3009B98F 000A
+
+[Enable Max Skill Level - Cancel (Alt 6)]
+3009BA5F 000A
+
+[Enable Max Skill Level - Cancel (Alt 7)]
+3009BB2F 000A
+
+[Enable Max Skill Level - Copying]
+3009BBF2 000A
+
+[Enable Max Skill Level - Copying (Alt)]
+3009BCC1 000A
+
+[Enable Max Skill Level - Copying (Alt 2)]
+3009BD92 000A
+
+[Enable Max Skill Level - Copying (Alt 3)]
+3009BE62 000A
+
+[Enable Max Skill Level - Copying (Alt 4)]
+3009BF32 000A
+
+[Enable Max Skill Level - Copying (Alt 5)]
+3009B982 000A
+
+[Enable Max Skill Level - Copying (Alt 6)]
+3009BA52 000A
+
+[Enable Max Skill Level - Copying (Alt 7)]
+3009BB22 000A
+
+[Enable Max Skill Level - Counterattack]
+3009BBF8 000A
+
+[Enable Max Skill Level - Counterattack (Alt)]
+3009BCC7 000A
+
+[Enable Max Skill Level - Counterattack (Alt 2)]
+3009BD98 000A
+
+[Enable Max Skill Level - Counterattack (Alt 3)]
+3009BE68 000A
+
+[Enable Max Skill Level - Counterattack (Alt 4)]
+3009BF38 000A
+
+[Enable Max Skill Level - Counterattack (Alt 5)]
+3009B988 000A
+
+[Enable Max Skill Level - Counterattack (Alt 6)]
+3009BA58 000A
+
+[Enable Max Skill Level - Counterattack (Alt 7)]
+3009BB28 000A
+
+[Enable Max Skill Level - Courage]
+3009BBF0 000A
+
+[Enable Max Skill Level - Courage (Alt)]
+3009BCBF 000A
+
+[Enable Max Skill Level - Courage (Alt 2)]
+3009BD90 000A
+
+[Enable Max Skill Level - Courage (Alt 3)]
+3009BE60 000A
+
+[Enable Max Skill Level - Courage (Alt 4)]
+3009BF30 000A
+
+[Enable Max Skill Level - Courage (Alt 5)]
+3009B980 000A
+
+[Enable Max Skill Level - Courage (Alt 6)]
+3009BA50 000A
+
+[Enable Max Skill Level - Courage (Alt 7)]
+3009BB20 000A
+
+[Enable Max Skill Level - Craft]
+3009BBDB 000A
+
+[Enable Max Skill Level - Craft (Alt)]
+3009BCAB 000A
+
+[Enable Max Skill Level - Craft (Alt 2)]
+3009BD7B 000A
+
+[Enable Max Skill Level - Craft (Alt 3)]
+3009BE4B 000A
+
+[Enable Max Skill Level - Craft (Alt 4)]
+3009BF1B 000A
+
+[Enable Max Skill Level - Craft (Alt 5)]
+3009B96B 000A
+
+[Enable Max Skill Level - Craft (Alt 6)]
+3009BA3B 000A
+
+[Enable Max Skill Level - Craft (Alt 7)]
+3009BB0B 000A
+
+[Enable Max Skill Level - Danger Sense]
+3009BBE1 000A
+
+[Enable Max Skill Level - Danger Sense (Alt)]
+3009BCB1 000A
+
+[Enable Max Skill Level - Danger Sense (Alt 2)]
+3009BD81 000A
+
+[Enable Max Skill Level - Danger Sense (Alt 3)]
+3009BE51 000A
+
+[Enable Max Skill Level - Danger Sense (Alt 4)]
+3009BF21 000A
+
+[Enable Max Skill Level - Danger Sense (Alt 5)]
+3009B971 000A
+
+[Enable Max Skill Level - Danger Sense (Alt 6)]
+3009BA41 000A
+
+[Enable Max Skill Level - Danger Sense (Alt 7)]
+3009BB11 000A
+
+[Enable Max Skill Level - Effort]
+3009BBDE 000A
+
+[Enable Max Skill Level - Effort (Alt)]
+3009BCAE 000A
+
+[Enable Max Skill Level - Effort (Alt 2)]
+3009BD7E 000A
+
+[Enable Max Skill Level - Effort (Alt 3)]
+3009BE4E 000A
+
+[Enable Max Skill Level - Effort (Alt 4)]
+3009BF1E 000A
+
+[Enable Max Skill Level - Effort (Alt 5)]
+3009B96E 000A
+
+[Enable Max Skill Level - Effort (Alt 6)]
+3009BA3E 000A
+
+[Enable Max Skill Level - Effort (Alt 7)]
+3009BB0E 000A
+
+[Enable Max Skill Level - Esthetic Sense]
+3009BBDC 000A
+
+[Enable Max Skill Level - Esthetic Sense (Alt)]
+3009BCAC 000A
+
+[Enable Max Skill Level - Esthetic Sense (Alt 2)]
+3009BD7C 000A
+
+[Enable Max Skill Level - Esthetic Sense (Alt 3)]
+3009BE4C 000A
+
+[Enable Max Skill Level - Esthetic Sense (Alt 4)]
+3009BF1C 000A
+
+[Enable Max Skill Level - Esthetic Sense (Alt 5)]
+3009B96C 000A
+
+[Enable Max Skill Level - Esthetic Sense (Alt 6)]
+3009BA3C 000A
+
+[Enable Max Skill Level - Esthetic Sense (Alt 7)]
+3009BB0C 000A
+
+[Enable Max Skill Level - Fairyology]
+3009BBEB 000A
+
+[Enable Max Skill Level - Fairyology (Alt)]
+3009BCBA 000A
+
+[Enable Max Skill Level - Fairyology (Alt 2)]
+3009BD8B 000A
+
+[Enable Max Skill Level - Fairyology (Alt 3)]
+3009BE5B 000A
+
+[Enable Max Skill Level - Fairyology (Alt 4)]
+3009BF2B 000A
+
+[Enable Max Skill Level - Fairyology (Alt 5)]
+3009B97B 000A
+
+[Enable Max Skill Level - Fairyology (Alt 6)]
+3009BA4B 000A
+
+[Enable Max Skill Level - Fairyology (Alt 7)]
+3009BB1B 000A
+
+[Enable Max Skill Level - Feint]
+3009BBF9 000A
+
+[Enable Max Skill Level - Feint (Alt)]
+3009BCC8 000A
+
+[Enable Max Skill Level - Feint (Alt 2)]
+3009BD99 000A
+
+[Enable Max Skill Level - Feint (Alt 3)]
+3009BE69 000A
+
+[Enable Max Skill Level - Feint (Alt 4)]
+3009BF39 000A
+
+[Enable Max Skill Level - Feint (Alt 5)]
+3009B989 000A
+
+[Enable Max Skill Level - Feint (Alt 6)]
+3009BA59 000A
+
+[Enable Max Skill Level - Feint (Alt 7)]
+3009BB29 000A
+
+[Enable Max Skill Level - Flip]
+3009BBF7 000A
+
+[Enable Max Skill Level - Flip (Alt)]
+3009BCC6 000A
+
+[Enable Max Skill Level - Flip (Alt 2)]
+3009BD97 000A
+
+[Enable Max Skill Level - Flip (Alt 3)]
+3009BE67 000A
+
+[Enable Max Skill Level - Flip (Alt 4)]
+3009BF37 000A
+
+[Enable Max Skill Level - Flip (Alt 5)]
+3009B987 000A
+
+[Enable Max Skill Level - Flip (Alt 6)]
+3009BA57 000A
+
+[Enable Max Skill Level - Flip (Alt 7)]
+3009BB27 000A
+
+[Enable Max Skill Level - Float]
+3009BC02 000A
+
+[Enable Max Skill Level - Float (Alt)]
+3009BCD1 000A
+
+[Enable Max Skill Level - Float (Alt 2)]
+3009BDA2 000A
+
+[Enable Max Skill Level - Float (Alt 3)]
+3009BE72 000A
+
+[Enable Max Skill Level - Float (Alt 4)]
+3009BF42 000A
+
+[Enable Max Skill Level - Float (Alt 5)]
+3009B992 000A
+
+[Enable Max Skill Level - Float (Alt 6)]
+3009BA62 000A
+
+[Enable Max Skill Level - Float (Alt 7)]
+3009BB32 000A
+
+[Enable Max Skill Level - Functionality]
+3009BBEF 000A
+
+[Enable Max Skill Level - Functionality (Alt)]
+3009BCBE 000A
+
+[Enable Max Skill Level - Functionality (Alt 2)]
+3009BD8F 000A
+
+[Enable Max Skill Level - Functionality (Alt 3)]
+3009BE5F 000A
+
+[Enable Max Skill Level - Functionality (Alt 4)]
+3009BF2F 000A
+
+[Enable Max Skill Level - Functionality (Alt 5)]
+3009B97F 000A
+
+[Enable Max Skill Level - Functionality (Alt 6)]
+3009BA4F 000A
+
+[Enable Max Skill Level - Functionality (Alt 7)]
+3009BB1F 000A
+
+[Enable Max Skill Level - Gale]
+3009BC00 000A
+
+[Enable Max Skill Level - Gale (Alt)]
+3009BCCF 000A
+
+[Enable Max Skill Level - Gale (Alt 2)]
+3009BDA0 000A
+
+[Enable Max Skill Level - Gale (Alt 3)]
+3009BE70 000A
+
+[Enable Max Skill Level - Gale (Alt 4)]
+3009BF40 000A
+
+[Enable Max Skill Level - Gale (Alt 5)]
+3009B990 000A
+
+[Enable Max Skill Level - Gale (Alt 6)]
+3009BA60 000A
+
+[Enable Max Skill Level - Gale (Alt 7)]
+3009BB30 000A
+
+[Enable Max Skill Level - Good Eye]
+3009BBE6 000A
+
+[Enable Max Skill Level - Good Eye (Alt)]
+3009BCB5 000A
+
+[Enable Max Skill Level - Good Eye (Alt 2)]
+3009BD86 000A
+
+[Enable Max Skill Level - Good Eye (Alt 3)]
+3009BE56 000A
+
+[Enable Max Skill Level - Good Eye (Alt 4)]
+3009BF26 000A
+
+[Enable Max Skill Level - Good Eye (Alt 5)]
+3009B976 000A
+
+[Enable Max Skill Level - Good Eye (Alt 6)]
+3009BA46 000A
+
+[Enable Max Skill Level - Good Eye (Alt 7)]
+3009BB16 000A
+
+[Enable Max Skill Level - Herbal Medicine]
+3009BBDA 000A
+
+[Enable Max Skill Level - Herbal Medicine (Alt)]
+3009BCAA 000A
+
+[Enable Max Skill Level - Herbal Medicine (Alt 2)]
+3009BD7A 000A
+
+[Enable Max Skill Level - Herbal Medicine (Alt 3)]
+3009BE4A 000A
+
+[Enable Max Skill Level - Herbal Medicine (Alt 4)]
+3009BF1A 000A
+
+[Enable Max Skill Level - Herbal Medicine (Alt 5)]
+3009B96A 000A
+
+[Enable Max Skill Level - Herbal Medicine (Alt 6)]
+3009BA3A 000A
+
+[Enable Max Skill Level - Herbal Medicine (Alt 7)]
+3009BB0A 000A
+
+[Enable Max Skill Level - Kitchen Knife]
+3009BBE4 000A
+
+[Enable Max Skill Level - Kitchen Knife (Alt)]
+3009BCB4 000A
+
+[Enable Max Skill Level - Kitchen Knife (Alt 2)]
+3009BD84 000A
+
+[Enable Max Skill Level - Kitchen Knife (Alt 3)]
+3009BE54 000A
+
+[Enable Max Skill Level - Kitchen Knife (Alt 4)]
+3009BF24 000A
+
+[Enable Max Skill Level - Kitchen Knife (Alt 5)]
+3009B974 000A
+
+[Enable Max Skill Level - Kitchen Knife (Alt 6)]
+3009BA44 000A
+
+[Enable Max Skill Level - Kitchen Knife (Alt 7)]
+3009BB14 000A
+
+[Enable Max Skill Level - Max SP]
+8009BB92 03E7
+
+[Enable Max Skill Level - Max SP (Alt)]
+8009BC62 03E7
+
+[Enable Max Skill Level - Max SP (Alt 2)]
+8009BD32 03E7
+
+[Enable Max Skill Level - Max SP (Alt 3)]
+8009BE02 03E7
+
+[Enable Max Skill Level - Max SP (Alt 4)]
+8009BED2 03E7
+
+[Enable Max Skill Level - Max SP (Alt 5)]
+8009B922 03E7
+
+[Enable Max Skill Level - Max SP (Alt 6)]
+8009B9F2 03E7
+
+[Enable Max Skill Level - Max SP (Alt 7)]
+8009BAC2 03E7
+
+[Enable Max Skill Level - Mech Knowledge]
+3009BBF3 000A
+
+[Enable Max Skill Level - Mech Knowledge (Alt)]
+3009BCC2 000A
+
+[Enable Max Skill Level - Mech Knowledge (Alt 2)]
+3009BD93 000A
+
+[Enable Max Skill Level - Mech Knowledge (Alt 3)]
+3009BE63 000A
+
+[Enable Max Skill Level - Mech Knowledge (Alt 4)]
+3009BF33 000A
+
+[Enable Max Skill Level - Mech Knowledge (Alt 5)]
+3009B983 000A
+
+[Enable Max Skill Level - Mech Knowledge (Alt 6)]
+3009BA53 000A
+
+[Enable Max Skill Level - Mech Knowledge (Alt 7)]
+3009BB23 000A
+
+[Enable Max Skill Level - Mech Operation]
+3009BBF4 000A
+
+[Enable Max Skill Level - Mech Operation (Alt)]
+3009BCC3 000A
+
+[Enable Max Skill Level - Mech Operation (Alt 2)]
+3009BD94 000A
+
+[Enable Max Skill Level - Mech Operation (Alt 3)]
+3009BE64 000A
+
+[Enable Max Skill Level - Mech Operation (Alt 4)]
+3009BF34 000A
+
+[Enable Max Skill Level - Mech Operation (Alt 5)]
+3009B984 000A
+
+[Enable Max Skill Level - Mech Operation (Alt 6)]
+3009BA54 000A
+
+[Enable Max Skill Level - Mech Operation (Alt 7)]
+3009BB24 000A
+
+[Enable Max Skill Level - Mental Science]
+3009BBE3 000A
+
+[Enable Max Skill Level - Mental Science (Alt)]
+3009BCB3 000A
+
+[Enable Max Skill Level - Mental Science (Alt 2)]
+3009BD83 000A
+
+[Enable Max Skill Level - Mental Science (Alt 3)]
+3009BE53 000A
+
+[Enable Max Skill Level - Mental Science (Alt 4)]
+3009BF23 000A
+
+[Enable Max Skill Level - Mental Science (Alt 5)]
+3009973B 000A
+
+[Enable Max Skill Level - Mental Science (Alt 6)]
+3009BA43 000A
+
+[Enable Max Skill Level - Mental Science (Alt 7)]
+3009BB13 000A
+
+[Enable Max Skill Level - Mental Training]
+3009BBFA 000A
+
+[Enable Max Skill Level - Mental Training (Alt)]
+3009BCC9 000A
+
+[Enable Max Skill Level - Mental Training (Alt 2)]
+3009BD9A 000A
+
+[Enable Max Skill Level - Mental Training (Alt 3)]
+3009BE6A 000A
+
+[Enable Max Skill Level - Mental Training (Alt 4)]
+3009BF3A 000A
+
+[Enable Max Skill Level - Mental Training (Alt 5)]
+3009B98A 000A
+
+[Enable Max Skill Level - Mental Training (Alt 6)]
+3009BA5A 000A
+
+[Enable Max Skill Level - Mental Training (Alt 7)]
+3009BB2A 000A
+
+[Enable Max Skill Level - Metal Casting]
+3009BBE9 000A
+
+[Enable Max Skill Level - Metal Casting (Alt)]
+3009BCB8 000A
+
+[Enable Max Skill Level - Metal Casting (Alt 2)]
+3009BD89 000A
+
+[Enable Max Skill Level - Metal Casting (Alt 3)]
+3009BE59 000A
+
+[Enable Max Skill Level - Metal Casting (Alt 4)]
+3009BF29 000A
+
+[Enable Max Skill Level - Metal Casting (Alt 5)]
+3009B979 000A
+
+[Enable Max Skill Level - Metal Casting (Alt 6)]
+3009BA49 000A
+
+[Enable Max Skill Level - Metal Casting (Alt 7)]
+3009BB19 000A
+
+[Enable Max Skill Level - Mineralogy]
+3009BBD9 000A
+
+[Enable Max Skill Level - Mineralogy (Alt)]
+3009BCA9 000A
+
+[Enable Max Skill Level - Mineralogy (Alt 2)]
+3009BD79 000A
+
+[Enable Max Skill Level - Mineralogy (Alt 3)]
+3009BE49 000A
+
+[Enable Max Skill Level - Mineralogy (Alt 4)]
+3009BF19 000A
+
+[Enable Max Skill Level - Mineralogy (Alt 5)]
+3009B069 000A
+
+[Enable Max Skill Level - Mineralogy (Alt 6)]
+3009BA39 000A
+
+[Enable Max Skill Level - Mineralogy (Alt 7)]
+3009BB09 000A
+
+[Enable Max Skill Level - Motormouth]
+3009BBFB 000A
+
+[Enable Max Skill Level - Motormouth (Alt)]
+3009BCCA 000A
+
+[Enable Max Skill Level - Motormouth (Alt 2)]
+3009BD9B 000A
+
+[Enable Max Skill Level - Motormouth (Alt 3)]
+3009BE6B 000A
+
+[Enable Max Skill Level - Motormouth (Alt 4)]
+3009BF3B 000A
+
+[Enable Max Skill Level - Motormouth (Alt 5)]
+3009B98B 000A
+
+[Enable Max Skill Level - Motormouth (Alt 6)]
+3009BA5B 000A
+
+[Enable Max Skill Level - Motormouth (Alt 7)]
+3009BB2B 000A
+
+[Enable Max Skill Level - Music Instruments]
+3009BBD7 000A
+
+[Enable Max Skill Level - Music Instruments (Alt)]
+3009BCA7 000A
+
+[Enable Max Skill Level - Music Instruments (Alt 2)]
+3009BD77 000A
+
+[Enable Max Skill Level - Music Instruments (Alt 3)]
+3009BE47 000A
+
+[Enable Max Skill Level - Music Instruments (Alt 4)]
+3009BF17 000A
+
+[Enable Max Skill Level - Music Instruments (Alt 5)]
+3009B967 000A
+
+[Enable Max Skill Level - Music Instruments (Alt 6)]
+3009BA37 000A
+
+[Enable Max Skill Level - Music Instruments (Alt 7)]
+3009BB07 000A
+
+[Enable Max Skill Level - Musical Notation]
+3009BBD6 000A
+
+[Enable Max Skill Level - Musical Notation (Alt)]
+3009BCA6 000A
+
+[Enable Max Skill Level - Musical Notation (Alt 2)]
+3009BD76 000A
+
+[Enable Max Skill Level - Musical Notation (Alt 3)]
+3009BE46 000A
+
+[Enable Max Skill Level - Musical Notation (Alt 4)]
+3009BF16 000A
+
+[Enable Max Skill Level - Musical Notation (Alt 5)]
+3009B966 000A
+
+[Enable Max Skill Level - Musical Notation (Alt 6)]
+3009BA36 000A
+
+[Enable Max Skill Level - Musical Notation (Alt 7)]
+3009BB06 000A
+
+[Enable Max Skill Level - Parry]
+3009BBFE 000A
+
+[Enable Max Skill Level - Parry (Alt)]
+3009BCCD 000A
+
+[Enable Max Skill Level - Parry (Alt 2)]
+3009BD9E 000A
+
+[Enable Max Skill Level - Parry (Alt 3)]
+3009BE6E 000A
+
+[Enable Max Skill Level - Parry (Alt 4)]
+3009BF3E 000A
+
+[Enable Max Skill Level - Parry (Alt 5)]
+3009B98E 000A
+
+[Enable Max Skill Level - Parry (Alt 6)]
+3009BA5E 000A
+
+[Enable Max Skill Level - Parry (Alt 7)]
+3009BB2E 000A
+
+[Enable Max Skill Level - Patience]
+3009BBE0 000A
+
+[Enable Max Skill Level - Patience (Alt)]
+3009BCB0 000A
+
+[Enable Max Skill Level - Patience (Alt 2)]
+3009BD80 000A
+
+[Enable Max Skill Level - Patience (Alt 3)]
+3009BE50 000A
+
+[Enable Max Skill Level - Patience (Alt 4)]
+3009BF20 000A
+
+[Enable Max Skill Level - Patience (Alt 5)]
+3009B970 000A
+
+[Enable Max Skill Level - Patience (Alt 6)]
+3009BA40 000A
+
+[Enable Max Skill Level - Patience (Alt 7)]
+3009BB10 000A
+
+[Enable Max Skill Level - Perseverance]
+3009BBDF 000A
+
+[Enable Max Skill Level - Perseverance (Alt)]
+3009BCAF 000A
+
+[Enable Max Skill Level - Perseverance (Alt 2)]
+3009BD7F 000A
+
+[Enable Max Skill Level - Perseverance (Alt 3)]
+3009BE4F 000A
+
+[Enable Max Skill Level - Perseverance (Alt 4)]
+3009BF1F 000A
+
+[Enable Max Skill Level - Perseverance (Alt 5)]
+3009B96F 000A
+
+[Enable Max Skill Level - Perseverance (Alt 6)]
+3009BA3F 000A
+
+[Enable Max Skill Level - Perseverance (Alt 7)]
+3009BB0F 000A
+
+[Enable Max Skill Level - Piety]
+3009BBED 000A
+
+[Enable Max Skill Level - Piety (Alt)]
+3009BCBC 000A
+
+[Enable Max Skill Level - Piety (Alt 2)]
+3009BD8D 000A
+
+[Enable Max Skill Level - Piety (Alt 3)]
+3009BE5D 000A
+
+[Enable Max Skill Level - Piety (Alt 4)]
+3009BF2D 000A
+
+[Enable Max Skill Level - Piety (Alt 5)]
+3009B97D 000A
+
+[Enable Max Skill Level - Piety (Alt 6)]
+3009BA4D 000A
+
+[Enable Max Skill Level - Piety (Alt 7)]
+3009BB1D 000A
+
+[Enable Max Skill Level - Playfulness]
+3009BBEE 000A
+
+[Enable Max Skill Level - Playfulness (Alt)]
+3009BCBD 000A
+
+[Enable Max Skill Level - Playfulness (Alt 2)]
+3009BD8E 000A
+
+[Enable Max Skill Level - Playfulness (Alt 3)]
+3009BE5E 000A
+
+[Enable Max Skill Level - Playfulness (Alt 4)]
+3009BF2E 000A
+
+[Enable Max Skill Level - Playfulness (Alt 5)]
+3009B97E 000A
+
+[Enable Max Skill Level - Playfulness (Alt 6)]
+3009BA4E 000A
+
+[Enable Max Skill Level - Playfulness (Alt 7)]
+3009BB1E 000A
+
+[Enable Max Skill Level - Poker Face]
+3009BBF1 000A
+
+[Enable Max Skill Level - Poker Face (Alt)]
+3009BCC0 000A
+
+[Enable Max Skill Level - Poker Face (Alt 2)]
+3009BD91 000A
+
+[Enable Max Skill Level - Poker Face (Alt 3)]
+3009BE61 000A
+
+[Enable Max Skill Level - Poker Face (Alt 4)]
+3009BF31 000A
+
+[Enable Max Skill Level - Poker Face (Alt 5)]
+3009B981 000A
+
+[Enable Max Skill Level - Poker Face (Alt 6)]
+3009BA51 000A
+
+[Enable Max Skill Level - Poker Face (Alt 7)]
+3009BB21 000A
+
+[Enable Max Skill Level - Provocation]
+3009BC01 000A
+
+[Enable Max Skill Level - Provocation (Alt)]
+3009BCD0 000A
+
+[Enable Max Skill Level - Provocation (Alt 2)]
+3009BDA1 000A
+
+[Enable Max Skill Level - Provocation (Alt 3)]
+3009BE71 000A
+
+[Enable Max Skill Level - Provocation (Alt 4)]
+3009BF41 000A
+
+[Enable Max Skill Level - Provocation (Alt 5)]
+3009B991 000A
+
+[Enable Max Skill Level - Provocation (Alt 6)]
+3009BA61 000A
+
+[Enable Max Skill Level - Provocation (Alt 7)]
+3009BB31 000A
+
+[Enable Max Skill Level - Radar]
+3009BBEC 000A
+
+[Enable Max Skill Level - Radar (Alt)]
+3009BCBB 000A
+
+[Enable Max Skill Level - Radar (Alt 2)]
+3009BD8C 000A
+
+[Enable Max Skill Level - Radar (Alt 3)]
+3009BE5C 000A
+
+[Enable Max Skill Level - Radar (Alt 4)]
+3009BF2C 000A
+
+[Enable Max Skill Level - Radar (Alt 5)]
+3009B97C 000A
+
+[Enable Max Skill Level - Radar (Alt 6)]
+3009BA4C 000A
+
+[Enable Max Skill Level - Radar (Alt 7)]
+3009BB1C 000A
+
+[Enable Max Skill Level - Recipe]
+3009BBE5 000A
+
+[Enable Max Skill Level - Recipe (Alt)]
+3009BD85 000A
+
+[Enable Max Skill Level - Recipe (Alt 2)]
+3009BE55 000A
+
+[Enable Max Skill Level - Recipe (Alt 3)]
+3009BF25 000A
+
+[Enable Max Skill Level - Recipe (Alt 4)]
+3009B975 000A
+
+[Enable Max Skill Level - Recipe (Alt 5)]
+3009BA45 000A
+
+[Enable Max Skill Level - Recipe (Alt 6)]
+3009BB15 000A
+
+[Enable Max Skill Level - Scientific Ability]
+3009BBEA 000A
+
+[Enable Max Skill Level - Scientific Ability (Alt)]
+3009BCB9 000A
+
+[Enable Max Skill Level - Scientific Ability (Alt 2)]
+3009BD8A 000A
+
+[Enable Max Skill Level - Scientific Ability (Alt 3)]
+3009BE5A 000A
+
+[Enable Max Skill Level - Scientific Ability (Alt 4)]
+3009BF2A 000A
+
+[Enable Max Skill Level - Scientific Ability (Alt 5)]
+3009B97A 000A
+
+[Enable Max Skill Level - Scientific Ability (Alt 6)]
+3009BA4A 000A
+
+[Enable Max Skill Level - Scientific Ability (Alt 7)]
+3009BB1A 000A
+
+[Enable Max Skill Level - Sketching]
+3009BBD5 000A
+
+[Enable Max Skill Level - Sketching (Alt)]
+3009BCA5 000A
+
+[Enable Max Skill Level - Sketching (Alt 2)]
+3009BD75 000A
+
+[Enable Max Skill Level - Sketching (Alt 3)]
+3009BE45 000A
+
+[Enable Max Skill Level - Sketching (Alt 4)]
+3009BF15 000A
+
+[Enable Max Skill Level - Sketching (Alt 5)]
+3009B965 000A
+
+[Enable Max Skill Level - Sketching (Alt 6)]
+3009BA35 000A
+
+[Enable Max Skill Level - Sketching (Alt 7)]
+3009BB05 000A
+
+[Enable Max Skill Level - Spirit Force]
+3009BBFD 000A
+
+[Enable Max Skill Level - Spirit Force (Alt)]
+3009BCCC 000A
+
+[Enable Max Skill Level - Spirit Force (Alt 2)]
+3009BD9D 000A
+
+[Enable Max Skill Level - Spirit Force (Alt 3)]
+3009BE6D 000A
+
+[Enable Max Skill Level - Spirit Force (Alt 4)]
+3009BF3D 000A
+
+[Enable Max Skill Level - Spirit Force (Alt 5)]
+3009B98D 000A
+
+[Enable Max Skill Level - Spirit Force (Alt 6)]
+3009BA5D 000A
+
+[Enable Max Skill Level - Spirit Force (Alt 7)]
+3009BB2D 000A
+
+[Enable Max Skill Level - Strong Blow]
+3009BBF6 000A
+
+[Enable Max Skill Level - Strong Blow (Alt)]
+3009BCC5 000A
+
+[Enable Max Skill Level - Strong Blow (Alt 2)]
+3009BD96 000A
+
+[Enable Max Skill Level - Strong Blow (Alt 3)]
+3009BE66 000A
+
+[Enable Max Skill Level - Strong Blow (Alt 4)]
+3009BF36 000A
+
+[Enable Max Skill Level - Strong Blow (Alt 5)]
+3009B986 000A
+
+[Enable Max Skill Level - Strong Blow (Alt 6)]
+3009BA56 000A
+
+[Enable Max Skill Level - Strong Blow (Alt 7)]
+3009BB26 000A
+
+[Enable Max Skill Level - Tool Knowledge]
+3009BBD8 000A
+
+[Enable Max Skill Level - Tool Knowledge (Alt)]
+3009BCA8 000A
+
+[Enable Max Skill Level - Tool Knowledge (Alt 2)]
+3009BD78 000A
+
+[Enable Max Skill Level - Tool Knowledge (Alt 3)]
+3009BE48 000A
+
+[Enable Max Skill Level - Tool Knowledge (Alt 4)]
+3009BF18 000A
+
+[Enable Max Skill Level - Tool Knowledge (Alt 5)]
+3009B968 000A
+
+[Enable Max Skill Level - Tool Knowledge (Alt 6)]
+3009BA38 000A
+
+[Enable Max Skill Level - Tool Knowledge (Alt 7)]
+3009BB08 000A
+
+[Enable Max Skill Level - Whistling]
+3009BBE7 000A
+
+[Enable Max Skill Level - Whistling (Alt)]
+3009BCB6 000A
+
+[Enable Max Skill Level - Whistling (Alt 2)]
+3009BD87 000A
+
+[Enable Max Skill Level - Whistling (Alt 3)]
+3009BE57 000A
+
+[Enable Max Skill Level - Whistling (Alt 4)]
+3009BF27 000A
+
+[Enable Max Skill Level - Whistling (Alt 5)]
+3009B977 000A
+
+[Enable Max Skill Level - Whistling (Alt 6)]
+3009BA47 000A
+
+[Enable Max Skill Level - Whistling (Alt 7)]
+3009BB17 000A
+
+[Enable Max Skill Level - Writing]
+3009BBDD 000A
+
+[Enable Max Skill Level - Writing (Alt)]
+3009BCAD 000A
+
+[Enable Max Skill Level - Writing (Alt 2)]
+3009BD7D 000A
+
+[Enable Max Skill Level - Writing (Alt 3)]
+3009BE4D 000A
+
+[Enable Max Skill Level - Writing (Alt 4)]
+3009BF1D 000A
+
+[Enable Max Skill Level - Writing (Alt 5)]
+3009B96D 000A
+
+[Enable Max Skill Level - Writing (Alt 6)]
+3009BA3D 000A
+
+[Enable Max Skill Level - Writing (Alt 7)]
+3009BB0D 000A
+
+[Ist Position Special Attack/Magic Max Proficiency - Slot 1]
+8009B994 03E7
+
+[Ist Position Special Attack/Magic Max Proficiency - Slot 2]
+8009AD04 03E7
+
+[Ist Position Special Attack/Magic Max Proficiency - Slot 3]
+8009AD02 03E7
+
+[Ist Position Special Attack/Magic Max Proficiency - Slot 4]
+8009ACFE 03E7
+
+[Ist Position Special Attack/Magic Max Proficiency - Slot 6]
+8009B9A6 03E7
+
+[Ist Position Special Attack/Magic Max Proficiency - Slot 7]
+8009B9A2 03E7
+
+[Ist Position Special Attack/Magic Max Proficiency - Slot 8]
+8009B9A0 03E7
+
+[Ist Position Special Attack/Magic Max Proficiency - Slot 9]
+8009B9A8 03E7
+
+[All Voices Enabled (1 of 2)]
+8009C138 FFFF
+8009C13A FFFF
+8009C13C FFFF
+8009C13E FFFF
+8009C140 FFFF
+8009C142 FFFF
+8009C144 FFFF
+8009C146 FFFF
+8009C148 FFFF
+8009C14A FFFF
+8009C14C FFFF
+8009C14E FFFF
+8009C150 FFFF
+8009C152 FFFF
+8009C154 FFFF
+8009C156 FFFF
+8009C158 FFFF
+8009C15A FFFF
+8009C15C FFFF
+8009C15E FFFF
+8009C160 FFFF
+8009C162 FFFF
+8009C164 FFFF
+8009C166 FFFF
+8009C168 FFFF
+8009C16A FFFF
+8009C16C FFFF
+8009C16E FFFF
+8009C170 FFFF
+8009C172 FFFF
+8009C174 FFFF
+8009C176 FFFF
+8009C178 FFFF
+8009C17A FFFF
+8009C17C FFFF
+8009C17E FFFF
+8009C180 FFFF
+8009C182 FFFF
+8009C184 FFFF
+8009C186 FFFF
+
+[All Voices Enabled (2 of 2)]
+8009C188 FFFF
+8009C18A FFFF
+8009C18C FFFF
+8009C18E FFFF
+8009C190 FFFF
+8009C192 FFFF
+8009C194 FFFF
+8009C196 FFFF
+8009C198 FFFF
+8009C19A FFFF
+8009C19C FFFF
+8009C19E FFFF
+8009C1A0 FFFF
+8009C1A2 FFFF
+8009C1A4 FFFF
+
+[All Voices Enabled (2 of 2) (Alt)]
+8009C1A6 FFFF
+8009C1A8 FFFF
+8009C1AA FFFF
+8009C1AC FFFF
+8009C1AE FFFF
+8009C1B0 FFFF
+8009C1B2 FFFF
+8009C1B4 FFFF
+8009C1B6 FFFF
+8009C1B8 FFFF
+8009C1BA FFFF
+8009C1BC FFFF
+8009C1BE FFFF
+8009C1C0 FFFF
+8009C1C2 FFFF
+8009C1C4 FFFF
+8009C1C6 FFFF
+8009C1C8 FFFF
+8009C1CA FFFF
+8009C1CC FFFF
+8009C1CE FFFF
+8009C1D0 FFFF
+8009C1D2 FFFF
+8009C1D4 FFFF
+8009C1D6 FFFF
+
+[Extra Menu Options/Debug]
+D00D3898 FFE8
+800D38AC 000C
+D00D3898 FFE8
+800D38AE 240C
+
+[Gain 1,000 Exp. Per Battle (All Characters)]
+D0086510 1021
+8008650C 03E8
+D0086510 1021
+8008650E 3404
+
+[Gain 10,000 Exp. Per Battle (All Characters)]
+D0086510 1021
+8008650C 2710
+D0086510 1021
+8008650E 3404
+
+[Gain 5,000 Exp. Per Battle (All Characters)]
+D0086510 1021
+8008650C 1388
+D0086510 1021
+8008650E 3404
+
+[Gain 50,000 Exp. Per Battle (All Characters)]
+D0086510 1021
+8008650C C350
+D0086510 1021
+8008650E 3404
+
+[Gain 500 Exp. Per Battle (All Characters)]
+D0086510 1021
+8008650C 01F4
+D0086510 1021
+8008650E 3404
+
+[Gain 65,535 Exp. Per Battle (All Characters)]
+D0086510 1021
+8008650C FFFF
+D0086510 1021
+8008650E 3404
+
+[Max Fol (Alt)]
+8009BFB0 C9FF
+8009BFB2 3B9A
+
+[No Random Battles]
+D002B54C 0001
+8009C440 0000
+D002B54C 0001
+8009C442 0000
+
+[Stat Modifiers - Infinite HP]
+8009AAFC 270F
+
+[Stat Modifiers - Infinite HP (Alt)]
+8009AB5C 270F
+
+[Stat Modifiers - Infinite HP (Alt 2)]
+8009ABBC 270F
+
+[Stat Modifiers - Infinite HP (Alt 3)]
+8009AC1C 270F
+
+[Stat Modifiers - Infinite HP (Alt 4)]
+8009AC7C 270F
+
+[Stat Modifiers - Infinite HP (Alt 5)]
+8009A9DC 270F
+
+[Stat Modifiers - Infinite HP (Alt 6)]
+8009AA3C 270F
+
+[Stat Modifiers - Infinite HP (Alt 7)]
+8009AA9C 270F
+
+[Stat Modifiers - Infinite MP]
+8009AB04 270F
+
+[Stat Modifiers - Infinite MP (Alt)]
+8009AB64 270F
+
+[Stat Modifiers - Infinite MP (Alt 2)]
+8009ABC4 270F
+
+[Stat Modifiers - Infinite MP (Alt 3)]
+8009AC24 270F
+
+[Stat Modifiers - Infinite MP (Alt 4)]
+8009AC84 270F
+
+[Stat Modifiers - Infinite MP (Alt 5)]
+8009A9E4 270F
+
+[Stat Modifiers - Infinite MP (Alt 6)]
+8009AA44 270F
+
+[Stat Modifiers - Infinite MP (Alt 7)]
+8009AAA4 270F
+
+[Stat Modifiers - Level 99]
+3009AB08 0063
+
+[Stat Modifiers - Level 99 (Alt)]
+3009AB68 0063
+
+[Stat Modifiers - Level 99 (Alt 2)]
+3009ABC8 0063
+
+[Stat Modifiers - Level 99 (Alt 3)]
+3009AC28 0063
+
+[Stat Modifiers - Level 99 (Alt 4)]
+3009AC88 0063
+
+[Stat Modifiers - Level 99 (Alt 5)]
+3009A9E8 0063
+
+[Stat Modifiers - Level 99 (Alt 6)]
+3009AA48 0063
+
+[Stat Modifiers - Level 99 (Alt 7)]
+3009AAA8 0063
+
+[Stat Modifiers - Max AGL]
+8009AB16 270F
+
+[Stat Modifiers - Max AGL (Alt)]
+8009AB76 270F
+
+[Stat Modifiers - Max AGL (Alt 2)]
+8009ABD6 270F
+
+[Stat Modifiers - Max AGL (Alt 3)]
+8009AC36 270F
+
+[Stat Modifiers - Max AGL (Alt 4)]
+8009AC96 270F
+
+[Stat Modifiers - Max AGL (Alt 5)]
+8009A9F6 270F
+
+[Stat Modifiers - Max AGL (Alt 6)]
+8009AAB6 270F
+
+[Stat Modifiers - Max CON]
+8009AB10 270F
+
+[Stat Modifiers - Max CON (Alt)]
+8009AB70 270F
+
+[Stat Modifiers - Max CON (Alt 2)]
+8009ABD0 270F
+
+[Stat Modifiers - Max CON (Alt 3)]
+8009AC30 270F
+
+[Stat Modifiers - Max CON (Alt 4)]
+8009AC90 270F
+
+[Stat Modifiers - Max CON (Alt 5)]
+8009A9F0 270F
+
+[Stat Modifiers - Max CON (Alt 6)]
+8009AAB0 270F
+
+[Stat Modifiers - Max DEX]
+8009AB7C 270F
+
+[Stat Modifiers - Max DEX (Alt)]
+8009ABDC 270F
+
+[Stat Modifiers - Max DEX (Alt 2)]
+8009AC3C 270F
+
+[Stat Modifiers - Max DEX (Alt 3)]
+8009AC9C 270F
+
+[Stat Modifiers - Max DEX (Alt 4)]
+8009A9FC 270F
+
+[Stat Modifiers - Max DEX (Alt 5)]
+8009AABC 270F
+
+[Stat Modifiers - Max GUTS]
+3009AB28 00FF
+
+[Stat Modifiers - Max GUTS (Alt)]
+3009AB88 00FF
+
+[Stat Modifiers - Max GUTS (Alt 2)]
+3009ABE8 00FF
+
+[Stat Modifiers - Max GUTS (Alt 3)]
+3009AC48 00FF
+
+[Stat Modifiers - Max GUTS (Alt 4)]
+3009ACA8 00FF
+
+[Stat Modifiers - Max GUTS (Alt 5)]
+3009AA08 00FF
+
+[Stat Modifiers - Max GUTS (Alt 6)]
+3009AA68 00FF
+
+[Stat Modifiers - Max GUTS (Alt 7)]
+3009AAC8 00FF
+
+[Stat Modifiers - Max HP]
+8009AAF4 270F
+
+[Stat Modifiers - Max HP (Alt)]
+8009AB54 270F
+
+[Stat Modifiers - Max HP (Alt 2)]
+8009ABB4 270F
+
+[Stat Modifiers - Max HP (Alt 3)]
+8009AC74 270F
+
+[Stat Modifiers - Max HP (Alt 4)]
+8009A9D4 270F
+
+[Stat Modifiers - Max HP (Alt 5)]
+8009AA34 270F
+
+[Stat Modifiers - Max HP (Alt 6)]
+8009AA94 270F
+
+[Stat Modifiers - Max INT]
+8009AB82 270F
+
+[Stat Modifiers - Max INT (Alt)]
+8009ABE2 270F
+
+[Stat Modifiers - Max INT (Alt 2)]
+8009AC42 270F
+
+[Stat Modifiers - Max INT (Alt 3)]
+8009ACA2 270F
+
+[Stat Modifiers - Max INT (Alt 4)]
+8009AAC2 270F
+
+[Stat Modifiers - Max Level After 1st Battle]
+8009AAF0 C9FF
+8009AAF2 3B9A
+
+[Stat Modifiers - Max Level After 1st Battle (Alt)]
+8009AB50 C9FF
+8009AB52 3B9A
+
+[Stat Modifiers - Max Level After 1st Battle (Alt 2)]
+8009ABB0 C9FF
+8009ABB2 3B9A
+
+[Stat Modifiers - Max Level After 1st Battle (Alt 3)]
+8009AC10 C9FF
+8009AC12 3B9A
+
+[Stat Modifiers - Max Level After 1st Battle (Alt 4)]
+8009AC70 C9FF
+8009AC72 3B9A
+
+[Stat Modifiers - Max Level After 1st Battle (Alt 5)]
+8009A9D0 C9FF
+8009A9D2 3B9A
+
+[Stat Modifiers - Max Level After 1st Battle (Alt 6)]
+8009AA30 C9FF
+8009AA32 3B9A
+
+[Stat Modifiers - Max Level After 1st Battle (Alt 7)]
+8009AA90 C9FF
+8009AA92 3B9A
+
+[Stat Modifiers - Max LUK]
+8009BB78 00FF
+
+[Stat Modifiers - Max LUK (Alt)]
+8009BC48 00FF
+
+[Stat Modifiers - Max LUK (Alt 2)]
+8009BD18 00FF
+
+[Stat Modifiers - Max LUK (Alt 3)]
+8009BDE8 00FF
+
+[Stat Modifiers - Max LUK (Alt 4)]
+8009BEB8 00FF
+
+[Stat Modifiers - Max LUK (Alt 5)]
+8009B908 00FF
+
+[Stat Modifiers - Max LUK (Alt 6)]
+8009B9D8 00FF
+
+[Stat Modifiers - Max LUK (Alt 7)]
+8009B9A8 00FF
+
+[Stat Modifiers - Max MP]
+8009AB00 270F
+
+[Stat Modifiers - Max MP (Alt)]
+8009AB60 270F
+
+[Stat Modifiers - Max MP (Alt 2)]
+8009ABC0 270F
+
+[Stat Modifiers - Max MP (Alt 3)]
+8009AC20 270F
+
+[Stat Modifiers - Max MP (Alt 4)]
+8009AC80 270F
+
+[Stat Modifiers - Max MP (Alt 5)]
+8009A9E0 270F
+
+[Stat Modifiers - Max MP (Alt 6)]
+8009AA40 270F
+
+[Stat Modifiers - Max MP (Alt 7)]
+8009AAA0 270F
+
+[Stat Modifiers - Max STM]
+8009BB7E 270F
+
+[Stat Modifiers - Max STM (Alt)]
+8009BC4E 270F
+
+[Stat Modifiers - Max STM (Alt 2)]
+8009BD1E 270F
+
+[Stat Modifiers - Max STM (Alt 3)]
+8009BDEE 270F
+
+[Stat Modifiers - Max STM (Alt 4)]
+8009BEBE 270F
+
+[Stat Modifiers - Max STM (Alt 5)]
+8009B90E 270F
+
+[Stat Modifiers - Max STM (Alt 6)]
+8009B9DE 270F
+
+[Stat Modifiers - Max STM (Alt 7)]
+8009B9AE 270F
+
+[Stat Modifiers - Max STR]
+8009AB0A 270F
+
+[Stat Modifiers - Max STR (Alt)]
+8009AB6A 270F
+
+[Stat Modifiers - Max STR (Alt 2)]
+8009ABCA 270F
+
+[Stat Modifiers - Max STR (Alt 3)]
+8009AC2A 270F
+
+[Stat Modifiers - Max STR (Alt 4)]
+8009AC8A 270F
+
+[Stat Modifiers - Max STR (Alt 5)]
+8009A9EA 270F
+
+[Stat Modifiers - Max STR (Alt 6)]
+8009AA4A 270F
+
+[Stat Modifiers - Max STR (Alt 7)]
+8009AAAA 270F
+
+[Always under influence of Orchestra 2]
+800A4198 0132
+300A419A 0032
+
+[Always under influence of Orchestra 3]
+800A4178 0132
+300A417A 0032
+
+[Have all Voices in collection]
+8009B1F0 FFFF
+8009B1F2 FFFF
+8009B1F4 FFFF
+8009B1F6 FFFF
+8009B1F8 FFFF
+8009B1FA FFFF
+8009B1FC FFFF
+8009B1FE FFFF
+8009B200 FFFF
+8009B202 FFFF
+8009B204 FFFF
+8009B206 FFFF
+8009B208 FFFF
+8009B20A FFFF
+8009B20C FFFF
+8009B20E FFFF
+8009B210 FFFF
+8009B212 FFFF
+8009B214 FFFF
+8009B216 FFFF
+8009B218 FFFF
+8009B21A FFFF
+8009B21C FFFF
+8009B21E FFFF
+8009B220 FFFF
+8009B222 FFFF
+8009B224 FFFF
+8009B226 FFFF
+8009B228 FFFF
+8009B22A FFFF
+8009B22C FFFF
+8009B22E FFFF
+8009B230 FFFF
+8009B232 FFFF
+8009B234 FFFF
+8009B236 FFFF
+8009B238 FFFF
+8009B23A FFFF
+8009B23C FFFF
+8009B23E FFFF
+8009B240 FFFF
+8009B242 FFFF
+8009B244 FFFF
+8009B246 FFFF
+8009B248 FFFF
+8009B24A FFFF
+8009B24C FFFF
+8009B24E FFFF
+8009B250 FFFF
+8009B252 FFFF
+8009B254 FFFF
+8009B256 FFFF
+8009B258 FFFF
+8009B25A FFFF
+8009B25C FFFF
+8009B25E FFFF
+8009B260 FFFF
+8009B262 FFFF
+8009B264 FFFF
+8009B266 FFFF
+8009B268 FFFF
+8009B26A FFFF
+8009B26C FFFF
+8009B26E FFFF
+8009B270 FFFF
+8009B272 FFFF
+8009B274 FFFF
+8009B276 FFFF
+8009B278 FFFF
+8009B27A FFFF
+8009B27C FFFF
+8009B27E FFFF
+8009B280 FFFF
+8009B282 FFFF
+8009B284 FFFF
+8009B286 FFFF
+8009B288 FFFF
+8009B28A FFFF
+8009B28C FFFF
+8009B28E FFFF

@@ -1,0 +1,62 @@
+# Hydro Thunder (SLUS-00847)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Hydro%20Thunder%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Drive Infinite Laps - Off (Press Select & R3) (ROM-Version 2.0 or higher required)]
+D0096672 FFFA
+3003B7D4 0001
+
+[Drive Infinite Laps - On (Press Select & L3) (ROM-Version 2.0 or higher required)]
+D0096672 FFFC
+3003B7D4 0000
+
+[Hypermode Background - Off (Press Select & L2) (ROM-Version 2.0 or higher required)]
+D0096672 FEFE
+300144DC 0002
+
+[Hypermode Background - On (Press Select & L1) (ROM-Version 2.0 or higher required)]
+D0096672 FBFE
+300144DC 0000
+
+[Hypermode Game - Off (Press Select & R2) (ROM-Version 2.0 or higher required)]
+D0096672 FDFE
+30077258 0003
+
+[Hypermode Game - On (Press Select & R1) (ROM-Version 2.0 or higher required)]
+D0096672 F7FE
+30077258 0000
+
+[Kangaroo-Mode - Off (Press R3 & R2) (ROM-Version 2.0 or higher required)]
+D0096672 FDFB
+30044DE4 0017
+
+[Kangaroo-Mode - On (Press R3 & R1) (ROM-Version 2.0 or higher required)]
+D0096672 F7FB
+30044DE4 0000
+
+[Moon Jump - Off (Press L3 & L2) (ROM-Version 2.0 or higher required)]
+D0096672 FEFD
+80044B44 FFBB
+
+[Moon Jump - On (Press L3 & L1) (ROM-Version 2.0 or higher required)]
+D0096672 FBFD
+80044B44 0000
+
+[Stopwatch 00:00:00 & Frozen Opponents - Off (Press R3 & L2) (ROM-Version 2.0 or higher required)]
+D0096672 FEFB
+300397FA 0082
+
+[Stopwatch 00:00:00 & Frozen Opponents - On (Press R3 & L1<br]
+D0096672 FBFB
+300397FA 0080
+
+[Top Speed Without Boost - Off (Press L3 & R2) (ROM-Version 2.0 or higher required)]
+D0096672 FDFD
+300454EC 0004
+
+[Top Speed Without Boost - On (Press L3 & R1) (ROM-Version 2.0 or higher required)]
+D0096672 F7FD
+300454EC 0000

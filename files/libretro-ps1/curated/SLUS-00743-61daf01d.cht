@@ -1,0 +1,15 @@
+# MonsterSeed (SLUS-00743)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MonsterSeed%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Slots - Enable Item Slots]
+301AD7A2 0040
+
+[Enable Slots - Enable Seed Slots]
+301AD7A0 0014
+
+[Enable Slots - Enable Solution Slots]
+301AD7A1 0014

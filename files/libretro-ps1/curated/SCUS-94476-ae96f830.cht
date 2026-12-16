@@ -1,0 +1,36 @@
+# Hot Shots Golf 2 (SCUS-94476, SCUS-94776)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Hot%20Shots%20Golf%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ball Goes in From Anywhere]
+8007FCE4 1D80
+8007FCE6 0C00
+80007600 8005
+80007602 3C03
+80007604 ABF4
+80007606 8463
+80007608 0002
+8000760A 3063
+8000760C 0002
+8000760E 1060
+80007610 FE80
+80007612 8C43
+80007614 1820
+80007616 02C0
+80007618 0008
+8000761A 03E0
+
+[Alternate Characters Player 3]
+30046792 0001
+
+[Alternate Characters Player 4]
+30046793 0001
+
+[Alternate Chraacters Player 1]
+30046790 0001
+
+[Alternate Chraacters Player 2]
+30046791 0001

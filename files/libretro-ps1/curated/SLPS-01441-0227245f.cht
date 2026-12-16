@@ -1,0 +1,10 @@
+# Bakusou Dekotora Densetsu - Otoko Ippiki Yume Kaidou (SLPS-01441)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bakusou%20Dekotora%20Densetsu%20-%20Otoko%20Ippiki%20Yume%20Kaidou%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Money]
+D008AA7E 0000
+8008AA7A 7FFF

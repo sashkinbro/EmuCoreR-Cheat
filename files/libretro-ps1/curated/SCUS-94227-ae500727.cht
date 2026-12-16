@@ -1,0 +1,35 @@
+# MediEvil (SCUS-94227)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MediEvil%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Get Items From Anywhere]
+80092442 2400
+800934F2 2400
+8009847E 2400
+
+[Moon Jump (ASM)]
+D00F1B1E FFFF
+80044772 1040
+D00F1B1E DFFF
+80044772 1000
+
+[Walk Through Walls 'Hold L1+R1' (ASM)]
+E00F192F 0005
+8003EDE6 1000
+E00F192F 0005
+8003799A 1000
+E00F192F 0005
+800379CA 1000
+E00F192F 0005
+8003858E 1000
+E00F192F 0000
+8003EDE6 1443
+E00F192F 0000
+8003799A 1040
+E00F192F 0000
+800379CA 1440
+E00F192F 0000
+8003858E 1440

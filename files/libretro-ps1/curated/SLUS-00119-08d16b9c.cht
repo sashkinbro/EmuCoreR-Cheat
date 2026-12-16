@@ -1,0 +1,97 @@
+# Die Hard Trilogy (SLUS-00119)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Die%20Hard%20Trilogy%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Die Hard - Co-ordinates Shown]
+301C06B6 0001
+
+[Die Hard - Fat Mode]
+301C06CA 0001
+
+[Die Hard - Infinite Bullets (Current Weapon)]
+801C9A92 000F
+
+[Die Hard - Infinite Flash Bang Grenades]
+801C9A96 000F
+
+[Die Hard - Infinite Grenades]
+801C9A98 000F
+
+[Die Hard - Infinite Smoke Grenades]
+801C9A94 000F
+
+[Die Hard - Infinite Time When Bomb is Triggered Level 1]
+D01CAA7E 0300
+801CAA7E 0315
+
+[Die Hard - Infinite Time When Bomb is Triggered Level 2 & 3]
+D01CAD4E 0300
+801CAD4E 0315
+
+[Die Hard - Infinite Time When Bomb is Triggered Level 4]
+D01CB186 0300
+801CB186 0315
+
+[Die Hard - Plants Screem When Shot]
+301C06D4 0001
+
+[Die Hard - Skeleton Mode]
+301C06D8 0001
+
+[Die Hard - Swap Forward And Backward]
+301C06D6 0001
+
+[Die Hard - Unlimited Shot Gun Ammo]
+301C06D0 0002
+
+[Die Hard - Villains Float Upwards When Shot]
+301C06CC 0001
+
+[Die Hard With A Vengeance - All Bomb Cars Die Instantly]
+D01D0A54 0004
+801D0A54 0000
+D01D1654 0004
+801D1654 0000
+D01D1A54 0004
+801D1A54 0000
+D01D1E54 0004
+801D1E54 0000
+D01D2254 0004
+801D2254 0000
+D01D2654 0004
+801D2654 0000
+
+[Die Hard With A Vengeance - Fat Mode]
+300112DA 0001
+
+[Die Hard With A Vengeance - Fergus Mode]
+800112DE 0001
+
+[Die Hard With A Vengeance - Roswell Mode (Use In Central Park Level)]
+300112EA 0001
+
+[Die Harder - Fat Mode]
+300112BC 0001
+
+[Die Harder - Fergus Mode (Look Alike)]
+300112C0 0001
+
+[Die Harder - Infinite Grenades]
+800B4C50 000F
+
+[Die Harder - Infinite Lives]
+D00B4AB0 0004
+800B4AB0 0005
+
+[Die Harder - Infinite Rockets]
+800B4AC0 000F
+
+[Die Harder - Map Editor]
+300112B0 0001
+
+[Die Harder - Skeleton Mode]
+300112BE 0001

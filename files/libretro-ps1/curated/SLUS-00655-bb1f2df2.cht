@@ -1,0 +1,168 @@
+# Sports Car GT (SLUS-00655)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Sports%20Car%20GT%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Have 3 Retries]
+300A17B9 0003
+
+[Enable Cours de Triumph (Dry)]
+300A17D7 0001
+
+[Enable Desert Speedway (Twilight)]
+300A17D3 0001
+
+[Enable Eiffel Tour (Dry)]
+300A17D8 0001
+
+[Enable Eiffel Tour (Rain)]
+300A17D9 0001
+
+[Enable Laguna Seca Raceway (Reverse)]
+300A17D6 0001
+
+[Enable Mosport Park (Rain)]
+300A17C9 0001
+
+[Enable Road Atlanta (Rain)]
+300A17CB 0001
+
+[Enable Road Atlanta (Reverse)]
+300A17CC 0001
+
+[Enable Sebring Int. Raceway (Night)]
+300A17CF 0001
+
+[Enable Sebring Int. Raceway (Rain)]
+300A17CE 0001
+
+[Enable Sebring Int. Short (Dry)]
+300A17D0 0001
+
+[Enable Sebring Int. Short (Night)]
+300A17D1 0001
+
+[Enable Sebring Int. Short (Rain)]
+300A17D2 0001
+
+[Enable Time Attack Mode]
+300A17B4 0009
+
+[Have All Classes]
+300A17B8 0004
+
+[Infinite Cash]
+800A17BC 0800
+800A17BE 2FAF
+
+[Start On 3rd Lap In Challenge Race]
+D009F684 0000
+8009F684 0002
+
+[Start On 3rd Lap In Normal Race]
+8009EA0C 0003
+D009FB34 0000
+8009FB34 0002
+
+[Time Is Always 0:00:00]
+8009F190 03F9
+
+[Cars in GT1 Class Cost $0 - Panoz GTR-1 Grand Touring #62]
+801FE700 0000
+801FE702 0000
+
+[Cars in GT1 Class Cost $0 - Porsche 911 GT1 Team Rohr #01]
+801FE86C 0000
+801FE86E 0000
+
+[Cars in GT2 Class Cost $0 - Callaway C12 Sport Touring #73]
+801FE498 0000
+801FE49A 0000
+
+[Cars in GT2 Class Cost $0 - Callaway C7 Grand Touring #72]
+801FE444 0000
+801FE446 0000
+
+[Cars in GT2 Class Cost $0 - Callaway C7 Grand Touring #74]
+801FE460 0000
+801FE462 0000
+
+[Cars in GT2 Class Cost $0 - Lister Storm Grand Touring #42]
+801FE4EC 0000
+801FE4EE 0000
+
+[Cars in GT2 Class Cost $0 - Lister Storm Grand Touring #43]
+801FE508 0000
+801FE50A 0000
+
+[Cars in GT2 Class Cost $0 - Mosler Raptor Grand Touring #19]
+801FE5CC 0000
+801FE5CE 0000
+
+[Cars in GT2 Class Cost $0 - Mosler Raptor Grand Touring #41]
+801FE5E8 0000
+801FE5EA 0000
+
+[Cars in GT2 Class Cost $0 - Vector M-12 Grand Touring #12]
+801FE9A0 0000
+801FE9A2 0000
+
+[Cars in GT2 Class Cost $0 - Vector M-12 Grand Touring #90]
+801FE984 0000
+801FE986 0000
+
+[Cars in GT3 Class Cost $0 - BMW M3 Grand Touring #16]
+801FE3F0 0000
+
+[Cars in GT3 Class Cost $0 - BMW M3 Grand Touring #18]
+801FE3D4 0000
+
+[Cars in GT3 Class Cost $0 - Porsche 911 Grand Touring #03]
+801FE7C4 0000
+801FE7C6 0000
+
+[Cars in GT3 Class Cost $0 - Porsche 911 Grand Touring #44]
+801FE7E0 0000
+801FE7E2 0000
+
+[Cars in GT3 Class Cost $0 - Saleen SR Grand Touring #29]
+801FE914 0000
+
+[Cars in GT3 Class Cost $0 - Saleen SR Grand Touring #76]
+801FE8F8 0000
+
+[Cars in GT3 Class Cost $0 - Vector M-12 Sport Touring #14]
+801FE94C 0000
+801FE94E 0000
+
+[Cars in GT3 Class Cost $0 - Vector M-12 Sport Touring #7]
+801FE968 0000
+801FE96A 0000
+
+[Cars in GTQ Class Cost $0 - BMW M3 Sport Touring #11]
+801FE39C 0000
+
+[Cars in GTQ Class Cost $0 - BMW M3 Sport Touring #17]
+801FE3B8 0000
+
+[Cars in GTQ Class Cost $0 - Panoz Esperante Grand Touring #22]
+801FE6C8 0000
+801FE6CA 0000
+
+[Cars in GTQ Class Cost $0 - Panoz Esperante Grand Touring #24]
+801FE6E4 0000
+801FE6E6 0000
+
+[Cars in GTQ Class Cost $0 - Porsche 911 Sport Touring #20]
+801FE7A8 0000
+
+[Cars in GTQ Class Cost $0 - Porsche 911 Sport Touring #23]
+801FE78C 0000
+
+[Cars in GTQ Class Cost $0 - Saleen S281 Sport Touring #12]
+801FE8DC 0000
+
+[Cars in GTQ Class Cost $0 - Saleen S281 Sport Touring #37]
+801FE8C0 0000

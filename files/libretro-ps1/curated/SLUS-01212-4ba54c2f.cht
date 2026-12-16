@@ -1,0 +1,23 @@
+# Metal Slug X (SLUS-01212)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Metal%20Slug%20X%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit Anywhere]
+8003A984 0000
+800852D8 FF00
+800852DA FF00
+800852DC 7F00
+800852DE 7F00
+800401F4 0000
+800401F6 3404
+80085700 FF00
+80085702 FF00
+80085704 7F00
+80085706 7F00
+80085870 FF00
+80085872 FF00
+80085874 7F00
+80085876 7F00

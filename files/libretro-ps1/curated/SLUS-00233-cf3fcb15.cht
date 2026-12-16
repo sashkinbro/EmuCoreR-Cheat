@@ -1,0 +1,38 @@
+# Bust-A-Move 2 - Arcade Edition (SLUS-00233)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bust-A-Move%202%20-%20Arcade%20Edition%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P2 Gets No Bubbles From P1]
+80146380 0000
+
+[P2 Always Gets Bubbles From P1]
+80146380 0006
+
+[P1 Gets No Bubbles From P2]
+80143EB0 0000
+
+[Arrow Aimer Is Always Off]
+80152DBC 0000
+
+[P1 Always Gets Bubbles From P2]
+80143EB0 0006
+
+[Time Is Always 00.00.58]
+80141FE6 0022
+8014209C 0022
+80144044 0022
+801441F4 0473
+80146486 0071
+801472B4 0071
+801475F0 0071
+80148254 0071
+8014A4E8 0071
+
+[Sound Is In Stereo]
+80148594 0000
+
+[Sound Is In Monaural]
+80148594 0001

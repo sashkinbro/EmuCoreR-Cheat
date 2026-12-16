@@ -1,0 +1,28 @@
+# Agent Armstrong - Himitsu Shirei Daisakusen (SLPS-01073)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Agent%20Armstrong%20-%20Himitsu%20Shirei%20Daisakusen%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Ammo]
+8013BAEA 0074
+801187AA 0074
+
+[Infinite Energy And All Weapon Available]
+800D2010 0001
+
+[Infinite Fire/Bullet]
+80118738 000F
+
+[Infinite Grenades]
+8013BA60 0003
+
+[Infinite Health]
+800A3AD0 0000
+800A3AD2 0000
+
+[Mission Select Option (Hold R2 + Select)]
+D00D2230 0102
+800D2092 0001
+800D2010 0001

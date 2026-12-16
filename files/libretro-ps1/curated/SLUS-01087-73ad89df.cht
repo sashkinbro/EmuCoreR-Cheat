@@ -1,0 +1,80 @@
+# Resident Evil - Survivor (SLUS-01087)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Resident%20Evil%20-%20Survivor%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit anywhere (ASM)]
+800703B6 2400
+8007046A 2400
+
+[Infinite ammo for all weapons with no reload (ASM)]
+8006FDC2 2400
+
+[Remove Firing Speed Cap + Turbo Fire]
+80077D4C 0000
+80077D4E 3402
+E00B3CC4 0028
+300B3CC4 0008
+
+[Restore and Enable debug menu (Hold R1 in menu and press directionals to choose stage)]
+D006C530 4BFD
+8006C536 2404
+D006DE48 FFE8
+8006DE5C 2DEC
+D006DE48 FFE8
+8006DE5E 9062
+D006DE48 FFE8
+8006DE60 0004
+D006DE48 FFE8
+8006DE62 1440
+D006DE48 FFE8
+8006DE64 0007
+D006DE48 FFE8
+8006DE66 2401
+D006DE48 FFE8
+8006DE68 2DB8
+D006DE48 FFE8
+8006DE6A AC61
+D006DE48 FFE8
+8006DE6C FFFD
+D006DE48 FFE8
+8006DE6E 2421
+D006DE48 FFE8
+8006DE70 2D9C
+D006DE48 FFE8
+8006DE72 AC61
+D006DE48 FFE8
+8006DE74 2DF4
+D006DE48 FFE8
+8006DE76 9063
+D006D58E 2402
+8006D594 0000
+D006D58E 2402
+8006D596 0000
+D006D58E 2402
+8006D59C 0000
+D006D58E 2402
+8006D59E 0000
+
+[Status always fine]
+300A8587 0000
+
+[Take control over demo mode (Gameshark)]
+D007159A 1200
+8007159A 1000
+D007F17E 1440
+8007F17E 1000
+D0070FCA 1062
+80070FCA 2400
+
+[Walk Through Walls + Enemies (Hold L2+R2) (ASM)]
+D00B3CC4 0003
+8007C9DA 1000
+D00B3CC4 0000
+8007C9DA 1240
+D00B3CC4 0003
+800820AA 1000
+D00B3CC4 0000
+800820AA 1A00

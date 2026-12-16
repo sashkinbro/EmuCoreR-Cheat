@@ -1,0 +1,19 @@
+# Lost World, The - Jurassic Park (SLUS-00515)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Lost%20World%2C%20The%20-%20Jurassic%20Park%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Lives (BPC)]
+80015FE4 0000
+80015FE6 0000
+
+[Hunter Level - FAKE Infinite Lives]
+800582AA 0701
+
+[Raptor Level - FAKE Infinite Lives]
+80057312 0701
+
+[T-Rex Level - FAKE Infinite Lives]
+80059C4A 0701

@@ -1,0 +1,247 @@
+# Gran Turismo (SCUS-94194)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gran%20Turismo%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[60fps (In-Race)]
+D00B6348 0002
+300B6348 0001
+
+[All Manufacturers Unlocked (2 Player Battle - Player 1)]
+D004E368 0006
+3004E368 000A
+
+[All Manufacturers Unlocked (2 Player Battle - Player 2)]
+D004E378 0006
+3004E378 000A
+
+[All Manufacturers Unlocked (Single Race & Time Trial)]
+D004E204 0006
+3004E204 000A
+
+[Autumn Ring Unlocked]
+D004E294 0042
+3004E294 0002
+
+[Deep Forest Unlocked]
+D004E2A0 0042
+3004E2A0 0002
+
+[Display Debug Info]
+D008BBDC 3A56
+3008FC28 0001
+
+[Grand Valley Unlocked]
+D004E2B8 0042
+3004E2B8 0002
+
+[Idiot A.I.]
+D00541C0 000F
+800541C2 1000
+
+[Press up on D-pad to go up!]
+D00C0BA2 FFEF
+800B6928 8000
+
+[Special Stage Route 5 Unlocked]
+D004E2AC 0042
+3004E2AC 0002
+
+[Super NOS R2+X (Revised)]
+D00C0BA2 BDFF
+300B6F6E 0010
+D00C0BA2 BDFF
+300B6F72 0010
+
+[A-Class License Gold - Test 1]
+3009E44C 0003
+
+[A-Class License Gold - Test 2]
+3009E44D 0003
+
+[A-Class License Gold - Test 3]
+3009E44E 0003
+
+[A-Class License Gold - Test 4]
+3009E44F 0003
+
+[A-Class License Gold - Test 5]
+3009E450 0003
+
+[A-Class License Gold - Test 6]
+3009E451 0003
+
+[A-Class License Gold - Test 7]
+3009E452 0003
+
+[A-Class License Gold - Test 8]
+3009E453 0003
+
+[Autumn Ring - A]
+30081798 0004
+
+[Autumn Ring - B]
+30081799 0004
+
+[Autumn Ring - C]
+3008179A 0004
+
+[B-Class License Gold - Test 1]
+3009E444 0003
+
+[B-Class License Gold - Test 2]
+3009E445 0003
+
+[B-Class License Gold - Test 3]
+3009E446 0003
+
+[B-Class License Gold - Test 4]
+3009E447 0003
+
+[B-Class License Gold - Test 5]
+3009E448 0003
+
+[B-Class License Gold - Test 6]
+3009E449 0003
+
+[B-Class License Gold - Test 7]
+3009E44A 0003
+
+[B-Class License Gold - Test 8]
+3009E44B 0003
+
+[Clubman Stage 5 - A]
+30081794 0004
+
+[Clubman Stage 5 - B]
+30081795 0004
+
+[Clubman Stage 5 - C]
+30081796 0004
+
+[Deep Forest - A]
+3008179C 0004
+
+[Deep Forest - B]
+3008179D 0004
+
+[Deep Forest - C]
+3008179E 0004
+
+[Garage - Have 100 Cars of Your Choice! - Set 1 - Do Not Change Must be Used!]
+8007DAE8 0064
+8009B90A 0064
+
+[Grand Valley - A]
+30081790 0004
+
+[Grand Valley - B]
+30081791 0004
+
+[Grand Valley - C]
+30081792 0004
+
+[Grand Valley Speedway - A]
+300817A4 0004
+
+[Grand Valley Speedway - B]
+300817A5 0004
+
+[Grand Valley Speedway - C]
+300817A6 0004
+
+[High Speed Ring - A]
+30081788 0004
+
+[High Speed Ring - B]
+30081789 0004
+
+[High Speed Ring - C]
+3008178A 0004
+
+[International A-Class License Gold - Test 1]
+3009E454 0003
+
+[International A-Class License Gold - Test 2]
+3009E455 0003
+
+[International A-Class License Gold - Test 3]
+3009E456 0003
+
+[International A-Class License Gold - Test 4]
+3009E457 0003
+
+[International A-Class License Gold - Test 5]
+3009E458 0003
+
+[International A-Class License Gold - Test 6]
+3009E459 0003
+
+[International A-Class License Gold - Test 7]
+3009E45A 0003
+
+[International A-Class License Gold - Test 8]
+3009E45B 0003
+
+[Megaspeed Race - Extra Spot Race Money]
+D0091100 01F4
+80091100 03E8
+D0091104 03E8
+80091104 1388
+D0091124 01F4
+80091124 03E8
+D0091128 03E8
+80091128 1388
+D0091148 01F4
+80091148 03E8
+D009114C 03E8
+8009114C 1388
+D009116C 01F4
+8009116C 03E8
+D0091170 03E8
+80091170 1388
+D0091190 01F4
+80091190 03E8
+D0091194 03E8
+80091194 1388
+
+[Megaspeed Race - Reset Timer Instantly]
+D0093DBC 3A98
+80093DBC 0000
+
+[Megaspeed Race - Start With $999,000,000+]
+D0011840 FFE8
+80011844 3B9A
+D0011840 FFE8
+80011846 3C04
+
+[Cruise Control]
+D00B6F48 0600
+300B6F48 0001
+D00B6F48 0100
+300B6F48 0001
+
+[Simulation Mode - 1 Billion Dollars]
+8009B8F4 CA00
+8009B8F6 3B9A
+
+[SS R5 - A]
+300817A0 0004
+
+[SS R5 - B]
+300817A1 0004
+
+[SS R5 - C]
+300817A2 0004
+
+[Trial Mountain - A]
+3008178C 0004
+
+[Trial Mountain - B]
+3008178D 0004
+
+[Trial Mountain - C]
+3008178E 0004

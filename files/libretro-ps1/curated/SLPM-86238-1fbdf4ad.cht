@@ -1,0 +1,13 @@
+# SuperLite 1500 Series - Lode Runner - The Legend Returns (SLPM-86238)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/SuperLite%201500%20Series%20-%20Lode%20Runner%20-%20The%20Legend%20Returns%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Take 1 unit of gold to unlock the exit]
+8001A678 0000
+8001A67A 2403
+
+[The game moves with you]
+300B45C8 0001

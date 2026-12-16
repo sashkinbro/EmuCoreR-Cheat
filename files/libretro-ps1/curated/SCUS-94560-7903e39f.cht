@@ -1,0 +1,40 @@
+# Twisted Metal 4 (SCUS-94560)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Twisted%20Metal%204%20%28USA%2C%20Canada%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Dithering Off]
+D007D968 12C8
+8005A2DC 0000
+
+[Freeze Attacks Cannot Freeze (ASM)]
+D01AD234 0078
+801AD234 0000
+
+[HACK SPEED ASM]
+8001A81C 0002
+
+[Minimun Drawing Area All Players]
+8001EB1C 0000
+8001EEE2 1200
+
+[Refresh Gameplay Priority]
+D007D968 12C8
+8007D998 0001
+
+[SELECT (0) ENEMIES ENABLE]
+D007D968 12C8
+8004ED00 0001
+
+[Unlock All Cars]
+D007D968 12C8
+8007D95C 1000
+
+[Unlock Worlds ASM]
+8003893C 0000
+
+[Win Game Deathmatch (SELECT+L1+R1)]
+D005967E F3FE
+8005A708 0000

@@ -1,0 +1,42 @@
+# Rising Zan - The Samurai Gunman (SLUS-00829)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rising%20Zan%20-%20The%20Samurai%20Gunman%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Health - 1st Impact (Alt)]
+D00895CA FFFF
+800F2988 0064
+
+[Health - 2nd Impact (Alt)]
+D00895CA FFFF
+800EA478 0064
+
+[Health - 3rd Impact (Alt)]
+D00895CA FFFF
+800F0E48 0064
+
+[Health - 4th Impact (Alt)]
+D00895CA FFFF
+800F09B8 0064
+
+[Health - 5th Impact (Alt)]
+D00895CA FFFF
+800FCD38 0064
+
+[Health - 6th Impact (Alt)]
+D00895CA FFFF
+800F3F58 0064
+
+[Health - 7th Impact (Alt)]
+D00895CA FFFF
+800F9208 0064
+
+[Health - 8th Impact (Alt)]
+D00895CA FFFF
+800F8148 0064
+
+[Health - Final Impact (Alt)]
+D00895CA FFFF
+800E9A88 0064

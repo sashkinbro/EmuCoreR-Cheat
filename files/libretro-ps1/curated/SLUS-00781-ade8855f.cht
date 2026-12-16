@@ -1,0 +1,20 @@
+# Small Soldiers (SLUS-00781)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Small%20Soldiers%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Health (All Levels)]
+D0052B7A 8E22
+80052B7C 0C03
+D0052B7A 8E22
+80052B7E 0003
+D0052B7A 8E22
+80052B84 0144
+D0052B7A 8E22
+80052B86 2408
+D0052B7A 8E22
+80052BF0 006B
+D0052B7A 8E22
+80052BF2 1028

@@ -1,0 +1,322 @@
+# Advanced Dungeons & Dragons - Iron & Blood - Warriors of Ravenloft (SLUS-00378)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Advanced%20Dungeons%20%26%20Dragons%20-%20Iron%20%26%20Blood%20-%20Warriors%20of%20Ravenloft%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Press L1 For Minion of Chaos P1]
+D002985C 0004
+80029A9E 0010
+
+[Press L2 For Minion of Order P1]
+D002985C 0001
+80029A9E 0011
+
+[Press R1 For Lord of Chaos P1]
+D002985C 0008
+80029A9E 0012
+
+[Press R2 For Strahd P1]
+D002985C 0002
+80029A9E 0013
+
+[Infinite Health P2 - Ardrus]
+800339F8 00C8
+
+[Infinite Health P2 - Balok]
+80033A2A 00C8
+
+[Infinite Health P2 - Balthazaar]
+80033A16 00C8
+
+[Infinite Health P2 - Darius]
+800339BC 00C8
+
+[Infinite Health P2 - Erland]
+800339B2 00C8
+
+[Infinite Health P2 - Ignatius Max]
+800339D0 00C8
+
+[Infinite Health P2 - Kaurik]
+80033A20 00C8
+
+[Infinite Health P2 - Lord of Chaos]
+80033A52 00C8
+
+[Infinite Health P2 - Luthor]
+800339A8 00C8
+
+[Infinite Health P2 - Minion of Chaos]
+80033A3E 00C8
+
+[Infinite Health P2 - Minion of Order]
+80033A48 00C8
+
+[Infinite Health P2 - Nym Pymplee]
+80033A0C 00C8
+
+[Infinite Health P2 - Red Cloud]
+800339E4 00C8
+
+[Infinite Health P2 - Sasha]
+80033A02 00C8
+
+[Infinite Health P2 - Shinesta]
+800339DA 00C8
+
+[Infinite Health P2 - Stellerex]
+80033A34 00C8
+
+[Infinite Health P2 - Strahd]
+80033A5C 00C8
+
+[Infinite Health P2 - Torgo]
+8003399E 00C8
+
+[Infinite Health P2 - Urgo]
+800339EE 00C8
+
+[Infinite Health P2 - Xenobia]
+800339C6 00C8
+
+[Infinite Lives P1 - Ardrus]
+80033936 0004
+
+[Infinite Lives P1 - Balok]
+80033968 0004
+
+[Infinite Lives P1 - Balthazaar]
+80033954 0004
+
+[Infinite Lives P1 - Darius]
+800338FA 0004
+
+[Infinite Lives P1 - Erland]
+800338F0 0004
+
+[Infinite Lives P1 - Ignatius Max]
+8003390E 0004
+
+[Infinite Lives P1 - Kaurik]
+8003395E 0004
+
+[Infinite Lives P1 - Lord of Chaos]
+80033990 0004
+
+[Infinite Lives P1 - Luthor]
+800338E6 0004
+
+[Infinite Lives P1 - Minion of Chaos]
+8003397C 0004
+
+[Infinite Lives P1 - Minion of Order]
+80033986 0004
+
+[Infinite Lives P1 - Nym Pymplee]
+8003394A 0004
+
+[Infinite Lives P1 - Red Cloud]
+80033922 0004
+
+[Infinite Lives P1 - Sasha]
+80033940 0004
+
+[Infinite Lives P1 - Shinesta]
+80033918 0004
+
+[Infinite Lives P1 - Stellerex]
+80033972 0004
+
+[Infinite Lives P1 - Strahd]
+8003399A 0004
+
+[Infinite Lives P1 - Torgo]
+800338DC 0004
+
+[Infinite Lives P1 - Urgo]
+8003392C 0004
+
+[Infinite Lives P1 - Xenobia]
+80033904 0004
+
+[Infinite Lives P2 - Ardrus]
+800339FE 0004
+
+[Infinite Lives P2 - Balok]
+80033A30 0004
+
+[Infinite Lives P2 - Balthazaar]
+80033A1C 0004
+
+[Infinite Lives P2 - Darius]
+800339C2 0004
+
+[Infinite Lives P2 - Erland]
+800339B8 0004
+
+[Infinite Lives P2 - Ignatius Max]
+800339D6 0004
+
+[Infinite Lives P2 - Kaurik]
+80033A26 0004
+
+[Infinite Lives P2 - Lord of Chaos]
+80033A58 0004
+
+[Infinite Lives P2 - Luthor]
+800339AE 0004
+
+[Infinite Lives P2 - Minion of Chaos]
+80033A44 0004
+
+[Infinite Lives P2 - Minion of Order]
+80033A4E 0004
+
+[Infinite Lives P2 - Nym Pymplee]
+80033A12 0004
+
+[Infinite Lives P2 - Red Cloud]
+800339EA 0004
+
+[Infinite Lives P2 - Sasha]
+80033A08 0004
+
+[Infinite Lives P2 - Shinesta]
+800339E0 0004
+
+[Infinite Lives P2 - Stellerex]
+80033A3A 0004
+
+[Infinite Lives P2 - Strahd]
+80033A62 0004
+
+[Infinite Lives P2 - Torgo]
+800339A4 0004
+
+[Infinite Lives P2 - Urgo]
+800339F4 0004
+
+[Infinite Lives P2 - Xenobia]
+800339CC 0004
+
+[Infinite Magic P1 - Ardrus]
+80033932 0400
+
+[Infinite Magic P1 - Balok]
+80033964 0400
+
+[Infinite Magic P1 - Balthazaar]
+80033950 0400
+
+[Infinite Magic P1 - Darius]
+800338F6 0400
+
+[Infinite Magic P1 - Erland]
+800338EC 0400
+
+[Infinite Magic P1 - Ignatius Max]
+8003390A 0400
+
+[Infinite Magic P1 - Kaurik]
+8003395A 0400
+
+[Infinite Magic P1 - Lord of Chaos]
+8003398C 0400
+
+[Infinite Magic P1 - Luthor]
+800338E2 0400
+
+[Infinite Magic P1 - Minion of Chaos]
+80033978 0400
+
+[Infinite Magic P1 - Minion of Order]
+80033982 0400
+
+[Infinite Magic P1 - Nym Pymplee]
+80033946 0400
+
+[Infinite Magic P1 - Red Cloud]
+8003391E 0400
+
+[Infinite Magic P1 - Sasha]
+8003393C 0400
+
+[Infinite Magic P1 - Shinesta]
+80033914 0400
+
+[Infinite Magic P1 - Stellerex]
+8003396E 0400
+
+[Infinite Magic P1 - Strahd]
+80033996 0400
+
+[Infinite Magic P1 - Torgo]
+800338D8 0400
+
+[Infinite Magic P1 - Urgo]
+80033928 0400
+
+[Infinite Magic P1 - Xenobia]
+80033900 0400
+
+[Infinite Magic P2 - Ardrus]
+800339FA 0400
+
+[Infinite Magic P2 - Balok]
+80033A2C 0400
+
+[Infinite Magic P2 - Balthazaar]
+80033A18 0400
+
+[Infinite Magic P2 - Darius]
+800339BE 0400
+
+[Infinite Magic P2 - Erland]
+800339B4 0400
+
+[Infinite Magic P2 - Ignatius Max]
+800339D2 0400
+
+[Infinite Magic P2 - Kaurik]
+80033A22 0400
+
+[Infinite Magic P2 - Lord of Chaos]
+80033A54 0400
+
+[Infinite Magic P2 - Luthor]
+800339AA 0400
+
+[Infinite Magic P2 - Minion of Chaos]
+80033A40 0400
+
+[Infinite Magic P2 - Minion of Order]
+80033A4A 0400
+
+[Infinite Magic P2 - Nym Pymplee]
+80033A0E 0400
+
+[Infinite Magic P2 - Red Cloud]
+800339E6 0400
+
+[Infinite Magic P2 - Sasha]
+80033A04 0400
+
+[Infinite Magic P2 - Shinesta]
+800339DC 0400
+
+[Infinite Magic P2 - Stellerex]
+80033A36 0400
+
+[Infinite Magic P2 - Strahd]
+80033A5E 0400
+
+[Infinite Magic P2 - Torgo]
+800339A0 0400
+
+[Infinite Magic P2 - Urgo]
+800339F0 0400
+
+[Infinite Magic P2 - Xenobia]
+800339C8 0400

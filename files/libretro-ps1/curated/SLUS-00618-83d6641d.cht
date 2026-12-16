@@ -1,0 +1,99 @@
+# Triple Play 99 (SLUS-00618)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Triple%20Play%2099%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Max Arm Accuracy (Large)]
+8010E3B6 00FF
+
+[Character Creation - Max Arm Accuracy (Small)]
+8010E3B4 00FF
+
+[Character Creation - Max Batting Power (Large)]
+8010E236 00FF
+
+[Character Creation - Max Batting Power (Small)]
+8010E234 00FF
+
+[Character Creation - Max Change-Up (Large)]
+8010E7B6 00FF
+
+[Character Creation - Max Change-Up (Small)]
+8010E7B4 00FF
+
+[Character Creation - Max Contact Change (Large)]
+8010E1B6 00FF
+
+[Character Creation - Max Contact Change (Small)]
+8010E1B4 00FF
+
+[Character Creation - Max Curve (Large)]
+8010E636 00FF
+
+[Character Creation - Max Curve (Small)]
+8010E634 00FF
+
+[Character Creation - Max Fastball (Large)]
+8010E536 00FF
+
+[Character Creation - Max Fastball (Small)]
+8010E534 00FF
+
+[Character Creation - Max Fielding Accuracty (Large)]
+8010E436 00FF
+
+[Character Creation - Max Fielding Accuracty (Small)]
+8010E434 00FF
+
+[Character Creation - Max Hit Control (Small)]
+8010E134 00FF
+
+[Character Creation - Max Knuckleball (Large)]
+8010E6B6 00FF
+
+[Character Creation - Max Knuckleball (Small)]
+8010E6B4 00FF
+
+[Character Creation - Max Reaction Time (Large)]
+8010E4B6 00FF
+
+[Character Creation - Max Reaction Time (Small)]
+8010E4B4 00FF
+
+[Character Creation - Max Running Speed (Large)]
+8010E2B6 00FF
+
+[Character Creation - Max Running Speed (Small)]
+8010E2B4 00FF
+
+[Character Creation - Max Screwball (Large)]
+8010E8B6 00FF
+
+[Character Creation - Max Screwball (Small)]
+8010E8B4 00FF
+
+[Character Creation - Max Sinker (Large)]
+8010E736 00FF
+
+[Character Creation - Max Sinker (Small)]
+8010E734 00FF
+
+[Character Creation - Max Slider (Large)]
+8010E5B6 00FF
+
+[Character Creation - Max Slider (Small)]
+8010E5B4 00FF
+
+[Character Creation - Max Split Finger (Large)]
+8010E836 00FF
+
+[Character Creation - Max Split Finger (Small)]
+8010E834 00FF
+
+[Character Creation - Max Throwing Speed (Large)]
+8010E336 00FF
+
+[Character Creation - Max Throwing Speed (Small)]
+8010E334 00FF

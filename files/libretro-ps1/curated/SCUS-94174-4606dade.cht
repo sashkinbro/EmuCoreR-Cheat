@@ -1,0 +1,39 @@
+# NHL FaceOff 98 (SCUS-94174)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NHL%20FaceOff%2098%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Max Aggression]
+8012F54C 0063
+
+[Character Creation - Max Checking]
+8012F5F8 0063
+
+[Character Creation - Max Defensive Awareness]
+8012F750 0063
+
+[Character Creation - Max Endurance]
+8012F4A0 0063
+
+[Character Creation - Max Offensive Awareness]
+8012F6A4 0063
+
+[Character Creation - Max Passing Ability]
+8012F348 0063
+
+[Character Creation - Max Puck Handling]
+8012F3F4 0063
+
+[Character Creation - Max Shooting Accuracy]
+8012F29C 0063
+
+[Character Creation - Max Shot Power]
+8012F1F0 0063
+
+[Character Creation - Max Skating]
+8012F098 0063
+
+[Character Creation - Max Speed]
+8012F144 0063

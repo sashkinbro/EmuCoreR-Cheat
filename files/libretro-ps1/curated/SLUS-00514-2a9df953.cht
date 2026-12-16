@@ -1,0 +1,21 @@
+# NCAA Football 98 (SLUS-00514)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NCAA%20Football%2098%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Max Agility]
+301DD239 0063
+
+[Character Creation - Max Aware]
+301DD23B 0063
+
+[Character Creation - Max Speed]
+301DD23A 0063
+
+[Character Creation - Max Thw Acc]
+301DD23D 0063
+
+[Character Creation - Max Thw Pwr]
+301DD23C 0063

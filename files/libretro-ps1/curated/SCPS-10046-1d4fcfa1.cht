@@ -1,0 +1,21 @@
+# Granstream Denki - The Granstream Saga (SCPS-10046)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Granstream%20Denki%20-%20The%20Granstream%20Saga%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Debug Mode]
+3009D594 0001
+
+[Infinite Energy]
+800C042C 0028
+
+[Infinite HP]
+801C981C 03DE
+
+[Infinite Magic]
+800C042E 0069
+
+[Infinite MP]
+801C981E 00FF

@@ -1,0 +1,327 @@
+# Warhammer - Shadow of the Horned Rat (SLUS-00117)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Warhammer%20-%20Shadow%20of%20the%20Horned%20Rat%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite money]
+800DB934 034A
+
+[Infinite reserves]
+800E0CB0 0007
+
+[Amber Wizard - Enable Unit]
+800DCD22 0007
+
+[Amber Wizard - Infinite Troops]
+800DCD4E 0020
+
+[Amber Wizard - Max Troops]
+800DCD4C 2000
+
+[Black Avengers - Max troops]
+800DBDA0 2000
+
+[Black Avengers - Enable Unit]
+800DBD62 0007
+
+[Black Avengers - Infinite Troops]
+800DBD8E 0020
+
+[Black Avengers - Max troops (Alt)]
+800DBD8C 2000
+
+[Bright Wizard - Enable Unit]
+800DCC7A 0007
+
+[Bright Wizard - Infinite Troops]
+800DCCA6 0020
+
+[Bright Wizard - Max Troops]
+800DCCA4 2000
+
+[Cannon Crew - Enable Unit]
+800DCE72 0007
+
+[Cannon Crew - Infinite Troops]
+800DCE9E 0020
+
+[Cannon Crew - Max Troops]
+800DCE9C 2000
+
+[Carroburg Greatswords - Enable Unit]
+800DBE0A 0007
+
+[Carroburg Greatswords - Infinite Troops]
+800DBE36 0020
+
+[Carroburg Greatswords - Max Troops]
+800DBE34 2000
+
+[Celestial Wizard - Enable Unit]
+800DCBD2 0007
+
+[Celestial Wizard - Infinite Troops]
+800DCBFE 0020
+
+[Celestial Wizard - Max Troops]
+800DCBFC 2000
+
+[Ceridan - Enable Unit]
+800DC542 0007
+
+[Ceridan - Infinite Troops]
+800DC56E 0020
+
+[Ceridan - Max Troops]
+800DC56C 2000
+
+[Dannhiem's 75th - Enable Unit]
+800DBAC2 0007
+
+[Dannhiem's 75th - Infinite Troops]
+800DBAEE 0020
+
+[Dannhiem's 75th - Max Troops]
+800DBAEC 2000
+
+[Dwarf Crossbowmen - Enable Unit]
+800DCB2A 0007
+
+[Dwarf Crossbowmen - Infinite Troops]
+800DCB56 0020
+
+[Dwarf Crossbowmen - Max Troops]
+800DCB54 2000
+
+[Dwarf Envoy - Enable Unit]
+800DC5EA 0007
+
+[Dwarf Envoy - Infinite Troops]
+800DC616 0020
+
+[Dwarf Envoy - Max Troops]
+800DC614 2000
+
+[Dwarf Hammerers - Enable Unit]
+800DBF5A 0007
+
+[Dwarf Hammerers - Infinite Troops]
+800DBF86 0020
+
+[Dwarf Hammerers - Max Troops]
+800DBF84 2000
+
+[Dwarf Slayers - Enable Unit]
+800DBEB2 0007
+
+[Dwarf Slayers - Infinite Troops]
+800DBEDE 0020
+
+[Dwarf Slayers - Max Troops]
+800DBEDC 2000
+
+[First Carlsson Guard - Enable Unit]
+800DC152 0007
+
+[First Carlsson Guard - Infinite Troops]
+800DC17E 0020
+
+[First Carlsson Guard - Max Troops]
+800DC17C 2000
+
+[First Dwarf Iron Breakers - Enable Unit]
+800DC002 0007
+
+[First Dwarf Iron Breakers - Infinite Troops]
+800DC02E 0020
+
+[First Dwarf Iron Breakers - Max Troops]
+800DC02C 2000
+
+[First Dwarf Warrior - Enable Unit]
+800DC34A 0007
+
+[First Dwarf Warrior - Infinite Troops]
+800DC376 0020
+
+[First Dwarf Warrior - Max Troops]
+800DC374 2000
+
+[First Mortar Crew - Enable Unit]
+800DCF1A 0007
+
+[First Mortar Crew - Infinite Troops]
+800DCF46 0020
+
+[First Mortar Crew - Max Troops]
+800DCF44 2000
+
+[Gnarl Fist - Enable Unit]
+800DC7E2 0007
+
+[Gnarl Fist - Infinite Troops]
+800DC80E 0020
+
+[Gnarl Fist - Max Troops]
+800DC80C 2000
+
+[Gotrek Gurnisson - Enable Unit]
+800DC692 0007
+
+[Gotrek Gurnisson - Infinite Troops]
+800DC6BE 0020
+
+[Gotrek Gurnisson - Max Troops]
+800DC6BC 2000
+
+[Grudgebringer Cavalry - Commander's Armor Level Modifier]
+300DBA94 0005
+
+[Grudgebringer Cavalry - Infinite Troops]
+800DBA46 0020
+
+[Grudgebringer Cavalry - Max Troops]
+800DBA44 2000
+
+[Grudgebringer Infantry - Infinite Troops]
+800DBCE6 0020
+
+[Grudgebringer Infantry - Max Troops]
+800DBCE4 2000
+
+[Hellblaster Crew - Enable Unit]
+800DD06A 0007
+
+[Hellblaster Crew - Infinite Troops]
+800DD096 0020
+
+[Hellblaster Crew - Max Troops]
+800DD094 2000
+
+[Imperial Great Cannon Crew - Enable Unit]
+800DCDCA 0007
+
+[Imperial Great Cannon Crew - Infinite Troops]
+800DCDF6 0020
+
+[Imperial Great Cannon Crew - Max Troops]
+800DCDF4 2000
+
+[Keeler's Longbows - Enable Unit]
+800DCA82 0007
+
+[Keeler's Longbows - Infinite Troops]
+800DCAAE 0020
+
+[Keeler's Longbows - Max Troops]
+800DCAAC 2000
+
+[Lietdorf 9th Crossbows - Enable Unit]
+800DC88A 0007
+
+[Lietdorf 9th Crossbows - Infinite Troops]
+800DC8B6 0020
+
+[Lietdorf 9th Crossbows - Max Troops]
+800DC8B4 2000
+
+[Mercenary Xbowmen - Enable Unit]
+800DC9DA 0007
+
+[Mercenary Xbowmen - Infinite Troops]
+800DCA06 0020
+
+[Mercenary Xbowmen - Max Troops]
+800DCA04 2000
+
+[Nuln Halberdiers - Enable Unit]
+800DC49A 0007
+
+[Nuln Halberdiers - Infinite Troops]
+800DC4C6 0020
+
+[Nuln Halberdiers - Max Troops]
+800DC4C4 2000
+
+[Ragnar's Wolves - Enable Unit]
+800DBB6A 0007
+
+[Ragnar's Wolves - Infinite Troops]
+800DBB96 0020
+
+[Ragnar's Wolves - Max Troops]
+800DBB94 2000
+
+[Reiksguard Knights - Enable Unit]
+800DBC12 0007
+
+[Reiksguard Knights - Infinite Troops]
+800DBC3E 0020
+
+[Reiksguard Knights - Max Troops]
+800DBC3C 2000
+
+[Second Carlsson Guard - Enable Unit]
+800DC1FA 0007
+
+[Second Carlsson Guard - Infinite Troops]
+800DC226 0020
+
+[Second Carlsson Guard - Max Troops]
+800DC224 2000
+
+[Second Dwarf Iron Breakers - Enable Unit]
+800DC0AA 0007
+
+[Second Dwarf Iron Breakers - Infinite Troops]
+800DC0D6 0020
+
+[Second Dwarf Iron Breakers - Max Troops]
+800DC0D4 2000
+
+[Second Dwarf Warriors - Enable Unit]
+800DC3F2 0007
+
+[Second Dwarf Warriors - Infinite Troops]
+800DC41E 0020
+
+[Second Dwarf Warriors - Max Troops]
+800DC41C 2000
+
+[Second Mortar Crew - Enable Unit]
+800DCFC2 0007
+
+[Second Mortar Crew - Infinite Troops]
+800DCFEE 0020
+
+[Second Mortar Crew - Max Troops]
+800DCFEC 2000
+
+[Third Carlsson Guard - Enable Unit]
+800DC2A2 0007
+
+[Third Carlsson Guard - Infinite Troops]
+800DC2CE 0020
+
+[Third Carlsson Guard - Max Troops]
+800DC2CC 2000
+
+[Third Dwarf Warriors - Enable Unit]
+800DC73A 0007
+
+[Third Dwarf Warriors - Infinite Troops]
+800DC766 0020
+
+[Third Dwarf Warriors - Max Troops]
+800DC764 2000
+
+[Wood Elf Archers - Enable Unit]
+800DC932 0007
+
+[Wood Elf Archers - Infinite Troops]
+800DC95E 0020
+
+[Wood Elf Archers - Max Troops]
+800DC95C 2000

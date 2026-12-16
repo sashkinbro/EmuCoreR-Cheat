@@ -1,0 +1,511 @@
+# Team Losi RC Racer (SLUS-00666)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Team%20Losi%20RC%20Racer%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Chupacabra Car - 1x Speed Power Up]
+8008425C 0002
+
+[Chupacabra Car - 2x Speed Power Up]
+8008425C 0008
+
+[Chupacabra Car - Big Grip Tires]
+8008425C 2000
+
+[Chupacabra Car - Ghost Mode]
+8008425C 8000
+
+[Chupacabra Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+8008425E 0000
+
+[Chupacabra Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+8008425E 0002
+
+[Chupacabra Car - Press R1 For All Powers]
+D009E3D0 0008
+8008425C A820
+
+[Chupacabra Car - Press R2 For No Powers]
+D009E3D0 0002
+8008425C A820
+
+[Chupacabra Car - Super Wheels]
+8008425C 0020
+
+[Dirt Dog Car - 1x Speed Power Up]
+80082930 0002
+
+[Dirt Dog Car - 2x Speed Power Up]
+80082930 0008
+
+[Dirt Dog Car - Big Grip Tires]
+80082930 2000
+
+[Dirt Dog Car - Ghost Mode]
+80082930 8000
+
+[Dirt Dog Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+80082932 0000
+
+[Dirt Dog Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+80082932 0002
+
+[Dirt Dog Car - Press R1 For All Powers]
+D009E3D0 0008
+80082930 A820
+
+[Dirt Dog Car - Press R2 For No Powers]
+D009E3D0 0002
+80082930 0000
+
+[Dirt Dog Car - Super Wheels]
+80082930 0020
+
+[Flame Dragon Car - 1x Speed Power Up]
+8007E610 0002
+
+[Flame Dragon Car - 2x Speed Power Up]
+8007E610 0008
+
+[Flame Dragon Car - Big Grip Tires]
+8007E610 2000
+
+[Flame Dragon Car - Ghost Mode]
+8007E610 8000
+
+[Flame Dragon Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+8007E612 0000
+
+[Flame Dragon Car - Press L1 for Flight Wheels]
+D009E3D0 0004
+8007E612 0002
+
+[Flame Dragon Car - Press R1 For All Powers]
+D009E3D0 0008
+8007E610 A820
+
+[Flame Dragon Car - Press R2 For No Powers]
+D009E3D0 0002
+8007E610 0000
+
+[Flame Dragon Car - Super Wheels]
+8007E610 0020
+
+[Graphite Plus Car - 1x Speed Power Up]
+800807A0 0002
+
+[Graphite Plus Car - 2x Speed Power Up]
+800807A0 0008
+
+[Graphite Plus Car - Big Grip Tires]
+800807A0 2000
+
+[Graphite Plus Car - Ghost Mode]
+800807A0 8000
+
+[Graphite Plus Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+800807A2 0000
+
+[Graphite Plus Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+800807A2 0002
+
+[Graphite Plus Car - Press R1 For All Powers]
+D009E3D0 0008
+800807A0 A820
+
+[Graphite Plus Car - Press R2 For No Powers]
+D009E3D0 0002
+800807A0 0000
+
+[Graphite Plus Car - Super Wheels]
+800807A0 0020
+
+[Hard Corps Car - 1x Speed Power Up]
+80084AC0 0002
+
+[Hard Corps Car - 2x Speed Power Up]
+80084AC0 0008
+
+[Hard Corps Car - Ghost Mode]
+80084AC0 8000
+
+[Hard Corps Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+80084AC2 0000
+
+[Hard Corps Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+80084AC2 0002
+
+[Hard Corps Car - Press R1 For All Powers]
+D009E3D0 0008
+80084AC0 A820
+
+[Hard Corps Car - Press R2 For No Powers]
+D009E3D0 0002
+80084AC0 0000
+
+[Hard Corps Car - Super Wheels]
+80084AC0 0020
+
+[Krush Car - 1x Speed Power Up]
+8007D548 0002
+
+[Krush Car - 1x Speed Power Up (Alt)]
+8007D548 0008
+
+[Krush Car - Big Grip Tires]
+8007D548 2000
+
+[Krush Car - Ghost Mode]
+8007D548 8000
+
+[Krush Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+8007D54A 0000
+
+[Krush Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+8007D54A 0002
+
+[Krush Car - Press R1 For All Powers]
+D009E3D0 0008
+8007D548 A820
+
+[Krush Car - Press R2 For No Powers]
+D009E3D0 0002
+8007D548 0000
+
+[Krush Car - Super Wheels]
+8007D548 0020
+
+[Land Shark Car - 1x Speed Power Up]
+800820CC 0002
+
+[Land Shark Car - 2x Speed Power Up]
+800820CC 0008
+
+[Land Shark Car - Big Grip Tires]
+800820CC 2000
+
+[Land Shark Car - Ghost Mode]
+800820CC 8000
+
+[Land Shark Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+800820CE 0000
+
+[Land Shark Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+800820CE 0002
+
+[Land Shark Car - Press R1 For All Powers]
+D009E3D0 0008
+800820CC A820
+
+[Land Shark Car - Press R2 For No Powers]
+D009E3D0 0002
+800820CC 0000
+
+[Land Shark Car - Super Wheels]
+800820CC 0020
+
+[Mook-808 Car - 1x Speed Power Up]
+80083194 0002
+
+[Mook-808 Car - 2x Speed Power Up]
+80083194 0008
+
+[Mook-808 Car - Big Grip Tires]
+80083194 2000
+
+[Mook-808 Car - Ghost Mode]
+80083194 8000
+
+[Mook-808 Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+80083196 0000
+
+[Mook-808 Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+80083196 0002
+
+[Mook-808 Car - Press R1 For All Powers]
+D009E3D0 0008
+80083194 A820
+
+[Mook-808 Car - Press R2 For No Powers]
+D009E3D0 0002
+80083194 0000
+
+[Mook-808 Car - Super Wheels]
+80083194 0020
+
+[Outlaw Car - 1x Speed Power Up]
+80081868 0002
+
+[Outlaw Car - 2x Speed Power Up]
+80081868 0008
+
+[Outlaw Car - Big Grip Tires]
+80081868 2000
+
+[Outlaw Car - Ghost Mode]
+80081868 8000
+
+[Outlaw Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+8008186A 0000
+
+[Outlaw Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+8008186A 0002
+
+[Outlaw Car - Press R1 For All Powers]
+D009E3D0 0008
+80081868 A820
+
+[Outlaw Car - Press R2 For No Powers]
+D009E3D0 0002
+80081868 0000
+
+[Outlaw Car - Super Wheels]
+80081868 0020
+
+[Reaper Car - 1x Speed Power Up]
+800839F8 0002
+
+[Reaper Car - 2x Speed Power Up]
+800839F8 0008
+
+[Reaper Car - Big Grip Tires]
+800839F8 2000
+
+[Reaper Car - Ghost Mode]
+800839F8 8000
+
+[Reaper Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+800839FA 0000
+
+[Reaper Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+800839FA 0002
+
+[Reaper Car - Press R1 For All Powers]
+D009E3D0 0008
+800839F8 A820
+
+[Reaper Car - Press R2 For No Powers]
+D009E3D0 0002
+800839F8 0000
+
+[Reaper Car - Super Wheels]
+800839F8 0020
+
+[Road Ninja Car - 1x Speed Power Up]
+8007FF3C 0002
+
+[Road Ninja Car - 2x Speed Power Up]
+8007FF3C 0008
+
+[Road Ninja Car - Big Grip Tires]
+8007FF3C 2000
+
+[Road Ninja Car - Ghost Mode]
+8007FF3C 8000
+
+[Road Ninja Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+8007FF3E 0000
+
+[Road Ninja Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+8007FF3E 0002
+
+[Road Ninja Car - Press R1 For All Powers]
+D009E3D0 0008
+8007FF3C A820
+
+[Road Ninja Car - Press R2 For No Powers]
+D009E3D0 0002
+8007FF3C 0000
+
+[Road Ninja Car - Super Wheels]
+8007FF3C 0020
+
+[Scorpion Car - 1x Speed Power Up]
+8007EE74 0002
+
+[Scorpion Car - 2x Speed Power Up]
+8007EE74 0008
+
+[Scorpion Car - Big Grip Tires]
+8007EE74 2000
+
+[Scorpion Car - Ghost Mode]
+8007EE74 8000
+
+[Scorpion Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+8007EE76 0000
+
+[Scorpion Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+8007EE76 0002
+
+[Scorpion Car - Press R1 For All Powers]
+D009E3D0 0008
+8007EE74 A820
+
+[Scorpion Car - Press R2 For No Powers]
+D009E3D0 0002
+8007EE74 0000
+
+[Scorpion Car - Super Wheels]
+8007EE74 0020
+
+[Venom Car - 1x Speed Power Up]
+8007F6D8 0002
+
+[Venom Car - 2x Speed Power Up]
+8007F6D8 0008
+
+[Venom Car - Big Grip Tires]
+8007F6D8 2000
+
+[Venom Car - Ghost Mode]
+8007F6D8 8000
+
+[Venom Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+8007F6DA 0000
+
+[Venom Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+8007F6DA 0002
+
+[Venom Car - Press R1 For All Powers]
+D009E3D0 0008
+8007F6D8 A820
+
+[Venom Car - Press R2 For No Powers]
+D009E3D0 0002
+8007F6D8 0000
+
+[Venom Car - Super Wheels]
+8007F6D8 0020
+
+[Vixxen Car - 1x Speed Power Up]
+8007DDAC 0002
+
+[Vixxen Car - 2x Speed Power Up]
+8007DDAC 0008
+
+[Vixxen Car - Big Grip Tires]
+8007DDAC 2000
+
+[Vixxen Car - Ghost Mode]
+8007DDAC 8000
+
+[Vixxen Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+8007DDAE 0000
+
+[Vixxen Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+8007DDAE 0002
+
+[Vixxen Car - Press R1 For All Powers]
+D009E3D0 0008
+8007DDAC A820
+
+[Vixxen Car - Press R2 For No Powers]
+D009E3D0 0002
+8007DDAC 0000
+
+[Vixxen Car - Super Wheels]
+8007DDAC 0020
+
+[XX4 Car - 1x Speed Power Up]
+80081004 0002
+
+[XX4 Car - 2x Speed Power Up]
+80081004 0008
+
+[XX4 Car - Big Grip Tires]
+80081004 2000
+
+[XX4 Car - Ghost Mode]
+80081004 8000
+
+[XX4 Car - L2 to Turn Flight Wheels Off]
+D009E3D0 0001
+80081006 0000
+
+[XX4 Car - Press L1 For Flight Wheels]
+D009E3D0 0004
+80081006 0002
+
+[XX4 Car - Press R1 For All Powers]
+D009E3D0 0008
+80081004 A820
+
+[XX4 Car - Press R2 For No Powers]
+D009E3D0 0002
+80081004 0000
+
+[XX4 Car - Secret 1]
+80046BCC 4E46
+80046BCE 0047
+80046BD8 4F43
+80046BDA 4544
+80046BDC 4853
+80046BDE 5241
+80046BE0 204B
+80046BE2 0000
+80046C04 4F43
+80046C06 4544
+80046C08 414D
+80046C0A 5453
+80046C0C 5245
+80046C0E 0000
+
+[XX4 Car - Secret 2]
+80014724 4148
+80014726 4B43
+80014728 4445
+8001472A 420A
+8001472C 2059
+8001472E 4E46
+80014730 2047
+80014732 0000
+
+[XX4 Car - Super Wheels]
+80081004 0020
+
+[XX4 Car - Unlock Cars]
+80043E0A 1212
+80043E0E 1212
+80043E12 1212
+80043E16 1212
+80043E1A 1212
+80043E1E 1212
+80043E22 1212
+80043E26 1212
+80043E2A 1212
+80043E2E 1212
+80043E32 1212
+80043E36 1212
+
+[Hard Corps Car - Big Grip Tires]
+80084AC0 2000

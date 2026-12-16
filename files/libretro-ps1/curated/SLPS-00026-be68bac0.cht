@@ -1,0 +1,69 @@
+# Rayman (SLPS-00026)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rayman%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Death Bosses/Enemies]
+8014CB1C 0001
+8014CB1E 2402
+801A0CCC 0000
+801A0CCE 2403
+80178D5C 0000
+80178D5E 2402
+80180BE4 0000
+80180BE6 2402
+80150E18 0000
+80150E1A 2402
+80198994 0000
+80198996 2402
+
+[Debug Mode? (Select+Triangle)]
+D01EBAEE EFFE
+301D471C 0001
+
+[Disable Death Animation (Rayman)]
+3018B5CC 0000
+
+[Invincibility 'Hold Select/Back to Disable']
+301EAAE6 004D
+D01EBAEE FFFE
+801EAAE6 FFFF
+
+[Levitation (X+O)]
+D01EBAEE 9FFF
+301EAAD3 00FF
+
+[Moon Jump (ASM)]
+80189CC2 2400
+
+[Moon Jump (RAM)]
+E01CBD68 0040
+801EAAD2 FFFB
+E01CBD68 0060
+801EAAD2 FFFB
+E01CBD68 00C0
+801EAAD2 FFFB
+
+[Pause For 5 Lives]
+8013853A 2400
+
+[Pause For PIP Mode]
+8013846A 2400
+
+[PIP Mode (Select+Up: Enable; Select+Down: Disable)]
+D01EBAEE FFEE
+301CBF86 0001
+D01EBAEE FFBE
+301CBF86 0000
+
+[Slow Motion (Triangle+Up: Enable; Triangle+Down: Normal)]
+D01EBAEE EFEF
+301CBF87 0001
+D01EBAEE EFBF
+301CBF87 0000
+
+[Press Select+Right For All Powers (Helicopter/O is Magic Seed)]
+D01EBAEE FFDE
+801E9444 01C7

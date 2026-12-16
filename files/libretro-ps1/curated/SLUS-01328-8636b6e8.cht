@@ -1,0 +1,21 @@
+# Digimon - Digital Card Battle (SLUS-01328)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Digimon%20-%20Digital%20Card%20Battle%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have All Cards]
+50009602 0000
+800C9E16 5656
+300C9F42 0056
+
+[Have All Digi-Parts]
+800C89A0 FFFF
+800C89A2 FFFF
+800C89A4 FFFF
+800C89A6 FFFF
+800C89A8 FFFF
+800C89AA FFFF
+800C89AC FFFF
+800C89AE FFFF

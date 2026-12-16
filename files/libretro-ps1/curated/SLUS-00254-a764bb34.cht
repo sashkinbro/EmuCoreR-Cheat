@@ -1,0 +1,46 @@
+# Pitfall 3D - Beyond the Jungle (SLUS-00254)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Pitfall%203D%20-%20Beyond%20the%20Jungle%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable 'DISCOLIGHTS1' Password]
+D0053153 0031
+30053153 0032
+
+[Enable 'MAKEMEMIRA1' Password]
+D0053144 0031
+30053144 0032
+
+[Level 10 - Infinite It]
+800DBBA0 0009
+
+[Level 10 - Infinite Power Boost]
+800DBBA4 0009
+
+[Level 7 - Infinite Lava]
+800D8314 0009
+
+[Level 7 - Infinite Lightning]
+800D8310 0009
+
+[Level 7 - Push L2 To Restore Health]
+D0083E54 0001
+80083960 00FF
+
+[Original 2600 Game - Infinite Lives]
+D0030FA8 0001
+80030FA8 0002
+
+[Original 2600 Game - Infinite Time]
+D0030FB0 0013
+80030FB0 0014
+
+[Original 2600 Game - Moon Jump]
+D0031154 0040
+80030FD0 0007
+
+[Original 2600 Game - Push L1 For Super High Score]
+D0031154 0004
+80030FAC FFFF

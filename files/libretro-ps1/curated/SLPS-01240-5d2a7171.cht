@@ -1,0 +1,89 @@
+# Shiritsu Justice Gakuen - Legion of Heroes (SLPS-01240)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Shiritsu%20Justice%20Gakuen%20-%20Legion%20of%20Heroes%20%28Japan%29%20%28Disc%201%29%20%28Evolution%20Disc%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Classmate Become Friendly (Press up & triangle) (Disc 1)]
+D01F60A0 1010
+801F18A8 1F1F
+D01F60A0 1010
+801F18AA 1F1F
+D01F60A0 1010
+801F18AC 1F1F
+D01F60A0 1010
+801F18AE 1F1F
+D01F60A0 1010
+801F18B0 1F1F
+D01F60A0 1010
+801F18B2 1F1F
+D01F60A0 1010
+801F18B4 1F1F
+D01F60A0 1010
+801F18B6 1F1F
+D01F60A0 1010
+801F18B8 1F1F
+
+[Infinite Time For Practice & Exam (Disc 1)]
+D01F1F54 0001
+801F1F54 0000
+
+[Max All Status in School Life (Press Select) (Disc 1)]
+D01F60A0 0100
+801F181E 0200
+D01F60A0 0100
+801F1820 0200
+D01F60A0 0100
+801F1824 0200
+D01F60A0 0100
+801F1826 0200
+D01F60A0 0100
+801F182A 0200
+D01F60A0 0100
+801F182C 0200
+D01F60A0 0100
+801F1830 0200
+D01F60A0 0100
+801F1832 0200
+D01F60A0 0100
+801F1836 0200
+D01F60A0 0100
+801F1838 0200
+D01F60A0 0100
+801F183C 0200
+D01F60A0 0100
+801F183E 0200
+D01F60A0 0100
+801F1842 0200
+D01F60A0 0100
+801F1848 0200
+
+[Disc Two - Fast Kill Enemy]
+801EFE02 0000
+
+[Disc Two - Infinite HP P1]
+801EFA02 00C8
+
+[Disc Two - Infinite HP P2]
+801EFE02 00C8
+
+[Disc Two - Infinite MP P1]
+801EFC18 0900
+
+[Disc Two - Infinite MP P2]
+801F0018 0900
+
+[Disc Two - Use All Secret Character (Press L1,L2,R1,R2 at the Character select screen)]
+D01F60A0 0015
+801F65D0 FFFF
+D01F60A0 0015
+801F65D4 FFFF
+D01F60A0 0015
+801F65D8 FFFF
+D01F60A0 0015
+801F65DA FFFF
+D01F60A0 0015
+801F65DC FFFF
+D01F60A0 0015
+801F65DE FFFF

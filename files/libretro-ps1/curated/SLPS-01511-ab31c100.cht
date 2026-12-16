@@ -1,0 +1,14 @@
+# Biohazard 2 - Dual Shock Ver. (SLPS-01511)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Biohazard%202%20-%20Dual%20Shock%20Ver.%20%28Japan%29%20%28Disc%202%29%20%28Claire-hen%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Disable Infinite Ammo (In-Game cheat)]
+800D50E4 2000
+800D50E6 0000
+
+[Enable Infinite Ammo (In-Game cheat)]
+800D50E4 FF00
+800D50E6 FFFF

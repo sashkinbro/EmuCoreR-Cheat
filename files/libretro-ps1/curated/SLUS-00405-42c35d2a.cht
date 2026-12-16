@@ -1,0 +1,40 @@
+# Time Crisis (SLUS-00405)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Time%20Crisis%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[100% Accuracy (Alt)]
+800B1E90 FFFF
+800B1E94 FFFF
+
+[Always 1 Shot]
+D00B63E0 0000
+800B63E0 0001
+
+[Always Perfect (Rom 2.8 or higher required)]
+C20B6270 0001
+800B63E0 0000
+
+[Have 999 Hits (Press Start & X (Pad)) (Press A-& B-Button (Gun))]
+D0110966 BFF7
+800B6270 03E7
+
+[Infinite bullets (no reload)]
+800B6170 0006
+
+[Infinite Credits (Alt)]
+800B60A8 0009
+
+[Infinite Lives (Alt)]
+800B6590 0005
+
+[Infinite Time (Alt 2)]
+800B60B8 0DDD
+
+[Playing Time = 0]
+800B61A4 0000
+
+[Timer Counts Up]
+800527D0 0001

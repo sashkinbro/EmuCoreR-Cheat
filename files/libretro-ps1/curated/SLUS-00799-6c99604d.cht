@@ -1,0 +1,64 @@
+# Crusaders of Might and Magic (SLUS-00799)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crusaders%20of%20Might%20and%20Magic%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Spells May Not Function Properly - All Weapon Talismans (GS 2.2 Or Higher Needed!)]
+50000902 0000
+8010519C 0001
+
+[Spells May Not Function Properly - Have All Shields (Cheat Device 2.2 Or Higher Needed!)]
+50000302 0000
+80105172 0001
+
+[Spells May Not Function Properly - Have Black Guard Armor]
+801051F0 0004
+
+[Spells May Not Function Properly - Have Deadly Swarm]
+3010544C 0001
+
+[Spells May Not Function Properly - Have Fire Storm]
+30105449 0001
+
+[Spells May Not Function Properly - Have Gold ?]
+30105451 0001
+
+[Spells May Not Function Properly - Have Heroism]
+3010544E 0001
+
+[Spells May Not Function Properly - Have Holy Wrath]
+3010544B 0001
+
+[Spells May Not Function Properly - Have Lightning]
+3010544A 0001
+
+[Spells May Not Function Properly - Have Mana Shield]
+3010544D 0001
+
+[Spells May Not Function Properly - Have Red Potion ?]
+30105452 0001
+
+[Spells May Not Function Properly - Have Regeneration]
+3010544F 0001
+
+[Spells May Not Function Properly - Have Snap Freeze]
+30105450 0001
+
+[Spells May Not Function Properly - Infinite Gems (Cheat Device 2.2 Or Higher Needed!)]
+50000902 0000
+801051AE 2710
+
+[Spells May Not Function Properly - Infinite Items (Cheat Device 2.2 Or Higher Needed!)]
+50000502 0000
+801051D2 2710
+
+[Spells May Not Function Properly - Infinite Weapons (Cheat Device 2.2 Or Higher Needed!)]
+50000402 0000
+8010513C 0001
+50000204 0000
+8010515C 2710
+
+[Spells May Not Function Properly - Special Difficulty (Must Start New Game)]
+800D188A 0003

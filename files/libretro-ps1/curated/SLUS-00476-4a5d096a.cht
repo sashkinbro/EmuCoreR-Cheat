@@ -1,0 +1,84 @@
+# Mortal Kombat Mythologies - Sub-Zero (SLUS-00476)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%20Mythologies%20-%20Sub-Zero%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Can Battle Quan Chi In Fortess Without Needing To Have Minimum Experience Points]
+8013398C 0000
+
+[Character Select Menu (replaces Main Menu)]
+80050510 8003
+80050514 AA18
+
+[Disable Blocking]
+8003FA0C 0000
+8003FA0E 3402
+
+[Don't Get Crushed]
+801345BC 0000
+801345BE 3404
+
+[Have All Spells (Alt)]
+8004BCC8 F000
+8004BCCA 3403
+
+[Hit anywhere 'ASM']
+8003F7D2 1000
+8003E98E 2400
+
+[Infinite Health and MP]
+80078F70 00A6
+80078F72 3402
+80078F74 0354
+80078F76 A062
+
+[Level Select Menu (replaces Main Menu)]
+80050510 8003
+80050514 A688
+
+[Moonjump 'Hold R2 during jump' (ASM)]
+E00D7F6C 0004
+80034C3A 2400
+E00D7F6C 0000
+80034C3A 0062
+
+[One hit kills 'ASM']
+80039C76 2400
+
+[Replace Default Wind stage BGM With Unused Wind stage BGM]
+D00D7F6C 0042
+800E2BE8 000C
+D00D7F6C 0042
+800E2BEC 2238
+D00D7F6C 0042
+800E2BF0 9348
+D00D7F6C 0042
+800E2BF4 280C
+D00D7F6C 0042
+800E2BF6 8018
+
+[Skip Legal Movie]
+8002FCFA 2400
+
+[Skip Midway Movie]
+80050466 2400
+
+[Skip Movies]
+80084F04 0008
+80084F06 03E0
+80084F0A 2400
+
+[Skip Sub-Zero Logo Movie]
+80050482 2400
+
+[Transparent Sub-Zero 'ASM']
+D009BD26 10A0
+8009BD26 2400
+
+[Walk through walls L1+Square/Triangle On/Off (ASM)]
+E00D7F6C 0012
+80034BCA 2400
+E00D7F6C 0022
+80034BCA 0C00

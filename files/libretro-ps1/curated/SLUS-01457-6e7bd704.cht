@@ -1,0 +1,48 @@
+# Italian Job, The (SLUS-01457)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Italian%20Job%2C%20The%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Checkpoints-Party Play(CDX)]
+800A4820 0001
+800A4840 0001
+800A4860 0001
+800A4880 0001
+800A48A0 0001
+800A48C0 0001
+800A48E0 0001
+800A4900 0001
+800A4920 0001
+800A4940 0001
+800A4960 0001
+800A4980 0001
+800A49A0 0001
+800A49C0 0001
+800A49E0 0001
+800A4A00 0001
+800A4A20 0001
+800A4A40 0001
+800A4A60 0001
+
+[Unlock Destructors-Party Play(CDX)]
+800A4AA0 0001
+800A4AC0 0001
+800A4AE0 0001
+800A4B00 0001
+800A4B20 0001
+800A4B40 0001
+800A4B60 0001
+800A4B80 0001
+800A4BA0 0001
+800A4BC0 0001
+800A4BE0 0001
+800A4C00 0001
+800A4C20 0001
+800A4C40 0001
+800A4C60 0001
+800A4C80 0001
+800A4CA0 0001
+800A4CC0 0001
+800A4CE0 0001

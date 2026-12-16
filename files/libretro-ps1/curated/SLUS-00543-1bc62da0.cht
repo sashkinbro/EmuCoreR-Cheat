@@ -1,0 +1,30 @@
+# Colony Wars (SLUS-00543)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Colony%20Wars%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Main Menu]
+300F2FAB 0000
+800F2FAC 0000
+
+[Disc 1 Ships - Infinite Shields – Cargo Trans 314]
+8004729C 01F4
+80047298 01F4
+
+[Disc 1 Ships - Infinite Shields – Cargo Trans 89]
+80047A10 01F4
+80047A14 01F4
+
+[Disc 1 Ships - Infinite Shields – Civil Trans 143]
+80047794 01F4
+80047790 01F4
+
+[Disc 1 Ships - Infinite Shields – Civil Trans 476]
+8004751C 01F4
+80047518 01F4
+
+[Disc 1 Ships - Infinite Shields – Midas Starport]
+80047020 01F4
+80047024 0064

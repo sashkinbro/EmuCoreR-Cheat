@@ -1,0 +1,104 @@
+# MediEvil II (SCUS-94564)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MediEvil%20II%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+800AED4A 3C00
+
+[Infinite energy]
+800F11C0 012C
+
+[Max money]
+800F1248 270F
+
+[Infinite Potions (Alt)]
+300F11C9 000D
+800F11C4 0834
+
+[Full 'Chalice of Souls']
+800EFB1C 0064
+
+[Full inventory (with full ammo) ROM-Version 2.2 or higher required]
+50001404 0000
+800F11F0 1000
+
+[Infinite health Kiya]
+801B02FC 00C8
+
+[Infinite Time (Alt)]
+800F3668 003C
+
+[Infinite time for bringing 1 limb back at a time]
+800F35E8 001E
+
+[Infinite super-armour]
+800F1240 01F4
+
+[All 12 enchanted spirits]
+800F1288 000C
+
+[Infinite antidote]
+800F12DC 1004
+
+[Unlock everything]
+800D2DD8 0004
+
+[Walk through walls]
+D0024DF4 0080
+80024DF6 1000
+D003C00C 00C3
+8003C00E 1000
+D003C4B4 001B
+8003C4B6 1000
+D003C560 0011
+8003C562 2400
+D003C90C 0002
+8003C90E 1000
+D003C93C 0002
+8003C93E 1000
+
+[Get Items From Anywhere]
+8008BDEE 2400
+
+[Hit Anywhere]
+8008F642 2400
+8008F6FE 2400
+
+[Infinite Ammo - Gatling Gun]
+800F1580 00C8
+
+[Infinite Bullets - Pistol]
+800F156C 0100
+
+[Invincibility (ASM)]
+80041CFA 1000
+
+[Moon Jump (ASM)]
+D00F661A FFFF
+8003BD62 1440
+D00F661A DFFF
+8003BD62 1000
+
+[Sudden Death - Demon]
+801E8CC6 0000
+
+[Sudden Death - Iron Slugger]
+801DF456 0000
+
+[Sudden Death - Pterodactyl]
+801B5D62 0000
+
+[Sudden Death - The Count]
+801C5DC2 0000
+
+[Sudden Death - The Ripper]
+801B1492 0000
+
+[Sudden Death - Triceratops]
+800F3604 0000
+
+[Infinite Health (Iron Slugger) (Alt)]
+801C9966 00C8

@@ -1,0 +1,221 @@
+# NBA Live 2002 (SLUS-01416)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NBA%20Live%202002%20%28USA%2C%20Canada%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Infinite Creation Points]
+801383A4 01F4
+
+[Character Creation - Max 3 Pointers]
+D01FFD5E 800D
+301FFD86 00C8
+
+[Character Creation - Max Blocking]
+D01FFD5E 800D
+301FFD8A 00C8
+
+[Character Creation - Max Def. Awareness]
+D01FFD5E 800D
+301FFD8B 00C8
+
+[Character Creation - Max Def. Rebounds]
+D01FFD5E 800D
+301FFD8E 00C8
+
+[Character Creation - Max Dribbling]
+D01FFD5E 800D
+301FFD94 00C8
+
+[Character Creation - Max Dunking]
+D01FFD5E 800D
+301FFD88 00C8
+
+[Character Creation - Max Free Throws]
+D01FFD5E 800D
+301FFD87 00C8
+
+[Character Creation - Max Inside Scoring]
+D01FFD5E 800D
+301FFD84 00C8
+
+[Character Creation - Max Jump Shooting]
+D01FFD5E 800D
+301FFD85 00C8
+
+[Character Creation - Max Jumping]
+D01FFD5E 800D
+301FFD8F 00C8
+
+[Character Creation - Max Off. Awareness]
+D01FFD5E 800D
+301FFD92 00C8
+
+[Character Creation - Max Off. Rebounds]
+D01FFD5E 800D
+301FFD8D 00C8
+
+[Character Creation - Max Passing]
+D01FFD5E 800D
+301FFD91 00C8
+
+[Character Creation - Max Quickness]
+D01FFD5E 800D
+301FFD8C 00C8
+
+[Character Creation - Max Speed]
+D01FFD5E 800D
+301FFD93 00C8
+
+[Character Creation - Max Stealing]
+D01FFD5E 800D
+301FFD89 00C8
+
+[Character Creation - Max Strength]
+D01FFD5E 800D
+301FFD90 00C8
+
+[Have All-Star Challenges Complete - Beat Michael Jordan]
+300AE50A 0001
+
+[Have All-Star Challenges Complete - Become The NBA Champion]
+300AE50B 0001
+
+[Have All-Star Challenges Complete - Mid-Atlantic Series]
+300AE508 0001
+
+[Have All-Star Challenges Complete - Texas Road Swing]
+300AE50D 0001
+
+[Have All-Star Challenges Complete - Triple-Double]
+300AE50C 0001
+
+[Have All-Star Challenges Complete - Win The 2001 3 Pt. Competition]
+300AE509 0001
+
+[Have Graphic Effect - 2-D Players]
+300AE4DE 0001
+
+[Have Graphic Effect - Big Afro]
+300AE4F6 0001
+
+[Have Graphic Effect - Big Heads]
+300AE4E3 0001
+
+[Have Graphic Effect - EA Toque]
+300AE4F5 0001
+
+[Have Graphic Effect - Eye Patch]
+300AE4F2 0001
+
+[Have Graphic Effect - Giant Player]
+300AE4EA 0001
+
+[Have Graphic Effect - Mohawk]
+300AE4F4 0001
+
+[Have Graphic Effect - Player Cloaking]
+300AE4EC 0001
+
+[Have Graphic Effect - Rampant Injuries]
+300AE4F0 0001
+
+[Have Graphic Effect - Robo-Eye]
+300AE4F3 0001
+
+[Have Graphic Effect - Tiny Player]
+300AE4E8 0001
+
+[Have Ratings - 2 Point Shot Accuracy Boost]
+300AE4E1 0001
+
+[Have Ratings - 3 Point Shot Accuracy Boost]
+300AE4E5 0001
+
+[Have Ratings - Dunk Ability Boost]
+300AE4E2 0001
+
+[Have Ratings - Jump Ability Boost]
+300AE4E6 0001
+
+[Have Ratings - Speed Boost]
+300AE4E7 0001
+
+[Have Ratings - Steal Ability Boost]
+300AE4E0 0001
+
+[Have Ratings - Super Create Player]
+300AE4F7 0001
+
+[Have Reward - ABA Ball]
+300AE4DD 0001
+
+[Have Reward - Michael Jordan]
+300AE4F1 0001
+
+[Have Reward - New 1-On-1 Uniform]
+300AE4F9 0001
+
+[Have Reward - New Music Track]
+300AE4FB 0001
+
+[Have Reward - Rewards Expansion]
+300AE4FA 0001
+
+[Have Reward - West Coast Court]
+300AE4F8 0001
+
+[Have Rookie Challenges Complete - 1-On-1 Game]
+300AE4FF 0001
+
+[Have Rookie Challenges Complete - 10 Assists]
+300AE4FD 0001
+
+[Have Rookie Challenges Complete - 10 Steals]
+300AE4FE 0001
+
+[Have Rookie Challenges Complete - 15 Rebounds]
+300AE501 0001
+
+[Have Rookie Challenges Complete - Double-Double]
+300AE500 0001
+
+[Have Rookie Challenges Complete - Win By 10]
+300AE4FC 0001
+
+[Have Starter Challenges Complete - 15 3-Pointer]
+300AE503 0001
+
+[Have Starter Challenges Complete - 15 Assists]
+300AE505 0001
+
+[Have Starter Challenges Complete - 15 Steals]
+300AE504 0001
+
+[Have Starter Challenges Complete - 40 Points]
+300AE507 0001
+
+[Have Starter Challenges Complete - All-Star Game]
+300AE502 0001
+
+[Have Starter Challenges Complete - Canada Cup]
+300AE506 0001
+
+[Have Super Star Challenges Complete - Citrus Series]
+300AE512 0001
+
+[Have Super Star Challenges Complete - Custom Player MVP]
+300AE50F 0001
+
+[Have Super Star Challenges Complete - Midwest Road Swing]
+300AE510 0001
+
+[Have Super Star Challenges Complete - Northwest Road Swing]
+300AE50E 0001
+
+[Have Super Star Challenges Complete - Perfect 3PT Game]
+300AE511 0001
+
+[Have Super Star Challenges Complete - Sunshine State Series]
+300AE513 0001

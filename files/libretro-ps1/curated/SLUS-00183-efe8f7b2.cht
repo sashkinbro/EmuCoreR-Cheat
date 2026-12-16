@@ -1,0 +1,38 @@
+# Zero Divide (SLUS-00183)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Zero%20Divide%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Pal Mode]
+800C40CC 0001
+
+[Start On Level 1, Room A]
+D00EEC24 0000
+800EEC24 0000
+
+[Start On Level 1, Room B]
+D00EEC24 0000
+800EEC24 0100
+
+[Start On Level 1, Room C]
+D00EEC24 0000
+800EEC24 0200
+
+[Tiny Phalanx Infinite Lives]
+800C5F4C 0063
+
+[Tiny Phalanx - Infinite Bombs]
+800AC4A0 0003
+
+[Tiny Phalanx - Infinite Lives]
+800AC634 0002
+
+[Tiny Phalanx - Start With 99 Bombs]
+D00AC4A0 0003
+800AC4A0 0063
+
+[Tiny Phalanx - Start With 99 Lives]
+D00AC634 0002
+800AC634 0063

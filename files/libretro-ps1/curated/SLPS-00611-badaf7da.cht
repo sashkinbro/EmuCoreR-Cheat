@@ -1,0 +1,32 @@
+# Super Puzzle Fighter II X (SLPS-00611)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Super%20Puzzle%20Fighter%20II%20X%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[99 Counter Gems (P2)]
+301A9766 0063
+
+[Max Score (P1)]
+801A958C 967F
+801A958E 0098
+
+[Max Score (P2)]
+801A9838 967F
+801A983A 0098
+
+[Press Triangle For Rainbow Gems (P1)]
+E01BA0D6 0010
+301A962C 0005
+E01BA0D6 0010
+301A962E 0005
+
+[Press Triangle For Rainbow Gems (P2)]
+E01BA0E2 0010
+301A98D8 0005
+E01BA0E2 0010
+301A98DA 0005
+
+[Step 99 Chain (P2)]
+301A9A80 0063

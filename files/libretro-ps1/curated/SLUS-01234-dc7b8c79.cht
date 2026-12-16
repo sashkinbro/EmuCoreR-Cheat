@@ -1,0 +1,511 @@
+# WWF SmackDown! 2 - Know Your Role (SLUS-01234)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WWF%20SmackDown%21%202%20-%20Know%20Your%20Role%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Advanced Enable All Wrestlers - Part 1 (Must Always Be On)]
+D00A08F8 2000
+800A08F8 6942
+D00A0B2C 2000
+800A0B2C 6942
+D00A119C 2000
+800A119C 6942
+D00A25C4 2000
+800A25C4 6942
+D00A3C48 2000
+800A3C48 6942
+D00A6A08 2000
+800A6A08 6942
+
+[Advanced Enable All Wrestlers - Part 2 (Must Always Be On)]
+D00A0BE8 2000
+800A0BE8 654B
+D00A0E1C 2000
+800A0E1C 654B
+D00A148C 2000
+800A148C 654B
+D00A28B4 2000
+800A28B4 654B
+D00A3F38 2000
+800A3F38 654B
+D00A6CF8 2000
+800A6CF8 654B
+
+[Appearance Modifier - Bull Buchanan Wears His Prison Guard Attire]
+80097BCC 1770
+80097FA0 1550
+50000404 0001
+80098404 1600
+50000404 0001
+8009889C 0550
+
+[Appearance Modifier - Goodfather Is Godfather]
+50000404 0001
+80097A4C 1760
+50000404 0001
+80097F90 0160
+50000404 0001
+80098194 1590
+50000404 0001
+8009888C 0160
+
+[Appearance Modifier - Ivory Is Ken Shamrock]
+80096DF4 0044
+80096E1C 0034
+
+[Appearance Modifier - Joey Abs Is Jerry 'The King' Lawler]
+50000404 0001
+800975A4 0700
+50000404 0001
+80097624 0620
+50000404 0001
+80097C18 0700
+50000404 0001
+80097C98 0620
+50000404 0001
+80098474 0700
+50000404 0001
+800984F4 0620
+
+[Appearance Modifier - Kane Wears His Tanktop Outfit]
+800979F0 1890
+50000404 0001
+8009803C 0080
+50000404 0001
+80098114 1650
+50000404 0001
+800988EC 0080
+
+[Appearance Modifier - Perry Saturn Wears His Original Tights]
+50000404 0001
+80097A2C 1810
+50000404 0001
+80097FD4 0140
+
+[Appearance Modifier - Pete Gas Is Sergeant Slaughter]
+50000404 0001
+80097584 0680
+50000404 0001
+80097604 0600
+80097C04 0680
+50000404 0001
+80097C78 0600
+50000404 0001
+80098454 0680
+50000404 0001
+800984D4 0600
+
+[Appearance Modifier - Rodney Is Bob Backlund]
+50000404 0001
+80097614 0610
+50000404 0001
+80097594 0690
+50000404 0001
+80097C08 0690
+50000404 0001
+80097C88 0610
+50000404 0001
+80097464 0690
+50000404 0001
+800974E4 0610
+
+[Appearance Modifier - Trish Stratus Is Goldust]
+80097880 0460
+80097F88 0460
+80098878 0460
+50000404 0001
+800974A4 1360
+50000404 0001
+80097B78 1740
+50000404 0001
+80098374 1570
+
+[Appearance Modifier - Val Venis Wears His Original Tights]
+50000404 0001
+800973F4 1400
+50000404 0001
+800978B4 0350
+50000404 0001
+80097B04 1880
+50000404 0001
+8009802C 0350
+
+[Appearance Modifier - Vince McMahon Wears His Original Tanktop (Doesn't Drape Over Pants)]
+50000404 0001
+800983A4 1290
+50000404 0001
+800986E8 0490
+
+[Character is Another Character Modifiers - Al Snow]
+80096DFC 0036
+
+[Character is Another Character Modifiers - Albert]
+80096DEC 0032
+
+[Character is Another Character Modifiers - Big Bossman]
+80096DF0 0033
+
+[Character is Another Character Modifiers - Big Show]
+80096D88 0007
+
+[Character is Another Character Modifiers - Billy Gunn]
+80096D84 0006
+
+[Character is Another Character Modifiers - Bradshaw]
+80096DCC 0024
+
+[Character is Another Character Modifiers - Buh Buh Ray Dudley]
+80096DD0 0025
+
+[Character is Another Character Modifiers - Bull Buchanan]
+80096E48 0055
+
+[Character is Another Character Modifiers - Cactus Jack]
+80096E70 0065
+
+[Character is Another Character Modifiers - Chris Benoit]
+80096D98 0011
+
+[Character is Another Character Modifiers - Chris Jericho]
+80096D90 0009
+
+[Character is Another Character Modifiers - Christian]
+80096DC4 0022
+
+[Character is Another Character Modifiers - Chyna]
+80096E14 0042
+
+[Character is Another Character Modifiers - Crash Holly]
+80096DE4 0030
+
+[Character is Another Character Modifiers - D'Lo Brown]
+80096DB0 0017
+
+[Character is Another Character Modifiers - D-Von Dudley]
+80096DD4 0026
+
+[Character is Another Character Modifiers - Dean Malenko]
+80096DA0 0013
+
+[Character is Another Character Modifiers - Debra]
+80096E78 0067
+
+[Character is Another Character Modifiers - Eddie Guerrero]
+80096D9C 0012
+
+[Character is Another Character Modifiers - Edge]
+80096DC0 0021
+
+[Character is Another Character Modifiers - Essa Rios]
+80096E10 0041
+
+[Character is Another Character Modifiers - Faarooq]
+80096DC8 0023
+
+[Character is Another Character Modifiers - Funaki]
+80096E50 0057
+
+[Character is Another Character Modifiers - Gangrel]
+80096E08 0039
+
+[Character is Another Character Modifiers - Gerald Brisco]
+80096E58 0059
+
+[Character is Another Character Modifiers - Grand Master Sexay]
+80096DB8 0019
+
+[Character is Another Character Modifiers - Hardcore Holly]
+80096DE0 0029
+
+[Character is Another Character Modifiers - Ivory]
+80096E1C 0044
+
+[Character is Another Character Modifiers - Jacqueline]
+80096E20 0045
+
+[Character is Another Character Modifiers - Jeff Hardy]
+80096DDC 0028
+
+[Character is Another Character Modifiers - Joey Abs]
+80096E64 0062
+
+[Character is Another Character Modifiers - Kane]
+80096D8C 0008
+
+[Character is Another Character Modifiers - Ken Shamrock]
+80096DF4 0034
+
+[Character is Another Character Modifiers - Kurt Angle]
+80096D94 0010
+
+[Character is Another Character Modifiers - Lita]
+80096E2C 0048
+
+[Character is Another Character Modifiers - Mankind]
+80096E44 0054
+
+[Character is Another Character Modifiers - Mark Henry]
+80096D00 0037
+
+[Character is Another Character Modifiers - Matt Hardy]
+80096DD8 0027
+
+[Character is Another Character Modifiers - Michael Cole]
+80096E40 0053
+
+[Character is Another Character Modifiers - Mick Foley]
+80096E6C 0064
+
+[Character is Another Character Modifiers - Pat Patterson]
+80096E54 0058
+
+[Character is Another Character Modifiers - Paul Bearer]
+80096E3C 0052
+
+[Character is Another Character Modifiers - Perry Saturn]
+80096DA4 0014
+
+[Character is Another Character Modifiers - Pete Gas]
+80096E5C 0060
+
+[Character is Another Character Modifiers - Police 1 (Who 30)]
+80096F10 0105
+
+[Character is Another Character Modifiers - Police 2 (Who 31)]
+80096F14 0106
+
+[Character is Another Character Modifiers - Police 3 (Who 32)]
+80096F18 0107
+
+[Character is Another Character Modifiers - Rikishi]
+80096DB4 0018
+
+[Character is Another Character Modifiers - Road Dogg]
+80096D80 0005
+
+[Character is Another Character Modifiers - Rodney]
+80096E60 0061
+
+[Character is Another Character Modifiers - Scotty Too Hotty]
+80096DBC 0020
+
+[Character is Another Character Modifiers - Shane McMahon]
+80096E34 0050
+
+[Character is Another Character Modifiers - Shawn Michaels]
+80096E68 0063
+
+[Character is Another Character Modifiers - Staff 1 (Who 33)]
+80096F1C 0108
+
+[Character is Another Character Modifiers - Staff 2 (Who 34)]
+80096F20 0109
+
+[Character is Another Character Modifiers - Staff 3 (Who 35)]
+80096F24 0110
+
+[Character is Another Character Modifiers - Stephanie McMahon]
+80096E38 0051
+
+[Character is Another Character Modifiers - Steve Blackman]
+80096E0C 0040
+
+[Character is Another Character Modifiers - Steve Richards]
+80096E74 0066
+
+[Character is Another Character Modifiers - Stone Cold]
+80096D70 0001
+
+[Character is Another Character Modifiers - Stone Cold - Average]
+80096E8C 0072
+
+[Character is Another Character Modifiers - Stone Cold - Powerful]
+80096E90 0073
+
+[Character is Another Character Modifiers - Stone Cold - Speedy]
+80096E94 0074
+
+[Character is Another Character Modifiers - Stone Cold - Technical]
+80096E98 0075
+
+[Character is Another Character Modifiers - Stone Cold Vest & Jeans]
+80096F0C 0104
+
+[Character is Another Character Modifiers - Taka Michinoku]
+80096E4C 0056
+
+[Character is Another Character Modifiers - Tazz]
+80096DA8 0015
+
+[Character is Another Character Modifiers - Test]
+80096DE8 0031
+
+[Character is Another Character Modifiers - The Goodfather]
+80096DAC 0016
+
+[Character is Another Character Modifiers - The Kat]
+80096E28 0047
+
+[Character is Another Character Modifiers - The Rock]
+80096D6C 0000
+
+[Character is Another Character Modifiers - The Undertaker]
+80096D74 0002
+
+[Character is Another Character Modifiers - The Undertaker Bandana & Shades]
+80096F08 0103
+
+[Character is Another Character Modifiers - Tori]
+80096E18 0043
+
+[Character is Another Character Modifiers - Triple H]
+80096D78 0003
+
+[Character is Another Character Modifiers - Trish Stratus]
+80096E24 0046
+
+[Character is Another Character Modifiers - Unknown Riot Police]
+80096E7C 0068
+
+[Character is Another Character Modifiers - Unknown Riot Police (Alt)]
+80096E80 0069
+
+[Character is Another Character Modifiers - Unknown Riot Police (Alt 2)]
+80096E84 0070
+
+[Character is Another Character Modifiers - Unknown Riot Police (Alt 3)]
+80096E88 0071
+
+[Character is Another Character Modifiers - Unkown A]
+80096EA0 0077
+
+[Character is Another Character Modifiers - Unkown B]
+80096EA4 0078
+
+[Character is Another Character Modifiers - Unkown C]
+80096EA8 0079
+
+[Character is Another Character Modifiers - Unkown D]
+80096EAC 0080
+
+[Character is Another Character Modifiers - Unkown E]
+80096EB0 0081
+
+[Character is Another Character Modifiers - Unkown F]
+80096EB4 0082
+
+[Character is Another Character Modifiers - Unkown G]
+80096EB8 0083
+
+[Character is Another Character Modifiers - Unkown H]
+80096EBC 0084
+
+[Character is Another Character Modifiers - Unkown I]
+80096EC0 0085
+
+[Character is Another Character Modifiers - Unkown J]
+80096EC4 0086
+
+[Character is Another Character Modifiers - Unkown K]
+80096EC8 0087
+
+[Character is Another Character Modifiers - Unkown L]
+80096ECC 0088
+
+[Character is Another Character Modifiers - Unkown M]
+80096ED0 0089
+
+[Character is Another Character Modifiers - Unkown N]
+80096ED4 0090
+
+[Character is Another Character Modifiers - Unkown O]
+80096ED8 0091
+
+[Character is Another Character Modifiers - Unkown P]
+80096EDC 0092
+
+[Character is Another Character Modifiers - Unkown Q]
+80096EE0 0093
+
+[Character is Another Character Modifiers - Unkown R]
+80096EE4 0094
+
+[Character is Another Character Modifiers - Unkown S]
+80096EE8 0095
+
+[Character is Another Character Modifiers - Unkown T]
+80096EEC 0096
+
+[Character is Another Character Modifiers - Unkown U]
+80096EF0 0097
+
+[Character is Another Character Modifiers - Unkown V]
+80096EF4 0098
+
+[Character is Another Character Modifiers - Unkown W]
+80096EF8 0099
+
+[Character is Another Character Modifiers - Unkown X]
+80096EFC 0100
+
+[Character is Another Character Modifiers - Unkown Y]
+80096F00 0101
+
+[Character is Another Character Modifiers - Val Venis]
+80096DF8 0035
+
+[Character is Another Character Modifiers - Vince McMahon]
+80096E30 0049
+
+[Character is Another Character Modifiers - Vince McMahon Suit]
+80096F04 0102
+
+[Character is Another Character Modifiers - Viscera]
+80096E04 0038
+
+[Character is Another Character Modifiers - X-Pac]
+80096D7C 0004
+
+[Must Be On Before Match Begins - Enable Cactus Jack & Mankind In Create-A-P.P.V. Mode After Unlocking Mick Foley]
+D00A1220 6100
+800A1220 6143
+D010D84C 6100
+8010D84C 614D
+
+[Must Be On Before Match Begins - Fatal 4-Way Is Table Elimination Match (Survivor Only) (GS 2.2 Or Higher Needed!)]
+E0096117 001A
+3009637A 0001
+E0096382 000A
+30096372 0000
+
+[Must Be On Before Match Begins - I Quit Microphone Always Enabled When You Are Backstage]
+E0096374 0001
+30096376 0001
+
+[Must Be On Before Match Begins - Nude Code Version 2 (Parental Advisory - 17+)]
+80115110 FFFF
+80115168 FFFF
+
+[Must Be On Before Match Begins - One On Two Is A Ladder Match (Handicap) (GS 2.2 Or Higher Needed!)]
+E0096117 0004
+3009637B 0001
+
+[Must Be On Before Match Begins - One Special Referee Has TLC (Special Only) (GS 2.2 Or Higher Needed!)]
+E0096117 001C
+30096381 0001
+
+[Must Be On Before Match Begins - Single With Manager Becomes Lumberjack (P1+P2 Vs. P3+P4) (GS 2.2 Or Higher Needed!)]
+E0096117 0001
+30096322 0002
+E0096117 0001
+3009633A 0002
+
+[Must Be On Before Match Begins - Triple Threat In Hell In A Cell (Survivor Only-Pin Anywhere) (GS 2.2 Or Higher Needed!)]
+E0096117 0019
+3009637D 0001
+E009637D 0001
+3009636F 0001
+E009637D 0001
+30096368 0002

@@ -1,0 +1,130 @@
+# Off-World Interceptor Extreme (SLUS-00020)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Off-World%20Interceptor%20Extreme%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Items & Upgrades are Free]
+800C87D8 0000
+800C87DA 0000
+
+[All Vehicles Are Free]
+800D116C 0001
+800D1164 0001
+800D115C 0001
+800D1154 0001
+800D114C 0001
+800D1144 0001
+
+[Hold X For Infinite Shields]
+D00AE166 BFFF
+301524EE 00FF
+
+[Infinite Airstrikes]
+300CD874 0063
+
+[Infinite Jump Jets]
+300B812D 007F
+
+[Infinite Missiles (Alt)]
+300CD873 0063
+
+[Infinite Nitro]
+300CD871 0063
+
+[Infinite Plasma]
+300CD872 0063
+
+[Jump Much Higher]
+300B812C 007F
+
+[Vehicle Max Upgrade - Max Upgrade - Engine - Abductor]
+300D1167 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Engine - Interceptor]
+300D114F 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Engine - Roadkill 409]
+300D1157 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Engine - Vindicator 32000]
+300D1147 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Engine - Violator]
+300D115F 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Engine - VV Sector]
+300D116F 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Gyros - Abductor]
+300D1168 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Gyros - Interceptor]
+300D1150 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Gyros - Roadkill 409]
+300D1158 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Gyros - Vindicator 32000]
+300D1148 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Gyros - Violator]
+300D1160 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Gyros - VV Sector]
+300D1170 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Jump Jets - Abductor]
+300D116A 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Jump Jets - Interceptor]
+300D1152 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Jump Jets - Roadkill 409]
+300D115A 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Jump Jets - Vindicator 32000]
+300D114A 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Jump Jets - Violator]
+300D1162 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Jump Jets - VV Sector]
+300D1172 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Shields - Abductor]
+300D1166 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Shields - Interceptor]
+300D114E 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Shields - Roadkill 409]
+300D1156 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Shields - Vindicator 32000]
+300D1146 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Shields - Violator]
+300D115E 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Shields - VV Sector]
+300D116E 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Tires - Abductor]
+300D1169 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Tires - Interceptor]
+300D1151 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Tires - Roadkill 409]
+300D1159 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Tires - Vindicator 32000]
+300D1149 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Tires - Violator]
+300D1161 0007
+
+[Vehicle Max Upgrade - Max Upgrade - Tires - VV Sector]
+300D1171 0007

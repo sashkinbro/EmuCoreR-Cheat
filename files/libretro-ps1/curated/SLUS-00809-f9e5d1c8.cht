@@ -1,0 +1,89 @@
+# Ehrgeiz - God Bless the Ring (SLUS-00809)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ehrgeiz%20-%20God%20Bless%20the%20Ring%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[No Sword Loss (Both Players)]
+D0026C00 016C
+80026C02 1000
+
+[Equipment - Armor Never Breaks]
+301F37B1 0014
+
+[Equipment - Helmet Never Breaks]
+301F37B9 0014
+
+[Equipment - Shield Never Breaks]
+301F37B5 0014
+
+[Equipment - Weapon Never Breaks]
+301F37AD 0014
+
+[RPG Mode - All Equipment Ultra/Protected-]
+50000404 0000
+801F37AE FFFF
+
+[RPG Mode - Infinite Power Bar]
+801F363E 0080
+
+[RPG Mode - Max Attack Base]
+801F3644 00FF
+
+[RPG Mode - Max Attack Current]
+801F3656 00FF
+
+[RPG Mode - Max Consum. Rate Base]
+801F3650 00FF
+
+[RPG Mode - Max Consum. Rate Current]
+801F3662 00FF
+
+[RPG Mode - Max Defense Base]
+801F3646 00FF
+
+[RPG Mode - Max Defense Current]
+801F3658 00FF
+
+[RPG Mode - Max Dexterity Base]
+801F364C 00FF
+
+[RPG Mode - Max Dexterity Current]
+801F365E 00FF
+
+[RPG Mode - Max Exp Gain Rate Base]
+801F3652 00FF
+
+[RPG Mode - Max Exp Gain Rate Current]
+801F3664 00FF
+
+[RPG Mode - Max Magic Atk Base]
+801F3648 00FF
+
+[RPG Mode - Max Magic Atk Current]
+801F365A 00FF
+
+[RPG Mode - Max Magic Def Current]
+801F365C 00FF
+
+[RPG Mode - Max Magic Dev Base]
+801F364A 00FF
+
+[RPG Mode - Max Magic Stones]
+801F37A8 270F
+
+[RPG Mode - Max Max HP Base]
+801F3642 00FF
+
+[RPG Mode - Max Max HP Current]
+801F3654 00FF
+
+[RPG Mode - Max Power Bar]
+801F3640 00FF
+
+[RPG Mode - Max Speed Base]
+801F364E 00FF
+
+[RPG Mode - Max Speed Current]
+801F3660 00FF

@@ -1,0 +1,12 @@
+# FIFA World Cup 98 - France 98 Soushuu-hen (SLPS-01719)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/FIFA%20World%20Cup%2098%20-%20France%2098%20Soushuu-hen%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Away Team Scores 99]
+8004F12C 0063
+
+[Home Team Scores 99]
+8004F128 0063

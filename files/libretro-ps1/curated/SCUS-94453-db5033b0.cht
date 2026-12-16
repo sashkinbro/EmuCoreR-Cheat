@@ -1,0 +1,17 @@
+# SuperCross Circuit (SCUS-94453)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/SuperCross%20Circuit%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Career Mode - Max Cash]
+800522D8 967F
+800522DA 0098
+
+[Infinite Retries]
+80052106 0003
+
+[Unlock Freeride/Bonus Stuff]
+800520F4 0601
+800520FC 003F

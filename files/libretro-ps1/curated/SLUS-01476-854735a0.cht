@@ -1,0 +1,38 @@
+# Capcom vs. SNK Pro (SLUS-01476)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Capcom%20vs.%20SNK%20Pro%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Health P2]
+8006F610 4EC0
+8006F612 4EC0
+8006F614 4EC0
+
+[9999 vs points]
+8008B71E 270F
+
+[Hit Anywhere P1]
+D00938AC 0177
+800938AC 1D80
+D00938AE 9262
+800938AE 0C00
+80007600 102B
+80007602 0270
+80007604 0002
+80007606 1040
+80007608 0177
+8000760A 9262
+8000760C 0008
+8000760E 23FF
+80007610 0008
+80007612 03E0
+
+[Max Special Meter]
+8006F6C4 FFFF
+8006F6B2 0101
+
+[Max Special Meter both grooves P1]
+8006E704 FFFF
+8006E6F2 0101

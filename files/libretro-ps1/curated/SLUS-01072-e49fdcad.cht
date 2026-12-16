@@ -1,0 +1,200 @@
+# Evil Dead - Hail to the King (SLUS-01072)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Evil%20Dead%20-%20Hail%20to%20the%20King%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Never Get Hit]
+D01D16D4 0001
+801D16D4 001A
+D01D16D4 0024
+801D16D4 001A
+D01D16D4 0025
+801D16D4 001A
+D01D16D4 0026
+801D16D4 001A
+D01D16D4 0027
+801D16D4 001A
+D01D16D4 0028
+801D16D4 001A
+D01D16D4 0029
+801D16D4 001A
+D01D16D4 002A
+801D16D4 001A
+
+[Inventory Slot 1 - Activator]
+80076F28 0000
+80076F30 0000
+
+[Inventory Slot 2 - Activator]
+80076F50 0000
+80076F58 0001
+
+[Inventory Slot 2 - Max Item]
+80076F60 03E7
+
+[Inventory Slot 3 - Activator]
+80076F78 0000
+80076F80 0002
+
+[Inventory Slot 3 - Max Item]
+80076F88 03E7
+
+[Inventory Slot 4 - Activator]
+80076FA0 0000
+80076FA8 0003
+
+[Inventory Slot 4 - Max Item]
+80076FB0 03E7
+
+[Inventory Slot 5 - Activator]
+80076FC8 0000
+80076FD0 0004
+
+[Inventory Slot 5 - Max Item]
+80076FD8 03E7
+
+[Inventory Slot 6 - Activator]
+80076FF0 0000
+80076FF8 0005
+
+[Inventory Slot 6 - Max Item]
+80077000 03E7
+
+[Inventory Slot 7 - Activator]
+80077018 0000
+80077020 0006
+
+[Inventory Slot 7 - Max Item]
+80077028 03E7
+
+[Inventory Slot 8 - Activator]
+80077040 0000
+80077048 0007
+
+[Inventory Slot 8 - Max Item]
+80077050 03E7
+
+[Inventory Slot 9 - Activator]
+80077068 0000
+80077070 0008
+
+[Inventory Slot 9 - Max Item]
+80077078 03E7
+
+[Inventory Slot 10 - Activator]
+80077090 0000
+80077098 0009
+
+[Inventory Slot 10 - Max Item]
+800770A0 03E7
+
+[Inventory Slot 11 - Activator]
+800770B8 0000
+800770C0 000A
+
+[Inventory Slot 11 - Max Item]
+800770C8 03E7
+
+[Inventory Slot 12 - Activator]
+800770E0 0000
+800770E8 000B
+
+[Inventory Slot 12 - Max Item]
+800770F0 03E7
+
+[Chest Slot 1 - Activator]
+80077520 0000
+80077528 0000
+
+[Chest Slot 2 - Activator]
+80077548 0000
+80077550 0001
+
+[Chest Slot 2 - Max Item]
+80077558 03E7
+
+[Chest Slot 3 - Activator]
+80077570 0000
+80077578 0002
+
+[Chest Slot 3 - Max Item]
+80077580 03E7
+
+[Chest Slot 4 - Activator]
+80077598 0000
+800775A0 0003
+
+[Chest Slot 4 - Max Item]
+800775A8 03E7
+
+[Chest Slot 5 - Activator]
+800775C0 0000
+800775C8 0004
+
+[Chest Slot 5 - Max Item]
+800775D0 03E7
+
+[Chest Slot 6 - Activator]
+800775E8 0000
+800775F0 0005
+
+[Chest Slot 6 - Max Item]
+800775F8 03E7
+
+[Chest Slot 7 - Activator]
+80077610 0000
+80077618 0006
+
+[Chest Slot 7 - Max Item]
+80077620 03E7
+
+[Chest Slot 8 - Activator]
+80077638 0000
+80077640 0007
+
+[Chest Slot 8 - Max Item]
+80077648 03E7
+
+[Chest Slot 9 - Activator]
+80077660 0000
+80077668 0008
+
+[Chest Slot 9 - Max Item]
+80077670 03E7
+
+[Chest Slot 10 - Activator]
+80077688 0000
+80077690 0009
+
+[Chest Slot 10 - Max Item]
+80077698 03E7
+
+[Chest Slot 11 - Activator]
+800776B0 0000
+800776B8 000A
+
+[Chest Slot 11 - Max Item]
+800776C0 03E7
+
+[Chest Slot 12 - Activator]
+800776D8 0000
+800776E0 000B
+
+[Chest Slot 12 - Max Item]
+800776E8 03E7
+
+[Chest Slot 13 - Activator]
+80077700 0000
+80077708 000C
+
+[Chest Slot 13 - Max Item]
+80077710 03E7
+
+[Chest Slot 14 - Activator]
+80077728 0000
+80077730 000D
+
+[Chest Slot 14 - Max Item]
+80077738 03E7

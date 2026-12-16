@@ -1,0 +1,26 @@
+# Crime Crackers (SCPS-10003)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crime%20Crackers%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Health]
+8002B626 0000
+
+[Infinite Gun Bullets]
+8001002C 270F
+
+[Infinite Bombs]
+80020762 0000
+
+[Infinite Gold]
+80010040 EA60
+
+[Infinite & Max Health Character 1 (Brown Hair Girl)]
+80010264 03E7
+80010266 03E7
+
+[Infinite & Max Health Character 3 (Blonde Girl)]
+80010290 03E7
+80010292 03E7

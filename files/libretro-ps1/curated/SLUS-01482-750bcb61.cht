@@ -1,0 +1,28 @@
+# Madden NFL 2003 (SLUS-01482)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Madden%20NFL%202003%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cannot Be Tackled]
+8012243C 1D80
+8012243E 0C00
+80007600 8007
+80007602 3C02
+80007604 B276
+80007606 8442
+80007608 0400
+8000760A 3042
+8000760C 0002
+8000760E 1040
+80007610 0003
+80007612 3402
+80007614 0001
+80007616 3402
+80007618 003D
+8000761A A242
+8000761C 0048
+8000761E 8E42
+80007620 0008
+80007622 03E0

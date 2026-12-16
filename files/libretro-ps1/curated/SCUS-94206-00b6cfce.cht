@@ -1,0 +1,100 @@
+# Samurai Shodown III - Blades of Blood (SCUS-94206)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Samurai%20Shodown%20III%20-%20Blades%20of%20Blood%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Time]
+800184E0 2063
+
+[25% Energy P1]
+D00185B4 0080
+800185B4 0020
+
+[50% Energy P1]
+D00185B4 0080
+800185B4 0040
+
+[75% Energy P1]
+D00185B4 0080
+800185B4 0060
+
+[No Energy P1]
+800185B4 0000
+
+[1-Hit Death P1]
+D00185B4 0080
+800185B4 0001
+
+[Infinite Energy P2]
+800186B4 0080
+
+[25% Energy P2]
+D00186B4 0080
+800186B4 0020
+
+[50% Energy P2]
+D00186B4 0080
+800186B4 0040
+
+[75% Energy P2]
+D00186B4 0080
+800186B4 0060
+
+[No Energy P2]
+800186B4 0000
+
+[1-Hit Death P2]
+D00186B4 0080
+800186B4 0001
+
+[POW Always Empty P1]
+800185BE 0000
+
+[POW Always Full P2]
+800186BE 4000
+
+[POW Always Empty P2]
+800186BE 0000
+
+[Infinite Guards P1]
+800185DA 0005
+
+[No Guards P1]
+800185DA 0000
+
+[Infinite Guards P2]
+800186DA 0005
+
+[No Guards P2]
+800186DA 0000
+
+[P1 Never Wins]
+800185D4 0000
+
+[P1 Needs 1 Win to Win]
+D00185D4 0000
+800185D4 0001
+
+[P2 Never Wins]
+800186D4 0000
+
+[P2 Needs 1 Win to Win]
+D00186D4 0000
+800186D4 0001
+
+[Infinite Time (Alt)]
+300184E0 0063
+
+[Infinite Time (ASM)]
+3009B697 00A3
+
+[New fighter for P1]
+800106C8 030C
+
+[New fighter for P2]
+800106C8 0C02
+
+[POW Meter is fully charged (ASM)]
+800BB13A 2400

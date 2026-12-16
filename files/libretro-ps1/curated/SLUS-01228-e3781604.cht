@@ -1,0 +1,24 @@
+# V.I.P. (SLUS-01228)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/V.I.P.%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[FAKE Infinite Health]
+80088BA8 0018
+
+[Health Bar Always Invisible]
+80088BB4 0000
+
+[Max Score]
+800888A0 967F
+800888A2 0098
+
+[Enable All Movies in Gallery]
+50001808 0000
+800755B8 0002
+
+[Enable All Photos in Gallery]
+50003008 0000
+80075438 0002

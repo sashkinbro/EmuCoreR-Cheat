@@ -1,0 +1,32 @@
+# Heart of Darkness (SLUS-00696)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Heart%20of%20Darkness%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Moonjump (See info note!)]
+E0076839 0040
+10000002 0001
+E0076839 0000
+30000002 0000
+E0076839 00C0
+10000002 0001
+E0076839 0000
+30000002 0000
+E3000002 0006
+1108D144 0006
+E3000002 000C
+1008D144 0003
+E3000002 0012
+30000002 0000
+
+[Remove most enemies from the game (Select+R1/L1 On/Off) 'See info note!']
+D0076838 0801
+8002FC88 0000
+D0076838 0801
+8002FC8A 2463
+D0076838 0401
+8002FC88 0100
+D0076838 0401
+8002FC8A 2463

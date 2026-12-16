@@ -1,0 +1,14 @@
+# Card Games (SLUS-01379)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Card%20Games%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have 99.999.999 money in blackjack]
+801179AC E0FF
+801179AE 05F5
+
+[Have 999999999 credit in store]
+800AA828 C9FF
+800AA82A 3B9A

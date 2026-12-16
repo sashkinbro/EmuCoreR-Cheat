@@ -1,0 +1,40 @@
+# Viewpoint (SLUS-00033)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Viewpoint%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Activate Fire Bomb (Press L2)]
+D0083AA8 0100
+801D22A4 0302
+D0083AA8 0100
+801D22A6 0001
+
+[Activate Homing Bomb (Press R2)]
+D0083AA8 0200
+801D22A4 0103
+D0083AA8 0200
+801D22A6 0002
+
+[Activate Wave Bomb (Press L2 & R2)]
+D0083AA8 0300
+801D22A4 0201
+D0083AA8 0300
+801D22A6 0003
+
+[Indestructible]
+801DFC98 0002
+
+[Infinite Bombs]
+801D22A2 0003
+
+[Infinite Credits]
+801E074E 0003
+
+[Infinite Lives (Alt)]
+801D22AE 0003
+
+[Start With High Score]
+D01DFCAC 0000
+801DFCAC FFFF

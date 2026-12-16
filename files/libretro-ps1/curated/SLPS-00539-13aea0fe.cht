@@ -1,0 +1,9 @@
+# Star Gladiator - Episode I - Final Crusade (SLPS-00539)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Gladiator%20-%20Episode%20I%20-%20Final%20Crusade%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[No Energy P1]
+801D7E0C 0000

@@ -1,0 +1,592 @@
+# NHL Rock the Rink (SLUS-01085)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NHL%20Rock%20the%20Rink%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Anaheim - Unlock All Challenges]
+30091466 000F
+
+[Anaheim - Unlock All Gear]
+3009145A 000F
+
+[Anaheim - Unlock All Skates]
+30091459 000F
+
+[Anaheim - Unlock All Sticks]
+3009145B 000F
+
+[Atlanta - Unlock All Challenges]
+30091476 000F
+
+[Atlanta - Unlock All Gear]
+3009146A 000F
+
+[Atlanta - Unlock All Skates]
+30091469 000F
+
+[Atlanta - Unlock All Sticks]
+3009146B 000F
+
+[Boston - Unlock All Challenges]
+30091486 000F
+
+[Boston - Unlock All Gear]
+3009147A 000F
+
+[Boston - Unlock All Skates]
+30091479 000F
+
+[Boston - Unlock All Sticks]
+3009147B 000F
+
+[Brigade - Have All Challenges]
+300913C6 000F
+
+[Brigade - Have All Gear]
+300913BA 000F
+
+[Brigade - Have All Skates]
+300913B9 000F
+
+[Brigade - Have All Sticks]
+300913BB 000F
+
+[Buffalo - Unlock All Challenges]
+30091496 000F
+
+[Buffalo - Unlock All Gear]
+3009148A 000F
+
+[Buffalo - Unlock All Skates]
+30091489 000F
+
+[Buffalo - Unlock All Sticks]
+3009148B 000F
+
+[Cabbies - Have All Challenges]
+300913D6 000F
+
+[Cabbies - Have All Gear]
+300913CA 000F
+
+[Cabbies - Have All Skates]
+300913C9 000F
+
+[Cabbies - Have All Sticks]
+300913CB 000F
+
+[Calgary - Unlock All Challenges]
+300914A6 000F
+
+[Calgary - Unlock All Gear]
+3009149A 000F
+
+[Calgary - Unlock All Skates]
+30091499 000F
+
+[Calgary - Unlock All Sticks]
+3009149B 000F
+
+[Carolina - Unlock All Challenges]
+300914B6 000F
+
+[Carolina - Unlock All Gear]
+300914AA 000F
+
+[Carolina - Unlock All Skates]
+300914A9 000F
+
+[Carolina - Unlock All Sticks]
+300914AB 000F
+
+[Chicago - Unlock All Challenges]
+300914C6 000F
+
+[Chicago - Unlock All Gear]
+300914BA 000F
+
+[Chicago - Unlock All Skates]
+300914B9 000F
+
+[Chicago - Unlock All Sticks]
+300914BB 000F
+
+[Colorado - Unlock All Challenges]
+300914D6 000F
+
+[Colorado - Unlock All Gear]
+300914CA 000F
+
+[Colorado - Unlock All Skates]
+300914C9 000F
+
+[Colorado - Unlock All Sticks]
+300914CB 000F
+
+[Created Team - Unlock All Challenges]
+30091656 000F
+
+[Created Team - Unlock All Gear]
+3009164A 000F
+
+[Created Team - Unlock All Skates]
+30091649 000F
+
+[Created Team - Unlock All Sticks]
+3009164B 000F
+
+[Dallas - Unlock All Challenges]
+300914E6 000F
+
+[Dallas - Unlock All Gear]
+300914DA 000F
+
+[Dallas - Unlock All Skates]
+300914D9 000F
+
+[Dallas - Unlock All Sticks]
+300914DB 000F
+
+[Demolition - Have All Challenges]
+300913E6 000F
+
+[Demolition - Have All Gear]
+300913DA 000F
+
+[Demolition - Have All Skates]
+300913D9 000F
+
+[Demolition - Have All Sticks]
+300913DB 000F
+
+[Demons - Have All Challenges]
+300913F6 000F
+
+[Demons - Have All Gear]
+300913EA 000F
+
+[Demons - Have All Skates]
+300913E9 000F
+
+[Demons - Have All Sticks]
+300913EB 000F
+
+[Detroit - Unlock All Challenges]
+300914F6 000F
+
+[Detroit - Unlock All Gear]
+300914EA 000F
+
+[Detroit - Unlock All Skates]
+300914E9 000F
+
+[Detroit - Unlock All Sticks]
+300914EB 000F
+
+[Edmonton - Unlock All Challenges]
+30091506 000F
+
+[Edmonton - Unlock All Gear]
+300914FA 000F
+
+[Edmonton - Unlock All Skates]
+300914F9 000F
+
+[Edmonton - Unlock All Sticks]
+300914FB 000F
+
+[Florida - Unlock All Challenges]
+30091516 000F
+
+[Florida - Unlock All Gear]
+3009150A 000F
+
+[Florida - Unlock All Skates]
+30091509 000F
+
+[Florida - Unlock All Sticks]
+3009150B 000F
+
+[Gangsters - Have All Challenges]
+30091406 000F
+
+[Gangsters - Have All Gear]
+300913FA 000F
+
+[Gangsters - Have All Skates]
+300913F9 000F
+
+[Gangsters - Have All Sticks]
+300913FB 000F
+
+[Los Angeles - Unlock All Challenges]
+30091526 000F
+
+[Los Angeles - Unlock All Gear]
+3009151A 000F
+
+[Los Angeles - Unlock All Skates]
+30091519 000F
+
+[Los Angeles - Unlock All Sticks]
+3009151B 000F
+
+[Montreal - Unlock All Challenges]
+30091536 000F
+
+[Montreal - Unlock All Gear]
+3009152A 000F
+
+[Montreal - Unlock All Skates]
+30091529 000F
+
+[Montreal - Unlock All Sticks]
+3009152B 000F
+
+[Nashville - Unlock All Challenges]
+30091546 000F
+
+[Nashville - Unlock All Gear]
+3009153A 000F
+
+[Nashville - Unlock All Skates]
+30091539 000F
+
+[Nashville - Unlock All Sticks]
+3009153B 000F
+
+[New Jersey - Unlock All Challenges]
+30091556 000F
+
+[New Jersey - Unlock All Gear]
+3009154A 000F
+
+[New Jersey - Unlock All Skates]
+30091549 000F
+
+[New Jersey - Unlock All Sticks]
+3009154B 000F
+
+[NHL Elite - Unlock All Challenges]
+30091646 000F
+
+[North America - Unlock All Challenges]
+30091626 000F
+
+[NY Islanders - Unlock All Challenges]
+30091566 000F
+
+[NY Islanders - Unlock All Gear]
+3009155A 000F
+
+[NY Islanders - Unlock All Skates]
+30091559 000F
+
+[NY Islanders - Unlock All Sticks]
+3009155B 000F
+
+[NY Rangers - Unlock All Challenges]
+30091576 000F
+
+[NY Rangers - Unlock All Gear]
+3009156A 000F
+
+[NY Rangers - Unlock All Skates]
+30091569 000F
+
+[NY Rangers - Unlock All Sticks]
+3009156B 000F
+
+[Ottawa - Unlock All Challenges]
+30091586 000F
+
+[Ottawa - Unlock All Gear]
+3009157A 000F
+
+[Ottawa - Unlock All Skates]
+30091579 000F
+
+[Ottawa - Unlock All Sticks]
+3009157B 000F
+
+[Philadelphia - Unlock All Challenges]
+30091596 000F
+
+[Philadelphia - Unlock All Gear]
+3009158A 000F
+
+[Philadelphia - Unlock All Skates]
+30091589 000F
+
+[Philadelphia - Unlock All Sticks]
+3009158B 000F
+
+[Phoenix - Unlock All Challenges]
+300915A6 000F
+
+[Phoenix - Unlock All Gear]
+3009159A 000F
+
+[Phoenix - Unlock All Skates]
+30091599 000F
+
+[Phoenix - Unlock All Sticks]
+3009159B 000F
+
+[Pittsburgh - Unlock All Challenges]
+300915B6 000F
+
+[Pittsburgh - Unlock All Gear]
+300915AA 000F
+
+[Pittsburgh - Unlock All Skates]
+300915A9 000F
+
+[Pittsburgh - Unlock All Sticks]
+300915AB 000F
+
+[Psycho Delics - Have All Challenges]
+30091426 000F
+
+[Psycho Delics - Have All Gear]
+3009141A 000F
+
+[Psycho Delics - Have All Skates]
+30091419 000F
+
+[Psycho Delics - Have All Sticks]
+3009141B 000F
+
+[Rattlers - Have All Challenges]
+30091436 000F
+
+[Rattlers - Have All Gear]
+3009142A 000F
+
+[Rattlers - Have All Skates]
+30091429 000F
+
+[Rattlers - Have All Sticks]
+3009142B 000F
+
+[San Jose - Unlock All Challenges]
+300915D6 000F
+
+[San Jose - Unlock All Gear]
+300915CA 000F
+
+[San Jose - Unlock All Skates]
+300915C9 000F
+
+[San Jose - Unlock All Sticks]
+300915CB 000F
+
+[St. Louis - Unlock All Challenges]
+300915C6 000F
+
+[St. Louis - Unlock All Gear]
+300915BA 000F
+
+[St. Louis - Unlock All Skates]
+300915B9 000F
+
+[St. Louis - Unlock All Sticks]
+300915BB 000F
+
+[Sting - Have All Challenges]
+30091456 000F
+
+[Sting - Have All Gear]
+3009144A 000F
+
+[Sting - Have All Skates]
+30091449 000F
+
+[Sting - Have All Sticks]
+3009144B 000F
+
+[Sting - Unlock Anaheim]
+80091458 0001
+
+[Sting - Unlock Atlanta]
+80091468 0001
+
+[Sting - Unlock Boston]
+80091478 0001
+
+[Sting - Unlock Buffalo]
+80091488 0001
+
+[Sting - Unlock Calgary]
+80091498 0001
+
+[Sting - Unlock Carolina]
+800914A8 0001
+
+[Sting - Unlock Chicago]
+800914B8 0001
+
+[Sting - Unlock Colorado]
+800914C8 0001
+
+[Sting - Unlock Dallas]
+800914D8 0001
+
+[Sting - Unlock Detroit]
+800914E8 0001
+
+[Sting - Unlock Edmonton]
+800914F8 0001
+
+[Sting - Unlock Florida]
+80091508 0001
+
+[Sting - Unlock Los Angeles]
+80091518 0001
+
+[Sting - Unlock Montreal]
+80091528 0001
+
+[Sting - Unlock Nashville]
+80091538 0001
+
+[Sting - Unlock New Jersey]
+80091548 0001
+
+[Sting - Unlock NHL Elite]
+80091638 0001
+
+[Sting - Unlock North America]
+80091618 0001
+
+[Sting - Unlock NY Islanders]
+80091558 0001
+
+[Sting - Unlock NY Rangers]
+80091568 0001
+
+[Sting - Unlock Ottawa]
+80091578 0001
+
+[Sting - Unlock Philadelphia]
+80091588 0001
+
+[Sting - Unlock Phoenix]
+80091598 0001
+
+[Sting - Unlock Pittsburgh]
+800915A8 0001
+
+[Sting - Unlock San Jose]
+800915C8 0001
+
+[Sting - Unlock St. Louis]
+800915B8 0001
+
+[Sting - Unlock Tampa Bay]
+800915D8 0001
+
+[Sting - Unlock Toronto]
+800915E8 0001
+
+[Sting - Unlock Vancouver]
+800915F8 0001
+
+[Sting - Unlock Washington]
+80091608 0001
+
+[Sting - Unlock World]
+80091628 0001
+
+[Tampa Bay - Unlock All Challenges]
+300915E6 000F
+
+[Tampa Bay - Unlock All Gear]
+300915DA 000F
+
+[Tampa Bay - Unlock All Skates]
+300915D9 000F
+
+[Tampa Bay - Unlock All Sticks]
+300915DB 000F
+
+[Toronto - Unlock All Challenges]
+300915F6 000F
+
+[Toronto - Unlock All Gear]
+300915EA 000F
+
+[Toronto - Unlock All Skates]
+300915E9 000F
+
+[Toronto - Unlock All Sticks]
+300915EB 000F
+
+[Vancouver - Unlock All Challenges]
+30091606 000F
+
+[Vancouver - Unlock All Gear]
+300915FA 000F
+
+[Vancouver - Unlock All Skates]
+300915F9 000F
+
+[Vancouver - Unlock All Sticks]
+300915FB 000F
+
+[Washington - Unlock All Challenges]
+30091616 000F
+
+[Washington - Unlock All Gear]
+3009160A 000F
+
+[Washington - Unlock All Skates]
+30091609 000F
+
+[Washington - Unlock All Sticks]
+3009160B 000F
+
+[World - Unlock All Challenges]
+30091636 000F
+
+[Combined - Unlock All Challenges (Cheat Device 3.0 Or Higher Needed!)]
+50000510 0000
+300913C6 000F
+30091426 000F
+30091436 000F
+30091456 000F
+50003010 0000
+30091466 000F
+
+[Combined - Unlock All Gear (Cheat Device 3.0 Or Higher Needed!)]
+50000510 0000
+300913BA 000F
+3009141A 000F
+3009142A 000F
+3009144A 000F
+50003010 0000
+3009145A 000F
+
+[Combined - Unlock All Skates (Cheat Device 3.0 Or Higher Needed!)]
+50000510 0000
+300913B9 000F
+30091419 000F
+30091429 000F
+30091449 000F
+50003010 0000
+30091459 000F
+
+[Combined - Unlock All Sticks (Cheat Device 3.0 Or Higher Needed!)]
+50000510 0000
+300913BB 000F
+3009141B 000F
+3009142B 000F
+3009144B 000F
+50003010 0000
+3009145B 000F
+
+[Combined - Unlock All Teams (Cheat Device 3.0 Or Higher Needed!)]
+50001F10 0000
+30091458 0001

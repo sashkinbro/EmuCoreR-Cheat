@@ -1,0 +1,15 @@
+# Need for Speed III - Hot Pursuit (SLUS-00620)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Need%20for%20Speed%20III%20-%20Hot%20Pursuit%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Game Setup Screen - Ghost Car And Breaking Assist (0-Off/1-On)]
+800FA9C8 CCDD
+
+[Game Setup Screen - Traction Assist And Best Line (0-Off/1-On)]
+800FA9CA EEFF
+
+[Options Menu - Display - Tachometer (0-Off/1-On)]
+800FAA8A 0001

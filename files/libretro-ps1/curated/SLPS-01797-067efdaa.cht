@@ -1,0 +1,23 @@
+# DigimonWorld (SLPS-01797)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/DigimonWorld%20%28Japan%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Infinite Money]
+8013E294 967F
+8013E296 0098
+
+[Max Power]
+80141D40 0064
+80141D42 0064
+8016B0BC 03E7
+8016B0BE 03E7
+8016B0C0 03E7
+8016B0C2 03E7
+
+[Max Speed]
+8016B0C0 0063
+8016B0C2 0063

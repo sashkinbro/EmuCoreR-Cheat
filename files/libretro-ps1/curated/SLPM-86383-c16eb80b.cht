@@ -1,0 +1,40 @@
+# Disney's Tarzan (SLPM-86383)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20Tarzan%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Letters]
+8005B58C FFFF
+
+[Have Knife]
+D00A63AE 0000
+800A6404 0010
+
+[Infinite Fruit]
+D00A63AE 0000
+800A6862 0063
+D00A63AE 0000
+800A6864 0063
+D00A63AE 0000
+800A6866 0063
+
+[Infinite HP]
+D00A63AE 0000
+800A63B6 0160
+
+[Infinite Lives]
+D00A63AE 0000
+8005B5BA 0063
+
+[Max Coins]
+D00A63AE 0000
+8005B5BC 03E7
+
+[Unlock Extras]
+8005B586 8001
+50000D02 0000
+3005B5C3 00FF
+50000D02 0000
+3005B5C4 0064

@@ -1,0 +1,17 @@
+# Disney's Lilo & Stitch (SCUS-94646)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20Lilo%20%26%20Stitch%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Debug Mode]
+300BD369 0001
+
+[GodMode]
+80061750 8710
+80061752 0801
+
+[Stitch Always Able To Roll]
+80069F80 00CE
+80069F82 A104

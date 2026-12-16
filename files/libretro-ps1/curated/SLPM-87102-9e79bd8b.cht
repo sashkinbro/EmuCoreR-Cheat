@@ -1,0 +1,31 @@
+# Bomberman Fantasy Race (SLPM-87102, SLPS-01525, SLPS-91138)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bomberman%20Fantasy%20Race%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Come First]
+300100F6 0001
+
+[Infinite GB (Money)]
+80143774 869F
+
+[Infinite Gold]
+80142298 0E20
+8015643C 03E7
+
+[Infinite Money]
+80143774 967F
+80143776 0098
+
+[Infinite Turbo]
+800100EA 06FF
+
+[P1 All Monster]
+8014376E FFFF
+
+[Time For Laps-00'00'00]
+80142298 0000
+8014229C 0000
+801422A0 0000

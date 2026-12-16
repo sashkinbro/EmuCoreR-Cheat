@@ -1,0 +1,70 @@
+# Fighter Maker (SLUS-00641)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Fighter%20Maker%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Disable Blocking Both Players]
+80068AC6 A420
+
+[Player 2 Takes All Damage]
+8005F982 3410
+
+[P1 1-Hit Death]
+D01E2230 0000
+801E2230 0100
+
+[P1 25% Energy]
+D01E2230 0000
+801E2230 3200
+
+[P1 50% Energy]
+D01E2230 0000
+801E2230 6400
+
+[P1 75% Energy]
+D01E2230 0000
+801E2230 9600
+
+[P1 Infinite Energy]
+801E2230 C800
+
+[P1 Needs 1 Win To Win (Cheat Device 2.2 or Higher Needed!)]
+E01E1D90 0000
+301E1D90 0001
+
+[P1 Never Wins]
+301E1D90 0000
+
+[P1 No Energy]
+801E2230 0000
+
+[P2 1-Hit Death]
+D01E2234 0000
+801E2234 0100
+
+[P2 25% Energy]
+D01E2234 0000
+801E2234 3200
+
+[P2 50% Energy]
+D01E2234 0000
+801E2234 6400
+
+[P2 75% Energy]
+D01E2234 0000
+801E2234 9600
+
+[P2 Infinite Energy]
+801E2234 C800
+
+[P2 Needs 1 Win To Win]
+E01E1D91 0000
+301E1D91 0001
+
+[P2 Never Wins]
+301E1D91 0000
+
+[P2 No Energy]
+801E2234 0000

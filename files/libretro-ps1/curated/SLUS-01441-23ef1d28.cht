@@ -1,0 +1,39 @@
+# Largo Winch - Commando SAR (SLUS-01441)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Largo%20Winch%20-%20Commando%20SAR%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Item - Have Copied Document]
+300A45F8 0001
+
+[Item - Have Crowbar]
+300A45E8 0001
+
+[Item - Have Documents]
+300A45F4 0001
+
+[Item - Have Fuse]
+300A45E4 0001
+
+[Item - Have Gas Bottle]
+300A4604 0001
+
+[Item - Have Keys]
+300A4600 0001
+
+[Item - Have Radio]
+300A45E0 0001
+
+[Item - Have Safe Combo]
+300A45F0 0001
+
+[Item - Have Security Card]
+300A45FC 0001
+
+[Item - Have Security Card 2]
+300A4608 0001
+
+[Item - Have Toolbox]
+300A45EC 0001

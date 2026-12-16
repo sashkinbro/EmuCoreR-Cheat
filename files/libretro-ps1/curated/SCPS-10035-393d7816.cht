@@ -1,0 +1,195 @@
+# Alundra (SCPS-10035)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alundra%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Ancient Armor (古代の鎧)]
+301DE600 0001
+
+[Have Charm Boots (魔法の靴)]
+301DE624 0001
+
+[Have Fiend Blade (魔剣)]
+301DE5C0 0001
+
+[Have Fire Wand (炎の杖)]
+301DE5F4 0001
+
+[Have Holy Sword (聖なる剣)]
+301DE5C4 0001
+
+[Have Hunter's Bow (狩人の弓)]
+301DE5C8 0001
+
+[Have Ice Wand (氷の杖)]
+301DE5EC 0001
+
+[Have Iron Flail (鉄のフレイル)]
+301DE5D8 0001
+
+[Have Leather Armor (革の鎧)]
+301DE5FC 0001
+
+[Have Legendary Sword (伝説の剣)]
+301DE5D4 0001
+
+[Have Long Boots (七里の長靴)]
+301DE61C 0001
+
+[Have Merman Boots (マーマンの靴)]
+301DE620 0001
+
+[Have Silver Armor (銀の鎧)]
+301DE604 0001
+
+[Have Spirit Wand (精霊の杖)]
+301DE5D0 0001
+
+[Have Steel Flail (鋼のフレイル)]
+301DE5DC 0001
+
+[Have Sword (剣)]
+301DE5BC 0001
+
+[Have Willow Bow (柳の弓)]
+301DE5CC 0001
+
+[(未使用の武器) Have Unusable Flail (使えないフレイル)]
+301DE5E0 0001
+
+[(未使用の武器) Have Unusable Flail 2 (使えないフレイル 2)]
+301DE5E4 0001
+
+[(未使用の武器) Have Unusable Wand (使えない杖)]
+301DE5F0 0001
+
+[Have Agathe Crest (アゲートの紋章)]
+301DE6B8 0001
+
+[Have Aqua Cape (水のマント)]
+301DE654 0001
+
+[Have Bomb (爆弾)]
+301DE640 0001
+
+[Have Book Of Elna (エルナの書)]
+301DE714 0001
+
+[Have Book Of Runes (ルーンの書)]
+301DE710 0001
+
+[Have Bouquet (花束)]
+301DE6DC 0001
+
+[Have Broken Armor (壊れた鎧)]
+301DE638 0001
+
+[Have Curious Key (不思議な鍵)]
+301DE718 0001
+
+[Have Diamond Crest (ダイヤモンドの紋章)]
+301DE6C4 0001
+
+[Have Earth Book (地の本)]
+301DE664 0001
+
+[Have Earth Scroll (地の巻物)]
+301DE660 0001
+
+[Have Elevator Key (エレベーターの鍵)]
+301DE6A4 0001
+
+[Have Emerald Crest (エメラルドの紋章)]
+301DE6C0 0001
+
+[Have Fire Book (火の本)]
+301DE674 0001
+
+[Have Fire Scroll (火の巻物)]
+301DE670 0001
+
+[Have Garnet Crest (ガーネットの紋章)]
+301DE6BC 0001
+
+[Have Herbs (薬草)]
+301DE644 0009
+
+[Have Jess' Letter (ジェスの手紙)]
+301DE6E4 0001
+
+[Have Magic Elixir (魔法のエリクサー)]
+301DE64C 0001
+
+[Have Nava's Charm (ナバのお守り)]
+301DE68C 0001
+
+[Have Oak's Ring (オークの指輪)]
+301DE684 0001
+
+[Have Olga's Ring (オルガの指輪)]
+301DE680 0001
+
+[Have Power Glove (力の手袋)]
+301DE6A0 0001
+
+[Have Recovery Ring (回復の指輪)]
+301DE690 0001
+
+[Have Refresher (回復薬)]
+301DE694 0001
+
+[Have Ruby Crest (ルビーの紋章)]
+301DE6AC 0001
+
+[Have Sand Cape (砂のマント)]
+301DE634 0001
+
+[Have Sapphire Crest (サファイアの紋章)]
+301DE6B0 0001
+
+[Have Secret Pass (秘密の通行証)]
+301DE698 0001
+
+[Have Silver Armlet (銀の腕輪)]
+301DE688 0001
+
+[Have Sluice Key (水門の鍵)]
+301DE6D8 0001
+
+[Have Small Key (小さな鍵)]
+301DE6E0 0001
+
+[Have Spring Bean (春の豆)]
+301DE630 0001
+
+[Have Strength Elixir (力のエリクサー)]
+301DE648 0001
+
+[Have Strength Tonic (力のトニック)]
+301DE658 0001
+
+[Have Topaz Crest (トパーズの紋章)]
+301DE6B4 0001
+
+[Have Tree Gem (木の宝石)]
+301DE6E8 0001
+
+[Have Water Book (水の本)]
+301DE66C 0001
+
+[Have Water Scroll (水の巻物)]
+301DE668 0001
+
+[Have Wind Book (風の本)]
+301DE67C 0001
+
+[Have Wind Scroll (風の巻物)]
+301DE678 0001
+
+[Have Wonder Essence (神聖なエッセンス)]
+301DE650 0001
+
+[Have Zolist's Stone (ゾリストの石)]
+301DE6EC 0001

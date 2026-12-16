@@ -1,0 +1,355 @@
+# N-Gen Racing (SLUS-01155)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/N-Gen%20Racing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Arcade AM - Have Gold Medal - Al Abraq Valley]
+300724C7 0001
+
+[Arcade AM - Have Gold Medal - Coniston Water]
+300724BD 0001
+
+[Arcade AM - Have Gold Medal - Cook Islands]
+300724C0 0001
+
+[Arcade AM - Have Gold Medal - Elliot Creek]
+300724C2 0001
+
+[Arcade AM - Have Gold Medal - High Top Ridge]
+300724C4 0001
+
+[Arcade AM - Have Gold Medal - Husavik Race Way]
+300724C3 0001
+
+[Arcade AM - Have Gold Medal - Jensen Canyon]
+300724BE 0001
+
+[Arcade AM - Have Gold Medal - Kohn Lake Race Way]
+300724C5 0001
+
+[Arcade AM - Have Gold Medal - Mendoza Race Way]
+300724C8 0001
+
+[Arcade AM - Have Gold Medal - Mount Rouge Air Way]
+300724BF 0001
+
+[Arcade AM - Have Gold Medal - Northern Lights]
+300724C1 0001
+
+[Arcade AM - Have Gold Medal - Red Dragon Valley]
+300724C6 0001
+
+[Arcade AM - Have Gold Medal - Vologda Race Way]
+300724BC 0001
+
+[Arcade AM - Have Gold Medal - Wajima Park]
+300724C9 0001
+
+[Club Races - Have Gold Medal - Al Abraq Valley]
+300724E3 0001
+
+[Club Races - Have Gold Medal - Al Abraq Valley (Night)]
+300724F1 0001
+
+[Club Races - Have Gold Medal - Coniston Water]
+300724D9 0001
+
+[Club Races - Have Gold Medal - Coniston Water (Night)]
+300724E7 0001
+
+[Club Races - Have Gold Medal - Cook Islands]
+300724DC 0001
+
+[Club Races - Have Gold Medal - Cook Islands (Night)]
+300724EA 0001
+
+[Club Races - Have Gold Medal - Elliot Creek]
+300724DE 0001
+
+[Club Races - Have Gold Medal - Elliot Creek (Night)]
+300724EC 0001
+
+[Club Races - Have Gold Medal - High Top Ridge]
+300724E0 0001
+
+[Club Races - Have Gold Medal - High Top Ridge (Night)]
+300724EE 0001
+
+[Club Races - Have Gold Medal - Husavik Race Way]
+300724DF 0001
+
+[Club Races - Have Gold Medal - Husavik Race Way (Night)]
+300724ED 0001
+
+[Club Races - Have Gold Medal - Jensen Canyon]
+300724DA 0001
+
+[Club Races - Have Gold Medal - Jensen Canyon (Night)]
+300724E8 0001
+
+[Club Races - Have Gold Medal - Kohn Lake Race Way]
+300724E1 0001
+
+[Club Races - Have Gold Medal - Kohn Lake Race Way (Night)]
+300724EF 0001
+
+[Club Races - Have Gold Medal - Mendoza Race Way]
+300724E4 0001
+
+[Club Races - Have Gold Medal - Mendoza Race Way (Night)]
+300724F2 0001
+
+[Club Races - Have Gold Medal - Mount Rouge Air Way]
+300724DB 0001
+
+[Club Races - Have Gold Medal - Mount Rouge Air Way (Night)]
+300724E9 0001
+
+[Club Races - Have Gold Medal - Northern Lights]
+300724DD 0001
+
+[Club Races - Have Gold Medal - Northern Lights (Night)]
+300724EB 0001
+
+[Club Races - Have Gold Medal - Red Dragon Valley]
+300724E2 0001
+
+[Club Races - Have Gold Medal - Red Dragon Valley (Night)]
+300724F0 0001
+
+[Club Races - Have Gold Medal - Vologda Race Way]
+300724D8 0001
+
+[Club Races - Have Gold Medal - Vologda Race Way (Night)]
+300724E6 0001
+
+[Club Races - Have Gold Medal - Wajima Park]
+300724E5 0001
+
+[Club Races - Have Gold Medal - Wajima Park (Night)]
+300724F3 0001
+
+[Majic-12 - Challenge Complete - Al Abraq Fighter Challenge]
+3007250D 0001
+
+[Majic-12 - Challenge Complete - Al Abraq S-Fighter Challenge]
+3007251B 0001
+
+[Majic-12 - Challenge Complete - Al Abraq Trainer Challenge]
+300724FF 0001
+
+[Majic-12 - Challenge Complete - Al Abraq X-Fighter Challenge]
+30072529 0001
+
+[Majic-12 - Challenge Complete - All Championships Completed (Cheat Device 2.2 Or Higher Needed!)]
+50000C04 0000
+80072488 0001
+
+[Majic-12 - Challenge Complete - All Club Races Completed (Cheat Device 2.2 Or Higher Needed!)]
+50000E02 0000
+800724D8 0101
+
+[Majic-12 - Challenge Complete - All Majc-12 Races Completed (Cheat Device 2.2 Or Higher Needed!)]
+50001C02 0000
+800724F4 0101
+
+[Majic-12 - Challenge Complete - Arcade Championship & Single Races Levels Modes Unlocked]
+800724B8 000F
+
+[Majic-12 - Challenge Complete - Coniston Fighter Challenge]
+30072503 0001
+
+[Majic-12 - Challenge Complete - Coniston S-Fighter Challenge]
+30072511 0001
+
+[Majic-12 - Challenge Complete - Coniston Trainer Challenge]
+300724F5 0001
+
+[Majic-12 - Challenge Complete - Coniston X-Fighter Challenge]
+3007251F 0001
+
+[Majic-12 - Challenge Complete - Cook Islands Fighter Challenge]
+30072506 0001
+
+[Majic-12 - Challenge Complete - Cook Islands S-Fighter Challenge]
+30072514 0001
+
+[Majic-12 - Challenge Complete - Cook Islands Trainer Challenge]
+300724F8 0001
+
+[Majic-12 - Challenge Complete - Cook Islands X-Fighter Challenge]
+30072522 0001
+
+[Majic-12 - Challenge Complete - Elliot Creek Fighter Challenge]
+30072508 0001
+
+[Majic-12 - Challenge Complete - Elliot Creek S-Fighter Challenge]
+30072516 0001
+
+[Majic-12 - Challenge Complete - Elliot Creek Trainer Challenge]
+300724FA 0001
+
+[Majic-12 - Challenge Complete - Elliot Creek X-Fighter Challenge]
+30072524 0001
+
+[Majic-12 - Challenge Complete - Have All Arcade Achievements (Cheat Device 2.2 Or Higher Needed!)]
+50000702 0000
+800724BC 0101
+
+[Majic-12 - Challenge Complete - High Top Fighter Challenge]
+3007250A 0001
+
+[Majic-12 - Challenge Complete - High Top S-Fighter Challenge]
+30072518 0001
+
+[Majic-12 - Challenge Complete - High Top Trainer Challenge]
+300724FC 0001
+
+[Majic-12 - Challenge Complete - High Top X-Fighter Challenge]
+30072526 0001
+
+[Majic-12 - Challenge Complete - Husavik Fighter Challenge]
+30072509 0001
+
+[Majic-12 - Challenge Complete - Husavik S-Fighter Challenge]
+30072517 0001
+
+[Majic-12 - Challenge Complete - Husavik Trainer Challenge]
+300724FB 0001
+
+[Majic-12 - Challenge Complete - Husavik X-Fighter Challenge]
+30072525 0001
+
+[Majic-12 - Challenge Complete - Jensen Fighter Challenge]
+30072504 0001
+
+[Majic-12 - Challenge Complete - Jensen S-Fighter Challenge]
+30072512 0001
+
+[Majic-12 - Challenge Complete - Jensen Trainer Challenge]
+300724F6 0001
+
+[Majic-12 - Challenge Complete - Jensen X-Fighter Challenge]
+30072520 0001
+
+[Majic-12 - Challenge Complete - Kohn Lake Fighter Challenge]
+3007250B 0001
+
+[Majic-12 - Challenge Complete - Kohn Lake S-Fighter Challenge]
+30072519 0001
+
+[Majic-12 - Challenge Complete - Kohn Lake Trainer Challenge]
+300724FD 0001
+
+[Majic-12 - Challenge Complete - Kohn Lake X-Fighter Challenge]
+30072527 0001
+
+[Majic-12 - Challenge Complete - Mendoza Fighter Challenge]
+3007250E 0001
+
+[Majic-12 - Challenge Complete - Mendoza S-Fighter Challenge]
+3007251C 0001
+
+[Majic-12 - Challenge Complete - Mendoza Trainer Challenge]
+30072500 0001
+
+[Majic-12 - Challenge Complete - Mendoza X-Fighter Challenge]
+3007252A 0001
+
+[Majic-12 - Challenge Complete - Mount Rouge Fighter Challenge]
+30072505 0001
+
+[Majic-12 - Challenge Complete - Mount Rouge S-Fighter Challenge]
+30072513 0001
+
+[Majic-12 - Challenge Complete - Mount Rouge Trainer Challenge]
+300724F7 0001
+
+[Majic-12 - Challenge Complete - Mount Rouge X-Fighter Challenge]
+30072521 0001
+
+[Majic-12 - Challenge Complete - Northern Lights Fighter Challenge]
+30072507 0001
+
+[Majic-12 - Challenge Complete - Northern Lights S-Fighter Challenge]
+30072515 0001
+
+[Majic-12 - Challenge Complete - Northern Lights Trainer Challenge]
+300724F9 0001
+
+[Majic-12 - Challenge Complete - Northern Lights X-Fighter Challenge]
+30072523 0001
+
+[Majic-12 - Challenge Complete - Red Dragon Fighter Challenge]
+3007250C 0001
+
+[Majic-12 - Challenge Complete - Red Dragon S-Fighter Challenge]
+3007251A 0001
+
+[Majic-12 - Challenge Complete - Red Dragon Trainer Challenge]
+300724FE 0001
+
+[Majic-12 - Challenge Complete - Red Dragon X-Fighter Challenge]
+30072528 0001
+
+[Majic-12 - Challenge Complete - Vologda Fighter Challenge]
+30072502 0001
+
+[Majic-12 - Challenge Complete - Vologda S-Fighter Challenge]
+30072510 0001
+
+[Majic-12 - Challenge Complete - Vologda Trainer Challenge]
+300724F4 0001
+
+[Majic-12 - Challenge Complete - Vologda X-Fighter Challenge]
+3007251E 0001
+
+[Majic-12 - Challenge Complete - Wajima Fighter Challenge]
+3007250F 0001
+
+[Majic-12 - Challenge Complete - Wajima S-Fighter Challenge]
+3007251D 0001
+
+[Majic-12 - Challenge Complete - Wajima Trainer Challenge]
+30072501 0001
+
+[Majic-12 - Challenge Complete - Wajima X-Fighter Challenge]
+3007252B 0001
+
+[N.Gen Championships - Have Gold Medal - Ammachi Blackstar]
+800724B0 0001
+
+[N.Gen Championships - Have Gold Medal - Apex Bagle]
+80072498 0001
+
+[N.Gen Championships - Have Gold Medal - Athol-Brose Bowl]
+8007248C 0001
+
+[N.Gen Championships - Have Gold Medal - Caloris Cross]
+80072494 0001
+
+[N.Gen Championships - Have Gold Medal - Comex Globe]
+800724A4 0001
+
+[N.Gen Championships - Have Gold Medal - Contor Trophy]
+800724A8 0001
+
+[N.Gen Championships - Have Gold Medal - Fredrick Beyer Shield]
+80072488 0001
+
+[N.Gen Championships - Have Gold Medal - Layfield & Brent Trophy]
+80072490 0001
+
+[N.Gen Championships - Have Gold Medal - Macron Trophy]
+8007249C 0001
+
+[N.Gen Championships - Have Gold Medal - Massell Diamondstar]
+800724B4 0001
+
+[N.Gen Championships - Have Gold Medal - Slipstream Trophy]
+800724A0 0001
+
+[N.Gen Championships - Have Gold Medal - Sunstorm Medal]
+800724AC 0001

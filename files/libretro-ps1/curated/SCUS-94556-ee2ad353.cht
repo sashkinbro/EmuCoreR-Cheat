@@ -1,0 +1,33 @@
+# NFL GameDay 2000 (SCUS-94556)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NFL%20GameDay%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Player Creation Modifier - Max Accuracy]
+80138BDC 0063
+
+[Player Creation Modifier - Max Blocking]
+80138BD6 0063
+
+[Player Creation Modifier - Max Break Tackles]
+80138BDE 0063
+
+[Player Creation Modifier - Max Durability]
+80138BD0 0063
+
+[Player Creation Modifier - Max Endurance]
+80138BD2 0063
+
+[Player Creation Modifier - Max Hands]
+80138BDA 0063
+
+[Player Creation Modifier - Max Tackling]
+80138BD8 0063
+
+[Player Creation Modifier - Max Throwing]
+80138BCC 0063
+
+[Player Creation Modifier - Max Vertical]
+80138BD4 0063

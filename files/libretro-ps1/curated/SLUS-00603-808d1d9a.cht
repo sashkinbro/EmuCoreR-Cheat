@@ -1,0 +1,32 @@
+# Mega Man Legends (SLUS-00603)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mega%20Man%20Legends%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Easy Win (Beast Hunter Mini Game)]
+800C4C52 001A
+
+[Infinite Ammo-Splash Mines]
+800B5702 0063
+
+[Infinite Health Boat & Airship (Alt)]
+800C1B6C 2800
+
+[Infinite Money Zenny 999999]
+800C1B2C 869F
+800C1B2E 0001
+
+[Stop Timer (Balloon Fantasy Mini Game)]
+800BF160 0001
+
+[Unlock All Extra Modes]
+800C1B28 0001
+800C1B2A 0001
+
+[Walk Through Walls L2 Up On/L2 Down Off]
+D00C0C02 FEEF
+8004B45A 2400
+D00C0C02 FEBF
+8004B45A 0C01

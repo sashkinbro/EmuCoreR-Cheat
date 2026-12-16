@@ -1,0 +1,131 @@
+# WWF In Your House (SLUS-00246)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WWF%20In%20Your%20House%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Time (Alt)]
+80076D98 0009
+80076D9A 0009
+
+[P1 1-Hit fills Combo Meter]
+8006F3C0 0010
+
+[P1 1-Hit-Death]
+8006F3BC 0000
+
+[P1 25% Energy]
+D006F3BC 0078
+8006F3BC 001E
+
+[P1 50% Energy]
+D006F3BC 0078
+8006F3BC 003C
+
+[P1 75% Energy]
+D006F3BC 0078
+8006F3BC 005A
+
+[P1 Infinite Energy]
+8006F3BC 0078
+
+[P1 Needs 1 Match to Win (Alt)]
+E0076DA8 0000
+30076DA8 0001
+
+[P1 Never Wins (Alt)]
+30076DA8 0000
+
+[P2 1-Hit fills Combo Meter]
+8006F3C8 0010
+
+[P2 1-Hit-Death]
+8006F3C4 0000
+
+[P2 25% Energy]
+D006F3C4 0078
+8006F3C4 001E
+
+[P2 50% Energy]
+D006F3C4 0078
+8006F3C4 003C
+
+[P2 75% Energy]
+D006F3C4 0078
+8006F3C4 005A
+
+[P2 Combo Meter never full]
+8006F3C8 0000
+
+[P2 Infinite Energy]
+8006F3C4 0078
+
+[P2 Needs 1 Match to Win (Alt)]
+E0076DA9 0000
+30076DA9 0001
+
+[P2 Never Wins (Alt)]
+30076DA9 0000
+
+[P3 1-Hit fills Combo Meter]
+8006F3D0 0010
+
+[P3 1-Hit-Death]
+8006F3CC 0000
+
+[P3 25% Energy]
+D006F3CC 0078
+8006F3CC 001E
+
+[P3 50% Energy]
+D006F3CC 0078
+8006F3CC 003C
+
+[P3 75% Energy]
+D006F3CC 0078
+8006F3CC 005A
+
+[P3 Combo Meter never full]
+8006F3D0 0000
+
+[P3 Infinite Energy]
+8006F3CC 0078
+
+[P3 Needs 1 Match to Win (Alt)]
+E0076DAA 0000
+30076DAA 0001
+
+[P3 Never Wins (Alt)]
+30076DAA 0000
+
+[P4 1-Hit fills Combo Meter]
+8006F3D8 0010
+
+[P4 1-Hit-Death]
+8006F3D4 0000
+
+[P4 25% Energy]
+D006F3D4 0078
+8006F3D4 001E
+
+[P4 50% Energy]
+D006F3D4 0078
+8006F3D4 003C
+
+[P4 75% Energy]
+D006F3D4 0078
+8006F3D4 005A
+
+[P4 Combo Meter never full]
+8006F3D8 0000
+
+[P4 Infinite Energy]
+8006F3D4 0078
+
+[P4 Needs 1 Match to Win (Alt)]
+E0076DAB 0000
+30076DAB 0001
+
+[P4 Never Wins (Alt)]
+30076DAB 0000

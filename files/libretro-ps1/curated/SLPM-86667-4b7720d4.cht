@@ -1,0 +1,47 @@
+# Dance Dance Revolution - Disney's Rave (SLPM-86667)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dance%20Dance%20Revolution%20-%20Disney%27s%20Rave%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) Mod-Chip Protection Bypass]
+D019020A 1040
+8019020A 1000
+
+[All Lessons Clear]
+50000C02 0000
+80010E5C 0101
+
+[Dance Magic Mode: Max Power (P1)]
+800E3EE4 0002
+800E3EE6 00FF
+
+[Dance Magic Mode: Max Power (P2)]
+800E3EF0 0002
+800E3EF2 00FF
+
+[Max Dance Gauge (P1)]
+80083B8C 03E8
+
+[Max Dance Gauge (P2)]
+800856E4 03E8
+
+[Perfect Stage Results (P1)]
+80083B96 03E7
+80085642 03E7
+50000402 0000
+80085644 0000
+
+[Perfect Stage Results (P2)]
+800856F0 03E7
+8008719A 03E7
+50000402 0000
+8008719C 0000
+
+[Records: All Courses SSS-Rank & Max Combo]
+50008218 0000
+80010134 13E7
+
+[Unlock All Extras]
+80010E5A 1000

@@ -1,0 +1,12 @@
+# Command & Conquer Complete (SLPS-00977)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Command%20%26%20Conquer%20Complete%20%28Japan%29%20%28Disc%202%29%20%28NOD%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Money]
+8011CC4C 270F
+
+[Infinite Power]
+8011CC6C 0600

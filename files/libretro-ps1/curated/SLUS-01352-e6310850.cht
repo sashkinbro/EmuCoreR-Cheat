@@ -1,0 +1,87 @@
+# Nickelodeon SpongeBob SquarePants - SuperSponge (SLUS-01352)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Nickelodeon%20SpongeBob%20SquarePants%20-%20SuperSponge%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Air Pockets - Max Bubbles]
+301B5994 0014
+
+[Air Pockets - Max Spatulas]
+801B5944 0064
+
+[Canyon - Max Spatulas]
+801C4BD4 0064
+
+[Downtown - Max Jellies]
+80192B60 0005
+
+[Downtown - Max Spatulas]
+30192B08 0064
+
+[Fish Park - Max Jellies]
+3019D8E0 0005
+
+[Fish Park - Max Spatulas]
+8019D888 0064
+
+[Graveyard - Max Jellies]
+80185150 0063
+
+[Graveyard - Max Spatulas]
+801850FC 0064
+
+[In Whale - Max Bubbles]
+301A207C 0063
+
+[In Whale - Max Spatulas]
+801A202C 0064
+
+[Jelly Fields - Max Jellies]
+80191CF4 0005
+
+[Jelly Fields - Max Spatulas]
+80191C9C 0064
+
+[K. Jungle - Max Bubbles]
+301ABFEC 0063
+
+[K. Jungle - Max Spatulas]
+801ABF9C 0064
+
+[Last Stop - Max Jellies]
+801BC994 0063
+
+[Last Stop - Max Spatulas]
+801BC940 0064
+
+[Lava Fields - Max Jellies]
+301B5FB0 0006
+
+[Lava Fields - Max Spatulas]
+801B5F5C 0064
+
+[Lost Souls - Max Jellies]
+801AF910 0063
+
+[Lost Souls - Max Spatulas]
+801AF8BC 005C
+
+[P. Canyon - Max Spatulas]
+301AAF74 0064
+
+[Rock Bottom - Max Spatulas]
+8018672C 0064
+
+[Sandys Dome - Max Spatulas]
+80191180 0064
+
+[Tunnels - Max Spatulas]
+801C7124 0064
+
+[Wasteland - Max Jellies]
+301B19E0 0063
+
+[Wasteland - Max Spatulas]
+301B198C 0064

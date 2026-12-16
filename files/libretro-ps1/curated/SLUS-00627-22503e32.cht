@@ -1,0 +1,21 @@
+# X-Men vs. Street Fighter (SLUS-00627)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-Men%20vs.%20Street%20Fighter%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Faster Player 1 (ASM)]
+80033F12 2400
+
+[Faster Player 2 (ASM)]
+80033E36 2400
+
+[Hyper Fighting speed P1]
+80042A8A 0000
+
+[Uncap Gamespeed to 120 FPS (ASM)]
+8001199A 2400
+
+[Misc. - Shortcut Enabled]
+300421A8 0001

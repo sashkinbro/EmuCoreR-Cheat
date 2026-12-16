@@ -1,0 +1,110 @@
+# Twisted Metal - Small Brawl (SCUS-94642)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Twisted%20Metal%20-%20Small%20Brawl%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Extra Ammo P1 & P2]
+8018C0C0 0001
+
+[Extra Lives P1 & P2]
+8019AD08 0001
+
+[Infinite Battery Attack Power P2]
+80153E88 2A30
+
+[Infinite Health P1]
+801504A0 03E8
+
+[Infinite Health P1 (Alt)]
+801524A0 03E8
+
+[Infinite Homing Missiles P1]
+80151EA4 0009
+
+[Infinite Homing Missiles P2]
+80153EA4 0009
+
+[Infinite Lives P1]
+80160F8C 0009
+
+[Infinite Napalms P1]
+80151EAC 0009
+
+[Infinite Napalms P2]
+80153EAC 0009
+
+[Infinite Power Missiles P1]
+80151EB8 0009
+
+[Infinite Power Missiles P2]
+80153EB8 0009
+
+[Infinite Remote Mines P1]
+80151EB4 0009
+
+[Infinite Remote Mines P2]
+80153EB4 0009
+
+[Infinite Ricochet Bombs P1]
+80151EB0 0009
+
+[Infinite Ricochet Bombs P2]
+80153EB0 0009
+
+[Infinite Roman Candles P1]
+80151EA8 0009
+
+[Infinite Roman Candles P2]
+80153EA8 0009
+
+[Infinite Specials P1]
+80151E9C 0009
+
+[Infinite Specials P2]
+80153E9C 0009
+
+[Infinite Turbo P1]
+801504AC 03E8
+
+[Infinite Turbo P1 (Alt)]
+801524AC 03E8
+
+[Infinite Turbo P1 & P2]
+801813BE 2400
+
+[Infinite Unknown? P1]
+80151EBC 0009
+
+[Infinite Unknown? P2]
+80153EBC 0009
+
+[Inifinite Fire Missiles P1]
+80151EA0 0009
+
+[Inifinite Fire Missiles P2]
+80153EA0 0009
+
+[No Turbo P1]
+801504AC 0000
+
+[No Turbo P2]
+801524AC 0000
+
+[Re-Enable Break Points]
+8017D754 0008
+8017D756 03E0
+8017D75A 2400
+
+[Unlock Darkside]
+301D1E40 0001
+
+[Unlock Mime]
+301D1E44 0001
+
+[Unlock Piecemeal]
+301D1E48 0001
+
+[Unlock Trapper]
+301D1E4C 0001

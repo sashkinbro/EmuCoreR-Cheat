@@ -1,0 +1,175 @@
+# NFL GameDay 99 (SCUS-94234)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NFL%20GameDay%2099%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Easter Egg - BIG BALLS]
+3010F362 0001
+
+[Easter Egg - BIG HITS]
+3010F366 0001
+
+[Easter Egg - BLINDERS]
+3010F365 0001
+
+[Easter Egg - BOBO]
+3010F36E 0001
+
+[Easter Egg - BUNYON]
+3010F373 0001
+
+[Easter Egg - COFFEE BREAK]
+3010F37D 0001
+
+[Easter Egg - CON MAN]
+3010F37F 0001
+
+[Easter Egg - CPU SCORES]
+3010F37A 0001
+
+[Easter Egg - CPU STUFFS]
+3010F37B 0001
+
+[Easter Egg - CREDITS]
+3010F360 0001
+
+[Easter Egg - DAVIS]
+3010F36C 0001
+
+[Easter Egg - EGG HEAD]
+3010F379 0001
+
+[Easter Egg - EURO LEAGUE]
+3010F380 0001
+
+[Easter Egg - EVEN TEAMS]
+3010F361 0001
+
+[Easter Egg - FLEA CIRCUS]
+3010F370 0001
+
+[Easter Egg - GD CHALLENGE]
+3010F378 0001
+
+[Easter Egg - GRUDGE MATCH]
+3010F371 0001
+
+[Easter Egg - HAMSTRUNG]
+3010F363 0001
+
+[Easter Egg - HANGTIME]
+3010F374 0001
+
+[Easter Egg - HOT SHOT]
+3010F377 0001
+
+[Easter Egg - ITS IN THE FPS]
+3010F369 0001
+
+[Easter Egg - Max Accuracy]
+80052A58 000B
+80052A5A 2411
+
+[Easter Egg - Max Blocking]
+80052A28 000B
+80052A2A 240F
+
+[Easter Egg - Max Break Tackle]
+80052A8C 000B
+80052A8E 240C
+
+[Easter Egg - Max Durability]
+80052A9C 000B
+80052A9E 240E
+
+[Easter Egg - Max Endurance]
+80052A04 000B
+80052A06 2414
+
+[Easter Egg - Max Hands]
+80052A48 000B
+80052A4A 240A
+
+[Easter Egg - Max Tackling]
+80052A54 000B
+80052A56 2405
+
+[Easter Egg - Max Throwing]
+80052A7C 000B
+80052A7E 2412
+
+[Easter Egg - Max Vertical]
+80052A18 000B
+80052A1A 240D
+
+[Easter Egg - MIND READER]
+3010F37C 0001
+
+[Easter Egg - P1 Press (L1 & Select) For Away Score Decrease (Cheat Device 2.2 or Higher Needed!)]
+D0144D02 FBFE
+11108458 0001
+D0144D02 FBFE
+111088F4 0001
+
+[Easter Egg - P1 Press (L2 & Select) For Away Scare Increase (Cheat Device 2.2 or Higher Needed!)]
+D0144D02 FEFE
+10108458 0001
+D0144D02 FEFE
+101088F4 0001
+
+[Easter Egg - P1 Press (R1 & Select) For Home Score Decrease (Cheat Device 2.2 or Higher Needed!)]
+D0144D02 F7FE
+11108456 0001
+D0144D02 F7FE
+111088F0 0001
+
+[Easter Egg - P1 Press (R2 & Select) For Home Score Increase (Cheat Device 2.2 or Higher Needed!)]
+D0144D02 FDFE
+10108456 0001
+D0144D02 FDFE
+101088F0 0001
+
+[Easter Egg - PLAYING CARDS]
+3010F372 0001
+
+[Easter Egg - POP WARNER]
+3010F375 0001
+
+[Easter Egg - PRESIDENTS]
+3010F36F 0001
+
+[Easter Egg - PRIME TIME]
+3010F36A 0001
+
+[Easter Egg - PUPPETS]
+3010F381 0001
+
+[Easter Egg - ROCKET MAN]
+3010F36D 0001
+
+[Easter Egg - SLIDE SHOW]
+3010F376 0001
+
+[Easter Egg - SPORTS]
+3010F383 0001
+
+[Easter Egg - STAMINA]
+3010F382 0001
+
+[Easter Egg - STEEL LEG]
+3010F367 0001
+
+[Easter Egg - STICKEM]
+3010F368 0001
+
+[Easter Egg - SWIMMERS]
+3010F37E 0001
+
+[Easter Egg - TELE TUMMY]
+3010F36B 0001
+
+[Easter Egg - WEAK]
+3010F364 0001

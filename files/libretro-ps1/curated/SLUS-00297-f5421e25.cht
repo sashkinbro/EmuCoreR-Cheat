@@ -1,0 +1,26 @@
+# Star Wars - Dark Forces (SLUS-00297)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Dark%20Forces%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Faster Turning Even When Not Running]
+80094FD0 0001
+
+[Hold Triangle To Moon Jump]
+E00953D1 0010
+80094FF0 FFD4
+
+[Kyle Doesn't Shout When Falling Far]
+800955C0 000A
+
+[Moon Jumping/Can Jump in Mid-Air (Hit Triangle Repeatedly)]
+80095044 FFFF
+
+[No Falling Damage]
+E3094FCA 0012
+30094FCA 0012
+
+[Normal Speed Turning Even While Running]
+80094FD0 0000

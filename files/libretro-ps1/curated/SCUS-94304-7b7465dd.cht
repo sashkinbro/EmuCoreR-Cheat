@@ -1,0 +1,58 @@
+# Twisted Metal (SCUS-94304)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Twisted%20Metal%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[BreakDanceFunCode]
+801A2360 0080
+
+[Drive Anywhere]
+80101EB2 1000
+8010267E 1000
+
+[Have Infinite Catapults P1]
+801A2438 0002
+
+[Have Infinite Fire-Missiles P1]
+801A242C 0005
+
+[Have Infinite Freeze-Missiles P1]
+801A242E 0005
+
+[Have Infinite Homing-Missiles P1]
+801A2430 0005
+
+[Have Infinite Mines P1]
+801A243C 0005
+
+[Have Infinite Oil P1]
+801A243E 0005
+
+[Have Infinite Power-Rockets P1]
+801A2432 0005
+
+[Have Infinite Rear-Flamethrower P1]
+801A243A 0005
+
+[Have Infinite Rear-Rockets P1]
+801A2436 0005
+
+[Have Infinite TAG-Missiles P1]
+801A2434 0005
+
+[Have Infinite Tire-Spikes P1]
+801A2440 0002
+
+[Infinite Energy P1]
+801A2140 0080
+
+[Infinite Lives P1]
+8018F7FC 0003
+
+[Infinite Specials P1]
+801A2442 0015
+
+[Infinite Turbo P1]
+801A21F8 0005

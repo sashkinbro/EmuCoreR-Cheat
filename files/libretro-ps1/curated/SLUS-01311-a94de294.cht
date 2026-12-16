@@ -1,0 +1,250 @@
+# Tomb Raider Chronicles (SLUS-01311)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tomb%20Raider%20Chronicles%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Jesus Mode Hold X]
+8007D364 20C0
+8007D366 0C00
+80008300 000A
+80008302 3C03
+80008304 6088
+80008306 2463
+80008308 0000
+8000830A 8463
+80008310 0040
+80008312 3063
+80008314 0002
+80008316 1060
+8000831C 0000
+8000831E 3411
+80008320 0008
+80008322 03E0
+
+[Collessum - Jumps Go Further]
+801BB98E 0040
+
+[Collessum - Jumps Go Helluva Lot Further]
+801BB98E 00C0
+
+[Collessum - Jumps Go Much Further]
+801BB98E 0080
+
+[Collessum - Moon Jump]
+D00A603A 7FFF
+801BB990 FFC0
+
+[Deapsea Dive - Jumps Go Further]
+80184CBE 0040
+
+[Deapsea Dive - Jumps Go Helluva Lot Further]
+80184CBE 00C0
+
+[Deapsea Dive - Jumps Go Much Further]
+80184CBE 0080
+
+[Deapsea Dive - Moon Jump]
+D00A603A 7FFF
+80184CC0 FFC0
+
+[Escape With The Iris - Jumps Go Further]
+801CC192 0040
+
+[Escape With The Iris - Jumps Go Helluva Lot Further]
+801CC192 00C0
+
+[Escape With The Iris - Jumps Go Much Further]
+801CC192 0080
+
+[Escape With The Iris - Moon Jump]
+D00A603A 7FFF
+801CC194 FFC0
+
+[Gallows Tree - Jumps Go Further]
+801C3A52 0040
+
+[Gallows Tree - Jumps Go Helluva Lot Further]
+801C3A52 00C0
+
+[Gallows Tree - Jumps Go Much Further]
+801C3A52 0080
+
+[Gallows Tree - Moon Jump]
+D00A603A 7FFF
+801C3A54 FFC0
+
+[Labyrinth - Jumps Go Further]
+801D2BE2 0040
+
+[Labyrinth - Jumps Go Helluva Lot Further]
+801D2BE2 00C0
+
+[Labyrinth - Jumps Go Much Further]
+801D2BE2 0080
+
+[Labyrinth - Moon Jump]
+D00A603A 7FFF
+801D2BE4 FFC0
+
+[Red Alert! - Have Crowbar]
+800A730E 0001
+
+[Red Alert! - Have HK Sniper Burst & Rapid Mode]
+800A730A 0009
+
+[Red Alert! - Have Laser Sight]
+300A730B 0001
+
+[Red Alert! - Have Revolver]
+300A730A 0001
+
+[Red Alert! - Have Uzi]
+800A7306 0009
+
+[Red Alert! - Infinite Flares]
+800A732E FFFF
+
+[Red Alert! - Infinite Grappling Gun Ammo]
+800A733C FFFF
+
+[Red Alert! - Infinite Health (All Levels)]
+80007600 3AA4
+80007602 8C21
+80007604 03E8
+80007606 3402
+80007608 AAA4
+8000760A 0801
+8000760C 0022
+8000760E A422
+D006A7CC BB42
+8006A7C8 1D80
+D006A7CC BB42
+8006A7CA 0C00
+
+[Red Alert! - Infinite HK Ammo]
+800A733A FFFF
+
+[Red Alert! - Infinite Revolver Ammo]
+800A7334 FFFF
+
+[Red Alert! - Infinite Shotgun Ammo]
+800A7336 FFFF
+
+[Red Alert! - Infinite Small Medipacks]
+800A732A FFFF
+
+[Red Alert! - Infinite Uzi Ammo]
+800A7332 FFFF
+
+[Red Alert! - Infinite Wide Shot Shotgun Ammo]
+800A7338 FFFF
+
+[Red Alert! - Jumps Go Further]
+801C4D7A 0040
+
+[Red Alert! - Jumps Go Helluva Lot Further]
+801C4D7A 00C0
+
+[Red Alert! - Jumps Go Much Further]
+801C4D7A 0080
+
+[Red Alert! - Moon Jump]
+D00A603A 7FFF
+801C4D7C FFC0
+
+[Red Alert! - Spider Lara]
+800A71F6 0001
+
+[Sinkinig Submarine - Jumps Go Further]
+801D8B6A 0040
+
+[Sinkinig Submarine - Jumps Go Helluva Lot Further]
+801D8B6A 00C0
+
+[Sinkinig Submarine - Jumps Go Much Further]
+801D8B6A 0080
+
+[Sinkinig Submarine - Moon Jump]
+D00A603A 7FFF
+801D8B6C FFC0
+
+[Streets Of Rome - Jumps Go Further]
+801CB7AE 0040
+
+[Streets Of Rome - Jumps Go Helluva Lot Further]
+801CB7AE 00C0
+
+[Streets Of Rome - Jumps Go Much Further]
+801CB7AE 0080
+
+[Streets Of Rome - Moon Jump]
+D00A603A 7FFF
+801CB7B0 FFC0
+
+[The 13th Floor - Jumps Go Further]
+801CDE1E 0040
+
+[The 13th Floor - Jumps Go Helluva Lot Further]
+801CDE1E 00C0
+
+[The 13th Floor - Jumps Go Much Further]
+801CDE1E 0080
+
+[The 13th Floor - Moon Jump]
+D00A603A 7FFF
+801CDE20 FFC0
+
+[The Base - Jumps Go Further]
+801D2FFA 0040
+
+[The Base - Jumps Go Helluva Lot Further]
+801D2FFA 00C0
+
+[The Base - Jumps Go Much Further]
+801D2FFA 0080
+
+[The Base - Moon Jump]
+D00A603A 7FFF
+801D2FFC FFC0
+
+[The Old Mill - Jumps Go Further]
+801C7E26 0040
+
+[The Old Mill - Jumps Go Helluva Lot Further]
+801C7E26 00C0
+
+[The Old Mill - Jumps Go Much Further]
+801C7E26 0080
+
+[The Old Mill - Moon Jump]
+D00A603A 7FFF
+801C7E28 FFC0
+
+[The Submarine - Jumps Go Further]
+801D314E 0040
+
+[The Submarine - Jumps Go Helluva Lot Further]
+801D314E 00C0
+
+[The Submarine - Jumps Go Much Further]
+801D314E 0080
+
+[The Submarine - Moon Jump]
+D00A603A 7FFF
+801D3150 FFC0
+
+[Trajans Markets - Jumps Go Further]
+801D2122 0040
+
+[Trajans Markets - Jumps Go Helluva Lot Further]
+801D2122 00C0
+
+[Trajans Markets - Jumps Go Much Further]
+801D2122 0080
+
+[Trajans Markets - Moon Jump]
+D00A603A 7FFF
+801D2124 FFC0

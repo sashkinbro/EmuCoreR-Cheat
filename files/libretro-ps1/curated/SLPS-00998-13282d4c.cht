@@ -1,0 +1,30 @@
+# Bio Hazard - Director's Cut (SLPS-00998)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bio%20Hazard%20-%20Director%27s%20Cut%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Guns don't spend bullets]
+D00CF844 0008
+80040654 0000
+D00CF844 0088
+80040654 0000
+D10CF844 0000
+80040654 FFFF
+
+[Infinite Health]
+800C51AC 0080
+
+[Infinite Ink For Save]
+800352DC 0000
+
+[One Attack Kill Enemy]
+80012306 0000
+
+[Open Most Doors]
+800C86B4 BFDF
+800C86B6 CF7E
+
+[Turn Knife Into Rocket Launcher]
+800C8784 FF0A

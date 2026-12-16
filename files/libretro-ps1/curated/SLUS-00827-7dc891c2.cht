@@ -1,0 +1,13 @@
+# Triple Play 2000 (SLUS-00827)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Triple%20Play%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Home Run Challenge - Away Team Always Hit Home Run]
+80058466 0206
+80058468 0101
+
+[Home Run Challenge - Infinite Outs]
+80058482 0000

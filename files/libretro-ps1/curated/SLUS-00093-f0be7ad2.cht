@@ -1,0 +1,19 @@
+# Steel Harbinger (SLUS-00093)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Steel%20Harbinger%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Ammo M560X & Thermo-Homing-Weapon]
+80124422 03E8
+80124424 0001
+80124426 03E8
+
+[Miranda invincible]
+80099FB0 03E8
+
+[Walk Through Wall]
+300B46DB 0000
+300B46DF 0000
+300B46E3 0000

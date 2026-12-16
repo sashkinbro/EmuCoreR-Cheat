@@ -1,0 +1,95 @@
+# Dino Crisis 2 (SLPM-86627, SLPM-87234)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dino%20Crisis%202%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) Mod-Chip Protection Bypass]
+C1000000 0000
+D00D6426 1040
+800D6426 1000
+
+[Game Cleared 99x]
+300ACC39 0063
+
+[Have All Files]
+800ACE70 FFFF
+800ACE72 FFFF
+
+[Have All Guns]
+50000B0C 0100
+800ACC68 0101
+5000080C 0100
+800ACCEC 1101
+
+[Have All Key Items]
+800ACE68 FFFF
+800ACE6A 03FF
+
+[Have All Maps]
+50000B01 0000
+300ACDBC 00FF
+800ACDCA FFFF
+
+[Have All Recovery Items]
+5000060C 0100
+800ACD58 1A01
+5000060C 0000
+800ACD60 0009
+5000060C 0000
+800ACD62 0009
+
+[Have Special Armor Equipped]
+300ACE6A 0018
+
+[HUD Always On]
+800AC2F4 0001
+
+[Inf. Ammo (All Guns)]
+5000140C 0000
+800ACC70 03E7
+5000140C 0000
+800ACC72 03E7
+
+[Inf. Countdown Time]
+800ACE74 4650
+
+[Inf. HP]
+80022E2C 0108
+80022E2E A7C3
+
+[Inf. Vital Credits ($)]
+800ACDA0 967F
+800ACDA2 0098
+800ACDB8 967F
+800ACDBA 0098
+
+[One-Hit Kills]
+D00D0604 0108
+800D0606 A640
+D00D0624 0108
+800D0626 A640
+
+[Open All Doors]
+50000402 0000
+800ACE5C FFFF
+
+[Press L2+Circle to See the Ending]
+E00A9A33 00DE
+300AC6CF 0008
+
+[Press R2+Circle to Save Anywhere]
+E00A9A33 00DD
+300AC6CE 0002
+
+[Rapid-Fire]
+800B1620 0001
+
+[Total Time = 00:00]
+800ACC44 0000
+800ACC46 0000
+
+[Unlock All Extras]
+800ACC3E 0FFF
+800ACC40 000F

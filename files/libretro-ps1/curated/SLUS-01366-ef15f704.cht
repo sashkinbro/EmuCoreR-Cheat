@@ -1,0 +1,34 @@
+# KISS Pinball (SLUS-01366)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/KISS%20Pinball%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite balls - Off (Press Down & L2)]
+D00BA3BA FEBF
+300450E0 0008
+D00BA3BA FEBF
+800450E2 AC83
+
+[Infinite balls - Off (Press Down & R2)]
+D00BA3BA FDBF
+30043A38 0008
+D00BA3BA FDBF
+80043A3A AC82
+
+[Infinite balls - On (Press Up & L2)]
+D00BA3BA FEEF
+300450E0 0000
+D00BA3BA FEEF
+800450E2 0000
+
+[Infinite balls - On (Press Up & R2)]
+D00BA3BA FDEF
+30043A38 0000
+D00BA3BA FDEF
+80043A3A 0000
+
+[Oblivion - Each KISS-point scores 200 KISS-points]
+D003C2B8 0001
+3003C2B8 00C8

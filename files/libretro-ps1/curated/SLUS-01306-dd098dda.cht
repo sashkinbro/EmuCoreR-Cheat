@@ -1,0 +1,17 @@
+# M&M's - Shell Shocked (SLUS-01306)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/M%26M%27s%20-%20Shell%20Shocked%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Skip Boston Animation Movie]
+8003CF2E 2400
+
+[Skip Movies]
+80044FE4 0008
+80044FE6 03E0
+80044FEA 2400
+
+[Skip Simon & Schuster Movie]
+8003CF26 2400

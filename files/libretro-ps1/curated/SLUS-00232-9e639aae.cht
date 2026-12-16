@@ -1,0 +1,72 @@
+# Pandemonium! (SLUS-00232)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Pandemonium%21%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[All Levels Open]
+30097392 0015
+
+[Collect Items Anywhere]
+D0030012 1440
+80030012 2400
+D0030032 1440
+80030032 2400
+D0030052 1440
+80030052 2400
+D003007E 1040
+8003007E 2400
+D0030092 AFA2
+80030092 1000
+
+[Infinite Double Jumps (Nikki)]
+D009329A 0002
+30093113 0040
+
+[Levitate]
+D003FF80 0000
+8003FF80 C000
+D003FF82 0000
+8003FF82 0807
+D003FF86 0000
+8003FF86 2400
+801F0000 8009
+801F0002 3C08
+801F0004 C9AE
+801F0006 8508
+801F0008 0400
+801F000A 3108
+801F000C 0003
+801F000E 1408
+801F0012 2400
+801F0014 FFE2
+801F0016 0800
+801F0018 3000
+801F001A 2442
+801F001C FFE2
+801F001E 0800
+801F0020 1021
+801F0022 0043
+
+[Rapid Fire (ASM)]
+8004264E 1040
+E008C9AF 007F
+8004264E 2400
+E008C9AF 003F
+8004264E 2400
+
+[Replace Intro With Ending Movie]
+800506B4 0280
+
+[Skip Crystal Dynamics Movie]
+80050696 2400
+
+[Skip Intro Movie]
+800506BA 2400
+
+[Skip Movies]
+8004E040 0008
+8004E042 03E0
+8004E046 2400

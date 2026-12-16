@@ -1,0 +1,110 @@
+# R-Type Delta (SLUS-00877)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/R-Type%20Delta%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Level 1 - POW Armor - Max Beam (Press Square)]
+D0172CE0 0080
+801768F0 00FF
+
+[Level 1 - POW Armor - Max Dose (Press Select)]
+D0172CE0 0100
+80176950 1F40
+
+[Level 1 - R13 - Max Beam (Press Square)]
+D0172CE0 0080
+80175DE8 00FF
+
+[Level 1 - R13 - Max Dose (Press Select)]
+D0172CE0 0100
+80175E48 1F40
+
+[Level 1 - R9 - Max Beam (Press Square)]
+D0172CE0 0080
+80172B98 00FF
+
+[Level 1 - R9 - Max Dose (Press Select)]
+D0172CE0 0100
+80172BF8 1F40
+
+[Level 1 - RX - Max Beam (Press Square)]
+D0172CE0 0080
+80174FE0 00FF
+
+[Level 1 - RX - Max Dose (Press Select)]
+D0172CE0 0100
+80175040 1F40
+
+[Level 2 - R9 - Max Beam (Press Square)]
+D0172CE0 0080
+80153108 00FF
+
+[Level 2 - R9 - Max Dose (Press Select)]
+D0172CE0 0100
+80153168 1F40
+
+[Level 3 - R9 - Max Beam (Press Square)]
+D0172CE0 0080
+8013BD58 00FF
+
+[Level 3 - R9 - Max Dose (Press Select)]
+D0172CE0 0100
+8013BDC8 1F40
+
+[Level 4 - POW Armor - Max Beam (Press Square)]
+D0172CE0 0080
+80154E6C 00FF
+
+[Level 4 - POW Armor - Max Dose (Press Select)]
+D0172CE0 0100
+80154ED0 1F40
+
+[Level 4 - R13 - Max Beam (Press Square)]
+D0172CE0 0080
+80154434 00FF
+
+[Level 4 - R13 - Max Dose (Press Select)]
+D0172CE0 0100
+80154498 1F40
+
+[Level 4 - R9 - Max Beam (Press Square)]
+D0172CE0 0080
+8015260E 00FF
+
+[Level 4 - R9 - Max Dose (Press Select)]
+D0172CE0 0100
+80152670 1F40
+
+[Level 4 - RX - Max Beam (Press Square)]
+D0172CE0 0080
+801544AE 00FF
+
+[Level 4 - RX - Max Dose (Press Select)]
+D0172CE0 0100
+80154510 1F40
+
+[Level 5 - R9 - Max Beam (Press Square)]
+D0172CE0 0080
+8014D564 00FF
+
+[Level 5 - R9 - Max Dose (Press Select)]
+D0172CE0 0100
+8014D5C8 1F40
+
+[Level 6 - R9 - Max Beam (Press Square)]
+D0172CE0 0080
+8016DC34 00FF
+
+[Level 6 - R9 - Max Dose (Press Select)]
+D0172CE0 0100
+8016DC98 1F40
+
+[Level 7 - POW Armor - Max Beam (Press Square)]
+D0172CE0 0080
+80155424 00FF
+
+[Level 7 - POW Armor - Max Dose (Press Select)]
+D0172CE0 0100
+8015548C 1F40

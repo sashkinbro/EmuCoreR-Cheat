@@ -1,0 +1,75 @@
+# Dracula - The Resurrection (SLUS-01316)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dracula%20-%20The%20Resurrection%20%28USA%29%20%28Disc%202%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hide Loading Book Icon]
+80041DB8 0000
+
+[Have All Items (GS 2.2 Or Higher Needed!)]
+50000304 0000
+800A51FC 0001
+50000604 0000
+800A520C 0001
+50000804 0000
+800A5228 0001
+
+[Have Angel Plate]
+800A5234 0001
+
+[Have Blue Diamond]
+800A5230 0001
+
+[Have Blue Orb]
+800A5208 0001
+
+[Have Brown Orb]
+800A5204 0001
+
+[Have Brown Sack]
+800A5240 0001
+
+[Have Courtyard Key]
+300A51FC 0001
+
+[Have Crank Key]
+800A522C 0001
+
+[Have Dragon Painting]
+800A5214 0001
+
+[Have Electric Bulb]
+800A520C 0001
+
+[Have Gauntlet]
+800A5200 0001
+
+[Have Handle]
+800A5244 0001
+
+[Have Iron Cross]
+800A5218 0001
+
+[Have Jeweled Key]
+800A521C 0001
+
+[Have Poison]
+800A523C 0001
+
+[Have Restored Plate]
+300A5220 0000
+300A5224 0001
+
+[Have Scratched Plate]
+800A5220 0001
+
+[Have Square Painting]
+800A5210 0001
+
+[Have Sword]
+800A5228 0001
+
+[Have TCNCT Cross]
+800A5238 0001

@@ -1,0 +1,36 @@
+# Chocobo Racing (SLUS-00844)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Chocobo%20Racing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Quick Finish (Storybook Mode)]
+D007B120 0100
+30105848 0004
+D007B120 0100
+30103578 0004
+D007B120 0100
+300FEAD8 0004
+D007B120 0100
+300FBC68 0004
+D007B120 0100
+300EF560 0004
+D007B120 0100
+300E3C80 0004
+D007B120 0100
+300DF9C0 0004
+D007B120 0100
+300DD028 0004
+D007B120 0100
+300E5AB8 0004
+D007B120 0100
+300E9DD8 0004
+D007B120 0100
+300EA510 0004
+D007B120 0100
+300E0568 0004
+D007B120 0100
+300EB2F8 0004
+D007B120 0100
+300E0470 0004

@@ -1,0 +1,54 @@
+# Gran Turismo (PAPX-90026)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gran%20Turismo%20%28Japan%29%20%28Taikenban%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[2 Player Battle Unlocked]
+D0049C98 0040
+30049C98 0000
+
+[All Cars Unlocked]
+D00152D0 8005
+800152D8 0004
+D00152D0 8005
+800152DA 2402
+D0015644 0005
+80015646 1000
+D0015974 001B
+80015976 1000
+
+[Display Debug Info]
+D0080180 3A56
+30085BFC 0001
+
+[Freeze Demo Timer]
+D0028698 1823
+8002869A 2400
+
+[Goodies Unlocked]
+D0049CB0 0040
+30049CB0 0000
+
+[Infinite Demo Time]
+D0080180 3A56
+8009E860 1518
+
+[Load Game Unlocked]
+D004B878 0040
+3004B878 0000
+
+[Max Money]
+D0088888 0001
+80088884 FFFF
+D0088888 0001
+80088886 7FFF
+
+[Save Game Unlocked]
+D004B880 0040
+3004B880 0000
+
+[Time Attack Unlocked]
+D0049C90 0040
+30049C90 0000

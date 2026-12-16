@@ -1,0 +1,83 @@
+# Killer Loop (SLUS-00938)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Killer%20Loop%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Class Car - 2 H&K 6502]
+D0010116 6C68
+3006481A 0001
+
+[Unlock Class Car - 2 Pulse 3x3]
+D0010116 6C68
+30064818 0001
+
+[Unlock Class Car - 2 Reac TP96-1]
+D0010116 6C68
+30064821 0001
+
+[Unlock Class Car - 2 Sinus Delta]
+D0010116 6C68
+30064819 0001
+
+[Unlock Class Car - 3 H&K 42]
+D0010116 6C68
+3006481D 0001
+
+[Unlock Class Car - 3 Pulse Clone]
+D0010116 6C68
+3006481B 0001
+
+[Unlock Class Car - 3 Reac AKNX5]
+D0010116 6C68
+30064822 0001
+
+[Unlock Class Car - 3 Sinus Theta]
+D0010116 6C68
+3006481C 0001
+
+[Unlock Class Car - 4 H&K 2001]
+D0010116 6C68
+30064820 0001
+
+[Unlock Class Car - 4 Pulse Mach]
+D0010116 6C68
+3006481E 0001
+
+[Unlock Class Car - 4 Reac MS2K-0]
+D0010116 6C68
+30064823 0001
+
+[Unlock Class Car - 4 Sinus Sigma]
+D0010116 6C68
+3006481F 0001
+
+[Unlock Class Car - Infinite Magnet Energy]
+D0016F92 8CE2
+800133AA 2400
+
+[Unlock Class Car - Quick Win (Press Select Before Start of Race)]
+80088372 0300
+D00817AA FFFE
+80190F80 0301
+D00817AA FFFE
+8019162C 0301
+D00817AA FFFE
+801DCA94 0301
+D00817AA FFFE
+801A9EB8 0301
+D00817AA FFFE
+800CC090 0301
+D00817AA FFFE
+801D7EDC 0301
+D00817AA FFFE
+800CF39C 0301
+D00817AA FFFE
+801C7BB4 0301
+
+[Unlock Class Car - Time Is 0:00:00]
+D00167B4 1021
+80016822 2400
+D00167B4 1021
+800167BA 2400

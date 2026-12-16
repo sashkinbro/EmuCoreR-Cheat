@@ -1,0 +1,88 @@
+# NHL Face Off '97 (SCUS-94550)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NHL%20Face%20Off%20%2797%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Max Aggression]
+8016FF58 0063
+
+[Character Creation - Max Checking]
+80170000 0063
+
+[Character Creation - Max Defensive Awareness]
+80170150 0063
+
+[Character Creation - Max Endurance]
+8016FEB0 0063
+
+[Character Creation - Max Offensive Awareness]
+801700A8 0063
+
+[Character Creation - Max Passing Ability]
+8016FD60 0063
+
+[Character Creation - Max Puck Handling]
+8016FE08 0063
+
+[Character Creation - Max Shooting Accuracy]
+8016FCB8 0063
+
+[Character Creation - Max Shot Power]
+8016FC10 0063
+
+[Character Creation - Max Skating]
+8016FAC0 0063
+
+[Character Creation - Max Speed]
+8016FB68 0063
+
+[Away Team Goalie Always Pulled]
+800E0580 0001
+
+[Fighting Is Always On]
+800AB3A8 0001
+
+[Home Team Goalie Always Pulled]
+800E0584 0001
+
+[Infinite Energy Away Team Fighter]
+8008F6D4 0475
+
+[Infinite Energy Home Team Fighter]
+8008F6D2 0475
+
+[Infinite Time]
+800E0F40 0001
+800E3D18 0000
+800E3D44 0000
+800EAA4C 0000
+800EAA50 0000
+800EAA58 0000
+800EAA94 0000
+800EAA98 0000
+800EAAA4 0000
+800EAABC 0000
+800EAAD8 0000
+800EAAE8 0000
+800EAB04 0000
+800EAB2C 0000
+800EB19A 0000
+
+[Time Goes Down Really Fast]
+800E0F40 0000
+800E3D18 0000
+800E3D44 0000
+800EAA4C 0000
+800EAA50 0000
+800EAA58 0000
+800EAA94 0000
+800EAA98 0000
+800EAAA4 0000
+800EAABC 0000
+800EAAD8 0000
+800EAAE8 0000
+800EAB04 0000
+800EAB2C 0000
+800EB19A 0000

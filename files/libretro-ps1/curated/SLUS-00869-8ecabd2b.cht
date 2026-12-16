@@ -1,0 +1,147 @@
+# Team Buddies (SLUS-00869)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Team%20Buddies%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Challenge - You Can't See How Much Ammo You Have Left]
+800BA7A8 1000
+
+[Challenge - You Can't See How Much Health You Have Left]
+800BA7E8 1000
+
+[Enemies Don't Move]
+80051FB2 1000
+
+[Everyone Walks Faster]
+80054DC4 2000
+
+[Everyone Walks Much Faster]
+80054DC4 4000
+
+[Everyone Walks Slower]
+80054DC4 0500
+
+[Float Instead Of Walking]
+8005B746 1000
+
+[Immune To Lava]
+800528F2 1000
+
+[Infinite ammo]
+D00779E4 FFFF
+800779E8 0000
+D00779E4 FFFF
+800779EA 0000
+
+[Infinite health Buddie 1]
+D11123BE 0000
+301123BE 0000
+
+[Infinite health Buddie 2]
+D1112762 0000
+30112762 0000
+
+[Jump In Midair/Hold Jump To Fly]
+3005385C 0000
+
+[Nobody Can Jump]
+8005385A 1000
+
+[PAL2NTSC]
+80033F00 0000
+
+[Play As Ghosts - Multi]
+D00CF32C 0000
+300CF32C 0009
+
+[Play As Ghosts - Single]
+D00CF2D4 0000
+300CF2D4 0009
+
+[Play For The Hidden Grey Team!]
+D00CF2D4 0000
+300CF2D4 0003
+
+[Skip Movies]
+8001AE5A 2400
+
+[Walk Through Objects]
+8005D526 1000
+
+[Y-Fix]
+8001C6B0 0000
+
+[Buddie #1 - 1 HP Mode]
+80110108 0001
+
+[Buddie #1 - Infinite Ammo]
+80110110 270F
+
+[Buddie #1 - Infinite Health]
+8011010A 270F
+
+[Buddie #2 - 1 HP Mode]
+801104AC 0001
+
+[Buddie #2 - Infinite Ammo]
+801104B4 270F
+
+[Buddie #2 - Infinite Health]
+801104AE 270F
+
+[Buddie #3 - 1 HP Mode]
+80110F98 0001
+
+[Buddie #3 - Infinite Ammo]
+80110FA0 270F
+
+[Buddie #3 - Max Health]
+80110F98 270F
+
+[Buddie #3 - No Damage]
+80110F9A 0000
+
+[Buddie #4 - 1 HP Mode]
+80111964 0001
+
+[Buddie #4 - Infinite Ammo]
+801116E8 270F
+
+[Buddie #4 - Max Health]
+801116E0 270F
+
+[Buddie #4 - No Damage]
+801116E2 0000
+
+[Get Gold Medals In All Levels]
+50000402 0000
+8004AA70 FFFF
+50000402 0000
+8004AD7C FFFF
+50000402 0000
+8004B088 FFFF
+
+[Level - Instant Win In Camel Strain]
+301E76B8 0004
+
+[Level - Instant Win In Herdy Birdy]
+301EE9E0 0004
+
+[Level - Instant Win In Inflammable Cannibals]
+301EDAF8 0006
+
+[Level - Instant Win In Lava Palaver]
+301EDCCC 0005
+
+[Level - Max Points In A-Nile-Ation]
+300BAC7C 00FF
+
+[Level - Unlock All Worlds]
+50000202 0000
+8004AA7C FFFF
+50000202 0000
+8004AD88 FFFF
+50000202 0000
+8004B094 FFFF

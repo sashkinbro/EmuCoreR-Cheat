@@ -1,0 +1,125 @@
+# Hogs of War (SLUS-01195)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Hogs%20of%20War%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[2D sprites (Gameshark Assembly Codes)]
+D004A446 1440
+8004A446 2400
+
+[30 FPS unlock (Gameshark Assembly Codes)]
+D0013AFE 1443
+80013AFE 2400
+
+[60 FPS unlock (Needs overclock) (Gameshark Assembly Codes)]
+D0085522 1440
+80085522 2400
+
+[Disable shadows (Gameshark Assembly Codes)]
+D005D6BE 1040
+8005D6BE 1000
+
+[Disable snipe crosshair (Gameshark Assembly Codes)]
+D00D16BA 1040
+800D16BA 1000
+
+[Disable snow falling/particle effects (Gameshark Assembly Codes)]
+D00603EA 1060
+800603EA 2400
+
+[Disable sound effects (Gameshark Assembly Codes)]
+D004DCE6 1080
+8004DCE6 1000
+
+[Enable particle effects anywhere (Gameshark Assembly Codes)]
+D00603EA 1060
+800603EA 1000
+
+[Everyone gets infinite weapons/items (Gameshark Assembly Codes)]
+D00A0950 0000
+800A0950 FFFF
+D00A0952 8CE3
+800A0952 3C03
+D00A0954 0000
+800A0954 FFFF
+D00A0956 0000
+800A0956 3463
+
+[Everyone has infinite health (Gameshark Assembly Codes)]
+D00A194E 1240
+800A194E 1000
+
+[Everyone starts with 'Mass suicide' (Gameshark Assembly Codes)]
+D00A07C4 0350
+800A07C4 FFFF
+D00A07C6 8E82
+800A07C6 2402
+
+[Far Jumps (Gameshark Assembly Codes)]
+D00A8526 1443
+800A8526 2400
+
+[Freeze timer (Gameshark Assembly Codes)]
+800CDA22 2400
+
+[Health boxes hurt you (Gameshark Assembly Codes)]
+D00A1FAC 1021
+800A1FAC 1023
+
+[Hide health info (Gameshark Assembly Codes)]
+D0012666 1440
+80012666 2400
+
+[Hide player/enemy info (Gameshark Assembly Codes)]
+D0063BF6 1840
+80063BF6 1000
+
+[Perfect snipe (Keeps vision steady) (Gameshark Assembly Codes)]
+D00D5AA2 14A2
+800D5AA2 1000
+
+[Stereo footstep sound effects (Gameshark Assembly Codes)]
+D003F3D2 1460
+8003F3D2 1000
+
+[Turn all pigs invisible 'Best combined with shadow disable' (Gameshark Assembly Codes)]
+D005E34A 1040
+8005E34A 1000
+
+[Turn compass solid green 'Best not combined with invisibility' (Gameshark Assembly Codes)]
+D001E26A 10A0
+8001E26A 1000
+
+[Turn info red (Gameshark Assembly Codes)]
+D0043FAA 1040
+80043FAA 2400
+
+[Walk on water (Gameshark Assembly Codes)]
+D00A521A 1451
+800A521A 1000
+D00A9AEE 1483
+800A9AEE 1000
+D00A5282 12C2
+800A5282 2400
+
+[Walk through walls (Gameshark Assembly Codes)]
+D00A576A 146C
+800A576A 2400
+D00A57EA 1040
+800A57EA 1000
+
+[Walk up hills (Gameshark Assembly Codes)]
+D00A50EA 1040
+800A50EA 1000
+D00A57CA 1040
+800A57CA 1000
+D00A57DA 1440
+800A57DA 1000
+D00A57FA 1440
+800A57FA 1000
+
+[Walk with snipe view (Gameshark Assembly Codes)]
+D00639F2 1040
+800639F2 2400

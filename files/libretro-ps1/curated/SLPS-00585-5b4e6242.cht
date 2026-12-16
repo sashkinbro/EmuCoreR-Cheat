@@ -1,0 +1,32 @@
+# Die Hard Trilogy (SLPS-00585)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Die%20Hard%20Trilogy%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M)]
+C1000000 2800
+
+[Die Hard 2 - Max Score]
+800B6B58 C9FF
+800B6B5A 3B9A
+
+[Die Hard - Enemies Fly Away ON]
+301C3718 0002
+
+[Die Hard - Fat Enemies ON]
+301C3716 0001
+
+[Die Hard - Max Score]
+801D388C E0FF
+801D388E 05F5
+
+[Die Hard - Screaming Plants ON]
+301C3720 0001
+
+[Die Hard - Silly Voices ON]
+301C371B 0002
+
+[Die Hard - Stick Figures ON]
+301C3724 0001

@@ -1,0 +1,52 @@
+# Crash Bandicoot (SCPS-10031, SCPS-45026, SCPS-91057, SCPS-91304)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bandicoot%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Aku-Aku Invincibility (ASM)]
+8001F196 1000
+
+[Invincibility (ASM)]
+8002472A 1000
+
+[Moon Jump 'alt' (ASM)]
+E0057060 FFFF
+8001FE4E 1040
+E0057060 FFBF
+8001FE4E 1000
+
+[Moon Jump (ASM)]
+8001FE98 2080
+8001FE9A 0800
+8001FE9E 2400
+80008200 8005
+80008202 3C14
+80008204 7060
+80008206 3694
+8000820A 9693
+80008210 9982
+80008212 0013
+80008218 0001
+8000821A 3273
+80008220 0005
+80008222 1660
+80008228 FFFF
+8000822A 3063
+8000822C 000C
+8000822E 3C14
+80008230 1825
+80008232 0074
+80008238 00A8
+8000823A AE03
+8000823C 7FA8
+8000823E 0800
+80008240 182A
+80008242 0064
+
+[Moon Jump with Low Gravity (ASM)]
+8001FE60 0000
+
+[Noclip (ASM)]
+8002E69E 1000

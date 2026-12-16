@@ -1,0 +1,80 @@
+# Need for Speed - Porsche Unleashed (SLUS-01104)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Need%20for%20Speed%20-%20Porsche%20Unleashed%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have All Racing Trophies - 550 Spyder]
+300BE33C 0001
+
+[Have All Racing Trophies - 917]
+300BE33D 0001
+
+[Have All Racing Trophies - All Racing Trophies (Cheat Device 2.2 Or Higher Needed!)]
+50000202 0000
+800BE33C 0101
+300BE340 0001
+
+[Have All Racing Trophies - GT1]
+300BE340 0001
+
+[Have All Racing Trophies - GT2]
+300BE33F 0001
+
+[Have All Racing Trophies - GT3]
+300BE33E 0001
+
+[Have All Tournament Trophies - Classic - Class 1]
+300BDFE8 0001
+
+[Have All Tournament Trophies - Classic - Class 2]
+300BDFE9 0001
+
+[Have All Tournament Trophies - Classic - Class 3]
+300BDFEA 0001
+
+[Have All Tournament Trophies - Golden - Class 1]
+300BDFEB 0001
+
+[Have All Tournament Trophies - Golden - Class 2]
+300BDFEC 0001
+
+[Have All Tournament Trophies - Golden - Class 3]
+300BDFED 0001
+
+[Have All Tournament Trophies - Modern - Class 1]
+300BDFEE 0001
+
+[Have All Tournament Trophies - Modern - Class 2]
+300BDFEF 0001
+
+[Have All Weekend Trophies - 356]
+300BE158 0001
+
+[Have All Weekend Trophies - 914]
+300BE159 0001
+
+[Have All Weekend Trophies - 924]
+300BE15A 0001
+
+[Have All Weekend Trophies - 928]
+300BE15C 0001
+
+[Have All Weekend Trophies - 944]
+300BE15B 0001
+
+[Have All Weekend Trophies - 959]
+300BE15D 0001
+
+[Have All Weekend Trophies - 968]
+300BE15E 0001
+
+[Have All Weekend Trophies - 993]
+300BE15F 0001
+
+[Have All Weekend Trophies - 995]
+300BE161 0001
+
+[Have All Weekend Trophies - Boxster]
+300BE160 0001

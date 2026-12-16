@@ -1,0 +1,22 @@
+# Bushido Blade (SLPM-86020, SLPM-87403)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bushido%20Blade%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Access All Endings]
+800A30B8 FFFF
+
+[Fast Level UP]
+800F63BC FF00
+
+[Have Gun Guy in VS Mode or Woman With Tiger Shin Pants in 1P Mode]
+8011FCAC 0006
+
+[Infinite Money]
+800FD700 FFFF
+
+[Invincibility P1]
+D013EAF8 0001
+8013EAF8 0000

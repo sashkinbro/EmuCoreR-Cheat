@@ -1,0 +1,102 @@
+# Syphon Filter 2 (SCUS-94451)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Syphon%20Filter%202%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Inventory P2 (2-Player Mode)]
+8012AB0C FFFF
+8012AB0E FFFF
+
+[All Weapons Are Silent]
+8006472E 1000
+
+[Can Jump To Higher Ledges]
+800BDA90 0001
+800BDA92 2402
+
+[Can Use Weapons With No Ammo/Clip]
+80064A14 2442
+80064A16 0000
+
+[Faster Firing Rate For Most Guns]
+8003F036 2400
+
+[Get Dropped Weapons And Ammo From Anywhere]
+80062F06 2400
+
+[Infinite Ammo (All Weapons)]
+80064750 0000
+80064752 0000
+
+[No Death From Falling/Dropping From Any Height]
+D00914E0 000A
+800914E2 1000
+
+[Skip Movies]
+3011EE9C 0000
+
+[Skip Movies (Levels)]
+8002BB42 2400
+
+[Skip Movies (The Emperium)]
+8002C58E 2400
+
+[Unlock All Cheats & Multi-Player Stuff]
+8011F6A4 FFFF
+8011F6A6 FFFF
+
+[Infinite Ammo - Infinite .45 Pistol Ammo]
+8012A5C6 0063
+
+[Infinite Ammo 9mm]
+8012A5C2 0063
+
+[Infinite Ammo Biz-2]
+8012A5E6 0063
+
+[Infinite Ammo G-18]
+8012A5E2 0063
+
+[Infinite Ammo H-11]
+8012A5EE 0063
+
+[Infinite Ammo KG34]
+8012A5EA 0063
+
+[Infinite Ammo M-16]
+8012A5CA 0063
+
+[Infinite Ammo M-79]
+8012A60E 0063
+
+[Infinite Ammo Nightvision Rifle]
+8012A5FA 0063
+
+[Infinite Ammo PK-102]
+8012A5D6 0063
+
+[Infinite Ammo Tear Gas Launcher]
+8012A62A 0063
+
+[Infinite Ammo UAS-12]
+8012A5DE 0063
+
+[Infinite Ammo - Infinite Crossbow Bolts]
+8012A5FE 0063
+
+[Infinite Ammo - Infinite Shotgun Ammo]
+8012A5DA 0063
+
+[Infinite Ammo - Infinite Silenced 9mm Ammo]
+8012A5BE 0063
+
+[Infinite Ammo - Infinite Silenced HK-5 Ammo]
+8012A5CE 0063
+
+[Infinite Ammo - Infinite Silenced Sniper Rifle Ammo]
+8012A5F2 0063
+
+[Max Ammo - 99 Grenades]
+8012A612 0063

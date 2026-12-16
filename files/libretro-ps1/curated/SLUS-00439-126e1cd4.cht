@@ -1,0 +1,66 @@
+# Pac-Man World - 20th Anniversary (SLUS-00439)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Pac-Man%20World%20-%2020th%20Anniversary%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Invincibility (Quest & Maze Modes)]
+8007A9C8 1020
+8007A9CA 0000
+8007A9CC 0008
+8007A9CE 03E0
+8007A9D0 0000
+8007A9D2 0000
+
+[High Score- Classic Mode (Quick Score Gain)]
+801BD678 FFFF
+801BD680 FFFF
+
+[Infinite Lives- Classic Mode]
+801A9468 0004
+
+[Maze Mode - Max Score]
+D0153C60 0000
+80153C60 FFFF
+
+[Quest Mode - Freeze CPU Racer Clowns L1/R1 On/Off]
+E014790B 0004
+8000C000 0001
+E014790B 0008
+8000C000 0000
+D000C000 0001
+800F68D0 0008
+D000C000 0001
+800F6CA8 D700
+D000C000 0001
+800F68A8 DEC3
+D000C000 0001
+800F6928 EB73
+D000C000 0001
+800F6950 1739
+
+[Quest Mode - Invincibility (L1/R1 On/Off)]
+E014790B 0004
+30000002 0001
+E014790B 0008
+30000002 0002
+E0000002 0001
+30154788 00C8
+E0000002 0002
+30154788 0000
+
+[Quest Mode - Max Pac Dots]
+80153C68 0063
+
+[Quest Mode - Max Score]
+80153C60 FFFF
+80153C62 0FFF
+
+[Quest Mode - Moonjump/Doublejump (Hold X during jump to hover, X again for another jump)]
+80154854 0000
+E014790B 0040
+300F65A4 0000
+
+[Quest Mode - Unlock Mansion #4 (Final Boss)]
+80153E80 0021

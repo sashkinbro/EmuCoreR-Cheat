@@ -1,0 +1,71 @@
+# Twisted Metal III (SCUS-94249)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Twisted%20Metal%20III%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[3-Player Tournament Mode]
+800D28B8 0003
+
+[4-Player Tournament Mode]
+800D28B8 0004
+
+[Crazy Tires]
+8001448A 1234
+
+[Forever Bombing (London Thumper Versus Auger)]
+80180982 0000
+
+[Go Head-To-Head VS 8 Enemies (Normally Impossible)]
+800D28C4 0008
+
+[Have In-Game Menu On]
+D00D2F20 0002
+800D2F20 0001
+
+[Hidden Higher View P1 (Best On 2P Game Vertical)]
+800D1E24 0004
+
+[Place Camera Where You Want (Press Select)]
+800D1E24 0007
+
+[Rapid Fire]
+80033C36 2400
+
+[Skip 989 Studios Logo]
+D003A148 58B0
+8003A14A 2400
+
+[Skip FMV Intro]
+D003A154 58B0
+8003A156 2400
+
+[Sky High Camera Follower P1]
+800D1E24 0005
+
+[Tires Are To The Right]
+800144B4 FFFF
+
+[Turbo Mode]
+8007EA10 0002
+
+[(ASM) - Freeze Attacks Cannot Freeze (ASM)]
+80030ECC 0000
+80030ECE 0000
+
+[(ASM) - Infinite Turbo (ASM)]
+800201B0 0000
+800201B2 0000
+
+[(ASM) - Infinite Weapons (ASM)]
+80033ED8 0000
+80033EDA 0000
+
+[(ASM) - No One Can Take Damage (ASM)]
+80023A50 0000
+80023A52 0000
+
+[(ASM) - Semi-Rapid Fire Weapons (ASM)]
+80033C34 0000
+80033C36 0000

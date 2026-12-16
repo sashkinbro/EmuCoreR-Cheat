@@ -1,0 +1,26 @@
+# Peter Pan in Disney's Return to Never Land (SCUS-94643)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Peter%20Pan%20in%20Disney%27s%20Return%20to%20Never%20Land%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Display Debug Coordinates]
+301060FB 0001
+
+[Infinite Health Cheat]
+301060FB 0002
+
+[Skip Bootup Screens]
+8004110E 2400
+
+[Skip Disney Movie]
+8004186A 2400
+
+[Skip Doki Denki Movie]
+800418A2 2400
+
+[Skip Movies]
+8003FB20 0008
+8003FB22 03E0
+8003FB26 2400

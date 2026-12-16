@@ -1,0 +1,47 @@
+# Jojo no Kimyou na Bouken (SLPM-86721, SLPS-02236)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jojo%20no%20Kimyou%20na%20Bouken%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On)]
+D0035996 1040
+80035996 1000
+
+[All Book & Gallery]
+80067560 FFFF
+80067562 FFFF
+80067564 FFFF
+80067566 FFFF
+80067568 FFFF
+8006756A FFFF
+
+[Infinite Time]
+8006E110 0063
+
+[Player 1 Hp]
+300CDEBA 0090
+
+[Player 1 Sp Max]
+300CDEB2 000A
+300D08A1 0070
+
+[Player 1 Stand]
+300CD3D2 0050
+
+[Player 2 Hp]
+300CE24A 0090
+
+[Player 2 Sp Max]
+300D08E6 000A
+300D08E5 0070
+
+[Player 2 Stand]
+300CD762 0050
+
+[Super Story Point Max]
+80067588 0708
+30067573 003B
+80067574 003B
+80067576 270F

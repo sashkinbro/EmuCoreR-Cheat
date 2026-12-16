@@ -1,0 +1,71 @@
+# Fifth Element, The (SLUS-00711)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Fifth%20Element%2C%20The%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[100% secrets found (press L2+R2 during the level)]
+D00A6EB2 FCFF
+301184DD 0082
+D00A6EB2 FCFF
+301184DE 0084
+
+[Easy Difficulty]
+D01FFF42 0200
+801FFF42 0000
+D01FFF42 0080
+801FFF42 0000
+
+[Enemies Steps On]
+D003211E 0000
+8003211E 0001
+
+[Infinite Shield On]
+D0032118 0000
+80032118 0001
+
+[Reset Timer]
+D00A69CC 0300
+800A6AAC 0000
+
+[Screen Settings (x+y)]
+801FFF44 02FB
+
+[Timer at zero]
+800DD554 0000
+800DD556 0000
+
+[Unlimited Ammo On]
+D0032108 0000
+80032108 0001
+
+[Have ???]
+801FFF6E 0001
+
+[Have ??? (Alt)]
+801FFF78 0001
+
+[Have Unknown Item 1 (Invis)]
+801FFF7C 0001
+
+[Have Unknown Item 2 (Invis)]
+801FFF7E 0001
+
+[Have Unknown Item 3 (Invis)]
+801FFF80 0001
+
+[Infinite Health]
+D0060B2C 8385
+80060B2C 8387
+D0060B60 8385
+80060B60 8387
+D00526AA 0C01
+800526AA 2400
+
+[Korben Dallas - Infinite Ammo]
+800DD588 0163
+
+[100% Items Found]
+800E44F0 FFFF
+800E44F2 FFFF

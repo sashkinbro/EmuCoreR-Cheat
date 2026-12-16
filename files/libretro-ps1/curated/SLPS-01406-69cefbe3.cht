@@ -1,0 +1,28 @@
+# Thunder Force V - Perfect System (SLPS-01406, SLPS-02211)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Thunder%20Force%20V%20-%20Perfect%20System%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Fast Level up]
+800680E4 0064
+80033D00 0064
+80033D02 3402
+
+[Infinite Attack]
+8002F56C 0000
+
+[Infinite Bullet]
+80033786 0060
+
+[Infinite Move]
+8002F2A6 9264
+
+[Invincible (Alt)]
+8002F6A0 0000
+8003479C 0000
+8003865A 1400
+
+[No Lives]
+800978AE 0000

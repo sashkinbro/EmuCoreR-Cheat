@@ -1,0 +1,465 @@
+# Devil Dice (SLUS-00672)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Devil%20Dice%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Excellent Record In Puzzle Mode - STAGE 1]
+8017DFA0 FFFF
+8017DFA2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 10]
+8017DFC4 FFFF
+8017DFC6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 100]
+8017E12C FFFF
+8017E12E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 11]
+8017DFC8 FFFF
+8017DFCA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 12]
+8017DFCC FFFF
+8017DFCE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 13]
+8017DFD0 FFFF
+8017DFD2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 14]
+8017DFD4 FFFF
+8017DFD6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 15]
+8017DFD8 FFFF
+8017DFDA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 16]
+8017DFDC FFFF
+8017DFDE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 17]
+8017DFE0 FFFF
+8017DFE2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 18]
+8017DFE4 FFFF
+8017DFE6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 19]
+8017DFE8 FFFF
+8017DFEA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 2]
+8017DFA4 FFFF
+8017DFA6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 20]
+8017DFEC FFFF
+8017DFEE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 21]
+8017DFF0 FFFF
+8017DFF2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 22]
+8017DFF4 FFFF
+8017DFF6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 23]
+8017DFF8 FFFF
+8017DFFA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 24]
+8017DFFC FFFF
+8017DFFE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 29]
+8017E010 FFFF
+8017E012 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 3]
+8017DFA8 FFFF
+8017DFAA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 30]
+8017E014 FFFF
+8017E016 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 31]
+8017E018 FFFF
+8017E01A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 32]
+8017E01C FFFF
+8017E01E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 33]
+8017E020 FFFF
+8017E022 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 34]
+8017E024 FFFF
+8017E026 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 35]
+8017E028 FFFF
+8017E02A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 36]
+8017E02C FFFF
+8017E02E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 37]
+8017E030 FFFF
+8017E032 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 38]
+8017E034 FFFF
+8017E036 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 39]
+8017E038 FFFF
+8017E03A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 4]
+8017DFAC FFFF
+8017DFAE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 40]
+8017E03C FFFF
+8017E03E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 41]
+8017E040 FFFF
+8017E042 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 42]
+8017E044 FFFF
+8017E046 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 43]
+8017E048 FFFF
+8017E04A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 44]
+8017E04C FFFF
+8017E04E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 45]
+8017E050 FFFF
+8017E052 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 46]
+8017E054 FFFF
+8017E056 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 47]
+8017E058 FFFF
+8017E05A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 48]
+8017E05C FFFF
+8017E05E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 49]
+8017E060 FFFF
+8017E062 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 5]
+8017E000 FFFF
+8017E002 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 50]
+8017E064 FFFF
+8017E066 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 51]
+8017E068 FFFF
+8017E06A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 52]
+8017E06C FFFF
+8017E06E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 53]
+8017E070 FFFF
+8017E072 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 54]
+8017E074 FFFF
+8017E076 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 55]
+8017E078 FFFF
+8017E07A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 56]
+8017E07C FFFF
+8017E07E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 57]
+8017E080 FFFF
+8017E082 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 58]
+8017E084 FFFF
+8017E086 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 59]
+8017E088 FFFF
+8017E08A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 6]
+8017E004 FFFF
+8017E006 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 60]
+8017E08C FFFF
+8017E08E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 61]
+8017E090 FFFF
+8017E092 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 62]
+8017E094 FFFF
+8017E096 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 63]
+8017E098 FFFF
+8017E09A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 64]
+8017E09C FFFF
+8017E09E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 65]
+8017E0A0 FFFF
+8017E0A2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 66]
+8017E0A4 FFFF
+8017E0A6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 67]
+8017E0A8 FFFF
+8017E0AA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 68]
+8017E0AC FFFF
+8017E0AE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 69]
+8017E0B0 FFFF
+8017E0B2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 7]
+8017E008 FFFF
+8017E00A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 70]
+8017E0B4 FFFF
+8017E0B6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 71]
+8017E0B8 FFFF
+8017E0BA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 72]
+8017E0BC FFFF
+8017E0BE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 73]
+8017E0C0 FFFF
+8017E0C2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 74]
+8017E0C4 FFFF
+8017E0C6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 75]
+8017E0C8 FFFF
+8017E0CA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 76]
+8017E0CC FFFF
+8017E0CE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 77]
+8017E0D0 FFFF
+8017E0D2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 78]
+8017E0D4 FFFF
+8017E0D6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 79]
+8017E0D8 FFFF
+8017E0DA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 8]
+8017E00C FFFF
+8017E00E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 80]
+8017E0DC FFFF
+8017E0DE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 81]
+8017E0E0 FFFF
+8017E0E2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 82]
+8017E0E4 FFFF
+8017E0E6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 83]
+8017E0E8 FFFF
+8017E0EA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 84]
+8017E0EC FFFF
+8017E0EE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 85]
+8017E0F0 FFFF
+8017E0F2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 86]
+8017E0F4 FFFF
+8017E0F6 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 87]
+8017E0F8 FFFF
+8017E0FA FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 88]
+8017E0FC FFFF
+8017E0FE FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 89]
+8017E100 FFFF
+8017E102 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 9]
+8017DFC0 FFFF
+8017DFC2 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 90]
+8017E104 FFFF
+8017E106 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 91]
+8017E108 FFFF
+8017E10A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 92]
+8017E10C FFFF
+8017E10E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 93]
+8017E110 FFFF
+8017E112 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 94]
+8017E114 FFFF
+8017E116 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 95]
+8017E118 FFFF
+8017E11A FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 96]
+8017E11C FFFF
+8017E11E FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 97]
+8017E120 FFFF
+8017E122 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 98]
+8017E124 FFFF
+8017E126 FFFF
+
+[Have Excellent Record In Puzzle Mode - STAGE 99]
+8017E128 FFFF
+8017E12A FFFF
+
+[Have Excellent Record In Puzzle Mode - Unlimited Steps Puzzle Mode]
+800E81B2 2400
+
+[Have Gallery Pictures In Options - Picture 1]
+80130CDC 0001
+
+[Have Gallery Pictures In Options - Picture 10]
+80130D00 0001
+
+[Have Gallery Pictures In Options - Picture 11]
+80130D04 0001
+
+[Have Gallery Pictures In Options - Picture 12]
+80130D08 0001
+
+[Have Gallery Pictures In Options - Picture 13]
+80130D0C 0001
+
+[Have Gallery Pictures In Options - Picture 14]
+80130D10 0001
+
+[Have Gallery Pictures In Options - Picture 15]
+80130D14 0001
+
+[Have Gallery Pictures In Options - Picture 2]
+80130CE0 0001
+
+[Have Gallery Pictures In Options - Picture 3]
+80130CE4 0001
+
+[Have Gallery Pictures In Options - Picture 4]
+80130CE8 0001
+
+[Have Gallery Pictures In Options - Picture 5]
+80130CEC 0001
+
+[Have Gallery Pictures In Options - Picture 6]
+80130CF0 0001
+
+[Have Gallery Pictures In Options - Picture 7]
+80130CF4 0001
+
+[Have Gallery Pictures In Options - Picture 8]
+80130CF8 0001
+
+[Have Gallery Pictures In Options - Picture 9]
+80130CFC 0001
+
+[War Mode - P1 Low Health]
+8017E500 0001
+
+[War Mode - P2 Infinite Energy]
+801806FC 0063
+
+[War Mode - P2 Low Health]
+801806FC 0001
+
+[War Mode - P3 Infinite Energy]
+801828F8 0063
+
+[War Mode - P3 Low Health]
+801828F8 0001
+
+[War Mode - P4 Infinite Energy]
+80184AF4 0063
+
+[War Mode - P4 Low Health]
+80184AF4 0001
+
+[War Mode - P5 Infinite Energy]
+80186CF0 0063
+
+[War Mode - P5 Low Health]
+80186CF0 0001

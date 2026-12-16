@@ -1,0 +1,124 @@
+# Incredible Crisis (SLUS-01225)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Incredible%20Crisis%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Bowling Inferno - Perfect run]
+D01D6918 000C
+801D6922 1000
+D01D6620 000C
+801D6624 0000
+D01D6620 000C
+801D6626 FFFF
+
+[Bowling Inferno - Unlocked]
+301D3658 0000
+
+[Elevator of DOOM! - Stop elevator quickly]
+D01D82B4 FFFF
+801D8236 0013
+
+[Elevator of DOOM! - Unlocked]
+301D365C 0000
+
+[Independence Bay - Quick win]
+D01D5DD0 0A68
+801D5DD0 0004
+
+[Independence Bay - Unlocked]
+301D3670 0000
+
+[Let's Go By Stretcher! - Quick win]
+D01D601C 07D0
+801D601C 0001
+
+[Let's Go By Stretcher! - Unlocked]
+301D3668 0000
+
+[Love, Fireworks, & Ferris Wheel - Quick win]
+D01D4C5A 0001
+801D4C5A 0014
+
+[Love, Fireworks, & Ferris Wheel - Unlocked]
+301D366C 0000
+
+[Nerd On A Wire - Stop timer]
+D01BC640 0003
+801BC618 0B00
+
+[Nerd On A Wire - Unlocked]
+301D3660 0000
+
+[Paramedics, The A Team - Only need 1 correct answer]
+D01D3514 0000
+301D3514 000A
+
+[Paramedics, The A Team - Unlocked]
+301D3664 0000
+
+[Taneo Dance Fever - Perfect dance]
+D01D5762 FFFF
+801D5738 0014
+D01D5762 FFFF
+801D573A 0064
+D01D5762 FFFF
+801D573C 0000
+
+[Taneo Dance Fever - Unlocked]
+301D3654 0000
+
+[Titanic Away - Quick win]
+D01D999C 0000
+801D9A14 A600
+D01D999E 0000
+801D9A16 000E
+
+[Titanic Away - Unlocked]
+301D3674 0000
+
+[Unlocked - Afternoon Of The Wolves]
+301D367C 0000
+
+[Unlocked - Bear wars]
+301D3690 0000
+
+[Unlocked - De Crane!! De Crane!!]
+301D36B4 0000
+
+[Unlocked - Etsuko and the Golden Pig]
+301D3684 0000
+
+[Unlocked - Ignorant Encounters]
+301D36AC 0000
+
+[Unlocked - King of the Hill]
+301D3694 0000
+
+[Unlocked - Kiss of spider man]
+301D3698 0000
+
+[Unlocked - Looks like top gun]
+301D368C 0000
+
+[Unlocked - Mantis Park]
+301D36A0 0000
+
+[Unlocked - Pound for Pound]
+301D3680 0000
+
+[Unlocked - Snowboarding with wolves]
+301D3688 0000
+
+[Unlocked - The Goods must be Crazy]
+301D36A8 0000
+
+[Unlocked - The Tense Teacher]
+301D36A4 0000
+
+[Unlocked - Titanic Away, Again?!?]
+301D369C 0000
+
+[Unlocked - Titanic Away, One more time...Honest]
+301D36B0 0000

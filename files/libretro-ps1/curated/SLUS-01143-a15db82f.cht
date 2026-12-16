@@ -1,0 +1,124 @@
+# Ultimate Fighting Championship (SLUS-01143)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ultimate%20Fighting%20Championship%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[PAL2NTSC]
+D0049CDC 0008
+30049CDA 0040
+
+[Y-Fix]
+D004AB14 0010
+8004AB14 0000
+
+[Ability Points - Increase]
+D0095484 1023
+30095484 0021
+
+[Ability Points - Infinite (ROM-Version 2.2 or higher required)]
+D0095488 0038
+50000202 0000
+80095488 0000
+
+[Max Status - Endurance]
+3015604C 0064
+
+[Max Status - Ground skill]
+30156052 0064
+
+[Max Status - Life]
+30156046 0064
+
+[Max Status - Octagon control]
+30156050 0064
+
+[Max Status - Power]
+30156048 0064
+
+[Max Status - Speed]
+3015604A 0064
+
+[Max Status - Stamina]
+3015604E 0064
+
+[Secret Character Playable - Amateur Wrestler]
+D012D2DE 0000
+3012D2DE 0001
+D012D2F6 0000
+3012D2F6 0002
+
+[Secret Character Playable - Bruce Buffer]
+D012D2C8 0000
+3012D2C8 0001
+D012D2E0 0000
+3012D2E0 0002
+
+[Secret Character Playable - Card Girl]
+D012D2CC 0000
+3012D2CC 0001
+D012D2E4 0000
+3012D2E4 0002
+
+[Secret Character Playable - Freestyle Boxer]
+D012D2DC 0000
+3012D2DC 0001
+D012D2F4 0000
+3012D2F4 0002
+
+[Secret Character Playable - John McCarthy]
+D012D2CA 0000
+3012D2CA 0001
+D012D2E2 0000
+3012D2E2 0002
+
+[Secret Character Playable - Karate Fighter]
+D012D2D0 0000
+3012D2D0 0001
+D012D2E8 0000
+3012D2E8 0002
+
+[Secret Character Playable - Kung-Fu Fighter]
+D012D2DA 0000
+3012D2DA 0001
+D012D2F2 0000
+3012D2F2 0002
+
+[Secret Character Playable - Ninja Fighter]
+D012D2D4 0000
+3012D2D4 0001
+D012D2EC 0000
+3012D2EC 0002
+
+[Secret Character Playable - Pro-Wrestler]
+D012D2D8 0000
+3012D2D8 0001
+D012D2F0 0000
+3012D2F0 0002
+
+[Secret Character Playable - Street Fighter]
+D012D2D6 0000
+3012D2D6 0001
+D012D2EE 0000
+3012D2EE 0002
+
+[Secret Character Playable - Sumo Wrestler]
+D012D2D2 0000
+3012D2D2 0001
+D012D2EA 0000
+3012D2EA 0002
+
+[Secret Character Playable - Ulti Man]
+D012D2CE 0000
+3012D2CE 0001
+D012D2E5 0000
+3012D2E5 0002
+
+[Timer - Default (Press R1 & R2)]
+D0084A02 F5FF
+3009D998 00A4
+
+[Timer - Frozen (Press L1 & L2)]
+D0084A02 FAFF
+3009D998 0000

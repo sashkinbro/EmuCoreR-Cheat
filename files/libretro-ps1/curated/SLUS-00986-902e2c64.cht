@@ -1,0 +1,52 @@
+# Galerians (SLUS-00986)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Galerians%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cause Shorting(AP Meter Full & Flashing)]
+D01C2F94 0005
+801AF96C 0064
+D01C2F94 0005
+801AF96E 0164
+
+[Have All Movies]
+801FD004 FFFF
+801FD006 FFFF
+
+[Infinite PPEC Gauge (Alternate)]
+D01462FC 0628
+801462FE 2400
+
+[Instant Full Charge Of Psionic Power (LVL.3)]
+D01C2F94 0008
+801C2FA6 0258
+
+[Map Always On]
+801AFDF2 0100
+
+[Max Charge]
+301C2FA6 00C8
+
+[Never Get Knocked Down Or Slowed Down By Enemy Attacks]
+D01C2FD4 000E
+801C2FD4 0000
+D01C2FD4 000C
+801C2FD4 0000
+
+[No AP Gauge (Alternate)]
+D014943C 0664
+8014943E 2400
+
+[No Meters On Screen]
+801AFDF2 0800
+
+[Vibration Is Always In On Position]
+801AFDF8 0001
+
+[Walk Through Walls 'L3/R3 On/Off' (ASM)]
+D01AC8D8 0200
+801212A6 1000
+D01AC8D8 0400
+801212A6 1622

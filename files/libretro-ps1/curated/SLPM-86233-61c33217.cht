@@ -1,0 +1,55 @@
+# Gungage (SLPM-86233)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gungage%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code 1]
+D00E0206 1040
+800E0206 1000
+
+[Enable Code 2]
+D00E01FE 9222
+800E01FE A222
+
+[All Characters]
+3004A318 0001
+3004A344 0001
+3004A370 0001
+
+[All Flowers Found]
+50000702 0000
+8004A2CA FFFF
+
+[Can Float In Air]
+8004AD50 00DC
+8004AD54 000A
+
+[Infinite Energy]
+8004ACFA 0080
+
+[Infinite HP]
+8004A3F6 00F0
+8004ACFA 00F0
+8004A3EC 00F0
+
+[Infinite Lives]
+3004A3E8 000A
+
+[Infinite Magic Shield]
+8004B5AC 270F
+
+[Infinite Power]
+8004A3F2 00C8
+
+[Invincible]
+8004AD62 0040
+
+[Max Score]
+8004A3C4 9999
+8004A3C6 9999
+
+[Press R2 for Max Gems]
+E004A462 0002
+3004A3CD 0064

@@ -1,0 +1,42 @@
+# Razor Racing (SLUS-01410)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Razor%20Racing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Xpoint Medal - Chippy]
+3009E39D 00FF
+
+[Have Xpoint Medal - Claudia]
+3009E399 00FF
+
+[Have Xpoint Medal - Dino]
+3009E385 00FF
+
+[Have Xpoint Medal - Granny]
+3009E3B1 00FF
+
+[Have Xpoint Medal - Melissa]
+3009E389 00FF
+
+[Have Xpoint Medal - Mikey]
+3009E3A9 00FF
+
+[Have Xpoint Medal - Norman]
+3009E395 00FF
+
+[Have Xpoint Medal - Oni]
+3009E3A5 00FF
+
+[Have Xpoint Medal - Professor Otto Von Thrash]
+3009E3A1 00FF
+
+[Have Xpoint Medal - Ref]
+3009E391 00FF
+
+[Have Xpoint Medal - Streak]
+3009E3AD 00FF
+
+[Have Xpoint Medal - Tank]
+3009E38D 00FF

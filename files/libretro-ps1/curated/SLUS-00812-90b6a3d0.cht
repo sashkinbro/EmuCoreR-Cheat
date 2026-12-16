@@ -1,0 +1,114 @@
+# Broken Sword II - The Smoking Mirror (SLUS-00812)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Broken%20Sword%20II%20-%20The%20Smoking%20Mirror%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Bike Inner Tube]
+30080140 0001
+
+[Have Brass Key]
+3007FEA4 0001
+
+[Have Bronson's Hotel Plans]
+3008015C 0001
+
+[Have Cat's Toy Ball]
+3008074C 0001
+
+[Have Collar]
+30080128 0001
+
+[Have Conch]
+30080418 0001
+
+[Have Coyote Stone]
+3007FE94 0001
+
+[Have Crucifix]
+3008012C 0001
+
+[Have Damaged Quill]
+30080B94 0001
+
+[Have Dead Fish]
+30080134 0001
+
+[Have Detonator]
+300800B8 0001
+
+[Have Eagle Stone]
+30080094 0001
+
+[Have Fishing Net]
+30080150 0001
+
+[Have Healing Root]
+3008016C 0001
+
+[Have Hive-like Object]
+3008057C 0001
+
+[Have House Key]
+3008063C 0001
+
+[Have Leg Cuffs]
+30080068 0001
+
+[Have Lit Torch]
+300809A0 0001
+
+[Have Maple Syrup]
+30080CA4 0001
+
+[Have Marker]
+3008014C 0001
+
+[Have Masking Tape]
+30080070 0001
+
+[Have Metal Cylinder With Valve]
+3007FFB8 0001
+
+[Have Mirror]
+3007FE44 0001
+
+[Have Net With Marker]
+3008081C 0001
+
+[Have Nico's Panties]
+30080178 0001
+
+[Have Noose]
+30080154 0001
+
+[Have Pancake]
+30080CA0 0001
+
+[Have Pancake With Maple Syrup]
+30080668 0001
+
+[Have Quill]
+30080160 0001
+
+[Have Reed]
+30080164 0001
+
+[Have Reed With Dart]
+30080168 0001
+
+[Have Rope]
+3007FFE4 0001
+
+[Have Stale Bun]
+3008011C 0001
+
+[Have Theodolite]
+30080170 0001
+
+[Have Tube Station Card]
+30080924 0001
+
+[Have Vine Rope]
+30080174 0001

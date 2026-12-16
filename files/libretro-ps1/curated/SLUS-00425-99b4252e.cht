@@ -1,0 +1,71 @@
+# Wild 9 (SLUS-00425)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wild%209%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All levels selectable]
+8007B5B8 000E
+
+[Have 99 Cogs]
+8007B6A0 0063
+
+[Infinite Grenades Press L1]
+D007C9D8 0100
+3007B694 0000
+D007C9D8 0100
+3007B698 000A
+
+[Infinite Health Press R2 to restore]
+D007C9D8 0200
+800846A6 03FF
+
+[Infinite Health Drench Level only Press R2 to restore]
+D007C9D8 0200
+800849C6 03E7
+
+[Infinite lifes]
+8007B5AC 0009
+
+[Infinite Rig-Power]
+8007B880 03FF
+
+[Infinite rockets Press L2]
+D007C9D8 0400
+3007B698 0000
+D007C9D8 0400
+3007B694 000A
+
+[Jump higher]
+80084A00 0000
+
+[Drench Level - Infinite Health]
+D0084786 0010
+80084786 0011
+
+[Drench Level - Press Select For 99 Gears]
+D007C788 0100
+8007B450 0063
+
+[Have All Levels]
+3007B368 00FF
+
+[Infinite Health]
+D0084466 000F
+80084466 0010
+
+[Infinite Lives]
+D007B35C 0002
+8007B35C 0003
+
+[Infinite Missiles On Pick-Up]
+D007B444 0002
+8007B444 0003
+
+[Infinite Rig Power]
+8007B630 0374
+8007B638 0001
+
+[Red Beam Mode]
+3007B638 0001

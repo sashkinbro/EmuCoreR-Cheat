@@ -1,0 +1,20 @@
+# Road & Track Presents - The Need for Speed (SLUS-00204)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Road%20%26%20Track%20Presents%20-%20The%20Need%20for%20Speed%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Camera progressively gets further away the faster you go]
+D011AEDC FFFF
+30111A44 0000
+D011AEDC 0000
+30111A44 0001
+D011AEDC 0001
+30111A44 0002
+D011AEDC 0002
+30111A44 0003
+D011AEDC 0003
+30111A44 0005
+D011AEDC 0004
+30111A44 0004

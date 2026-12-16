@@ -1,0 +1,26 @@
+# Gekido - Urban Fighters (SLUS-00970)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gekido%20-%20Urban%20Fighters%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Hit Kill]
+D004DF28 0003
+8004DF28 0002
+
+[Player 1 - Invincible]
+D00BE170 0000
+800BE170 00FF
+
+[Player 2 - Invincible]
+D00BE310 0000
+800BE310 00FF
+
+[Player 3 - Invincible]
+D00BE4B0 0000
+800BE4B0 00FF
+
+[Player 4 - Invincible]
+D00BE650 0000
+800BE650 00FF

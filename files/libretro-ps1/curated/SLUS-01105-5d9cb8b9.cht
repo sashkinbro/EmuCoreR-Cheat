@@ -1,0 +1,252 @@
+# Street Fighter EX2 Plus (SLUS-01105)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20EX2%20Plus%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On - Version 1)]
+D01BD1A4 000A
+801BD1A6 1000
+
+[Enable Code (Must Be On - Version 2)]
+D01BD19C FF52
+801BD1A6 1000
+
+[P1 75% Health (Cheat Device 2.2 Or Higher Needed!)]
+E01E977C 00C8
+301E977C 0096
+
+[P1 50% Health (Cheat Device 2.2 Or Higher Needed!)]
+E01E977C 00C8
+301E977C 0064
+
+[P1 25% Health (Cheat Device 2.2 Or Higher Needed!)]
+E01E977C 00C8
+301E977C 0032
+
+[P1 1 Hit Kill]
+301E977C 0000
+
+[P2 Infinite Health]
+301EAFF8 00C8
+
+[P2 75% Health (Cheat Device 2.2 Or Higher Needed!)]
+E01EAFF8 00C8
+301EAFF8 0096
+
+[P2 50% Health (Cheat Device 2.2 Or Higher Needed!)]
+E01EAFF8 00C8
+301EAFF8 0064
+
+[P2 25% Health (Cheat Device 2.2 Or Higher Needed!)]
+E01EAFF8 00C8
+301EAFF8 0032
+
+[P1 Full Super Combo Gauge]
+301E977D 0096
+
+[P1 No Super Combo Gauge]
+301E977D 0000
+
+[P2 Full Super Combo Gauge]
+301EAFF9 0096
+
+[P2 No Super Combo Gauge]
+301EAFF9 0000
+
+[P1 Never Wins]
+301E667E 0000
+
+[P2 Only Needs 1 Win (Cheat Device 2.2 Or Higher Needed!)]
+E01E667F 0000
+301E667F 0001
+
+[P2 Never Wins]
+301E667F 0000
+
+[P1 Infinite Excel Time]
+D01E97B6 0094
+801E97B6 0096
+
+[P2 Infinite Excel Time]
+D01EB032 0094
+801EB032 0096
+
+[P1 Max Score]
+801E9594 967F
+801E9596 0098
+
+[P2 Max Score]
+801EAE10 967F
+801EAE12 0098
+
+[Infinite Health (Both Players)]
+801AA5D6 2400
+
+[Start on Last Stage]
+D01E6686 0000
+801E6686 0006
+
+[Time In Training Is 0:00:00]
+801E5D48 0000
+
+[Infinite Time]
+301E667C 0063
+
+[Hit Anywhere (Both Players)]
+D0144A2C 0014
+80144A2E 2400
+
+[Unlock Maniac Mode]
+301EEB20 0001
+
+[Unlock Samples Data]
+301EEB23 0001
+
+[Chun-Li & Nanase Have No Skirts! (Cheat Device 2.2 Or Higher Needed!)]
+E01E7FD2 000E
+801E6078 0000
+E01E7FD2 0002
+801E6192 0000
+E01E984E 000E
+801E62A8 0000
+E01E984E 0002
+801E63C0 0000
+
+[CPU/P2 Can't Move]
+801E985E 00F0
+
+[BG & HUD Display Modifier (L1+L2: Visible; R1+R2: Invisible)]
+D01F521C 0005
+301E6698 0000
+D01F521C 000A
+301E6698 000F
+
+[Excel Break & Satellite Fall Unlocked (Bonus Game)]
+301EEB21 0001
+
+[P1 Display Modifier (L1+R1: Visible; L2+R2: Invisible)]
+D01F521C 000C
+301E7FD1 0000
+D01F521C 0003
+301E7FD1 00FE
+
+[P1 Multi-hits]
+D01F521C 0100
+301E9781 0000
+
+[P2 Display Modifier (L1+R1: Visible; L2+R2: Invisible)]
+D01F521E 000C
+301E984D 0000
+D01F521E 0003
+301E984D 00FE
+
+[P2 Multi-hits]
+D01F521E 0100
+301EAFFD 0000
+
+[VS Bison II Unlocked (Bonus Game)]
+301EEB22 0001
+
+[All Moves Complete In Expert Mode (Training Mode) (Cheat Device 2.2 Or Higher Needed!)]
+50001802 0000
+801F4ED0 FFFF
+50001802 0000
+8012779E FFFF
+
+[Expert Mode - All Moves Completed - Area (Training Mode)]
+801277C0 FFFF
+801F4EF2 FFFF
+
+[Expert Mode - All Moves Completed - Bison (Training Mode)]
+801277C4 FFFF
+801F4EF6 FFFF
+
+[Expert Mode - All Moves Completed - Blanka (Training Mode)]
+801277AA FFFF
+801F4EDC FFFF
+
+[Expert Mode - All Moves Completed - Chun Li (Training Mode)]
+801277A2 FFFF
+801F4ED4 FFFF
+
+[Expert Mode - All Moves Completed - D.Dark (Training Mode)]
+801277AE FFFF
+801F4EE0 FFFF
+
+[Expert Mode - All Moves Completed - Darun (Training Mode)]
+801277BA FFFF
+801F4EEC FFFF
+
+[Expert Mode - All Moves Completed - Dhalsim (Training Mode)]
+801277A8 FFFF
+801F4EDA FFFF
+
+[Expert Mode - All Moves Completed - Garuda (Training Mode)]
+801277C6 FFFF
+801F4EF8 FFFF
+
+[Expert Mode - All Moves Completed - Guile (Training Mode)]
+801277A4 FFFF
+801F4ED6 FFFF
+
+[Expert Mode - All Moves Completed - Hayate (Training Mode)]
+801277CC FFFF
+801F4EFE FFFF
+
+[Expert Mode - All Moves Completed - Hokuto (Training Mode)]
+801277AC FFFF
+801F4EDE FFFF
+
+[Expert Mode - All Moves Completed - Jack (Training Mode)]
+801277B2 FFFF
+801F4EE4 FFFF
+
+[Expert Mode - All Moves Completed - Kairi (Training Mode)]
+801277CA FFFF
+801F4EFC FFFF
+
+[Expert Mode - All Moves Completed - Ken (Training Mode)]
+801277A0 FFFF
+801F4ED2 FFFF
+
+[Expert Mode - All Moves Completed - Nanase (Training Mode)]
+801277B6 FFFF
+801F4EE8 FFFF
+
+[Expert Mode - All Moves Completed - Pullum (Training Mode)]
+801277B8 FFFF
+801F4EEA FFFF
+
+[Expert Mode - All Moves Completed - Ryu (Training Mode)]
+8012779E FFFF
+801F4ED0 FFFF
+
+[Expert Mode - All Moves Completed - Sagat (Training Mode)]
+801277C2 FFFF
+801F4EF4 FFFF
+
+[Expert Mode - All Moves Completed - Shadow (Training Mode)]
+801277C8 FFFF
+801F4EFA FFFF
+
+[Expert Mode - All Moves Completed - Sharon (Training Mode)]
+801277B4 FFFF
+801F4EE6 FFFF
+
+[Expert Mode - All Moves Completed - Skullo (Training Mode)]
+801277B0 FFFF
+801F4EE2 FFFF
+
+[Expert Mode - All Moves Completed - V.Rosso (Training Mode)]
+801277BE FFFF
+801F4EF0 FFFF
+
+[Expert Mode - All Moves Completed - Vega (Training Mode)]
+801277BC FFFF
+801F4EEE FFFF
+
+[Expert Mode - All Moves Completed - Zangief (Training Mode)]
+801277A6 FFFF
+801F4ED8 FFFF

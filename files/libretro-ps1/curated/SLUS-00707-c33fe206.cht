@@ -1,0 +1,81 @@
+# Silent Hill (SLUS-00707)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Silent%20Hill%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Aiming Stats]
+300C48BC 0001
+
+[Always Running]
+800BA010 4C07
+
+[Completed Map]
+800BCC08 FFFF
+800BCC0A FFFF
+800BCC0C FFFF
+800BCC0E FFFF
+800BCC10 FFFF
+
+[Constant Paranoia]
+800BA138 4C09
+
+[Control Demo Mode]
+D00BC76C 0100
+800BCCB2 00E0
+D00BC76C 0100
+800BC258 0004
+
+[Footsteps Sound Like Galloping Horse]
+800BA016 0020
+
+[Game Time 0:0:0]
+800BCC84 0000
+800BCC86 0000
+
+[Have Zero Continues]
+300BCA33 0000
+
+[Infinite All Items]
+50002804 0000
+300BCA35 00FF
+8005346E 2400
+
+[Kill Any Or All Enemies, Anywhere Near You]
+D00BC762 FEFF
+800BA222 0FFF
+D00BC762 FEFF
+800BA34A 0FFF
+D00BC762 FEFF
+800BA472 0FFF
+D00BC762 FEFF
+800BA59A 0FFF
+D00BC762 FEFF
+800BA6C2 0FFF
+D00BC762 FEFF
+800BA7EA 0FFF
+
+[Most Enemies Can't Hit You (Except Bosses)]
+800BA1A4 FFFF
+800BA2CC FFFF
+800BA3F4 FFFF
+800BA51C FFFF
+800BA644 FFFF
+800BA76C FFFF
+
+[Most Enemies Dont Attack You]
+800BC24A 0002
+
+[Never Get Tired From Running]
+800BA108 0000
+
+[Walk Thru Walls]
+8006A5B8 A997
+8006A5BA 0801
+8006A694 A9AE
+8006A696 0801
+
+[Quick Load]
+D00BC76C 0110
+800BCCBC 0008

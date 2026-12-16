@@ -1,0 +1,86 @@
+# Rockman X3 (SLPS-00283, SLPS-91192)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rockman%20X3%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always dash]
+800D8A54 0000
+
+[Always shoot charged shots]
+D4000000 0020
+800D8A68 0003
+
+[Have All Weapons]
+80141A60 FF00
+80141A62 FF03
+
+[Have Gold Armor & All Robot-Ride Armor]
+300D811A 00FF
+
+[Have Nova Strike]
+80141A4E FF00
+801722BE 1F29
+
+[Infinite Aiming Laser & Double Cyclone]
+80141A56 3030
+
+[Infinite Air Slides (providing you have the boots)]
+300D8A6F 0001
+
+[Infinite Energy]
+80141A04 2020
+
+[Infinite Frost Tower & Soul Body]
+80141A52 3030
+
+[Infinite HP]
+300D8A45 0090
+
+[Infinite Lightning Web]
+80141A50 3030
+
+[Infinite Lives]
+801722BC 0200
+
+[Infinite Rising Fire & Ground Hunter]
+80141A54 3030
+
+[Infinite Sliding Distance]
+E0134B48 0020
+300D8A62 0019
+
+[Infinite Twin Slasher]
+80141A58 3030
+
+[Invincible]
+80141A08 0100
+
+[Moon Jump]
+D0134B48 0040
+800D8A38 0453
+D0134B48 8040
+800D8A38 0453
+D0134B48 2040
+800D8A38 0453
+
+[Play as Zero]
+800D8AC8 1111
+
+[Rapid Fire]
+300D8A5A 0000
+
+[Rapid Lethal Ordinance]
+300D8A5A 0000
+E0134B48 0080
+300D8A68 0003
+
+[Skywalker]
+800D8A48 0418
+
+[Unlimited air dash]
+800D8A6E 0178
+
+[Unlimited shots per screen]
+800D8A5A 0001

@@ -1,0 +1,40 @@
+# Civilization II (SLUS-00792)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Civilization%20II%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Constantly Advance]
+80119CE2 7000
+
+[General - Scientific Advancement Every Turn (Greek Only)]
+8011976A 7777
+
+[One Turn Advances - Americans-Chinese-Persians]
+801191F2 00FF
+801191FA 0000
+
+[One Turn Advances - Babylonians-Zulus-Japanese]
+8011818A 00FF
+80118192 0000
+
+[One Turn Advances - Egyptians-Aztecs-Spanish]
+80118C7A 00FF
+80118C82 0000
+
+[One Turn Advances - Germans-French-Vikings]
+80118702 00FF
+8011870A 0000
+
+[One Turn Advances - Greeks-English-Carthaginians]
+8011976A 00FF
+80119772 0000
+
+[One Turn Advances - Indians-Mongols-Sioux]
+80119CE2 00FF
+80119CEA 0000
+
+[One Turn Advances - Romans-Russians-Celts]
+80117C12 00FF
+80117C1A 0000

@@ -1,0 +1,92 @@
+# Warriors of Might and Magic (SLUS-01204)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Warriors%20of%20Might%20and%20Magic%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have 99 Gems]
+801B5878 0063
+
+[Have 99 Keys]
+801B5870 0063
+
+[Infinite Energy]
+801ADAA8 0032
+
+[Infinite Health (Alt)]
+801ADAA8 270F
+
+[Infinite Mana (Alt)]
+801B5814 0019
+
+[Infinite Mana (Alt 2)]
+801B5814 270F
+
+[Mana never decreases]
+D00637AC 0148
+800637AE 0000
+
+[Maximum health]
+801ADB4C 270F
+
+[Maximum mana]
+801B580C 270F
+
+[PAL2NTSC]
+D00B777C 0008
+300B777A 0040
+
+[Y-Fix]
+D00A68D8 0010
+800A68D8 0000
+
+[Items - Never decrease]
+D0015C66 AC51
+80015C66 0000
+
+[Spells - Hace icy lightning at max]
+301B573E 0004
+
+[Spells - Have crossbow at max]
+301B5750 0004
+
+[Spells - Have firestorm at max]
+301B5738 0004
+
+[Spells - Have healing at max]
+301B5742 0004
+
+[Spells - Have lightning at max]
+301B573A 0004
+
+[Spells - Have magic shield at max]
+301B5740 0004
+
+[Spells - Have rage at max]
+301B573C 0004
+
+[Start With Loads of (On Pick-Up) - Gems]
+D01B5874 0001
+801B5874 03E7
+
+[Start With Loads of (On Pick-Up) - Keys]
+D01B5870 0001
+801B5870 03E7
+
+[Start With Loads of (On Pick-Up) - Orbs]
+D01B5878 0001
+801B5878 03E7
+
+[Weapons - Axe at max]
+301B575A 0004
+
+[Weapons - Hammer at max]
+301B5768 0004
+
+[Weapons - Shield at max]
+D01B56D0 0008
+301B56D0 000F
+
+[Weapons - Sword at max]
+301B5762 0004

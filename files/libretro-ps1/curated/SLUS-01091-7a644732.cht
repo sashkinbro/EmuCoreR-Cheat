@@ -1,0 +1,70 @@
+# Urban Chaos (SLUS-01091)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Urban%20Chaos%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[El Cossa Isle Level - Infinite Ammo Hand Gun]
+801966C2 010F
+
+[El Cossa Isle Level - Infinite Energy]
+801966C4 00C8
+
+[El Cossa Isle Level - Infinite Grenades]
+80199FA8 0003
+80199F30 0003
+80199F6C 0003
+80199FE4 0003
+8019A020 0003
+8019A05C 0003
+8019A098 0003
+80199EF4 0003
+
+[El Cossa Isle Level - Infinite M16 Ammo]
+80199F80 001E
+80199F08 001E
+80199F44 001E
+80199FBC 001E
+80199FF8 001E
+8019A034 001E
+8019A070 001E
+80199ECC 001E
+
+[El Cossa Isle Level - Infinite Shot Gun Ammo]
+80199F94 001E
+80199F1C 001E
+80199F58 001E
+80199FD0 001E
+8019A00C 001E
+8019A048 001E
+8019A084 001E
+80199EE0 001E
+
+[El Cossa Isle Level - Max Constitution]
+30199AD3 00FF
+
+[El Cossa Isle Level - Max Reflexes]
+30199B3F 00FF
+
+[El Cossa Isle Level - Max Stamina]
+30199AD2 00FF
+
+[El Cossa Isle Level - Max Strength]
+30199B38 00FF
+
+[El Cossa Isle Level - Infinite Grenades (Alt)]
+80199EF4 0003
+80199F94 001E
+80199F1C 001E
+80199F58 001E
+80199FD0 001E
+8019A00C 001E
+8019A048 001E
+8019A084 001E
+
+[Estate Of Emergency - Infinite Ammo Pistol]
+80192314 0163
+
+[Have Levels Completed - Have All Levels (Alternate)]
+3010C9CC 0001

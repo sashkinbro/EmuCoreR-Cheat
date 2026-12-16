@@ -1,0 +1,15 @@
+# X-Men - Mutant Academy (SLUS-00774)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-Men%20-%20Mutant%20Academy%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1P Hit Anywhere]
+30019108 0000
+3001921C 0000
+30019330 0000
+30019444 0000
+
+[One Hit Kills (1P/2P)]
+30015582 0062

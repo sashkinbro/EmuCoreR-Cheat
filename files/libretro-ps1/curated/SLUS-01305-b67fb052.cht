@@ -1,0 +1,92 @@
+# Contender 2 (SLUS-01305)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Contender%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[L1 & L2 to End Round]
+D0088E5C 0005
+800A45C4 0000
+
+[Lock Alex Foster]
+300AE969 0000
+
+[Lock Bruno Smith]
+300AE95E 0000
+
+[Lock Damien Pitney]
+300AE961 0000
+
+[Lock Gabrielle Espinoza]
+300AE958 0000
+
+[Lock Greta Halbrocken]
+300AE95A 0000
+
+[Lock Julio Sanchez]
+300AE95B 0000
+
+[Lock Mabutu Dr. Death]
+300AE95C 0000
+
+[Lock Sergio Casanova]
+300AE95F 0000
+
+[R1 & R2 to Reset Round Timer]
+D0088E5C 000A
+800A45C4 00B4
+
+[P1 Alex Infinite Stamina]
+80122708 0064
+
+[P1 Bruno Infinite Stamina]
+80128FD8 0064
+
+[P1 Butcher Infinite Stamina]
+8011D7D8 0064
+
+[P1 Clarice Infinite Stamina]
+80133CCC 0064
+
+[P1 Cyclops Infinite Stamina]
+80125E28 0064
+
+[P1 Damien Infinite Stamina]
+8012C838 0064
+
+[P1 Dragon Infinite Stamina]
+80125D0C 0064
+
+[P1 Gabrielle Infinite Stamina]
+8012CDCC 0064
+
+[P1 Greta Infinite Stamina]
+80124A54 0064
+
+[P1 Jackal Infinite Stamina]
+8011FCAC 0064
+
+[P1 Jet Infinite Stamina]
+801226B8 0064
+
+[Julio - P1 Juilo Infinite Stamina]
+80128F08 0064
+
+[P1 Kai Infinite Stamina]
+8011FFB4 0064
+
+[P1 Mabutu Infinite Stamina]
+8012EB18 0064
+
+[P1 Sam Infinite Stamina]
+8011F47C 0064
+
+[P1 Sergio Infinite Stamina]
+80124AB0 0064
+
+[P1 Shark Infinite Stamina]
+8012012C 0064
+
+[P1 Spike Infinite Stamina]
+8011F6C4 0064

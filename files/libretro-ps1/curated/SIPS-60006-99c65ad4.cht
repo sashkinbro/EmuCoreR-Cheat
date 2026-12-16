@@ -1,0 +1,18 @@
+# Mortal Kombat 3 (SIPS-60006)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%203%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Health (P1)]
+801CC1C0 00A6
+
+[Infinite Health (P2)]
+801CC218 00A6
+
+[Infinite Time]
+801EF274 0009
+
+[P1 Unlimited Run]
+801EF1B4 C350

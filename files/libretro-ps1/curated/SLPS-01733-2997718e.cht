@@ -1,0 +1,15 @@
+# Hard Edge (SLPS-01733)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Hard%20Edge%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alex HP Max 999]
+80094436 03E7
+
+[Michelle HP Max 999]
+80094432 03E7
+
+[Rachel HP Max 999]
+8009443A 03E7

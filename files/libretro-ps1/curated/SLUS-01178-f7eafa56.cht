@@ -1,0 +1,1014 @@
+# Monster Rancher Battle Card - Episode II (SLUS-01178)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Monster%20Rancher%20Battle%20Card%20-%20Episode%20II%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Dino Skill - Have Bite]
+800FCE4A 0001
+
+[Dino Skill - Have Charge]
+800FCE46 0001
+
+[Dino Skill - Have Dust Kick]
+800FCE52 0001
+
+[Dino Skill - Have Endure]
+800FCE58 0001
+
+[Dino Skill - Have Fire Dash]
+800FCE50 0001
+
+[Dino Skill - Have Flame]
+800FCE54 0001
+
+[Dino Skill - Have Jump Aside]
+800FCE5A 0001
+
+[Dino Skill - Have Knee Kick]
+800FCE4E 0001
+
+[Dino Skill - Have Leap Kick]
+800FCE56 0001
+
+[Dino Skill - Have Punch]
+800FCE44 0001
+
+[Dino Skill - Have Tail Slap]
+800FCE48 0001
+
+[Dino Skill - Have Throw Away]
+800FCE4C 0001
+
+[Dragon Skill - Have Bite]
+800FCF8E 0001
+
+[Dragon Skill - Have Combination]
+800FCF90 0001
+
+[Dragon Skill - Have Dragon Combo]
+800FCF9A 0001
+
+[Dragon Skill - Have Dragon Punch]
+800FCF96 0001
+
+[Dragon Skill - Have Fire Breath]
+800FCF9C 0001
+
+[Dragon Skill - Have Fly Away]
+800FCFA2 0001
+
+[Dragon Skill - Have Iron Scales]
+800FCFA0 0001
+
+[Dragon Skill - Have Spinning Claw]
+800FCF94 0001
+
+[Dragon Skill - Have Tail Attack]
+800FCF8C 0001
+
+[Dragon Skill - Have Throw Away]
+800FCF9E 0001
+
+[Dragon Skill - Have Trample]
+800FCF98 0001
+
+[Dragon Skill - Have Wing Cutter]
+800FCF92 0001
+
+[Durahan Skill - Have Aerial Shot]
+800FCFB0 0001
+
+[Durahan Skill - Have Cut-In-Two]
+800FCFA4 0001
+
+[Durahan Skill - Have Death Bringer]
+800FCFAE 0001
+
+[Durahan Skill - Have Flash Slash]
+800FCFA6 0001
+
+[Durahan Skill - Have Meditate]
+800FCFB4 0001
+
+[Durahan Skill - Have Million Stabs]
+800FCFA8 0001
+
+[Durahan Skill - Have Parry]
+800FCFBA 0001
+
+[Durahan Skill - Have Shield]
+800FCFB8 0001
+
+[Durahan Skill - Have Silent Stance]
+800FCFB6 0001
+
+[Durahan Skill - Have Slash Combo]
+800FCFAC 0001
+
+[Durahan Skill - Have Thunderbolt]
+800FCFB2 0001
+
+[Durahan Skill - Have V Slash]
+800FCFAA 0001
+
+[Gali Skill - Have Deflect]
+800FCDF8 0001
+
+[Gali Skill - Have Evil Blow]
+800FCDF2 0001
+
+[Gali Skill - Have Evil Dance]
+800FCDEA 0001
+
+[Gali Skill - Have Flame]
+800FCDF4 0001
+
+[Gali Skill - Have Flame Wall]
+800FCDF0 0001
+
+[Gali Skill - Have Holy Ray]
+800FCDEC 0001
+
+[Gali Skill - Have Kick]
+800FCDE6 0001
+
+[Gali Skill - Have Lie Down]
+800FCDFA 0001
+
+[Gali Skill - Have Scratch]
+800FCDE4 0001
+
+[Gali Skill - Have Spin Cut]
+800FCDE8 0001
+
+[Gali Skill - Have Tactics]
+800FCDF6 0001
+
+[Gali Skill - Have Thunder]
+800FCDEE 0001
+
+[Ghost Skill - Have Charge]
+800FCF18 0001
+
+[Ghost Skill - Have Combination]
+800FCF1A 0001
+
+[Ghost Skill - Have Dove Bomb]
+800FCF24 0001
+
+[Ghost Skill - Have Energy Shot]
+800FCF1E 0001
+
+[Ghost Skill - Have Ghost Rush]
+800FCF28 0001
+
+[Ghost Skill - Have Hit Card]
+800FCF1C 0001
+
+[Ghost Skill - Have In The Hat]
+800FCF2A 0001
+
+[Ghost Skill - Have Necromancy]
+800FCF22 0001
+
+[Ghost Skill - Have Suprise]
+800FCF20 0001
+
+[Ghost Skill - Have Take Over]
+800FCF26 0001
+
+[Ghost Skill - Have Toy Hammer]
+800FCF14 0001
+
+[Ghost Skill - Have Uppercut]
+800FCF16 0001
+
+[Golem Skill - Have Brow Hit]
+800FCDFE 0001
+
+[Golem Skill - Have Chop]
+800FCE04 0001
+
+[Golem Skill - Have Clutch]
+800FCDFC 0001
+
+[Golem Skill - Have Cyclone]
+800FCE0A 0001
+
+[Golem Skill - Have Defense]
+800FCE10 0001
+
+[Golem Skill - Have Kick]
+800FCE00 0001
+
+[Golem Skill - Have Protect]
+800FCE12 0001
+
+[Golem Skill - Have Quake]
+800FCE0C 0001
+
+[Golem Skill - Have Recharge]
+800FCE0E 0001
+
+[Golem Skill - Have Roller]
+800FCE08 0001
+
+[Golem Skill - Have Throw Away]
+800FCE02 0001
+
+[Golem Skill - Have W Chop]
+800FCE06 0001
+
+[Hare Hound Skill - Have Burst Cannon]
+800FCF3A 0001
+
+[Hare Hound Skill - Have Dodge Program]
+800FCF3E 0001
+
+[Hare Hound Skill - Have Final Blade]
+800FCF36 0001
+
+[Hare Hound Skill - Have Fist Missile]
+800FCF32 0001
+
+[Hare Hound Skill - Have Hyperspeed]
+800FCF42 0001
+
+[Hare Hound Skill - Have Kick]
+800FCF2E 0001
+
+[Hare Hound Skill - Have Laser]
+800FCF38 0001
+
+[Hare Hound Skill - Have Laser Sword]
+800FCF34 0001
+
+[Hare Hound Skill - Have Punch]
+800FCF2C 0001
+
+[Hare Hound Skill - Have Transform]
+800FCF3C 0001
+
+[Hare Hound Skill - Have True Vision]
+800FCF40 0001
+
+[Hare Hound Skill - Have YoYo]
+800FCF30 0001
+
+[Hare Skill - Have 1-2 Punches]
+800FCE78 0001
+
+[Hare Skill - Have Charge]
+800FCE80 0001
+
+[Hare Skill - Have Computing]
+800FCE86 0001
+
+[Hare Skill - Have Footwork]
+800FCE8A 0001
+
+[Hare Skill - Have Gas]
+800FCE84 0001
+
+[Hare Skill - Have Head Butt]
+800FCE74 0001
+
+[Hare Skill - Have Loud Voice]
+800FCE88 0001
+
+[Hare Skill - Have Rush Punch]
+800FCE82 0001
+
+[Hare Skill - Have Sobat]
+800FCE76 0001
+
+[Hare Skill - Have Spin Fist]
+800FCE7E 0001
+
+[Hare Skill - Have Super Head]
+800FCE7A 0001
+
+[Hare Skill - Have Windmill]
+800FCE7C 0001
+
+[Jell Skill - Have Beam Gun]
+800FCEF0 0001
+
+[Jell Skill - Have Cannon]
+800FCEEE 0001
+
+[Jell Skill - Have Copy Cat]
+800FCEF6 0001
+
+[Jell Skill - Have Fist]
+800FCEEC 0001
+
+[Jell Skill - Have Fly Swatter]
+800FCEEA 0001
+
+[Jell Skill - Have Jell Copter]
+800FCEF2 0001
+
+[Jell Skill - Have Pierce]
+800FCEE4 0001
+
+[Jell Skill - Have Riddler]
+800FCEF4 0001
+
+[Jell Skill - Have Slip Away]
+800FCEFA 0001
+
+[Jell Skill - Have Sponge]
+800FCEF8 0001
+
+[Jell Skill - Have Stab]
+800FCEE6 0001
+
+[Jell Skill - Have Whip]
+800FCEE8 0001
+
+[Mew Skill - Have Diving Press]
+800FCF4E 0001
+
+[Mew Skill - Have Doll]
+800FCF56 0001
+
+[Mew Skill - Have Head Butt]
+800FCF46 0001
+
+[Mew Skill - Have Hundred Blows]
+800FCF4C 0001
+
+[Mew Skill - Have Miaow]
+800FCF50 0001
+
+[Mew Skill - Have Punch]
+800FCF44 0001
+
+[Mew Skill - Have Rushing Punch]
+800FCF48 0001
+
+[Mew Skill - Have Scaredy Cat]
+800FCF5A 0001
+
+[Mew Skill - Have Singing Cat]
+800FCF54 0001
+
+[Mew Skill - Have Tolerant Cat]
+800FCF58 0001
+
+[Mew Skill - Have Twiddling]
+800FCF4A 0001
+
+[Mew Skill - Have Zap]
+800FCF52 0001
+
+[Misc. Card Skill - Have Arid Land]
+800FCFD2 0001
+
+[Misc. Card Skill - Have Awe]
+800FCFCA 0001
+
+[Misc. Card Skill - Have Bad Wheather]
+800FCFD0 0001
+
+[Misc. Card Skill - Have Blow Away]
+800FCFEC 0001
+
+[Misc. Card Skill - Have Busy Time]
+800FCFC2 0001
+
+[Misc. Card Skill - Have Close Up]
+800FD002 0001
+
+[Misc. Card Skill - Have Complicated]
+800FCFF4 0001
+
+[Misc. Card Skill - Have Concentrate]
+800FCFEE 0001
+
+[Misc. Card Skill - Have Confusion]
+800FCEBA 0001
+
+[Misc. Card Skill - Have Cool Judge]
+800FCEB0 0001
+
+[Misc. Card Skill - Have Critical]
+800FCEBC 0001
+
+[Misc. Card Skill - Have Dodge]
+800FCEA4 0001
+
+[Misc. Card Skill - Have Encourage]
+800FCEB6 0001
+
+[Misc. Card Skill - Have Ensnare]
+800FCFCC 0001
+
+[Misc. Card Skill - Have Excited]
+800FCEB4 0001
+
+[Misc. Card Skill - Have Fainted]
+800FCEC6 0001
+
+[Misc. Card Skill - Have Fake Cry]
+800FCFF6 0001
+
+[Misc. Card Skill - Have Good Luck]
+800FCEC4 0001
+
+[Misc. Card Skill - Have Grand End]
+800FCEC2 0001
+
+[Misc. Card Skill - Have Grit]
+800FCEA8 0001
+
+[Misc. Card Skill - Have Help]
+800FCEAA 0001
+
+[Misc. Card Skill - Have Hot Battle]
+800FCEB2 0001
+
+[Misc. Card Skill - Have Jump In]
+800FCFBC 0001
+
+[Misc. Card Skill - Have Last Man]
+800FCFBE 0001
+
+[Misc. Card Skill - Have Last Trump]
+800FCEBE 0001
+
+[Misc. Card Skill - Have Lock Tight]
+800FCFCE 0001
+
+[Misc. Card Skill - Have Long Battle]
+800FD000 0001
+
+[Misc. Card Skill - Have Mango]
+800FCEAC 0001
+
+[Misc. Card Skill - Have Nice Fight]
+800FCEB8 0001
+
+[Misc. Card Skill - Have Nuts Oil]
+800FCFC6 0001
+
+[Misc. Card Skill - Have Persistance]
+800FCFF0 0001
+
+[Misc. Card Skill - Have PO]
+800FCFC0 0001
+
+[Misc. Card Skill - Have Powder]
+800FCFC4 0001
+
+[Misc. Card Skill - Have Pray]
+800FCFFA 0001
+
+[Misc. Card Skill - Have Pride]
+800FCFC8 0001
+
+[Misc. Card Skill - Have Reborn]
+800FCECA 0001
+
+[Misc. Card Skill - Have Refresh]
+800FCFF8 0001
+
+[Misc. Card Skill - Have Retreat]
+800FCEC0 0001
+
+[Misc. Card Skill - Have Spark]
+800FCFFC 0001
+
+[Misc. Card Skill - Have Support]
+800FCFF2 0001
+
+[Misc. Card Skill - Have Twinkling]
+800FCEC8 0001
+
+[Misc. Card Skill - Have Warp]
+800FCFFE 0001
+
+[Misc. Card Skill - Have Wild Rush]
+800FCEAE 0001
+
+[Misc. Card Skill - Have Will Power]
+800FCEA6 0001
+
+[Infinite Health (Position 1) P1]
+801199DE 0009
+
+[Infinite Health (Position 2) P1]
+80119A1E 0009
+
+[Infinite Health (Position 3) P1]
+80119A5E 0009
+
+[Position 1 Can't Do Anything P2]
+80119CB4 0000
+
+[Position 1 Has Unlimited Turns P1]
+801199E2 0001
+
+[Position 2 Can't Do Anything P2]
+80119C74 0000
+
+[Position 2 Has Unlimited Turns P1]
+80119A22 0001
+
+[Position 3 Can't Do Anything P2]
+80119C34 0000
+
+[Position 3 Has Unlimited Turns P1]
+80119A62 0001
+
+[Mocchi Skill - Have 1-2 Thrust]
+800FCE96 0001
+
+[Mocchi Skill - Have Head Butt]
+800FCE92 0001
+
+[Mocchi Skill - Have Hide]
+800FCEA0 0001
+
+[Mocchi Skill - Have Licking]
+800FCE98 0001
+
+[Mocchi Skill - Have Motch Ray]
+800FCE9C 0001
+
+[Mocchi Skill - Have Petal Wind]
+800FCE9A 0001
+
+[Mocchi Skill - Have Press]
+800FCE94 0001
+
+[Mocchi Skill - Have Roll]
+800FCEA2 0001
+
+[Mocchi Skill - Have Roll Attack]
+800FCE8E 0001
+
+[Mocchi Skill - Have Round]
+800FCE9E 0001
+
+[Mocchi Skill - Have Slap]
+800FCE8C 0001
+
+[Mocchi Skill - Have Thrust]
+800FCE90 0001
+
+[Monol Skill - Have Beam]
+800FCF0A 0001
+
+[Monol Skill - Have Charge]
+800FCEFE 0001
+
+[Monol Skill - Have Flattening]
+800FCF00 0001
+
+[Monol Skill - Have Formation]
+800FCF0C 0001
+
+[Monol Skill - Have Knock]
+800FCEFC 0001
+
+[Monol Skill - Have Screech]
+800FCF08 0001
+
+[Monol Skill - Have Shield]
+800FCF10 0001
+
+[Monol Skill - Have Shock Breath]
+800FCF0E 0001
+
+[Monol Skill - Have Sound Wave]
+800FCF06 0001
+
+[Monol Skill - Have Spike Bite]
+800FCF04 0001
+
+[Monol Skill - Have Tentacles]
+800FCF02 0001
+
+[Monol Skill - Have Wall]
+800FCF12 0001
+
+[Monster Card - Have Allure]
+300FCDA9 0001
+
+[Monster Card - Have Angel]
+300FCDAC 0001
+
+[Monster Card - Have Anki]
+300FCDAA 0001
+
+[Monster Card - Have Bazula]
+300FCDAF 0001
+
+[Monster Card - Have Big Blue]
+300FCDA7 0001
+
+[Monster Card - Have Black Hanger]
+300FCDC2 0001
+
+[Monster Card - Have Corone]
+300FCDC5 0001
+
+[Monster Card - Have Dino]
+300FCDA2 0001
+
+[Monster Card - Have Dragon]
+300FCDB9 0001
+
+[Monster Card - Have Durahan]
+300FCDBA 0001
+
+[Monster Card - Have Fairy Hare]
+300FCDAB 0001
+
+[Monster Card - Have Gali]
+300FCD9E 0001
+
+[Monster Card - Have Gentle Mocchi]
+300FCDB0 0001
+
+[Monster Card - Have Ghost]
+300FCDB4 0001
+
+[Monster Card - Have Golem]
+300FCD9F 0001
+
+[Monster Card - Have Hare]
+300FCDA4 0001
+
+[Monster Card - Have Hare Hound]
+300FCDA6 0001
+
+[Monster Card - Have Henger]
+300FCDB5 0001
+
+[Monster Card - Have Horn]
+300FCDAE 0001
+
+[Monster Card - Have Jell]
+300FCDB2 0001
+
+[Monster Card - Have Knight Mocchi]
+300FCDBF 0001
+
+[Monster Card - Have Magna]
+300FCDBC 0001
+
+[Monster Card - Have Melon Suezo]
+300FCDA8 0001
+
+[Monster Card - Have Mew]
+300FCDB6 0001
+
+[Monster Card - Have Mocchi]
+300FCDA5 0001
+
+[Monster Card - Have Monol]
+300FCDB3 0001
+
+[Monster Card - Have Mum Mew]
+300FCD23 0001
+
+[Monster Card - Have Naga]
+300FCDA3 0001
+
+[Monster Card - Have Night Flyer]
+300FCDBD 0001
+
+[Monster Card - Have Phoenix]
+300FCDB1 0001
+
+[Monster Card - Have Pixie]
+300FCDA1 0001
+
+[Monster Card - Have Plant]
+300FCDB7 0001
+
+[Monster Card - Have Purple Jell]
+300FCDC0 0001
+
+[Monster Card - Have Shell Dino]
+300FCDBE 0001
+
+[Monster Card - Have Soboros]
+300FCDC1 0001
+
+[Monster Card - Have Stone Dragon]
+300FCDC6 0001
+
+[Monster Card - Have Suezo]
+300FCDA0 0001
+
+[Monster Card - Have Suezo Mask]
+300FCDAD 0001
+
+[Monster Card - Have Tiger]
+300FCD9D 0001
+
+[Monster Card - Have Usaba]
+300FCDC4 0001
+
+[Monster Card - Have Vesuvius]
+300FCDC7 0001
+
+[Monster Card - Have Worm]
+300FCDB8 0001
+
+[Monster Card - Have Zilla]
+300FCDBB 0001
+
+[Naga Skill - Have Belly Blow]
+800FCE5C 0001
+
+[Naga Skill - Have Counter]
+800FCE72 0001
+
+[Naga Skill - Have Death Trap]
+800FCE6E 0001
+
+[Naga Skill - Have Evil Shot]
+800FCE68 0001
+
+[Naga Skill - Have Evil Shots]
+800FCE6C 0001
+
+[Naga Skill - Have Glare]
+800FCE70 0001
+
+[Naga Skill - Have Life Steal]
+800FCE6A 0001
+
+[Naga Skill - Have Pierce]
+800FCE60 0001
+
+[Naga Skill - Have Poison Gas]
+800FCE66 0001
+
+[Naga Skill - Have Stab]
+800FCE5E 0001
+
+[Naga Skill - Have Thwack]
+800FCE62 0001
+
+[Naga Skill - Have Whirl Blow]
+800FCE64 0001
+
+[Phoenix Skill - Have Beak]
+800FCECC 0001
+
+[Phoenix Skill - Have Claw]
+800FCECE 0001
+
+[Phoenix Skill - Have Fire Beam]
+800FCED0 0001
+
+[Phoenix Skill - Have Fire River]
+800FCED6 0001
+
+[Phoenix Skill - Have Fire Wave]
+800FCEDA 0001
+
+[Phoenix Skill - Have Flame Beam]
+800FCED8 0001
+
+[Phoenix Skill - Have Hide Head]
+800FCEDE 0001
+
+[Phoenix Skill - Have Hurricane]
+800FCED2 0001
+
+[Phoenix Skill - Have Insight]
+800FCEE0 0001
+
+[Phoenix Skill - Have Mys. Power]
+800FCEDC 0001
+
+[Phoenix Skill - Have Perceive]
+800FCEE2 0001
+
+[Phoenix Skill - Have Typhoon]
+800FCED4 0001
+
+[Pixie Skill - Have Bolt]
+800FCE34 0001
+
+[Pixie Skill - Have Charge]
+800FCE30 0001
+
+[Pixie Skill - Have Enchant]
+800FCE3C 0001
+
+[Pixie Skill - Have Kick]
+800FCE2E 0001
+
+[Pixie Skill - Have Kiss]
+800FCE3A 0001
+
+[Pixie Skill - Have Lightning]
+800FCE38 0001
+
+[Pixie Skill - Have Recover]
+800FCE3E 0001
+
+[Pixie Skill - Have Scratch]
+800FCE2C 0001
+
+[Pixie Skill - Have Shotgun]
+800FCE36 0001
+
+[Pixie Skill - Have Soar]
+800FCE42 0001
+
+[Pixie Skill - Have Step]
+800FCE40 0001
+
+[Pixie Skill - Have Thunder]
+800FCE32 0001
+
+[Plant Skill - Have Face Drill]
+800FCF64 0001
+
+[Plant Skill - Have Jab]
+800FCF5E 0001
+
+[Plant Skill - Have Leaf Zero]
+800FCF70 0001
+
+[Plant Skill - Have Life Steal]
+800FCF6A 0001
+
+[Plant Skill - Have Power Of Sun]
+800FCF6C 0001
+
+[Plant Skill - Have Root Attack]
+800FCF62 0001
+
+[Plant Skill - Have Rootone]
+800FCF6E 0001
+
+[Plant Skill - Have Seed Gun]
+800FCF60 0001
+
+[Plant Skill - Have Slap]
+800FCF5C 0001
+
+[Plant Skill - Have Take The Hit]
+800FCF72 0001
+
+[Plant Skill - Have Toxic Nectar]
+800FCF66 0001
+
+[Plant Skill - Have Toxic Poison]
+800FCF68 0001
+
+[Suezo Skill - Have Bite]
+800FCE1A 0001
+
+[Suezo Skill - Have Eye Beam]
+800FCE22 0001
+
+[Suezo Skill - Have Kiss]
+800FCE1E 0001
+
+[Suezo Skill - Have Lick]
+800FCE20 0001
+
+[Suezo Skill - Have Provoke]
+800FCE26 0001
+
+[Suezo Skill - Have Scouting]
+800FCE24 0001
+
+[Suezo Skill - Have Side Roll]
+800FCE2A 0001
+
+[Suezo Skill - Have Spit]
+800FCE14 0001
+
+[Suezo Skill - Have Tail Slap]
+800FCE18 0001
+
+[Suezo Skill - Have Teleport]
+800FCE16 0001
+
+[Suezo Skill - Have Tongue]
+800FCE1C 0001
+
+[Suezo Skill - Have Yodel]
+800FCE28 0001
+
+[Tiger Skill - Have Back Roll]
+800FCDE0 0001
+
+[Tiger Skill - Have Bolt]
+800FCDD8 0001
+
+[Tiger Skill - Have Charge]
+800FCDD2 0001
+
+[Tiger Skill - Have Horn]
+800FCDD0 0001
+
+[Tiger Skill - Have Ice Bomb]
+800FCDD6 0001
+
+[Tiger Skill - Have Jump]
+800FCDE2 0001
+
+[Tiger Skill - Have Left Claw]
+800FCDCE 0001
+
+[Tiger Skill - Have Lightning]
+800FCDDA 0001
+
+[Tiger Skill - Have Right Claw]
+800FCDCC 0001
+
+[Tiger Skill - Have Roar]
+800FCDDE 0001
+
+[Tiger Skill - Have Sonic Move]
+800FCDDC 0001
+
+[Tiger Skill - Have Stab]
+800FCDD4 0001
+
+[Worm Skill - Have Bite]
+800FCF78 0001
+
+[Worm Skill - Have Cocoon]
+800FCF84 0001
+
+[Worm Skill - Have Emerge]
+800FCF86 0001
+
+[Worm Skill - Have Pierce]
+800FCF7A 0001
+
+[Worm Skill - Have Pinch Throw]
+800FCF7C 0001
+
+[Worm Skill - Have Poison Gas]
+800FCF82 0001
+
+[Worm Skill - Have Roll Assault]
+800FCF7E 0001
+
+[Worm Skill - Have Shell]
+800FCF88 0001
+
+[Worm Skill - Have Side Step]
+800FCF8A 0001
+
+[Worm Skill - Have Tail Lash]
+800FCF76 0001
+
+[Worm Skill - Have Tusk Slash]
+800FCF74 0001
+
+[Worm Skill - Have Worm Hole]
+800FCF80 0001
+
+[Zilla Skill - Have Belly Attack]
+800FCFD6 0001
+
+[Zilla Skill - Have Blowhole]
+800FCFE6 0001
+
+[Zilla Skill - Have Body Press]
+800FCFDA 0001
+
+[Zilla Skill - Have Bounce]
+800FCFEA 0001
+
+[Zilla Skill - Have Bubbles]
+800FCFE0 0001
+
+[Zilla Skill - Have In Your Face]
+800FCFE4 0001
+
+[Zilla Skill - Have Nevermind]
+800FCFE8 0001
+
+[Zilla Skill - Have Roll Assualt]
+800FCFDC 0001
+
+[Zilla Skill - Have Scratch]
+800FCFD4 0001
+
+[Zilla Skill - Have Sneeze]
+800FCFDE 0001
+
+[Zilla Skill - Have Tail Lashes]
+800FCFD8 0001
+
+[Zilla Skill - Have Tidal Wave]
+800FCFE2 0001

@@ -1,0 +1,64 @@
+# Psybadek (SLUS-00730)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Psybadek%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Extended Cheat Options]
+80038FB2 2400
+50000202 0001
+8007BD74 0005
+50000202 0001
+8007BD78 000D
+8007BD7C 0010
+8007BD7E 000F
+50000602 0001
+8007BD80 0007
+8007BDC4 0006
+8007BDC6 0006
+
+[Extended Cheat Options (Version 2)]
+80038FB2 2400
+8007BD50 0008
+8007BD5C 0008
+50000202 0001
+8007BD74 0005
+8007BD78 000D
+50000202 0002
+8007BD7A 0012
+8007BD7E 000F
+8007BD80 000E
+8007BD82 0010
+50000402 0001
+8007BD84 0009
+8007BDC4 0006
+8007BDC6 0006
+
+[Extended Cheat Options (Version 3)]
+80038FB2 2400
+8007BD4C 000F
+8007BD50 0008
+8007BD58 000F
+8007BD5C 0008
+50000202 0001
+8007BD74 0005
+8007BD78 000D
+50000202 0002
+8007BD7A 0012
+8007BD7E 0017
+8007BD80 000E
+8007BD82 0010
+50000402 0001
+8007BD84 0009
+8007BDC4 0006
+8007BDC6 0006
+
+[Language Select Enabled]
+3009AAE0 0001
+
+[Language Select Enabled (Alternate)]
+80040CAA 1440
+
+[Skip Movies]
+8002F332 2400

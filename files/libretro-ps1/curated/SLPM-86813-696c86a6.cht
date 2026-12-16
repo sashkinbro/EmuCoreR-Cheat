@@ -1,0 +1,38 @@
+# Rockman Dash 2 - Episode 2 - Ooinaru Isan (SLPM-86813, SLPS-02711)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rockman%20Dash%202%20-%20Episode%202%20-%20Ooinaru%20Isan%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Weapons Max Level]
+50003A02 0000
+8008C564 0303
+
+[Always use sword (zero)]
+800D8ACA 0002
+
+[Infinite Health]
+8008C3C8 00A0
+8008C3CA 00A0
+
+[Max All Stats]
+8008C55C 0707
+8008C55E 0707
+
+[Moon Jumps]
+E009C17B 00BF
+8008C392 FF20
+
+[Press L2 to Air-Walk]
+E009C17B 00FE
+8008C360 0001
+
+[Rock-Buster Always Active]
+3008C4E5 0002
+
+[Special Weapon Max]
+3008C4E9 0063
+
+[Weapon Fully Charged]
+8008C4F2 0100

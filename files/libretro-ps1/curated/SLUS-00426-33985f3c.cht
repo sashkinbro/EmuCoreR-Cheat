@@ -1,0 +1,88 @@
+# MDK (SLUS-00426)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MDK%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Moon Jump (works while shooting & strafing)]
+D00CCD8A BFFF
+800BE332 1000
+D00CCD8A BBFF
+800BE332 1000
+D00CCD8A B7FF
+800BE332 1000
+D00CCD8A 3FFF
+800BE332 1000
+D00CCD8A 3BFF
+800BE332 1000
+D00CCD8A 37FF
+800BE332 1000
+
+[Infinite - Almost All Weapons (Normal Mode)]
+300CB4A0 0006
+300CB564 00FF
+300CB4AA 0008
+300CB4AE 00C8
+300CB4B8 0008
+300CB4BC 00C8
+300CB4C4 0005
+300CB4C8 00FF
+300CB4CE 0020
+300CB4D2 00C8
+300CB4DC 0020
+300CB4E0 00C8
+300CB4E8 0002
+300CB4EC 00FF
+300CB4F2 0038
+300CB4F6 00C8
+300CB500 0038
+300CB504 00C8
+300CB50C 0007
+300CB510 00FF
+300CB516 0050
+300CB51A 00C8
+300CB524 0050
+300CB528 00C8
+300CB530 0001
+300CB534 00FF
+300CB53A 0068
+300CB53E 00C8
+300CB548 0068
+300CB54C 00C8
+300CB554 0005
+
+[Infinite - Both modes (ROM-Version 2.2 or higher required)]
+50000904 0000
+800CB564 0014
+50000424 0000
+800CB4A4 0014
+
+[Infinite - Chaingun]
+800CB564 00C8
+
+[Infinite - Energy]
+800CB498 0064
+
+[Infinite - Mortar]
+800CB574 0063
+
+[Infinite - Sniper #2]
+800CB568 0063
+
+[Infinite - Sniper #4]
+800CB570 0063
+
+[Infinite - Sniper #6]
+800CB578 0063
+
+[Infinite - Sniper grenades]
+800CB56C 0063
+
+[Infinite - Sniper mode]
+300CB568 00FF
+300CB56C 00FF
+300CB570 00FF
+300CB574 00FF
+300CB578 00FF
+300CB57C 00FF

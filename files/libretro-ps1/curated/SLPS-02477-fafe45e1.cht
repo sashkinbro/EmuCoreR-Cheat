@@ -1,0 +1,23 @@
+# Vampire Hunter D (SLPS-02477)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vampire%20Hunter%20D%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite HP]
+800BDD5C 0090
+800CD3FC 0090
+800CD3FE 0090
+
+[Infinite SP]
+800CD5C8 0050
+800CD5CA 0050
+
+[Moon Jumps]
+E00A3D78 0040
+800A3E02 FFFE
+
+[Total Time = 00:00]
+800A0218 0000
+800A021A 0000

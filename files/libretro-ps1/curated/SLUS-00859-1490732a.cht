@@ -1,0 +1,39 @@
+# Dukes of Hazzard, The - Racing for Home (SLUS-00859)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dukes%20of%20Hazzard%2C%20The%20-%20Racing%20for%20Home%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Super Item Modifier - Start With Item Modifier Enabler (Must Be Used With Start With Item Modifier Codes)]
+30007600 0032
+30007608 0000
+80007610 000B
+80007612 16E0
+80007616 2400
+80007618 7610
+8000761A 240C
+8000761C 7600
+8000761E 240D
+80007620 0000
+80007622 248E
+80007624 0000
+80007626 8DA1
+8000762A 2400
+8000762C 06EC
+8000762E ADC1
+80007630 0004
+80007632 25AD
+80007634 FFFB
+80007636 158D
+80007638 0004
+8000763A 25CE
+8000763C 0008
+8000763E 2402
+80007640 0008
+80007642 03E0
+80007646 2400
+D0056800 06E8
+80056804 1D84
+D0056800 06E8
+80056806 0C00

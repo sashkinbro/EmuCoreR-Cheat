@@ -1,0 +1,41 @@
+# Rockman 8 - Metal Heroes (SLPS-00630, SLPS-91045)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rockman%208%20-%20Metal%20Heroes%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Get Astro Crush]
+301B1324 0101
+301B1326 2828
+
+[Get Balls]
+301B1304 0101
+
+[Get Flame Sword]
+301B131B 0101
+301B131F 2828
+
+[Get Flash Bomb]
+301B1301 0101
+301B130A 2828
+
+[Get Homing Sniper]
+301B131F 0101
+301B1322 2828
+
+[Get Ice Wave]
+301B1310 0101
+301B1312 2828
+
+[Get Thunder Hold]
+301B130C 0101
+301B130E 2828
+
+[Get Tornado Hold]
+301B1313 0101
+301B1317 2828
+
+[Get Water Balloon]
+301B1317 0101
+301B131A 2828

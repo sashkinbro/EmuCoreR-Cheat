@@ -1,0 +1,23 @@
+# Yu-Gi-Oh! Shin Duel Monsters - Fuuin Sareshi Kioku (SLPM-86398, SLPM-86573, SLPM-87066)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Yu-Gi-Oh%21%20Shin%20Duel%20Monsters%20-%20Fuuin%20Sareshi%20Kioku%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On)]
+D016818A 1040
+8016818A 1000
+
+[Fast Win (Press L1+L2+R1+R2)]
+D009B298 000F
+800E9EE4 0000
+D009B298 000F
+800E9F04 0000
+
+[LP 9999]
+800E9EE4 270F
+
+[Star 999999]
+801D07E2 423F
+801D07E4 000F

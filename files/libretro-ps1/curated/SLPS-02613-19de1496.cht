@@ -1,0 +1,19 @@
+# Driver - Sennyuu! Car Chase Daisakusen (SLPS-02613, SLPS-03273)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Driver%20-%20Sennyuu%21%20Car%20Chase%20Daisakusen%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Complete All Test]
+801E35B8 0F0F
+801E35BA 0F0F
+801E35BC 0F0F
+801E35BE 0F0F
+801E35C0 0F0F
+
+[Infinite Time For Test]
+801E4290 0001
+
+[No Damage Of Car For Test]
+801E35D0 0000

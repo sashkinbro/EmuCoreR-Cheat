@@ -1,0 +1,22 @@
+# R-C Stunt Copter (SLUS-00954)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/R-C%20Stunt%20Copter%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable All Stages]
+800CD43C FFFF
+800CD43E FFFF
+800CD440 FFFF
+800CD442 FFFF
+800CD444 FFFF
+800CD446 FFFF
+800CD448 FFFF
+800CD44A FFFF
+800CD44C FFFF
+800CD44E FFFF
+
+[Max Score]
+800CD468 FFFF
+800CD46A 000F

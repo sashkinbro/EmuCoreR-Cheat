@@ -1,0 +1,268 @@
+# Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue! (SLUS-00893)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney-Pixar%20Toy%20Story%202%20-%20Buzz%20Lightyear%20to%20the%20Rescue%21%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Kills 'Select/Back+Left to enable, Select/Back+Right to disable' (ASM)]
+D00A3DDA FFDE
+8006D612 A602
+D00A3DDA FF7E
+8006D612 A600
+
+[2nd Jump has Increased Height (ASM)]
+800498BE 2400
+
+[Bosses & enemies are faster 'L1+L2/LB+LT to enable, R1+R2/RB+RT to disable' (ASM)]
+D00A3DDA FAFF
+8006C422 1000
+D00A3DDA F5FF
+8006C422 1440
+
+[Bosses & enemies can't move (ASM)]
+8006C726 1000
+
+[Bosses & Mini-Bosses aren't immune against laser beams 'alternate code' (ASM)]
+8006D452 2400
+
+[Bosses & Mini-Bosses aren't immune against laser beams (ASM)]
+8006D436 1000
+
+[Disable falling animation when falling from high ledges (ASM)]
+8004D156 1000
+
+[Disable falling animation when falling from high ledges (RAM)]
+300A1320 0000
+
+[Double Jump To Go Trough Walls (ASM code)]
+E20B2214 0002
+80055572 3C02
+E30B2214 0002
+80055572 2400
+E00B2214 0006
+80055572 3C02
+
+[Grab the 5 items from anywhere (ASM)]
+D00D12E6 1040
+800D12E6 2400
+D00D133E 1040
+800D133E 2400
+D00D19BE 1040
+800D19BE 2400
+D00D14BA 1040
+800D14BA 2400
+D00D19D2 1040
+800D19D2 2400
+D00D1BDE 1040
+800D19DE 2400
+D00D1842 1040
+800D1842 2400
+D00D17F2 1040
+800D17F2 2400
+D00D17AA 1040
+800D17AA 2400
+D00D1712 1040
+800D1712 2400
+
+[Grab the coins dropped by dead enemies from anywhere (ASM)]
+8006DD4C 2000
+8006DD4E 0800
+80008000 0008
+80008002 921B
+80008004 0010
+80008006 2401
+80008008 0003
+8000800A 103B
+80008010 B755
+80008012 0801
+80008018 B771
+8000801A 0801
+
+[Hit anywhere (ASM)]
+D007E2F2 1040
+8007E2F2 2400
+
+[Hold L2/LT for Hover Shoes]
+800A1714 0000
+D00A3DDA FEFF
+300A1714 0003
+D00A3DDA BEFF
+300A1714 0003
+
+[Hold L3/LS to Jump & Walk in Mid-Air (ASM)]
+8004974E 1040
+D00A3DDA FFFD
+8004974E 2400
+D00A3DDA BFFD
+8004974E 2400
+
+[Hold R2/RT for Turbo Shoes]
+800A1360 0000
+D00A3DDA FDFF
+300A1360 0008
+D00A3DDA BDFF
+300A1360 0008
+
+[Infinite Double Jumps (ASM)]
+8004995E 2400
+
+[Infinite Double Jumps (RAM)]
+E00B2214 0003
+300B2224 0001
+
+[Infinite Jumps (ASM)]
+80049A4A 2400
+
+[Infinite Jumps (RAM)]
+E00B2214 0000
+300B2214 0002
+E00B2214 0005
+300B2214 0001
+
+[Infinite Single Jumps (ASM)]
+800499BA 2400
+8004D07A 2400
+
+[Infinite Single Jumps (RAM)]
+300B2224 0001
+
+[Insta-Charge Laser (ASM)]
+8004A636 2400
+
+[Insta-Charge Laser (RAM)]
+E00A11F0 0001
+300A11F0 0040
+
+[Insta-Charge Spin (ASM)]
+8004AD22 2400
+
+[Insta-Charge Spin (RAM)]
+D00A139C 0003
+800A139C FED0
+
+[Insta-Kill Bosses]
+E00C2F1A 0014
+300C2F1A 000A
+E00C2F1A 0063
+300C2F1A 0009
+E00C2F1A 0013
+300C2F1A 0009
+E00C2F1A 001D
+300C2F1A 0009
+E00C2FB2 001D
+300C2FB2 0009
+E00C304A 001D
+300C304A 0009
+
+[Insta-Kill Mini-Bosses]
+E00C33DA 0014
+300C33DA 0009
+E00C3E8A 000A
+300C3E8A 0001
+E00C3D5A 001E
+300C3D5A 0001
+E00C30E2 0014
+300C30E2 0001
+E00C2F1A 001D
+300C2F1A 0009
+E00C46DA 001D
+300C46DA 0009
+E00C33DA 001E
+300C33DA 0001
+E00C35A2 001D
+300C35A2 0009
+E00C421A 001D
+300C421A 0009
+E00C4A6A 001D
+300C4A6A 0009
+
+[Invincibility 'alt code' (ASM)]
+8006AFE6 1000
+
+[Invincibility 'ASM code']
+D006B146 1040
+8006B146 1000
+
+[Invincibility No Hit (ASM)]
+8006AF3E 1000
+
+[Invincibility No Hit (RAM)]
+D00A3DDA FFFD
+800B221E FFFF
+D00A3DDA FFFB
+800B221E 000E
+
+[Laser beams can ricochet (ASM)]
+D007E476 1320
+8007E476 2400
+
+[Moon Jump (ASM)]
+80049B62 1440
+E00B2214 0001
+80049B62 1000
+E00B2214 0005
+80049B62 1000
+
+[Moon Jump (RAM)]
+E00B2214 0001
+800B21F4 FA00
+E00B2214 0005
+800B21F4 FA00
+
+[Moon&Multi-Jumps (Double tap X for Multi-Jumps, Hold X for Moonjumps)]
+E00A11E5 0040
+300B2214 0002
+
+[Multi-Jumps]
+E00B2214 0006
+300B2214 0001
+
+[No enemies and NPCs 'Select/Back+Up to enable, Select/Back+Down to disable' (ASM)]
+D00A3DDA FFEE
+8006D27E 2400
+D00A3DDA FFBE
+8006D27E 0461
+
+[Rapid Jumps (ASM)]
+800497BA 2400
+
+[Rapid Laser 'Hold Square/X for Red Laser, Triangle/Y for Green Laser, Release for Yellow Laser']
+300A11F0 0040
+D00A3DDA EFFF
+300A10E0 000B
+D00A3DDA AFFF
+300A10E0 000B
+D00A3DDA 7FFF
+300A10E0 000B
+D00A3DDA 3FFF
+300A10E0 000B
+D00A3DDA EFFF
+800A15E0 04B0
+D00A3DDA AFFF
+800A15E0 04B0
+D00A3DDA 7FFF
+800A15E0 0000
+D00A3DDA 3FFF
+800A15E0 0000
+
+[Take objects anywhere]
+80076AF6 2400
+80076CA0 0003
+80076CA2 1000
+
+[Turbo Fire (ASM)]
+8004A656 2400
+8004A6AE 1000
+8007ECD6 1000
+8007EBD6 1000
+80075EC6 1000
+
+[Unlock all Gadgets]
+300A1154 001F
+
+[Walk trough walls (ASM code)]
+E10A136C 0001
+80055572 3C02
+E00A136C 0001
+80055572 2400

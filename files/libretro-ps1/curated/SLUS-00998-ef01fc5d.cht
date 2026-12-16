@@ -1,0 +1,33 @@
+# NBA Live 2000 (SLUS-00998)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NBA%20Live%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Dunk And Layup From Anywhere]
+D00E076C 807D
+800E0776 2400
+D00E076C 807D
+800E069A 2400
+
+[Never Miss A Shot]
+80050AE0 1D80
+80050AE2 0C00
+80007600 8014
+80007602 3C02
+80007604 C118
+80007606 8442
+80007608 2000
+8000760A 3042
+8000760C 0002
+8000760E 1040
+80007610 0060
+80007612 8EE3
+80007614 FE84
+80007616 23FF
+80007618 0008
+8000761A 03E0
+
+[Away Team User Stats Modifier - Stops The Clock]
+800B58CC 2A00

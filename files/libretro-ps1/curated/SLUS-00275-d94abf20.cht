@@ -1,0 +1,59 @@
+# Theme Hospital (SLUS-00275)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Theme%20Hospital%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[High Reputation (Alt)]
+8013C538 0400
+
+[Infinite Money (Alt)]
+8013B810 E0FF
+8013B812 05F5
+
+[Maximum cures]
+8013B9C6 FFFF
+
+[Raised G.P.'s price]
+80011BAC FFFF
+
+[Almost All Employees Never Get Tired, Never Are Unhappy, and Have Max Ability - Level 1 Only (Cheat Device 2.2 or higher required)]
+5000FFBC 0000
+301470DE 0064
+5000FFBC 0000
+80147108 0000
+5000FFBC 0000
+8014710E 03E7
+
+[Almost All Employees Never Get Tired, Never Are Unhappy, and Have Max Ability - Level 7 Only (Cheat Device 2.2 or higher required)]
+5000FFBC 0000
+301476BE 0064
+5000FFBC 0000
+801476E8 0000
+5000FFBC 0000
+801476EE 03E7
+
+[Almost All Employees Never Get Tired, Never Are Unhappy, and Have Max Ability - Levels 2, 3, 9, 10 & 11 Only (Cheat Device 2.2 or higher required)]
+5000FFBC 0000
+30147256 0064
+5000FFBC 0000
+80147280 0000
+5000FFBC 0000
+80147286 03E7
+
+[Almost All Employees Never Get Tired, Never Are Unhappy, and Have Max Ability - Levels 4, 5 & 8 Only (Cheat Device 2.2 or higher required)]
+5000FFBC 0000
+301473CE 0064
+5000FFBC 0000
+801473F8 0000
+5000FFBC 0000
+801473FE 03E7
+
+[Almost All Employees Never Get Tired, Never Are Unhappy, and Have Max Ability - Levels 6 & 12 Only (Cheat Device 2.2 or higher required)]
+5000FFBC 0000
+30147546 0064
+5000FFBC 0000
+80147570 0000
+5000FFBC 0000
+80147576 03E7

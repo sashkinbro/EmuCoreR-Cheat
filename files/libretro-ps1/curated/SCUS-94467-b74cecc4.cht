@@ -1,0 +1,18 @@
+# Spyro - Year of the Dragon (SCUS-94467)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Spyro%20-%20Year%20of%20the%20Dragon%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Level - Always Place 1st (Speedways)]
+8006FA7C 0000
+
+[Unlock Level - Infinite Sparx Health Spider Town]
+80102DF0 0005
+
+[Unlock Level - Infinite Time (Speedways)]
+8006FA70 05E4
+
+[Unlock Level - Invincibility]
+800704F4 0380

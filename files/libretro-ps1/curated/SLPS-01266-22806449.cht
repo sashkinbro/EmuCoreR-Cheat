@@ -1,0 +1,15 @@
+# Final Round (SLPS-01266)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Round%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Status Max]
+800CCA36 2706
+800CCA38 2706
+800CCA3A 2706
+800CCA3E 2706
+800CCA40 2706
+800CCA46 2706
+800CCA4A 2706

@@ -1,0 +1,194 @@
+# Wu-Tang - Shaolin Style (SLUS-00929)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wu-Tang%20-%20Shaolin%20Style%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have All Characters]
+801EA1DC FFFF
+801EA1DE 001F
+
+[Hit Anywhere (All Players)]
+D00AB5F6 8004
+800225D2 2400
+
+[P1 25% Health]
+D00A57BC A000
+800A57BC 2800
+
+[P1 25% Rage Meter]
+D00A57BE A000
+800A57BE 2800
+
+[P1 50% Health]
+D00A57BC A000
+800A57BC 5000
+
+[P1 50% Rage Meter]
+D00A57BE A000
+800A57BE 5000
+
+[P1 75% Health]
+D00A57BC A000
+800A57BC 7800
+
+[P1 75% Rage Meter]
+D00A57BE A000
+800A57BE 7800
+
+[P1 Infinite Health]
+800A57BC A000
+
+[P1 Infinite Lives]
+800A57C0 0300
+
+[P1 Infinite Rage Meter]
+800A57BE A000
+
+[P1 No Health]
+800A57BC 0000
+
+[P1 No Lives]
+800A57C0 0000
+
+[P1 No Rage Meter]
+800A57BE 0000
+
+[P1 Play As Alternative Characters]
+301EA214 0004
+
+[P2 25% Health]
+D00A5B2C A000
+800A5B2C 2800
+
+[P2 25% Rage Meter]
+D00A5B2E A000
+800A5B2E 2800
+
+[P2 50% Health]
+D00A5B2C A000
+800A5B2C 5000
+
+[P2 50% Rage Meter]
+D00A5B2E A000
+800A5B2E 5000
+
+[P2 75% Health]
+D00A5B2C A000
+800A5B2C 7800
+
+[P2 75% Rage Meter]
+D00A5B2E A000
+800A5B2E 7800
+
+[P2 Infinite Health]
+800A5B2C A000
+
+[P2 Infinite Lives]
+800A5B30 0300
+
+[P2 Infinite Rage Meter]
+800A5B2E A000
+
+[P2 No Health]
+800A5B2C 0000
+
+[P2 No Lives]
+800A5B30 0000
+
+[P2 No Rage Meter]
+800A5B2E 0000
+
+[P2 Play As Alternative Characters]
+301EA215 0004
+
+[P3 25% Health]
+D00A5E9C A000
+800A5E9C 2800
+
+[P3 25% Rage Meter]
+D00A5E9E A000
+800A5E9E 2800
+
+[P3 50% Health]
+D00A5E9C A000
+800A5E9C 5000
+
+[P3 50% Rage Meter]
+D00A5E9E A000
+800A5E9E 5000
+
+[P3 75% Health]
+D00A5E9C A000
+800A5E9C 7800
+
+[P3 75% Rage Meter]
+D00A5E9E A000
+800A5E9E 7800
+
+[P3 Infinite Health]
+800A5E9C A000
+
+[P3 Infinite Lives]
+800A5EA0 0300
+
+[P3 Infinite Rage Meter]
+800A5E9E A000
+
+[P3 No Health]
+800A5E9C 0000
+
+[P3 No Lives]
+800A5EA0 0000
+
+[P3 No Rage Meter]
+800A5E9E 0000
+
+[P3 Play As Alternative Characters]
+301EA216 0004
+
+[P4 25% Health]
+D00A620C A000
+800A620C 2800
+
+[P4 25% Rage Meter]
+D00A620E A000
+800A620E 2800
+
+[P4 50% Health]
+D00A620C A000
+800A620C 5000
+
+[P4 50% Rage Meter]
+D00A620E A000
+800A620E 5000
+
+[P4 75% Health]
+D00A620C A000
+800A620C 7800
+
+[P4 75% Rage Meter]
+D00A620E A000
+800A620E 7800
+
+[P4 Infinite Health]
+800A620C A000
+
+[P4 Infinite Lives]
+800A6210 0300
+
+[P4 Infinite Rage Meter]
+800A620E A000
+
+[P4 No Health]
+800A620C 0000
+
+[P4 No Lives]
+800A6210 0000
+
+[P4 No Rage Meter]
+800A620E 0000
+
+[P4 Play As Alternative Characters]
+301EA217 0004

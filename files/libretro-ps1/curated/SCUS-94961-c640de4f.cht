@@ -1,0 +1,317 @@
+# Final Fantasy VII (SCUS-94961)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20VII%20%28USA%29%20%28Interactive%20Sampler%20CD%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Aeris - Infinite HP (With Max HP)]
+800DB3B4 03E7
+800DB3B8 03E7
+
+[Aeris - Infinite HP (Without Max HP)]
+800DB3B4 03E7
+
+[Aeris - Infinite MP (Without Max MP)]
+800DB3BC 03E7
+
+[Aeris - Infinite Max HP]
+800DB3B8 03E7
+
+[Aeris - Infinite Max MP]
+800DB3BE 03E7
+
+[Aeris - Inifnite MP (With Max MP)]
+800DB3BC 03E7
+800DB3BE 03E7
+
+[Aeris - Special Bar Fills Instantly]
+800DB3E8 FFFF
+
+[Aeris - Time Bar Fills Instantly]
+800DB3C0 FFFF
+
+[Barrett - Infinite HP (With Max HP)]
+800DB378 03E7
+800DB37C 03E7
+
+[Barrett - Infinite HP (Without Max HP)]
+800DB378 03E7
+
+[Barrett - Infinite MP (With Max MP)]
+800DB380 03E7
+800DB382 03E7
+
+[Barrett - Infinite MP (Without Max MP)]
+800DB380 03E7
+
+[Barrett - Infinite Max HP]
+800DB37C 03E7
+
+[Barrett - Infinite Max MP]
+800DB382 03E7
+
+[Barrett - Special Bar Fills Instantly]
+800DB3AC FFFF
+
+[Barrett - Time Bar Fills Instantly]
+800DB384 FFFF
+
+[Cloud - Infinite HP (With Max HP)]
+800DB3F0 03E7
+800DB3F4 03E7
+
+[Cloud - Infinite HP (Without Max HP)]
+800DB3F0 03E7
+
+[Cloud - Infinite MP (With Max MP)]
+800DB3F8 03E7
+800DB3FA 03E7
+
+[Cloud - Infinite MP (Without Max MP)]
+800DB3F8 03E7
+
+[Cloud - Infinite Max HP]
+800DB3F4 03E7
+
+[Cloud - Infinite Max MP]
+800DB3FA 03E7
+
+[Cloud - Special Bar Fills Instantly]
+800DB424 FFFF
+
+[Cloud - Time Bar Fills Instantly]
+800DB3FC FFFF
+
+[Position 1 Enemy - 1-Hit Death]
+800DB434 0000
+
+[Position 1 Enemy - Infinite HP (With Max HP)]
+800DB42C 03E7
+800DB430 03E7
+
+[Position 1 Enemy - Infinite HP (Without Max HP)]
+800DB42C 03E7
+
+[Position 1 Enemy - Infinite MP (With Max MP)]
+800DB434 03E7
+800DB436 03E7
+
+[Position 1 Enemy - Infinite MP (Without Max MP)]
+800DB434 03E7
+
+[Position 1 Enemy - Infinite Max HP]
+800DB430 03E7
+
+[Position 1 Enemy - Infinite Max MP]
+800DB436 03E7
+
+[Position 1 Enemy - Time Bar Fills Instantly]
+800DB438 FFFF
+
+[Position 2 Enemy - 1-Hit Death]
+800DB468 0000
+
+[Position 2 Enemy - Can't Use Magic]
+800DB470 0000
+
+[Position 2 Enemy - Infinite HP (With Max HP)]
+800DB468 03E7
+800DB46C 03E7
+
+[Position 2 Enemy - Infinite HP (Without Max HP)]
+800DB468 03E7
+
+[Position 2 Enemy - Infinite MP (With Max MP)]
+800DB46C 03E7
+800DB470 03E8
+
+[Position 2 Enemy - Infinite MP (Without Max MP)]
+800DB470 03E7
+
+[Position 2 Enemy - Infinite Max HP]
+800DB46C 03E7
+
+[Position 2 Enemy - Infinite Max MP]
+800DB472 03E7
+
+[Position 2 Enemy - Time Bar Fills Instantly]
+800DB474 FFFF
+
+[Position 3 Enemy - 1-Hit Death]
+800DB4A4 0000
+
+[Position 3 Enemy - Can't Use Magic]
+800DB4AC 0000
+
+[Position 3 Enemy - Infinite HP (With Max HP)]
+800DB4A4 03E7
+800DB4A8 03E7
+
+[Position 3 Enemy - Infinite HP (Without Max HP)]
+800DB4A4 03E7
+
+[Position 3 Enemy - Infinite MP (With Max MP)]
+800DB4AC 03E7
+800DB4AE 03E7
+
+[Position 3 Enemy - Infinite MP (Without Max MP)]
+800DB4AC 03E7
+
+[Position 3 Enemy - Infinite Max HP]
+800DB4A8 03E7
+
+[Position 3 Enemy - Infinite Max MP]
+800DB4AE 03E7
+
+[Position 3 Enemy - Time Bar Fills Instantly]
+800DB4B0 FFFF
+
+[Position 4 Enemy - 1-Hit Death]
+800DB4E0 0000
+
+[Position 4 Enemy - Can't Use Magic]
+800DB4E8 0000
+
+[Position 4 Enemy - Infinite HP (With Max HP)]
+800DB4E0 03E7
+800DB4E4 03E7
+
+[Position 4 Enemy - Infinite HP (Without Max HP)]
+800DB4E0 03E7
+
+[Position 4 Enemy - Infinite MP (With Max MP)]
+800DB4E8 03E7
+800DB4EA 03E7
+
+[Position 4 Enemy - Infinite MP (Without Max MP)]
+800DB4E8 03E7
+
+[Position 4 Enemy - Infinite Max HP]
+800DB4E4 03E7
+
+[Position 4 Enemy - Infinite Max MP]
+800DB4EA 03E7
+
+[Position 4 Enemy - Time Bar Fills Instantly]
+800DB4EC FFFF
+
+[Position 5 Enemy - 1-Hit Death]
+800DB51C 0000
+
+[Position 5 Enemy - Can't Use Magic]
+800DB524 0000
+
+[Position 5 Enemy - Infinite HP (With Max HP)]
+800DB51C 03E7
+800DB520 03E7
+
+[Position 5 Enemy - Infinite HP (Without Max HP)]
+800DB51C 03E7
+
+[Position 5 Enemy - Infinite MP (With Max MP)]
+800DB524 03E7
+800DB526 03E7
+
+[Position 5 Enemy - Infinite MP (Without Max MP)]
+800DB524 03E7
+
+[Position 5 Enemy - Infinite Max HP]
+800DB520 03E7
+
+[Position 5 Enemy - Infinite Max MP]
+800DB526 03E7
+
+[Position 5 Enemy - Time Bar Fills Instantly]
+800DB528 FFFF
+
+[Position 6 Enemy - 1-Hit Death]
+800DB558 0000
+
+[Position 6 Enemy - After Battle, Item In Position 1 Is Taken]
+8008E114 0001
+
+[Position 6 Enemy - After Battle, Item In Position 1 is Left Behind]
+8008E114 0000
+
+[Position 6 Enemy - After Battle, Item In Position 2 Is Taken]
+8008E11A 0001
+
+[Position 6 Enemy - After Battle, Item In Position 2 is Left Behind]
+8008E11A 0000
+
+[Position 6 Enemy - After Battle, Item In Position 3 Is Taken]
+8008E120 0001
+
+[Position 6 Enemy - After Battle, Item In Position 3 is Left Behind]
+8008E120 0000
+
+[Position 6 Enemy - After Battle, Item In Position 4 Is Taken]
+8008E126 0001
+
+[Position 6 Enemy - After Battle, Item In Position 4 is Left Behind]
+8008E126 0000
+
+[Position 6 Enemy - All Item Use Is Disabled]
+80157ADE 0000
+80157AE4 0000
+80157AEA 0000
+80157AF0 0000
+80157AF6 0000
+80157AFC 0000
+
+[Position 6 Enemy - Can't Use Magic]
+800DB560 0000
+
+[Position 6 Enemy - Debug Room]
+8009A098 0000
+
+[Position 6 Enemy - Infinite HP (With Max HP)]
+800DB558 03E7
+800DB55C 03E7
+
+[Position 6 Enemy - Infinite HP (Without Max HP)]
+800DB558 03E7
+
+[Position 6 Enemy - Infinite Items In Position 1]
+80157ADE 0103
+
+[Position 6 Enemy - Infinite Items In Position 2]
+80157AE4 0103
+
+[Position 6 Enemy - Infinite Items In Position 3]
+80157AEA 0103
+
+[Position 6 Enemy - Infinite Items In Position 4]
+80157AF0 0103
+
+[Position 6 Enemy - Infinite Items In Position 5]
+80157AF6 0103
+
+[Position 6 Enemy - Infinite Items In Position 6]
+80157AFC 0103
+
+[Position 6 Enemy - Infinite MP (With Max MP)]
+800DB560 03E7
+800DB562 03E7
+
+[Position 6 Enemy - Infinite MP (Without Max MP)]
+800DB560 03E7
+
+[Position 6 Enemy - Infinite Max HP]
+800DB55C 03E7
+
+[Position 6 Enemy - Infinite Max MP]
+800DB562 03E7
+
+[Position 6 Enemy - Never Gain Any AP After Battles]
+8008E0E4 0000
+
+[Position 6 Enemy - Never Gain Any EXP After Battles]
+8008E0E0 0000
+
+[Position 6 Enemy - Never Gain Any Gold After Battles]
+8008E0E8 0000
+
+[Position 6 Enemy - Time Bar Fills Instantly]
+800DB564 FFFF

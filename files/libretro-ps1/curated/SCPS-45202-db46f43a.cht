@@ -1,0 +1,49 @@
+# G. Darius (SCPS-45202, SLPM-86453, SLPS-01348)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/G%20Darius%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Can See Movies]
+300D5438 001F
+800CF208 00FF
+
+[Infinite Credits]
+800AB508 0002
+
+[Infinite Lives P1]
+800B9DBE 0005
+
+[Infinite Lives P2]
+800BA4CA 0005
+
+[Infinite Shield P1]
+800BA34A 0303
+
+[Invincible P1]
+800B9DC2 0092
+
+[Invincible P2]
+800BA4CE 0092
+
+[Max Blue Weapon P1]
+800BA328 0302
+
+[Max Blue Weapon P2]
+800BAA54 0502
+
+[Max Green Weapon P1]
+800BA348 0502
+
+[Max Green Weapon P2]
+800BAA34 0302
+
+[Max Red Weapon P1]
+800BA2F8 0602
+
+[Max Red Weapon P2]
+800BAA04 0602
+
+[Special Laser]
+800DBDB6 01FF

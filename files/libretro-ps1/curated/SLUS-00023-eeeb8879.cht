@@ -1,0 +1,18 @@
+# Agile Warrior - F-111X (SLUS-00023)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Agile%20Warrior%20-%20F-111X%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Mavericks (99)]
+80060F2A 0063
+
+[Infinite Napalm (99)]
+80060F2C 0063
+
+[Infinite Rockets (99)]
+80060F28 0063
+
+[Infinite Sidewinders (99)]
+80060F26 0063

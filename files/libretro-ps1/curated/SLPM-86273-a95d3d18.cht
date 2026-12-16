@@ -1,0 +1,45 @@
+# Psychic Force 2 (SLPM-86273)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Psychic%20Force%202%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Energy P1]
+800D2038 03E8
+800D203A 03E8
+
+[Infinite Energy P2]
+800D204A 03E8
+800D204C 03E8
+
+[No Energy P1]
+800D2038 0000
+800D203A 0000
+
+[No Energy P2]
+800D204A 0000
+800D204C 0000
+
+[No Strength P1]
+800D203C 0000
+
+[No Strength P2]
+800D204E 0000
+
+[Start In Last Stage]
+D007A0F2 0000
+8007A0F2 0007
+
+[Super Strength P1]
+800D203C 4000
+
+[Super Strength P2]
+800D204E 4000
+
+[Unlock All Characters & Stages]
+8007A15E FFFF
+
+[All albums]
+5000FF01 0000
+30079A0A 00FF

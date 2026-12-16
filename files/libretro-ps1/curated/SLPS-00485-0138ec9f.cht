@@ -1,0 +1,16 @@
+# Battle Arena Nitoushinden (SLPS-00485)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Battle%20Arena%20Nitoushinden%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit Anywhere Both Players]
+80018C06 1000
+800189BA 2400
+
+[Inf. Match Time]
+80056C4C 173A
+
+[Unlock Verm in Vs. Mode]
+8004F614 0001

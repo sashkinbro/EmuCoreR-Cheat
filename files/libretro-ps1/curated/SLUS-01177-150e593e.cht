@@ -1,0 +1,285 @@
+# Sydney 2000 (SLUS-01177)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Sydney%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[10 Meter Platform Diving - All Stages Unlocked]
+300165D8 0003
+
+[10 Meter Platform Diving - Championship Training Complete]
+80016696 6464
+80016698 6464
+8001669A 6464
+8001669C 6464
+3001669E 0064
+
+[10 Meter Platform Diving - Invitation Event Training Complete]
+80016692 6464
+80016694 6464
+
+[10 Meter Platform Diving - Olympic Class Training Complete]
+3001669F 0064
+800166A0 6464
+800166A2 6464
+300166A4 0064
+
+[10 Meter Platform Diving - Open Trials Training Complete]
+80016690 6464
+
+[100 Meter Freestyle Swimming - All Stages Unlocked]
+300165D4 0003
+
+[100 Meter Freestyle Swimming - Championship Training Complete]
+30016681 0064
+80016682 6464
+80016684 6464
+80016686 6464
+80016688 6464
+
+[100 Meter Freestyle Swimming - Invitation Event Training Complete]
+3001667D 0064
+8001667E 6464
+30016680 0064
+
+[100 Meter Freestyle Swimming - Olympic Class Training Complete]
+8001668A 6464
+8001668C 6464
+8001668E 6464
+
+[100 Meter Freestyle Swimming - Open Trials Training Complete]
+3001667B 0064
+3001667C 0064
+
+[100 Meter Sprint - All Stages Unlocked]
+300165B8 0003
+
+[100 Meter Sprint - Championship Training Complete]
+800165EE 6464
+800165F0 6464
+800165F2 6464
+800165F4 6464
+300165F6 0064
+
+[100 Meter Sprint - Invitation Event Training Complete]
+800165EA 6464
+800165EC 6464
+
+[100 Meter Sprint - Olympic Class Training Complete]
+300165F7 0064
+800165F8 6464
+800165FA 6464
+300165FC 0064
+
+[110 Meter Hurdle - All Stages Unlocked]
+300165BC 0003
+
+[110 Meter Hurdle - Championship Training Complete]
+30016603 0064
+80016604 6464
+80016606 6464
+80016608 6464
+8001660A 6464
+
+[110 Meter Hurdle - Invitation Event Training Complete]
+300165FF 0064
+80016600 6464
+30016602 0064
+
+[110 Meter Hurdle - Olympic Class Training Complete]
+8001660C 6464
+8001660E 6464
+80016610 6464
+
+[110 Meter Hurdle - Open Trials Training Complete]
+300165FD 0064
+300165FE 0064
+
+[Hammer - All Stages Unlocked]
+300165C4 0003
+
+[Hammer - Championship Training Complete]
+3001662D 0064
+8001662E 6464
+80016630 6464
+80016632 6464
+80016634 6464
+
+[Hammer - Invitation Event Training Complete]
+30016629 0064
+8001662A 6464
+3001662C 0064
+
+[Hammer - Olympic Class Training Complete]
+80016636 6464
+80016638 6464
+8001663A 6464
+
+[Hammer - Open Trials Training Complete]
+30016627 0064
+30016628 0064
+
+[High Jump - All Stages Unlocked]
+300165CC 0003
+
+[High Jump - Championship Training Complete]
+30016657 0064
+80016658 6464
+8001665A 6464
+8001665C 6464
+8001665E 6464
+
+[High Jump - Invitation Event Training Complete]
+30016653 0064
+80016654 6464
+30016656 0064
+
+[High Jump - Olympic Class Training Complete]
+80016660 6464
+80016662 6464
+80016664 6464
+
+[High Jump - Open Trials Training Complete]
+30016651 0064
+30016652 0064
+
+[Javalin - All Stages Unlocked]
+300165C0 0003
+
+[Javalin - Championship Training Complete]
+80016618 6464
+8001661A 6464
+8001661C 6464
+8001661E 6464
+30016620 0064
+
+[Javalin - Invitation Event Training Complete]
+80016614 6464
+80016616 6464
+
+[Javalin - Olympic Class Training Complete]
+30016621 0064
+80016622 6464
+80016624 6464
+30016626 0064
+
+[Javalin - Open Trials Training Complete]
+80016612 6464
+
+[Kayak K1 Slalom - All Stages Unlocked]
+300165E4 0003
+
+[Kayak K1 Slalom - Championship Training Complete]
+300166D5 0064
+800166D6 6464
+800166D8 6464
+800166DA 6464
+800166DC 6464
+
+[Kayak K1 Slalom - Invitation Event Training Complete]
+300166D1 0064
+800166D2 6464
+300166D4 0064
+
+[Kayak K1 Slalom - Olympic Class Training Complete]
+800166DE 6464
+800166E0 6464
+800166E2 6464
+
+[Kayak K1 Slalom - Open Trials Training Complete]
+300166CF 0064
+300166D0 0064
+
+[Olympic Sprint Cycling - All Stages Unlocked]
+300165E0 0003
+
+[Olympic Sprint Cycling - Championship Training Complete]
+800166C0 6464
+800166C2 6464
+800166C4 6464
+800166C6 6464
+300166C8 0064
+
+[Olympic Sprint Cycling - Invitation Event Training Complete]
+800166BC 6464
+800166BE 6464
+
+[Olympic Sprint Cycling - Olympic Class Training Complete]
+300166C9 0064
+800166CA 6464
+800166CC 6464
+300166CE 0064
+
+[Olympic Sprint Cycling - Open Trials Training Complete]
+800166BA 6464
+
+[Skeet Shooting - All Stages Unlocked]
+300165D0 0003
+
+[Skeet Shooting - Championship Training Complete]
+8001666C 6464
+8001666E 6464
+80016670 6464
+80016672 6464
+30016674 0064
+
+[Skeet Shooting - Invitation Event Training Complete]
+80016668 6464
+8001666A 6464
+
+[Skeet Shooting - Olympic Class Training Complete]
+30016675 0064
+80016676 6464
+80016678 6464
+3001667A 0064
+
+[Skeet Shooting - Open Trials Training Complete]
+80016666 6464
+
+[Super Heavyweight Weight Lifting - All Stages Unlocked]
+300165DC 0003
+
+[Super Heavyweight Weight Lifting - Championship Training Complete]
+300166AB 0064
+800166AC 6464
+800166AE 6464
+800166B0 6464
+800166B2 6464
+
+[Super Heavyweight Weight Lifting - Invitation Event Training Complete]
+300166A7 0064
+800166A8 6464
+300166AA 0064
+
+[Super Heavyweight Weight Lifting - Olympic Class Training Complete]
+800166B4 6464
+800166B6 6464
+800166B8 6464
+
+[Super Heavyweight Weight Lifting - Open Trials Training Complete]
+300166A5 0064
+300166A6 0064
+
+[Triple Jump - All Stages Unlocked]
+300165C8 0003
+
+[Triple Jump - Championship Training Complete]
+80016642 6464
+80016644 6464
+80016646 6464
+80016648 6464
+3001664A 0064
+
+[Triple Jump - Invitation Event Training Complete]
+8001663E 6464
+80016640 6464
+
+[Triple Jump - Olympic Class Training Complete]
+3001664B 0064
+8001664C 6464
+8001664E 6464
+30016650 0064
+
+[Triple Jump - Open Trials Training Complete]
+8001663C 6464

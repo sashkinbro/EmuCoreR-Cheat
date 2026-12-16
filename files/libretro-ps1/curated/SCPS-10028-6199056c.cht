@@ -1,0 +1,44 @@
+# Wild Arms (SCPS-10028)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wild%20Arms%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[00:00 Time]
+8011A74A 0000
+
+[Always In Water]
+800EB040 0012
+
+[Always Leave Footprints]
+800DCA90 0052
+
+[Have All Items (Infinite)]
+5000FF01 0001
+3013DCB8 0000
+5000FF01 0000
+3013DDB8 00FF
+
+[Infinite Gella]
+8013DF48 FFFF
+8013DF4A 7FFF
+
+[Infinite HP]
+80073C88 0000
+80073C8A 0000
+
+[Unlimited Bombs In Each Screen]
+800DCA18 0000
+
+[In-Battle - Cecilia - Force Meter Always Full]
+D10DCB10 FFFF
+8016632C 0064
+
+[In-Battle - Jack - Force Meter Always Full]
+D10DCB10 FFFF
+80166154 0064
+
+[In-Battle - Rudy - Force Meter Always Full]
+D10DCB10 FFFF
+80165F7C 0064

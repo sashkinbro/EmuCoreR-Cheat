@@ -1,0 +1,126 @@
+# Silhouette Mirage - Reprogrammed Hope (SLPS-01449)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Silhouette%20Mirage%20-%20Reprogrammed%20Hope%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite HP & MP (Press L1) Area 2 - Code 1]
+D0136C2A 0004
+8012B79C 012C
+D0136C2A 0004
+8012B7A0 012C
+
+[Infinite HP & MP (Press L1) Area 2 - Code 2]
+D0136C2A 0004
+8012514C 012C
+D0136C2A 0004
+80125150 012C
+
+[Infinite HP & MP (Press L1) Area 2 - Code 3]
+D0136C2A 0004
+801214EC 012C
+D0136C2A 0004
+801214F0 012C
+
+[Infinite HP & MP (Press L1) Area 2 - Code 4]
+D0136C2A 0004
+80140B0C 012C
+D0136C2A 0004
+80140B10 012C
+
+[Infinite HP & MP (Press L1) Area 2 - Code 5]
+D0136C2A 0004
+8012356C 012C
+D0136C2A 0004
+80123570 012C
+
+[Infinite HP & MP (Press L1) Area 3 - Code 1]
+D0136C2A 0004
+8012CB7C 012C
+D0136C2A 0004
+8012CB80 012C
+
+[Infinite HP & MP (Press L1) Area 3 - Code 2]
+D0136C2A 0004
+8012050C 012C
+D0136C2A 0004
+80120510 012C
+
+[Infinite HP & MP (Press L1) Area 3 - Code 3]
+D0136C2A 0004
+80128D6C 012C
+D0136C2A 0004
+80128D70 012C
+
+[Infinite HP & MP (Press L1) Area 3 - Code 4]
+D0136C2A 0004
+80127164 012C
+D0136C2A 0004
+80127168 012C
+
+[Infinite HP & MP (Press L1) Area 4 - Code 1]
+D0136C2A 0004
+8013604C 012C
+D0136C2A 0004
+80136050 012C
+
+[Infinite HP & MP (Press L1) Area 4 - Code 3]
+D0136C2A 0004
+80115084 012C
+D0136C2A 0004
+80115088 012C
+
+[Infinite HP & MP (Press L1) Area 4 - Code 4]
+D0136C2A 0004
+8018556C 012C
+D0136C2A 0004
+80185570 012C
+
+[Infinite HP & MP (Press L1) Area 5 - Code 1]
+D0136C2A 0004
+8012B2DC 012C
+D0136C2A 0004
+8012B2E0 012C
+
+[Infinite HP & MP-Stage 1 (Press L1) Area 1]
+D0136C2A 0004
+8013CCB4 012C
+D0136C2A 0004
+8013CCB8 012C
+
+[Infinite HP & MP-Stage 2 (Press L1) Area 1]
+D0136C2A 0004
+8014BB74 012C
+D0136C2A 0004
+8014BB78 012C
+
+[Infinite HP & MP-Stage 3 (Press L1) Area 1]
+D0136C2A 0004
+8012F47C 012C
+D0136C2A 0004
+8012F480 012C
+
+[Infinite HP & MP-Stage 5 (Press L1) Area 1]
+D0136C2A 0004
+80121B5C 012C
+D0136C2A 0004
+80121B60 012C
+
+[Infinite HP & MP-Stage 6 (Press L1) Area 1]
+D0136C2A 0004
+80134D34 012C
+D0136C2A 0004
+80134D38 012C
+
+[Infinite HP & MP-Stage 7 (Press L1) Area 1]
+D0136C2A 0004
+801539F4 012C
+D0136C2A 0004
+801539F8 012C
+
+[Infinite HP & MP-Stage four (Press L1) Area 1]
+D0136C2A 0004
+8012CE9C 012C
+D0136C2A 0004
+8012CEA0 012C

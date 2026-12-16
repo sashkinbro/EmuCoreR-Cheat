@@ -1,0 +1,83 @@
+# Official U.S. PlayStation Magazine Demo Disc 26 (SCUS-94434)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Official%20U.S.%20PlayStation%20Magazine%20Demo%20Disc%2026%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) Master Music: Off / Game Select Screen]
+801DE600 0000
+801DE602 0000
+801DE604 0000
+C1000000 0000
+
+[40 Winks - Infinite Cogs]
+8007BE00 0064
+
+[40 Winks - Infinite Lives]
+8007BE08 0064
+
+[40 Winks - Infinite Moons]
+8007BDFC 0064
+
+[40 Winks - Infinite Z's]
+8007BE04 0064
+
+[40 Winks - Invincible]
+3007BE28 0059
+
+[40 Winks - Motor Running]
+8007BCFE 0C0C
+
+[Crash Bandicoot 3: Warped - All Boxes]
+D00B3284 0C00
+800B3280 FFFF
+
+[Crash Bandicoot 3: Warped - Infinite Lives]
+D00B3254 6100
+800B325C FFFF
+
+[Grandia (In-Battle) - Infinite HP (Feena)]
+800C0D5A 03E7
+
+[Grandia (In-Battle) - Infinite HP (Justin)]
+800C0980 03E7
+
+[Grandia (In-Battle) - Infinite HP (Sue)]
+800C0B6E 03E7
+
+[Grandia (In-Battle) - Infinite SP (Feena)]
+800C0DC8 03E7
+
+[Grandia (In-Battle) - Infinite SP (Justin)]
+800C09E0 03E7
+
+[Grandia (In-Battle) - Infinite SP (Sue)]
+800C0BDC 03E7
+
+[Grandia (In-Battle) - Max HP (Feena)]
+800C0D58 03E7
+
+[Grandia (In-Battle) - Max HP (Justin)]
+800C0982 03E7
+
+[Grandia (In-Battle) - Max HP (Sue)]
+800C0B6C 03E7
+
+[Grandia (In-Battle) - Max SP (Feena)]
+800C0DC6 03E7
+
+[Grandia (In-Battle) - Max SP (Justin)]
+800C09EE 03E7
+
+[Grandia (In-Battle) - Max SP (Sue)]
+800C0BDA 03E7
+
+[Legacy of Kain: Soul Reaver - Always able to warp from physical/spectral plain]
+800DF004 0044
+
+[Mag 3 - Full Bar M]
+800B1BF4 986F
+
+[Soul Reaver: Legacy of Kain 2 - Infinite Health]
+800D918C 90C3

@@ -1,0 +1,53 @@
+# Nightmare Creatures (SLUS-00582)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Nightmare%20Creatures%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Kills (ASM)]
+8004EC72 2400
+
+[Energy Bar Disabled Asm]
+80055216 0000
+80055E94 0000
+
+[Full Cheat Mode]
+D008EF2C 0100
+30088592 0001
+D008EF2C 0200
+30088592 0002
+D008EF2C 0400
+30088592 0004
+D008EF2C 0500
+30088592 0005
+D008EF2C 0600
+30088592 0006
+D008EF2C 0700
+30088592 0007
+
+[Self-Activate Cheat Menu+Mod]
+30064B18 0014
+30064B20 0014
+3008817B 0004
+3008817C 0057
+3008817E 00CF
+300881CF 0004
+300881D0 006D
+300881D2 00B5
+3008825B 0004
+3008825C 0083
+3008825E 00D7
+D01FFF84 0000
+301FFF85 0020
+D01FFF86 0800
+801FFF86 0001
+D01FFFA2 0000
+301FFFA2 0009
+
+[Special Programmer's Room]
+30088264 0014
+
+[Walk Through Walls]
+8003E1A6 2400
+8003E1B2 2400

@@ -1,0 +1,18 @@
+# Air Combat (SLUS-00001)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Air%20Combat%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite fuel]
+800EEB34 8FFF
+
+[Infinite guns]
+800EEB44 2709
+
+[Infinite missiles]
+800EEB40 0063
+
+[Unlimited damage]
+800EEA60 0180

@@ -1,0 +1,28 @@
+# Martian Gothic - Unification (SLUS-01148)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Martian%20Gothic%20-%20Unification%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Ammo]
+800A11AE 0000
+
+[Anti-Poison - Karne Won't Get Poisoned]
+3010F628 0000
+
+[Anti-Poison - Kenzo Won't Get Poisoned]
+3010F730 0000
+
+[Anti-Poison - Matlock Won't Get Poisoned]
+3010F838 0000
+
+[Infinite Ammo ASM - Infinite Ammo Diabolus (ASM)]
+800A10A2 2400
+800A0F96 2400
+
+[Infinite Ammo ASM - Infinite Ammo Flare Gun (ASM)]
+800A125A 2400
+
+[Infinite Ammo ASM - Infinite Ammo Psionara (ASM)]
+800A14FA 2400

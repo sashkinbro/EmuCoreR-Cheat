@@ -1,0 +1,80 @@
+# NFL Blitz 2001 (SLUS-01146)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NFL%20Blitz%202001%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Team 1 - Always Has Ball]
+801682D8 0000
+
+[Team 1 - Always On 1st Down]
+D01682D8 0000
+801682F8 0001
+
+[Team 1 - Always On 4th Down]
+D01682D8 0000
+801682F8 0004
+
+[Team 1 - Always On Fire]
+8016838C 0001
+
+[Team 1 - Never On Fire]
+8016838C 0000
+
+[Team 2 - Always Has Ball]
+801682D8 0001
+
+[Team 2 - Always On 1st Down]
+D01682D8 0001
+801682F8 0001
+
+[Team 2 - Always On 4th Down]
+D01682D8 0001
+801682F8 0004
+
+[Team 2 - Always On Fire]
+80168390 0001
+
+[Team 2 - End Quarters Quickly]
+80168284 0000
+80168286 0000
+
+[Team 2 - Never On Fire]
+80168390 0000
+
+[Team 2 - P1 Infinite Turbo]
+80168402 0064
+
+[Team 2 - P1 No Turbo]
+80168402 0000
+
+[Team 2 - P2 Infinite Turbo]
+8016842E 0064
+
+[Team 2 - P2 No Turbo]
+8016842E 0000
+
+[Team 2 - P3 Infinite Turbo]
+8016845A 0064
+
+[Team 2 - P3 No Turbo]
+8016845A 0000
+
+[Team 2 - P4 Infinite Turbo]
+80168486 0064
+
+[Team 2 - P4 No Turbo]
+80168486 0000
+
+[Team 2 - Start On 2nd Quarter]
+D0168280 0000
+80168280 0001
+
+[Team 2 - Start On 3rd Quarter]
+D0168280 0000
+80168280 0002
+
+[Team 2 - Start On 4th Quarter]
+D0168280 0000
+80168280 0003

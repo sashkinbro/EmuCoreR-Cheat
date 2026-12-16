@@ -1,0 +1,213 @@
+# Strider 2 (SLUS-01163)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Strider%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable All levels (Hiryu scenario)]
+D00DA086 0400
+800DA086 0600
+
+[Enable Infinite boost]
+300A8FD8 0001
+
+[Enable Level 00]
+300A8FD9 0001
+
+[Enable Strider Hien scenario]
+800A8FDA 0001
+
+[Hit Anywhere | Hold R1 and attack with the main weapon]
+80008300 8005
+80008302 3C19
+80008304 3CAC
+80008306 2739
+80008308 0090
+8000830A 8FA2
+80008310 0008
+80008312 1459
+80008318 800A
+8000831A 3C02
+8000831C FD4C
+8000831E 9042
+80008324 0008
+80008326 3042
+80008328 0002
+8000832A 1040
+80008330 53DC
+80008332 0801
+80008334 0004
+80008336 9042
+80008338 53D8
+8000833A 0801
+80054F58 20C0
+80054F5A 0800
+
+[Autofire / Rapid Fire - Off (Press Select & Left)]
+D00D87C8 8100
+800109E2 1642
+D00D87C8 8100
+800109E6 2611
+
+[Autofire / Rapid Fire - On (Press Select & Right)]
+D00D87C8 2100
+800109E2 2800
+D00D87C8 2100
+800109E6 2800
+
+[Hyper Mode - Off (Press R2)]
+D00D87C8 0002
+8007A7E6 0481
+
+[Hyper Mode - Off (Press R2) (Alt)]
+D00834A2 FDFF
+80026C2A 0481
+
+[Hyper Mode - On (Press L2)]
+D00D87C8 0001
+8007A7E6 2800
+
+[Hyper Mode - On (Press L2) (Alt)]
+D00834A2 FEFF
+80026C2A 2800
+
+[Infinite Time - Off (Press Select & Down)]
+D00D87C8 4100
+8001CCE4 FFFF
+
+[Infinite Time - On (Press select & Up)]
+D00D87C8 1100
+8001CCE4 0000
+
+[Modify Timer - Frozen (Press Select & Up)]
+D00834A2 FFEE
+8008FDDC 0000
+
+[Modify Timer - Restarted (Press Select & Down)]
+D00834A2 FFBE
+8008FDDC FFFF
+
+[Slow Motion - Off (Press R2)]
+D00D87C8 0002
+3007B228 0001
+
+[Slow Motion - Off (Press R2) (Alt)]
+D00834A2 FDFF
+800242FA 2404
+
+[Slow Motion - On (Press L1)]
+D00D87C8 0004
+3007B228 0000
+
+[Slow Motion - On (Press L1) (Alt)]
+D00834A2 FBFF
+800242FA 2400
+
+[Start With High Score - P1]
+D0062F34 0000
+80062F34 D02C
+D0062F36 0000
+80062F36 0160
+
+[Start With High Score - P2]
+D0062F98 0000
+80062F98 D02C
+D0062F9A 0000
+80062F9A 0160
+
+[Strider 1 - Almost invulnerable]
+D004DB4A 0001
+8004DB4A 0000
+D004DB4A 0002
+8004DB4A 0000
+
+[Strider 1 - Enable robot helper]
+30062F5F 0001
+
+[Strider 1 - Infinite lives P1 & P2]
+D00F7D34 A044
+300F7D34 0000
+
+[Strider 1 - Invincible P1 & P2]
+D00F7894 0096
+300F7894 0000
+D00F7896 A4A2
+800F7896 0000
+
+[Strider 1 - PAL2NTSC]
+D002796C 0008
+3002796A 0040
+
+[Strider 1 - Unlock alternative costumes (Press Select at option menu)]
+D00834A2 FFFE
+8004D88E 0001
+
+[Strider 1 - Unlock level select (Press Select at option menu)]
+D00834A2 FFFE
+8004D7FC 0001
+
+[Strider 1 - Y-Fix]
+D0022784 0010
+80022784 0000
+
+[Strider 2 - Disable ModuleCheck]
+D008B754 E180
+8008B754 E080
+
+[Strider 2 - Infinite boost]
+D002C12A A642
+8002C128 0000
+D002C1D2 A242
+8002C1D0 0000
+
+[Strider 2 - Infinite health]
+D00ABCB2 0001
+800ABCB2 0004
+
+[Strider 2 - Infinite time to choose stage]
+D0181508 FFFF
+80181508 0000
+
+[Strider 2 - Invulnerability]
+800ABAB8 0002
+
+[Strider 2 - Levitate]
+D00D87C8 0048
+8003A8EC 0000
+D00D87C8 0048
+8003A8EE 2403
+D00D87C8 1048
+8003A8EC E0FF
+D00D87C8 4048
+8003A8EC 1F00
+D00D87C8 0100
+8003A8EE 0062
+D00D87C8 0100
+8003A8EC 1821
+D00D87C8 1048
+8003A8EE 2403
+D00D87C8 4048
+8003A8EE 2403
+
+[Strider 2 - Moonjump (Press R2 & X)]
+D00D87C8 0048
+800ABB26 FFFF
+
+[Strider 2 - PAL2NTSC]
+D007B588 0008
+3007B586 0040
+
+[Strider 2 - Start with high score]
+D00DA06C 0000
+800DA06C D02C
+D00DA06E 0000
+800DA06E 0160
+
+[Strider 2 - Strider Hien can use a infinite number of weapons]
+D00A69EC 0001
+800ABDA6 0001
+
+[Strider 2 - Y-Fix]
+D0074710 0010
+80074710 0000

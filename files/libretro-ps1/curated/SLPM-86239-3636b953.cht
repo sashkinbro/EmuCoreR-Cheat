@@ -1,0 +1,20 @@
+# SuperLite 1500 Series - Asteroids (SLPM-86239)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/SuperLite%201500%20Series%20-%20Asteroids%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Lives P1]
+8011013C 0009
+
+[Infinite Lives P2]
+80110140 0009
+
+[Quick Ending]
+D0110144 0000
+80110144 0062
+
+[Secret Space Craft (Press Select)]
+D010FED0 0100
+800DF7C4 0003

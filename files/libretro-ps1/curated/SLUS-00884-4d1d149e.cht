@@ -1,0 +1,13 @@
+# Star Wars - Episode I - The Phantom Menace (SLUS-00884)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Wars%20-%20Episode%20I%20-%20The%20Phantom%20Menace%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Look Through Walls (Hold L1+R1) 'ASM']
+E00775F4 000C
+800538A2 1000
+E00775F4 0000
+800538A2 106C

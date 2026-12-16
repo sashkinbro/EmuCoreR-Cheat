@@ -1,0 +1,36 @@
+# DewPrism (SCPS-45436, SLPM-87402, SLPS-02330, SLPS-91455)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/DewPrism%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Hit Dead]
+D0058696 1C40
+80058696 1C00
+
+[Infinite Hp]
+D0058642 0071
+80058642 0060
+
+[Max +Act]
+8009B590 03E7
+
+[Max +Def]
+8009B594 03E7
+
+[Max Act]
+8009B588 03E7
+
+[Max Def]
+8009B58C 03E7
+
+[Max Hp]
+8009B584 03E7
+
+[Max Money]
+8009B4F0 967F
+8009B4F2 0098
+
+[Max Mp]
+8009B586 03E7

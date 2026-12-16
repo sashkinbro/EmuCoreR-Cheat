@@ -1,0 +1,63 @@
+# March Madness '98 (SLUS-00526)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/March%20Madness%20%2798%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Stat - Infinite Shot Clock]
+801686E4 07C7
+
+[Stat - Max 3PT%]
+800CBBDA 0064
+
+[Stat - Max Aggressiveness]
+800CBBDE 0064
+
+[Stat - Max Agility]
+800CBBF0 0064
+
+[Stat - Max Ball Handling]
+800CBBE4 0064
+
+[Stat - Max Blocking]
+800CBBE0 0064
+
+[Stat - Max Def. Awareness]
+800CBBEE 0064
+
+[Stat - Max Def. Rebound]
+800CBBEA 0064
+
+[Stat - Max Dunking]
+800CBBE6 0064
+
+[Stat - Max FG%]
+800CBBD6 0064
+
+[Stat - Max FT%]
+800CBBD8 0064
+
+[Stat - Max Off. Awareness]
+800CBBEC 0064
+
+[Stat - Max Off. Rebound]
+800CBBE8 0064
+
+[Stat - Max Pass Points]
+800CBBDC 0064
+
+[Stat - Max Speed]
+800CBBF2 0064
+
+[Stat - Max Stamina]
+800CBBF4 0064
+
+[Stat - Max Stealing]
+800CBBE2 0064
+
+[Stat - Momentum Meter Always Empty]
+80108198 0000
+
+[Stat - Momentum Meter Always Full]
+80108198 0070

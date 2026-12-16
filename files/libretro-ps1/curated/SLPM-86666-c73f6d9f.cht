@@ -1,0 +1,47 @@
+# Rockman X5 (SLPM-86666, SLPM-87021)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rockman%20X5%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On - Version 1)]
+D0011F4C 023A
+80011F4E 1000
+
+[Mega Man - Always Full Buster Blast (Square Button)]
+8009B61C 0011
+
+[Mega Man - Infinite Energy]
+8009B5DC 1E21
+
+[Mega Man - Infinite Energy All Special Weapons (GS 2.2 Or Higher Needed!)]
+50000802 0000
+8009B62A 0127
+
+[Mega Man - Infinite Energy Boomerang Shot]
+8009B62A 0127
+
+[Mega Man - Infinite Energy Flame Shot]
+8009B630 0127
+
+[Mega Man - Infinite Energy Missile Shot]
+8009B634 0127
+
+[Mega Man - Infinite Energy Plant Spike Shot]
+8009B636 0127
+
+[Mega Man - Infinite Energy Time Freeze]
+8009B62C 0127
+
+[Mega Man - Infinite Ground Water Missile Shot]
+8009B62E 0127
+
+[Mega Man - Infinite Lightnight Shot]
+8009B632 0127
+
+[Mega Man - Infinite Whirlwind Uppercut Attack]
+8009B638 0127
+
+[Mega Man - Shadow Trail MegaMan]
+8009B60C 0001

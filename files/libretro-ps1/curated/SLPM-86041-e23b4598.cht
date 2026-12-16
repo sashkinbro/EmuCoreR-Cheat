@@ -1,0 +1,106 @@
+# Street Fighter EX Plus Alpha (SLPM-86041, SLPS-91088)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20EX%20Plus%20Alpha%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Movies Available]
+801D41EC FFFF
+801D41EE FFFF
+
+[Always Able To Do Special]
+D012CDB0 0009
+8012CDB2 1000
+
+[Bonus Game]
+801EC4B0 270F
+
+[Expert Mode Full - Set One]
+801E9DC8 FFFF
+801E9DCA FFFF
+801E9DCC FFFF
+801E9DCE FFFF
+801E9DD0 FFFF
+801E9DD2 FFFF
+801E9DD4 FFFF
+801E9DD6 FFFF
+801E9DD8 FFFF
+801E9DDA FFFF
+801E9DDC FFFF
+801E9DDE FFFF
+801E9DE0 FFFF
+801E9DE2 FFFF
+
+[Expert Mode Full - Set Two]
+801E9DE4 FFFF
+801E9DE6 FFFF
+801E9DE8 FFFF
+801E9DEA FFFF
+801E9DEC FFFF
+
+[Hit Anywhere (Both players)]
+80121B1E 2400
+
+[Infinite Time To Choose Character (Arcade Mode)]
+8001C806 0014
+
+[P1 Infinite Health]
+301D6BB4 00C8
+
+[P1 Infinite Health & Max Special Charge]
+801D6BB4 96C8
+
+[P1-Health Decreases Over Time]
+80105A04 4000
+80105A06 0C00
+801D0000 801D
+801D0002 3C10
+801D0004 6BB4
+801D0006 9201
+801D000A 2400
+801D000C FFFD
+801D000E 2421
+801D0010 0002
+801D0012 0421
+801D0014 6BB4
+801D0016 A201
+801D0018 6BB4
+801D001A A200
+801D001C 0008
+801D001E 03E0
+801D0022 2400
+
+[P2 Infinite Health]
+301D80DC 00C8
+
+[P2 Infinite Health & Max Special Charge]
+801D80DC 96C8
+
+[P2 No Health & No Special Charge]
+801D80DC 0000
+
+[P2-Health Decreases Over Time]
+80105A04 4000
+80105A06 0C00
+801D0000 801D
+801D0002 3C10
+801D0004 80DC
+801D0006 9201
+801D000A 2400
+801D000C FFFD
+801D000E 2421
+801D0010 0002
+801D0012 0421
+801D0014 80DC
+801D0016 A201
+801D0018 80DC
+801D001A A200
+801D001C 0008
+801D001E 03E0
+801D0022 2400
+
+[Players Can Do All Moves In Mid Air]
+8015EB2E 2400
+8015EBBA 2400
+8015EC4E 2400

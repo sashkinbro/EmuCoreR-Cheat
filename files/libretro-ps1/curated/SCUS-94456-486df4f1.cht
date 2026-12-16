@@ -1,0 +1,57 @@
+# Disney's Tarzan (SCUS-94456)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20Tarzan%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enemies are suddenly dead (ASM)]
+D0098472 1080
+80098472 2400
+D00984CA 1A80
+800984CA 2400
+D0098502 1440
+80098502 2400
+D009851A 1440
+8009851A 2400
+D0098552 1440
+80098552 2400
+D0098572 1440
+80098572 2400
+D009858A 1440
+8009858A 2400
+
+[Everything but Tarzan is frozen, and collisions are disabled (ASM)]
+D0089DAA 1040
+80089DAA 1000
+
+[GodMode]
+8008DF58 3848
+8008DF5A 0802
+
+[Hit Anywhere with the Fruits (ASM)]
+D0098680 004F
+80098680 0030
+D0098682 1A80
+80098682 1000
+D0098752 1040
+80098752 2400
+
+[Hit Anywhere with the Knife (ASM)]
+D00984C8 004A
+800984C8 0030
+D00984CA 1A80
+800984CA 1000
+
+[Invincibility (ASM)]
+D008DE14 FFFF
+8008DE14 0000
+
+[Invincibility (RAM)]
+300A51CE 0040
+
+[One-Hit Kill]
+80098770 0000
+80098772 0000
+800985A0 FE00
+800985A2 2462

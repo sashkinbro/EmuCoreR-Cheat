@@ -1,0 +1,122 @@
+# Mat Hoffman's Pro BMX (SLUS-01113)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mat%20Hoffman%27s%20Pro%20BMX%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cory Nastazio - All Objectives Completed]
+80060A34 FFFF
+80060A36 FFFF
+80060A38 FFFF
+80060A3C FFFF
+
+[Cory Nastazio - Max Stats]
+80060A60 0A0A
+80060A62 0A0A
+80060A64 0A0A
+80060A66 0A0A
+
+[Dennis McCoy - All Objectives Completed]
+80060ADC FFFF
+80060ADE FFFF
+80060AE0 FFFF
+80060AE4 FFFF
+
+[Dennis McCoy - Max Stats]
+80060B08 0A0A
+80060B0A 0A0A
+80060B0C 0A0A
+80060B0E 0A0A
+
+[Joe Butcher Kowalski - All Objectives Completed]
+80060A6C FFFF
+80060A6E FFFF
+80060A70 FFFF
+80060A74 FFFF
+
+[Joe Butcher Kowalski - Max Stats]
+80060A98 0A0A
+80060A9A 0A0A
+80060A9C 0A0A
+80060A9E 0A0A
+
+[Kevin Robinson - All Objectives Completed]
+80060B14 FFFF
+80060B16 FFFF
+80060B18 FFFF
+80060B1C FFFF
+
+[Kevin Robinson - Max Stats]
+80060B40 0A0A
+80060B42 0A0A
+80060B44 0A0A
+80060B46 0A0A
+
+[Mat Hoffman - All Objectives Completed]
+800609C4 FFFF
+800609C6 FFFF
+800609C8 FFFF
+800609CC FFFF
+
+[Mat Hoffman - Max Stats]
+800609F0 0A0A
+800609F2 0A0A
+800609F4 0A0A
+800609F6 0A0A
+
+[Mat Hoffman - Unlock All Levels]
+8005ED08 0063
+8005ED0C FFFF
+8005ED0E FFFF
+8005ED10 FFFF
+8005ED12 FFFF
+8005ED14 FFFF
+
+[Mike Escamilla - All Objectives Completed]
+800609FC FFFF
+800609FE FFFF
+80060A00 FFFF
+80060A04 FFFF
+
+[Mike Escamilla - Max Stats]
+80060A28 0A0A
+80060A2A 0A0A
+80060A2C 0A0A
+80060A2E 0A0A
+
+[Rick Thorne - All Objectives Completed]
+80060AA4 FFFF
+80060AA6 FFFF
+80060AA8 FFFF
+80060AAC FFFF
+
+[Rick Thorne - Max Stats]
+80060AD0 0A0A
+80060AD2 0A0A
+80060AD4 0A0A
+80060AD6 0A0A
+
+[Simon Tabron - All Objectives Completed]
+80060B4C FFFF
+80060B4E FFFF
+80060B50 FFFF
+80060B54 FFFF
+
+[Simon Tabron - Max Stats]
+80060B78 0A0A
+80060B7A 0A0A
+80060B7C 0A0A
+80060B7E 0A0A
+
+[Tony Hawk - All Objectives Completed]
+80060BBC FFFF
+80060BBE FFFF
+80060BC0 FFFF
+80060BC4 FFFF
+
+[Tony Hawk - Max Stats]
+80060BE8 0A0A
+80060BEA 0A0A
+80060BEC 0A0A
+80060BEE 0A0A

@@ -1,0 +1,63 @@
+# Rampage 2 - Universal Tour (SLUS-00742)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rampage%202%20-%20Universal%20Tour%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Boris - Max Score]
+801E0FF0 FFFF
+
+[Boris - Super Punch]
+801E10FA 0001
+
+[Curtis - Max Score]
+801E0DD0 FFFF
+
+[Curtis - Super Punch]
+801E0EDA 0001
+
+[George - Max Score]
+801E1430 FFFF
+
+[George - Super Punch]
+801E153A 0001
+
+[Lizzie - Max Score]
+801E1650 FFFF
+
+[Lizzie - Super Punch]
+801E175A 0001
+
+[Damage Friends Off]
+8007A68A 0000
+
+[Damage Friends On]
+8007A68A 0001
+
+[Infinite Time To Choose Character]
+800A9860 06FF
+
+[Share Lives Off]
+8007A68C 0000
+
+[Share Lives On]
+8007A68C 0001
+
+[Myukus - Max Score]
+801E1A90 FFFF
+
+[Myukus - Super Punch]
+801E1B9A 0001
+
+[Ralph - Max Score]
+801E1870 FFFF
+
+[Ralph - Super Punch]
+801E197A 0001
+
+[Ruby - Max Score]
+801E1210 FFFF
+
+[Ruby - Super Punch]
+801E131A 0001

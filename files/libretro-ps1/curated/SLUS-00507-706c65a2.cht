@@ -1,0 +1,42 @@
+# Monopoly (SLUS-00507)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Monopoly%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Circle to Move Token to Luxury Tax]
+D00B7488 2000
+800B7718 0026
+
+[L1 to Move Token to Go to Jail]
+D00B7488 0400
+800B7718 001E
+
+[L2 & L1 to Move Token to Community Chest (Near Pennsylvania Avenue)]
+D00B7488 0500
+800B7718 0021
+
+[L2 to Move Token to Go]
+D00B7488 0100
+800B7718 0000
+
+[R1 to Move Token to Boardwalk]
+D00B7488 0800
+800B7718 0027
+
+[R2 & R1 to Move Token to Chance (Near Park Place)]
+D00B7488 0A00
+800B7718 0024
+
+[R2 to Move Token to Free Parking]
+D00B7488 0200
+800B7718 0014
+
+[Square to Move Token to Jail]
+D00B7488 8000
+800B7718 000A
+
+[Triangle to Move Token to Income Tax]
+D00B7488 1000
+800B7718 0004

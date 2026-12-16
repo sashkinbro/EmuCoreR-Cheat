@@ -1,0 +1,278 @@
+# Street Fighter Collection (SLUS-00423)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20Collection%20%28USA%29%20%28Disc%201%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Stage Animation is Always Active]
+301C10A7 0001
+
+[P1 - Player 1 Can Perform Multi-Hits]
+801754A4 0000
+
+[Push Select to cancel character selection P1]
+D0177060 0100
+801753CA 0001
+
+[P2 - Player 2 Can Perform Multi-Hits]
+80175138 0000
+
+[Push Select to cancel character selection P2]
+D017706A 0100
+80175736 0001
+
+[Super Street Fighter II - Hit Anywhere (Both Players)]
+801A1F8A 2400
+
+[Super Street Fighter II - Infinite Health P2]
+80175484 0090
+
+[Super Street Fighter II - Infinite Time (Disable During Bonus Round)]
+301C1095 0063
+
+[Super Street Fighter II - P1 Can Do Moves/Specials in Mid-Air]
+801751F0 0000
+
+[Super Street Fighter II - P1 Press L1 Right After Throwing A Fireball To Throw Another One!]
+D017705E 0004
+801750EC 0001
+
+[Super Street Fighter II - P2 Can Do Moves/Specials in Mid-Air]
+8017555C 0000
+
+[Super Street Fighter II - P2 Is Akuma]
+80175768 0100
+
+[Super Street Fighter II - P2 Press L1 Right After Throwing A Fireball To Throw Another One!]
+D017706A 0004
+80175458 0001
+
+[Super Street Fighter II Turbo - Always Full Super Bar P1]
+80175326 3000
+80175328 0030
+
+[Super Street Fighter II Turbo - Always Full Super Bar P2]
+80175692 3000
+80175694 0030
+
+[Super Street Fighter II Turbo - Disable Fireballs P1 & P2]
+801C64EE 0003
+
+[Super Street Fighter II Turbo - Hit anywhere]
+801A1F32 3C00
+
+[Super Street Fighter II Turbo - Hit Anywhere (Both Players)]
+801A1C7A 2400
+
+[Super Street Fighter II Turbo - Infinite Time]
+301C086D 0063
+
+[Super Street Fighter II Turbo - P1 Balrog's Grapple Throws Need No Button Mashing]
+D0175104 FEC4
+80175102 0001
+
+[Super Street Fighter II Turbo - P1 Blanka's Grapple Throws Need No Button Mashing]
+D0175104 2B4C
+80175102 0001
+
+[Super Street Fighter II Turbo - P1 Dhalsim's Grapple Throws Need No Button Mashing]
+D0175104 47E0
+80175102 0001
+D0175104 47F8
+80175102 0001
+
+[Super Street Fighter II Turbo - P1 E Honda's Grapple Throws Need No Button Mashing]
+D0175104 36EC
+80175102 0001
+D0175104 377C
+80175102 0001
+
+[Super Street Fighter II Turbo - P1 Ken's Grapple Throws Need No Button Mashing]
+D0175104 21F0
+80175102 0001
+
+[Super Street Fighter II Turbo - P1 Moon Gravity]
+80175132 0032
+
+[Super Street Fighter II Turbo - P1 No Fireball Recovery Time]
+D01C64EE 0001
+30175109 0001
+
+[Super Street Fighter II Turbo - P1 No Knockback]
+80175136 0000
+
+[Super Street Fighter II Turbo - P1 Sagat Has No Fireball Recovery Time]
+D01C64EC 0101
+30175108 0001
+
+[Super Street Fighter II Turbo - P1 T Hawk's Grapple Throws Need No Button Mashing]
+D0175104 1A9C
+80175102 0001
+D0175104 19F4
+80175102 0001
+
+[Super Street Fighter II Turbo - P1 T.Hawk's Storm Hammer Has No Rebound]
+D0175104 1FC4
+3017549F 0001
+D0175104 1F94
+30175133 0001
+
+[Super Street Fighter II Turbo - P1 Throws Disabled]
+30175201 00FF
+
+[Super Street Fighter II Turbo - P1 Turbo Buttons]
+801753CE 0000
+
+[Super Street Fighter II Turbo - P1 Vega Always Has Claw]
+801750C8 9A18
+301751B8 0001
+
+[Super Street Fighter II Turbo - P1 Vega Never Has Claw]
+801750C8 9648
+301751B8 0000
+
+[Super Street Fighter II Turbo - P1 Zangief's Atomic Suplex Has No Rebound]
+D0175104 F394
+3017549F 0001
+D0175104 F3C4
+30175133 0001
+
+[Super Street Fighter II Turbo - P1 Zangief's Flying Powerbomb Has No Rebound]
+D0175104 F4FC
+3017549F 0001
+D0175104 F514
+30175133 0001
+
+[Super Street Fighter II Turbo - P1 Zangief's Grapple Throws Need No Button Mashing]
+D0175104 F7E4
+80175102 0001
+D0175104 EFEC
+80175102 0001
+D0175104 F1E4
+80175102 0001
+
+[Super Street Fighter II Turbo - P1 Zangief's Moves Have No Rebound]
+D0175136 000A
+30175133 0001
+
+[Super Street Fighter II Turbo - P1 Zangief's Spinning Piledriver Has No Rebound]
+D0175104 EF8C
+30175133 0001
+D0175104 EF8C
+3017549F 0001
+
+[Super Street Fighter II Turbo - P2 Balrog's Grapple Throws Need No Button Mashing]
+D0175470 4EC4
+8017546E 0001
+
+[Super Street Fighter II Turbo - P2 Blanka's Grapple Throws Need No Button Mashing]
+D0175470 7B4C
+8017546E 0001
+
+[Super Street Fighter II Turbo - P2 Dhalsim's Grapple Throws Need No Button Mashing]
+D0175470 97E0
+8017546E 0001
+D0175470 97F8
+8017546E 0001
+
+[Super Street Fighter II Turbo - P2 E Honda's Grapple Throws Need No Button Mashing]
+D0175470 86EC
+8017546E 0001
+D0175470 877C
+8017546E 0001
+
+[Super Street Fighter II Turbo - P2 Ken's Grapple Throws Need No Button Mashing]
+D0175470 71F0
+8017546E 0001
+
+[Super Street Fighter II Turbo - P2 Moon Gravity]
+8017549E 0032
+
+[Super Street Fighter II Turbo - P2 No Fireball Recovery Time]
+D01C64EE 0001
+30175475 0001
+
+[Super Street Fighter II Turbo - P2 No Knockback]
+80175402 0000
+
+[Super Street Fighter II Turbo - P2 Sagat Has No Fireball Recovery Time]
+D01C64EC 0101
+30175474 0001
+
+[Super Street Fighter II Turbo - P2 T Hawk's Grapple Throws Need No Button Mashing]
+D0175470 6A9C
+8017546E 0001
+D0175470 69F4
+8017546E 0001
+
+[Super Street Fighter II Turbo - P2 T.Hawk's Storm Hammer Has No Rebound]
+D0175470 6FC4
+30175133 0001
+D0175470 6F94
+3017549F 0001
+
+[Super Street Fighter II Turbo - P2 Throws Disabled]
+3017556D 00FF
+
+[Super Street Fighter II Turbo - P2 Turbo Buttons]
+8017573A 0000
+
+[Super Street Fighter II Turbo - P2 Unlimited Continue Time]
+3017572E 0009
+
+[Super Street Fighter II Turbo - P2 Vega Always Has Claw]
+80175434 EA18
+30175524 0001
+
+[Super Street Fighter II Turbo - P2 Vega Never Has Claw]
+80175434 E648
+30175524 0000
+
+[Super Street Fighter II Turbo - P2 Zangief's Atomic Suplex Has No Rebound]
+D0175470 4394
+30175133 0001
+D0175470 43C4
+3017549F 0001
+
+[Super Street Fighter II Turbo - P2 Zangief's Flying Powerbomb Has No Rebound]
+D0175470 44FC
+30175133 0001
+D0175470 4514
+3017549F 0001
+
+[Super Street Fighter II Turbo - P2 Zangief's Grapple Throws Need No Button Mashing]
+D0175470 47E4
+8017546E 0001
+D0175470 3FEC
+8017546E 0001
+D0175470 41E4
+8017546E 0001
+
+[Super Street Fighter II Turbo - P2 Zangief's Spinning Piledriver Has No Rebound]
+D0175470 3F8C
+3017549F 0001
+D0175470 3F8C
+30175133 0001
+
+[Super Street Fighter II Turbo - Player 1 Has Unlimited Continue Time]
+801753C2 0009
+
+[Super Street Fighter II Turbo - Player 1's Moves Are Extremely Fast]
+80175102 0001
+
+[Super Street Fighter II Turbo - Player 2's Moves Are Extremely Fast]
+8017546E 0001
+
+[Super Street Fighter II Turbo - Projectiles always go left]
+801C67BA 0100
+
+[Super Street Fighter II Turbo - Projectiles always go right]
+801C67BA 0000
+
+[Super Street Fighter II Turbo - Reverse projectiles]
+801C67BC 0100
+
+[Super Street Fighter II Turbo - Slow Motion (Whole Game)]
+80140E9C 0001

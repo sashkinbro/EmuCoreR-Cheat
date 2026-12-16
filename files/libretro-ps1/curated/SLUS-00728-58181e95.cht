@@ -1,0 +1,204 @@
+# Silhouette Mirage (SLUS-00728)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Silhouette%20Mirage%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Area 1-1 - Infinite Money]
+8013FDA4 270F
+
+[Area 1-2 - Infinite Money]
+8013BFBC 270F
+
+[Area 1-2 - Infinite Spirit]
+8013BFB0 012C
+
+[Area 1-3 - Infinite Money]
+80136F2C 270F
+
+[Area 1-3 - Infinite Spirit]
+80136F20 012C
+
+[Area 1-3 - No Spirit Boss]
+801374A0 0000
+
+[Area 2-1 - Infinite Money]
+8014F524 270F
+
+[Area 2-1 - Infinite Spirit]
+8014F518 012C
+
+[Area 2-2 - Infinite Money]
+8015467C 270F
+
+[Area 2-2 - Infinite Spirit]
+80154670 012C
+
+[Area 2-2 - No Spirit Boss]
+80154BF0 0000
+
+[Area 3-1 - Infinite Money]
+801325E4 270F
+
+[Area 3-1 - Infinite Spirit]
+801325D8 012C
+
+[Area 3-2 - Infinite Money]
+8012780C 270F
+
+[Area 3-2 - Infinite Spirit]
+80127800 012C
+
+[Area 3-3 - Infinite Money]
+8013034C 270F
+
+[Area 3-3 - Infinite Spirit]
+80130340 012C
+
+[Area 3-3 - No Spirit Boss]
+801308C0 0000
+
+[Area 3-4 - Infinite Money]
+8013A1FC 270F
+
+[Area 3-4 - Infinite Spirit]
+8013A1F0 012C
+
+[Area 3-4 - No Spirit Boss]
+8013A770 0000
+
+[Area 3-5 - Infinite Money]
+8012F584 270F
+
+[Area 3-5 - Infinite Spirit]
+8012F578 012C
+
+[Area 3-5 - No Spirit Boss]
+8012FBF8 0000
+
+[Area 4-1 - Infinite Money]
+801324F4 270F
+
+[Area 4-1 - Infinite Spirit]
+801324E8 012C
+
+[Area 4-1 - No Spirit Boss]
+80132968 0000
+
+[Area 4-2 - Infinite Money]
+8011DFFC 270F
+
+[Area 4-2 - Infinite Spirit]
+8011DFF0 012C
+
+[Area 4-2 - No Spirit Boss]
+8011E460 0000
+
+[Area 4-3 - Infinite Money]
+8012A75C 270F
+
+[Area 4-3 - Infinite Spirit]
+8012A750 012C
+
+[Area 4-3 - No Spirit Boss]
+8012ABD0 0000
+
+[Area 4-4 - Infinite Money]
+80125684 270F
+
+[Area 4-4 - Infinite Spirit]
+80125678 012C
+
+[Area 4-4 - No Spirit Boss]
+80125AF8 0000
+
+[Area 5-2A - Infinite Money]
+8012624C 270F
+
+[Area 5-2A - Infinite Spirit]
+80126240 012C
+
+[Area 5-2B - Infinite Money]
+8012C884 270F
+
+[Area 5-2B - Infinite Spirit]
+8012C878 012C
+
+[Area 5-2B - No Spirit Boss]
+8012CCF8 0000
+
+[Area 5-3 - Infinite Money]
+8011C13C 270F
+
+[Area 5-3 - Infinite Spirit]
+8011C130 012C
+
+[Area 5-3 - No Spirit Boss]
+8011C5B0 0000
+
+[Area 6-2 - Infinite Money]
+8013808C 270F
+
+[Area 6-2 - Infinite Spirit]
+80138080 012C
+
+[Area 6-3 - Infinite Money]
+801446D4 270F
+
+[Area 6-3 - Infinite Spirit]
+801446C8 012C
+
+[Area 6-3 - No Spirit Boss]
+80144B48 0000
+
+[Area 6-4 - Infinite Money]
+8012AB6C 270F
+
+[Area 6-4 - Infinite Spirit]
+8012AB60 012C
+
+[Area 6-4 - No Spirit Boss]
+8012AFE0 0000
+
+[Area 7-1 & Area 7-4 - Infinite Money]
+801578DC 270F
+
+[Area 7-1 & Area 7-4 - Infinite Spirit]
+801578D0 012C
+
+[Area 7-1 & Area 7-4 - No Spirit Boss 7-1]
+80158150 0000
+
+[Area 7-1 & Area 7-4 - No Spirit Boss 7-4]
+80157F50 0000
+
+[Area 7-2 - Infinite HP]
+8013B06C 012C
+
+[Area 7-2 - No Health Boss]
+8013B4EC 0000
+
+[Area 7-3 - Infinite Money]
+80128AEC 270F
+
+[Area 7-3 - Infinite Spirit]
+80128AE0 012C
+
+[Area 7-3 - No Spirit Boss]
+80128F60 0000
+
+[Item Modifier - All Options Enabled]
+30010073 00FF
+
+[Item Modifier - Infinite Credits]
+3001006F 0009
+
+[Restore World Boss Stage - Infinite Money]
+801484F4 270F
+
+[Restore World Boss Stage - Infinite Spirit]
+801484E8 012C
+
+[Restore World Boss Stage - No Spirit Boss]
+80148968 0000

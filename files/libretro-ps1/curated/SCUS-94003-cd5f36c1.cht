@@ -1,0 +1,260 @@
+# Battle Arena Toshinden (SCUS-94003, SCUS-94200)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Battle%20Arena%20Toshinden%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit Anywhere Both Players]
+8017DEE6 2400
+
+[Walk Through Stage Boundaries]
+8019680E 2400
+8019682E 1000
+
+[Player One - Cursor On Player Select Screen Goes Extra Fast And Does Weird Things]
+801BC15E 0000
+
+[P1 (Or Computer) Is Spastic; Attacks You Before the Fight Begins, Will Grab You Out Of The Middle of Nowhere And Beat The Heck Out of You, Often Walks Around In Midair And Everything That You Do]
+801BC15A 0001
+
+[P1 25% Health]
+D01BC188 0000
+801BC188 0288
+
+[P1 50% Health]
+D01BC188 0000
+801BC188 01C0
+
+[P1 75% Health]
+D01BC188 0000
+801BC188 00F6
+
+[P1 Automatically Wins]
+801BC1E8 0000
+
+[P1 Can Do Desperation Moves At Any Time]
+801BC18A 000A
+801B82D0 00FE
+
+[P1 Can Do Some Special Moves In Mid-Air]
+801BC15C 0000
+
+[P1 Can Fight Before The Match Starts]
+801BC1D4 0000
+
+[P1 Can't Be Knocked Down]
+801BC18C 0000
+
+[P1 Can't Hurt P2 in Some Ways]
+801BC196 0000
+
+[P1 Does Everything P2 Does (Mirror Match)]
+801BC118 0000
+
+[P1 Falls And Dies Before The Match]
+801BC188 0E20
+
+[P1 Has No Arms]
+801BC11C 000A
+
+[P1 Has No Arms & Has Half Of A Right Leg]
+801BC11C 0009
+
+[P1 Has No Arms & Left Leg]
+801BC11C 0006
+
+[P1 Has No Arms Or Legs]
+801BC11C 0005
+
+[P1 Has No Arms, Legs, Or Torso]
+801BC11C 0003
+
+[P1 Has No Right Arm]
+801BC11C 000E
+
+[P1 Has No Right Arm & Is Missing 1/3 of Left Arm]
+801BC11C 000D
+
+[P1 Has No Right Arm & Is Missing 2/3 of Left Arm]
+801BC11C 000C
+
+[P1 is a Punching Bag (Can't Move)]
+801BC170 0000
+
+[P1 Is Always His Normal Color]
+801BC154 0002
+
+[P1 Is Automatically Controlled And Defending]
+801BC118 0150
+
+[P1 Is Aways His Alternate Color]
+801BC154 0003
+
+[P1 Is Completely Weaponless]
+801BC11C 001A
+
+[P1 Is Controlled And Usually Wins]
+801BC116 002F
+
+[P1 Is In Slow-Mo]
+801BC172 0000
+
+[P1 Is Invisible]
+801BC11C 0000
+
+[P1 Is Missing 1/3 Of Right Arm]
+801BC11C 0016
+
+[P1 Is Missing 2/3 Of Right Arm]
+801BC11C 0015
+
+[P1 Is Only A Head]
+801BC11C 0001
+
+[P1 Is Suspended In Air (Switch Off To Make Him Die)]
+801BC114 0001
+
+[P1 No Health]
+801BC18A 0001
+
+[P1 Tiny Jump]
+801BC1C0 0550
+
+[P1 Turning Around]
+801BC1C4 0000
+
+[P1's Head Is In The Middle Of The Arena Floor]
+801BC11E 0003
+
+[P1's Left Hand Has No Weapon]
+801BC11C 001C
+
+[P1's Right Hand Has No Weapon]
+801BC11C 0017
+
+[When P1 Jumps He Doesn't Stop Going Up]
+801BC1C0 0050
+
+[Multi-Jumps P2]
+801BC232 0000
+
+[P2 25% (1/4) Energy]
+D01BC25C 0000
+801BC25C 0288
+
+[P2 75% Health]
+D01BC25C 0000
+801BC25C 01C0
+
+[P2 Automaticly Wins]
+801BC2BC 0000
+
+[P2 Can Do Desperation Moves At Any Time]
+801BC25E 000A
+801B82D2 00FE
+
+[P2 Can Do Some Moves In Mid-Air]
+801BC230 0000
+
+[P2 Can Fight Before The Match Starts]
+801BC2A8 0000
+
+[P2 Can't Hurt P1 In Some Ways]
+801BC198 0000
+
+[P2 Does Everything P1 Does; Mirror Match]
+801BC1EC 0000
+
+[P2 FAKE Infinite Health]
+801B82D2 00FE
+
+[P2 Falls And Dies Before The Match Starts]
+801BC25C 0E20
+
+[P2 Has No Arms]
+801BC1F0 000A
+
+[P2 Has No Arms And Left Leg]
+801BC1F0 0006
+
+[P2 Has No Arms Or Legs]
+801BC1F0 0005
+
+[P2 Has No Arms, And Has Half of A Right Leg]
+801BC1F0 0009
+
+[P2 Has No Arms, Legs, And Torso]
+801BC1F0 0003
+
+[P2 Has No Right Arm]
+801BC1F0 000E
+
+[P2 Has No Right Arm, And Is Missing 1/3 of Left Arm]
+801BC1F0 000D
+
+[P2 Has No Right Arm, And Is Missing 2/3 of Left Arm]
+801BC1F0 000C
+
+[P2 Infinite Health]
+801BC25C 0000
+
+[P2 Is A Punching Bag (Can't Move)]
+801BC244 0000
+
+[P2 Is Automatic And Defending]
+801BC1EC 0150
+
+[P2 Is Automatic And Usually Wins]
+801BC1EA 002F
+
+[P2 Is Characters Alternate Color]
+801BC228 0003
+
+[P2 Is Characters Normal Color]
+801BC228 0002
+
+[P2 Is Completely Weaponless]
+801BC1F0 001A
+
+[P2 Is In Slow-Mo]
+801BC246 0000
+
+[P2 Is Invisible]
+801BC1F0 0000
+
+[P2 Is Missing 1/3 of Right Arm]
+801BC1F0 0016
+
+[P2 Is Missing 2/3 of Right Arm]
+801BC1F0 0015
+
+[P2 Is Only A Head]
+801BC1F0 0001
+
+[P2 Is Suspended In Mid-Air (Switch Off To Make Die)]
+801BC1E8 0001
+
+[P2 No Health]
+801BC25E 0001
+
+[P2 Or Computer Is Spastic]
+801BC22E 0001
+
+[P2 Tiny Jump]
+801BC294 0550
+
+[P2 Turning Around]
+801BC298 0000
+
+[P2's Head Is In The Middle of The Arena Floor]
+801BC1F2 0003
+
+[P2's Left Hand Has No Weapon]
+801BC1F0 001C
+
+[P2's Right Hand Has No Weapon]
+801BC1F0 0017
+
+[When P2 Jumps, He Doesn't Stop Going Up]
+801BC294 0050

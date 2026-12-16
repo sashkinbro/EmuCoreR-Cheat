@@ -1,0 +1,51 @@
+# Saban's Power Rangers - Lightspeed Rescue (SLUS-01114)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Saban%27s%20Power%20Rangers%20-%20Lightspeed%20Rescue%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Blue Ranger-Level 1 - Have Special]
+801574A4 0010
+
+[Blue Ranger-Level 1 - Infinite Health]
+801573A8 00FF
+
+[Blue Ranger-Level 1 - Infinite Lives]
+80157484 0004
+
+[Blue Ranger-Level 1 - Infinite Special Meter]
+80157498 00FF
+
+[Blue Ranger-Level 1 - Max Score]
+801574D8 967F
+801574DA 0098
+
+[Green Ranger-Level 1 - Have Special]
+80157570 0010
+
+[Green Ranger-Level 1 - Infinite Health]
+80157474 00FF
+
+[Green Ranger-Level 1 - Infinite Lives]
+80157550 0004
+
+[Green Ranger-Level 1 - Infinite Special Meter]
+80157564 00FF
+
+[Green Ranger-Level 1 - Max Score]
+801575A4 967F
+801575A6 0098
+
+[Red Ranger-Level 1 - Have Special]
+801575F8 0010
+
+[Red Ranger-Level 1 - Infinite Lives]
+801575D8 0004
+
+[Red Ranger-Level 1 - Infinite Special Meter]
+801575EC 00FF
+
+[Red Ranger-Level 1 - Max Score]
+8015762C 967F
+8015762E 0098

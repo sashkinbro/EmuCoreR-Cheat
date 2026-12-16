@@ -1,0 +1,473 @@
+# Star Ocean - The Second Story (SCPS-45308, SLPM-86105)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Star%20Ocean%20-%20The%20Second%20Story%20%28Japan%2C%20Asia%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enemy Come Out (Press Select)]
+8009C442 0000
+D0075290 0100
+8009C442 0FFF
+
+[Infinite Money]
+8009A9D8 C9FF
+8009A9DA 3B9A
+
+[1st Person - Infinite Hp]
+8009BF54 270F
+
+[1st Person - Infinite Mp]
+8009BF5C 03E7
+
+[1st Person - Max Agl]
+8009BF6E 270F
+
+[1st Person - Max Con]
+8009BF68 270F
+
+[1st Person - Max Dex]
+8009BF74 270F
+
+[1st Person - Max Exp]
+D0075290 0001
+8009BF48 C9FF
+D0075290 0001
+8009BF4A 3B9A
+
+[1st Person - Max Guts]
+3009BF80 00FF
+
+[1st Person - Max Hp]
+8009BF4C 270F
+
+[1st Person - Max Int]
+8009BF7A 270F
+
+[1st Person - Max Luc]
+3009B8A8 00FF
+
+[1st Person - Max Lv]
+3009BF60 00FF
+
+[1st Person - Max Mp]
+8009BF58 03E7
+
+[1st Person - Max Sp]
+8009B8C2 03E7
+
+[1st Person - Max Stm]
+8009B8AE 270F
+
+[1st Person - Max Str]
+8009BF62 270F
+
+[1st Person - Max Talent]
+8009B8C8 03FF
+
+[2nd Person - Infinite Hp]
+8009BFB4 270F
+
+[2nd Person - Infinite Mp]
+8009BFBC 03E7
+
+[2nd Person - Max Agl]
+8009BFCE 270F
+
+[2nd Person - Max Con]
+8009BFC8 270F
+
+[2nd Person - Max Dex]
+8009B8D4 270F
+
+[2nd Person - Max Exp]
+D0075290 0001
+8009BFA8 C9FF
+D0075290 0001
+8009BFAA 3B9A
+
+[2nd Person - Max Guts]
+3009BFE0 00FF
+
+[2nd Person - Max Hp]
+8009BFAC 270F
+
+[2nd Person - Max Int]
+8009BFDA 270F
+
+[2nd Person - Max Luc]
+3009B978 00FF
+
+[2nd Person - Max Lv]
+3009BFC0 00FF
+
+[2nd Person - Max Mp]
+8009BFB8 03E7
+
+[2nd Person - Max Sp]
+8009B992 03E7
+
+[2nd Person - Max Stm]
+8009B97E 270F
+
+[2nd Person - Max Str]
+8009BFC2 270F
+
+[2nd Person - Max Talent]
+8009B998 03FF
+
+[3rd Person - Infinite Hp]
+8009C014 270F
+
+[3rd Person - Infinite Mp]
+8009C01C 03E7
+
+[3rd Person - Max Agl]
+8009C02E 270F
+
+[3rd Person - Max Con]
+8009C028 270F
+
+[3rd Person - Max Dex]
+8009C034 270F
+
+[3rd Person - Max Exp]
+D0075290 0001
+8009C008 C9FF
+D0075290 0001
+8009C00A 3B9A
+
+[3rd Person - Max Guts]
+3009C040 00FF
+
+[3rd Person - Max Hp]
+8009C00C 270F
+
+[3rd Person - Max Int]
+8009C03A 270F
+
+[3rd Person - Max Luc]
+3009BA48 00FF
+
+[3rd Person - Max Lv]
+3009C020 00FF
+
+[3rd Person - Max Mp]
+8009C018 03E7
+
+[3rd Person - Max Sp]
+8009BA62 03E7
+
+[3rd Person - Max Stm]
+8009BA4E 270F
+
+[3rd Person - Max Str]
+8009C022 270F
+
+[3rd Person - Max Talent]
+8009BA68 03FF
+
+[4th Person - Infinite Hp]
+8009C074 270F
+
+[4th Person - Infinite Mp]
+8009C07C 03E7
+
+[4th Person - Max Agl]
+8009C08E 270F
+
+[4th Person - Max Con]
+8009C088 270F
+
+[4th Person - Max Dex]
+8009C094 270F
+
+[4th Person - Max Exp]
+D0075290 0001
+8009C068 C9FF
+D0075290 0001
+8009C06A 3B9A
+
+[4th Person - Max Guts]
+3009C0A0 00FF
+
+[4th Person - Max Hp]
+8009C06C 270F
+
+[4th Person - Max Int]
+8009C09A 270F
+
+[4th Person - Max Luc]
+3009BB18 00FF
+
+[4th Person - Max Lv]
+3009C080 00FF
+
+[4th Person - Max Mp]
+8009C078 03E7
+
+[4th Person - Max Sp]
+8009BB32 03E7
+
+[4th Person - Max Stm]
+8009BB1E 270F
+
+[4th Person - Max Str]
+8009C082 270F
+
+[4th Person - Max Talent]
+8009BB38 03FF
+
+[5th Person - Infinite Hp]
+8009C0D4 270F
+
+[5th Person - Infinite Mp]
+8009C0DC 03E7
+
+[5th Person - Max Agl]
+8009C0EE 270F
+
+[5th Person - Max Con]
+8009C0E8 270F
+
+[5th Person - Max Dex]
+8009C0F4 270F
+
+[5th Person - Max Exp]
+D0075290 0001
+8009C0C8 C9FF
+D0075290 0001
+8009C0CA 3B9A
+
+[5th Person - Max Guts]
+3009C100 00FF
+
+[5th Person - Max Hp]
+8009C0CC 270F
+
+[5th Person - Max Int]
+8009C0FA 270F
+
+[5th Person - Max Luc]
+3009BBE8 00FF
+
+[5th Person - Max Lv]
+3009C0E0 00FF
+
+[5th Person - Max Mp]
+8009C0D8 03E7
+
+[5th Person - Max Sp]
+8009BC02 03E7
+
+[5th Person - Max Stm]
+8009BBEE 270F
+
+[5th Person - Max Str]
+8009C0E2 270F
+
+[5th Person - Max Talent]
+8009BC08 03FF
+
+[6th Person - Infinite Hp]
+8009C134 270F
+
+[6th Person - Infinite Mp]
+8009C13C 03E7
+
+[6th Person - Max Agl]
+8009C14E 270F
+
+[6th Person - Max Con]
+8009C148 270F
+
+[6th Person - Max Dex]
+8009C154 270F
+
+[6th Person - Max Exp]
+D0075290 0001
+8009C128 C9FF
+D0075290 0001
+8009C12A 3B9A
+
+[6th Person - Max Guts]
+3009C160 00FF
+
+[6th Person - Max Hp]
+8009C12C 270F
+
+[6th Person - Max Int]
+8009C15A 270F
+
+[6th Person - Max Luc]
+3009BCB8 00FF
+
+[6th Person - Max Lv]
+3009C140 00FF
+
+[6th Person - Max Mp]
+8009C138 03E7
+
+[6th Person - Max Sp]
+8009BCD2 03E7
+
+[6th Person - Max Stm]
+8009BCBE 270F
+
+[6th Person - Max Str]
+8009C142 270F
+
+[6th Person - Max Talent]
+8009BCD8 03FF
+
+[7th Person - Infinite Hp]
+8009C194 270F
+
+[7th Person - Infinite Mp]
+8009C19C 03E7
+
+[7th Person - Max Agl]
+8009C1AE 270F
+
+[7th Person - Max Con]
+8009C1A8 270F
+
+[7th Person - Max Dex]
+8009C1B4 270F
+
+[7th Person - Max Exp]
+D0075290 0001
+8009C188 C9FF
+D0075290 0001
+8009C18A 3B9A
+
+[7th Person - Max Guts]
+3009C1C0 00FF
+
+[7th Person - Max Hp]
+8009C18C 270F
+
+[7th Person - Max Int]
+8009C1BA 270F
+
+[7th Person - Max Luc]
+3009BD88 00FF
+
+[7th Person - Max Lv]
+3009C1A0 00FF
+
+[7th Person - Max Mp]
+8009C198 03E7
+
+[7th Person - Max Sp]
+8009BDA2 03E7
+
+[7th Person - Max Stm]
+8009BD8E 270F
+
+[7th Person - Max Str]
+8009C1A2 270F
+
+[7th Person - Max Talent]
+8009BDA8 03FF
+
+[8th Person - Full Voice Collection]
+8009AB60 FFFF
+8009AB62 FFFF
+8009AB64 FFFF
+8009AB66 FFFF
+8009AB68 FFFF
+8009AB6A FFFF
+8009AB6C FFFF
+8009AB6E FFFF
+8009AB70 FFFF
+8009AB72 FFFF
+8009AB74 FFFF
+8009AB76 FFFF
+8009AB78 FFFF
+8009AB7A FFFF
+8009AB7C FFFF
+8009AB7E FFFF
+8009AB80 FFFF
+8009AB82 FFFF
+8009AB84 FFFF
+8009AB86 FFFF
+8009AB88 FFFF
+8009AB8A FFFF
+8009AB8C FFFF
+8009AB8E FFFF
+8009AB90 FFFF
+8009AB92 FFFF
+8009AB94 FFFF
+8009AB96 FFFF
+8009AB98 FFFF
+8009AB9A FFFF
+8009AB9C FFFF
+8009AB9E FFFF
+8009ABA0 FFFF
+8009ABA2 FFFF
+8009ABA4 FFFF
+8009ABA6 FFFF
+8009ABA8 FFFF
+8009ABAA FFFF
+8009ABAC FFFF
+8009ABAE FFFF
+8009ABB0 FFFF
+8009ABB2 FFFF
+8009ABB4 FFFF
+8009ABB6 FFFF
+8009ABB8 FFFF
+8009ABBA FFFF
+8009ABBC FFFF
+8009ABBE FFFF
+
+[8th Person - Infinite Hp]
+8009C1F4 270F
+
+[8th Person - Infinite Mp]
+8009C1FC 03E7
+
+[8th Person - Max Agl]
+8009C20E 270F
+
+[8th Person - Max Con]
+8009C208 270F
+
+[8th Person - Max Dex]
+8009C214 270F
+
+[8th Person - Max Exp]
+D0075290 0001
+8009C1E8 C9FF
+D0075290 0001
+8009C1EA 3B9A
+
+[8th Person - Max Guts]
+3009C220 00FF
+
+[8th Person - Max Hp]
+8009C1EC 270F
+
+[8th Person - Max Int]
+8009C21A 270F
+
+[8th Person - Max Luc]
+3009BE58 00FF
+
+[8th Person - Max Lv]
+3009C200 00FF
+
+[8th Person - Max Mp]
+8009C1F8 03E7
+
+[8th Person - Max Sp]
+8009BE72 03E7
+
+[8th Person - Max Stm]
+8009BE5E 270F
+
+[8th Person - Max Str]
+8009C202 270F
+
+[8th Person - Max Talent]
+8009BE78 03FF

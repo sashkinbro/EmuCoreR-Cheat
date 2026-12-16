@@ -1,0 +1,75 @@
+# Steel Reign (SCUS-94902)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Steel%20Reign%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Cannon (Alt)]
+800B7C14 0008
+
+[Infinite Guided Missiles (Alt)]
+800B7BBA 0008
+
+[Infinite Ion Cannon (Alt)]
+800B7B84 0100
+
+[Infinite Laser Mark 1]
+800B7B60 0100
+
+[Infinite Laser Mark 2]
+800B7B72 0100
+
+[Infinite Mines (Alt)]
+800B7C02 0010
+
+[Infinite Phoenix Missiles (Alt)]
+800B7BCC 0008
+
+[Infinite Plasma (Alt)]
+800B7B96 0100
+
+[Infinite Shields]
+800B7A70 00C8
+800B7A72 00C8
+800B7A74 00C8
+800B7A76 00C8
+
+[Infinite Specials (Alt)]
+800B7BDE 00E8
+
+[Secret Tank - Anaconda]
+800B6EA8 000B
+8010C390 000B
+
+[Secret Tank - Cobra]
+800B6EA8 0005
+8010C390 0005
+
+[Secret Tank - Death Adder]
+800B6EA8 0008
+8010C390 0008
+
+[Secret Tank - Desert King]
+800B6EA8 000A
+8010C390 000A
+
+[Secret Tank - Fang]
+800B6EA8 0007
+8010C390 0007
+
+[Secret Tank - Python]
+800B6EA8 0009
+8010C390 0009
+
+[Secret Tank - Rattler]
+800B6EA8 0006
+8010C390 0006
+
+[Secret Tank - Venom]
+800B6EA8 0003
+8010C390 0003
+
+[Secret Tank - Viper]
+800B6EA8 0004
+8010C390 0004

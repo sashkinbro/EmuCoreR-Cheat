@@ -1,0 +1,40 @@
+# War Gods (SLUS-00328)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/War%20Gods%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Continues No Limit]
+800986C4 000A
+
+[Infinite Credits (Alt)]
+80098658 0009
+
+[Infinite Health P1 (Alt)]
+80099350 0001
+
+[Infinite Health P2 (Alt)]
+80099354 0001
+
+[No Health P1]
+80099350 0000
+
+[No Health P2]
+80099354 0000
+
+[PAL2NTSC]
+800A232C 0000
+
+[Stop Timer]
+8009E1EC 0064
+
+[Walk Through Stage Boundaries]
+8001CF02 1000
+800644AA 2400
+
+[X-tra Damage P1]
+80099358 0001
+
+[X-tra Damage P2]
+8009935C 0001

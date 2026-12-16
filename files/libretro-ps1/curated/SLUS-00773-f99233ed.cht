@@ -1,0 +1,19 @@
+# Asteroids (SLUS-00773)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Asteroids%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Lives]
+301108C0 000A
+
+[Play As Excalibur]
+300DFF48 0003
+
+[Classic Asteroids - Infinite WildCard Ammo]
+80110194 0030
+
+[Classic Asteroids - Invincibility P1]
+80110968 0000
+8011096A 0000

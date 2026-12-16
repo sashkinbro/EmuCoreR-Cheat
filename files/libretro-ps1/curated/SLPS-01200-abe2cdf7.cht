@@ -1,0 +1,76 @@
+# Tomb Raider 2 (SLPS-01200, SLPS-91119, SLPS-91434)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tomb%20Raider%202%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Level - Inf.Oxygen]
+8008C4FE 0708
+
+[All Level - Infinite Energy Page 1]
+D0087CA6 0001
+8019CF52 03E8
+D0087CA6 0002
+801C19E6 03E8
+D0087CA6 0003
+801D0CBE 03E8
+D0087CA6 0004
+801CF2F6 03E8
+D0087CA6 0005
+801BEC86 03E8
+D0087CA6 0006
+801BDDA2 03E8
+D0087CA6 0007
+801BB482 03E8
+
+[All Level - Infinite Energy Page 2]
+D0087CA6 0008
+801CFE86 03E8
+D0087CA6 0009
+801B6916 03E8
+D0087CA6 000A
+801DCD1A 03E8
+D0087CA6 000B
+801DB6F2 03E8
+D0087CA6 000C
+801E31C6 03E8
+D0087CA6 000D
+801C5852 03E8
+D0087CA6 000E
+801C8456 03E8
+
+[All Level - Infinite Energy Page 3]
+D0087CA6 000F
+801DB426 03E8
+D0087CA6 0010
+801D1E42 03E8
+D0087CA6 0011
+801A2A5E 03E8
+D0087CA6 0012
+801B2CCE 03E8
+
+[NTSC/J Version Codes (other codes listed here are for US version) - Climb Any Wall]
+8008C4CE 0001
+
+[NTSC/J Version Codes (other codes listed here are for US version) - Infinite Ammo]
+50000304 0000
+8008C580 03E7
+8008C58C 176F
+50000304 0000
+8008C590 03E7
+
+[NTSC/J Version Codes (other codes listed here are for US version) - Infinite Health (All Levels)]
+80014D90 03E8
+80014D92 2404
+80014D9C 0022
+80014D9E A444
+
+[NTSC/J Version Codes (other codes listed here are for US version) - Perfect Stage Results]
+50000402 0000
+800DE648 0000
+800DE650 270F
+50000302 0000
+800DE652 0000
+800DE658 270F
+800DE65A 0007

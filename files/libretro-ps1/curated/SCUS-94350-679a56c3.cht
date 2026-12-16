@@ -1,0 +1,18 @@
+# Destruction Derby 2 (SCUS-94350)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Destruction%20Derby%202%20%28USA%2C%20Canada%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Laps 'Triangle Up/Down On/Off' (ASM)]
+D00799E8 1010
+80040098 0000
+D00799E8 1040
+80040098 0001
+
+[Infinite Pit-Ins]
+80079718 0000
+
+[Infinite Time in Pit]
+80079720 0009

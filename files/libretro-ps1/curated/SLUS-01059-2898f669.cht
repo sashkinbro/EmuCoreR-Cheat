@@ -1,0 +1,36 @@
+# Marvel vs. Capcom - Clash of Super Heroes (SLUS-01059)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Marvel%20vs.%20Capcom%20-%20Clash%20of%20Super%20Heroes%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1-1 Hyper Armor Mode (Gold War Machine Properties)]
+8007BF90 0100
+
+[P1-1 Mech Mode (Mech Zangief Properties)]
+8007BF90 0200
+
+[P1-2 Hyper Armor Mode (Gold War Machine Properties)]
+8007C7F0 0100
+
+[P1-2 Mech Mode (Mech Zangief Properties)]
+8007C7F0 0200
+
+[P2-1 Hyper Armor Mode (Gold War Machine Properties)]
+8007C3A0 0100
+
+[P2-1 Mech Mode (Mech Zangief Properties)]
+8007C3A0 0200
+
+[P2-2 Hyper Armor Mode (Gold War Machine Properties)]
+8007CBF8 0100
+
+[P2-2 Mech Mode (Mech Zangief Properties)]
+8007CBF8 0200
+
+[Tag Team Mode Enabled]
+3007B742 0000
+
+[VS. Mode - Challenge Code]
+8004AD1A 2400

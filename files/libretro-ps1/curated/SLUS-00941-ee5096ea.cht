@@ -1,0 +1,36 @@
+# K-1 Grand Prix (SLUS-00941)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/K-1%20Grand%20Prix%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 - Down gauge at zero (ROM-Version 2.2 or higher required)]
+D10E5E38 0000
+800E5E38 0000
+
+[P1 - Down indicator always at zero]
+D00E5E56 0001
+300E5E56 0000
+
+[P1 - High rush]
+800E6AB0 0140
+
+[P1 - Infinite HP (ROM-Version 2.2 or higher required)]
+50000302 0000
+800E5E28 0C80
+
+[P2 - Down gauge at max (ROM-Version 2.2 or higher required)]
+D10E6AB8 0000
+800E6AB8 FFFF
+
+[P2 - Low rush]
+800E6AB4 0000
+
+[P2 - Need only one down to win]
+D00E5E56 0000
+300E5E56 0002
+
+[P2 - SuddenDeath (ROM-Version 2.2 or higher required)]
+50000302 0000
+800E6104 0000

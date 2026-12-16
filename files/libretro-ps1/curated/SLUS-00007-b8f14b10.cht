@@ -1,0 +1,141 @@
+# Alien Trilogy (SLUS-00007)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alien%20Trilogy%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Run (Hold Run To Move At Walking Speed)]
+3003BE64 0080
+3003BEB4 00C0
+
+[Can Look Straight Up And Down]
+8009A0C2 FC00
+8009A0C4 0400
+
+[Can Look Up And Down Further]
+8009A0C2 FD00
+8009A0C4 0300
+
+[Facehuggers Immediately Detatch From Face]
+8002EB9C 0001
+
+[Faster Pause Menu]
+E308D228 0000
+2008D220 0001
+E308D220 000A
+3008D220 0000
+
+[Faster Turning]
+3009A0BC 0040
+
+[Going Up And Down Stairs/Slopes Doesn't Tilt View]
+8009A0BE 0000
+E0007573 00FE
+8009A0BE 0010
+E0007573 00EE
+8009A0BE 0010
+E0007573 00BE
+8009A0BE 0010
+E0007573 00FC
+8009A0BE 0010
+E0007573 00EC
+8009A0BE 0010
+E0007573 00BC
+8009A0BE 0010
+
+[Going Up And Down Stairs/Slopes Doesn't Tilt View (Alternate)]
+E0007573 00FE
+80039D3C 0008
+E0007573 00FE
+80039D3E 2462
+E0007573 00FE
+80039DD4 0008
+E0007573 00FE
+80039DD6 2462
+E0007573 00FF
+80039D3C 0000
+E0007573 00FF
+80039D3E 2462
+E0007573 00FF
+80039DD4 0000
+E0007573 00FF
+80039DD6 2462
+
+[Rapid Fire]
+E009A034 0001
+3009A034 0000
+E009A034 0003
+3009A034 0000
+
+[Cannot Be Facehugged (ASM)]
+8002EB60 0000
+8002EB62 0000
+
+[Enemies Can Be Damaged Again Immediately (ASM)]
+8002BCB4 0000
+8002BCB6 0000
+
+[Getting Facehugged Doesn't Decrease Health (ASM)]
+8003B184 0000
+8003B186 0000
+
+[Infinite Ammo - Flamethrower (ASM)]
+80025B8C 0000
+80025B8E 0000
+
+[Infinite Ammo - Pistol (Clip) (ASM)]
+8003C57C 0000
+8003C57E 0000
+
+[Infinite Ammo - Pistol (ASM)]
+800257C0 0000
+800257C2 0000
+
+[Infinite Ammo - Pulse Rifle (Clip) (ASM)]
+8003C620 0000
+8003C622 0000
+
+[Infinite Ammo - Pulse Rifle Grenades (ASM)]
+8003A15C 0000
+8003A15E 0000
+
+[Infinite Ammo - Pulse Rifle (ASM)]
+800258BC 0000
+800258BE 0000
+
+[Infinite Ammo - Seismic Charges (ASM)]
+8003A1CC 0000
+8003A1CE 0000
+
+[Infinite Ammo - Shotgun (ASM)]
+80025848 0000
+8002584A 0000
+
+[Infinite Ammo - Smart Gun (Clip) (ASM)]
+8003C6E4 0000
+8003C6E6 0000
+
+[Infinite Ammo - Smart Gun (ASM)]
+80025FF4 0000
+80025FF6 0000
+
+[Infinite Armor (ASM)]
+8003B290 0000
+8003B292 0000
+
+[Infinite Health (ASM)]
+8003B2BC 0000
+8003B2BE 0000
+
+[Invincible From Falling (ASM)]
+8003B968 0000
+8003B96A 0000
+
+[Unlimited Hyper On Pickup (ASM)]
+8003B3E8 0000
+8003B3EA 0000
+
+[Unlimited Protective Boots On Pickup (ASM)]
+8003B448 0000
+8003B44A 0000

@@ -1,0 +1,48 @@
+# MLB 98 (SCUS-94170)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MLB%2098%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Pitcher Creation - Infinite Points In Pool To Create]
+8018F1C2 00C8
+
+[Pitcher Creation - MAX Accuracy]
+301C9289 0064
+
+[Pitcher Creation - MAX Arm]
+301C9288 0064
+
+[Pitcher Creation - MAX Break]
+301C928A 0064
+
+[Pitcher Creation - MAX Fielding]
+301C928B 0064
+
+[Pitcher Creation - MAX Jumping]
+301C928C 0064
+
+[Pitcher Creation - MAX Speed]
+301C9287 0064
+
+[Player Creation - Infinite Points In Pool To Create]
+8018F292 00C8
+
+[Player Creation - MAX Arm]
+301C89D0 0064
+
+[Player Creation - MAX Average]
+301C89CB 0064
+
+[Player Creation - MAX Fielding]
+301C89D1 0064
+
+[Player Creation - MAX Jumping]
+301C89D2 0064
+
+[Player Creation - MAX Power]
+301C89CA 0064
+
+[Player Creation - MAX Speed]
+301C89CF 0064

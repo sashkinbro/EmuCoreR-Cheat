@@ -1,0 +1,58 @@
+# NHL 2000 (SLUS-00965)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NHL%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hold Select & While Pressing Right to Refill Creation Points]
+D0049088 0021
+80166538 00FF
+
+[Max Stats (Goalies)]
+8016513C 0064
+8016523C 0064
+8016533C 0064
+8016543C 0064
+8016553C 0064
+80165644 0064
+8016574C 0064
+80165854 0064
+8016595C 0064
+80165A5C 0064
+80165B64 0064
+80165C6C 0064
+80165D74 0064
+80165E7C 0064
+80165F84 0064
+80166084 0064
+8016618C 0064
+80166294 0064
+
+[Max Stats (Skaters)]
+80163864 0064
+80163964 0064
+80163A6C 0064
+80163B6C 0064
+80163C6C 0064
+80163D74 0064
+80163E7C 0064
+80163F84 0064
+8016408C 0064
+8016418C 0064
+80164294 0064
+8016439C 0064
+801644A4 0064
+801645AC 0064
+801646B4 0064
+801647BC 0064
+801648C4 0064
+801649CC 0064
+
+[Select & L1 to End Period]
+D0049088 0401
+80115A08 0000
+
+[Select & L2 to Set Period Clock to 5 Minutes]
+D0049088 0101
+80115A08 012C

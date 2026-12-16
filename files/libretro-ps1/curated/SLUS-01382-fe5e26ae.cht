@@ -1,0 +1,78 @@
+# X-Men - Mutant Academy 2 (SLUS-01382)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-Men%20-%20Mutant%20Academy%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Cerebor Items (Non-Saveable) - Beast]
+D01F760C 8011
+301F75E4 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Cyclops]
+D01F760C 8011
+301F75E0 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Cyclops-Spider-Man]
+D01F760C 8011
+301F75F1 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Forge]
+D01F760C 8011
+301F75EC 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Gambit]
+D01F760C 8011
+301F75E2 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Havok]
+D01F760C 8011
+301F75EE 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Juggernaut]
+D01F760C 8011
+301F75EA 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Magneto]
+D01F760C 8011
+301F75E9 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Magneto - Unlock Xavier]
+D01F760C 8011
+301F75F0 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Mystique]
+D01F760C 8011
+301F75E7 0000
+
+[Unlock Cerebor Items (Non-Saveable) - NightCrawler]
+D01F760C 8011
+301F75EB 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Phoenix]
+D01F760C 8011
+301F75E5 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Psylocke]
+D01F760C 8011
+301F75EF 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Rogue]
+D01F760C 8011
+301F75ED 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Sabretooth]
+D01F760C 8011
+301F75E8 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Storm]
+D01F760C 8011
+301F75E3 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Toad]
+D01F760C 8011
+301F75E6 0000
+
+[Unlock Cerebor Items (Non-Saveable) - Wolverine]
+D01F760C 8011
+301F75E1 0000

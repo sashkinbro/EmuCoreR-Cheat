@@ -1,0 +1,162 @@
+# Auto Destruct (SLUS-00522)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Auto%20Destruct%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Become a Tank press L2 in car tune up menu]
+D00A6D60 0001
+80091E56 004E
+
+[Become the Black Chopper press R2 in car tune up menu]
+D00A6D60 0001
+80091E56 0046
+
+[Become the Police Chopper press R1 in car tune up menu]
+D00A6D60 0008
+80091E56 0027
+
+[Become the Trollie or Bus press L1 in car tune up menu]
+D00A6D60 0004
+80091E56 0010
+
+[All Cheats (Cheat Device 2.2 or Higher Needed!)]
+50001702 0000
+800A905C 0001
+
+[All Weapons (Cheat Device 2.2 or Higher Needed!)]
+50001D02 0000
+800A5EAC 0064
+
+[Enable Add 1 Minute To Time]
+800A907A 0001
+
+[Enable All Time Trials]
+800A9080 0001
+
+[Enable Blood Mode]
+800A905E 0001
+
+[Enable Car Select (Car Tune-Up Must Be On)]
+800A9068 0001
+
+[Enable Car Tune-up Menu]
+800A9082 0001
+
+[Enable Cheat Menu (Must Be On)]
+800A905C 0001
+
+[Enable Choose Mission]
+800A9072 0001
+
+[Enable Debug Menu]
+800A9070 0001
+
+[Enable Extra Money]
+800A9078 0001
+
+[Enable Extra Nitros]
+800A9076 0001
+
+[Enable Infinite Fuel]
+800A907E 0001
+
+[Enable Invulnerability]
+800A907C 0001
+
+[Enable New York Time Trial]
+800A906A 0001
+
+[Enable Next Mission]
+800A9074 0001
+
+[Enable Subway Time Trial]
+800A906E 0001
+
+[Enable Tokyo Time Trial]
+800A906C 0001
+
+[Have Best Engine]
+800A5EF4 0002
+
+[Have Best Tires]
+800A5EF6 0002
+
+[Infinite Bomb]
+800A5ED4 0064
+
+[Infinite Bouncer Ammo]
+800A5ED0 0064
+
+[Infinite Cannon Ammo]
+800A5ECC 0064
+
+[Infinite Double Laser]
+800A5EDA 0064
+
+[Infinite Double Laser Beam]
+800A5EDE 0064
+
+[Infinite Grenades]
+800A5ED2 0064
+
+[Infinite Heavy Bomb]
+800A5ED6 0064
+
+[Infinite Heavy Cannon Ammo]
+800A5ECE 0064
+
+[Infinite Heavy Homers]
+800A5EBE 0064
+
+[Infinite Heavy Mines]
+800A5EAE 0064
+
+[Infinite Heavy Rockets]
+800A5EBA 0064
+
+[Infinite Heavy Swarmers]
+800A5EC2 0064
+
+[Infinite Homers]
+800A5EBC 0064
+
+[Infinite Laser]
+800A5ED8 0064
+
+[Infinite Laser Beam]
+800A5EDC 0064
+
+[Infinite Machine Gun Ammo]
+800A5EC8 0064
+
+[Infinite Medium Rockets]
+800A5EB8 0064
+
+[Infinite Mines]
+800A5EAC 0064
+
+[Infinite Nuclear Bomb]
+800A5EE2 0064
+
+[Infinite Oil]
+800A5EB0 0064
+
+[Infinite Oil Slick]
+800A5EB2 0064
+
+[Infinite Plasma]
+800A5EE0 0064
+
+[Infinite Rockets]
+800A5EB6 0064
+
+[Infinite Smoke]
+800A5EB4 0064
+
+[Infinite Swarmers]
+800A5EC0 0064
+
+[Infinite Time Bomb]
+800A5EE4 0064

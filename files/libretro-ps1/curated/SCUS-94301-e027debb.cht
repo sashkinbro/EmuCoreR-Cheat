@@ -1,0 +1,34 @@
+# Wipeout (SCUS-94301)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Wipeout%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Rapier Mode]
+D01F701A 0001
+801F701A 0101
+
+[Enable Rapier Levels]
+D01F701A 0001
+801F7046 0101
+
+[Infinite Race Re-Starts]
+D01F7014 0802
+801F7014 0803
+
+[Unlimited Turbo Level 1]
+C013C5BA FF00
+8013C5BA FF09
+
+[Unlimited Turbo Level 2]
+C0123B0E FF00
+80123B0E FF09
+
+[Unlimited Turbo Level 3]
+C011E7B2 FF00
+8011E7B2 FF09
+
+[Unlimited Turbo Level 4]
+C01F7014 FF00
+801F7014 FF09

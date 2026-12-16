@@ -1,0 +1,16 @@
+# Saru! Get You! (SCPS-91196)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Saru%21%20Get%20You%21%20%28Japan%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[(M) Mod-Chip Protection Bypass]
+C1000000 0000
+D0136AAA 1040
+80136AAA 1000
+
+[Total Time = 00:00]
+800F4108 0000
+800F410A 0000

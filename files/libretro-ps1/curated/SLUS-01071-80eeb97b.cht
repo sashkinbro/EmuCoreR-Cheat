@@ -1,0 +1,1181 @@
+# Lunar 2 - Eternal Blue Complete (SLUS-01071)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Lunar%202%20-%20Eternal%20Blue%20Complete%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Equip Dark Scimitar (Part 1)]
+C1000000 4000
+8019AF28 0101
+8019AF2A 2301
+8019AF40 0002
+8019AF42 0002
+
+[Gain alots of $ Money]
+8008B8C0 FFFF
+
+[Gain alots of Exp]
+8008B8DC FFFF
+
+[Gwyn Inf HP in-battle]
+80156218 03E7
+
+[Gwyn Inf MP in-battle]
+80156220 03E7
+
+[Have Dark Scimitar]
+3019AF29 0001
+3019AF2A 00FF
+
+[High Speed Music]
+800AA728 0000
+
+[Hiro Inf HP in-battle]
+8015601C 03E7
+
+[Hiro Inf MP in-battle]
+80156024 03E7
+
+[Invincibility (SELECT+L2=ON SELECT+R2=OFF)]
+D00AA4D2 FDFE
+8000F000 0000
+D00AA4D2 FEFE
+8000F000 0001
+D000F000 0001
+8008B288 00FF
+
+[Lucia Inf HP in-battle]
+80156414 03E7
+
+[Walk Faster (SELECT+L1=ON SELECT+R1=OFF)]
+D00B7F3A F7FE
+8000F004 0000
+D00B7F3A FBFE
+8000F004 0001
+D000F004 0001
+8008B258 00FF
+
+[Gwyn - Level 99]
+30084605 0063
+
+[Gwyn - Max Agility]
+8008461E 03E7
+
+[Gwyn - Max Attack]
+80084618 03E7
+
+[Gwyn - Max Attacks]
+8008461A 000F
+
+[Gwyn - Max Defense]
+8008461C 03E7
+
+[Gwyn - Max Exp]
+80084608 967F
+8008460A 0098
+
+[Gwyn - Max HP]
+80084612 03E7
+
+[Gwyn - Max Luck]
+80084628 03E7
+
+[Gwyn - Max MgcDef]
+80084624 03E7
+
+[Gwyn - Max MP]
+80084616 03E7
+
+[Gwyn - Max Range]
+80084626 03E7
+
+[Gwyn - Max Speed]
+80084620 03E7
+
+[Gwyn - Max Wisdom]
+80084622 03E7
+
+[Hiro - 1 Exp To Next Level]
+80084238 0001
+8008423A 0000
+
+[Hiro - Level 99]
+30084231 0063
+
+[Hiro - Max Agility]
+8008424A 03E7
+
+[Hiro - Max Attack]
+80084244 03E7
+
+[Hiro - Max Attacks]
+80084246 000F
+
+[Hiro - Max Defense]
+80084248 03E7
+
+[Hiro - Max Exp]
+80084234 967F
+80084236 0098
+
+[Hiro - Max Luck]
+80084254 03E7
+
+[Hiro - Max MgcDef]
+80084250 03E7
+
+[Hiro - Max Range]
+80084252 03E7
+
+[Hiro - Max Speed]
+8008424C 03E7
+
+[Hiro - Max Wisdom]
+8008424E 03E7
+
+[Infinite Item Codes (Part 1) - Infinite Althena's Sword]
+3019AF04 0063
+
+[Infinite Item Codes (Part 1) - Infinite Amber Mace]
+3019B048 0063
+
+[Infinite Item Codes (Part 1) - Infinite Ancient Dagger]
+3019ACA0 0063
+
+[Infinite Item Codes (Part 1) - Infinite Angel's Tear]
+3019A8D4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Anger Fist]
+3019B318 0063
+
+[Infinite Item Codes (Part 1) - Infinite Bastard Sword]
+3019ADC0 0063
+
+[Infinite Item Codes (Part 1) - Infinite Black Claw]
+3019B288 0063
+
+[Infinite Item Codes (Part 1) - Infinite Black Dragon Aura]
+3019AA84 0063
+
+[Infinite Item Codes (Part 1) - Infinite Blue Dragon Aura]
+3019AA60 0063
+
+[Infinite Item Codes (Part 1) - Infinite Borgan's Bromide]
+3019A6DC 0063
+
+[Infinite Item Codes (Part 1) - Infinite Broadsword]
+3019AD78 0063
+
+[Infinite Item Codes (Part 1) - Infinite Cave Key]
+3019AB5C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Crush Saber]
+3019ADE4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Crystal Rememberizer]
+3019A49C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Dagger]
+3019AC7C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Dark Cane]
+3019B360 0063
+
+[Infinite Item Codes (Part 1) - Infinite Dragonfly Wing]
+3019A40C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Dyne's Sword]
+3019AF4C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Entry Pass]
+3019AB38 0063
+
+[Infinite Item Codes (Part 1) - Infinite Feather Fan]
+3019B18C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Fierce Claw]
+3019B2F4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Flail]
+3019B000 0063
+
+[Infinite Item Codes (Part 1) - Infinite Gall Sword]
+3019AEE0 0063
+
+[Infinite Item Codes (Part 1) - Infinite Ghaleon's Bromide]
+3019A7B4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Healing Nut]
+3019A2C8 0063
+
+[Infinite Item Codes (Part 1) - Infinite Herb]
+3019A2A4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Hiro's Bromide]
+3019A76C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Holy Mace]
+3019B120 0063
+
+[Infinite Item Codes (Part 1) - Infinite Holy Water]
+3019A88C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Iron Claw]
+3019B264 0063
+
+[Infinite Item Codes (Part 1) - Infinite Iron Fan]
+3019B1B0 0063
+
+[Infinite Item Codes (Part 1) - Infinite Jean's Bromide 1]
+3019A598 0063
+
+[Infinite Item Codes (Part 1) - Infinite Jean's Bromide 2]
+3019A5BC 0063
+
+[Infinite Item Codes (Part 1) - Infinite Jean's Bromide 3]
+3019A5E0 0063
+
+[Infinite Item Codes (Part 1) - Infinite Jean's Bromide 4]
+3019A748 0063
+
+[Infinite Item Codes (Part 1) - Infinite Jean's Fan]
+3019B21C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Jessica's Bromide]
+3019A508 0063
+
+[Infinite Item Codes (Part 1) - Infinite Jewel of Life]
+3019A334 0063
+
+[Infinite Item Codes (Part 1) - Infinite Justice Rod]
+3019B144 0063
+
+[Infinite Item Codes (Part 1) - Infinite Left Dragon Jewel]
+3019A9D0 0063
+
+[Infinite Item Codes (Part 1) - Infinite Left Dragon Jewel (Alt)]
+3019AA18 0063
+
+[Infinite Item Codes (Part 1) - Infinite Lemina's Bromide 1]
+3019A604 0063
+
+[Infinite Item Codes (Part 1) - Infinite Lemina's Bromide 2]
+3019A628 0063
+
+[Infinite Item Codes (Part 1) - Infinite Lemina's Bromide 3]
+3019A64C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Lemina's Bromide 4]
+3019A724 0063
+
+[Infinite Item Codes (Part 1) - Infinite Litany Ocarina]
+3019A478 0063
+
+[Infinite Item Codes (Part 1) - Infinite Long Sword]
+3019AD54 0063
+
+[Infinite Item Codes (Part 1) - Infinite Lucia's Bromide 1]
+3019A52C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Lucia's Bromide 2]
+3019A550 0063
+
+[Infinite Item Codes (Part 1) - Infinite Lucia's Bromide 3]
+3019A574 0063
+
+[Infinite Item Codes (Part 1) - Infinite Lucia's Bromide 4]
+3019A700 0063
+
+[Infinite Item Codes (Part 1) - Infinite Lucia's Pendant]
+3019A454 0063
+
+[Infinite Item Codes (Part 1) - Infinite Luna's Bromide]
+3019A4C0 0063
+
+[Infinite Item Codes (Part 1) - Infinite Mace]
+3019AFDC 0063
+
+[Infinite Item Codes (Part 1) - Infinite Mars' Iron Fist]
+3019B2D0 0063
+
+[Infinite Item Codes (Part 1) - Infinite Mask]
+3019AB14 0063
+
+[Infinite Item Codes (Part 1) - Infinite Master's Sword]
+3019AE98 0063
+
+[Infinite Item Codes (Part 1) - Infinite Mauri's Bromide 1]
+3019A670 0063
+
+[Infinite Item Codes (Part 1) - Infinite Mauri's Bromide 2]
+3019A790 0063
+
+[Infinite Item Codes (Part 1) - Infinite Mia's Bromide]
+3019A4E4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Mystere's Bromide]
+3019A6B8 0063
+
+[Infinite Item Codes (Part 1) - Infinite Nall's Bromide]
+3019A694 0063
+
+[Infinite Item Codes (Part 1) - Infinite No name]
+3019A988 0063
+
+[Infinite Item Codes (Part 1) - Infinite Onyx Mace]
+3019B0D8 0063
+
+[Infinite Item Codes (Part 1) - Infinite Onyx Sword]
+3019AE74 0063
+
+[Infinite Item Codes (Part 1) - Infinite Passion Fruit]
+3019A2EC 0063
+
+[Infinite Item Codes (Part 1) - Infinite Platinum Blade]
+3019AE2C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Platinum Fan]
+3019B1F8 0063
+
+[Infinite Item Codes (Part 1) - Infinite Prayer Mace]
+3019B0FC 0063
+
+[Infinite Item Codes (Part 1) - Infinite Purity Herb]
+3019A844 0063
+
+[Infinite Item Codes (Part 1) - Infinite Quake Cane]
+3019B384 0063
+
+[Infinite Item Codes (Part 1) - Infinite Red Dragon Aura]
+3019AAA8 0063
+
+[Infinite Item Codes (Part 1) - Infinite Right Dragon Jewel]
+3019A9AC 0063
+
+[Infinite Item Codes (Part 1) - Infinite Right Dragon Jewel (Alt)]
+3019A9F4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Ritual Mace]
+3019B090 0063
+
+[Infinite Item Codes (Part 1) - Infinite Rope Ladder]
+3019AACC 0063
+
+[Infinite Item Codes (Part 1) - Infinite Rune Sword]
+3019AE08 0063
+
+[Infinite Item Codes (Part 1) - Infinite Rusty Dagger]
+3019ACE8 0063
+
+[Infinite Item Codes (Part 1) - Infinite Samurai Blade]
+3019AE50 0063
+
+[Infinite Item Codes (Part 1) - Infinite Short Sword]
+3019AD30 0063
+
+[Infinite Item Codes (Part 1) - Infinite Silver Fan]
+3019B1D4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Silver Light]
+3019A3C4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Silver Mace]
+3019B024 0063
+
+[Infinite Item Codes (Part 1) - Infinite Silver Sword]
+3019AD9C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Sinistron]
+3019B0B4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Snow Crest]
+3019AAF0 0063
+
+[Infinite Item Codes (Part 1) - Infinite Soul Mace]
+3019B06C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Spring Water]
+3019A868 0063
+
+[Infinite Item Codes (Part 1) - Infinite Star Dagger]
+3019ACC4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Star Light]
+3019A37C 0063
+
+[Infinite Item Codes (Part 1) - Infinite Tears of Althena]
+3019AB80 0063
+
+[Infinite Item Codes (Part 1) - Infinite Thunder Cane]
+3019B3A8 0063
+
+[Infinite Item Codes (Part 1) - Infinite Undersea Key]
+3019ABA4 0063
+
+[Infinite Item Codes (Part 1) - Infinite Unsigned Sword]
+3019AF94 0063
+
+[Infinite Item Codes (Part 1) - Infinite Vitality Vial]
+3019A8B0 0063
+
+[Infinite Item Codes (Part 1) - Infinite Water Cane]
+3019B3CC 0063
+
+[Infinite Item Codes (Part 1) - Infinite White Dragon Aura]
+3019AA3C 0063
+
+[Infinite Item Codes (Part 1) - Infinite White Dragon Wings]
+3019A430 0063
+
+[Infinite Item Codes (Part 1) - Infinite White Fang]
+3019AF70 0063
+
+[Infinite Item Codes (Part 1) - Infinite White: Tiger Claw]
+3019B2AC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Adventurer's Clothes]
+3019BAB0 0063
+
+[Infinite Item Codes (Part 2) - Infinite Aura Robe]
+3019B194 0063
+
+[Infinite Item Codes (Part 2) - Infinite Bandanna]
+3019C41C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Battle Clothes]
+3019BE7C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Bracelet]
+3019B72C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Chaos Armor]
+3019BEE8 0063
+
+[Infinite Item Codes (Part 2) - Infinite Colorful Bandanna]
+3019C440 0063
+
+[Infinite Item Codes (Part 2) - Infinite Dragon Armor]
+3019BD5C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Dragon Helm]
+3019C38C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Dragon Shield]
+3019B69C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Dyne's Armor]
+3019BD14 0063
+
+[Infinite Item Codes (Part 2) - Infinite Dyne's Clothes]
+3019C074 0063
+
+[Infinite Item Codes (Part 2) - Infinite Earth Cane]
+3019B438 0063
+
+[Infinite Item Codes (Part 2) - Infinite Fireball Cane]
+3019B3F0 0063
+
+[Infinite Item Codes (Part 2) - Infinite Flame Pajamas]
+3019BAF8 0063
+
+[Infinite Item Codes (Part 2) - Infinite Flared Dress]
+3019BF54 0063
+
+[Infinite Item Codes (Part 2) - Infinite Fur Dress]
+3019BF78 0063
+
+[Infinite Item Codes (Part 2) - Infinite Fur Robe]
+3019C104 0063
+
+[Infinite Item Codes (Part 2) - Infinite Gem Bracelet]
+3019B7E0 0063
+
+[Infinite Item Codes (Part 2) - Infinite Goddess Armor]
+3019BDA4 0063
+
+[Infinite Item Codes (Part 2) - Infinite Goddess Bracelet]
+3019B84C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Hellfire Cane]
+3019B4A4 0063
+
+[Infinite Item Codes (Part 2) - Infinite Holy Bracelet]
+3019B828 0063
+
+[Infinite Item Codes (Part 2) - Infinite Holy Clothes]
+3019BE58 0063
+
+[Infinite Item Codes (Part 2) - Infinite Holy Saucepan]
+3019B678 0063
+
+[Infinite Item Codes (Part 2) - Infinite Ice Cane]
+3019B480 0063
+
+[Infinite Item Codes (Part 2) - Infinite Immortal Robe]
+3019C14C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Iron Armor]
+3019BC60 0063
+
+[Infinite Item Codes (Part 2) - Infinite Iron Bracelet]
+3019B750 0063
+
+[Infinite Item Codes (Part 2) - Infinite Iron Helm]
+3019C224 0063
+
+[Infinite Item Codes (Part 2) - Infinite Iron Shield]
+3019B57C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Jean's Dress]
+3019BFC0 0063
+
+[Infinite Item Codes (Part 2) - Infinite Jewel Gauntlet]
+3019B924 0063
+
+[Infinite Item Codes (Part 2) - Infinite Leather Cap]
+3019C200 0063
+
+[Infinite Item Codes (Part 2) - Infinite Leopard Crest]
+3019B9FC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Light Shield]
+3019B6E4 0063
+
+[Infinite Item Codes (Part 2) - Infinite Lightning Cane]
+3019B45C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Lion's Helmet]
+3019C3D4 0063
+
+[Infinite Item Codes (Part 2) - Infinite Litany Gauntlet]
+3019B900 0063
+
+[Infinite Item Codes (Part 2) - Infinite Litany Robe]
+3019C170 0063
+
+[Infinite Item Codes (Part 2) - Infinite Litanyian's Robe]
+3019C128 0063
+
+[Infinite Item Codes (Part 2) - Infinite Lucia's Clothes]
+3019BB88 0063
+
+[Infinite Item Codes (Part 2) - Infinite Lucia's Clothes (Alt)]
+3019BBAC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Lucia's Hat]
+3019C344 0063
+
+[Infinite Item Codes (Part 2) - Infinite Lunn's Crest]
+3019BA44 0063
+
+[Infinite Item Codes (Part 2) - Infinite Miracle Clothes]
+3019BEA0 0063
+
+[Infinite Item Codes (Part 2) - Infinite Mystra Gauntlet]
+3019B948 0063
+
+[Infinite Item Codes (Part 2) - Infinite Ninja Suit]
+3019C02C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Onyx Armor]
+3019BCF0 0063
+
+[Infinite Item Codes (Part 2) - Infinite Onyx Bracelet]
+3019B804 0063
+
+[Infinite Item Codes (Part 2) - Infinite Onyx Helm]
+3019C2D8 0063
+
+[Infinite Item Codes (Part 2) - Infinite Onyx Shield]
+3019B630 0063
+
+[Infinite Item Codes (Part 2) - Infinite Peasant Clothes]
+3019BA8C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Plate Armor]
+3019BB40 0063
+
+[Infinite Item Codes (Part 2) - Infinite Platinum Armor]
+3019BCA8 0063
+
+[Infinite Item Codes (Part 2) - Infinite Platinum Bracelet]
+3019B7BC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Platinum Gauntlet]
+3019B8DC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Platinum Helm]
+3019C290 0063
+
+[Infinite Item Codes (Part 2) - Infinite Platinum Shield]
+3019B5E8 0063
+
+[Infinite Item Codes (Part 2) - Infinite Pretty Dress]
+3019BF30 0063
+
+[Infinite Item Codes (Part 2) - Infinite Priest's Clothes]
+3019BDEC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Psycho Gauntlet]
+3019B96C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Purity Clothes]
+3019BE10 0063
+
+[Infinite Item Codes (Part 2) - Infinite Ritual Clothes]
+3019BE34 0063
+
+[Infinite Item Codes (Part 2) - Infinite Robe]
+3019C0BC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Safety First]
+3019C1DC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Saint's Clothes]
+3019BEC4 0063
+
+[Infinite Item Codes (Part 2) - Infinite Saucepan Lid]
+3019B534 0063
+
+[Infinite Item Codes (Part 2) - Infinite Seal Gauntlet]
+3019B990 0063
+
+[Infinite Item Codes (Part 2) - Infinite Shaman's Cane]
+3019B4EC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Shaman's Robe]
+3019C1B8 0063
+
+[Infinite Item Codes (Part 2) - Infinite Silk Dress]
+3019BF9C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Silver Armor]
+3019BC84 0063
+
+[Infinite Item Codes (Part 2) - Infinite Silver Bandanna]
+3019C464 0063
+
+[Infinite Item Codes (Part 2) - Infinite Silver Bracelet]
+3019B774 0063
+
+[Infinite Item Codes (Part 2) - Infinite Silver Gauntlet]
+3019B8B8 0063
+
+[Infinite Item Codes (Part 2) - Infinite Silver Helm]
+3019C248 0063
+
+[Infinite Item Codes (Part 2) - Infinite Silver Robe]
+3019C0E0 0063
+
+[Infinite Item Codes (Part 2) - Infinite Silver Shield]
+3019B5A0 0063
+
+[Infinite Item Codes (Part 2) - Infinite Soldier's Armor]
+3019BCCC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Soldier's Helm]
+3019C2B4 0063
+
+[Infinite Item Codes (Part 2) - Infinite Soldier's Shield]
+3019B60C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Steel Bracelet]
+3019B798 0063
+
+[Infinite Item Codes (Part 2) - Infinite Steel Helm]
+3019C26C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Steel Shield]
+3019B5C4 0063
+
+[Infinite Item Codes (Part 2) - Infinite Storm Cane]
+3019B4C8 0063
+
+[Infinite Item Codes (Part 2) - Infinite Swordsmith's Helm]
+3019C2FC 0063
+
+[Infinite Item Codes (Part 2) - Infinite Swordsmith's Shield]
+3019B654 0063
+
+[Infinite Item Codes (Part 2) - Infinite Taka's Crest]
+3019B9D8 0063
+
+[Infinite Item Codes (Part 2) - Infinite Taka's Suit]
+3019C008 0063
+
+[Infinite Item Codes (Part 2) - Infinite Thieve's Cane]
+3019B510 0063
+
+[Infinite Item Codes (Part 2) - Infinite Tiger Crest]
+3019BA20 0063
+
+[Infinite Item Codes (Part 2) - Infinite Tiger Wrap]
+3019C050 0063
+
+[Infinite Item Codes (Part 2) - Infinite Timon's Pajamas]
+3019BB1C 0063
+
+[Infinite Item Codes (Part 2) - Infinite Water Pajamas]
+3019BAD4 0063
+
+[Infinite Item Codes (Part 2) - Infinite Wind Cane]
+3019B414 0063
+
+[Infinite Item Codes (Part 2) - Infinite Wood Shield]
+3019B558 0063
+
+[Infinite Item Codes (Part 2) - Infinite Wrist Gauntlet]
+3019B894 0063
+
+[Infinite Item Codes (Part 3) - Infinite Amulet]
+3019CB90 0063
+
+[Infinite Item Codes (Part 3) - Infinite Angel Ring]
+3019C89C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Anti: spirit Ring]
+3019CA28 0063
+
+[Infinite Item Codes (Part 3) - Infinite Aura Bandanna]
+3019C560 0063
+
+[Infinite Item Codes (Part 3) - Infinite Barrier Ring]
+3019C9E0 0063
+
+[Infinite Item Codes (Part 3) - Infinite Bernie's Crest]
+3019D0C4 0063
+
+[Infinite Item Codes (Part 3) - Infinite Black Dragon Crest]
+3019D1C0 0063
+
+[Infinite Item Codes (Part 3) - Infinite Blue Dragon Crest]
+3019D19C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Chain Crest]
+3019CF38 0063
+
+[Infinite Item Codes (Part 3) - Infinite Charm Bandanna]
+3019C4F4 0063
+
+[Infinite Item Codes (Part 3) - Infinite Charm Crest]
+3019CF14 0063
+
+[Infinite Item Codes (Part 3) - Infinite Chiro's Crest]
+3019D034 0063
+
+[Infinite Item Codes (Part 3) - Infinite Clear Ring]
+3019CBFC 0063
+
+[Infinite Item Codes (Part 3) - Infinite Defense Ring]
+3019C974 0063
+
+[Infinite Item Codes (Part 3) - Infinite Demon Ring]
+3019CC44 0063
+
+[Infinite Item Codes (Part 3) - Infinite Dream Crest]
+3019CF80 0063
+
+[Infinite Item Codes (Part 3) - Infinite Eagle Ring]
+3019C908 0063
+
+[Infinite Item Codes (Part 3) - Infinite Earth Crest]
+3019CE3C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Fantasy Ribbon]
+3019C758 0063
+
+[Infinite Item Codes (Part 3) - Infinite Fire Crest]
+3019CEA8 0063
+
+[Infinite Item Codes (Part 3) - Infinite Force Ring]
+3019C950 0063
+
+[Infinite Item Codes (Part 3) - Infinite Fresh Ring]
+3019CBD8 0063
+
+[Infinite Item Codes (Part 3) - Infinite Gale Crest]
+3019D0A0 0063
+
+[Infinite Item Codes (Part 3) - Infinite Gauss's Necklace]
+3019CC68 0063
+
+[Infinite Item Codes (Part 3) - Infinite Goddess Clip]
+3019C710 0063
+
+[Infinite Item Codes (Part 3) - Infinite Goddess Crest]
+3019D130 0063
+
+[Infinite Item Codes (Part 3) - Infinite Gon: Chan Doll]
+3019CCF8 0063
+
+[Infinite Item Codes (Part 3) - Infinite Grounding Ring]
+3019CA4C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Hairband]
+3019C5CC 0063
+
+[Infinite Item Codes (Part 3) - Infinite Headband]
+3019C77C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Heal Ring]
+3019C8C0 0063
+
+[Infinite Item Codes (Part 3) - Infinite Healing Crest]
+3019CFEC 0063
+
+[Infinite Item Codes (Part 3) - Infinite Hero's Charm]
+3019CD64 0063
+
+[Infinite Item Codes (Part 3) - Infinite Holy Bell Clip]
+3019C6C8 0063
+
+[Infinite Item Codes (Part 3) - Infinite Hunter's Crest]
+3019D058 0063
+
+[Infinite Item Codes (Part 3) - Infinite Iron Clogs]
+3019CD1C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Jeweled Clip]
+3019C638 0063
+
+[Infinite Item Codes (Part 3) - Infinite Lemina's Pendant]
+3019CC8C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Litany Eye Crest]
+3019CFA4 0063
+
+[Infinite Item Codes (Part 3) - Infinite Love Pendant]
+3019CA94 0063
+
+[Infinite Item Codes (Part 3) - Infinite Luck Ring]
+3019C9BC 0063
+
+[Infinite Item Codes (Part 3) - Infinite Lucky Bandanna]
+3019C488 0063
+
+[Infinite Item Codes (Part 3) - Infinite Medallion]
+3019CCD4 0063
+
+[Infinite Item Codes (Part 3) - Infinite Miracle Bandanna]
+3019C584 0063
+
+[Infinite Item Codes (Part 3) - Infinite Money Clip]
+3019C680 0063
+
+[Infinite Item Codes (Part 3) - Infinite Mystere's Mask]
+3019CCB0 0063
+
+[Infinite Item Codes (Part 3) - Infinite Ogre's Crest]
+3019D0E8 0063
+
+[Infinite Item Codes (Part 3) - Infinite Onyx Clip]
+3019C6A4 0063
+
+[Infinite Item Codes (Part 3) - Infinite Phoenix Ring]
+3019CAB8 0063
+
+[Infinite Item Codes (Part 3) - Infinite Pink Ribbon]
+3019C5A8 0063
+
+[Infinite Item Codes (Part 3) - Infinite Plasma Ring]
+3019CA70 0063
+
+[Infinite Item Codes (Part 3) - Infinite Platinum Clip]
+3019C614 0063
+
+[Infinite Item Codes (Part 3) - Infinite Power Crest]
+3019D10C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Prayer Bandanna]
+3019C518 0063
+
+[Infinite Item Codes (Part 3) - Infinite Protection Ring]
+3019CA04 0063
+
+[Infinite Item Codes (Part 3) - Infinite Rain Charm]
+3019CD40 0063
+
+[Infinite Item Codes (Part 3) - Infinite Red Dragon Crest]
+3019D178 0063
+
+[Infinite Item Codes (Part 3) - Infinite Refresh Ring]
+3019CB24 0063
+
+[Infinite Item Codes (Part 3) - Infinite Register Ring]
+3019CB48 0063
+
+[Infinite Item Codes (Part 3) - Infinite Revenge Crest]
+3019CFC8 0063
+
+[Infinite Item Codes (Part 3) - Infinite Seal Crest]
+3019CEF0 0063
+
+[Infinite Item Codes (Part 3) - Infinite Shield Ring]
+3019C92C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Shiro's Crest]
+3019D07C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Silver Clip]
+3019C5F0 0063
+
+[Infinite Item Codes (Part 3) - Infinite Snake Crest]
+3019CF5C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Soldier's Crest]
+3019D010 0063
+
+[Infinite Item Codes (Part 3) - Infinite Soul Bandana]
+3019C4AC 0063
+
+[Infinite Item Codes (Part 3) - Infinite Spirit Amulet]
+3019CB00 0063
+
+[Infinite Item Codes (Part 3) - Infinite Spirit Clip]
+3019C65C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Spirit Eye Bandanna]
+3019C53C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Spiritproof Ring]
+3019C998 0063
+
+[Infinite Item Codes (Part 3) - Infinite Stardust Ring]
+3019C8E4 0063
+
+[Infinite Item Codes (Part 3) - Infinite Talisman]
+3019CBB4 0063
+
+[Infinite Item Codes (Part 3) - Infinite Thunder Crest]
+3019CE60 0063
+
+[Infinite Item Codes (Part 3) - Infinite Tri: Ring]
+3019CC20 0063
+
+[Infinite Item Codes (Part 3) - Infinite Wake Ring]
+3019CB6C 0063
+
+[Infinite Item Codes (Part 3) - Infinite Water Crest]
+3019CE84 0063
+
+[Infinite Item Codes (Part 3) - Infinite White Dragon Crest]
+3019D154 0063
+
+[Infinite Item Codes (Part 3) - Infinite Wind Crest]
+3019CECC 0063
+
+[Infinite Item Codes (Part 3) - Infinite Wind Ring]
+3019CADC 0063
+
+[Jean - 1 Exp To Next Level]
+800843C0 0001
+800843C2 0000
+
+[Jean - Level 99]
+300843B9 0063
+
+[Jean - Max Agility]
+800843D2 03E7
+
+[Jean - Max Attack]
+800843CC 03E7
+
+[Jean - Max Attacks]
+800843CE 000F
+
+[Jean - Max Defense]
+800843D0 03E7
+
+[Jean - Max Exp]
+800843BC 967F
+800843BE 0098
+
+[Jean - Max Luck]
+800843DC 03E7
+
+[Jean - Max MgcDef]
+800843D8 03E7
+
+[Jean - Max Range]
+800843DA 03E7
+
+[Jean - Max Speed]
+800843D4 03E7
+
+[Jean - Max Wisdom]
+800843D6 03E7
+
+[Lemina - 1 Exp To Next Level]
+80084548 0001
+8008454A 0000
+
+[Lemina - Level 99]
+30084541 0063
+
+[Lemina - Max Agility]
+8008455A 03E7
+
+[Lemina - Max Attack]
+80084554 03E7
+
+[Lemina - Max Attacks]
+80084556 000F
+
+[Lemina - Max Defense]
+80084558 03E7
+
+[Lemina - Max Exp]
+80084544 967F
+80084546 0098
+
+[Lemina - Max Luck]
+80084564 03E7
+
+[Lemina - Max MgcDef]
+80084560 03E7
+
+[Lemina - Max Range]
+80084562 03E7
+
+[Lemina - Max Speed]
+8008455C 03E7
+
+[Lemina - Max Wisdom]
+8008455E 03E7
+
+[Leo/Mystere - 1 Exp To Next Level]
+80084484 0001
+80084486 0000
+
+[Leo/Mystere - Level 99]
+3008447D 0063
+
+[Leo/Mystere - Max Agility]
+80084496 03E7
+
+[Leo/Mystere - Max Attack]
+80084490 03E7
+
+[Leo/Mystere - Max Attacks]
+80084492 000F
+
+[Leo/Mystere - Max Defense]
+80084494 03E7
+
+[Leo/Mystere - Max Exp]
+80084480 967F
+80084482 0098
+
+[Leo/Mystere - Max Luck]
+800844A0 03E7
+
+[Leo/Mystere - Max MgcDef]
+8008449C 03E7
+
+[Leo/Mystere - Max Range]
+8008449E 03E7
+
+[Leo/Mystere - Max Speed]
+80084498 03E7
+
+[Leo/Mystere - Max Wisdom]
+8008449A 03E7
+
+[Lucia - 1 Exp To Next Level]
+800846D0 0001
+800846D2 0000
+
+[Lucia - Level 99]
+300846C9 0063
+
+[Lucia - Max Agility]
+800846E2 03E7
+
+[Lucia - Max Attack]
+800846DC 03E7
+
+[Lucia - Max Attacks]
+800846DE 000F
+
+[Lucia - Max Defense]
+800846E0 03E7
+
+[Lucia - Max Exp]
+800846CC 967F
+800846CE 0098
+
+[Lucia - Max Luck]
+800846EC 03E7
+
+[Lucia - Max MgcDef]
+800846E8 03E7
+
+[Lucia - Max Range]
+800846EA 03E7
+
+[Lucia - Max Speed]
+800846E4 03E7
+
+[Lucia - Max Wisdom]
+800846E6 03E7
+
+[Misc. - Can Run Infinitely (Action, Press Circle)]
+D001A6C0 0B88
+8001A6C2 2400
+
+[Misc. - Lucia's Pendant Travels Anywhere (Epilogue)]
+80175B9C FFFF
+80175B9E FFFF
+
+[Misc. - Max Money]
+8008A7BC 967F
+8008A7BE 0098
+
+[Misc. - Walk Thru Walls]
+D008B1B8 0104
+80025C82 1000
+D008B1B8 0104
+80025DCA 1000
+D008B1B8 0101
+80025C82 1040
+D008B1B8 0101
+80025DCA 1040
+
+[Ronfar - 1 Exp To Next Level]
+800842FC 0001
+800842FE 0000
+
+[Ronfar - Level 99]
+300842F5 0063
+
+[Ronfar - Max Agility]
+8008430E 03E7
+
+[Ronfar - Max Attack]
+80084308 03E7
+
+[Ronfar - Max Attacks]
+8008430A 000F
+
+[Ronfar - Max Defense]
+8008430C 03E7
+
+[Ronfar - Max Exp]
+800842F8 967F
+800842FA 0098
+
+[Ronfar - Max Luck]
+80084318 03E7
+
+[Ronfar - Max MgcDef]
+80084314 03E7
+
+[Ronfar - Max Range]
+80084316 03E7
+
+[Ronfar - Max Speed]
+80084310 03E7
+
+[Ronfar - Max Wisdom]
+80084312 03E7

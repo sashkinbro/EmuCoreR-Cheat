@@ -1,0 +1,102 @@
+# Metal Gear Solid (SLPM-86098)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Metal%20Gear%20Solid%20%28Japan%29%20%28Demo%202%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Binding]
+800B5318 0003
+
+[Body Armour]
+800B5308 0003
+
+[Camera (Glitchy)]
+800B5310 0003
+
+[Cardboard Box]
+800B5300 0003
+
+[Diazepam]
+800B531A 0003
+
+[Disk]
+800B5324 0003
+
+[Dog Food]
+800B5314 0003
+
+[FA-MAS With Infinite Bullets]
+800B52D0 000C
+
+[Fin]
+800B530E 0003
+
+[Gasmask]
+800B5306 0003
+
+[Infinite C4s]
+800B52DA 000C
+
+[Infinite Chaff Grenades]
+800B52DE 000C
+
+[Infinite Claymores]
+800B52D8 000C
+
+[Infinite Grenades]
+800B52D2 000C
+
+[Infinite Stun Grenades]
+800B52DC 000C
+
+[Ketchup]
+800B530A 0003
+
+[LV.3 Card]
+800B531E 0003
+
+[Medicine]
+800B5316 0003
+
+[Mine D.]
+800B5322 0003
+
+[Night Vission Goggles]
+800B5302 0003
+
+[NIKITA With Infinite Rockets]
+800B52D4 000C
+
+[Pal Key]
+800B531C 0003
+
+[PSGI Gun With Infinite Bullets]
+800B52E0 000C
+
+[Ration]
+800B5312 0003
+
+[Rope]
+800B5326 0003
+
+[Scarf]
+800B5328 0003
+
+[Socom Gun With Infinite Bullets]
+800B52CE 000C
+
+[Stealth]
+800B530C 0003
+
+[STINGER With Infinite Rockets]
+800B52D6 000C
+
+[Suppr]
+800B532A 0003
+
+[Thermal Goggles]
+800B5304 0003
+
+[Timer Bomb]
+800B5320 0003

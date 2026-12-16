@@ -1,0 +1,27 @@
+# World Cup 98 (SLUS-00644)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/World%20Cup%2098%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Modes Except Penalty Shoot Out - Away Team Scores 20 Goals]
+801F7F54 0014
+
+[All Modes Except Penalty Shoot Out - Home Team Scores 20 Goals]
+801F7F50 0014
+
+[Penalty Shoot Out Only - Away Team Scores 0 Goals]
+801F8C58 0000
+
+[Penalty Shoot Out Only - Away Team Scores 20 Goals]
+801F8C58 0014
+
+[Penalty Shoot Out Only - Classic Cup Mode]
+801F768A 0008
+
+[Penalty Shoot Out Only - Home Team Scores 0 Goals]
+801F8C54 0000
+
+[Penalty Shoot Out Only - Home Team Scores 20 Goals]
+801F8C54 0014

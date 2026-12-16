@@ -1,0 +1,56 @@
+# Biohazard 2 (SLPS-00999)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Biohazard%202%20%28Japan%29%20%28Trial%20Edition%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have 10 Item Slots (Side-Pack)]
+800A4CFC 000A
+
+[Have All Essential Items in Box]
+800A5058 0001
+800A505C 6302
+50000504 0001
+800A5060 6304
+800A5074 630F
+800A5078 0020
+800A507C 0028
+800A5080 0029
+50000504 0001
+800A5084 003E
+
+[Have All Files]
+800A5018 FFFF
+800A501A FFFF
+
+[Have All Maps]
+800A4F16 FFFF
+
+[Infinite HP]
+800A20DA 00C8
+
+[Infinite Items/Ammo]
+50000A04 0000
+300A502D 0063
+
+[Press L2+CIRCLE to Open Box Anywhere]
+E00A0704 0021
+800A4AF8 03AC
+E00A0704 0021
+800A4AFA 8004
+
+[Unlock All Doors]
+800A5026 FFFF
+
+[Rockman NEO Demo - Infinite HP]
+800934E6 00A0
+
+[Rockman NEO Demo - Invincible]
+80093630 0001
+
+[Have Beretta 9mm With Infinite Bullets]
+800A502C 0F02
+
+[Have Shotgun With Infinite Bullets]
+800A5030 0707

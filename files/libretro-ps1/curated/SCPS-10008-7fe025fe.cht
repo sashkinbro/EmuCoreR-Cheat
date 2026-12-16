@@ -1,0 +1,286 @@
+# Arc the Lad (SCPS-10008, SCPS-91004, SCPS-91302)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Arc%20the%20Lad%20%28Japan%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[255 of Artifacts - ?]
+3011986F 00FF
+
+[255 of Artifacts - Anti Hemo-ji]
+30119832 00FF
+
+[255 of Artifacts - Antidote Ring]
+30119855 00FF
+
+[255 of Artifacts - Armor Stone]
+30119862 00FF
+
+[255 of Artifacts - Book Of Flower]
+30119868 00FF
+
+[255 of Artifacts - Bookl of Cravis]
+30119869 00FF
+
+[255 of Artifacts - Confusion Amulet]
+30119861 00FF
+
+[255 of Artifacts - Counter Braclet]
+30119845 00FF
+
+[255 of Artifacts - Deity Fist]
+3011983D 00FF
+
+[255 of Artifacts - Diel's Fang]
+3011984A 00FF
+
+[255 of Artifacts - Elders Charm]
+30119858 00FF
+
+[255 of Artifacts - Fiend Statue]
+3011985D 00FF
+
+[255 of Artifacts - Fire Charm]
+30119830 00FF
+
+[255 of Artifacts - Flays Crest]
+3011986D 00FF
+
+[255 of Artifacts - Goddess Amulet]
+30119848 00FF
+
+[255 of Artifacts - Great Cane]
+30119859 00FF
+
+[255 of Artifacts - Hawk Statue]
+3011985C 00FF
+
+[255 of Artifacts - Healing Charm]
+30119833 00FF
+
+[255 of Artifacts - Hell Scope]
+3011985A 00FF
+
+[255 of Artifacts - Hero Crest]
+3011986E 00FF
+
+[255 of Artifacts - Hit Scroll]
+3011983B 00FF
+
+[255 of Artifacts - Hyper Boots]
+30119843 00FF
+
+[255 of Artifacts - Ice Charm]
+30119831 00FF
+
+[255 of Artifacts - Insonmia Card]
+30119836 00FF
+
+[255 of Artifacts - Jump Boots]
+30119844 00FF
+
+[255 of Artifacts - Junk Braclet]
+30119846 00FF
+
+[255 of Artifacts - Kaiser Glove]
+30119838 00FF
+
+[255 of Artifacts - Kings Image]
+3011985B 00FF
+
+[255 of Artifacts - Magic Card]
+30119835 00FF
+
+[255 of Artifacts - Magic Ring]
+30119853 00FF
+
+[255 of Artifacts - Mirror]
+30119850 00FF
+
+[255 of Artifacts - Monolith Crest]
+3011986B 00FF
+
+[255 of Artifacts - Monster's Fang]
+3011984B 00FF
+
+[255 of Artifacts - Music Book]
+3011986A 00FF
+
+[255 of Artifacts - Necklace]
+3011983F 00FF
+
+[255 of Artifacts - Phantom Gauntlet]
+30119839 00FF
+
+[255 of Artifacts - Phantom Ring]
+30119852 00FF
+
+[255 of Artifacts - Phantom Shield]
+30119856 00FF
+
+[255 of Artifacts - Phantom Sword]
+3011985F 00FF
+
+[255 of Artifacts - Power Gauntlet]
+30119837 00FF
+
+[255 of Artifacts - Power Wrist]
+30119849 00FF
+
+[255 of Artifacts - Prayer Beads]
+30119840 00FF
+
+[255 of Artifacts - Raila's hairpin]
+30119860 00FF
+
+[255 of Artifacts - Romancing Stone 1]
+30119863 00FF
+
+[255 of Artifacts - Romancing Stone 2]
+30119864 00FF
+
+[255 of Artifacts - Romancing Stone 3]
+30119865 00FF
+
+[255 of Artifacts - Romancing Stone 4]
+30119866 00FF
+
+[255 of Artifacts - Rune Ring]
+30119851 00FF
+
+[255 of Artifacts - Sea Breeze Harmony]
+3011984C 00FF
+
+[255 of Artifacts - Senior Bandana]
+30119841 00FF
+
+[255 of Artifacts - Shell]
+3011984D 00FF
+
+[255 of Artifacts - Short Sword]
+3011985E 00FF
+
+[255 of Artifacts - Silk Belt]
+30119834 00FF
+
+[255 of Artifacts - Skill bracelet]
+30119847 00FF
+
+[255 of Artifacts - Sun Hat]
+30119867 00FF
+
+[255 of Artifacts - SunGlasses]
+3011983A 00FF
+
+[255 of Artifacts - Throw Scroll]
+3011983C 00FF
+
+[255 of Artifacts - Toy Ring]
+30119854 00FF
+
+[255 of Artifacts - Tradegy Glasses]
+3011984F 00FF
+
+[255 of Artifacts - Unicorn Horn]
+3011984E 00FF
+
+[255 of Artifacts - Violet necklace]
+3011983E 00FF
+
+[255 of Artifacts - Warrior Charm]
+30119857 00FF
+
+[255 of Artifacts - Whirlwind Bandana]
+30119842 00FF
+
+[255 of Artifacts - Yukari's Crest]
+3011986C 00FF
+
+[255 of Items - Atrophy Ball]
+30119822 00FF
+
+[255 of Items - Attack Tonic]
+30119820 00FF
+
+[255 of Items - Big Bomb]
+3011981C 00FF
+
+[255 of Items - Bitter leaf]
+30119829 00FF
+
+[255 of Items - Blindness Grass]
+30119828 00FF
+
+[255 of Items - Cure-All]
+3011981D 00FF
+
+[255 of Items - Eneryg Fruit]
+30119813 00FF
+
+[255 of Items - Hard Nettle]
+3011982B 00FF
+
+[255 of Items - Herb]
+30119817 00FF
+
+[255 of Items - Life Nut]
+30119825 00FF
+
+[255 of Items - Magic Leaf]
+30119826 00FF
+
+[255 of Items - Magic Sprig]
+30119827 00FF
+
+[255 of Items - Neba Neba]
+30119810 00FF
+
+[255 of Items - Nettle]
+3011982A 00FF
+
+[255 of Items - Palo Nut]
+30119824 00FF
+
+[255 of Items - Paralysis Apple]
+30119814 00FF
+
+[255 of Items - Poision Berry]
+30119818 00FF
+
+[255 of Items - Power Apple]
+30119812 00FF
+
+[255 of Items - Power Jelly]
+30119811 00FF
+
+[255 of Items - Power nut]
+30119823 00FF
+
+[255 of Items - Reco's Grass]
+30119816 00FF
+
+[255 of Items - Revival Tonic]
+3011981F 00FF
+
+[255 of Items - Rue's Satchel]
+30119819 00FF
+
+[255 of Items - Sacred water]
+3011981E 00FF
+
+[255 of Items - Sleep ball]
+30119821 00FF
+
+[255 of Items - Small Bomb]
+3011981B 00FF
+
+[255 of Items - Speed Satchel]
+3011981A 00FF
+
+[255 of Items - Stone]
+30119815 00FF
+
+[255 of Items - Summon Pot]
+3011982C 00FF

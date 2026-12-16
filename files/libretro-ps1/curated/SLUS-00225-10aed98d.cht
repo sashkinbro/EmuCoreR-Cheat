@@ -1,0 +1,19 @@
+# Impact Racing (SLUS-00225)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Impact%20Racing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Debug Mode replaces Password on the Main Menu]
+D012BD24 0002
+3012BD24 0004
+
+[Drive As The Hidden Car Psycho Aka Tallon 4]
+300B9AAC 0005
+
+[Enable Debug mode]
+800A9554 0050
+
+[Never Flash Demo Mode]
+300B8ECC 0000

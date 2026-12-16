@@ -1,0 +1,81 @@
+# Echo Night (SLUS-00820)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Echo%20Night%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max Item Amount - Slot 1]
+801BEBCA 0063
+
+[Max Item Amount - Slot 10]
+801BEC12 0063
+
+[Max Item Amount - Slot 11]
+801BEC1A 0063
+
+[Max Item Amount - Slot 12]
+801BEC22 0063
+
+[Max Item Amount - Slot 13]
+801BEC2A 0063
+
+[Max Item Amount - Slot 14]
+801BEC32 0063
+
+[Max Item Amount - Slot 15]
+801BEC3A 0063
+
+[Max Item Amount - Slot 16]
+801BEC42 0063
+
+[Max Item Amount - Slot 17]
+801BEC4A 0063
+
+[Max Item Amount - Slot 18]
+801BEC52 0063
+
+[Max Item Amount - Slot 19]
+801BEC5A 0063
+
+[Max Item Amount - Slot 2]
+801BEBD2 0063
+
+[Max Item Amount - Slot 20]
+801BEC62 0063
+
+[Max Item Amount - Slot 21]
+801BEC6A 0063
+
+[Max Item Amount - Slot 22]
+801BEC72 0063
+
+[Max Item Amount - Slot 23]
+801BEC7A 0063
+
+[Max Item Amount - Slot 24]
+801BEC82 0063
+
+[Max Item Amount - Slot 25]
+801BEC8A 0063
+
+[Max Item Amount - Slot 3]
+801BEBDA 0063
+
+[Max Item Amount - Slot 4]
+801BEBE2 0063
+
+[Max Item Amount - Slot 5]
+801BEBEA 0063
+
+[Max Item Amount - Slot 6]
+801BEBF2 0063
+
+[Max Item Amount - Slot 7]
+801BEBFA 0063
+
+[Max Item Amount - Slot 8]
+801BEC02 0063
+
+[Max Item Amount - Slot 9]
+801BEC0A 0063

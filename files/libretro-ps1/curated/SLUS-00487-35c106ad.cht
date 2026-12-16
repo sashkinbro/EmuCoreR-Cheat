@@ -1,0 +1,131 @@
+# Test Drive 4 (SLUS-00487)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Test%20Drive%204%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1000 points lead (Championship)]
+D007F1D2 0000
+8007F1D2 03E8
+
+[All cars]
+80064722 0B0A
+80064724 0D0C
+80064726 0F0E
+
+[All reverse tracks]
+80064758 0604
+8006475A 0807
+8006475C 0A09
+
+[Hypermode 120%]
+8005DF48 0002
+
+[Infinite checkpoint time]
+80039828 0000
+8003982A 0000
+
+[LowRider (Press L3)]
+D007F242 FFFD
+3007997E 0003
+
+[PAL2NTSC]
+8006E1DC 0000
+80134BC0 0000
+
+[RC Cars]
+30067384 0001
+
+[Y-Fix]
+8005B134 0000
+8012F318 0000
+
+[3-Axis Camera-Modifier - Change X-Axis (Press L1 & Up/Down Pad 2) (ROM-Version 2.2 or higher required)]
+D007F26A FBEF
+1106F30A 0001
+D007F26A FBBF
+1006F30A 0001
+
+[3-Axis Camera-Modifier - Change Y-Axis (Press R2 & Up/Down Pad 2) (ROM-Version 2.2 or higher required)]
+D007F26A FDEF
+1106F30E 0001
+D007F26A FDBF
+1006F30E 0001
+
+[3-Axis Camera-Modifier - Change Z-Axis (Press L2 & Up/Down Pad 2) (ROM-Version 2.2 or higher required)]
+D007F26A FEEF
+1106F312 0001
+D007F26A FEBF
+1006F312 0001
+
+[Drive Through Cars - Off (Press Select & R1)]
+D007F242 F7FE
+80011C26 1440
+
+[Drive Through Cars - On (Press Select & L1)]
+D007F242 FBFE
+80011C26 1000
+
+[Drive Through Walls - Off (Press Select & Down)]
+D007F242 FFBE
+8001D49E 0641
+
+[Drive Through Walls - On (Press Select & Up)]
+D007F242 FFEE
+8001D49E 1000
+
+[Freeze Traffic, Cops & Opponents - Off (Press Select & Right)]
+D007F242 FFDE
+80011C0A 0C00
+
+[Freeze Traffic, Cops & Opponents - On (Press Select & Left)]
+D007F242 FF7E
+80011C0A 3400
+
+[Hovering - Off (Press Select & R2)]
+D007F242 FDFE
+8001BAAA 0C00
+
+[Hovering - On (Press Select & L2)]
+D007F242 FEFE
+8001BAAA 3400
+
+[Nitro Boost Instead of Horn - Off (Press Select & Circle Pad 2)]
+D007F26A DFFE
+30067395 0000
+
+[Nitro Boost Instead of Horn - On (Press Select & Square Pad 2)]
+D007F26A 7FFE
+30067395 0001
+
+[No Display - On (Press Select & Up Pad 2)]
+D007F26A FFEE
+80011DC8 0000
+80011DCA 0000
+
+[No Jump Over Hilltops - Off (Press Select & Right Pad 2)]
+D007F26A FFDE
+3001BED4 0003
+
+[No Jump Over Hilltops - On (Press Select & Left Pad 2)]
+D007F26A FF7E
+3001BED4 0000
+
+[Onboard Camera Angle-Modifier - Change Angle (Press R1 & Up/Down Pad 2) (ROM-Version 2.2 or higher required)]
+D007F26A F7EF
+11016F54 0020
+D007F26A F7BF
+10016F54 0020
+
+[Onboard Camera Angle-Modifier - Default Onboard Camera (Press Select & R1 Pad 2) (ROM-Version 2.2 or higher required)]
+D007F26A F7FE
+80016F54 0800
+
+[Tiny Cars - Off (Press Select & X Pad 2)]
+D007F26A BFFE
+30067394 0000
+
+[Tiny Cars - On (Press Select & Triangle Pad 2)]
+D007F26A EFFE
+30067394 0001

@@ -1,0 +1,29 @@
+# Monster Farm 2 (SLPS-01906, SLPS-91199)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Monster%20Farm%202%20%28Japan%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Left Side Gattsu Infinite (L2 & Select)]
+D009185E 0101
+801FFCFC 00FF
+
+[Max Money]
+80096F6C E0FF
+80096F6E 05F5
+
+[Max Status]
+800959D0 03E7
+800959D2 03E7
+800959D4 03E7
+800959D6 03E7
+800959D8 03E7
+800959DA 03E7
+800959E0 03E7
+800959E8 03E7
+
+[Have Phoenix]
+80097148 0014
+8009714C 0014

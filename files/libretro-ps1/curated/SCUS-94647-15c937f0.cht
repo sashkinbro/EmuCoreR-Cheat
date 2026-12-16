@@ -1,0 +1,63 @@
+# Disney's Treasure Planet (SCUS-94647)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20Treasure%20Planet%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Level 1 - All Action Signs Collectecd]
+300C49A9 0006
+
+[Level 1 - Max Souvenirs]
+300C49A8 0005
+
+[Level 10 - All Action Signs Collectecd]
+300C4A11 0003
+
+[Level 10 - Infinite Time]
+800EE178 7000
+
+[Level 10 - Max Souvenirs]
+300C4A10 0003
+
+[Level 2 - All Action Signs Collectecd]
+300C49F9 0003
+
+[Level 2 - Max Souvenirs]
+300C49F8 0003
+
+[Level 3 - All Action Signs Collectecd]
+300C49B9 0006
+
+[Level 3 - Max Souvenirs]
+300C49B8 0005
+
+[Level 5 - All Action Signs Collectecd]
+300C49E9 0003
+
+[Level 5 - Infinite Time]
+800EF0D4 7000
+
+[Level 5 - Max Souvenirs]
+300C49E8 0003
+
+[Level 6 - All Action Signs Collectecd]
+300C49D1 0006
+
+[Level 6 - Max Souvenirs]
+300C49D0 0005
+
+[Level 7 - All Action Signs Collectecd]
+300C49F1 0003
+
+[Level 7 - Infinite Time]
+800EE7C4 7000
+
+[Level 7 - Max Souvenirs]
+300C49F0 0003
+
+[Level 8 - All Action Signs Collectecd]
+300C49D9 0006
+
+[Level 8 - Max Souvenirs]
+300C49D8 0005

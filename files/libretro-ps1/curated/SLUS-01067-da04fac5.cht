@@ -1,0 +1,114 @@
+# Deception III - Dark Delusion (SLUS-01067)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Deception%20III%20-%20Dark%20Delusion%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Dreak (Alt)]
+800B8DA4 FFFF
+
+[Instant Reset with No Load Time For Room 1 Ceiling Trap]
+300C0E7E 0002
+
+[Instant Reset with No Load Time For Room 1 Floor Trap]
+300C0D56 0002
+
+[Instant Reset with No Load Time For Room 1 Wall Trap]
+300C0DEA 0002
+
+[Instant Reset with No Load Time For Room 10 Ceiling Trap]
+300C1E1A 0002
+
+[Instant Reset with No Load Time For Room 10 Floor Trap]
+300C1CF2 0002
+
+[Instant Reset with No Load Time For Room 10 Wall Trap]
+300C1D86 0002
+
+[Instant Reset with No Load Time For Room 2 Ceiling Trap]
+300C103A 0002
+
+[Instant Reset with No Load Time For Room 2 Floor Trap]
+300C0F12 0002
+
+[Instant Reset with No Load Time For Room 2 Wall Trap]
+300C0FA6 0002
+
+[Instant Reset with No Load Time For Room 3 Ceiling Trap]
+300C11F6 0002
+
+[Instant Reset with No Load Time For Room 3 Floor Trap]
+300C10CE 0002
+
+[Instant Reset with No Load Time For Room 3 Wall Trap]
+300C1162 0002
+
+[Instant Reset with No Load Time For Room 4 Ceiling Trap]
+300C13B2 0002
+
+[Instant Reset with No Load Time For Room 4 Floor Trap]
+300C128A 0002
+
+[Instant Reset with No Load Time For Room 4 Wall Trap]
+300C131E 0002
+
+[Instant Reset with No Load Time For Room 5 Ceiling Trap]
+300C156E 0002
+
+[Instant Reset with No Load Time For Room 5 Floor Trap]
+300C1446 0002
+
+[Instant Reset with No Load Time For Room 5 Wall Trap]
+300C14DA 0002
+
+[Instant Reset with No Load Time For Room 6 Ceiling Trap]
+300C172A 0002
+
+[Instant Reset with No Load Time For Room 6 Floor Trap]
+300C1602 0002
+
+[Instant Reset with No Load Time For Room 6 Wall Trap]
+300C1696 0002
+
+[Instant Reset with No Load Time For Room 7 Ceiling Trap]
+300C18E6 0002
+
+[Instant Reset with No Load Time For Room 7 Floor Trap]
+300C17BE 0002
+
+[Instant Reset with No Load Time For Room 7 Wall Trap]
+300C1852 0002
+
+[Instant Reset with No Load Time For Room 8 Ceiling Trap]
+300C1AA2 0002
+
+[Instant Reset with No Load Time For Room 8 Floor Trap]
+300C197A 0002
+
+[Instant Reset with No Load Time For Room 8 Wall Trap]
+300C1A0E 0002
+
+[Instant Reset with No Load Time For Room 9 Ceiling Trap]
+300C1C5E 0002
+
+[Instant Reset with No Load Time For Room 9 Floor Trap]
+300C1B36 0002
+
+[Instant Reset with No Load Time For Room 9 Wall Trap]
+300C1BCA 0002
+
+[Expert Mode - Unlock Stages 17-32]
+800C35A2 FFFF
+
+[Expert Mode - Unlock Stages 33-48]
+800C35A4 FFFF
+
+[Expert Mode - Unlock Stages 49-64]
+800C35A6 FFFF
+
+[Expert Mode - Unlock Stages 65-80]
+800C35A8 FFFF
+
+[Expert Mode - Unlock Stages 81-96]
+800C35AA FFFF

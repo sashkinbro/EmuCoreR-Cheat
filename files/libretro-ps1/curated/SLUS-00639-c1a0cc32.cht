@@ -1,0 +1,49 @@
+# Pro Pinball - Timeshock! (SLUS-00639)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Pro%20Pinball%20-%20Timeshock%21%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ball Saver Always OFF]
+800AFC08 0068
+
+[Ball Saver Always ON]
+800AFC08 0852
+
+[Player 1 - Have Score of 8 Billion]
+800BC93C 0800
+800BC93E 2FAF
+
+[Player 1 - Infinite Buy-Ins]
+800BC938 0001
+
+[Player 2 - Have Score of 8 Billion]
+800BCC20 0800
+800BCC22 2FAF
+
+[Player 2 - Infinite Balls]
+800BCC18 0001
+
+[Player 2 - Infinite Buy-Ins]
+800BCC1C 0001
+
+[Player 3 - Have Score of 8 Billion]
+800BCF04 0800
+800BCF06 2FAF
+
+[Player 3 - Infinite Balls]
+800BCEFC 0001
+
+[Player 3 - Infinite Buy-Ins]
+800BCF00 0001
+
+[Player 4 - Have Score of 8 Billion]
+800BD1E8 0800
+800BD1EA 2FAF
+
+[Player 4 - Infinite Balls]
+800BD1E0 0001
+
+[Player 4 - Infinite Buy-Ins]
+800BD1E4 0001

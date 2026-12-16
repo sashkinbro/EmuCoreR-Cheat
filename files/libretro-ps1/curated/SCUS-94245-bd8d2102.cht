@@ -1,0 +1,17 @@
+# NFL Xtreme (SCUS-94245)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NFL%20Xtreme%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Time]
+300AF539 0046
+
+[Press L1 & Select to Reset the Quarter]
+D00AF64C 0104
+300AF539 0046
+
+[Press L2 & Select to End the Quarter]
+D00AF64C 0101
+300AF539 0000

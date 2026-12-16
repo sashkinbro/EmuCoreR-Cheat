@@ -1,0 +1,51 @@
+# X-Men vs. Street Fighter - EX Edition (SLPS-01284)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/X-Men%20vs.%20Street%20Fighter%20-%20EX%20Edition%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Slow Motion]
+800220C8 8526
+
+[Player 1 - 1-Hit Death]
+80042B6C 0001
+
+[Player 1 - 1/3 Energy]
+80042B6C 0030
+
+[Player 1 - 2/3 Energy]
+80042B6C 0060
+
+[Player 1 - Level 1 Power Bar]
+30042B70 0001
+
+[Player 1 - Level 2 Power Bar]
+30042B70 0002
+
+[Player 1 - No Energy]
+80042B6C 0000
+
+[Player 1 - No Power Bar]
+30042B70 0000
+
+[Player 2 - 1-Hit Death]
+80042EB4 0001
+
+[Player 2 - 1/3 Energy]
+80042EB4 0030
+
+[Player 2 - 2/3 Energy]
+80042EB4 0060
+
+[Player 2 - Level 1 Power Bar]
+30042EB8 0001
+
+[Player 2 - Level 2 Power Bar]
+30042EB8 0002
+
+[Player 2 - Level 3 Power Bar]
+30042EB8 0003
+
+[Player 2 - No Power Bar]
+30042EB8 0000

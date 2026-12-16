@@ -1,0 +1,78 @@
+# Legacy of Kain - Soul Reaver (SLUS-00708)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Legacy%20of%20Kain%20-%20Soul%20Reaver%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Almost always able to shift realms (ASM)]
+D00A45DE 1040
+800A45DE 2400
+D00A45F6 1040
+800A45F6 2400
+
+[Always have full energy (ASM)]
+D00A485A 1440
+800A485A 1000
+D00A4B1A 1440
+800A4B1A 1000
+D00A4C0E 1040
+800A4C0E 1000
+D00A4C26 1062
+800A4C26 1000
+D00A4DFA 1040
+800A4DFA 1000
+D00A4E3E 1440
+800A4E3E 1000
+D00A6FD6 1060
+800A6FD6 1000
+
+[Gate Walking(L1+L2=On/R1+R2=Off)]
+D00D1058 0500
+800D5284 87BC
+D00D1058 0500
+800D5286 800A
+D00D1058 0A00
+800D1960 0000
+D00D1058 0A00
+800D1964 0000
+
+[Grab weapons from anywhere (ASM)]
+D00A377A 1040
+800A377A 2400
+
+[Multi-Jump (ASM) 'Hold/Release L1+R1 To Enable/Disable']
+E00D0CC5 0003
+8009A2F4 0090
+E00D0CC5 0003
+8009A2F6 3413
+E00D0CC5 0000
+8009A2F4 0040
+E00D0CC5 0000
+8009A2F6 8FB3
+
+[No altitude loss when gliding (ASM)]
+D00AD214 FFE8
+800AD214 FFFF
+
+[Top Cam (ASM) 'L3/R3 On/Off']
+E00D0CC5 0010
+80016640 0000
+E00D0CC5 0010
+80016642 3403
+E00D0CC5 0020
+80016640 0004
+E00D0CC5 0020
+80016642 8643
+
+[Uncap Game Speed (ASM) 'L3/R3 On/Off']
+E00D0CC5 0010
+80024DFE 2400
+E00D0CC5 0020
+80024DFE AC43
+
+[Wireframe Kain (ASM) 'L1+R1+Up/Down On/Off']
+D00D0CC4 0301
+80025226 2400
+D00D0CC4 0302
+80025226 8D42

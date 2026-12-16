@@ -1,0 +1,673 @@
+# Tomb Raider - The Last Revelation (SLUS-00885)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tomb%20Raider%20-%20The%20Last%20Revelation%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Alexandria - Jumps Go a Helluva Lot Further]
+801BB8D6 00C0
+
+[Alexandria - Jumps Go Further]
+801BB8D6 0040
+
+[Alexandria - Jumps Go Much Further]
+801BB8D6 0080
+
+[Alexandria - Moon Jump]
+D00AA3BA 7FFF
+801B8ED8 FFA0
+
+[All Level - Game Time 00:00:00]
+800A7FC0 0000
+800A7FC2 0000
+
+[All Level - Have Binoculars]
+300AB6BF 00FF
+
+[All Level - Have Crossbow & LaserSight]
+300AB6BB 00FF
+
+[All Level - Have Crowbar]
+300AB6C0 00FF
+
+[All Level - Have Grenade Gun]
+300AB6BC 00FF
+
+[All Level - Have LaserSight]
+300AB6BE 00FF
+
+[All Level - Have Mechanical Scarab Key, Winding Key & Mechanical Scarab (No Pics)]
+300AB6C1 00FF
+
+[All Level - Have Pistol]
+300AB6B8 00FF
+
+[All Level - Have Revolver & LaserSight]
+300AB6BD 00FF
+
+[All Level - Have Shotgun]
+300AB6BA 00FF
+
+[All Level - Have Uzi]
+300AB6B9 00FF
+
+[All Level - Infinite Air (Alternate)]
+800A7FFC 0078
+
+[All Level - Infinite Ammo Explosive Crossbow Ammo]
+800AB6FA FFFF
+
+[All Level - Infinite Ammo Flash Grenade Gun]
+800AB6F4 FFFF
+
+[All Level - Infinite Ammo Normal Crossbow Ammo]
+800AB6F6 FFFF
+
+[All Level - Infinite Ammo Normal Grenade Gun]
+800AB6F0 FFFF
+
+[All Level - Infinite Ammo Poison Crossbow Ammo]
+800AB6F8 FFFF
+
+[All Level - Infinite Ammo Revolver & LaserSight]
+800AB6EA FFFF
+
+[All Level - Infinite Ammo Super Grenade Gun]
+800AB6F2 FFFF
+
+[All Level - Infinite Ammo Uzi]
+800AB6E8 FFFF
+
+[All Level - Infinite Ammo Wideshot Shotgun Ammo]
+800AB6EE FFFF
+
+[All Level - Infinite Flares]
+800AB6E4 FFFF
+
+[Infinite Health (All Levels)]
+80007600 000B
+80007602 3C01
+80007604 8000
+80007606 8C21
+80007608 03E8
+8000760A 3402
+8000760C D96E
+8000760E 0801
+80007610 0022
+80007612 A422
+D006D4CC FC4A
+8006D4C8 1D80
+D006D4CC FC4A
+8006D4CA 0C00
+
+[All Level - Infinite Normal Shotgun Ammo]
+800AB6EC FFFF
+
+[All Level - Infinite Small Medipack]
+800AB6E0 FFFF
+
+[All Level - Monkey Lara]
+D00AB5E0 0004
+800AB5E0 0044
+
+[All Level - Spider Lara]
+800AB5AA 0001
+
+[Angkor Watt - Infinite Health]
+801BB55E 03E8
+
+[Angkor Watt - Jumps Go a Helluva Lot Further]
+801BB55A 00C0
+
+[Angkor Watt - Jumps Go Further]
+801BB55A 0040
+
+[Angkor Watt - Jumps Go Much Further]
+801BB55A 0080
+
+[Angkor Watt - Moon Jump]
+D00AA3BA 7FFF
+801BB55C FFA0
+
+[Burial Chambers - Infinite Health]
+801C3172 03E8
+
+[Burial Chambers - Jumps Go a Helluva Lot Further]
+801C316E 00C0
+
+[Burial Chambers - Jumps Go Further]
+801C316E 0040
+
+[Burial Chambers - Jumps Go Much Further]
+801C316E 0080
+
+[Burial Chambers - Moon Jump]
+D00AA3BA 7FFF
+801C3170 FFA0
+
+[Catacombs - Jumps Go a Helluva Lot Further]
+801CA6AA 00C0
+
+[Catacombs - Jumps Go Further]
+801CA6AA 0040
+
+[Catacombs - Jumps Go Much Further]
+801CA6AA 0080
+
+[Catacombs - Moon Jump]
+D00AA3BA 7FFF
+801CA6AC FFA0
+
+[Chambers Of Tulun - Infinite Health]
+801D0FA6 03E8
+
+[Chambers Of Tulun - Jumps Go a Helluva Lot Further]
+801D0FA2 00C0
+
+[Chambers Of Tulun - Jumps Go Further]
+801D0FA2 0040
+
+[Chambers Of Tulun - Jumps Go Much Further]
+801D0FA2 0080
+
+[Chambers Of Tulun - Moon Jump]
+D00AA3BA 7FFF
+801D0FA4 FFA0
+
+[Citadel - Infinite Health]
+801D9216 03E8
+
+[Citadel - Jumps Go a Helluva Lot Further]
+801D9212 00C0
+
+[Citadel - Jumps Go Further]
+801D9212 0040
+
+[Citadel - Jumps Go Much Further]
+801D9212 0080
+
+[Citadel - Moon Jump]
+D00AA3BA 7FFF
+801D9214 FFA0
+
+[Citadel Gate - Infinite Health]
+801CF9AE 03E8
+
+[Citadel Gate - Jumps Go a Helluva Lot Further]
+801CF9AA 00C0
+
+[Citadel Gate - Jumps Go Further]
+801CF9AA 0040
+
+[Citadel Gate - Jumps Go Much Further]
+801CF9AA 0080
+
+[Citadel Gate - Moon Jump]
+D00AA3BA 7FFF
+801CF9AC FFA0
+
+[City Of The Dead - Infinite Health]
+801CB9C2 03E8
+
+[City Of The Dead - Jumps Go a Helluva Lot Further]
+801CB9BE 00C0
+
+[City Of The Dead - Jumps Go Further]
+801CB9BE 0040
+
+[City Of The Dead - Jumps Go Much Further]
+801CB9BE 0080
+
+[City Of The Dead - Moon Jump]
+D00AA3BA 7FFF
+801CB9C0 FFA0
+
+[Cleopatra's Palaces - Infinite Health]
+801C4D82 03E8
+
+[Cleopatra's Palaces - Jumps Go a Helluva Lot Further]
+801C4D7E 00C0
+
+[Cleopatra's Palaces - Jumps Go Further]
+801C4D7E 0040
+
+[Cleopatra's Palaces - Jumps Go Much Further]
+801C4D7E 0080
+
+[Cleopatra's Palaces - Moon Jump]
+D00AA3BA 7FFF
+801C4D80 FFA0
+
+[Coastal Ruins - Infinite Health]
+801CF27E 03E8
+
+[Coastal Ruins - Jumps Go a Helluva Lot Further]
+801CF27A 00C0
+
+[Coastal Ruins - Jumps Go Further]
+801CF27A 0040
+
+[Coastal Ruins - Jumps Go Much Further]
+801CF27A 0080
+
+[Coastal Ruins - Moon Jump]
+D00AA3BA 7FFF
+801CF27C FFA0
+
+[Desert Railroad - Infinite Health]
+801BB822 03E8
+
+[Desert Railroad - Jumps Go a Helluva Lot Further]
+801BB81E 00C0
+
+[Desert Railroad - Jumps Go Further]
+801BB81E 0040
+
+[Desert Railroad - Jumps Go Much Further]
+801BB81E 0080
+
+[Desert Railroad - Moon Jump]
+D00AA3BA 7FFF
+801BB820 FFA0
+
+[Guardian Of Semerkhet - Infinite Health]
+801AC28E 03E8
+
+[Guardian Of Semerkhet - Jumps Go a Helluva Lot Further]
+801AC28A 00C0
+
+[Guardian Of Semerkhet - Jumps Go Further]
+801AC28A 0040
+
+[Guardian Of Semerkhet - Jumps Go Much Further]
+801AC28A 0080
+
+[Guardian Of Semerkhet - Moon Jump]
+D00AA3BA 7FFF
+801AC28C FFA0
+
+[Hall Of Demetrius - Infinite Health]
+801B624A 03E8
+
+[Hall Of Demetrius - Jumps Go a Helluva Lot Further]
+801B6246 00C0
+
+[Hall Of Demetrius - Jumps Go Further]
+801B6246 0040
+
+[Hall Of Demetrius - Jumps Go Much Further]
+801B6246 0080
+
+[Hall Of Demetrius - Moon Jump]
+D00AA3BA 7FFF
+801B6248 FFA0
+
+[Inside Menkaure's Pyramid - Infinite Health]
+801D66B2 03E8
+
+[Inside Menkaure's Pyramid - Jumps Go a Helluva Lot Further]
+801D66AE 00C0
+
+[Inside Menkaure's Pyramid - Jumps Go Further]
+801D66AE 0040
+
+[Inside Menkaure's Pyramid - Jumps Go Much Further]
+801D66AE 0080
+
+[Inside Menkaure's Pyramid - Moon Jump]
+D00AA3BA 7FFF
+801D66B0 FFA0
+
+[Inside The Great Pyramid - Infinite Health]
+801C8DB2 03E8
+
+[Inside The Great Pyramid - Jumps Go a Helluva Lot Further]
+801C8DAE 00C0
+
+[Inside The Great Pyramid - Jumps Go Further]
+801C8DAE 0040
+
+[Inside The Great Pyramid - Jumps Go Much Further]
+801C8DAE 0080
+
+[Inside The Great Pyramid - Moon Jump]
+D00AA3BA 7FFF
+801C8DB0 FFA0
+
+[Khufu's Queens Pyramids - Infinite Health]
+801D4E3A 03E8
+
+[Khufu's Queens Pyramids - Jumps Go a Helluva Lot Further]
+801D4E36 00C0
+
+[Khufu's Queens Pyramids - Jumps Go Further]
+801D4E36 0040
+
+[Khufu's Queens Pyramids - Jumps Go Much Further]
+801D4E36 0080
+
+[Khufu's Queens Pyramids - Moon Jump]
+D00AA3BA 7FFF
+801D4E38 FFA0
+
+[KV5 - Infinite Health]
+801C26F6 03E8
+
+[KV5 - Jumps Go a Helluva Lot Further]
+801C26F2 00C0
+
+[KV5 - Jumps Go Further]
+801C26F2 0040
+
+[KV5 - Jumps Go Much Further]
+801C26F2 0080
+
+[KV5 - Moon Jump]
+D00AA3BA 7FFF
+801C26F4 FFA0
+
+[Menkaure's Pyramid - Infinite Health]
+801BD7C2 03E8
+
+[Menkaure's Pyramid - Jumps Go a Helluva Lot Further]
+801BD7BE 00C0
+
+[Menkaure's Pyramid - Jumps Go Further]
+801BD7BE 0040
+
+[Menkaure's Pyramid - Jumps Go Much Further]
+801BD7BE 0080
+
+[Menkaure's Pyramid - Moon Jump]
+D00AA3BA 7FFF
+801BD7C0 FFA0
+
+[Pharohs, Temple Of Isis - Infinite Health]
+801CA016 03E8
+
+[Pharohs, Temple Of Isis - Jumps Go a Helluva Lot Further]
+801CA012 00C0
+
+[Pharohs, Temple Of Isis - Jumps Go Further]
+801CA012 0040
+
+[Pharohs, Temple Of Isis - Jumps Go Much Further]
+801CA012 0080
+
+[Pharohs, Temple Of Isis - Moon Jump]
+D00AA3BA 7FFF
+801CA014 FFA0
+
+[Race For The Iris - Infinite Health]
+801C6318 03E8
+
+[Race For The Iris - Jumps Go a Helluva Lot Further]
+801C6314 00C0
+
+[Race For The Iris - Jumps Go Further]
+801C6314 0040
+
+[Race For The Iris - Jumps Go Much Further]
+801C6314 0080
+
+[Race For The Iris - Moon Jump]
+D00AA3BA 7FFF
+801C6316 FFA0
+
+[Sacred Lake - Infinite Health]
+801B3722 03E8
+
+[Sacred Lake - Jumps Go a Helluva Lot Further]
+801B371E 00C0
+
+[Sacred Lake - Jumps Go Further]
+801B371E 0040
+
+[Sacred Lake - Jumps Go Much Further]
+801B371E 0080
+
+[Sacred Lake - Moon Jump]
+D00AA3BA 7FFF
+801B3720 FFA0
+
+[Street Bazaar - Infinite Health]
+801C2D5E 03E8
+
+[Street Bazaar - Jumps Go a Helluva Lot Further]
+801C2D5A 00C0
+
+[Street Bazaar - Jumps Go Further]
+801C2D5A 0040
+
+[Street Bazaar - Jumps Go Much Further]
+801C2D5A 0080
+
+[Street Bazaar - Moon Jump]
+D00AA3BA 7FFF
+801C2D5C FFA0
+
+[Temple Of Horus 2 - Infinite Health]
+801C4C02 03E8
+
+[Temple Of Horus 2 - Jumps Go a Helluva Lot Further]
+801C4BFE 00C0
+
+[Temple Of Horus 2 - Jumps Go Further]
+801C4BFE 0040
+
+[Temple Of Horus 2 - Jumps Go Much Further]
+801C4BFE 0080
+
+[Temple Of Horus 2 - Moon Jump]
+D00AA3BA 7FFF
+801C4C00 FFA0
+
+[Temple Of Horus - Infinite Health]
+801CE0B6 03E8
+
+[Temple Of Horus - Jumps Go a Helluva Lot Further]
+801CE0B2 00C0
+
+[Temple Of Horus - Jumps Go Further]
+801CE0B2 0040
+
+[Temple Of Horus - Jumps Go Much Further]
+801CE0B2 0080
+
+[Temple Of Horus - Moon Jump]
+D00AA3BA 7FFF
+801CE0B4 FFA0
+
+[Temple Of Karnak - Infinite Health]
+801D23D6 03E8
+
+[Temple Of Karnak - Jumps Go a Helluva Lot Further]
+801D23D2 00C0
+
+[Temple Of Karnak - Jumps Go Further]
+801D23D2 0040
+
+[Temple Of Karnak - Jumps Go Much Further]
+801D23D2 0080
+
+[Temple Of Karnak - Moon Jump]
+D00AA3BA 7FFF
+801D23D4 FFA0
+
+[Temple Of Poseidon - Infinite Health]
+801C074A 03E8
+
+[Temple Of Poseidon - Jumps Go a Helluva Lot Further]
+801C0746 00C0
+
+[Temple Of Poseidon - Jumps Go Further]
+801C0746 0040
+
+[Temple Of Poseidon - Jumps Go Much Further]
+801C0746 0080
+
+[Temple Of Poseidon - Moon Jump]
+D00AA3BA 7FFF
+801C0748 FFA0
+
+[The Great Hypostle Hall - Infinite Health]
+801CEFDE 03E8
+
+[The Great Hypostle Hall - Jumps Go a Helluva Lot Further]
+801CEFDA 00C0
+
+[The Great Hypostle Hall - Jumps Go Further]
+801CEFDA 0040
+
+[The Great Hypostle Hall - Jumps Go Much Further]
+801CEFDA 0080
+
+[The Great Hypostle Hall - Moon Jump]
+D00AA3BA 7FFF
+801CEFDC FFA0
+
+[The Great Pyramid - Infinite Health]
+801C502E 03E8
+
+[The Great Pyramid - Jumps Go a Helluva Lot Further]
+801C502A 00C0
+
+[The Great Pyramid - Jumps Go Further]
+801C502A 0040
+
+[The Great Pyramid - Jumps Go Much Further]
+801C502A 0080
+
+[The Great Pyramid - Moon Jump]
+D00AA3BA 7FFF
+801C502C FFA0
+
+[The Lost Library - Infinite Health]
+801DDB5E 03E8
+
+[The Lost Library - Jumps Go a Helluva Lot Further]
+801DDB5A 00C0
+
+[The Lost Library - Jumps Go Further]
+801DDB5A 0040
+
+[The Lost Library - Jumps Go Much Further]
+801DDB5A 0080
+
+[The Lost Library - Moon Jump]
+D00AA3BA 7FFF
+801DDB5C FFA0
+
+[The Mastabas - Infinite Health]
+801D2346 03E8
+
+[The Mastabas - Jumps Go a Helluva Lot Further]
+801D2342 00C0
+
+[The Mastabas - Jumps Go Further]
+801D2342 0040
+
+[The Mastabas - Jumps Go Much Further]
+801D2342 0080
+
+[The Mastabas - Moon Jump]
+D00AA3BA 7FFF
+801D2344 FFA0
+
+[The Sphinx Complex - Infinite Health]
+801C1A26 03E8
+
+[The Sphinx Complex - Jumps Go a Helluva Lot Further]
+801C1A22 00C0
+
+[The Sphinx Complex - Jumps Go Further]
+801C1A22 0040
+
+[The Sphinx Complex - Jumps Go Much Further]
+801C1A22 0080
+
+[The Sphinx Complex - Moon Jump]
+D00AA3BA 7FFF
+801C1A24 FFA0
+
+[Tomb Of Semerkhet - Infinite Health]
+801D3C56 03E8
+
+[Tomb Of Semerkhet - Jumps Go a Helluva Lot Further]
+801D3C52 00C0
+
+[Tomb Of Semerkhet - Jumps Go Further]
+801D3C52 0040
+
+[Tomb Of Semerkhet - Jumps Go Much Further]
+801D3C52 0080
+
+[Tomb Of Semerkhet - Moon Jump]
+D00AA3BA 7FFF
+801D3C54 FFA0
+
+[Tomb Of Seth - Infinite Health]
+801C99FA 03E8
+
+[Tomb Of Seth - Jumps Go a Helluva Lot Further]
+801C99F4 00C0
+
+[Tomb Of Seth - Jumps Go Further]
+801C99F4 0040
+
+[Tomb Of Seth - Jumps Go Much Further]
+801C99F4 0080
+
+[Tomb Of Seth - Moon Jump]
+D00AA3BA 7FFF
+801C99F8 FFA0
+
+[Trenches - Infinite Health]
+801CF992 03E8
+
+[Trenches - Jumps Go a Helluva Lot Further]
+801CF98E 00C0
+
+[Trenches - Jumps Go Further]
+801CF98E 0040
+
+[Trenches - Jumps Go Much Further]
+801CF98E 0080
+
+[Trenches - Moon Jump]
+D00AA3BA 7FFF
+801CF990 FFA0
+
+[Underneath The Sphinx - Infinite Health]
+801CFC7A 03E8
+
+[Underneath The Sphinx - Jumps Go a Helluva Lot Further]
+801CFC76 00C0
+
+[Underneath The Sphinx - Jumps Go Further]
+801CFC76 0040
+
+[Underneath The Sphinx - Jumps Go Much Further]
+801CFC76 0080
+
+[Underneath The Sphinx - Moon Jump]
+D00AA3BA 7FFF
+801CFC78 FFA0
+
+[Valley Of The Kings - Infinite Health]
+801B5246 03E8
+
+[Valley Of The Kings - Jumps Go a Helluva Lot Further]
+801B5242 00C0
+
+[Valley Of The Kings - Jumps Go Further]
+801B5242 0040
+
+[Valley Of The Kings - Jumps Go Much Further]
+801B5242 0080
+
+[Valley Of The Kings - Moon Jump]
+D00AA3BA 7FFF
+801B5244 FFA0

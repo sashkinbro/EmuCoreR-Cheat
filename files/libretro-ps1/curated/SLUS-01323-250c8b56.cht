@@ -1,0 +1,408 @@
+# Armored Core (SLUS-01323)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Armored%20Core%20%28USA%29%20%28Rerelease%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Arm Parts - Have AN-201]
+30031AA2 0001
+
+[Arm Parts - Have AN-25]
+30031AA8 0001
+
+[Arm Parts - Have An-3001]
+30031AA5 0001
+
+[Arm Parts - Have AN-863-B]
+30031AA7 0001
+
+[Arm Parts - Have An-D-7001]
+30031AA4 0001
+
+[Arm Parts - Have An-K1]
+30031AA3 0001
+
+[Arm Parts - Have ANKS-1A46J]
+30031AA6 0001
+
+[Arm Parts - Have AW-30/3]
+30031AAC 0001
+
+[Arm Parts - Have AW-GT2000]
+30031AAA 0001
+
+[Arm Parts - Have Aw-MG25/2]
+30031AA9 0001
+
+[Arm Parts - Have AW-RF105]
+30031AAB 0001
+
+[Arm Parts - Have AW-RF120]
+30031AAD 0001
+
+[Arm Parts - Have AW-S60/2]
+30031AAE 0001
+
+[Arm Parts - Have AW-XC5500]
+30031AAF 0001
+
+[Arm Parts - Have AW-XC65]
+30031AB0 0001
+
+[Booster Parts - Have B-72]
+30031AEF 0001
+
+[Booster Parts - Have B-P320]
+30031AEC 0001
+
+[Booster Parts - Have B-P350]
+30031AED 0001
+
+[Booster Parts - Have B-P351]
+30031AF0 0001
+
+[Booster Parts - Have B-TOO1]
+30031AEE 0001
+
+[Booster Parts - Have B-VR-33]
+30031AF1 0001
+
+[Core Parts - Have XCA-00]
+30031A9E 0001
+
+[Core Parts - Have XCH-01]
+30031AA0 0001
+
+[Core Parts - Have XCL-01]
+30031A9F 0001
+
+[FCS Parts - Have COMDEX-C7]
+30031AD8 0001
+
+[FCS Parts - Have COMDEX-G8]
+30031ADA 0001
+
+[FCS Parts - Have COMDEX-GO]
+30031AD9 0001
+
+[FCS Parts - Have QX-21]
+30031ADB 0001
+
+[FCS Parts - Have QX-9009]
+30031ADF 0001
+
+[FCS Parts - Have QX-AF]
+30031ADC 0001
+
+[FCS Parts - Have TRYX-BOXER]
+30031ADD 0001
+
+[FCS Parts - Have TRYX-QUAD]
+30031ADE 0001
+
+[Generator Parts - Have GBG-10000]
+30031AD7 0001
+
+[Generator Parts - Have GPS-V6]
+30031AD3 0001
+
+[Generator Parts - Have GPS-VVA]
+30031AD2 0001
+
+[Generator Parts - Have GRD-RX5]
+30031AD4 0001
+
+[Generator Parts - Have GRD-RX6]
+30031AD5 0001
+
+[Generator Parts - Have GRD-RX7]
+30031AD6 0001
+
+[Head Pieces - Have HD-01-SRVT]
+30031A94 0001
+
+[Head Pieces - Have HD-06-Radar]
+30031A9A 0001
+
+[Head Pieces - Have HD-08-Dish]
+30031A9C 0001
+
+[Head Pieces - Have HD-2002]
+30031A95 0001
+
+[Head Pieces - Have HD-D-9066]
+30031A98 0001
+
+[Head Pieces - Have HD-Gry-NX]
+30031A99 0001
+
+[Head Pieces - Have HD-One]
+30031A9B 0001
+
+[Head Pieces - Have HD-Redeye]
+30031A97 0001
+
+[Head Pieces - Have HD-X1487]
+30031A96 0001
+
+[Head Pieces - Have HD-Zero]
+30031A9D 0001
+
+[Left & Right Back Weapons - Have RCA-01WE]
+30031B0A 0001
+
+[Left & Right Back Weapons - Have WC-01QL]
+30031B09 0001
+
+[Left & Right Back Weapons - Have WC-CN35]
+30031B03 0001
+
+[Left & Right Back Weapons - Have WC-GN230]
+30031B06 0001
+
+[Left & Right Back Weapons - Have WC-LN350]
+30031B05 0001
+
+[Left & Right Back Weapons - Have WC-ST120]
+30031B04 0001
+
+[Left & Right Back Weapons - Have WC-XC8000]
+30031B08 0001
+
+[Left & Right Back Weapons - Have WC-XP4000]
+30031B07 0001
+
+[Left & Right Back Weapons - Have WM-L201]
+30031AF8 0001
+
+[Left & Right Back Weapons - Have WM-MVG404]
+30031AF6 0001
+
+[Left & Right Back Weapons - Have WM-MVG802]
+30031AF7 0001
+
+[Left & Right Back Weapons - Have WM-P4001]
+30031AFC 0001
+
+[Left & Right Back Weapons - Have WM-PS-2]
+30031AFD 0001
+
+[Left & Right Back Weapons - Have WM-S40/1]
+30031AF2 0001
+
+[Left & Right Back Weapons - Have WM-S40/2]
+30031AF3 0001
+
+[Left & Right Back Weapons - Have WM-S60/4]
+30031AF4 0001
+
+[Left & Right Back Weapons - Have WM-S60/6]
+30031AF5 0001
+
+[Left & Right Back Weapons - Have WM-X10]
+30031AFB 0001
+
+[Left & Right Back Weapons - Have WM-X201]
+30031AF9 0001
+
+[Left & Right Back Weapons - Have WM-X5-AA]
+30031AFA 0001
+
+[Left & Right Back Weapons - Have WR-L24]
+30031B02 0001
+
+[Left & Right Back Weapons - Have WR-M50]
+30031B00 0001
+
+[Left & Right Back Weapons - Have WR-M70]
+30031B01 0001
+
+[Left & Right Back Weapons - Have WR-S100]
+30031AFF 0001
+
+[Left & Right Back Weapons - Have WR-S50]
+30031AFE 0001
+
+[Left Arm Weapons - Have LS-2001]
+30031B23 0001
+
+[Left Arm Weapons - Have LS-200G]
+30031B24 0001
+
+[Left Arm Weapons - Have LS-3303]
+30031B26 0001
+
+[Left Arm Weapons - Have LS-99-MOONLIGHT]
+30031B27 0001
+
+[Leg Parts - Have DUMMY]
+30031AB8 0001
+
+[Leg Parts - Have DUMMY (Alt)]
+30031ABA 0001
+
+[Leg Parts - Have DUMMY (Alt 2)]
+30031ABD 0001
+
+[Leg Parts - Have DUMMY (Alt 3)]
+30031AC0 0001
+
+[Leg Parts - Have DUMMY (Alt 4)]
+30031AC5 0001
+
+[Leg Parts - Have DUMMY (Alt 5)]
+30031AC9 0001
+
+[Leg Parts - Have DUMMY (Alt 6)]
+30031ACA 0001
+
+[Leg Parts - Have DUMMY (Alt 7)]
+30031ACE 0001
+
+[Leg Parts - Have LB-1000-P]
+30031AC3 0001
+
+[Leg Parts - Have LB-4303]
+30031AC2 0001
+
+[Leg Parts - Have LB-4400]
+30031ABF 0001
+
+[Leg Parts - Have LB-4401]
+30031AC1 0001
+
+[Leg Parts - Have LBKS-2B45A]
+30031AC4 0001
+
+[Leg Parts - Have LC-HTP-AAA]
+30031ACF 0001
+
+[Leg Parts - Have LC-MOS18]
+30031ACC 0001
+
+[Leg Parts - Have LC-MOS4545]
+30031AD0 0001
+
+[Leg Parts - Have LC-UKI60]
+30031ACD 0001
+
+[Leg Parts - Have LF-205-SF]
+30031AC6 0001
+
+[Leg Parts - Have LF-DEX-1]
+30031AC8 0001
+
+[Leg Parts - Have LFH-X3]
+30031AC7 0001
+
+[Leg Parts - Have LFH-X5X]
+30031ACB 0001
+
+[Leg Parts - Have LN-1001-PX-0]
+30031AB4 0001
+
+[Leg Parts - Have LN-1001B]
+30031AB7 0001
+
+[Leg Parts - Have LN-3001]
+30031AB3 0001
+
+[Leg Parts - Have LN-3001C]
+30031AB9 0001
+
+[Leg Parts - Have LN-501]
+30031AB5 0001
+
+[Leg Parts - Have LN-502]
+30031ABB 0001
+
+[Leg Parts - Have LN-D-8000R]
+30031ABC 0001
+
+[Leg Parts - Have LN-SSVR]
+30031AB6 0001
+
+[Leg Parts - Have LN-SSVT]
+30031AB2 0001
+
+[Leg Parts - Have LNKS-1B46J]
+30031ABE 0001
+
+[Optional Parts - Have SP-ABS]
+30031AE3 0001
+
+[Optional Parts - Have SP-AXL]
+30031AE6 0001
+
+[Optional Parts - Have SP-CND-K]
+30031AE5 0001
+
+[Optional Parts - Have SP-E+]
+30031AEA 0001
+
+[Optional Parts - Have SP-EH]
+30031AE9 0001
+
+[Optional Parts - Have SP-JAM]
+30031AE1 0001
+
+[Optional Parts - Have SP-M/AUTO]
+30031AE2 0001
+
+[Optional Parts - Have SP-MAW]
+30031AE0 0001
+
+[Optional Parts - Have SP-S/SCR]
+30031AE7 0001
+
+[Optional Parts - Have SP-SAP]
+30031AE4 0001
+
+[Optional Parts - HaveSP-E/SCR]
+30031AE8 0001
+
+[Right Arm Weapons - Have WF-RF/P]
+30031B1A 0001
+
+[Right Arm Weapons - Have WG-1-KARASAWA]
+30031B22 0001
+
+[Right Arm Weapons - Have WG-AR1000]
+30031B17 0001
+
+[Right Arm Weapons - Have WG-B2120]
+30031B1D 0001
+
+[Right Arm Weapons - Have WG-B2180]
+30031B1E 0001
+
+[Right Arm Weapons - Have WG-FG99]
+30031B1C 0001
+
+[Right Arm Weapons - Have WG-HG235]
+30031B18 0001
+
+[Right Arm Weapons - Have WG-HG512]
+30031B1B 0001
+
+[Right Arm Weapons - Have WG-MG500]
+30031B16 0001
+
+[Right Arm Weapons - Have WG-MGA1]
+30031B15 0001
+
+[Right Arm Weapons - Have WG-RF/5]
+30031B19 0001
+
+[Right Arm Weapons - Have WG-RF35]
+30031B14 0001
+
+[Right Arm Weapons - Have WG-XC4]
+30031B21 0001
+
+[Right Arm Weapons - Have WG-XP1000]
+30031B1F 0001
+
+[Right Arm Weapons - Have WG-XP2000]
+30031B20 0001

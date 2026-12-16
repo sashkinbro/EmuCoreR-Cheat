@@ -1,0 +1,19 @@
+# Judge Dredd (SLUS-00630)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Judge%20Dredd%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Lives]
+300DA9A0 0003
+
+[Infinite Standard Ammo]
+300DA9A1 0008
+
+[Infinite Time To Enter Your Name]
+301E3258 00FF
+
+[Player 1 - Have Score of 1 Million]
+800DA974 CA00
+800DA976 3B9A

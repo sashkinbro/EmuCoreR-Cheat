@@ -1,0 +1,45 @@
+# Tecmo's Deception - Invitation to Darkness (SLUS-00340)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tecmo%27s%20Deception%20-%20Invitation%20to%20Darkness%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Souls to Make Monsters - Infinite ALien & Soldier]
+8009F64E FFFF
+
+[Infinite Souls to Make Monsters - Infinite Archer & Pirate]
+8009F650 FFFF
+
+[Infinite Souls to Make Monsters - Infinite Black Orbs]
+8009F684 0063
+
+[Infinite Souls to Make Monsters - Infinite Carpenter & Bomb Pro]
+8009F656 FFFF
+
+[Infinite Souls to Make Monsters - Infinite Cavalier & Digger]
+8009F64A FFFF
+
+[Infinite Souls to Make Monsters - Infinite Cleric & Psychic]
+8009F640 FFFF
+
+[Infinite Souls to Make Monsters - Infinite General & Messenger]
+8009F648 FFFF
+
+[Infinite Souls to Make Monsters - Infinite Hunter & Fatemaker]
+8009F64C FFFF
+
+[Infinite Souls to Make Monsters - Infinite Merchant]
+8009F652 FF00
+
+[Infinite Souls to Make Monsters - Infinite Ninja]
+8009F654 FF00
+
+[Infinite Souls to Make Monsters - Infinite Sorcerer]
+8009F658 00FF
+
+[Infinite Souls to Make Monsters - Infinite Trap Pro & Magic Doll]
+8009F644 FFFF
+
+[Infinite Souls to Make Monsters - Infinite Witch]
+8009F646 00FF

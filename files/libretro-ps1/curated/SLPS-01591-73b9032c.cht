@@ -1,0 +1,21 @@
+# Destrega (SLPS-01591)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Destrega%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Computer K.O. (Press L2)]
+D00BF860 0001
+800C90C8 0000
+D00BF862 0001
+800C8EEC 0000
+
+[Cut Demo (Story Mode) (Press Start)]
+800E2B30 0001
+
+[P2 Infinite Life]
+800C90C8 00C8
+
+[P2 Infinite Magic]
+800C90CA 0708

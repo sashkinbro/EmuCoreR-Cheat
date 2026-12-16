@@ -1,0 +1,63 @@
+# NBA ShootOut 98 (SCUS-94171)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NBA%20ShootOut%2098%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Max 3PT]
+30010576 0064
+
+[Character Creation - Max BAL]
+3001056B 0064
+
+[Character Creation - Max BLK]
+30010572 0064
+
+[Character Creation - Max CLU]
+30010577 0064
+
+[Character Creation - Max DEF]
+3001056D 0064
+
+[Character Creation - Max DNK]
+30010574 0064
+
+[Character Creation - Max DRB]
+30010571 0064
+
+[Character Creation - Max FTH]
+30010575 0064
+
+[Character Creation - Max HOK]
+30010578 0064
+
+[Character Creation - Max INS]
+30010569 0064
+
+[Character Creation - Max LAY]
+30010579 0064
+
+[Character Creation - Max OFF]
+3001056E 0064
+
+[Character Creation - Max ORB]
+30010570 0064
+
+[Character Creation - Max OUT]
+3001056A 0064
+
+[Character Creation - Max OVR]
+8001057A 0064
+
+[Character Creation - Max PAS]
+3001056F 0064
+
+[Character Creation - Max SPD]
+3001056C 0064
+
+[Character Creation - Max STA]
+30010568 0064
+
+[Character Creation - Max STL]
+30010573 0064

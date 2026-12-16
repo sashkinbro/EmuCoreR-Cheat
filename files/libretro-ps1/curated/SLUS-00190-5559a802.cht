@@ -1,0 +1,37 @@
+# Oddworld - Abe's Oddysee (SLUS-00190)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Oddworld%20-%20Abe%27s%20Oddysee%20%28USA%29%20%28Rev%202%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 2 disc.
+
+[Press L1+Triangle to Save Mudokons On The Spot]
+8004DED8 1D80
+8004DEDA 0C00
+80007600 0000
+80007602 80A2
+80007604 004B
+80007606 3403
+80007608 0007
+8000760A 1443
+8000760C 00F4
+8000760E 80A2
+80007610 0004
+80007612 3403
+80007614 0004
+80007616 1443
+80007618 0001
+8000761A 3403
+8000761C 00AC
+8000761E ACA3
+80007620 002C
+80007622 3403
+80007624 00F4
+80007626 A0A3
+80007628 000C
+8000762A 8CA2
+8000762C 0014
+8000762E 8C42
+80007630 0008
+80007632 03E0

@@ -1,0 +1,17 @@
+# Tom Clancy's Rainbow Six - Lone Wolf (SLUS-01473)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tom%20Clancy%27s%20Rainbow%20Six%20-%20Lone%20Wolf%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Invincibility (ASM)]
+800C11C6 1000
+800C0E9A 1000
+800C6196 1000
+
+[One Hit Kills (ASM)]
+800C0406 1400
+
+[Open Doors with No Delay (ASM)]
+80043212 1400

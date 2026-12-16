@@ -1,0 +1,65 @@
+# Soul Edge (SLPS-00555)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Soul%20Edge%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Extras + Bonus]
+8009987E FFFF
+300A078B 000E
+800A078C 1110
+800A078E 1412
+800A0790 1615
+800A0792 1918
+50000A02 0000
+300E6D40 00FF
+50000A02 0000
+300E7680 00FF
+800E77CC 0017
+
+[Player 1 - 25% Health]
+D00C33AA 00F0
+800C33AA 003C
+
+[Player 1 - 50% Health]
+D00C33AA 00F0
+800C33AA 0078
+
+[Player 1 - 75% Health]
+D00C33AA 00F0
+800C33AA 00B4
+
+[Player 1 - Low Health]
+D00C33AA 00F0
+800C33AA 0001
+
+[Player 1 - No Health]
+800C33AA 0000
+
+[Player 1 - No Weapon]
+800BCD04 0000
+800BCD26 0000
+
+[Player 2 - 25% Health]
+D00C62E2 00F0
+800C62E2 003C
+
+[Player 2 - 50% Health]
+D00C62E2 00F0
+800C62E2 0078
+
+[Player 2 - 75% Health]
+D00C62E2 00F0
+800C62E2 00B4
+
+[Player 2 - Infinite Health]
+800C62E2 00F0
+
+[Player 2 - Low Health]
+D00C62E2 00F0
+800C2EF2 0001
+
+[Player 2 - No Weapon]
+800BFC3C 0000
+800BFC5E 0000

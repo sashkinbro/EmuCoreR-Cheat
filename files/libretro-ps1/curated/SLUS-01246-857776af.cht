@@ -1,0 +1,20 @@
+# LEGO Island 2 - The Brickster's Revenge (SLUS-01246)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/LEGO%20Island%202%20-%20The%20Brickster%27s%20Revenge%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Skip Intro Movie]
+800A006A 2400
+
+[Skip Lego Software Movie]
+800A0032 2400
+
+[Skip Movies]
+80064FD8 0008
+80064FDA 03E0
+80064FDE 2400
+
+[Skip Silicon Dreams Movie]
+800A004E 2400

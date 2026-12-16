@@ -1,0 +1,19 @@
+# Raiden Project, The (SCUS-94402)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Raiden%20Project%2C%20The%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[True TATE mode in Raiden Project]
+80050BAC 0003
+
+[Raiden 1 - Invincibility]
+D001D6B0 75B4
+8001D69A 3402
+
+[Raiden 2 - Invincibility]
+D00469B8 1A73
+80046866 3402
+D0046C20 1B0B
+80046AD6 3402

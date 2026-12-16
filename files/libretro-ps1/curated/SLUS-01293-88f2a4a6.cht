@@ -1,0 +1,25 @@
+# Hot Wheels - Extreme Racing (SLUS-01293)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Hot%20Wheels%20-%20Extreme%20Racing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cheat Menu Unlocked]
+30066485 0001
+
+[Cheats Don't Disable Saving]
+30066427 0000
+
+[Clear Display During Races]
+300E66F8 0001
+300E674A 0000
+
+[Skull Cheat On]
+30066421 0001
+
+[Unlimited Gears Cheat On]
+30066484 0001
+
+[Version Info Showing]
+3006561A 0001

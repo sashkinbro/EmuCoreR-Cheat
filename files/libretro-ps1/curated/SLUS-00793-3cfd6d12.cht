@@ -1,0 +1,217 @@
+# Marvel Super Heroes vs. Street Fighter (SLUS-00793)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Marvel%20Super%20Heroes%20vs.%20Street%20Fighter%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Attacks Hurt P1]
+80045760 8007
+80045762 3C11
+80045768 0B50
+8004576A 3631
+
+[All Attacks Hurt P2]
+80045760 8007
+80045762 3C11
+80045768 0F10
+8004576A 3631
+
+[Captain America Always Has Shield P1]
+D0070B9E 0004
+80070E8C 0000
+
+[Captain America Always Has Shield P2]
+D0070F5E 0004
+8007124C 0000
+
+[Captain America's Super Shield P1]
+80074364 0000
+
+[Captain America's Super Shield P2]
+80074294 0000
+
+[Captain America/U.S. Agent Has Automatic Shield]
+80070E8C 000F
+
+[Disable Background]
+800702BC 0000
+
+[Hit Anywhere (Both Players)]
+80038462 2400
+800384E2 2400
+
+[Infinite Health P2]
+800707B6 0090
+80071164 0090
+
+[Infinite Time]
+30070782 0063
+
+[Max Score P2]
+800711A2 E0FF
+800711A4 05F5
+
+[Never Get Dizzed P1]
+80070C14 4000
+
+[Never Get Dizzed P2]
+80070FD4 4000
+
+[No Health P1]
+800707B2 0000
+80070DA4 0000
+
+[P1 & Partner Are Hyper]
+80070B8A 0001
+8007134A 0001
+
+[P1 25% Energy]
+D00707B2 0090
+800707B2 0024
+D0070DA4 0090
+80070DA4 0024
+
+[P1 50% Energy]
+D00707B2 0090
+800707B2 0048
+D0070DA4 0090
+80070DA4 0048
+
+[P1 75% Energy]
+D00707B2 0090
+800707B2 006C
+D0070DA4 0090
+80070DA4 006C
+
+[P1 Can Do Mid-Air Moves]
+30070C01 0000
+
+[P1 Every Hit Is A Combo]
+80070BEC 0000
+
+[P1 Has No Projectiles]
+80070AB4 0000
+80070AB6 0000
+
+[P1 Is Paralyzed]
+D0027D60 0100
+80070770 0000
+
+[P1 Max Combo Meter]
+80070DA8 0603
+
+[P1 No Combo Meter]
+80070DA8 0000
+
+[P1 Partner-Cyber-Akuma]
+800707EC 0026
+
+[P1's Partner Always Does Team Super]
+8007151A 0004
+
+[P2 & Partner Are Hyper]
+80070F4A 0001
+80071702 0001
+
+[P2 25% Energy]
+D00707B6 0090
+800707B6 0024
+D0071164 0090
+80071164 0024
+
+[P2 50% Energy]
+D00707B6 0090
+800707B6 0048
+D0071164 0090
+80071164 0048
+
+[P2 75% Energy]
+D00707B6 0090
+800707B6 006C
+D0071164 0090
+80071164 006C
+
+[P2 Can Do Mid-Air Moves]
+30070FC1 0000
+
+[P2 Is Paralyzed]
+D0027D60 0100
+80070772 0000
+
+[P2 Max Combo Meter]
+80071168 0603
+
+[P2 No Combo Meter]
+80071168 0000
+
+[P2 Partner-Cyber-Akuma]
+800707F0 0026
+
+[P2's Partner Always Does Team Super]
+800718D2 0004
+
+[Play as Apocalypse]
+80071B18 0006
+
+[Play as Cyber-Akuma]
+80071B18 0005
+
+[Players Can Choose 2 of The Same Character]
+D0097618 07EA
+800975BA 1000
+
+[Press L1 To Repeat Special Moves]
+D0027D60 0001
+80070B58 0000
+
+[Rapid Attacks P1]
+80070C18 0000
+
+[Rapid Attacks P2]
+80070FD8 0000
+
+[Semi-Fatal To Fatal Taunts]
+D0027D64 0100
+80071164 0000
+D0027D64 0100
+8007191C 0000
+
+[Shortcut Enabled]
+30025070 0001
+
+[Shuma Gorath has Infinite Chaos Dimension P1]
+D0070B9E 000A
+30070E92 00FF
+
+[Shuma Gorath has Infinite Chaos Dimension P2]
+D0070F5E 000A
+30071252 00FF
+
+[Shuma Gorath's Infinite Chaos Split P1]
+D0070B9E 000A
+80071252 0256
+
+[Shuma Gorath's Infinite Chaos Split P2]
+D0070F5E 000A
+8007125C 0256
+
+[Special Meter Refills]
+300250F6 0001
+
+[Tag Team Mode Enabled]
+300250C7 0000
+
+[Wolverine's Infinite Berserker Mode P1]
+D0070B9E 0008
+30070E92 00FF
+
+[Wolverine's Infinite Berserker Mode P2]
+D0070F5E 0008
+30071252 00FF
+
+[Zangief's Final Atomic Buster at Full Power P1]
+80070E88 0F00
+
+[Zangief's Final Atomic Buster at Full Power P2]
+80071248 0F00

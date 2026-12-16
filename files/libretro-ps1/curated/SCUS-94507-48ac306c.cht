@@ -1,0 +1,24 @@
+# MLB Pennant Race (SCUS-94507)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/MLB%20Pennant%20Race%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Max Arm]
+800B473C 00FF
+
+[Character Creation - Max Control]
+800B4740 00FF
+
+[Character Creation - Max Glove]
+800B474C 00FF
+
+[Character Creation - Max Leap]
+800B4750 00FF
+
+[Character Creation - Max Speed]
+800B4748 00FF
+
+[Character Creation - Max Stamina]
+800B4744 00FF

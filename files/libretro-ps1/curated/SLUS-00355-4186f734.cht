@@ -1,0 +1,288 @@
+# Duke Nukem - Total Meltdown (SLUS-00355)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Duke%20Nukem%20-%20Total%20Meltdown%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Force Cooperative Play Game Type In Multiplayer Menu]
+300B5328 0001
+
+[Force Multiplayer Menu]
+800B58D8 0258
+
+[Hold Triangle To Moon Jump]
+E00B522F 00EF
+800EC8FC F424
+E00B522F 00EF
+800EC8FE FFFF
+
+[Infinite Oxygen (Underwater)]
+800EC96C 0186
+
+[Invincibility On]
+300B52BC 00FF
+
+[Butt Kicking Zone - Quirk of Fate]
+C0142116 0000
+80142116 03E7
+
+[L.A. Meltdown - Death Row]
+C01570FA 0000
+801570FA 03E7
+
+[L.A. Meltdown - Hollywood Holocaust]
+C014B4E6 0000
+8014B4E6 03E7
+
+[L.A. Meltdown - Launch Facility (Secret Level)]
+C014A432 0000
+8014A432 03E7
+
+[L.A. Meltdown - Red Light District]
+C014B7E2 0000
+8014B7E2 03E7
+
+[L.A. Meltdown - The Abyss]
+C0159892 0000
+80159892 03E7
+
+[L.A. Meltdown - Toxic Dump]
+C015C91E 0000
+8015C91E 03E7
+
+[Lunar Apocalypse - Fusion Station]
+C01540EE 0000
+801540EE 03E7
+
+[Lunar Apocalypse - Incubator]
+C0148D42 0000
+80148D42 03E7
+
+[Lunar Apocalypse - Lunar Reactor]
+C0155F1A 0000
+80155F1A 03E7
+
+[Lunar Apocalypse - Occupied Territory]
+C014384E 0000
+8014384E 03E7
+
+[Lunar Apocalypse - Overlord]
+C014407A 0000
+8014407A 03E7
+
+[Lunar Apocalypse - Spaceport]
+C014BACA 0000
+8014BACA 03E7
+
+[Lunar Apocalypse - Tiberius Station]
+C014E12E 0000
+8014E12E 03E7
+
+[Lunar Apocalypse - Warp Factor]
+C0158C72 0000
+80158C72 03E7
+
+[Plug In Pray - Alien Rendezvous]
+C014F98A 0000
+80150282 03E7
+
+[Plug In Pray - Duke Royal]
+C015972E 0000
+8015972E 03E7
+
+[Plug In Pray - Faces of Death]
+C014260E 0000
+8014260E 03E7
+
+[Plug In Pray - Gates Motel]
+C016A49E 0000
+8016A49E 03E7
+
+[Plug In Pray - Nightmare Zone]
+C015FCEA 0000
+8015FCEA 03E7
+
+[Plug In Pray - Trackside Tragedy]
+C015ED32 0000
+8015ED32 03E7
+
+[Shrapnel City - Bank Roll]
+C014BDF6 0000
+8014BDF6 03E7
+
+[Shrapnel City - Fahrenheit]
+C0143B32 0000
+80143B32 03E7
+
+[Shrapnel City - Flood Zone]
+C0147836 0000
+80147836 03E7
+
+[Shrapnel City - Hotel Hell]
+C0150116 0000
+80150116 03E7
+
+[Shrapnel City - L.A. Rumble]
+C01457CA 0000
+801457CA 03E7
+
+[Shrapnel City - Movie Set]
+C01435CA 0000
+801435CA 03E7
+
+[Shrapnel City - Rabid Transit]
+C014545A 0000
+8014545A 03E7
+
+[Shrapnel City - Raw Meat]
+C014D83A 0000
+8014D83A 03E7
+
+[Shrapnel City - Stadium]
+C013434E 0000
+8013434E 03E7
+
+[Start New Game On Level - Alien Rendezvous]
+800B53E0 0003
+800B53EC 0004
+
+[Start New Game On Level - Bank Roll]
+800B53E0 0002
+800B53EC 0001
+
+[Start New Game On Level - Dark Side]
+800B53E0 0001
+800B53EC 0007
+
+[Start New Game On Level - Death Row]
+800B53E0 0000
+800B53EC 0002
+
+[Start New Game On Level - Duke Royal]
+800B53E0 0003
+800B53EC 0003
+
+[Start New Game On Level - Faces of Death]
+800B53E0 0003
+800B53EC 0006
+
+[Start New Game On Level - Fahrenheit]
+800B53E0 0002
+800B53EC 0006
+
+[Start New Game On Level - Flood Zone]
+800B53E0 0002
+800B53EC 0002
+
+[Start New Game On Level - Freeway (Secret Level)]
+800B53E0 0002
+800B53EC 000A
+
+[Start New Game On Level - Fusion Station]
+800B53E0 0001
+800B53EC 0003
+
+[Start New Game On Level - Gates Motel]
+800B53E0 0003
+800B53EC 0002
+
+[Start New Game On Level - Hollywood Holocaust]
+800B53E0 0000
+800B53EC 0000
+
+[Start New Game On Level - Hotel Hell]
+800B53E0 0002
+800B53EC 0007
+
+[Start New Game On Level - Incubator]
+800B53E0 0001
+800B53EC 0001
+
+[Start New Game On Level - L.A. Rumble]
+800B53E0 0002
+800B53EC 0003
+
+[Start New Game On Level - Launch Facility (Secret Level)]
+800B53E0 0000
+800B53EC 0005
+
+[Start New Game On Level - Lunar Reactor]
+800B53E0 0001
+800B53EC 0006
+
+[Start New Game On Level - Lunatic Fringe (Secret Level)]
+800B53E0 0001
+800B53EC 000A
+
+[Start New Game On Level - Ministry of Fear]
+800B53E0 0003
+800B53EC 0005
+
+[Start New Game On Level - Movie Set]
+800B53E0 0002
+800B53EC 0004
+
+[Start New Game On Level - Nightmare Zone]
+800B53E0 0003
+800B53EC 0000
+
+[Start New Game On Level - Occupied Territory]
+800B53E0 0001
+800B53EC 0004
+
+[Start New Game On Level - Overlord]
+800B53E0 0001
+800B53EC 0008
+
+[Start New Game On Level - Quirk of Fate]
+800B53E0 0004
+800B53EC 0000
+
+[Start New Game On Level - Rabid Transit]
+800B53E0 0002
+800B53EC 0005
+
+[Start New Game On Level - Raw Meat]
+800B53E0 0002
+800B53EC 0000
+
+[Start New Game On Level - Red Light District]
+800B53E0 0000
+800B53EC 0001
+
+[Start New Game On Level - Spaceport]
+800B53E0 0001
+800B53EC 0000
+
+[Start New Game On Level - Spin Cycle (Secret Level)]
+800B53E0 0001
+800B53EC 0009
+
+[Start New Game On Level - Stadium]
+800B53E0 0002
+800B53EC 0008
+
+[Start New Game On Level - The Abyss]
+800B53E0 0000
+800B53EC 0004
+
+[Start New Game On Level - Tiberius Station]
+800B53E0 0001
+800B53EC 0005
+
+[Start New Game On Level - Tier Drops (Secret Level)]
+800B53E0 0002
+800B53EC 0009
+
+[Start New Game On Level - Toxic Dump]
+800B53E0 0000
+800B53EC 0003
+
+[Start New Game On Level - Trackside Tragedy]
+800B53E0 0003
+800B53EC 0001
+
+[Start New Game On Level - Warp Factor]
+800B53E0 0001
+800B53EC 0002

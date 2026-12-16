@@ -1,0 +1,20 @@
+# Excalibur 2555 A.D. (SLUS-00541)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Excalibur%202555%20A.D.%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Press L1+R2 For Test Menu (in-game)]
+80020ED4 8638
+D0072E74 0600
+80020ED4 6A7A
+
+[Skip Movies]
+8001D3B8 0008
+8001D3BA 03E0
+8001D3BE 2400
+
+[View Ending (press L1+L2+R1+R2 in-game)]
+D0072E74 0F00
+3007305C 0004

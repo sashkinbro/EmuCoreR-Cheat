@@ -1,0 +1,66 @@
+# Space Griffon VF-9 (SLUS-00153)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Space%20Griffon%20VF-9%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Item - Have Magnet Key]
+301E0069 0001
+
+[Item - Have Cable]
+301E0073 0001
+
+[Item - Have Card]
+301E0066 0001
+
+[Item - Have Card (Alt)]
+301E006B 0001
+
+[Item - Have Card Key]
+301E0067 0001
+
+[Item - Have Card Key 2]
+301E0068 0001
+
+[Item - Have Document]
+301E0071 0001
+
+[Item - Have Laser Cutter]
+301E006D 0001
+
+[Item - Have Master Key]
+301E006A 0001
+
+[Item - Have No 3069 Disc]
+301E006E 0001
+
+[Item - Have No 3069 Sensor]
+301E006F 0001
+
+[Item - Have Optical Disc]
+301E006C 0001
+
+[Item - Have Paper]
+301E0070 0001
+
+[Item - Have PTC]
+301E0075 0001
+
+[Item - Have RHS]
+301E0074 0001
+
+[Item - Have TM]
+301E0076 0001
+
+[Item - Infinite Armor Units]
+301E0079 00FF
+
+[Item - Infinite Bombs]
+301E0072 00FF
+
+[Item - Infinite Power Units]
+301E0078 00FF
+
+[Item - Infinite Repair Units]
+301E0077 00FF

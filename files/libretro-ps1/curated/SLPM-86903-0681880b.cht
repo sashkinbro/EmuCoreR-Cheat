@@ -1,0 +1,158 @@
+# Dino Crisis (SLPM-86903, SLPS-02180)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dino%20Crisis%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On)]
+D0021480 61DE
+8002147A 1000
+
+[All Weapons (Sel+L2)]
+D00B71B8 0101
+800B6210 07FE
+
+[Alternate Enable Code (Must Be On)]
+D014957E 1040
+8014957E 1000
+
+[Custome Newgame]
+D00BC8A2 0003
+800BC8A2 0503
+D00B695C 0001
+800B695C 000F
+
+[First Ending (Ship And Hand-Grenade) (Press Select+L2)]
+D00B71B8 0101
+800AC6B0 000A
+D00B71B8 0101
+300AC6C3 0000
+
+[Infinite Energy]
+800AE1DC 04B0
+
+[Infinite Item Slot 1 (Press L1 And L2)]
+D00B71B8 0005
+300B6535 0060
+
+[Infinite Item Slot 10 (Press L1 And L2)]
+D00B71B8 0005
+300B6559 0060
+
+[Infinite Item Slot 2 (Press L1 And L2)]
+D00B71B8 0005
+300B6539 0060
+
+[Infinite Item Slot 3 (Press L1 And L2)]
+D00B71B8 0005
+300B653D 0060
+
+[Infinite Item Slot 4 (Press L1 And L2)]
+D00B71B8 0005
+300B6541 0060
+
+[Infinite Item Slot 5 (Press L1 And L2)]
+D00B71B8 0005
+300B6545 0060
+
+[Infinite Item Slot 6 (Press L1 And L2)]
+D00B71B8 0005
+300B6549 0060
+
+[Infinite Item Slot 7 (Press L1 And L2)]
+D00B71B8 0005
+300B654D 0060
+
+[Infinite Item Slot 8 (Press L1 And L2)]
+D00B71B8 0005
+300B6551 0060
+
+[Infinite Item Slot 9 (Press L1 And L2)]
+D00B71B8 0005
+300B6555 0060
+
+[Save Anywhere (Sel+l1)]
+D00B71B8 0104
+800AC6B0 0007
+
+[Second Ending (Ship And Rocket) (Press Select+R2)]
+D00B71B8 0102
+800AC6B0 000A
+D00B71B8 0102
+300AC6C3 0001
+
+[Shogun's Blind Mode (Press L2+Right) Blind Mode Allows Player Be Invisible]
+D002A7CE 2001
+801A6C7E 0001
+
+[Shogun's See Through Mode (Press L2+Left) See Through Allows Player See Through Walls]
+D002A7CE 8001
+800CE2D8 0101
+
+[Special Move Faster (Press X)]
+D00B71B8 0040
+800AE108 0100
+
+[Third Ending (With Helicopter) (Press Select+L2+R2)]
+D00B71B8 0103
+800AC6B0 000A
+D00B71B8 0103
+300AC6C3 0002
+
+[Turbo Shooting]
+D0049208 0007
+80049208 0001
+
+[Unlimited Bullet]
+D0062708 0000
+80062708 2821
+
+[Big Character]
+800AE168 4000
+800AE16C 4000
+800AE170 4000
+
+[Dinosaur Transform (Press L1/L2) (Cheat Device 2.2 or Higher Needed!)]
+D00AA500 0001
+D30AC9A8 0200
+110AC9A8 0010
+D00AA500 0004
+D20AC9A8 3000
+100AC9A8 0010
+D00AA500 0001
+D30AC9AC 0200
+110AC9AC 0010
+D00AA500 0004
+D20AC9AC 3000
+100AC9AC 0010
+D00AA500 0001
+D30AC9B0 0200
+110AC9B0 0010
+D00AA500 0004
+D20AC9B0 3000
+100AC9B0 0010
+
+[Mini Character]
+800AE168 0500
+800AE16C 0500
+800AE170 0600
+
+[Unlimited Time In Secret Mode (Operation Wipe Out) - Continue=0]
+300B6132 001E
+
+[Unlimited Time In Secret Mode (Operation Wipe Out) - Mission 1]
+800B696C 2330
+
+[Unlimited Time In Secret Mode (Operation Wipe Out) - Mission 2]
+800B6970 1C2C
+
+[Unlimited Time In Secret Mode (Operation Wipe Out) - Mission 3]
+800B6974 1520
+
+[Unlimited Time In Secret Mode (Operation Wipe Out) - Number Of Save=0]
+300B612B 0000
+
+[Unlimited Time In Secret Mode (Operation Wipe Out) - When Finish Game, Time = 00.00]
+800B612C 0000
+800B612E 0000

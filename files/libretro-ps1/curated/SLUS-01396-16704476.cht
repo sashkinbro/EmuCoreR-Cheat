@@ -1,0 +1,182 @@
+# Scooby-Doo and the Cyber Chase (SLUS-01396)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Scooby-Doo%20and%20the%20Cyber%20Chase%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) Background Music: Off (Game Select Screen)]
+C1000000 0000
+8005934A 0000
+801DE600 0000
+801DE602 0000
+801DE604 0000
+
+[Alternate - (Left Screen) Radio Icon (Press L3 For On; R3 For Off)]
+D0135FB2 FFFD
+800BEF98 0101
+D0135FB2 FFFB
+800BEF98 0000
+
+[Alternate - BGM Off (Press Start)]
+30135DD8 0000
+30136D86 0000
+30136DA6 0000
+30137626 0000
+3013773E 0000
+
+[Alternate - Camera Modifier]
+80135D66 0100
+
+[Alternate - Collected Scooby Snacks / (qty.99)]
+30137726 0063
+
+[Alternate - Infinite Health (qty.5)]
+301376E8 0005
+
+[Alternate - Infinite Lives (qty.99)]
+301376EA 0063
+301376EB 0063
+
+[Alternate - Infinite Pies (qty.99)]
+300BEC10 00D8
+300BEC18 00F0
+300BEC20 00D8
+300BEC28 00F0
+300BEC38 00D8
+300BEC40 00F0
+300BEC48 00D8
+300BEC50 00F0
+300BEC5A 00D8
+
+[Alternate - Moon Jump (Tap X)]
+800F87D2 0004
+
+[Alternate - Refill 9 Lives (Press R3)]
+D0135FB2 FFFB
+301376EB 0009
+
+[Alternate - Slide And Glide: Scooby]
+D00F87FA 0000
+800F87FA 0001
+
+[Alternate - Toggle: Display Modifier (L3 For On; R3 For Off)]
+D0135FB2 FFFD
+300BE8B1 0001
+D0135FB2 FFFB
+300BE8B1 0000
+D0135FB2 FFFD
+300BE919 0001
+D0135FB2 FFFB
+300BE919 0000
+D0135FB2 FFFD
+300BE981 0001
+D0135FB2 FFFB
+300BE981 0000
+D0135FB2 FFFD
+300BE9E9 0001
+D0135FB2 FFFB
+300BE9E9 0000
+D0135FB2 FFFD
+300BEA51 0001
+D0135FB2 FFFB
+300BEA51 0000
+D0135FB2 FFFD
+300BEAB9 0001
+D0135FB2 FFFB
+300BEAB9 0000
+D0135FB2 FFFD
+300BEB21 0001
+D0135FB2 FFFB
+300BEB21 0000
+D0135FB2 FFFD
+300BEB89 0001
+D0135FB2 FFFB
+300BEB89 0000
+D0135FB2 FFFD
+300BEBF1 0001
+D0135FB2 FFFB
+300BEBF1 0000
+D0135FB2 FFFD
+300BEC59 0001
+D0135FB2 FFFB
+300BEC59 0000
+D0135FB2 FFFD
+300BECC1 0001
+D0135FB2 FFFB
+300BECC1 0000
+D0135FB2 FFFD
+300BED29 0001
+D0135FB2 FFFB
+300BED29 0000
+D0135FB2 FFFD
+300BED91 0001
+D0135FB2 FFFB
+300BED91 0000
+D0135FB2 FFFD
+300BEDF9 0001
+D0135FB2 FFFB
+300BED91 0000
+
+[Have Levels Completed - Ancient Rome-Level 1]
+3014E113 0001
+
+[Have Levels Completed - Ancient Rome-Level 2]
+3014E114 0001
+
+[Have Levels Completed - Ancient Rome-Level 3]
+3014E115 0001
+
+[Have Levels Completed - Classic Japan-Level 1]
+3014E128 0001
+
+[Have Levels Completed - Classic Japan-Level 1 (Alt)]
+3014E129 0001
+
+[Have Levels Completed - Classic Japan-Level 3]
+3014E112 0001
+
+[Have Levels Completed - Egypt-Level 1]
+3014E11F 0001
+
+[Have Levels Completed - Egypt-Level 2]
+3014E120 0001
+
+[Have Levels Completed - Egypt-Level 3]
+3014E121 0001
+
+[Have Levels Completed - Prehistoric Jungle-Level 1]
+3014E119 0001
+
+[Have Levels Completed - Prehistoric Jungle-Level 2]
+3014E11A 0001
+
+[Have Levels Completed - Prehistoric Jungle-Level 3]
+3014E11B 0001
+
+[Have Levels Completed - The Amusement Park-Level 1]
+3014E122 0001
+
+[Have Levels Completed - The Amusement Park-Level 2]
+3014E123 0001
+
+[Have Levels Completed - The Amusement Park-Level 3]
+3014E124 0001
+
+[Have Levels Completed - The Arctic Circle-Level 1]
+3014E116 0001
+
+[Have Levels Completed - The Arctic Circle-Level 2]
+3014E117 0001
+
+[Have Levels Completed - The Arctic Circle-Level 3]
+3014E118 0001
+
+[Have Levels Completed - The Big City-Level 1]
+3014E11C 0001
+
+[Have Levels Completed - The Big City-Level 2]
+3014E11D 0001
+
+[Have Levels Completed - The Big City-Level 3]
+3014E11E 0001

@@ -1,0 +1,93 @@
+# Frogger 2 - Swampy's Revenge (SLUS-01172)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Frogger%202%20-%20Swampy%27s%20Revenge%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Unlock Acients (section in Frogger Arcade)]
+80091AF4 0001
+
+[Unlock Blockade]
+80095040 0001
+
+[Unlock Boulder Canyon]
+80091B30 0001
+
+[Unlock Di5co Lab]
+80093C20 0001
+
+[Unlock Driven Back?]
+80094F70 0001
+
+[Unlock Frog Jam]
+80094EA0 0001
+
+[Unlock Graveyard Garden]
+8009445C 0001
+
+[Unlock Gridlock]
+80094F08 0001
+
+[Unlock Grindstone]
+80091C00 0001
+
+[Unlock Halloween (section in Frogger Arcade)]
+80094420 0001
+
+[Unlock Haunted House]
+800944C4 0001
+
+[Unlock Infernal Machine]
+80093CF0 0001
+
+[Unlock Laboratory (section in Frogger Arcade)]
+80093BE4 0001
+
+[Unlock Lava Palaver]
+800934B4 0001
+
+[Unlock Like Crockwork!]
+80094E38 0001
+
+[Unlock One Way]
+80094D68 0001
+
+[Unlock Pyramid Climb]
+80091B98 0001
+
+[Unlock Reasearch Facility]
+80093C88 0001
+
+[Unlock Round the Bend!]
+80094DD0 0001
+
+[Unlock Space (section in Frogger Arcade)]
+80092330 0001
+
+[Unlock Space Chase]
+800923D4 0001
+
+[Unlock Space Station]
+8009236C 0001
+
+[Unlock Spacesuckers]
+8009243C 0001
+
+[Unlock Subterranean (section in Frogger Arcade)]
+800933A8 0001
+
+[Unlock The Ant's Nest]
+8009344C 0001
+
+[Unlock The Gold Mine]
+800933E4 0001
+
+[Unlock Toad Road]
+80094D00 0001
+
+[Unlock Windup]
+8009452C 0001
+
+[Unlock Frogger Arcade Levels/Sections - Twister]
+80094FD8 0001

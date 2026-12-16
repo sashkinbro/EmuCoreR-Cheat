@@ -1,0 +1,89 @@
+# Silent Hill (SLUS-80707)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Silent%20Hill%20%28USA%29%20%28Trade%20Demo%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Max Slots]
+300BC6AF 0028
+
+[Able To Set Brightness Level To 31]
+D01E60F0 0007
+301E60F0 001F
+
+[Always First Save]
+800BC6AA 0000
+
+[Completed Map]
+800BC7D8 FFFF
+800BC7DA FFFF
+800BC7DC FFFF
+800BC7DE FFFF
+800BC7E0 FFFF
+
+[Control Demo Mode]
+D00BC33C 0100
+800BC882 00E0
+D00BC33C 0100
+800BBE28 0004
+
+[Flashlight Always On]
+800BBF2C 0100
+
+[Game Time 0:0:0]
+800BC854 0000
+800BC856 0000
+
+[Have Map]
+800BC768 0002
+
+[Infinite All Items 2]
+80053136 2400
+
+[Infinite Ammo All Weapons/No Reload]
+800B9BD8 0001
+
+[Infinite Health]
+300B9C8D 0040
+800B9C8E 0006
+
+[Max Infinite Items - All Slots]
+D0051C14 29EC
+80051C38 00FF
+D0051C14 29EC
+80051C3A 3403
+D0051C14 29EC
+80051C3E A083
+
+[Maximum Brightness In Options]
+300BC31B 001F
+
+[Quick Load]
+D00BC33C 0110
+800BC88C 0008
+
+[Radio Always On]
+800BC6B0 0001
+
+[Roller Skate Mode]
+800B9D02 3800
+
+[Walk Thru Walls]
+8006A1F8 A88B
+8006A1FA 0801
+8006A264 A8A2
+8006A266 0801
+
+[All Weapons]
+50000404 0001
+300BC604 00A0
+50000304 0001
+300BC614 0080
+50000404 0001
+300BC620 0084
+300BC630 00E2
+
+[Infinite All Items 1]
+50002804 0000
+300BC605 00FF

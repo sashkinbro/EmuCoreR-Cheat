@@ -1,0 +1,78 @@
+# Car and Driver Presents - Grand Tour Racing '98 (SLUS-00494)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Car%20and%20Driver%20Presents%20-%20Grand%20Tour%20Racing%20%2798%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[99 Points - Team Xu (Season Mode)]
+30026E51 0063
+
+[99 Points - Team Rossi (Season Mode)]
+30026E50 0063
+
+[99 Points - Team Morgen (Season Mode)]
+30026E4F 0063
+
+[99 Points - Team Ahmed (Season Mode)]
+30026E4E 0063
+
+[99 Points - Team Baptiste (Season Mode)]
+30026E55 0063
+
+[99 Points - Team Ivanov (Season Mode)]
+30026E54 0063
+
+[99 Points - Team Roberts (Season Mode)]
+30026E53 0063
+
+[99 Points - Team Lumier (Season Mode)]
+30026E52 0063
+
+[Opponents don't move]
+D00872C8 061C
+800872C8 00FD
+
+[Opponents don't move (Alternate code)]
+D0069CD6 1440
+80069CD6 1000
+
+[Turn huds back on (ASM)]
+D008FFE6 2400
+8008FFE6 0C01
+D008FBF2 2400
+8008FBF2 0C01
+D008C28A 2400
+8008C28A 0C01
+D008C18A 2400
+8008C18A 0C01
+D008C132 2400
+8008C132 0C01
+D008A352 2400
+8008A352 0C01
+D008AC92 2400
+8008AC92 0C01
+D009044E 2400
+8009044E 0C01
+D0090056 2400
+80090056 0C01
+
+[Turn huds off (ASM)]
+D008FFE6 0C01
+8008FFE6 2400
+D008FBF2 0C01
+8008FBF2 2400
+D008C28A 0C01
+8008C28A 2400
+D008C18A 0C01
+8008C18A 2400
+D008C132 0C01
+8008C132 2400
+D008A352 0C01
+8008A352 2400
+D008AC92 0C01
+8008AC92 2400
+D009044E 0C01
+8009044E 2400
+D0090056 0C01
+80090056 2400

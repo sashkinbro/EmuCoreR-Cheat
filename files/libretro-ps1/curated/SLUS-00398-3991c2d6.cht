@@ -1,0 +1,80 @@
+# Namco Museum Vol. 3 (SLUS-00398)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Namco%20Museum%20Vol.%203%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Dig Dug - Veggie appears after EVERY rock]
+8012541E 0001
+
+[Dig Dug - Infinite Lives]
+8012544C 0003
+
+[Dig Dug - Infinite Lives P1]
+80125418 0004
+
+[Dig Dug - Infinite Lives P2]
+8012547C 0004
+
+[Galaxian - Psychadelic Mode]
+8010EA70 0075
+
+[Galaxian - Turbo mode]
+8010EC40 0001
+
+[Galaxian - Infinite Lives]
+8010EC5C 0003
+
+[Galaxian - Infinite Credits]
+8010EC0C 0009
+
+[Ms. Pac-Man - Eat All Ghosts All The Time]
+80187728 0000
+8018772A 0000
+80187754 0000
+80187756 0000
+80187780 0000
+80187782 0000
+801877AC 0000
+801877AE 0000
+
+[Ms. Pac-Man - Infinite Credits]
+80135840 0009
+
+[Ms. Pacman - Infinite Lives]
+801359A8 0003
+
+[Phozon - Infinite Lives]
+80168D90 0302
+
+[Phozon - Infinite Credits]
+80168AE4 0009
+
+[Pole Position 2 - Infinite Time]
+80135548 7800
+
+[Pole Position 2 - Infinite Credits]
+80132D2A 0900
+
+[Pole Position 2 - Lap Time Always Below 0.01]
+80135532 0000
+80135530 0000
+8013552E 0000
+8013552C 0000
+
+[The Tower of Druaga - Infinite Lives]
+8016664A 0003
+
+[Tower Of Druaga - Door always open]
+8015F52C 2080
+
+[Tower Of Druaga - Pick axe]
+8015F584 002C
+
+[Tower of Druaga - Infinite Credits]
+8015F480 0009
+
+[Tower of Druaga - Press R2 To Make Treasure Appear]
+D015F498 0002
+8015F438 0001

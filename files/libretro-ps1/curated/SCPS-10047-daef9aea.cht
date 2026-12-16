@@ -1,0 +1,61 @@
+# Crash Bandicoot 2 - Cortex no Gyakushuu! (SCPS-10047, SCPS-45180, SCPS-91092, SCPS-91309)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bandicoot%202%20-%20Cortex%20no%20Gyakushuu%21%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[100%]
+8006D9D8 F7C8
+8006D9DA EF6F
+8006DA24 F7FE
+8006DA26 EFEF
+3006DA28 00FF
+3006DA2B 007E
+3006DBA1 00F4
+8006DBA2 EFEF
+3006DBA4 005F
+3006DBC4 003F
+
+[Break Boxes from Anywhere 'Hold L1/LB' (ASM)]
+D006BD92 FFFF
+8002BEBA 0C00
+D006BD92 FBFF
+8002BEBA 2400
+
+[Invincibility (ASM)]
+8001D272 1000
+
+[Moon Jump 'alt' (ASM)]
+D006BD92 FFFF
+8001E7A6 1040
+D006BD92 BFFF
+8001E7A6 1000
+
+[Moon Jump (ASM)]
+8001E7F0 2000
+8001E7F2 0800
+8001E7F6 2400
+80008000 8006
+80008002 3C14
+80008004 BD92
+80008006 3694
+8000800A 9693
+80008010 9B82
+80008012 0013
+80008018 0001
+8000801A 3273
+80008020 0005
+80008022 1660
+80008028 FFFF
+8000802A 3063
+8000802C 000C
+8000802E 3C14
+80008030 1825
+80008032 0074
+80008038 0088
+8000803A AE23
+8000803C 79FE
+8000803E 0800
+80008040 182A
+80008042 0065

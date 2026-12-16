@@ -1,0 +1,150 @@
+# Disney's Donald Duck - Goin' Quackers (SLUS-01242)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20Donald%20Duck%20-%20Goin%27%20Quackers%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ancient Fate - Infinite Lives]
+D00A3ABC 0000
+800A3AC0 0063
+
+[Ancient Fate - Infinite Stars]
+D00A3ABC 0000
+800A3AC2 0063
+
+[Artifact Way - Infinite Lives]
+D00A2384 0000
+800A2388 0063
+
+[Artifact Way - Infinite Stars]
+D00A2384 0000
+800A238A 0063
+
+[Beagle Boys Tower - Infinite Lives]
+D0099500 0000
+80099504 0063
+
+[Bernadettes Peak - Infinite Lives]
+D009AC3C 0000
+8009AC40 0063
+
+[Ceremonial Room - Infinite Lives]
+D00A1164 0000
+800A1168 0063
+
+[Dangerous Cliffs - Infinite Lives]
+D009F5F0 0000
+8009F5F4 0063
+
+[Dangerous Cliffs - Infinite Stars]
+D009F5F0 0000
+8009F5F6 0063
+
+[Deweys Rooftops - Infinite Lives]
+D00A0938 0000
+800A093C 0063
+
+[Deweys Rooftops - Infinite Stars]
+D00A0938 0000
+800A093E 0063
+
+[Earie Alley - Infinite Lives]
+D00A1798 0000
+800A179C 0063
+
+[Earie Alley - Infinite Stars]
+D00A1798 0000
+800A179E 0063
+
+[First Avenue - Infinite Lives]
+D00A42A0 0000
+800A4A24 0063
+
+[First Avenue - Infinite Stars]
+D00A42A0 0000
+800A42A6 0063
+
+[Forest Edge - Infinite Lives]
+D00A7F14 0000
+800A7F18 0063
+
+[Forest Edge - Infinite Stars]
+D00A7F14 0000
+800A7F1A 0063
+
+[Ghostly Path - Infinite Lives]
+D00A358C 0000
+800A3590 0063
+
+[Ghostly Path - Infinite Stars]
+D00A358C 0000
+800A3592 0063
+
+[Haunted Hall - Infinite Lives]
+D00A2A34 0000
+800A2A38 0063
+
+[Haunted Hall - Infinite Stars]
+D00A2A34 0000
+800A2A3A 0063
+
+[Hueys Track - Infinite Lives]
+D00A01F4 0000
+800A01F8 0063
+
+[Hueys Track - Infinite Stars]
+D00A01F4 0000
+800A01FA 0063
+
+[Louies Creepy Corridor - Infinite Lives]
+D00A3154 0000
+800A3158 0063
+
+[Louies Creepy Corridor - Infinite Stars]
+D00A3154 0000
+800A315A 0063
+
+[Magicas Devilsh Dome - Infinite Lives]
+D0098DAC 0000
+80098DB0 0063
+
+[Temples Entrance - Infinite Lives]
+D00A2FA4 0000
+800A2FA8 0063
+
+[Temples Entrance - Infinite Stars]
+D00A2FA4 0000
+800A2FAA 0063
+
+[The Gorge - Infinite Lives]
+D00A0298 0000
+800A029C 0063
+
+[The Gorge - Infinite Stars]
+D00A0298 0000
+800A029E 0063
+
+[The Nephews Murky Way - Infinite Lives]
+D00A1C2C 0000
+800A1C20 0063
+
+[The Nephews Murky Way - Infinite Stars]
+D00A1C2C 0000
+800A1C22 0063
+
+[The Roofs - Infinite Lives]
+D00A360C 0000
+800A3610 0063
+
+[The Roofs - Infinite Stars]
+D00A360C 0000
+800A3612 0063
+
+[Urban High Rises - Infinite Lives]
+D00A18BC 0000
+800A18B0 0063
+
+[Urban High Rises - Infinite Stars]
+D00A18BC 0000
+800A18B2 0063

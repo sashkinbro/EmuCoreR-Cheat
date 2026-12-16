@@ -1,0 +1,96 @@
+# Soul of the Samurai (SLUS-00822)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Soul%20of%20the%20Samurai%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[One-Slash Kill]
+80004830 0000
+
+[Max Item Slot - Slot 1]
+30099657 0063
+
+[Max Item Slot - Slot 10]
+30099669 0063
+
+[Max Item Slot - Slot 11]
+3009966B 0063
+
+[Max Item Slot - Slot 12]
+3009966D 0063
+
+[Max Item Slot - Slot 13]
+3009966F 0063
+
+[Max Item Slot - Slot 14]
+30099671 0063
+
+[Max Item Slot - Slot 15]
+30099673 0063
+
+[Max Item Slot - Slot 2]
+30099659 0063
+
+[Max Item Slot - Slot 3]
+3009965B 0063
+
+[Max Item Slot - Slot 4]
+3009965D 0063
+
+[Max Item Slot - Slot 5]
+3009965F 0063
+
+[Max Item Slot - Slot 6]
+30099661 0063
+
+[Max Item Slot - Slot 7]
+30099663 0063
+
+[Max Item Slot - Slot 8]
+30099665 0063
+
+[Max Item Slot - Slot 9]
+30099667 0063
+
+[Max Weapon Slot - Slot 1]
+30099639 0063
+
+[Max Weapon Slot - Slot 10]
+3009964B 0063
+
+[Max Weapon Slot - Slot 11]
+3009964D 0063
+
+[Max Weapon Slot - Slot 12]
+3009964F 0063
+
+[Max Weapon Slot - Slot 13]
+30099651 0063
+
+[Max Weapon Slot - Slot 14]
+30099653 0063
+
+[Max Weapon Slot - Slot 2]
+3009963B 0063
+
+[Max Weapon Slot - Slot 3]
+3009963D 0063
+
+[Max Weapon Slot - Slot 4]
+3009963F 0063
+
+[Max Weapon Slot - Slot 5]
+30099641 0063
+
+[Max Weapon Slot - Slot 6]
+30099643 0063
+
+[Max Weapon Slot - Slot 7]
+30099645 0063
+
+[Max Weapon Slot - Slot 8]
+30099647 0063
+
+[Max Weapon Slot - Slot 9]
+30099649 0063

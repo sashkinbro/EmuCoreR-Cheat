@@ -1,0 +1,108 @@
+# T'ai Fu - Wrath of the Tiger (SLUS-00787)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/T%27ai%20Fu%20-%20Wrath%20of%20the%20Tiger%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Blind Enemies]
+800A98C4 0001
+
+[Cheats Enabled]
+800A9920 0001
+
+[Crazy Blood]
+800A98F8 0001
+
+[Infinite Lives]
+800A9908 0001
+
+[Invincible]
+800A98C8 0001
+
+[Bamboo Levels/Temple Bridges/Tiger Ruins - Blind Enemies]
+800AA8A4 0001
+
+[Bamboo Levels/Temple Bridges/Tiger Ruins - Cheats Enabled]
+800AA900 0001
+
+[Bamboo Levels/Temple Bridges/Tiger Ruins - Crazy Blood]
+800AA8D8 0001
+
+[Bamboo Levels/Temple Bridges/Tiger Ruins - Infinite Lives]
+800AA8E8 0001
+
+[Bamboo Levels/Temple Bridges/Tiger Ruins - Invincible]
+800AA8A8 0001
+
+[Crane Harbor/Pirate's Junk/Great Wall - Blind Enemies]
+800B016C 0001
+
+[Crane Harbor/Pirate's Junk/Great Wall - Cheats Enabled]
+800B01C8 0001
+
+[Crane Harbor/Pirate's Junk/Great Wall - Crazy Blood]
+800B01A0 0001
+
+[Crane Harbor/Pirate's Junk/Great Wall - Infinite Lives]
+800B01B0 0001
+
+[Crane Harbor/Pirate's Junk/Great Wall - Invincibile]
+800B0170 0001
+
+[Forbidden Palace - Blind Enemies]
+800AA084 0001
+
+[Forbidden Palace - Cheats Enabled]
+800AA0E0 0001
+
+[Forbidden Palace - Crazy Blood]
+800AA0B8 0001
+
+[Forbidden Palace - Infinite Lives]
+800AA0C8 0001
+
+[Forbidden Palace - Invincible]
+800AA088 0001
+
+[Mantis Levels/Cavern of Spirits/Crossroads levels/Shadow Gauntlet - Blind Enemies]
+800AE5B8 0001
+
+[Mantis Levels/Cavern of Spirits/Crossroads levels/Shadow Gauntlet - Cheats Enabled]
+800AE614 0001
+
+[Mantis Levels/Cavern of Spirits/Crossroads levels/Shadow Gauntlet - Crazy Blood]
+800AE5EC 0001
+
+[Mantis Levels/Cavern of Spirits/Crossroads levels/Shadow Gauntlet - Infinite Lives]
+800AE5FC 0001
+
+[Mantis Levels/Cavern of Spirits/Crossroads levels/Shadow Gauntlet - Invincible]
+800AE5BC 0001
+
+[Monkey Levels - Blind Enemies]
+800AC6A8 0001
+
+[Monkey Levels - Cheats Enabled]
+800AC704 0001
+
+[Monkey Levels - Crazy Blood]
+800AC6DC 0001
+
+[Monkey Levels - Infinite Lives]
+800AC6EC 0001
+
+[Monkey Levels - Invincible]
+800AC6AC 0001
+
+[Panda Temple - Cheats Enabled]
+800A9A18 0001
+
+[Panda Temple - Crazy Blood]
+800A99F0 0001
+
+[Panda Temple - Infinite lives]
+800A9A00 0001
+
+[Panda Temple - Invincible]
+800A99D0 0001

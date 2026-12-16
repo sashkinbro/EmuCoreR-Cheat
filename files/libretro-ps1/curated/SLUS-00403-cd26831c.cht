@@ -1,0 +1,114 @@
+# Rage Racer (SLUS-00403)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rage%20Racer%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Extra Grand Prix Mode - AGE ABEILLE (Grade 3)]
+8019C920 0100
+
+[Extra Grand Prix Mode - AGE ERRISO (Grade 2)]
+8019C918 0100
+
+[Extra Grand Prix Mode - AGE PEGASE (Grade 4)]
+8019C928 0100
+
+[Extra Grand Prix Mode - AGE VAINQURE (Grade X)]
+8019C968 0100
+
+[Extra Grand Prix Mode - ASSOLUT GHEPARDO (Grade 4)]
+8019C960 0100
+
+[Extra Grand Prix Mode - ASSOLUTO FATALITA (Grade 2)]
+8019C950 0100
+
+[Extra Grand Prix Mode - ASSOLUTO ISTANTE (Grade 3)]
+8019C958 0100
+
+[Extra Grand Prix Mode - ASSOLUTO SQUALDON (Grade X)]
+8019C978 0100
+
+[Extra Grand Prix Mode - LIZARD ACCERON (Grade 2)]
+8019C938 0100
+
+[Extra Grand Prix Mode - LIZARD BAYONET (Grade 3)]
+8019C940 0100
+
+[Extra Grand Prix Mode - LIZARD BULLDOG (Grade X)]
+8019C970 0100
+
+[Extra Grand Prix Mode - LIZARD HIJACK (Grade 4)]
+8019C948 0100
+
+[Grand Prix Mode - AGE ABEILLE (Grade 3)]
+801E4F50 0100
+
+[Grand Prix Mode - AGE ERRISO (Grade 2)]
+801E4F48 0100
+
+[Grand Prix Mode - AGE PEGASE (Grade 4)]
+801E4F58 0100
+
+[Grand Prix Mode - AGE VAINQURE (Grade X)]
+801E4F98 0100
+
+[Grand Prix Mode - ASSOLUTO FATALITA (Grade 2)]
+801E4F80 0100
+
+[Grand Prix Mode - ASSOLUTO GHEPARDO (Grade 4)]
+801E4F90 0100
+
+[Grand Prix Mode - ASSOLUTO ISTA NTE (Grade 3)]
+801E4F88 0100
+
+[Grand Prix Mode - ASSOLUTO SQUALDON (Grade X)]
+801E4FA8 0100
+
+[Grand Prix Mode - Have ABEILLE]
+801E4C58 0100
+
+[Grand Prix Mode - Have ACCERON]
+801E4C70 0100
+
+[Grand Prix Mode - Have BAYONET]
+801E4C78 0100
+
+[Grand Prix Mode - Have BULLDOG]
+801E4CA8 0100
+
+[Grand Prix Mode - Have ERRISO]
+801E4C50 0100
+
+[Grand Prix Mode - Have FATALITA]
+801E4C88 0100
+
+[Grand Prix Mode - Have GHEPARDO]
+801E4C98 0100
+
+[Grand Prix Mode - Have HIJACK]
+801E4C80 0100
+
+[Grand Prix Mode - Have ISTANTE]
+801E4C90 0100
+
+[Grand Prix Mode - Have PEGASE]
+801E4C60 0100
+
+[Grand Prix Mode - Have SQUALDON]
+801E4CB0 0100
+
+[Grand Prix Mode - Have VAINQURE]
+801E4CA0 0100
+
+[Grand Prix Mode - LIZARD ACCERON (Grade 2)]
+801E4F68 0100
+
+[Grand Prix Mode - LIZARD BAYONET (Grade 3)]
+801E4F70 0100
+
+[Grand Prix Mode - LIZARD BULLDOG (Grade X)]
+801E4FA0 0100
+
+[Grand Prix Mode - LIZARD HIJACK (Grade 4)]
+801E4F78 0100

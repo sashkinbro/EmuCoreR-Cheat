@@ -1,0 +1,168 @@
+# Crash Bandicoot Carnival (SCPS-10140, SCPS-45511, SCPS-91319)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crash%20Bandicoot%20Carnival%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) Mod-Chip Protection Bypass]
+D002D7EE 1040
+8002D7EE 1000
+
+[1HitKill most bosses]
+E005B904 0016
+3009B8AE 0000
+E005B904 0009
+300C6200 0000
+E005B904 0009
+300C62A4 0000
+E005B904 001F
+3009B8AE 0000
+
+[Have All Cups]
+50002101 0000
+3005B9B4 0001
+
+[Have All Gems]
+50002101 0000
+3005B9F6 0001
+
+[Have All Stones]
+50002101 0000
+3005BA17 0001
+
+[Have All Trophies]
+50002101 0000
+3005B9D5 0002
+
+[P1 - 1 trophy to win]
+E005B99C 0000
+3005B99C 0002
+
+[P1 - Immunity after being hit]
+8009B73C 00FF
+
+[P1 - Unlimited Health]
+8009B72E 0014
+
+[P2 - 1 trophy to win]
+E005B99D 0000
+3005B99D 0002
+
+[P2 - Immunity after being hit]
+8009B7A8 00FF
+
+[P2 - Unlimited Health]
+8009B79A 0014
+
+[P3 - 1 trophy to win]
+E005B99E 0000
+3005B99E 0002
+
+[P3 - Immunity after being hit]
+8009B814 00FF
+
+[P3 - Unlimited Health]
+8009B806 0014
+
+[P4 - 1 trophy to win]
+E005B99F 0000
+3005B99F 0002
+
+[P4 - Immunity after being hit]
+8009B880 00FF
+
+[P4 - Unlimited Health]
+8009B872 0014
+
+[Crash Dash - P1 - Unlimited Nitrous]
+801D6AB8 FFFF
+801D6BE4 FFFF
+
+[Crash Dash - P2 - Unlimited Nitrous]
+801D6D30 FFFF
+801D6E5C FFFF
+
+[Crash Dash - P3 - Unlimited Nitrous]
+801D6FA8 FFFF
+801D70D4 FFFF
+
+[Crash Dash - P4 - Unlimited Nitrous]
+801D7220 FFFF
+801D734C FFFF
+
+[Crate Crush - P1 - Unlimited Power-Up Ammo]
+8009B75A FFFF
+
+[Crate Crush - P2 - Unlimited Power-Up Ammo]
+8009B7C6 FFFF
+
+[Crate Crush - P3 - Unlimited Power-Up Ammo]
+8009B832 FFFF
+
+[Crate Crush - P4 - Unlimited Power-Up Ammo]
+8009B89E FFFF
+
+[Medieval Mayhem - P1 - Unlimited Shockwave (Keg Kaboom)]
+800B7B7C 0001
+
+[Medieval Mayhem - P2 - Unlimited Shockwave (Keg Kaboom)]
+800B7BD0 0001
+
+[Medieval Mayhem - P3 - Unlimited Shockwave (Keg Kaboom)]
+800B7C24 0001
+
+[Medieval Mayhem - P4 - Unlimited Shockwave (Keg Kaboom)]
+800B7C78 0001
+
+[Polar Push - P1 - Unlimited Bombs (Manic Panic)]
+801EAFD8 0001
+
+[Polar Push - P2 - Unlimited Bombs (Manic Panic)]
+801EB1D4 0001
+
+[Polar Push - P3 - Unlimited Bombs (Manic Panic)]
+801EB3D0 0001
+
+[Polar Push - P4 - Unlimited Bombs (Manic Panic)]
+801EB5CC 0001
+
+[Tank Wars - P1 - Uncapped Fire (GameShark)]
+800C60D0 0000
+800C60D2 0000
+
+[Tank Wars - P1 - Unlimited Mines]
+800C60E0 0003
+
+[Tank Wars - P1 - Unlimited Shield (Swamp Fox)]
+800C6154 0000
+
+[Tank Wars - P2 - Uncapped Fire (GameShark)]
+800C6174 0000
+800C6176 0000
+
+[Tank Wars - P2 - Unlimited Mines]
+800C6184 0003
+
+[Tank Wars - P2 - Unlimited Shield (Swamp Fox)]
+800C61F8 0000
+
+[Tank Wars - P3 - Uncapped Fire (GameShark)]
+800C6218 0000
+800C621A 0000
+
+[Tank Wars - P3 - Unlimited Mines]
+800C6228 0003
+
+[Tank Wars - P3 - Unlimited Shield (Swamp Fox)]
+800C629C 0000
+
+[Tank Wars - P4 - Uncapped Fire (GameShark)]
+800C62BC 0000
+800C62BE 0000
+
+[Tank Wars - P4 - Unlimited Mines]
+800C62CC 0003
+
+[Tank Wars - P4 - Unlimited Shield (Swamp Fox)]
+800C6340 0000

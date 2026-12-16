@@ -1,0 +1,69 @@
+# Beyblade (SLUS-01489)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Beyblade%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite All Attack Rings]
+8009377C 0909
+8009377E 0909
+80093780 0909
+80093782 0909
+
+[Infinite All Bases]
+80093786 0909
+80093788 0909
+8009378A 0909
+8009378C 0909
+8009378E 0909
+
+[Infinite All Bit Chips]
+80093790 0909
+80093792 0909
+80093794 0909
+80093796 0909
+80093798 0909
+
+[Infinite All Launchers]
+800937AE 0909
+800937B0 0909
+800937B2 0909
+800937B4 0909
+800937B6 0909
+300937B7 0009
+
+[Infinite All Spin Gears]
+800937A4 0909
+800937A6 0909
+
+[Infinite All Weight Discs]
+8009379A 0909
+3009379C 0009
+
+[Infinite HP P2]
+800BD300 03E7
+
+[Max LP P2]
+800BD304 0064
+
+[No HP P1]
+800BD2A8 0000
+
+[No HP P2]
+800BD300 0000
+
+[No LP P1]
+800BD2AC 0000
+
+[No LP P2]
+800BD304 0000
+
+[Max Bit Beast Level - Slot 1]
+3009387C 0014
+
+[Max Bit Beast Level - Slot 2]
+3009387D 0014
+
+[Max Bit Beast Level - Slot 3]
+3009387F 0014

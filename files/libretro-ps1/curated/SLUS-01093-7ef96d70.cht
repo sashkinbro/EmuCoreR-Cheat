@@ -1,0 +1,22 @@
+# SnoCross Championship Racing (SLUS-01093)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/SnoCross%20Championship%20Racing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Drive Through Opponents - Off (Press R2 & Down)]
+D0083496 FDBF
+8009343E 1440
+
+[Drive Through Opponents - On (Press R2 & Up)]
+D0083496 FDEF
+8009343E 1000
+
+[Drive Through Walls - Off (Press L2 & Down)]
+D0083496 FEBF
+80097A72 0C02
+
+[Drive Through Walls - On (Press L2 & Up)]
+D0083496 FEEF
+80097A72 3400

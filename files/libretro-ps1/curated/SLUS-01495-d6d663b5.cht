@@ -1,0 +1,36 @@
+# Sorcerer's Maze (SLUS-01495)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Sorcerer%27s%20Maze%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Have 1st Powerup Purchased]
+801131A2 0100
+
+[Always Have Ball Stuck To Paddle Purchased]
+801131BA 0103
+
+[Always Have Bomb Ball Purchased]
+801131DA 0109
+
+[Always Have Destroyer Ball Purchased]
+801131CA 030B
+
+[Always Have Exploding Balls Purchased]
+801131E2 0106
+
+[Always Have Laser Beam Purchased]
+801131EA 0107
+
+[Always Have Safety Net Purchased]
+801131AA 010D
+
+[Always Have Snake Ball Purchased]
+801131C2 0104
+
+[Always Have Split Ball Purchased]
+801131D2 0105
+
+[Always Have Wide Paddle Purchased]
+801131B2 0101

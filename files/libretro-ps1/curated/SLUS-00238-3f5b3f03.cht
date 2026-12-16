@@ -1,0 +1,54 @@
+# International Track & Field (SLUS-00238)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/International%20Track%20%26%20Field%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[100m Sprint - Full Speed P1]
+801024AA 417E
+
+[100m Sprint - Full Speed P2]
+80103106 417E
+
+[Discus, Hammer Throw, Shot Put - Full energy P1 (Press R2)]
+D00B1628 0002
+80101F36 42A0
+
+[Discus, Hammer Throw, Shot Put - Full energy P2 (Press R2)]
+D00B1860 0004
+80102B92 42A0
+
+[Discus, Hammer Throw, Shot Put - Perfect angle P1 & P2]
+800B18D4 0200
+
+[Hammer - Full Power P2]
+801031CA 42FF
+
+[Javelin - Full power P1]
+800B1912 417F
+
+[Javelin - Full power P2]
+800B31F2 417F
+
+[Javelin - Perfect angle P1 & P2]
+80104530 002D
+
+[Long Jump, Triple Jump - Full speed P1 (Press L1)]
+D00B1628 0004
+800B154A 417F
+
+[Long Jump, Triple Jump - Full speed P2 (Press L1)]
+D00B1860 0004
+800B21A6 417F
+
+[Pole Vault - Full Speed Run-Up P2]
+80103106 417F
+
+[Pole Vault, 100 m Sprint, 100 m Freestyle, 110 m Hurdles - Full speed P1 (Press L2)]
+D00B1628 0001
+80101E72 417F
+
+[Pole Vault, 100 m Sprint, 100 m Freestyle, 110 m Hurdles - Full speed P2 (Press L2)]
+D00B1860 0001
+80102ACE 417F

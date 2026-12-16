@@ -1,0 +1,43 @@
+# Gallop Racer (SLUS-00942)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gallop%20Racer%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Starting Position - 2nd Position Infinite Stamina]
+800EADB6 00FF
+
+[Starting Position - 3rd Position Infinite Stamina]
+800EADF6 00FF
+
+[Starting Position - 4th Position Infinite Stamina]
+800EAE36 00FF
+
+[Starting Position - 5th Position Infinite Stamina]
+800EAE76 00FF
+
+[Starting Position - 6th Position Infinite Stamina]
+800EAEB6 00FF
+
+[Starting Position - 7th Position Infinite Stamina]
+800EAEF6 00FF
+
+[Starting Position - 8th Position Infinite Stamina]
+800EAF36 00FF
+
+[Starting Position - 9th Position Infinite Stamina]
+800EAF76 00FF
+
+[Starting Position - 10th Position Infinite Stamina]
+800EAFB6 00FF
+
+[Starting Position - 11th Position Infinite Stamina]
+800EAFF6 00FF
+
+[Starting Position - 12th Position Infinite Stamina]
+800EB036 00FF
+
+[Starting Position - Infinite Stamina All Positions]
+D00B5AE2 ACC4
+800B5AE2 2400

@@ -1,0 +1,33 @@
+# Strider (SLUS-01142)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Strider%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit Anywhere | Hold L1 + R1 and use the normal slash attack]
+8009B67A 3042
+8009B75E 3042
+8009B876 3042
+E004D8F0 000C
+8009B67A 3402
+E004D8F0 000C
+8009B75E 3402
+E004D8F0 000C
+8009B876 3402
+
+[Infinite time (ASM)]
+8008FDF6 1000
+
+[Invincibile P1]
+800630AE 0002
+
+[Invincibility (Alt)]
+800F7794 0025
+800F7796 9043
+
+[Invincibility (Alt 2)]
+8009ABF2 1000
+
+[Offensive Invincibility 'Most enemies explode on impact']
+800F77A2 2400

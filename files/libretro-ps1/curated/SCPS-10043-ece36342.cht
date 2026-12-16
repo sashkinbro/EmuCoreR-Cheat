@@ -1,0 +1,42 @@
+# Koukaku Kidoutai - Ghost in the Shell (SCPS-10043, SCPS-45092)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Koukaku%20Kidoutai%20-%20Ghost%20in%20the%20Shell%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Mission 1 - Infinite Bomb]
+8012025C 0300
+
+[Mission 10 - Infinite Bomb]
+80125088 0300
+
+[Mission 11 - Infinite Bomb]
+80122F88 0300
+
+[Mission 12 - Infinite Bomb]
+8012DB54 0300
+
+[Mission 2 - Infinite Bomb]
+8011F394 0300
+
+[Mission 2 - Infinite Bomb (Alt)]
+80120C34 0300
+
+[Mission 4 - Infinite Bomb]
+801227A8 0300
+
+[Mission 5 - Infinite Bomb]
+8012FD50 0300
+
+[Mission 6 - Infinite Bomb]
+801276E8 0300
+
+[Mission 7 - Infinite Bomb]
+80125D08 0300
+
+[Mission 8 - Infinite Bomb]
+801204AC 0300
+
+[Mission 9 - Infinite Bomb]
+801253E8 0300

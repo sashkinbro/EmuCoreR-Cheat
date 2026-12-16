@@ -1,0 +1,29 @@
+# Iron Man & X-O Manowar in Heavy Metal (SLUS-00235)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Iron%20Man%20%26%20X-O%20Manowar%20in%20Heavy%20Metal%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Skip Movies]
+80039852 2400
+
+[Ironman - Infinite Boost]
+8001D66C 0000
+8001D66E 0000
+
+[Ironman - Infinite Lives (Both Players)]
+8001D990 0000
+8001D992 0000
+
+[Ironman - Once Hit Become Invincible (Flashes)]
+8001D770 0000
+8001D772 0000
+
+[X-O Manowar - Infinite Boost]
+8002583C 0000
+8002583E 0000
+
+[X-O Manowar - Once Hit Become Invincible (Flashes)]
+8002593C 0000
+8002593E 0000

@@ -1,0 +1,35 @@
+# Street Fighter - Real Battle on Film (SLPS-00070)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20-%20Real%20Battle%20on%20Film%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Player 1 - Low Health]
+801B77AA 0001
+
+[Max Score P1]
+801B7ACC 967F
+801B7ACE 0098
+
+[Player 1 - Mid Air Moves]
+801B7864 0000
+
+[Player 2 - Level 1 Super Bar]
+801B7C62 1010
+
+[Player 2 - Level 2 Super Bar]
+801B7C62 2020
+
+[Player 2 - Low Health]
+801B7B4A 0001
+
+[Max Score P2]
+801B7E6C 967F
+801B7E6E 0098
+
+[Player 2 - Mid Air Moves]
+801B7C04 0000
+
+[Play As Gouki P2]
+801B7E4E 0707

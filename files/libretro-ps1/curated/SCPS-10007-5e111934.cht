@@ -1,0 +1,16 @@
+# Jumping Flash! Aloha Danshaku Funky Daisakusen no Maki (SCPS-10007)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jumping%20Flash%21%20Aloha%20Danshaku%20Funky%20Daisakusen%20no%20Maki%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On)]
+D001C646 1040
+8001C646 1000
+
+[Infinite Credits]
+801017C4 FFFF
+
+[Start Game With 65535 Kiwi]
+80010808 FFFF

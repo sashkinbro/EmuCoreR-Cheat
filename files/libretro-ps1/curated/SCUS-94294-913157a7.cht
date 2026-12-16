@@ -1,0 +1,55 @@
+# Contender (SCUS-94294)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Contender%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[3 Knockdown Rule is Turned Off for Player 1]
+30052945 0000
+
+[3 Knockdown Rule is Turned Off for Player 2]
+30052DF5 0000
+
+[Judge 1 Scores No Points for Player 2]
+80052E4C 0000
+
+[Judge 1 Scores the Maximum Points for Player 1]
+8005299C 00FF
+
+[Judge 2 Scores No Points for Player 2]
+80052E4E 0000
+
+[Judge 2 Scores the Maximum Points for Player 1]
+8005299E 00FF
+
+[Judge 3 Scores No Points for Player 2]
+80052E50 0000
+
+[Judge 3 Scores the Maximum Points for Player 1]
+800529A0 00FF
+
+[Player 1 has all special punches]
+800529B0 0005
+
+[Player 2 Can't Use Special Punches]
+80052E60 0000
+
+[Referee Counts as if Player 2 is Down]
+300792AB 0001
+
+[Select & L1 for Instant 10 Count]
+D0053408 0104
+300792AC 0009
+
+[Select & L2 to End the Round]
+D0053408 0101
+800792CE 0000
+
+[Select & R1 to Reset the 10 Count]
+D0053408 0108
+300792AC 0000
+
+[Select & R2 to Reset the Round Clock]
+D0053408 0102
+800792CE 00B4

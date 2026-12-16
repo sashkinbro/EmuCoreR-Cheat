@@ -1,0 +1,81 @@
+# Disney's The Lion King - Simba's Mighty Adventure (SLUS-01282)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20The%20Lion%20King%20-%20Simba%27s%20Mighty%20Adventure%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Debug Menu]
+D009ADE4 0005
+3009389C 0000
+D009ADE4 000A
+3009389C 0001
+
+[Climb Level - 100% Found]
+3007999C 0064
+
+[Climb Level - Have All Coin Points]
+80079938 01F4
+
+[Climb Level - Have SIMBA]
+300799B7 009F
+
+[Fire Level - 100% Found]
+30079999 0064
+
+[Fire Level - Have All Coin Points]
+80079932 01F4
+
+[Fire Level - Have SIMBA]
+300799B4 009F
+
+[Graveyard Level - 100% Found]
+30079995 0064
+
+[Graveyard Level - Have All Coin Points]
+8007992A 01F4
+
+[Graveyard Level - Have SIMBA]
+300799B0 009F
+
+[More Misc. - Have SIMBA]
+800944F6 FFFF
+
+[Old Friends Level - 100% Found]
+30079997 0064
+
+[Old Friends Level - Have All Coin Points]
+8007992E 01F4
+
+[Old Friends Level - Have SIMBA]
+300799B2 009F
+
+[Outland Attack Level - 100% Found]
+3007999B 0064
+
+[Outland Attack Level - Have All Coin Points]
+80079936 01F4
+
+[Outland Attack Level - Have SIMBA]
+300799B6 009F
+
+[Return of the King Level - 100% Found]
+30079998 0064
+
+[Return of the King Level - Have All Coin Points]
+80079930 01F4
+
+[Return of the King Level - Have SIMBA]
+300799B3 009F
+
+[Rhino Chase Level - 100% Found]
+3007999A 0064
+
+[Rhino Chase Level - Have All Coin Points]
+80079934 01F4
+
+[Rhino Chase Level - Have SIMBA]
+300799B5 009F
+
+[Stampede Level - 100% Found]
+30079996 0064

@@ -1,0 +1,39 @@
+# 1Xtreme (SCUS-94503)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/ESPN%20Extreme%20Games%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P2 Infinite Health]
+8007A290 0500
+
+[P2 Infinite Money]
+801E9034 09D8
+
+[Speed For Rollerblades Is Always 72 MPH]
+8007B1A2 0060
+
+[Speed For Rollerblades Is Always 81 MPH]
+8007B1A2 006B
+
+[Speed For Rollerblades Is Always 90 MPH]
+8007B1A2 0077
+
+[Speed For Rollerblades Is Always 100 MPH]
+8007B1A2 0084
+
+[Speed For Bike Is Always 60 MPH]
+D007B1EC 6BD0
+8007B1A2 0050
+D007B1EC DCA4
+8007B1A2 0000
+
+[Receive Bursts of Speed While Accelerating]
+8007B190 0100
+
+[Speed Is Always Between 40-60 MPH]
+8007B1BA 0020
+
+[Mega-Acceleration]
+8007AB4C 0100

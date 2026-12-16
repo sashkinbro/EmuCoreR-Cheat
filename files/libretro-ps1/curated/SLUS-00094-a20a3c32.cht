@@ -1,0 +1,32 @@
+# Starwinder - The Ultimate Space Race (SLUS-00094)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Starwinder%20-%20The%20Ultimate%20Space%20Race%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Heatseekers]
+8003F75C 0000
+
+[Infinite Warpreels]
+8003F874 0000
+
+[Infinte ammo]
+8003F7B4 0000
+
+[PAL2NTSC]
+3004E5E6 0040
+
+[Timer 00:00:00]
+3002D7DA 0020
+
+[Y-Fix]
+800509C4 0000
+
+[Y-Fix 2]
+80050A40 0000
+80050A42 0000
+
+[Automatic Acceleration - Off (Press Select & R1) (ROM-Version 2.0 or higher required)]
+D00AE17E F7FE
+3002EB10 0012

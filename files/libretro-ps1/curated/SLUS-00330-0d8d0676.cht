@@ -1,0 +1,37 @@
+# Mortal Kombat Trilogy (SLUS-00330)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%20Trilogy%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit Anywhere (Both Players) (Alt)]
+8004FDBA 2400
+8004FD8E 2400
+8004FDCE 1000
+
+[Infinite Fatality Time (v1.1)]
+D00405D4 FF8B
+800405D6 1000
+
+[Invincibility P1 v1.0]
+D00875A0 5E5F
+80087590 003B
+
+[Invincibility P1 v1.1]
+D00879DC 5F1B
+800879CC 003B
+
+[One Button Brutalities - Press HP (v1.0)]
+D0059448 4120
+8005943E 1000
+
+[One Button Brutalities - Press HP (v1.1)]
+D0059794 41A5
+8005978A 1000
+
+[Walk Through Stage Boundaries]
+800456FE 2400
+800456C6 2400
+8003CCDA 1000
+8003CD22 1000

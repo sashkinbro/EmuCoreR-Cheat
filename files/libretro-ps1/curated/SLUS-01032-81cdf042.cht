@@ -1,0 +1,89 @@
+# Digimon World (SLUS-01032)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Digimon%20World%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Best Discipline]
+80138488 0064
+
+[Max Item - Slot 12]
+3013D49C 0063
+
+[Max Item - Slot 13]
+3013D49D 0063
+
+[Max Item - Slot 14]
+3013D49E 0063
+
+[Max Item - Slot 15]
+3013D49F 0063
+
+[Max Item - Slot 16]
+3013D4A0 0063
+
+[Max Item - Slot 17]
+3013D4A1 0063
+
+[Max Item - Slot 18]
+3013D4A2 0063
+
+[Max Item - Slot 19]
+3013D4A3 0063
+
+[Max Item - Slot 20]
+3013D4A4 0063
+
+[Max Item - Slot 21]
+3013D4A5 0063
+
+[Max Item - Slot 22]
+3013D4A6 0063
+
+[Max Item - Slot 23]
+3013D4A7 0063
+
+[Max Item - Slot 24]
+3013D4A8 0063
+
+[Max Item - Slot 25]
+3013D4A9 0063
+
+[Max Item - Slot 26]
+3013D4AA 0063
+
+[Max Item - Slot 27]
+3013D4AB 0063
+
+[Max Item - Slot 28]
+3013D4AC 0063
+
+[Max Item - Slot 29]
+3013D4AD 0063
+
+[Max Item - Slot 30]
+3013D4AE 0063
+
+[Digimon Always Needs Sleep]
+80134EBC 05F5
+
+[Have Key Items]
+301BDFD2 00FF
+301BDFD3 00FF
+
+[Infinite Monochromon Shop Points]
+8013500C 0C62
+
+[Max Merit Points]
+80134FC4 03E7
+
+[No Eating And No Pooping]
+80138478 00FF
+8013849E 00FF
+
+[No Virus]
+8013847E 0000
+
+[Speed-Up Game]
+80115A4C 0000

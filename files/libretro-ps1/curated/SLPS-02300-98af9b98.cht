@@ -1,0 +1,281 @@
+# Biohazard 3 - Last Escape (SLPS-02300)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Biohazard%203%20-%20Last%20Escape%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On)]
+D01840E2 1040
+801840E2 1000
+
+[All Files]
+800D17D4 FFFF
+800D17D6 FFFF
+
+[Infinite Ammo]
+D006D974 FFFF
+8006D974 0000
+D006D994 FFFF
+8006D994 0000
+
+[One Hit Dead]
+D0045720 0006
+80045720 0001
+
+[Total Time (Get Grade S)]
+800D15D0 0000
+800D15D2 0000
+
+[Character Infinite Item Slot - Slot 1]
+300D17DD 0063
+
+[Character Infinite Item Slot - Slot 10]
+300D1801 0063
+
+[Character Infinite Item Slot - Slot 2]
+300D17E1 0063
+
+[Character Infinite Item Slot - Slot 3]
+300D17E5 0063
+
+[Character Infinite Item Slot - Slot 4]
+300D17E9 0063
+
+[Character Infinite Item Slot - Slot 5]
+300D17ED 0063
+
+[Character Infinite Item Slot - Slot 6]
+300D17F1 0063
+
+[Character Infinite Item Slot - Slot 7]
+300D17F5 0063
+
+[Character Infinite Item Slot - Slot 8]
+300D17F9 0063
+
+[Character Infinite Item Slot - Slot 9]
+300D17FD 0063
+
+[Infinite Item Chest Slot - New Game To Make Item Stock = 10 In Heavy Mode, Just Like Getting The Backpack From Start.]
+D006DA60 0008
+8006DA60 000A
+
+[Infinite Item Chest Slot - No Ink To Save You Can Save Even Never Having Any Ink, Must Use W/ 'Sv Ink' Code]
+D0051D44 0008
+80051D44 0000
+
+[Infinite Item Chest Slot - Quick Ending (Press L1+L2+R1+R2)]
+D00CBED8 000F
+800CBF00 C000
+D00CBED8 000F
+300CBF02 0001
+
+[Infinite Item Chest Slot - Rapid Fire]
+D003FC54 0003
+8003FC54 0000
+
+[Infinite Item Chest Slot - Slot 1]
+300D1805 0063
+
+[Infinite Item Chest Slot - Slot 10]
+300D1829 0063
+
+[Infinite Item Chest Slot - Slot 11]
+300D182D 0063
+
+[Infinite Item Chest Slot - Slot 12]
+300D1831 0063
+
+[Infinite Item Chest Slot - Slot 13]
+300D1835 0063
+
+[Infinite Item Chest Slot - Slot 14]
+300D1839 0063
+
+[Infinite Item Chest Slot - Slot 15]
+300D183D 0063
+
+[Infinite Item Chest Slot - Slot 16]
+300D1841 0063
+
+[Infinite Item Chest Slot - Slot 17]
+300D1845 0063
+
+[Infinite Item Chest Slot - Slot 18]
+300D1849 0063
+
+[Infinite Item Chest Slot - Slot 19]
+300D184D 0063
+
+[Infinite Item Chest Slot - Slot 2]
+300D1809 0063
+
+[Infinite Item Chest Slot - Slot 20]
+300D1851 0063
+
+[Infinite Item Chest Slot - Slot 21]
+300D1855 0063
+
+[Infinite Item Chest Slot - Slot 22]
+300D1859 0063
+
+[Infinite Item Chest Slot - Slot 23]
+300D185D 0063
+
+[Infinite Item Chest Slot - Slot 24]
+300D1861 0063
+
+[Infinite Item Chest Slot - Slot 25]
+300D1865 0063
+
+[Infinite Item Chest Slot - Slot 26]
+300D1869 0063
+
+[Infinite Item Chest Slot - Slot 27]
+300D186D 0063
+
+[Infinite Item Chest Slot - Slot 28]
+300D1871 0063
+
+[Infinite Item Chest Slot - Slot 29]
+300D1875 0063
+
+[Infinite Item Chest Slot - Slot 3]
+300D180D 0063
+
+[Infinite Item Chest Slot - Slot 30]
+300D1879 0063
+
+[Infinite Item Chest Slot - Slot 31]
+300D187D 0063
+
+[Infinite Item Chest Slot - Slot 32]
+300D1881 0063
+
+[Infinite Item Chest Slot - Slot 33]
+300D1885 0063
+
+[Infinite Item Chest Slot - Slot 34]
+300D1889 0063
+
+[Infinite Item Chest Slot - Slot 35]
+300D188D 0063
+
+[Infinite Item Chest Slot - Slot 36]
+300D1891 0063
+
+[Infinite Item Chest Slot - Slot 37]
+300D1895 0063
+
+[Infinite Item Chest Slot - Slot 38]
+300D1899 0063
+
+[Infinite Item Chest Slot - Slot 39]
+300D189D 0063
+
+[Infinite Item Chest Slot - Slot 4]
+300D1811 0063
+
+[Infinite Item Chest Slot - Slot 40]
+300D18A1 0063
+
+[Infinite Item Chest Slot - Slot 41]
+300D18A5 0063
+
+[Infinite Item Chest Slot - Slot 42]
+300D18A9 0063
+
+[Infinite Item Chest Slot - Slot 43]
+300D18AD 0063
+
+[Infinite Item Chest Slot - Slot 44]
+300D18B1 0063
+
+[Infinite Item Chest Slot - Slot 45]
+300D18B5 0063
+
+[Infinite Item Chest Slot - Slot 46]
+300D18B9 0063
+
+[Infinite Item Chest Slot - Slot 47]
+300D18BD 0063
+
+[Infinite Item Chest Slot - Slot 48]
+300D18C1 0063
+
+[Infinite Item Chest Slot - Slot 49]
+300D18C5 0063
+
+[Infinite Item Chest Slot - Slot 5]
+300D1815 0063
+
+[Infinite Item Chest Slot - Slot 50]
+300D18C9 0063
+
+[Infinite Item Chest Slot - Slot 51]
+300D18CD 0063
+
+[Infinite Item Chest Slot - Slot 52]
+300D18D1 0063
+
+[Infinite Item Chest Slot - Slot 53]
+300D18D5 0063
+
+[Infinite Item Chest Slot - Slot 54]
+300D18D9 0063
+
+[Infinite Item Chest Slot - Slot 55]
+300D18DD 0063
+
+[Infinite Item Chest Slot - Slot 56]
+300D18E1 0063
+
+[Infinite Item Chest Slot - Slot 57]
+300D18E5 0063
+
+[Infinite Item Chest Slot - Slot 58]
+300D18E9 0063
+
+[Infinite Item Chest Slot - Slot 59]
+300D18ED 0063
+
+[Infinite Item Chest Slot - Slot 6]
+300D1819 0063
+
+[Infinite Item Chest Slot - Slot 60]
+300D18F1 0063
+
+[Infinite Item Chest Slot - Slot 61]
+300D18F5 0063
+
+[Infinite Item Chest Slot - Slot 62]
+300D18F9 0063
+
+[Infinite Item Chest Slot - Slot 63]
+300D18FD 0063
+
+[Infinite Item Chest Slot - Slot 64]
+300D1901 0063
+
+[Infinite Item Chest Slot - Slot 7]
+300D181D 0063
+
+[Infinite Item Chest Slot - Slot 8]
+300D1821 0063
+
+[Infinite Item Chest Slot - Slot 9]
+300D1825 0063
+
+[The Mercenaries Mode - Infinite Character Item Usage All Slots]
+8006D9AA 2400
+
+[The Mercenaries Mode - Reward Total]
+800D1C94 967F
+800D1C96 0098
+
+[The Mercenaries Mode - Save Anywhere (Press L1+Square)]
+D00CBED8 0084
+800D13C0 1D00
+D00CBED8 0084
+800D13C2 8005

@@ -1,0 +1,17 @@
+# Hamunaptra - Ushinawareta Sabaku no Miyako (SLPM-86662)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Hamunaptra%20-%20Ushinawareta%20Sabaku%20no%20Miyako%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[HP Can't Deplete]
+D00C53B4 0124
+800C53B6 2400
+
+[Infinite Ammo / All Weapons]
+50000804 0000
+8009FC36 81FF
+
+[Infinite Lives]
+8009FC20 000A

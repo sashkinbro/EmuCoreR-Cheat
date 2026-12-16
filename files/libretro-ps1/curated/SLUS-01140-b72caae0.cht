@@ -1,0 +1,91 @@
+# Mega Man Legends 2 (SLUS-01140)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mega%20Man%20Legends%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Be Roll In Megaman's Trademark Blue Armor]
+80063FDA 0000
+
+[Force game to 30 FPS (ASM)]
+80010F4C 0002
+80010F4E 2403
+
+[Infinite Train Health]
+80098B88 0600
+
+[Infinite Zenny]
+8009C820 FFFF
+
+[Moon Jump]
+D009BED2 BFFF
+8008C0EA FE00
+D009BED2 AFFF
+8008C0EA FE00
+D009BED2 3FFF
+8008C0EA FE00
+
+[Rapid Buster (ASM)]
+800CE732 2400
+
+[Rapid Buster (RAM)]
+3008C1EE 0004
+E009BED3 FF7F
+3008C1EE 0000
+E009BED3 FF7D
+3008C1EE 0000
+E009BED3 FF3F
+3008C1EE 0000
+E009BED3 FF3D
+3008C1EE 0000
+E009BED3 FFEF
+3008C1EE 0000
+E009BED3 FFED
+3008C1EE 0000
+
+[Unlock All Extra Modes]
+8009C814 0003
+
+[Buster Part Item Slot - Infinite Water Pressure (To Put Out Flames)]
+8008C24A 0100
+
+[Buster Part Item Slot - Press L2+X For Moon Jump (GS 2.2 Or Higher Needed!)]
+E009BEF9 0041
+8008C0EA FF20
+
+[Equipped Special Weapon Modifier - Air Walking (Press Start In The Air)]
+D008C1BE 0008
+8008C0B8 0001
+
+[Equipped Special Weapon Modifier - Continuous Jump (Press X)]
+D009BED2 BFFF
+8008C07A 0001
+
+[Equipped Special Weapon Modifier - Max Charged Special Weapon]
+8008C242 7FFF
+
+[Equipped Special Weapon Modifier - Rising Jump (Press X)]
+D009BED2 BFFF
+8008C0EA FD80
+
+[Equipped Special Weapon Modifier - Walk Thru Walls]
+D009BEF8 4100
+800417FE 2400
+D009BEF8 4100
+800C4770 0000
+D009BEF8 4100
+800B35E6 1000
+D009BEF8 4100
+800B3606 1000
+D009BEF8 2100
+800417FE AE02
+D009BEF8 2100
+800C4770 0008
+D009BEF8 2100
+800B35E6 1040
+D009BEF8 2100
+800B3606 1040
+
+[Zenny - Buy/Sell For Max Money]
+80043EA4 101F

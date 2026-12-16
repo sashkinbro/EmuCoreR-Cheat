@@ -1,0 +1,131 @@
+# Pong - The Next Level (SLUS-00889)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Pong%20-%20The%20Next%20Level%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Penguin Pong Levels Unlocked]
+801F1C94 0105
+801F1C96 0101
+
+[All Soccer Stars Levels Unlocked]
+801F1CA0 0105
+801F1CA2 0101
+
+[All Log Jam Level Unlocked]
+801F1CAC 0105
+801F1CAE 0101
+
+[All Clown Around Levels Unlocked]
+801F1CB8 0105
+801F1CBA 0101
+
+[All Beach Party Levels Unlocked]
+801F1CD4 0105
+801F1CD6 0101
+
+[All Rock N Roll Levels Unlocked]
+801F1CE0 0105
+801F1CE2 0101
+
+[All Seal Jungle Levels Unlocked]
+801F1CEC 0101
+801F1CEE 0101
+
+[All In A Spin Levels Unlocked]
+801F1D14 0105
+801F1D16 0101
+
+[All Puck Pong Levels Unlocked]
+801F1D20 0105
+801F1D22 0101
+
+[All Fishing Frenzy Levels Unlocked]
+801F1D2C 0101
+801F1D2E 0101
+
+[All Jungle Japes Levels Unlocked]
+801F1D54 0105
+801F1D56 0101
+
+[All Balloon Circus Levels Unlocked]
+801F1D60 0101
+801F1D62 0101
+
+[All Flock Fiasco Levels Unlocked]
+801F1D6C 0101
+801F1D6E 0101
+
+[All Dervish Danger Levels Unlocked]
+801F1D94 0501
+801F1D96 0101
+
+[All Pongball Wizard Levels Unlocked]
+801F1DA0 0101
+801F1DA2 0101
+
+[All Frog Follies Levels Unlocked]
+801F1DAC 0101
+801F1DAE 0101
+
+[All Henhouse Surprise Levels Unlocked]
+801F1DD4 0501
+801F1DD6 0101
+
+[All Polar Pivot Levels Unlocked]
+801F1DE0 0101
+801F1DE2 0101
+
+[All Zone 7 Levels Unlocked]
+801F1E14 0101
+801F1E16 0101
+
+[Enable Pong Size/Speed Secret]
+801F1EA2 0001
+801F1EA6 0001
+801F1EDE FFFF
+
+[Have Ball Speed Secret]
+801F1EAA 0001
+801F1EE0 FFFF
+
+[Have Grab Secret]
+801F1EAE 0001
+801F1EE4 FFFF
+
+[Have Whack Secret]
+801F1EB2 0001
+801F1EE8 FFFF
+
+[Have Spin Grab Secret]
+801F1EB6 0001
+801F1EEC FFFF
+
+[Have After Touch Secret]
+801F1EB8 0001
+801F1EF0 FFFF
+
+[Have Smart Bomb Secret]
+801F1EBC 0001
+801F1EF4 FFFF
+
+[Have Magnetic Grab Secret]
+801F1EC0 0001
+801F1EF8 FFFF
+
+[Have Boomerang Secret]
+801F1EC4 0001
+801F1EFC FFFF
+
+[Have Stretch Secret]
+801F1EC8 0001
+801F1F00 FFFF
+
+[Have Spike Secret]
+801F1ECC 0001
+801F1F04 FFFF
+
+[Have Turbo Throw Secret]
+801F1ED0 0001
+801F1F08 FFFF

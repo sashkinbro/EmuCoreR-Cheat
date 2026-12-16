@@ -1,0 +1,28 @@
+# Bomberman World (SLUS-00680)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bomberman%20World%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Complete All Levels]
+80077C20 0004
+
+[Continually Drop Bombs]
+800CCB04 0008
+800CCB06 0008
+
+[Infinite Lives (Alt)]
+300CCB50 0005
+
+[Infinite Time (Alt)]
+30077B82 0000
+
+[Invincibility (Alt)]
+300CCB12 0012
+
+[New Game = Debug Stage Select Menu]
+D00E69CC 03E0
+800E69CC 0800
+D00E69CE 0008
+800E69CE BC0D

@@ -1,0 +1,30 @@
+# Simpsons Wrestling, The (SLUS-01227)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Simpsons%20Wrestling%2C%20The%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Big Heads Enabled]
+80073178 0001
+
+[credit gag enabled]
+800734F0 0001
+
+[Flat Characters enabled]
+8007316C 0001
+
+[Infinite Energy by]
+80073620 0001
+
+[loose energy and die Enabled]
+80073630 0001
+
+[Mirror Match Enabled]
+80072BCC 0001
+
+[Multi Rope Attack Enabled]
+80073638 0001
+
+[No Lines Enabled]
+80073188 0001

@@ -1,0 +1,151 @@
+# 007 - The World Is Not Enough (SLUS-01272)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/007%20-%20The%20World%20Is%20Not%20Enough%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cold Reception - Have AR36 Sniper]
+300B0305 00BA
+
+[Cold Reception - Have Grenade Launcher]
+300B024D 00BA
+
+[Cold Reception - Have Meyer TMP]
+300B0195 00BA
+
+[Cold Reception - Have Wolfram P2K]
+300B00DD 00BA
+
+[Cold Reception - Infinite Ammo AR36 Sniper]
+800B0314 03E7
+
+[Cold Reception - Infinite Ammo Grenade Launcher]
+800B025C 03E7
+
+[Cold Reception - Infinite Ammo Meyer TMP]
+800B01A4 03E7
+
+[Cold Reception - Infinite Ammo Wolfram P2K]
+800B00EC 03E7
+
+[Cold Reception - Max Ammo AR36 Sniper]
+800B0316 03E7
+
+[Cold Reception - Max Ammo Grenade Launcher]
+800B025E 03E7
+
+[Cold Reception - Max Ammo Meyer TMP]
+800B01A6 03E7
+
+[Cold Reception - Max Ammo Wolfram P2K]
+800B00EE 03E7
+
+[Courier - Have Briefcase]
+300B65C1 00BA
+
+[Courier - Have Cell Phone Stunner]
+300B62DD 00BA
+
+[Courier - Have Fainesi Shotgun]
+300B6731 00BA
+
+[Courier - Have Fingerprint Scanner]
+300B6509 00BA
+
+[Courier - Have Flash Bang]
+300B644D 00BA
+
+[Courier - Have Koffler KSS]
+300B6679 00BA
+
+[Courier - Have Satchel Charge]
+300B67E9 00BA
+
+[Courier - Have VLF Disruptor]
+300B6229 00BA
+
+[Courier - Have Wolfram P2K]
+300B6399 00BA
+
+[Courier - Infinite Ammo Cell Phone Stunner]
+800B62EC 03E7
+
+[Courier - Infinite Ammo Fainesi Shotgun]
+800B6740 03E7
+
+[Courier - Infinite Ammo Flash Bang]
+800B645C 03E7
+
+[Courier - Infinite Ammo Koffler KSS]
+800B6688 03E7
+
+[Courier - Infinite Ammo Satchel Charge]
+800B67FA 03E7
+
+[Courier - Infinite Ammo Wolfram P2K]
+800B63A8 03E7
+
+[Courier - Max Ammo Fainesi Shotgun]
+800B6742 03E7
+
+[Courier - Max Ammo Koffler KSS]
+800B668A 03E7
+
+[Courier - Max Ammo Wolfram P2K]
+800B63AA 03E7
+
+[King's Ransom - Have AR36 Sniper]
+300B3575 00BA
+
+[King's Ransom - Have Fainesi Auto]
+300B34BD 00BA
+
+[King's Ransom - Have Frag Grenade]
+300B362D 00BA
+
+[King's Ransom - Have Ingalls Type 20]
+300B3405 00BA
+
+[King's Ransom - Have Satchel Charge]
+300B36E5 00BA
+
+[King's Ransom - Have Wolfram P2K]
+300B334D 00BA
+
+[King's Ransom - Infinite Ammo AR36 Sniper]
+800B3584 03E7
+
+[King's Ransom - Infinite Ammo Cell Phone Stunner]
+800B39D0 03E7
+
+[King's Ransom - Infinite Ammo Fainesi Auto]
+800B34CC 03E7
+
+[King's Ransom - Infinite Ammo Ingalls Type 20]
+800B3414 03E7
+
+[King's Ransom - Infinite Ammo Satchel Charge]
+800B36F6 03E7
+
+[King's Ransom - Infinite Ammo Wolfram P2K]
+800B335C 03E7
+
+[King's Ransom - Infinite Frag Grenade]
+800B3638 03E7
+
+[King's Ransom - Max Ammo AR36 Sniper]
+800B3586 03E7
+
+[King's Ransom - Max Ammo Fainesi Auto]
+800B34CE 03E7
+
+[King's Ransom - Max Ammo Ingalls Type 20]
+800B3416 03E7
+
+[King's Ransom - Max Ammo Wolfram P2K]
+800B335E 03E7
+
+[Russian Roulette - Max Money]
+8009DB6C 967F
+8009DB6E 0098

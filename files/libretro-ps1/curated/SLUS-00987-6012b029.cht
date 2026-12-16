@@ -1,0 +1,59 @@
+# International Track & Field 2000 (SLUS-00987)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/International%20Track%20%26%20Field%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Arcade Mode - P1 No Score]
+800A699C 0000
+
+[Arcade Mode - P2 Max Score]
+800A6B0C FFFF
+
+[Arcade Mode - P2 No Score]
+800A6B0C 0000
+
+[Arcade Mode - P3 Max Score]
+800A6C7C FFFF
+
+[Arcade Mode - P3 No Score]
+800A6C7C 0000
+
+[Arcade Mode - P4 Max Score]
+800A6DEC FFFF
+
+[Arcade Mode - P4 No Score]
+800A6DEC 0000
+
+[Hammer Throw - P1 Always First Attempt]
+D00C8D7C 0001
+800C8D7C 0000
+
+[Hammer Throw - P1 Always Throw for Max Distance]
+800C8DC8 967F
+800C8DCA 0098
+800C8DE4 0001
+
+[Hammer Throw - P1 Infinite Time]
+800C8D98 01C1
+
+[Long Jump - P1 Always First Attempt]
+D00A6828 0001
+800A6828 0000
+
+[Weight Lifting - P1 Always First Attempt]
+D00C51F4 0001
+800C51F4 0000
+
+[Weight Lifting - P1 Max Weight On First Attempt]
+800C4964 967F
+800C4966 0098
+
+[Weight Lifting - P1 Max Weight On Second Attempt]
+800C4968 967F
+800C496A 0098
+
+[Weight Lifting - P1 Max Weight On Third Attempt]
+800C496C 967F
+800C496E 0098

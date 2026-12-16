@@ -1,0 +1,20 @@
+# Adventures of Lomax, The (SCUS-94906)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Adventures%20of%20Lomax%2C%20The%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cheat Mode]
+8006B648 FFFF
+
+[Enable Language Option (Hold Square + Circle)]
+D006B2E0 00A0
+3006B30C 0017
+
+[Invincibility]
+800184C2 1000
+
+[Jump in Midair]
+80014D04 0000
+80014EB0 0000

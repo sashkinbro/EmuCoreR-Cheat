@@ -1,0 +1,237 @@
+# Creatures (SLUS-01438)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Creatures%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Boulder Norn Infinite Lives]
+801063A4 0007
+
+[Boulder Norn Infinite Time]
+80104EF4 0300
+
+[Enable Dbg Options (Alternate)]
+3002CF34 0000
+
+[Enable DNA Option]
+3002CF88 0000
+
+[Enable Exp Option]
+3002CFA4 0000
+
+[Enable Reset All Option]
+3002CFDC 0000
+
+[Enable Reset World Option]
+3002CFC0 0000
+
+[Enable Status Option]
+3002CF6C 0000
+
+[Enable Watches Option]
+3002CF50 0000
+
+[Item Info]
+3010B2B4 0001
+
+[Pac Norn Infinite lives]
+8010B8C8 000A
+
+[Pac Norn max score]
+8010B8E0 FFFF
+
+[Creature 1 - Max health]
+3008C6C6 00FF
+
+[Creature 1 - Max life power]
+3008C6BA 00FF
+
+[Creature 1 - Never Bored]
+3008C6C0 0000
+
+[Creature 1 - Never Exhausted]
+3008C6C1 0000
+
+[Creature 1 - Never Hungry]
+3008C6BC 0000
+
+[Creature 1 - Never tired]
+3008C6BB 0000
+
+[Creature 1 - No pain]
+3008C6BD 0000
+
+[Creature 10 - Max health]
+8008CC66 00FF
+
+[Creature 10 - Max life power]
+3008CC5A 00FF
+
+[Creature 10 - Never Bored]
+8008CC60 0000
+
+[Creature 10 - Never Hungry]
+8008CC5C 0000
+
+[Creature 2 - Max health]
+3008C766 00FF
+
+[Creature 2 - Max life power]
+3008C75A 00FF
+
+[Creature 2 - Never Bored]
+3008C760 0000
+
+[Creature 2 - Never Exhausted]
+3008C761 0000
+
+[Creature 2 - Never Hungry]
+3008C75C 0000
+
+[Creature 2 - Never tired]
+3008C75B 0000
+
+[Creature 2 - No pain]
+3008C75D 0000
+
+[Creature 3 - Max health]
+3008C806 00FF
+
+[Creature 3 - Max life power]
+3008C7FA 00FF
+
+[Creature 3 - Never Bored]
+8008C800 0000
+
+[Creature 3 - Never Hungry]
+3008C7FC 0000
+
+[Creature 3 - Never tired]
+3008C7FB 0000
+
+[Creature 4 - Max health]
+3008C8A6 00FF
+
+[Creature 4 - Max life power]
+3008C89A 00FF
+
+[Creature 4 - Never Bored]
+3008C8A0 0000
+
+[Creature 4 - Never Exhausted]
+3008C8A1 0000
+
+[Creature 4 - Never Hungry]
+3008C89C 0000
+
+[Creature 4 - Never tired]
+3008C89B 0000
+
+[Creature 4 - No pain]
+3008C89D 0000
+
+[Creature 5 - Max health]
+3008C946 00FF
+
+[Creature 5 - Max life power]
+3008C93A 00FF
+
+[Creature 5 - Never Bored]
+3008C940 0000
+
+[Creature 5 - Never Exhausted]
+3008C941 0000
+
+[Creature 5 - Never Hungry]
+3008C93C 0000
+
+[Creature 5 - Never tired]
+3008C93B 0000
+
+[Creature 5 - No pain]
+3008C93D 0000
+
+[Creature 6 - Max Health]
+3008C9E6 00FF
+
+[Creature 6 - Max Life Power]
+3008C9DA 00FF
+
+[Creature 6 - Never Bored]
+3008C9E0 0000
+
+[Creature 6 - Never Exhausted]
+3008C9E1 0000
+
+[Creature 6 - Never Hungry]
+3008C9DC 0000
+
+[Creature 6 - Never Tired]
+3008C9DB 0000
+
+[Creature 6 - No Pain]
+3008C9DD 0000
+
+[Creature 7 - Max health]
+3008CA86 00FF
+
+[Creature 7 - Max life power]
+3008CA7A 00FF
+
+[Creature 7 - Never Bored]
+3008CA80 0000
+
+[Creature 7 - Never Exhausted]
+3008CA81 0000
+
+[Creature 7 - Never Hungry]
+3008CA7C 0000
+
+[Creature 7 - Never tired]
+3008CA7B 0000
+
+[Creature 7 - No pain]
+3008CA7D 0000
+
+[Creature 8 - Max health]
+3008CB26 00FF
+
+[Creature 8 - Max life power]
+3008CB1A 00FF
+
+[Creature 8 - Never Bored]
+3008CB20 0000
+
+[Creature 8 - Never Exhausted]
+3008CB21 0000
+
+[Creature 8 - Never Hungry]
+3008CB1C 0000
+
+[Creature 8 - Never tired]
+3008CB1B 0000
+
+[Creature 8 - No pain]
+3008CB1D 0000
+
+[Creature 9 - Max health]
+3008CBC6 00FF
+
+[Creature 9 - Max life power]
+3008CBBA 00FF
+
+[Creature 9 - Never Bored]
+3008CBC0 0000
+
+[Creature 9 - Never Exhausted]
+3008CBC1 0000
+
+[Creature 9 - Never Hungry]
+3008CBBC 0000
+
+[Creature 9 - Never tired]
+3008CBBB 0000
+
+[Creature 9 - No pain]
+3008CBBD 0000

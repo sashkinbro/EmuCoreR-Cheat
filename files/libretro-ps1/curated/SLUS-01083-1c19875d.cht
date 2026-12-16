@@ -1,0 +1,31 @@
+# Street Sk8er 2 (SLUS-01083)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Sk8er%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Character - Low Points Needed]
+8006F0E4 0001
+
+[All Character - Max Accelerate]
+301FA8B1 000F
+
+[All Character - Max Cornering]
+301FA8B2 000F
+
+[All Character - Max Jump]
+301FA8B4 000F
+
+[All Character - Max Power]
+301FA8B3 000F
+
+[All Character - Max Speed]
+301FA8B0 000F
+
+[All Character - Unlock All Boards]
+8008B534 FFFF
+8008B536 FFFF
+
+[All Character - Unlock Movie Player]
+8008B524 0002

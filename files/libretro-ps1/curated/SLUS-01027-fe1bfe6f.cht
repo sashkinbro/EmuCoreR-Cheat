@@ -1,0 +1,111 @@
+# HBO Boxing (SLUS-01027)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/HBO%20Boxing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max Cut Injure Opponet]
+8008C1E4 03E7
+
+[Max Cut Injure Self]
+8008C1E0 03E7
+
+[Max Defense]
+8008C1F4 03E7
+
+[Max Fouls]
+8008C1E8 03E7
+
+[Max Invincible]
+8008C1C4 03E7
+
+[Max Jab Stat]
+8008C1F8 03E7
+
+[Max Knockdown Self]
+8008C1D8 03E7
+
+[Max Knockout Self]
+8008C1DC 03E7
+
+[Max Left Cross Stat]
+8008C200 03E7
+
+[Max Left Hook Stat]
+8008C208 03E7
+
+[Max Left Uppercut Stat]
+8008C210 03E7
+
+[Max Right Cross Stat]
+8008C204 03E7
+
+[Max Right Hook Stat]
+8008C20C 03E7
+
+[Max Right Uppercut Stat]
+8008C214 03E7
+
+[Max Special Stat]
+8008C220 03E7
+
+[Max Stamina]
+8008C1B4 03E7
+
+[Max Straight Stat]
+8008C1FC 03E7
+
+[Max Strength]
+800801B0 03E7
+
+[Max Trademark Stat]
+8008C224 03E7
+
+[Select & L1 to End Round]
+D0084BEC 0401
+8008CCE0 0000
+
+[Select & L2 to Reset Round Timer]
+D0084BEC 0101
+8008CCE0 00B4
+
+[Create A Fighter - Infinite promoter points]
+D006182E AC83
+8006182C 0000
+D0061456 AC86
+80061454 0000
+D0061D46 AE43
+80061D44 0000
+
+[Create A Fighter - Promoter points increase]
+D0061828 FFFF
+80061828 0001
+D0061450 FFFF
+80061450 0001
+D0061D3C 1823
+30061D3C 0021
+
+[P1 - Infinite health]
+D308DA1A 0001
+8008DA1A 03E7
+D208DA1C FFFF
+8008DA1C FFFF
+
+[P1 - Sudden Death]
+D308DA1A 0000
+8008DA1A 0000
+D308DA1C 0000
+8008DA1C 0000
+
+[P2 - Infinite health]
+D308DC6E 0001
+8008DC6E 03E7
+D208DC70 FFFF
+8008DC70 FFFF
+
+[P2 - Sudden Death]
+D308DC6E 0000
+8008DC6E 0000
+D308DC70 0000
+8008DC70 0000

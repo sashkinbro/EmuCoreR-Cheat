@@ -1,0 +1,21 @@
+# Armored Core - Project Phantasma (SLUS-00670)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Armored%20Core%20-%20Project%20Phantasma%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Target 1 Max Missiles Locked On]
+D0042592 0001
+30042592 0007
+
+[Target 2 Max Missiles Locked On]
+D00425C2 0001
+300425C2 0007
+
+[Target 3 Max Missiles Locked On]
+D00425F2 0001
+300425F2 0007
+
+[Left Arm Weapons - Rapid Fire Right Arm]
+800427EA 0006

@@ -1,0 +1,160 @@
+# WWF Attitude (SLUS-00831)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WWF%20Attitude%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Add Cage To All Matches]
+80068DEA 0002
+
+[Character Creation - Add Weapons to All Matches]
+80068DEA 0001
+
+[Character Creation - Hit Anywhere (Both Players)]
+800202E2 2400
+
+[Character Creation - Max Charisma]
+300CB704 0020
+
+[Character Creation - Max Mat Skills]
+300CB705 0020
+
+[Character Creation - Max Recovery]
+300CB703 0020
+
+[Character Creation - Max Speed]
+300CB702 0020
+
+[Character Creation - Max Strength]
+300CB700 0020
+
+[Character Creation - Max Toughness]
+300CB701 0020
+
+[Character Creation - No Countout Everyone]
+80038772 2400
+
+[Character Creation - P1 - P2 Quick Countout (Press X)]
+D00D0B40 0040
+800EE80C 0000
+
+[Character Creation - P1 - P2 Quick Pin (Press Select)]
+D00D0B40 0100
+800EE898 0086
+
+[Character Creation - P1 - P3 Quick Countout (Press X)]
+D00D0B40 0040
+800F0604 0000
+
+[Character Creation - P1 - P3 Quick Pin (Press Select)]
+D00D0B40 0100
+800F0690 0086
+
+[Character Creation - P1 - P4 Quick Countout (Press X)]
+D00D0B40 0040
+800F23FC 0000
+
+[Character Creation - P1 - P4 Quick Pin (Press Select)]
+D00D0B40 0100
+800F2488 0086
+
+[Character Creation - P1 Can't Be Pinned]
+D0038C04 1021
+800EC22C 0000
+
+[Character Creation - P2 - P1 Quick Countout (Press X)]
+D00D0B44 0040
+800EC1A0 0000
+
+[Character Creation - P2 - P1 Quick Pin (Press Select)]
+D00D0B44 0100
+800EC22C 0086
+
+[Character Creation - P2 - P3 Quick Countout (Press X)]
+D00D0B44 0040
+800F0604 0000
+
+[Character Creation - P2 - P3 Quick Pin (Press Select)]
+D00D0B44 0100
+800F0690 0086
+
+[Character Creation - P2 - P4 Quick Countout (Press X)]
+D00D0B44 0040
+800F23FC 0000
+
+[Character Creation - P2 - P4 Quick Pin (Press Select)]
+D00D0B44 0100
+800F2488 0086
+
+[Character Creation - P2 Can't Be Pinned]
+D0038C04 1021
+800EE898 0000
+
+[Character Creation - P2 No Countout]
+D0038C04 1021
+800EE80C 0384
+
+[Character Creation - P3 - P1 Quick Countout (Press X)]
+D00D0B48 0040
+800EC1A0 0000
+
+[Character Creation - P3 - P1 Quick Pin (Press Select)]
+D00D0B48 0100
+800EC22C 0086
+
+[Character Creation - P3 - P2 Quick Countout (Press X)]
+D00D0B48 0040
+800EE80C 0000
+
+[Character Creation - P3 - P2 Quick Pin (Press Select)]
+D00D0B48 0100
+800EE898 0086
+
+[Character Creation - P3 - P4 Quick Countout (Press X)]
+D00D0B48 0040
+800F23FC 0000
+
+[Character Creation - P3 - P4 Quick Pin (Press Select)]
+D00D0B48 0100
+800F2488 0086
+
+[Character Creation - P3 Can't Be Pinned]
+D0038C04 1021
+800F0690 0000
+
+[Character Creation - P3 No Countout]
+D0038C04 1021
+800F0604 0384
+
+[Character Creation - P4 - P1 Quick Countout (Press X)]
+D00D0B4C 0040
+800EC1A0 0000
+
+[Character Creation - P4 - P1 Quick Pin (Press Select)]
+D00D0B4C 0100
+800EC22C 0086
+
+[Character Creation - P4 - P2 Quick Countout (Press X)]
+D00D0B4C 0040
+800EE80C 0000
+
+[Character Creation - P4 - P2 Quick Pin (Press Select)]
+D00D0B4C 0100
+800EE898 0086
+
+[Character Creation - P4 - P3 Quick Countout (Press X)]
+D00D0B4C 0040
+800F0604 0000
+
+[Character Creation - P4 - P3 Quick Pin (Press Select)]
+D00D0B4C 0100
+800F0690 0086
+
+[Character Creation - P4 Can't Be Pinned]
+D0038C04 1021
+800F2488 0000
+
+[Character Creation - P4 No Countout]
+D0038C04 1021
+800F23FC 0384

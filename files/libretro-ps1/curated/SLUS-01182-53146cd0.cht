@@ -1,0 +1,42 @@
+# Darkstone (SLUS-01182)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Darkstone%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Absorbtion always on]
+800EB968 FFFF
+
+[Berserker always on]
+800EB9C0 FFFF
+
+[Concentration always on]
+800EBA58 FFFF
+
+[Detection always on]
+800EB9B0 FFFF
+
+[Haste always on]
+800EB950 FFFF
+
+[Light always on]
+800EBA00 FFFF
+
+[Meditation always on]
+800EBA50 FFFF
+
+[Night Vision always on]
+800EB948 FFFF
+
+[Orientation always on]
+800EBA60 FFFF
+
+[Prayer always on]
+800EBA80 FFFF
+
+[Ray of Injury always on]
+800EB9F0 FFFF
+
+[Reflection always on]
+800EB9D0 FFFF

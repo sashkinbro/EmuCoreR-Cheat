@@ -1,0 +1,392 @@
+# Final Fantasy Anthology - Final Fantasy V (SLUS-00879)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20Anthology%20-%20Final%20Fantasy%20V%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Graphics restore]
+D4000000 0000
+1102EB44 0400
+D002EB44 E000
+8002EB44 F000
+D4000000 0002
+8002EB44 0000
+
+[Infinite HP (Alt)]
+80020006 270F
+80020008 270F
+80020086 270F
+80020088 270F
+80020106 270F
+80020108 270F
+80020186 270F
+80020188 270F
+
+[Infinite MP (Alt)]
+8002000A 03E7
+8002000C 03E7
+8002008A 03E7
+8002008C 03E7
+8002010A 03E7
+8002010C 03E7
+8002018A 03E7
+8002018C 03E7
+
+[Invincible Against All Status Changes]
+3002001A 0000
+3002001B 0000
+3002001C 0000
+3002001D 0000
+3002009A 0000
+3002009B 0000
+3002009C 0000
+3002009D 0000
+3002011A 0000
+3002011B 0000
+3002011C 0000
+3002011D 0000
+3002019A 0000
+3002019B 0000
+3002019C 0000
+3002019D 0000
+
+[Level 99 After One Battle]
+3002E503 00FF
+8002E504 FFFF
+3002E5A3 00FF
+8002E5A4 FFFF
+3002E553 00FF
+8002E554 FFFF
+3002E5F3 00FF
+8002E5F4 FFFF
+
+[Neo X-Death Won't Attack In Battle]
+80021D86 FFFF
+80021D9C FFFF
+80021D9A FFFF
+80021DAA FFFF
+80021DB6 FFFF
+80021DCC FFFF
+80021DD6 FFFF
+80021DEC FFFF
+80021DE2 FFFF
+
+[Press R2 In Battle To Decrease All Enemies Strength Down To Zero]
+D0007573 00FD
+80020244 0000
+D0007573 00FD
+800202C4 0000
+D0007573 00FD
+80020344 0000
+D0007573 00FD
+800203C4 0000
+D0007573 00FD
+80020444 0000
+D0007573 00FD
+800204C4 0000
+D0007573 00FD
+80020544 0000
+D0007573 00FD
+800205C4 0000
+
+[Press R2 In Battle To Kill All Enemies On Screen Instantly]
+D0007573 00FD
+80020206 0000
+D0007573 00FD
+80020286 0000
+D0007573 00FD
+80020306 0000
+D0007573 00FD
+80020386 0000
+D0007573 00FD
+80020406 0000
+D0007573 00FD
+80020486 0000
+D0007573 00FD
+80020506 0000
+D0007573 00FD
+80020586 0000
+
+[Press R2 In Battle To Prevent All Enemies From Using Magic]
+D0007573 00FD
+8002020A 0000
+D0007573 00FD
+8002028A 0000
+D0007573 00FD
+8002030A 0000
+D0007573 00FD
+8002038A 0000
+D0007573 00FD
+8002040A 0000
+D0007573 00FD
+8002048A 0000
+D0007573 00FD
+8002050A 0000
+D0007573 00FD
+8002058A 0000
+
+[Rename Butz]
+8002E9A8 2211
+8002E9AA 4433
+8002E9AE 6655
+
+[Rename Faris]
+8002E9A2 2211
+8002E9A4 4433
+8002E9A6 6655
+
+[Rename Galuf]
+8002E99C 2211
+8002E99E 4433
+8002E9A0 6655
+
+[Rename Reina]
+8002E996 2211
+8002E998 4433
+8002E99A 6655
+
+[X-Death's Tree Form Won't Attack In Battle]
+80021DC0 FFFF
+
+[Battle Menu Modifier - Character 1 - Class L1-Master!]
+3002E53A 0001
+
+[Battle Menu Modifier - Character 1 - Infinite Class 'HP']
+3002E53B 00E7
+3002E53C 0003
+
+[Battle Menu Modifier - Character 2 - Class L1-Master!]
+3002E58A 0001
+
+[Battle Menu Modifier - Character 2 - Infinite Class 'HP']
+3002E58B 00E7
+3002E58C 0003
+
+[Battle Menu Modifier - Character 3 - Class L1-Master!]
+3002E5DA 0001
+
+[Battle Menu Modifier - Character 3 - Infinite Class 'HP']
+3002E5DB 00E7
+3002E5DC 0003
+
+[Battle Menu Modifier - Character 4 - Class L1-Master!]
+3002E62A 0001
+
+[Battle Menu Modifier - Character 4 - Infinite Class 'HP']
+3002E62B 00E7
+3002E62C 0003
+
+[Character Codes - Faris - Can Equip Everything]
+3002E605 00FF
+
+[Character Codes - Faris - Infinite HP]
+8002E5F6 270F
+
+[Character Codes - Faris - Infinite MP]
+8002E5FA 03E7
+
+[Character Codes - Faris - Level 99]
+3002E5F2 0063
+
+[Character Codes - Faris - Max Exp]
+3002E5F3 00FF
+8002E5F4 FFFF
+
+[Character Codes - Faris - Max HP]
+8002E5F8 270F
+
+[Character Codes - Faris - Max MP]
+8002E5FC 03E7
+
+[Character Codes - Faris - Max Mag. Power]
+3002E617 0063
+
+[Character Codes - Faris - Max Speed]
+3002E615 0063
+
+[Character Codes - Faris - Max Stamina]
+3002E616 0063
+
+[Character Codes - Faris - Max Vigor]
+3002E614 0063
+
+[Character Codes - Galuf - Can Equip Everything]
+3002E5B5 00FF
+
+[Character Codes - Galuf - Infinite HP]
+8002E5A6 270F
+
+[Character Codes - Galuf - Infinite MP]
+8002E5AA 03E7
+
+[Character Codes - Galuf - Level 99]
+3002E5A2 0063
+
+[Character Codes - Galuf - Max Exp]
+3002E5A3 00FF
+8002E5A4 FFFF
+
+[Character Codes - Galuf - Max HP]
+8002E5A8 270F
+
+[Character Codes - Galuf - Max MP]
+8002E5AC 03E7
+
+[Character Codes - Galuf - Max Mag. Power]
+3002E5C7 0063
+
+[Character Codes - Galuf - Max Speed]
+3002E5C5 0063
+
+[Character Codes - Galuf - Max Stamina]
+3002E5C6 0063
+
+[Character Codes - Galuf - Max Vigor]
+3002E5C4 0063
+
+[Character Codes - Reina - Can Equip Everything]
+3002E565 00FF
+
+[Character Codes - Reina - Infinite HP]
+8002E556 270F
+
+[Character Codes - Reina - Infinite MP]
+8002E55A 03E7
+
+[Character Codes - Reina - Level 99]
+3002E552 0063
+
+[Character Codes - Reina - Max Exp]
+3002E553 00FF
+8002E554 FFFF
+
+[Character Codes - Reina - Max HP]
+8002E558 270F
+
+[Character Codes - Reina - Max MP]
+8002E55C 03E7
+
+[Character Codes - Reina - Max Mag. Power]
+3002E577 0063
+
+[Character Codes - Reina - Max Speed]
+3002E575 0063
+
+[Character Codes - Reina - Max Stamina]
+3002E576 0063
+
+[Character Codes - Reina - Max Vigor]
+3002E574 0063
+
+[In-Battle - 1-Hit Death Enemy 1]
+80020206 0000
+
+[In-Battle - 1-Hit Death Enemy 2]
+80020286 0000
+
+[In-Battle - 1-Hit Death Enemy 3]
+80020306 0000
+
+[In-Battle - 1-Hit Death Enemy 4]
+80020386 0000
+
+[In-Battle - 1-Hit Death Enemy 5]
+80020406 0000
+
+[In-Battle - 1-Hit Death Enemy 6]
+80020486 0000
+
+[In-Battle - Character 1 Quick Attack]
+80021D7E 0000
+
+[In-Battle - Character 2 Quick Attack]
+80021D8A 0000
+
+[In-Battle - Character 3 Quick Attack]
+80021D94 0000
+
+[In-Battle - Character 4 Quick Attack]
+80021DA0 0000
+
+[255 ABP After Battle]
+30021EF1 00FF
+
+[Enable Ability]
+3002E8F3 00FF
+
+[Fast Learn The Changing Job Skill]
+3002E53C 00FF
+3002E58C 00FF
+3002E5DC 00FF
+3002E62C 00FF
+
+[Gain 65535 EXP After Each Battle]
+80021CC2 FFFF
+80025C0E FFFF
+8002E016 FFFF
+8006B618 FFFF
+
+[Have All Abilities]
+8002E8F6 FFFF
+8002E8F8 FFFF
+8002E8FC FFFF
+8002E902 FFFF
+8002E904 FFFF
+8002E906 FFFF
+8002E908 FFFF
+
+[Have All Jobs]
+8002E840 FFFF
+3002E842 00FF
+
+[Have All Magic]
+8002E950 FFFF
+8002E952 FFFF
+8002E954 FFFF
+8002E956 FFFF
+8002E958 FFFF
+8002E95A FFFF
+8002E95C FFFF
+8002E95E FFFF
+8002E960 FFFF
+8002E962 FFFF
+
+[Have All Magic (Cheat Device 2.2 Or Higher Needed!)]
+50000A02 0000
+8002E950 FFFF
+
+[Infinite GP]
+8002E946 FFFF
+
+[Infinite Item Usage]
+D00DE838 E740
+800DE83A 2400
+D00DE854 E640
+800DE856 2400
+
+[Max Experience (After Battle)]
+80021F0A FFFF
+80021F0C FFFF
+80021F2A FFFF
+80021F2C FFFF
+80021F4A FFFF
+80021F4C FFFF
+80021F6A FFFF
+80021F6C FFFF
+
+[Time is Always 0:00:00]
+8002E94A 0000
+8002E94C 0000
+
+[Walk Thru Walls]
+D00D1E94 000B
+800D1E96 1000
+D00E1FF4 007A
+800E1FF6 2400
+D00E21D8 0003
+800E21DA 1000
+D00E42B0 0040
+800E42B2 2400
+D00E43AC 0003
+800E43AE 1000

@@ -1,0 +1,21 @@
+# Future Cop - L.A.P.D. (SLUS-00739)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Future%20Cop%20-%20L.A.P.D.%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Videos for Crime War replaces 2 Player]
+D00A3808 0001
+300A3808 0002
+D00A3808 0004
+300A3808 0005
+
+[Invincibility Cheat]
+3009FA8C 0001
+
+[Skip EA Movie]
+80076B92 2400
+
+[Skip Intro Movie]
+80076BBE 2400

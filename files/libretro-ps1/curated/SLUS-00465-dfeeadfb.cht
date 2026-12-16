@@ -1,0 +1,102 @@
+# Triple Play 98 (SLUS-00465)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Triple%20Play%2098%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Max Arm Accuracy (Large)]
+801FF57A 00FF
+
+[Character Creation - Max Arm Accuracy (Small)]
+801FF578 00FF
+
+[Character Creation - Max Batting Power (Large)]
+801FF56E 00FF
+
+[Character Creation - Max Batting Power (Small)]
+801FF56C 00FF
+
+[Character Creation - Max Change-Up (Large)]
+801FF59A 00FF
+
+[Character Creation - Max Change-Up (Small)]
+801FF598 00FF
+
+[Character Creation - Max Contact Change (Large)]
+801FF56A 00FF
+
+[Character Creation - Max Contact Change (Small)]
+801FF568 00FF
+
+[Character Creation - Max Curve (Large)]
+801FF58E 00FF
+
+[Character Creation - Max Curve (Small)]
+801FF58C 00FF
+
+[Character Creation - Max Fastball (Large)]
+801FF586 00FF
+
+[Character Creation - Max Fastball (Small)]
+801FF584 00FF
+
+[Character Creation - Max Fielding Accuracty (Large)]
+801FF57E 00FF
+
+[Character Creation - Max Fielding Accuracty (Small)]
+801FF57C 00FF
+
+[Character Creation - Max Hit Control (Large)]
+801FF566 00FF
+
+[Character Creation - Max Hit Control (Small)]
+801FF564 00FF
+
+[Character Creation - Max Knuckleball (Large)]
+801FF592 00FF
+
+[Character Creation - Max Knuckleball (Small)]
+801FF590 00FF
+
+[Character Creation - Max Reaction Time (Large)]
+801FF582 00FF
+
+[Character Creation - Max Reaction Time (Small)]
+801FF580 00FF
+
+[Character Creation - Max Running Speed (Large)]
+801FF572 00FF
+
+[Character Creation - Max Running Speed (Small)]
+801FF570 00FF
+
+[Character Creation - Max Screwball (Large)]
+801FF5A2 00FF
+
+[Character Creation - Max Screwball (Small)]
+801FF5A0 00FF
+
+[Character Creation - Max Sinker (Large)]
+801FF596 00FF
+
+[Character Creation - Max Sinker (Small)]
+801FF594 00FF
+
+[Character Creation - Max Slider (Large)]
+801FF58A 00FF
+
+[Character Creation - Max Slider (Small)]
+801FF588 00FF
+
+[Character Creation - Max Split Finger (Large)]
+801FF59E 00FF
+
+[Character Creation - Max Split Finger (Small)]
+801FF59C 00FF
+
+[Character Creation - Max Throwing Speed (Large)]
+801FF576 00FF
+
+[Character Creation - Max Throwing Speed (Small)]
+801FF574 00FF

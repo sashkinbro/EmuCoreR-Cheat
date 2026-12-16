@@ -1,0 +1,19 @@
+# Kagero - Kokumeikan Shinshou (SLPS-01421, SLPS-91148, SLPS-91405)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Kagero%20-%20Kokumeikan%20Shinshou%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Max Ark]
+800E6B60 6FFF
+800E6B62 068E
+
+[Perfect Stage Results]
+800E72C8 270F
+800E72D0 270F
+800E72D2 270F
+800E72D4 03E7
+300E72D6 0063
+300E7391 0000
+800E7392 0000

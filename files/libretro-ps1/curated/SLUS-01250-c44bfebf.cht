@@ -1,0 +1,86 @@
+# Spin Jam (SLUS-01250)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Spin%20Jam%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Arcade Mode - Infinite credits]
+300733BF 0004
+
+[Arcade Mode - Start on last level]
+D0073580 0000
+30073580 0063
+
+[Arcade Mode - Start with HighScore]
+D00A7BF4 0000
+800A7BF4 8760
+D00A7BF6 0000
+300A7BF6 0003
+
+[Character Unlocked - Baby]
+3006E28A 0001
+
+[Character Unlocked - Innit]
+3006E289 0001
+
+[Character Unlocked - Moolamb]
+3006E281 0001
+
+[Gallery Completed - All (ROM-Version 2.0 or higher required)]
+50000B0C 0000
+8006B736 0904
+
+[Gallery Completed - Aqualad]
+3006B797 0009
+
+[Gallery Completed - Baby]
+3006B7AF 0009
+
+[Gallery Completed - Baby Bot]
+3006B737 0009
+
+[Gallery Completed - Booger]
+3006B767 0009
+
+[Gallery Completed - Gilly]
+3006B773 0009
+
+[Gallery Completed - Innit]
+3006B7A3 0009
+
+[Gallery Completed - Lemon]
+3006B74F 0009
+
+[Gallery Completed - Moolamb]
+3006B743 0009
+
+[Gallery Completed - Nips]
+3006B75B 0009
+
+[Gallery Completed - Poppy]
+3006B77F 0009
+
+[Gallery Completed - Wigsey]
+3006B78B 0009
+
+[Story Mode - P1's petals always big (Press R1 & R2) (ROM-Version 2.2 or higher required)]
+D008D702 F5FF
+5000072C 0000
+8006B274 FFFF
+5000072C 0000
+8006B276 FFFF
+
+[Story Mode - P2 has never blitz]
+D1073544 0000
+30073544 0000
+
+[Story Mode - P2 has no petals (Press L1 & R1) (ROM-Version 2.2 or higher required)]
+D008D702 F3FF
+5000072C 0000
+8006B3B4 000D
+
+[Story Mode - P2's petals always black (Press L2 & R2) (ROM-Version 2.2 or higher required)]
+D008D702 FCFF
+5000072C 0000
+8006B398 000D

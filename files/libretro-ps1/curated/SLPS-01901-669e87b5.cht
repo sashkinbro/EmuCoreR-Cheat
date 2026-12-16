@@ -1,0 +1,69 @@
+# Rittai Ninja Katsugeki - Tenchu - Shinobi Gaisen (SLPS-01901, SLPS-91174)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rittai%20Ninja%20Katsugeki%20-%20Tenchu%20-%20Shinobi%20Gaisen%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Press Circle To Refill Life]
+D00C5008 0020
+800EA73C 0064
+
+[All Defense Item (Press R1 & R2)]
+D00BE68A F5FF
+8001040C 6363
+D00BE68A F5FF
+8001040E 6363
+D00BE68A F5FF
+80010410 6363
+D00BE68A F5FF
+80010412 6363
+D00BE68A F5FF
+80010414 6363
+D00BE68A F5FF
+80010416 6363
+D00BE68A F5FF
+80010418 6363
+D00BE68A F5FF
+8001041A 6363
+D00BE68A F5FF
+8001041C 6363
+D00BE68A F5FF
+8001041E 6363
+
+[All Magic Attack Item (Press R1 & L1)]
+D00BE68A F3FF
+8012F1FC 6363
+D00BE68A F3FF
+8012F1FE 6363
+D00BE68A F3FF
+8012F200 6363
+D00BE68A F3FF
+8012F202 6363
+D00BE68A F3FF
+8012F204 6363
+D00BE68A F3FF
+8012F206 6363
+D00BE68A F3FF
+8012F208 6363
+D00BE68A F3FF
+8012F20A 6363
+D00BE68A F3FF
+8012F20C 6363
+D00BE68A F3FF
+8012F20E 6363
+D00BE68A F3FF
+8012F210 6363
+D00BE68A F3FF
+8012F212 6363
+
+[Infinite HP (Press Select & L1)]
+D00BE68A FBFE
+8012F150 270F
+
+[Infinite Throwing Stars]
+800EA7E0 06FF
+
+[Push Square Button to Restore Health]
+D00EA744 0080
+800EA73C 0063

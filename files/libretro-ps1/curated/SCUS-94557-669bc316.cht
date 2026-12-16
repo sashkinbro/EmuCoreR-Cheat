@@ -1,0 +1,45 @@
+# NCAA GameBreaker 2000 (SCUS-94557)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NCAA%20GameBreaker%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation Points - Max Accuracy]
+300E8ECE 0064
+
+[Character Creation Points - Max Arm]
+300E8ECF 0064
+
+[Character Creation Points - Max Block]
+300E8ED3 0064
+
+[Character Creation Points - Max Cover]
+300E8ECA 0064
+
+[Character Creation Points - Max Hands]
+300E8ED2 0064
+
+[Character Creation Points - Max Running]
+300E8ED1 0064
+
+[Character Creation Points - Max Speed]
+300E8EC9 0064
+
+[Character Creation Points - Max Stamina]
+300E8ECB 0064
+
+[Character Creation Points - Max Tackle]
+300E8ED4 0064
+
+[Character Creation Points - Mood Berzerk]
+800E8EAE 1640
+
+[Character Creation Points - Reaction 100%]
+800E8EAC 1640
+
+[Character Creation Points - Speed Bullet]
+800E8EA8 1640
+
+[Character Creation Points - Strength Monster]
+800E8EAA 1640

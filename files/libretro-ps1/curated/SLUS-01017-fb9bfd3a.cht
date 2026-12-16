@@ -1,0 +1,41 @@
+# Alundra 2 - A New Legend Begins (SLUS-01017)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alundra%202%20-%20A%20New%20Legend%20Begins%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Have 5X Multiplyer]
+800674B4 0005
+
+[Always Score Max Points]
+80154888 FFFF
+
+[Have All Element]
+30067423 0001
+30067424 0001
+30067425 0001
+30067426 0001
+
+[Infinite EP]
+80067716 03E7
+
+[Max EP]
+80067714 03E7
+
+[Deadeye Zach's Game - 99 Darts]
+8006744C 0063
+
+[Deadeye Zach's Game - Always Have 5X Multi-Player]
+800664B4 0005
+
+[Deadeye Zach's Game - Infinite Tries]
+80154884 0063
+
+[Deadeye Zach's Game - Max Score]
+8015488C 869F
+8015488E 0001
+
+[Deadeye Zach's Game - Time Always 0:00]
+80066BCC 0000
+80066BCE 0000

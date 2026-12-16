@@ -1,0 +1,62 @@
+# Rising Zan - The Samurai Gunman (SLPS-01691)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rising%20Zan%20-%20The%20Samurai%20Gunman%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hero Meter Full Once]
+D00AB5B8 3021
+800AB5B8 0064
+D00AB5BA 0044
+800AB5BA 2446
+
+[Infinite Hustling Time]
+D00AC29C FFFF
+800AC29C 0000
+D00AC228 FFFF
+800AC228 0000
+D00AC248 FFFF
+800AC248 0000
+D00AC390 FFFF
+800AC390 0000
+D00AC484 FFFF
+800AC484 0000
+D00AC2EC FFFF
+800AC2EC 0000
+D00AC2A0 FFFF
+800AC2A0 0000
+D00AC330 FFFF
+800AC330 0000
+D00AC298 FFFF
+800AC298 0000
+
+[Life]
+D00B002A 0043
+800B002A 0040
+D00AFFB2 0043
+800AFFB2 0040
+D00AFFD2 0043
+800AFFD2 0040
+D00B0142 0043
+800B0142 0040
+D00B02CE 0043
+800B02CE 0040
+D00B0076 0043
+800B0076 0040
+D00B0072 0043
+800B0072 0040
+D00B00BE 0043
+800B00BE 0040
+D00B0022 0043
+800B0022 0040
+
+[Rapid To Dome Final Eight Times]
+D003EAB0 0001
+8003EAB0 0008
+
+[Spiritis Max]
+80092676 00C8
+
+[Spirits]
+80092674 00C8

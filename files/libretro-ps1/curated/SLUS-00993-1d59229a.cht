@@ -1,0 +1,70 @@
+# Knockout Kings 2000 (SLUS-00993)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Knockout%20Kings%202000%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Butterbean - Infinite Health]
+801425CE 00C8
+
+[Butterbean - Press 'X' To Fill Meter]
+D00FC6DA 4000
+80142A50 007F
+
+[Butterbean - Slugfest Power-Meter Full]
+80142890 0064
+
+[Character A Boxer - Miniature Boxers]
+800F43F6 0100
+
+[Character A Boxer - Super Chin]
+300C5680 0064
+
+[Character A Boxer - Super Cuts]
+300C5683 0064
+
+[Character A Boxer - Super Heart]
+300C5686 0064
+
+[Character A Boxer - Super Power]
+300C568B 0064
+
+[Character A Boxer - Super Speed]
+300C5684 0064
+
+[Character A Boxer - Super Stamina]
+300C569A 0064
+
+[Character A Boxer - Throbbing Heads]
+800F43F8 0101
+
+[Frank Bruno - Infinite Health]
+8014268E 00C8
+
+[Frank Bruno - Press 'X' To Fill Meter]
+D00FC6DA 4000
+80142B10 007F
+
+[Frank Bruno - Slugfest Power-Meter Full]
+80142950 0064
+
+[Jack Dempsey & Joe Frazier - Infinite Health]
+8014254E 00C8
+
+[Jack Dempsey & Joe Frazier - Press 'X' To Fill Meter]
+D00FC6DA 4000
+801429D0 007F
+
+[Jack Dempsey & Joe Frazier - Slugfest Power-Meter Full]
+80142810 0064
+
+[Michael Grant - Infinite Health]
+8014242E 00C8
+
+[Michael Grant - Press 'X' To Fill Meter]
+D00FC6DA 4000
+801428B0 007F
+
+[Michael Grant - Slugfest Power-Meter Full]
+801426F0 0064

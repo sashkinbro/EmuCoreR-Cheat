@@ -1,0 +1,1127 @@
+# Tomba! 2 - The Evil Swine Return (SCUS-94454)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tomba%21%202%20-%20The%20Evil%20Swine%20Return%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Crystal Worth Modifiers - 7:All regular crystals are worth 1000000]
+80000020 000F
+80000022 3C05
+80000024 4240
+80000026 34A5
+80000028 0008
+8000002A 03E0
+8004AE5C 0008
+8004AE5E 0C00
+8004AE88 0008
+8004AE8A 0C00
+8004AEB4 0008
+8004AEB6 0C00
+8004AEE0 0008
+8004AEE2 0C00
+8004AF0C 0008
+8004AF0E 0C00
+8004AF38 0008
+8004AF3A 0C00
+8004AF64 0008
+8004AF66 0C00
+
+[All chests can be opened from the start]
+50000401 0000
+300BFAD1 0001
+
+[Decrease/Increase trolly speed (L2/R2 Dec/Inc)]
+D00ECF54 0200
+100FB8C4 0064
+D00ECF54 0210
+100FB8C4 0064
+D00ECF54 0230
+100FB8C4 0064
+D00ECF54 0220
+100FB8C4 0064
+D00ECF54 0260
+100FB8C4 0064
+D00ECF54 0240
+100FB8C4 0064
+D00ECF54 02C0
+100FB8C4 0064
+D00ECF54 0280
+100FB8C4 0064
+D00ECF54 0290
+100FB8C4 0064
+D00ECF54 0100
+110FB8C4 0064
+D00ECF54 0110
+110FB8C4 0064
+D00ECF54 0130
+110FB8C4 0064
+D00ECF54 0120
+110FB8C4 0064
+D00ECF54 0160
+110FB8C4 0064
+D00ECF54 0140
+110FB8C4 0064
+D00ECF54 01C0
+110FB8C4 0064
+D00ECF54 0180
+110FB8C4 0064
+D00ECF54 0190
+110FB8C4 0064
+
+[Freeze enemies in place (L3/R3 On/Off) 'See info note']
+D00ECF54 0002
+80000002 0001
+D00ECF54 0004
+80000002 0000
+D0000002 0001
+300BF809 0001
+D0000002 0000
+300BF809 0000
+
+[Golden power invincibility always active (ASM)]
+80059FB8 FE50
+80059FBA 9042
+80066260 FE50
+80066262 9042
+80022C10 FE50
+80022C12 9042
+80020288 FE50
+8002028A 9042
+80022D1C FE50
+80022D1E 9042
+
+[Grapple Almost Anything (ASM)]
+8006997E 2400
+8006130E 1000
+
+[Hit Pigs From Anywhere (ASM)]
+E00ECF55 0020
+80021A1E 2400
+E00ECF55 0000
+80021A1E 1080
+
+[Infinite Boomerangs Range (ASM)]
+E00ECF55 0020
+8006B22A 1400
+E00ECF55 0000
+8006B22A 1067
+
+[Infinite Doka Pin/Graple/Blackjack Range (ASM)]
+E00ECF55 0020
+8006A26E 1400
+E00ECF55 0000
+8006A26E 1067
+
+[Infinite time Kujara washing]
+800BF858 0A8D
+
+[Instantly warp to the final battle (Start+Select)]
+D00ECF54 0009
+300BF839 00FF
+D00ECF54 0009
+300BF83B 000F
+
+[Moon&Multi-Jump (Hold L2+R2 and jump)]
+D00ECF54 4300
+300E7E87 0000
+D00ECF54 4310
+300E7E87 0000
+D00ECF54 4320
+300E7E87 0000
+D00ECF54 4330
+300E7E87 0000
+D00ECF54 4340
+300E7E87 0000
+D00ECF54 4360
+300E7E87 0000
+D00ECF54 4380
+300E7E87 0000
+D00ECF54 4390
+300E7E87 0000
+D00ECF54 43C0
+300E7E87 0000
+D00ECF54 C300
+300E7E87 0000
+D00ECF54 C310
+300E7E87 0000
+D00ECF54 C320
+300E7E87 0000
+D00ECF54 C330
+300E7E87 0000
+D00ECF54 C340
+300E7E87 0000
+D00ECF54 C360
+300E7E87 0000
+D00ECF54 C380
+300E7E87 0000
+D00ECF54 C390
+300E7E87 0000
+D00ECF54 C3C0
+300E7E87 0000
+
+[Multi-Jumps ASM (Hold X)]
+E00BF4FB 00BF
+80057638 FFFF
+E10BF4FB 00BF
+80057638 0001
+
+[Remove all objects and enemies (L3/R3 On/Off) 'ASM code,see info']
+D00ECF54 0002
+80108B62 2400
+D00ECF54 0004
+80108B62 0C01
+
+[Save/Load/Quit Anywhere (L3+R3)]
+D00ECF54 0006
+301FE04A 0002
+
+[Squirrel Clothes will grant you invincibility]
+E00BF88F 000F
+300BFE55 0001
+E10BF88F 000F
+300BFE55 0000
+
+[Squirrel suit gains flight ability (ASM)]
+8005721C EA60
+8005709A 2400
+
+[Squirrel SUPER GOD MODE (Check Note!)]
+30012B5C 0047
+30012B5D 004F
+30012B5E 0044
+30012B5F 0020
+30012B60 004D
+30012B61 004F
+30012B62 0044
+30012B63 0045
+E00BF88F 000F
+300E7FF4 0010
+E00BF88F 000F
+300BF881 0010
+E00BF88F 000F
+300BFE55 0001
+E10BF88F 000F
+300BFE55 0000
+
+[The most annoying code EVER (ASM)]
+80077D5E 2400
+
+[Tomba Matrix Mode (Hold Select) 'See info note']
+D00ECF54 0001
+300BF841 0001
+D10ECF54 0001
+300BF841 0000
+
+[Uncap FPS At 60 FPS (ASM) 'Needs Overclock to remain stable']
+80050CDA 2400
+
+[Uncap FPS Full (ASM)]
+80050CF2 2400
+
+[Undo last evil pig time freeze (Hold Select+Up to toggle On/Off)]
+D00ECF54 0011
+10000002 0001
+D3000002 0000
+300BF873 0000
+D3000002 0032
+300BF873 0001
+D3000002 0064
+80000002 0000
+
+[Unlock all treasure chests without a key (ASM)]
+8003FE80 0001
+8003FE82 3402
+
+[Walk on spikes in 'Donglin Forest']
+D010B3B6 1040
+8010B3B6 1000
+
+[Walk on water (ASM) 'L2+R2+up/down on/off']
+D00ECF55 1003
+800456BE 2400
+D00ECF55 4003
+800456BE 1040
+
+[Have Events Complete - 100 Year Old Man]
+300BF93D 00FF
+
+[Have Events Complete - A Kujara Washing Expert]
+300BF92F 00FF
+
+[Have Events Complete - A Large Flower Seed]
+300BF93A 00FF
+
+[Have Events Complete - A Mermaid in a Water Tank]
+300BF8DE 00FF
+
+[Have Events Complete - A Pig Tribe Clown Statue]
+300BF8DC 00FF
+
+[Have Events Complete - A Rare Collection]
+300BF925 00FF
+
+[Have Events Complete - A Red Treasure Chest]
+300BF8EC 00FF
+
+[Have Events Complete - Adventurer's Chest]
+300BF8ED 00FF
+
+[Have Events Complete - Adventurer's Clue]
+300BF8EE 00FF
+
+[Have Events Complete - Annoying Mushroom]
+300BF8FB 00FF
+
+[Have Events Complete - Ball to The Pigs]
+300BF936 00FF
+
+[Have Events Complete - Baron Turned to Stone]
+300BF931 00FF
+
+[Have Events Complete - Berry Nut's Harvest]
+300BF8FC 00FF
+
+[Have Events Complete - Blast The Rock]
+300BF8C4 00FF
+
+[Have Events Complete - Bring The Big Sack]
+300BF8C8 00FF
+
+[Have Events Complete - Bury it in The Sand]
+300BF8C0 00FF
+
+[Have Events Complete - Capture Evil Earth Pig]
+300BF8DD 00FF
+
+[Have Events Complete - Capture Evil Flame Pig]
+300BF8C7 00FF
+
+[Have Events Complete - Capture Evil Ghost Pig]
+300BF8D6 00FF
+
+[Have Events Complete - Capture Evil Ice Pig]
+300BF8CF 00FF
+
+[Have Events Complete - Capture Evil Water Pig]
+300BF8E4 00FF
+
+[Have Events Complete - Capture The Last Evil Pig]
+300BF8EB 00FF
+
+[Have Events Complete - Chick from an Egg]
+300BF8F0 00FF
+
+[Have Events Complete - Closed Clamshell]
+300BF8F8 00FF
+
+[Have Events Complete - Collect Ice Candy]
+300BF935 00FF
+
+[Have Events Complete - Collect Snow Fireflies]
+300BF921 00FF
+
+[Have Events Complete - Collect The Golden Crabs]
+300BF8BB 00FF
+
+[Have Events Complete - Cooking With Tomba]
+300BF903 00FF
+
+[Have Events Complete - Cools Off & Disappears]
+300BF8BD 00FF
+
+[Have Events Complete - Crystal Panel Blocks A Hole]
+300BF93E 00FF
+
+[Have Events Complete - Deliver to Gran]
+300BF8C6 00FF
+
+[Have Events Complete - Device Guards The Treasure]
+300BF8D4 00FF
+
+[Have Events Complete - Escaped Kujara]
+300BF92B 00FF
+
+[Have Events Complete - Fatigue-Curing Spa]
+300BF924 00FF
+
+[Have Events Complete - Feed The Chicks]
+300BF8F2 00FF
+
+[Have Events Complete - Find Another Reflector]
+300BF8E3 00FF
+
+[Have Events Complete - Forgotten Rucksack]
+300BF915 00FF
+
+[Have Events Complete - Get Bombs]
+300BF8C5 00FF
+
+[Have Events Complete - Get Clay from The Mud]
+300BF8FF 00FF
+
+[Have Events Complete - Getwell Plant Heals Wounds]
+300BF90F 00FF
+
+[Have Events Complete - Ghost Sticker]
+300BF930 00FF
+
+[Have Events Complete - Go to The Burning House]
+300BF8B6 00FF
+
+[Have Events Complete - Golden Tower]
+300BF8EF 00FF
+
+[Have Events Complete - Holy Pedestal]
+300BF928 00FF
+
+[Have Events Complete - Holy Tree]
+300BF923 00FF
+
+[Have Events Complete - I'm Thirsty]
+300BF910 00FF
+
+[Have Events Complete - Invisible Mirror]
+300BF93B 00FF
+
+[Have Events Complete - Invisible Traveler]
+300BF913 00FF
+
+[Have Events Complete - Itchy Charles]
+300BF91D 00FF
+
+[Have Events Complete - Kill The Guards]
+300BF8D1 00FF
+
+[Have Events Complete - Kujara Washing Shed]
+300BF92C 00FF
+
+[Have Events Complete - Kujara's Favorite]
+300BF8CB 00FF
+
+[Have Events Complete - Laughing Traveler]
+300BF912 00FF
+
+[Have Events Complete - Let's Go to Tabby's House]
+300BF8C1 00FF
+
+[Have Events Complete - Let's Help The Clown]
+300BF8DA 00FF
+
+[Have Events Complete - Let's Make a Pot]
+300BF8FD 00FF
+
+[Have Events Complete - Let's Make Dried Fish]
+300BF902 00FF
+
+[Have Events Complete - Let's See The Clown Circus]
+300BF8D9 00FF
+
+[Have Events Complete - Let's Take The Lift]
+300BF8CA 00FF
+
+[Have Events Complete - Lift The Lid on The Well]
+300BF8DB 00FF
+
+[Have Events Complete - Look for The Hammer]
+300BF8C3 00FF
+
+[Have Events Complete - Look for The Last Evil Pig]
+300BF8E5 00FF
+
+[Have Events Complete - Lost & Found]
+300BF8F7 00FF
+
+[Have Events Complete - Lost Clay Spatula]
+300BF8FE 00FF
+
+[Have Events Complete - Make A Light Alloy]
+300BF908 00FF
+
+[Have Events Complete - Melt The Giant Ice]
+300BF8C9 00FF
+
+[Have Events Complete - More Blue for The Picture]
+300BF8D3 00FF
+
+[Have Events Complete - Mythical Tower of Courage]
+300BF916 00FF
+
+[Have Events Complete - Mythical Tower of Strength]
+300BF917 00FF
+
+[Have Events Complete - Mythical Tower of Wisdom]
+300BF918 00FF
+
+[Have Events Complete - Nishiki Bird Servants]
+300BF938 00FF
+
+[Have Events Complete - Normal Fruit]
+300BF90D 00FF
+
+[Have Events Complete - Oil-Smeared Traveler]
+300BF911 00FF
+
+[Have Events Complete - Open The Water Gate]
+300BF8DF 00FF
+
+[Have Events Complete - Other Side of The Waterfall]
+300BF8F5 00FF
+
+[Have Events Complete - Potato Bug Eats Leaves]
+300BF91F 00FF
+
+[Have Events Complete - Pour The Water In]
+300BF8B7 00FF
+
+[Have Events Complete - Precious Ring]
+300BF939 00FF
+
+[Have Events Complete - Pull & Open]
+300BF8BF 00FF
+
+[Have Events Complete - Put in The Spirit's Eye]
+300BF8D0 00FF
+
+[Have Events Complete - Quick! The Trolley]
+300BF907 00FF
+
+[Have Events Complete - Raise The Ladder]
+300BF8CE 00FF
+
+[Have Events Complete - Ready or Not! Here I Come]
+300BF929 00FF
+
+[Have Events Complete - Remove All The Cappers]
+300BF8BE 00FF
+
+[Have Events Complete - Save The Crab!]
+300BF8B8 00FF
+
+[Have Events Complete - Sea Anemone's Burning Dregs]
+300BF919 00FF
+
+[Have Events Complete - Sea Anemone's Ice]
+300BF91A 00FF
+
+[Have Events Complete - Secret of The Aquatic Plant]
+300BF933 00FF
+
+[Have Events Complete - Sink The White Platform]
+300BF8E1 00FF
+
+[Have Events Complete - Snow Firefly Nest]
+300BF920 00FF
+
+[Have Events Complete - Starving Charles]
+300BF91C 00FF
+
+[Have Events Complete - Static Explosion]
+300BF8CD 00FF
+
+[Have Events Complete - Strange Fruit]
+300BF90C 00FF
+
+[Have Events Complete - Straving Traveler]
+300BF914 00FF
+
+[Have Events Complete - Switch with Donglin]
+300BF932 00FF
+
+[Have Events Complete - Taboo Fruit]
+300BF926 00FF
+
+[Have Events Complete - Take The Grapple]
+300BF8D2 00FF
+
+[Have Events Complete - The Best Hash Potatoes]
+300BF904 00FF
+
+[Have Events Complete - The Broken-Up Mermaid Harp]
+300BF8E0 00FF
+
+[Have Events Complete - The Cook's Special Menu]
+300BF905 00FF
+
+[Have Events Complete - The Crab Basket]
+300BF8BA 00FF
+
+[Have Events Complete - The Crying Door]
+300BF90B 00FF
+
+[Have Events Complete - The Evil Earth Pig Plate]
+300BF8E9 00FF
+
+[Have Events Complete - The Evil Flame Pig Plate]
+300BF8E6 00FF
+
+[Have Events Complete - The Evil Ghost Pig Plate]
+300BF8E8 00FF
+
+[Have Events Complete - The Evil Ice Pig Plate]
+300BF8E7 00FF
+
+[Have Events Complete - The Evil Water Pig Plate]
+300BF8EA 00FF
+
+[Have Events Complete - The Fuel that Burns Well]
+300BF901 00FF
+
+[Have Events Complete - The Hidden Diary]
+300BF8CC 00FF
+
+[Have Events Complete - The Laughing Door]
+300BF90A 00FF
+
+[Have Events Complete - The Stuck Fishhook Line]
+300BF8F6 00FF
+
+[Have Events Complete - The Tiny Mouse House]
+300BF8F9 00FF
+
+[Have Events Complete - The Ultimate Sculpture]
+300BF927 00FF
+
+[Have Events Complete - The Washing Machine Fuse]
+300BF92E 00FF
+
+[Have Events Complete - Tiny Mouse's Berry Nuts]
+300BF8FA 00FF
+
+[Have Events Complete - Tiny Tomba, Mini Tomba]
+300BF937 00FF
+
+[Have Events Complete - Too Dark to See]
+300BF922 00FF
+
+[Have Events Complete - Trolley Ticket]
+300BF906 00FF
+
+[Have Events Complete - Turbo Trolley]
+300BF909 00FF
+
+[Have Events Complete - Unmoving Blessed Priest]
+300BF934 00FF
+
+[Have Events Complete - Use Pig Suit to Talk]
+300BF8D7 00FF
+
+[Have Events Complete - Use Rock Crabs for Balance]
+300BF8D5 00FF
+
+[Have Events Complete - Use The Seesaw]
+300BF8D8 00FF
+
+[Have Events Complete - Wake Up The Giant Fish]
+300BF8E2 00FF
+
+[Have Events Complete - Wash The Kujara]
+300BF92D 00FF
+
+[Have Events Complete - Wash The Strange Lump]
+300BF8C2 00FF
+
+[Have Events Complete - What's Inside The Mud]
+300BF900 00FF
+
+[Have Events Complete - Where is The Bird's Nest]
+300BF8F1 00FF
+
+[Have Events Complete - Where's My Son]
+300BF90E 00FF
+
+[Have Events Complete - Who's The Liar]
+300BF92A 00FF
+
+[Have Events Complete - Win's Windmill]
+300BF8BC 00FF
+
+[Have Events Complete - Wind it Up]
+300BF8B9 00FF
+
+[Have Events Complete - Witch's Concoction]
+300BF91B 00FF
+
+[Have Events Complete - Wormy Charles]
+300BF91E 00FF
+
+[Have Events Complete - Yan of The Hidden Village]
+300BF93C 00FF
+
+[Have Item - 1/2 Boiled Potato]
+300BFB31 0009
+
+[Have Item - 1/2 Spell of Courage]
+300BFB24 0009
+
+[Have Item - 1/2 Spell of Strength]
+300BFB26 0009
+
+[Have Item - 1/2 Spell of Wisdom]
+300BFB28 0009
+
+[Have Item - 100 Year Amulet]
+300BFB59 0009
+
+[Have Item - Anemone's Hot Dregs]
+300BFAF2 0009
+
+[Have Item - Anemone's Icey Dregs]
+300BFAF3 0009
+
+[Have Item - Badge of Liars]
+300BFB3B 0009
+
+[Have Item - Baked Banana]
+300BFAFD 0009
+
+[Have Item - Banana]
+300BFB39 0009
+
+[Have Item - Baron]
+300BFB13 0009
+
+[Have Item - Big Piece of Meat]
+300BFB2D 0009
+
+[Have Item - Big Sack]
+300BFAE1 0009
+
+[Have Item - Big Steak]
+300BFB2F 0009
+
+[Have Item - Bird Clothes]
+300BFAC2 0001
+
+[Have Item - Blue Chick]
+300BFAED 0009
+
+[Have Item - Blue Fruit]
+300BFAE4 0009
+
+[Have Item - Blue Key]
+300BFAD3 0009
+
+[Have Item - Boiled Potato]
+300BFB32 0009
+
+[Have Item - Bombs]
+300BFADF 0009
+
+[Have Item - Carpenter Book]
+300BFAE8 0009
+
+[Have Item - Chick Food]
+300BFB01 0009
+
+[Have Item - Clay]
+300BFAFE 0009
+
+[Have Item - Clay Spatula]
+300BFAFF 0009
+
+[Have Item - Clear Fruit]
+300BFB20 0009
+
+[Have Item - Closet Key]
+300BFAE7 0009
+
+[Have Item - Coal Mine Bell]
+300BFB5A 0009
+
+[Have Item - Cold Powder]
+300BFAD5 0009
+
+[Have Item - Crystal]
+300BFB52 0009
+
+[Have Item - Crystal Panel]
+300BFB53 0009
+
+[Have Item - Donglin Bell]
+300BFB5B 0009
+
+[Have Item - Dried Fish]
+300BFB2C 0009
+
+[Have Item - Dried Fish Sandwich]
+300BFB1B 0009
+
+[Have Item - Dwarf's Proof]
+300BFB4A 0009
+
+[Have Item - Empty Bucket]
+300BFADC 0009
+
+[Have Item - Empty Bucket (Alt)]
+300BFB15 0009
+
+[Have Item - Evil Earth Pig Robe]
+300BFAC9 0001
+
+[Have Item - Evil Flame Pig Robe]
+300BFAC6 0001
+
+[Have Item - Evil Ghost Pig Robe]
+300BFAC8 0001
+
+[Have Item - Evil Ice Pig Robe]
+300BFAC7 0001
+
+[Have Item - Evil Water Pig Robe]
+300BFACA 0001
+
+[Have Item - Full Water Bucket]
+300BFB17 0009
+
+[Have Item - Getwell Plant]
+300BFB05 0009
+
+[Have Item - Gold Fishhook]
+300BFAF9 0009
+
+[Have Item - Golden Crab]
+300BFADE 0009
+
+[Have Item - Golden Moon]
+300BFB4F 0009
+
+[Have Item - Golden Power]
+300BFB0C 0009
+
+[Have Item - Golden Star]
+300BFB50 0009
+
+[Have Item - Golden Sun]
+300BFAEB 0009
+
+[Have Item - Green Key]
+300BFAD2 0009
+
+[Have Item - Harp's Left Side]
+300BFB55 0009
+
+[Have Item - Harp's Right Side]
+300BFB54 0009
+
+[Have Item - Hash Potato Sandwich]
+300BFB1C 0009
+
+[Have Item - Have All Items (Cheat Device 2.2 Or Higher Needed!)]
+50000502 0000
+800BFAD0 0909
+300BFADA 0009
+300BFADC 0009
+800BFADE 0909
+50001402 0000
+800BFAE0 0909
+300BFB08 0009
+300BFB0A 0009
+50000A02 0000
+800BFB0C 0909
+50000E02 0000
+800BFB20 0909
+300BFB3C 0009
+50000B02 0000
+800BFB46 0909
+
+[Have Item - Have All Outfits (Cheat Device 2.2 Or Higher Needed!)]
+300BFAC0 0001
+50000402 0000
+800BFAC2 0101
+300BFACA 0001
+
+[Have Item - Have All Outfits/Weapons II (Cheat Device 2.2 Or Higher Needed!)]
+50000602 0000
+800BFAB4 0101
+
+[Have Item - Have Blackjack]
+300BFAB4 0001
+
+[Have Item - Have Boomerang]
+300BFAB7 0001
+
+[Have Item - Have Doka Pin]
+300BFAB6 0001
+
+[Have Item - Have Fast Pants]
+300BFABF 0001
+
+[Have Item - Have Fire Hammer]
+300BFABB 0001
+
+[Have Item - Have Glacier Boomerang]
+300BFAB9 0001
+
+[Have Item - Have Grapple]
+300BFAB5 0001
+
+[Have Item - Have Green Pants]
+300BFABE 0001
+
+[Have Item - Have Hammer]
+300BFABA 0001
+
+[Have Item - Have Ice Boomerang]
+300BFAB8 0001
+
+[Have Item - Have Pig Ball]
+300BFABD 0001
+
+[Have Item - Have Torch Hammer]
+300BFABC 0001
+
+[Have Item - Healthy Lunch]
+300BFB0D 0009
+
+[Have Item - Hexagon Gear]
+300BFAD9 0009
+
+[Have Item - Hi-Purity Hardonium]
+300BFB38 0009
+
+[Have Item - Hi-Purity Lightomite]
+300BFB37 0009
+
+[Have Item - High Pitch Pearl]
+300BFB56 0009
+
+[Have Item - Holy Water Bucket]
+300BFB19 0009
+
+[Have Item - Hot Powder]
+300BFAD6 0009
+
+[Have Item - Hot Water Bucket]
+300BFB18 0009
+
+[Have Item - Ice Candy]
+300BFB2A 0009
+
+[Have Item - Ice Statue]
+300BFB3C 0009
+
+[Have Item - Invisible Mirror]
+300BFB0A 0009
+
+[Have Item - Itching Slave]
+300BFB3A 0009
+
+[Have Item - Item Enabler (Must Be On)]
+300BF8A1 00FF
+
+[Have Item - Large Flower Seed]
+300BFB48 0009
+
+[Have Item - Large Fuse]
+300BFB02 0009
+
+[Have Item - Large Lunch Box]
+300BFB0F 0009
+
+[Have Item - Last Pig Bag]
+300BFAD0 0009
+
+[Have Item - Light Alloy]
+300BFAFC 0009
+
+[Have Item - Light Cutting Box]
+300BFB03 0009
+
+[Have Item - Low Pitch Pearl]
+300BFB57 0009
+
+[Have Item - Low-Purity Hardonium]
+300BFB36 0009
+
+[Have Item - Low-Purity Lightomite]
+300BFB35 0009
+
+[Have Item - Lunch Box]
+300BFB10 0009
+
+[Have Item - Magic Juice]
+300BFB11 0009
+
+[Have Item - Magic Water]
+300BFB12 0009
+
+[Have Item - Magic Wings]
+300BFB14 0009
+
+[Have Item - Master's Pot]
+300BFB00 0009
+
+[Have Item - Mermaid Bucket]
+300BFB16 0009
+
+[Have Item - Mermaid Scale]
+300BFAD7 0009
+
+[Have Item - Mermaid's Harp]
+300BFB58 0009
+
+[Have Item - Miner's Ring]
+300BFB47 0009
+
+[Have Item - Minitta Bell]
+300BFB4C 0009
+
+[Have Item - Minitta Mushroom]
+300BFB21 0009
+
+[Have Item - Mizuno's Proof]
+300BFB4B 0009
+
+[Have Item - Mountain Peach]
+300BFAE2 0009
+
+[Have Item - Mudball]
+300BFB33 0009
+
+[Have Item - Mudball Surprise]
+300BFB34 0009
+
+[Have Item - Mystery Mushroom]
+300BFB1E 0009
+
+[Have Item - Mystery Reflector]
+300BFB51 0009
+
+[Have Item - Nishiki's Wings]
+300BFB08 0009
+
+[Have Item - Normal Fruit]
+300BFB1F 0009
+
+[Have Item - Old Man's Proof]
+300BFB4E 0009
+
+[Have Item - Paon Grass]
+300BFAE6 0009
+
+[Have Item - Petit-Face Flower]
+300BFB49 0009
+
+[Have Item - Pig Nose Panel]
+300BFAE9 0009
+
+[Have Item - Pig Suit]
+300BFAC4 0001
+
+[Have Item - Potato]
+300BFB30 0009
+
+[Have Item - Power Coal]
+300BFAFB 0009
+
+[Have Item - Rare Crab]
+300BFAF0 0009
+
+[Have Item - Rare Fish]
+300BFAEE 0009
+
+[Have Item - Rare Shrimp]
+300BFAF1 0009
+
+[Have Item - Rare Squid]
+300BFAEF 0009
+
+[Have Item - Red Chick]
+300BFAEC 0009
+
+[Have Item - Red Key]
+300BFAD1 0009
+
+[Have Item - Rock Crab]
+300BFAE5 0009
+
+[Have Item - Rucksack]
+300BFB06 0009
+
+[Have Item - Seeds of Strength]
+300BFAEA 0009
+
+[Have Item - Small Fish]
+300BFB2B 0009
+
+[Have Item - Small Mud Clump]
+300BFB46 0009
+
+[Have Item - Snow Firefly]
+300BFB29 0009
+
+[Have Item - Snow Firefly Box]
+300BFB04 0009
+
+[Have Item - Special Lunch]
+300BFB0E 0009
+
+[Have Item - Spell of Courage]
+300BFB23 0009
+
+[Have Item - Spell of Strength]
+300BFB25 0009
+
+[Have Item - Spell of Wisdom]
+300BFB27 0009
+
+[Have Item - Spoon]
+300BFB07 0009
+
+[Have Item - Squirrel Clothes]
+300BFAC3 0001
+
+[Have Item - Star-shaped Cog]
+300BFAD8 0009
+
+[Have Item - Steak Sandwich]
+300BFB1A 0009
+
+[Have Item - Swimming Pig Suit]
+300BFAC5 0001
+
+[Have Item - Taboo Fruit]
+300BFB22 0009
+
+[Have Item - Tiny Flame Pig]
+300BFAF5 0009
+
+[Have Item - Tiny Flying Pig]
+300BFAF4 0009
+
+[Have Item - Tiny Ghost Pig]
+300BFAF7 0009
+
+[Have Item - Tiny Ice Pig]
+300BFAF6 0009
+
+[Have Item - Tiny Water Pig]
+300BFAF8 0009
+
+[Have Item - Toradako Oil Remover]
+300BFB1D 0009
+
+[Have Item - Traveler's Diary]
+300BFAE3 0009
+
+[Have Item - Triangle Gear]
+300BFADA 0009
+
+[Have Item - Trolley Rail]
+300BFAE0 0009
+
+[Have Item - Trolley Ticket]
+300BFAFA 0009
+
+[Have Item - Turbo Pants]
+300BFAC0 0001
+
+[Have Item - Underdone Meat]
+300BFB2E 0009
+
+[Have Item - White Key]
+300BFAD4 0009
+
+[Have Item - Yan's Proof]
+300BFB4D 0009

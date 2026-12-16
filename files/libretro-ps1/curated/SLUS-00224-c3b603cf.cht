@@ -1,0 +1,112 @@
+# Disruptor (SLUS-00224)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disruptor%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 HP Krieger (All Four Phases) (Final Level)]
+D00B92FE 7803
+800B92FE 0003
+D00B92FE 9103
+800B92FE 0003
+D00B92FE AA03
+800B92FE 0003
+D00B92FE C303
+800B92FE 0003
+
+[All 4 Health Upgrades]
+80077664 00C8
+
+[AM Blaster Never Needs To Charge Up (Shoots At Full Charge Even When Tapping Fire)]
+30071234 0021
+
+[Greater Draw Distance]
+800715E0 0300
+800715EC 0580
+
+[Have All Psionics]
+30077B5F 0001
+30077B63 0001
+30077B67 0001
+30077B6B 0001
+30077B6F 0001
+
+[Hold Circle To Moon Jump]
+E0007573 00DF
+800775DC 2EE0
+E0007573 00DF
+800775DE 0000
+
+[Hold X To Hover]
+E0007573 00BF
+800775DC 0000
+E0007573 00BF
+800775DE 0000
+E0007573 00AF
+800775DC 0000
+E0007573 00AF
+800775DE 0000
+E0007573 003F
+800775DC 0000
+E0007573 003F
+800775DE 0000
+
+[Infinite Alternative Ammo Lockon Cannon]
+30056AA4 0064
+
+[Infinite Ammo Lockon Cannon (Alternate)]
+80056AA0 0383
+
+[Infinite Energy]
+80077660 0096
+
+[Infinite High Frequency Phase Weapon Ammo (Alternate)]
+80056A9C 0064
+
+[Infinite Phase Weapon Ammo (Alternate)]
+80056A98 0383
+
+[Infinite Psionic Power]
+80077668 03E7
+
+[Infinite Time In Reactor Level]
+8007143C EA5A
+
+[Invincibility (No Damage Effects/Red Screen/Character Pain Sound)]
+80077660 03E7
+3007762C 0010
+
+[Maximum Psionic Power (200, Like on Mars level after grabbing psionic orb)]
+8007766C 00C8
+
+[Press L1 + R1 + X + Down For Simulated Crouching, L1 + R1 + X + Up To Stand]
+D0007572 B3BF
+80000002 4D43
+D0007572 B3EF
+80000002 0000
+D0000002 4D43
+80077608 0020
+
+[Press L1+L2+R1+R2+Start To Instantly Complete Mission]
+D0007572 F0F7
+30077637 0022
+
+[Rapid Fire (Psionics)]
+80077684 0000
+
+[Reactor Level End Fix For Overclocked Emulation (Up To 400% Overclocking)]
+D307765C 024B
+8007765C 024B
+
+[(ASM) - Ammo Never Decreases (All Weapons, including Secondary Ammo) (ASM)]
+80032980 2400
+80032CCC 2400
+80032D1A 2400
+
+[(ASM) - Psionic Power Never Decreases (All Psionics, including Terrablast) (ASM)]
+80033430 2400
+80033640 2400
+80033710 2400
+800337A8 2400
+80033880 2400

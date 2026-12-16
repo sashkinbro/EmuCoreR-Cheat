@@ -1,0 +1,84 @@
+# Rayman (SLUS-00005)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rayman%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Death Bosses/Enemies]
+801491BC 0001
+801491BE 2402
+8019AB68 0000
+8019AB6A 2403
+801763A0 0000
+801763A2 2402
+8017DC88 0000
+8017DC8A 2402
+8014D500 0000
+8014D502 2402
+801927E8 0000
+801927EA 2402
+
+[Debug Mode? (Select+Triangle)]
+D01F7EDA EFFE
+301D7888 0001
+
+[Disable Death Animation (Rayman)]
+30188858 0000
+
+[Invincibility ('Select' to momentarily disable)]
+301F61E2 004D
+D01F7EDA FFFE
+801F61E2 FFFF
+
+[Jump in Midair]
+801829A6 0000
+
+[Levitation (X+O)]
+D01F7EDA 9FFF
+301F61CF 00FF
+
+[Moon Jump (RAM)]
+E01F7EDB 00BF
+801F61CE FFFB
+E01F7EDB 009F
+801F61CE FFFB
+E01F7EDB 003F
+801F61CE FFFB
+
+[Pause For 5 Lives]
+8013513A 2400
+
+[Pause For PIP Mode]
+8013506A 2400
+
+[PIP Mode (Select+Up: Enable; Select+Down: Disable)]
+D01F7EDA FFEE
+301CF0DA 0001
+D01F7EDA FFBE
+301CF0DA 0000
+
+[Press Select For 99 Tings]
+D01F7EDA FFFE
+301E4D56 0063
+
+[Slow Motion (Triangle+Up: Enable; Triangle+Down: Normal)]
+D01F7EDA EFEF
+301CF0DB 0001
+D01F7EDA EFBF
+301CF0DB 0000
+
+[Super Golden Glove]
+301D8B34 000A
+
+[Enable Rayman's Helicopter Power Anywhere (ASM)]
+D01838FA 1040
+801838FA 2400
+D0183AE6 1040
+80183AE6 2400
+D0183B16 1462
+80183B16 2400
+
+[Powers Off' (Select+Right)]
+D01F7EDA FFDE
+801F43D0 0001

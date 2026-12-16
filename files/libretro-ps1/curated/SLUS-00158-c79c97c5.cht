@@ -1,0 +1,656 @@
+# King's Field (SLUS-00158)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/King%27s%20Field%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Have 50,000 HP]
+80199428 C350
+
+[Always Have 50,000 Max HP]
+80199426 C350
+
+[Always Have 50,000 Max MP]
+8019942C C350
+
+[Always Have 50,000 MP]
+8019942A C350
+
+[Enemes Usually Drop 1000g]
+8017D446 03E8
+
+[Get 65,535 Experience Points When You Hit An Enemy]
+80199414 FFFF
+
+[Have Item/Weapon - Have 'A']
+8009B58E 0063
+
+[Have Item/Weapon - Have 'A' (Alt)]
+8009B59A 0063
+
+[Have Item/Weapon - Have 'A' (Alt 2)]
+8009B5A2 6300
+
+[Have Item/Weapon - Have 'A' And Elf's Key]
+8009B58E 6363
+
+[Have Item/Weapon - Have 'A' And Moon Gate]
+8009B59A 6363
+
+[Have Item/Weapon - Have 'A'(Potion)]
+8009B57C 6300
+
+[Have Item/Weapon - Have Amulet of Mist]
+8009B566 0063
+
+[Have Item/Weapon - Have Amulet of Mist And Lightwave Ring]
+8009B566 6363
+
+[Have Item/Weapon - Have Antidote]
+8009B576 6300
+
+[Have Item/Weapon - Have Arbalest]
+8009B53C 6300
+
+[Have Item/Weapon - Have Arrow For The Bow]
+8009B5A0 6300
+
+[Have Item/Weapon - Have Bastard Sword]
+8009B530 6300
+
+[Have Item/Weapon - Have Battle Hammer]
+8009B530 0063
+
+[Have Item/Weapon - Have Battle Hammer And Bastard Sword]
+8009B530 6363
+
+[Have Item/Weapon - Have Blood Crown]
+8009B544 0063
+
+[Have Item/Weapon - Have Blood Crown And Lightning Helm]
+8009B544 6363
+
+[Have Item/Weapon - Have Blood Stone]
+8009B572 6300
+
+[Have Item/Weapon - Have Blue Potion]
+8009B578 6300
+
+[Have Item/Weapon - Have Bow]
+8009B53C 0063
+
+[Have Item/Weapon - Have Bow And Arbalest]
+8009B53C 6363
+
+[Have Item/Weapon - Have Breast Plate]
+8009B548 0063
+
+[Have Item/Weapon - Have Breast Plate And Knight Plate]
+8009B548 6363
+
+[Have Item/Weapon - Have Crescent Axe]
+8009B532 0063
+
+[Have Item/Weapon - Have Crystal]
+8009B68C 0063
+
+[Have Item/Weapon - Have Crystal And Crystal Shard]
+8009B68C 6363
+
+[Have Item/Weapon - Have Crystal Flask]
+8009B57E 0063
+
+[Have Item/Weapon - Have Crystal Flask And Figure of Seath]
+8009B57E 6363
+
+[Have Item/Weapon - Have Crystal Guard]
+8009B550 6300
+
+[Have Item/Weapon - Have Crystal Shard]
+8009B68C 6300
+
+[Have Item/Weapon - Have Dagger]
+8009B52C 0063
+
+[Have Item/Weapon - Have Dagger And Short Sword]
+8009B52C 6363
+
+[Have Item/Weapon - Have Dark Armor]
+8009B54A 6300
+
+[Have Item/Weapon - Have Dark Crystal]
+8009B68A 6300
+
+[Have Item/Weapon - Have Dark Slayer]
+8009B53A 6300
+
+[Have Item/Weapon - Have Death Walkers]
+8009B55E 0063
+
+[Have Item/Weapon - Have Death Walkers And Ruinous Boots]
+8009B55E 6363
+
+[Have Item/Weapon - Have Demon Pick]
+8009B682 6300
+
+[Have Item/Weapon - Have Demon's Hands]
+8009B558 0063
+
+[Have Item/Weapon - Have Demon's Hands And Ruinous Gloves]
+8009B558 6363
+
+[Have Item/Weapon - Have Dragon Crystal]
+8009B578 0063
+
+[Have Item/Weapon - Have Dragon Crystal And Blue Potion]
+8009B578 6363
+
+[Have Item/Weapon - Have Dragon Stone]
+8009B594 6300
+
+[Have Item/Weapon - Have Earth Crystal]
+8009B688 0063
+
+[Have Item/Weapon - Have Earth Crystal And Wind Crystal]
+8009B688 6363
+
+[Have Item/Weapon - Have Earth Herb]
+8009B576 0063
+
+[Have Item/Weapon - Have Earth Herb And Antidote]
+8009B576 6363
+
+[Have Item/Weapon - Have Earth Ring]
+8009B564 0063
+
+[Have Item/Weapon - Have Earth Ring And Psycpros Collar]
+8009B564 6363
+
+[Have Item/Weapon - Have Elf's Bolt (Arrow)]
+8009B5A2 0063
+
+[Have Item/Weapon - Have Elf's Bolt (Arrow) And 'A']
+8009B5A2 6363
+
+[Have Item/Weapon - Have Elf's Key]
+8009B58E 6300
+
+[Have Item/Weapon - Have Figure of Seath]
+8009B57E 6300
+
+[Have Item/Weapon - Have Fire Crystal]
+8009B686 0063
+
+[Have Item/Weapon - Have Fire Crystal And Water Crystal]
+8009B686 6363
+
+[Have Item/Weapon - Have Flame Sword]
+8009B534 6300
+
+[Have Item/Weapon - Have Gold Coin]
+8009B572 0063
+
+[Have Item/Weapon - Have Gold Coin And Blood Stone]
+8009B572 6363
+
+[Have Item/Weapon - Have Gold Key]
+8009B598 0063
+
+[Have Item/Weapon - Have Gold Key And Shrine Key]
+8009B598 6363
+
+[Have Item/Weapon - Have Gold Potion]
+8009B57C 0063
+
+[Have Item/Weapon - Have Gold Potion And 'A' (Potion)]
+8009B57C 6363
+
+[Have Item/Weapon - Have Great Helm]
+8009B542 6300
+
+[Have Item/Weapon - Have Green Potion]
+8009B57A 6300
+
+[Have Item/Weapon - Have Ground Bell]
+8009B684 6300
+
+[Have Item/Weapon - Have Harvine's Flute]
+8009B684 0063
+
+[Have Item/Weapon - Have Harvine's Flute And Ground Bell]
+8009B684 6363
+
+[Have Item/Weapon - Have Harvine's Key]
+8009B594 0063
+
+[Have Item/Weapon - Have Harvine's Key And Dragon Stone]
+8009B594 6363
+
+[Have Item/Weapon - Have Ice Armor]
+8009B54A 0063
+
+[Have Item/Weapon - Have Ice Armor And Dark Armor]
+8009B54A 6363
+
+[Have Item/Weapon - Have Ice Blade]
+8009B538 0063
+
+[Have Item/Weapon - Have Ice Blade And Seath's Sword]
+8009B538 6363
+
+[Have Item/Weapon - Have Iron Mask]
+8009B540 6300
+
+[Have Item/Weapon - Have Jail Key]
+8009B592 0063
+
+[Have Item/Weapon - Have Jail Key And Rhombus Key]
+8009B592 6363
+
+[Have Item/Weapon - Have Knight Helm]
+8009B542 0063
+
+[Have Item/Weapon - Have Knight Helm And Great Helm]
+8009B542 6363
+
+[Have Item/Weapon - Have Knight Plate]
+8009B548 6300
+
+[Have Item/Weapon - Have Knight Sword]
+8009B52E 0063
+
+[Have Item/Weapon - Have Knight Sword And Morning Star]
+8009B52E 6363
+
+[Have Item/Weapon - Have Large Shield]
+8009B54E 6300
+
+[Have Item/Weapon - Have Leather Shield]
+8009B54E 0063
+
+[Have Item/Weapon - Have Leather Shield And Large Shield]
+8009B54E 6363
+
+[Have Item/Weapon - Have Leg Guarders]
+8009B55C 0063
+
+[Have Item/Weapon - Have Leg Guarders And Silver Boots]
+8009B55C 6363
+
+[Have Item/Weapon - Have Light Crystal]
+8009B68A 0063
+
+[Have Item/Weapon - Have Light Crystal And Dark Crystal]
+8009B68A 6363
+
+[Have Item/Weapon - Have Lightning Helm]
+8009B544 6300
+
+[Have Item/Weapon - Have Lightwave Ring]
+8009B566 6300
+
+[Have Item/Weapon - Have Magician's Key]
+8009B596 0063
+
+[Have Item/Weapon - Have Magician's Key And Silver Key]
+8009B596 6363
+
+[Have Item/Weapon - Have Miner's Map]
+8009B570 0063
+
+[Have Item/Weapon - Have Miner's Map And Necron's Map]
+8009B570 6363
+
+[Have Item/Weapon - Have Moon Gate]
+8009B59A 6300
+
+[Have Item/Weapon - Have Moon Guard]
+8009B550 0063
+
+[Have Item/Weapon - Have Moon Guard And Crystal Guard]
+8009B550 6363
+
+[Have Item/Weapon - Have Moon Key]
+8009B59E 0063
+
+[Have Item/Weapon - Have Moon Key And Star Key]
+8009B59E 6363
+
+[Have Item/Weapon - Have Moon Stone]
+8009B574 0063
+
+[Have Item/Weapon - Have Moon Stone And Veridite]
+8009B574 6363
+
+[Have Item/Weapon - Have Moonlight Sword]
+8009B53A 0063
+
+[Have Item/Weapon - Have Moonlight Sword And Dark Slayer]
+8009B53A 6363
+
+[Have Item/Weapon - Have Morning Star]
+8009B52E 6300
+
+[Have Item/Weapon - Have Necron's Map]
+8009B570 6300
+
+[Have Item/Weapon - Have Phantom Rod]
+8009B580 0063
+
+[Have Item/Weapon - Have Phantom Rod And Truth Glass]
+8009B580 6363
+
+[Have Item/Weapon - Have Pirate's Key]
+8009B590 0063
+
+[Have Item/Weapon - Have Pirate's Key And Skull Key]
+8009B590 6363
+
+[Have Item/Weapon - Have Pirate's Map]
+8009B56E 6300
+
+[Have Item/Weapon - Have Psycpros Collar]
+8009B564 6300
+
+[Have Item/Weapon - Have Red Potion]
+8009B57A 0063
+
+[Have Item/Weapon - Have Red Potion And Green Potion]
+8009B57A 6363
+
+[Have Item/Weapon - Have Rhombus Key]
+8009B592 6300
+
+[Have Item/Weapon - Have Ruinous Boots]
+8009B55E 6300
+
+[Have Item/Weapon - Have Ruinous Gloves]
+8009B558 6300
+
+[Have Item/Weapon - Have Seath's Armor]
+8009B54C 0063
+
+[Have Item/Weapon - Have Seath's Bracelet]
+8009B562 6300
+
+[Have Item/Weapon - Have Seath's Helm]
+8009B546 0063
+
+[Have Item/Weapon - Have Seath's Plume]
+8009B582 0063
+
+[Have Item/Weapon - Have Seath's Plume And Demon's Pick]
+8009B582 6363
+
+[Have Item/Weapon - Have Seath's Shield]
+8009B552 6300
+
+[Have Item/Weapon - Have Seath's Sword]
+8009B538 6300
+
+[Have Item/Weapon - Have Seath's Tear]
+8009B562 0063
+
+[Have Item/Weapon - Have Seath's Tear And Seath's Bracelet]
+8009B562 6363
+
+[Have Item/Weapon - Have Shiden]
+8009B536 0063
+
+[Have Item/Weapon - Have Shiden And Spider]
+8009B536 6363
+
+[Have Item/Weapon - Have Short Sword]
+8009B52C 6300
+
+[Have Item/Weapon - Have Shrine Key]
+8009B598 6300
+
+[Have Item/Weapon - Have Silver Arms]
+8009B556 6300
+
+[Have Item/Weapon - Have Silver Boots]
+8009B55C 6300
+
+[Have Item/Weapon - Have Silver Key]
+8009B596 6300
+
+[Have Item/Weapon - Have Skull Key]
+8009B590 6300
+
+[Have Item/Weapon - Have Skull Shield]
+8009B552 0063
+
+[Have Item/Weapon - Have Skull Shield And Seath's Shield]
+8009B552 6363
+
+[Have Item/Weapon - Have Spider]
+8009B536 6300
+
+[Have Item/Weapon - Have Star Gate]
+8009B59C 0063
+
+[Have Item/Weapon - Have Star Gate And Sun Gate]
+8009B59C 6363
+
+[Have Item/Weapon - Have Star Key]
+8009B59E 6300
+
+[Have Item/Weapon - Have Stone Hands]
+8009B556 0063
+
+[Have Item/Weapon - Have Stone Hands And Silver Arms]
+8009B556 6363
+
+[Have Item/Weapon - Have Sun Gate]
+8009B59C 6300
+
+[Have Item/Weapon - Have Sun Key]
+8009B5A0 0063
+
+[Have Item/Weapon - Have Sun Key And Arrow For The Bow]
+8009B5A0 6363
+
+[Have Item/Weapon - Have Truth Glass]
+8009B580 6300
+
+[Have Item/Weapon - Have Veridite]
+8009B574 6300
+
+[Have Item/Weapon - Have Water Crystal]
+8009B686 6300
+
+[Have Item/Weapon - Have Wind Crystal]
+8009B688 6300
+
+[Have Item/Weapon - Mega Defense (Cheat Device 2.2 or Higher Needed!)]
+50000902 0000
+80199456 0064
+
+[Have Item/Weapon - Mega Offense (Cheat Device 2.2 or Higher Needed!)]
+50000802 0000
+80199444 0064
+
+[Magic - Always Have 50,000 Defensive Chop]
+80199458 C350
+
+[Always Have 50,000 Defensive Dark Magic]
+8019945E C350
+
+[Always Have 50,000 Defensive Earth Magic]
+80199462 C350
+
+[Always Have 50,000 Defensive Fire Magic]
+80199460 C350
+
+[Magic - Always Have 50,000 Defensive Poison]
+8019945C C350
+
+[Magic - Always Have 50,000 Defensive Stab]
+8019945A C350
+
+[Always Have 50,000 Defensive Water Magic]
+80199466 C350
+
+[Always Have 50,000 Defensive Wind Magic]
+80199464 C350
+
+[Magic - Always Have 50,000 Densive Slash]
+80199456 C350
+
+[Always Have 50,000 Magic Power]
+80199432 C350
+
+[Magic - Always Have 50,000 Offensive Chop]
+80199446 C350
+
+[Always Have 50,000 Offensive Earth Magic]
+8019944E C350
+
+[Always Have 50,000 Offensive Fire Magic]
+8019944C C350
+
+[Always Have 50,000 Offensive Holy Magic]
+8019944A C350
+
+[Magic - Always Have 50,000 Offensive Slash]
+80199444 C350
+
+[Magic - Always Have 50,000 Offensive Stab]
+80199448 C350
+
+[Always Have 50,000 Offensive Water Magic]
+80199452 C350
+
+[Always Have 50,000 Offensive Wind Magic]
+80199450 C350
+
+[Magic - Always Have 50,000 Strength Power]
+8019942E C350
+
+[Acid Trip Code]
+8019954E C350
+
+[All Running Is Backwards, Try to Run Through Walls To Teleport]
+80199422 C350
+
+[Always Have 30 Defensive Slash, Chop, And Stab]
+80199478 C350
+
+[Always Have 50 Defensive Fire Magic]
+80199476 C350
+
+[Always Have 50 Magic Power]
+80199482 C350
+
+[Always Run]
+80199420 0000
+
+[Attacking Doesn't Work]
+80199494 C350
+
+[Can't See Very Far Ahead of You]
+8019947A C350
+
+[Character Is Very Suicidal]
+80199540 C350
+
+[Condition Is Curse (Type 1)]
+8019946A C350
+
+[Condition Is Curse (Type 2)]
+8019946C C350
+
+[Condition Is Dark]
+80199470 C350
+
+[Condition Is Dark And Type 2 Curse]
+8019947C C350
+
+[Condition Is Paralyze]
+80199474 C350
+
+[Condition Is Poison (Type 1)]
+80199468 C350
+
+[Condition Is Poison (Type 2)]
+8019946E C350
+
+[Condition Is Slow]
+80199472 C350
+
+[Enemies Are Much Easier To Kill]
+80199430 C350
+
+[Enemies Are Nearly Impossible To Kill]
+80199438 C350
+
+[Enemies Aren't Quite As Aggressive (Version 1)]
+8019948A C350
+
+[Enemies Aren't Quite As Aggressive (Version 2)]
+8019948C C350
+
+[Enemies Aren't Quite As Aggressive (Version 3)]
+8019948E C350
+
+[Enemies Aren't Quite As Aggressive (Version 4)]
+80199490 C350
+
+[Every Time You Hit An Enemy, You Get 'Strength Gained']
+80199434 C350
+
+[Every Time You Use Magic On An Enemy, You Get 'Magic Gained']
+80199436 C350
+
+[Float On Air]
+8019954E 0001
+
+[Hidden Doors And Walls Are Transparent]
+8019947E C350
+
+[Magic Doesn't Use MP]
+80199480 C350
+
+[Magic Doesn't Work]
+8019943A C350
+
+[Mega-Strong]
+8019943E C350
+
+[Mega-Strong And Invincible]
+8019943C C350
+
+[More Light]
+8019947A 03D0
+
+[Play The Entire Game Underwater (If You Fall In The Normal Water, You Will Still Die)]
+80199536 C350
+
+[Reversed Controls]
+80199526 C350
+
+[Running Doesn't Work]
+80199420 C350
+
+[Screen Doesn't Flash Red When You Fall or Get Hit]
+80199550 C350
+
+[Tazmanian Devil Code (Spin Around Very Fast!)]
+80199544 C350
+
+[Very Slow Magic Bar Recovery Until You First Use Magic, Then Afterwards, Very Fast Magic Bar Recovery]
+80199490 FFFF
+
+[X Button Does Nothing Except For Run]
+80199556 C350
+
+[You Are 60 Feet Tall]
+8019954C C350
+
+[You Are Headbanging (Has No Particular Use)]
+80199546 C350
+
+[Your Height Changes To About 60 Feet Tall When You Are Stepping Up Or Down Onto A Higher Or Lower Surface]
+80199548 C350

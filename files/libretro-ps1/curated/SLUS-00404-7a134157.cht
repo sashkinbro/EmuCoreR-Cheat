@@ -1,0 +1,19 @@
+# Ace Combat 2 (SLUS-00404)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ace%20Combat%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Inf Fuel]
+8003950C 1000
+8003950E 2402
+
+[Inf Missiles]
+8002CC3C 0000
+
+[No Damage]
+8002CCD0 0140
+8002CCD2 2402
+80039574 0140
+80039576 2402

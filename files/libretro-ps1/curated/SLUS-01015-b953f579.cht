@@ -1,0 +1,216 @@
+# Die Hard Trilogy 2 - Viva Las Vegas (SLUS-01015)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Die%20Hard%20Trilogy%202%20-%20Viva%20Las%20Vegas%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[3rd Person Action/Adventure Codes - Disable Laser Sighting (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+800F482C 0001
+
+[3rd Person Action/Adventure Codes - Enable Electronic Mode (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+800F4834 0001
+
+[3rd Person Action/Adventure Codes - Enemies Have Big Heads (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+801025E0 0001
+
+[3rd Person Action/Adventure Codes - Extra Ammo (All Weapons) (Cheat Device 2.2 Or Higher Needed!)]
+D00DD9D4 0144
+800DD9D2 1021
+
+[3rd Person Action/Adventure Codes - Extra Grenade Ammo (On Pick Up) (Cheat Device 2.2 Or Higher Needed!)]
+D00DFD90 7F93
+300DFD98 00FF
+D00DFD90 7F93
+300DFDD8 00FF
+D00DFD90 7F93
+300DFDF8 00FF
+
+[3rd Person Action/Adventure Codes - Extra Grenades (Cheat Device 2.2 Or Higher Needed!)]
+D00DDD6C FFFF
+800DDD6C 0001
+
+[3rd Person Action/Adventure Codes - Have Flash Bang Grenade (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101D04 00FF
+
+[3rd Person Action/Adventure Codes - Have Frag Grenade (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101D08 00FF
+
+[3rd Person Action/Adventure Codes - Have Incendiary Grenade (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101D0C 00FF
+
+[3rd Person Action/Adventure Codes - Have Proximity Mine (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101D10 00FF
+
+[3rd Person Action/Adventure Codes - Have Security Card (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+8008D760 0001
+E008C5AD 0001
+8008D762 0000
+
+[3rd Person Action/Adventure Codes - Have Smoke Grenade (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101D00 00FF
+
+[3rd Person Action/Adventure Codes - Heads Pop Off When Killed (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+801025D8 0001
+
+[3rd Person Action/Adventure Codes - Infinite Ammo FlameThrower (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101CC8 00FF
+
+[3rd Person Action/Adventure Codes - Infinite Ammo JackHammer (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101CC0 00FF
+
+[3rd Person Action/Adventure Codes - Infinite Ammo Law 80 Rocket Launcher (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101CBC 00FF
+
+[3rd Person Action/Adventure Codes - Infinite Ammo MP5 (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101CB8 00FF
+
+[3rd Person Action/Adventure Codes - Infinite Ammo Shock Rifle (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101CC4 00FF
+
+[3rd Person Action/Adventure Codes - Infinite Ammo Shotgun (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+80101CB4 00FF
+
+[3rd Person Action/Adventure Codes - Infinite Grenades (Cheat Device 2.2 Or Higher Needed!)]
+D00DDD70 0178
+800DDD72 2400
+
+[3rd Person Action/Adventure Codes - Skeleton Mode (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+801F8B4C FFFF
+E008C5AD 0001
+801F8B4E 0003
+E008C5AD 0001
+800F4824 0001
+
+[3rd Person Action/Adventure Codes - Slow Rockets (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0001
+8008BA64 0001
+
+[3rd Person Action/Adventure Codes - Walk Thru Walls (Cheat Device 2.2 Or Higher Needed!)]
+D00E13E8 0022
+800E13EA 2400
+D00E187C 0003
+800E187E 2400
+D00E1A5C 000F
+800E1A5E 1000
+D00E28A0 0005
+800E28A2 1000
+D00E39B0 000A
+800E39B2 2400
+D00E39D4 001F
+800E39D6 1000
+D00E3F00 0012
+800E3F02 1000
+D00E3FF4 001C
+800E3FF6 1000
+D00E4070 000D
+800E4072 1000
+D00E2B18 0034
+800E2B1A 2400
+D00E2C60 0060
+800E2C62 2400
+
+[Extreme Driving Codes - Infinite Nitro (Cheat Device 2.2 Or Higher Needed!) (Alt)]
+E008C5AD 0003
+800FA290 1388
+E008C5AD 0003
+800FA2E4 0001
+
+[Extreme Driving Codes - Infinite Time (Cheat Device 2.2 Or Higher Needed!) (Alt)]
+E008C5AD 0003
+800FC040 0001
+
+[Extreme Driving Codes - No Body Enabled (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0003
+800FA2F0 0000
+
+[Skip FMV Intro (Cheat Device 2.2 Or Higher Needed!)]
+D0016890 EF15
+80016892 2400
+D0016898 EF29
+8001689A 2400
+D108C5AC 043F
+80016892 0C01
+D108C5AC 043F
+8001689A 0C01
+
+[Sharp Shooting Codes - Extra Ammo (All Weapons) (Cheat Device 2.2 Or Higher Needed!)]
+D00EA7AC FFFF
+800EA7AC 0001
+
+[Sharp Shooting Codes - Infinite Bullets (Flame Thrower) (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA8A0 000F
+
+[Sharp Shooting Codes - Infinite Bullets (JackHammer) (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA898 000F
+
+[Sharp Shooting Codes - Infinite Bullets (Law 80 Rocket Launcher) (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA894 000F
+
+[Sharp Shooting Codes - Infinite Bullets (MP5) (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA890 000F
+
+[Sharp Shooting Codes - Infinite Bullets (Pistol) (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA888 000F
+
+[Sharp Shooting Codes - Infinite Bullets (Shock Rifle) (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA89C 000F
+
+[Sharp Shooting Codes - Infinite Bullets (Shotgun) (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA88C 000F
+
+[Sharp Shooting Codes - Infinite Flame Thrower Ammo (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA8D4 00FF
+
+[Sharp Shooting Codes - Infinite Frag Grenades (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA8E0 00FF
+
+[Sharp Shooting Codes - Infinite Law 80 Rocket Launcher Ammo (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA8C8 00FF
+
+[Sharp Shooting Codes - Infinite MP5 Ammo (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA8C4 00FF
+
+[Sharp Shooting Codes - Infinite Shotgun Ammo (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800FA8C0 00FF
+
+[Sharp Shooting Codes - No Reload (All Weapons) (Cheat Device 2.2 Or Higher Needed!)]
+D00EA794 001C
+800EA796 2400
+
+[Sharp Shooting Codes - Slow Motion Enabled (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+800EBEC0 0001
+
+[Sharp Shooting Codes - Slow Rockets (Cheat Device 2.2 Or Higher Needed!)]
+E008C5AD 0002
+8008BA64 0001

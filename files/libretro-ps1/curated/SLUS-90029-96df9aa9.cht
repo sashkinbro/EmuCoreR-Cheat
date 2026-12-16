@@ -1,0 +1,141 @@
+# Squaresoft on PlayStation 1998 Collector's CD Vol. 2 (SLUS-90029)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Squaresoft%20on%20PlayStation%201998%20Collector%27s%20CD%20Vol.%202%20%28USA%29%20%28Final%20Fantasy%20VIII%20Demo%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Quick Attack Zell]
+800D89D8 5DC0
+80068ACC 5DC0
+
+[Quick Attack Squall]
+800D8A30 5DC0
+80068C08 5DC0
+
+[Quick Attack Rinoa]
+800D8A88 5DC0
+80068D44 5DC0
+
+[Infinite HP Zell]
+80068AB0 03E7
+
+[Infinite HP Squall]
+80068BEC 03E7
+
+[Infinite HP Rinoa]
+80068D28 03E7
+
+[Infinite Cure Spells For Rinoa]
+80068DC0 0014
+
+[Infinite Cure Spells For Zell]
+8006883E 0014
+
+[Infinite Pheonix Downs]
+800D9CD6 0014
+
+[Final Fantasy VIII Demo - Max HP - Rinoa]
+80068D2A 270F
+
+[Final Fantasy VIII Demo - Max HP - Squall]
+80068BEE 270F
+
+[Final Fantasy VIII Demo - Max HP - Zell]
+80068AB2 270F
+
+[Max Item - Slot 1]
+300D9CD1 0063
+
+[Max Item - Slot 2]
+300D9CD6 0063
+
+[Max Item - Slot 3]
+300D9CDB 0063
+
+[Max Item - Slot 4]
+300D9CE0 0063
+
+[Max Item - Slot 5]
+300D9CE5 0063
+
+[Max Item - Slot 6]
+300D9CEA 0063
+
+[Max Item - Slot 7]
+300D9CEF 0063
+
+[Max Item - Slot 8]
+300D9CF4 0063
+
+[Max Item - Slot 9]
+300D9CF9 0063
+
+[Max Item - Slot 10]
+300D9CFE 0063
+
+[Max Item - Slot 11]
+300D9D03 0063
+
+[Max Item - Slot 12]
+300D9D08 0063
+
+[Max Item - Slot 13]
+300D9D0D 0063
+
+[Max Item - Slot 14]
+300D9D12 0063
+
+[Max Item - Slot 15]
+300D9D17 0063
+
+[Max Item - Slot 16]
+300D9D1C 0063
+
+[Max Item - Slot 17]
+300D9D21 0063
+
+[Max Item - Slot 18]
+300D9D26 0063
+
+[Max Item - Slot 19]
+300D9D2B 0063
+
+[Max Item - Slot 20]
+300D9D30 0063
+
+[Max Item - Slot 21]
+300D9D35 0063
+
+[Max Item - Slot 22]
+300D9D3A 0063
+
+[Max Item - Slot 23]
+300D9D3F 0063
+
+[Max Item - Slot 24]
+300D9D44 0063
+
+[Max Item - Slot 25]
+300D9D49 0063
+
+[Max Item - Slot 26]
+300D9D43 0063
+
+[Max Item - Slot 27]
+300D9D53 0063
+
+[Max Item - Slot 28]
+300D9D58 0063
+
+[Max Item - Slot 29]
+300D9D5D 0063
+
+[Max Item - Slot 30]
+300D9D62 0063
+
+[Max Item - Slot 31]
+300D9D67 0063
+
+[Max Item - Slot 32]
+300D9D6C 0063

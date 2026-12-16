@@ -1,0 +1,71 @@
+# Cool Boarders (SLPS-00456, SLPS-91031)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Cool%20Boarders%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Advanced Course - High Trick Mark 1]
+80186590 03E8
+
+[Advanced Course - High Trick Mark 2]
+801865B4 03E8
+
+[Advanced Course - High Trick Mark 3]
+801865D8 03E8
+
+[Advanced Course - High Trick Mark 4]
+801865FC 03E8
+
+[Advanced Course - High Trick Mark 5]
+80186620 03E8
+
+[Advanced Course - Set Lap Time To Zero]
+80186670 0000
+80186674 0000
+80186678 0000
+
+[Expert Course - High Trick Mark 1]
+8015E9E0 03E8
+
+[Expert Course - High Trick Mark 2]
+8015EA04 03E8
+
+[Expert Course - High Trick Mark 3]
+8015EA28 03E8
+
+[Expert Course - High Trick Mark 4]
+8015EA4C 03E8
+
+[Expert Course - High Trick Mark 5]
+8015EA70 03E8
+
+[Novice Course - High Trick Mark 1]
+80148600 03E8
+
+[Novice Course - High Trick Mark 2]
+80148624 03E8
+
+[Novice Course - High Trick Mark 3]
+80148648 03E8
+
+[Novice Course - High Trick Mark 4]
+8014866C 03E8
+
+[Novice Course - High Trick Mark 5]
+80148690 03E8
+
+[Special Course - High Trick Mark 1]
+80164390 03E8
+
+[Special Course - High Trick Mark 2]
+801643B4 03E8
+
+[Special Course - High Trick Mark 3]
+801643D8 03E8
+
+[Special Course - High Trick Mark 4]
+801643FC 03E8
+
+[Special Course - High Trick Mark 5]
+80164420 03E8

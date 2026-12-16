@@ -1,0 +1,6147 @@
+# Parasite Eve (SLUS-00662)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Parasite%20Eve%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Parasite Spells]
+800C0E24 1FFF
+800C0E26 000C
+
+[Enemies always respawn (100% Rate)]
+300B6A81 0000
+
+[Event Skip Enabled]
+800A77F0 0004
+
+[Have 999 Bullets]
+800A1E6E 03E7
+
+[Have 999 Maeda Bullets]
+800A1EAE 03E7
+
+[Have 999 Rockets]
+800A1E8E 03E7
+
+[Have 9999 HP]
+800B8A3C 270F
+
+[Hyper Mode]
+80073A9C 0000
+
+[No Fading When Walking Thru Doors]
+800BCFCC 0000
+800BCFCE 0000
+800BCFBC 0000
+800BCFBE 0000
+
+[AK-47 Stats Modifiers - All Additional Effects]
+800AC29C 250A
+800AC29E 480F
+800AC2A0 0B0C
+800AC2A2 490A
+800AC2A4 0E0D
+300AC2A6 0014
+
+[AK-47 Stats Modifiers - Max Base Attr. 1]
+300AC28F 00FF
+
+[AK-47 Stats Modifiers - Max Base Attr. 2]
+300AC290 00FF
+
+[AK-47 Stats Modifiers - Max Base Attr. 3]
+300AC291 00FF
+
+[AK-47 Stats Modifiers - Max Plus Attr. 1]
+800AC296 03E7
+
+[AK-47 Stats Modifiers - Max Plus Attr. 2]
+800AC298 03E7
+
+[AK-47 Stats Modifiers - Max Plus Attr. 3]
+800AC29A 03E7
+
+[AM44 Stats Modifiers - All Additional Effects]
+800AC1FC 250A
+800AC1FE 480F
+800AC200 0B0C
+800AC202 490A
+800AC204 0E0D
+300AC206 0014
+
+[AM44 Stats Modifiers - Max Base Attr. 1]
+300AC1EF 00FF
+
+[AM44 Stats Modifiers - Max Base Attr. 2]
+300AC1F0 00FF
+
+[AM44 Stats Modifiers - Max Base Attr. 3]
+300AC1F1 00FF
+
+[AM44 Stats Modifiers - Max Plus Attr. 1]
+800AC1F6 03E7
+
+[AM44 Stats Modifiers - Max Plus Attr. 2]
+800AC1F8 03E7
+
+[AM44 Stats Modifiers - Max Plus Attr. 3]
+800AC1FA 03E7
+
+[AT4 Stats Modifiers - All Additional Effects]
+800AC7FC 250A
+800AC7FE 480F
+800AC800 0B0C
+800AC802 490A
+800AC804 0E0D
+300AC806 0014
+
+[AT4 Stats Modifiers - Max Base Attr. 1]
+300AC7EF 00FF
+
+[AT4 Stats Modifiers - Max Base Attr. 2]
+300AC7F0 00FF
+
+[AT4 Stats Modifiers - Max Base Attr. 3]
+300AC7F1 00FF
+
+[AT4 Stats Modifiers - Max Plus Attr. 1]
+800AC7F6 03E7
+
+[AT4 Stats Modifiers - Max Plus Attr. 2]
+800AC7F8 03E7
+
+[AT4 Stats Modifiers - Max Plus Attr. 3]
+800AC7FA 03E7
+
+[AT4-1 Stats Modifiers - All Additional Effects]
+800AC81C 250A
+800AC81E 480F
+800AC820 0B0C
+800AC822 490A
+800AC824 0E0D
+300AC826 0014
+
+[AT4-1 Stats Modifiers - Max Base Attr. 1]
+300AC80F 00FF
+
+[AT4-1 Stats Modifiers - Max Base Attr. 2]
+300AC810 00FF
+
+[AT4-1 Stats Modifiers - Max Base Attr. 3]
+300AC811 00FF
+
+[AT4-1 Stats Modifiers - Max Plus Attr. 1]
+800AC816 03E7
+
+[AT4-1 Stats Modifiers - Max Plus Attr. 2]
+800AC818 03E7
+
+[AT4-1 Stats Modifiers - Max Plus Attr. 3]
+800AC81A 03E7
+
+[AUTOPSY KEY Stats Modifiers - All Additional Effects]
+800AD01C 250A
+800AD01E 480F
+800AD020 0B0C
+800AD022 490A
+800AD024 0E0D
+300AD026 0014
+
+[AUTOPSY KEY Stats Modifiers - Max Base Attr. 1]
+300AD00F 00FF
+
+[AUTOPSY KEY Stats Modifiers - Max Base Attr. 2]
+300AD010 00FF
+
+[AUTOPSY KEY Stats Modifiers - Max Base Attr. 3]
+300AD011 00FF
+
+[AUTOPSY KEY Stats Modifiers - Max Plus Attr. 1]
+800AD016 03E7
+
+[AUTOPSY KEY Stats Modifiers - Max Plus Attr. 2]
+800AD018 03E7
+
+[AUTOPSY KEY Stats Modifiers - Max Plus Attr. 3]
+800AD01A 03E7
+
+[B ARMOR Stats Modifiers - All Additional Effects]
+800ACDDC 250A
+800ACDDE 480F
+800ACDE0 0B0C
+800ACDE2 490A
+800ACDE4 0E0D
+300ACDE6 0014
+
+[B ARMOR Stats Modifiers - Max Base Attr. 1]
+300ACDCF 00FF
+
+[B ARMOR Stats Modifiers - Max Base Attr. 2]
+300ACDD0 00FF
+
+[B ARMOR Stats Modifiers - Max Base Attr. 3]
+300ACDD1 00FF
+
+[B ARMOR Stats Modifiers - Max Plus Attr. 1]
+800ACDD6 03E7
+
+[B ARMOR Stats Modifiers - Max Plus Attr. 2]
+800ACDD8 03E7
+
+[B ARMOR Stats Modifiers - Max Plus Attr. 3]
+800ACDDA 03E7
+
+[B JACKET 1 Stats Modifiers - All Additional Effects]
+800ACD5C 250A
+800ACD5E 480F
+800ACD60 0B0C
+800ACD62 490A
+800ACD64 0E0D
+300ACD66 0014
+
+[B JACKET 1 Stats Modifiers - Max Base Attr. 1]
+300ACD4F 00FF
+
+[B JACKET 1 Stats Modifiers - Max Base Attr. 2]
+300ACD50 00FF
+
+[B JACKET 1 Stats Modifiers - Max Base Attr. 3]
+300ACD51 00FF
+
+[B JACKET 1 Stats Modifiers - Max Plus Attr. 1]
+800ACD56 03E7
+
+[B JACKET 1 Stats Modifiers - Max Plus Attr. 2]
+800ACD58 03E7
+
+[B JACKET 1 Stats Modifiers - Max Plus Attr. 3]
+800ACD5A 03E7
+
+[B JACKET 2 Stats Modifiers - All Additional Effects]
+800ACD7C 250A
+800ACD7E 480F
+800ACD80 0B0C
+800ACD82 490A
+800ACD84 0E0D
+300ACD86 0014
+
+[B JACKET 2 Stats Modifiers - Max Base Attr. 1]
+300ACD6F 00FF
+
+[B JACKET 2 Stats Modifiers - Max Base Attr. 2]
+300ACD70 00FF
+
+[B JACKET 2 Stats Modifiers - Max Base Attr. 3]
+300ACD71 00FF
+
+[B JACKET 2 Stats Modifiers - Max Plus Attr. 1]
+800ACD76 03E7
+
+[B JACKET 2 Stats Modifiers - Max Plus Attr. 2]
+800ACD78 03E7
+
+[B JACKET 2 Stats Modifiers - Max Plus Attr. 3]
+800ACD7A 03E7
+
+[B PROTECTOR Stats Modifiers - All Additional Effects]
+800ACD3C 250A
+800ACD3E 480F
+800ACD40 0B0C
+800ACD42 490A
+800ACD44 0E0D
+300ACD46 0014
+
+[B PROTECTOR Stats Modifiers - Max Base Attr. 1]
+300ACD2F 00FF
+
+[B PROTECTOR Stats Modifiers - Max Base Attr. 2]
+300ACD30 00FF
+
+[B PROTECTOR Stats Modifiers - Max Base Attr. 3]
+300ACD31 00FF
+
+[B PROTECTOR Stats Modifiers - Max Plus Attr. 1]
+800ACD36 03E7
+
+[B PROTECTOR Stats Modifiers - Max Plus Attr. 2]
+800ACD38 03E7
+
+[B PROTECTOR Stats Modifiers - Max Plus Attr. 3]
+800ACD3A 03E7
+
+[B SUIT 1 Stats Modifiers - All Additional Effects]
+800ACD9C 250A
+800ACD9E 480F
+800ACDA0 0B0C
+800ACDA2 490A
+800ACDA4 0E0D
+300ACDA6 0014
+
+[B SUIT 1 Stats Modifiers - Max Base Attr. 1]
+300ACD8F 00FF
+
+[B SUIT 1 Stats Modifiers - Max Base Attr. 2]
+300ACD90 00FF
+
+[B SUIT 1 Stats Modifiers - Max Base Attr. 3]
+300ACD91 00FF
+
+[B SUIT 1 Stats Modifiers - Max Plus Attr. 1]
+800ACD96 03E7
+
+[B SUIT 1 Stats Modifiers - Max Plus Attr. 2]
+800ACD98 03E7
+
+[B SUIT 1 Stats Modifiers - Max Plus Attr. 3]
+800ACD9A 03E7
+
+[B SUIT 2 Stats Modifiers - All Additional Effects]
+800ACDBC 250A
+800ACDBE 480F
+800ACDC0 0B0C
+800ACDC2 490A
+800ACDC4 0E0D
+300ACDC6 0014
+
+[B SUIT 2 Stats Modifiers - Max Base Attr. 1]
+300ACDAF 00FF
+
+[B SUIT 2 Stats Modifiers - Max Base Attr. 2]
+300ACDB0 00FF
+
+[B SUIT 2 Stats Modifiers - Max Base Attr. 3]
+300ACDB1 00FF
+
+[B SUIT 2 Stats Modifiers - Max Plus Attr. 1]
+800ACDB6 03E7
+
+[B SUIT 2 Stats Modifiers - Max Plus Attr. 2]
+800ACDB8 03E7
+
+[B SUIT 2 Stats Modifiers - Max Plus Attr. 3]
+800ACDBA 03E7
+
+[B VEST 1 Stats Modifiers - All Additional Effects]
+800ACCFC 250A
+800ACCFE 480F
+800ACD00 0B0C
+800ACD02 490A
+800ACD04 0E0D
+300ACD06 0014
+
+[B VEST 1 Stats Modifiers - Max Base Attr. 1]
+300ACCEF 00FF
+
+[B VEST 1 Stats Modifiers - Max Base Attr. 2]
+300ACCF0 00FF
+
+[B VEST 1 Stats Modifiers - Max Base Attr. 3]
+300ACCF1 00FF
+
+[B VEST 1 Stats Modifiers - Max Plus Attr. 1]
+800ACCF6 03E7
+
+[B VEST 1 Stats Modifiers - Max Plus Attr. 2]
+800ACCF8 03E7
+
+[B VEST 1 Stats Modifiers - Max Plus Attr. 3]
+800ACCFA 03E7
+
+[B VEST 2 Stats Modifiers - All Additional Effects]
+800ACD1C 250A
+800ACD1E 480F
+800ACD20 0B0C
+800ACD22 490A
+800ACD24 0E0D
+300ACD26 0014
+
+[B VEST 2 Stats Modifiers - Max Base Attr. 1]
+300ACD0F 00FF
+
+[B VEST 2 Stats Modifiers - Max Base Attr. 2]
+300ACD10 00FF
+
+[B VEST 2 Stats Modifiers - Max Base Attr. 3]
+300ACD11 00FF
+
+[B VEST 2 Stats Modifiers - Max Plus Attr. 1]
+800ACD16 03E7
+
+[B VEST 2 Stats Modifiers - Max Plus Attr. 2]
+800ACD18 03E7
+
+[B VEST 2 Stats Modifiers - Max Plus Attr. 3]
+800ACD1A 03E7
+
+[BAR T CARD Stats Modifiers - All Additional Effects]
+800AD29C 250A
+800AD29E 480F
+800AD2A0 0B0C
+800AD2A2 490A
+800AD2A4 0E0D
+300AD2A6 0014
+
+[BAR T CARD Stats Modifiers - Max Base Attr. 1]
+300AD28F 00FF
+
+[BAR T CARD Stats Modifiers - Max Base Attr. 2]
+300AD290 00FF
+
+[BAR T CARD Stats Modifiers - Max Base Attr. 3]
+300AD291 00FF
+
+[BAR T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD296 03E7
+
+[BAR T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD298 03E7
+
+[BAR T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD29A 03E7
+
+[BHAWK T CARD Stats Modifiers - All Additional Effects]
+800AD1DC 250A
+800AD1DE 480F
+800AD1E0 0B0C
+800AD1E2 490A
+800AD1E4 0E0D
+300AD1E6 0014
+
+[BHAWK T CARD Stats Modifiers - Max Base Attr. 1]
+300AD1CF 00FF
+
+[BHAWK T CARD Stats Modifiers - Max Base Attr. 2]
+300AD1D0 00FF
+
+[BHAWK T CARD Stats Modifiers - Max Base Attr. 3]
+300AD1D1 00FF
+
+[BHAWK T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD1D6 03E7
+
+[BHAWK T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD1D8 03E7
+
+[BHAWK T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD1DA 03E7
+
+[BLUE CARDKEY Stats Modifiers - All Additional Effects]
+800AD03C 250A
+800AD03E 480F
+800AD040 0B0C
+800AD042 490A
+800AD044 0E0D
+300AD046 0014
+
+[BLUE CARDKEY Stats Modifiers - Max Base Attr. 1]
+300AD02F 00FF
+
+[BLUE CARDKEY Stats Modifiers - Max Base Attr. 2]
+300AD030 00FF
+
+[BLUE CARDKEY Stats Modifiers - Max Base Attr. 3]
+300AD031 00FF
+
+[BLUE CARDKEY Stats Modifiers - Max Plus Attr. 1]
+800AD036 03E7
+
+[BLUE CARDKEY Stats Modifiers - Max Plus Attr. 2]
+800AD038 03E7
+
+[BLUE CARDKEY Stats Modifiers - Max Plus Attr. 3]
+800AD03A 03E7
+
+[BULLET CAP +1 Stats Modifiers - All Additional Effects]
+800ABA9C 250A
+800ABA9E 480F
+800ABAA0 0B0C
+800ABAA2 490A
+800ABAA4 0E0D
+300ABAA6 0014
+
+[BULLET CAP +1 Stats Modifiers - Max Base Attr. 1]
+300ABA8F 00FF
+
+[BULLET CAP +1 Stats Modifiers - Max Base Attr. 2]
+300ABA90 00FF
+
+[BULLET CAP +1 Stats Modifiers - Max Base Attr. 3]
+300ABA91 00FF
+
+[BULLET CAP +1 Stats Modifiers - Max Plus Attr. 1]
+800ABA96 03E7
+
+[BULLET CAP +1 Stats Modifiers - Max Plus Attr. 2]
+800ABA98 03E7
+
+[BULLET CAP +1 Stats Modifiers - Max Plus Attr. 3]
+800ABA9A 03E7
+
+[BULLET CAP +2 Stats Modifiers - All Additional Effects]
+800ABABC 250A
+800ABABE 480F
+800ABAC0 0B0C
+800ABAC2 490A
+800ABAC4 0E0D
+300ABAC6 0014
+
+[BULLET CAP +2 Stats Modifiers - Max Base Attr. 1]
+300ABAAF 00FF
+
+[BULLET CAP +2 Stats Modifiers - Max Base Attr. 2]
+300ABAB0 00FF
+
+[BULLET CAP +2 Stats Modifiers - Max Base Attr. 3]
+300ABAB1 00FF
+
+[BULLET CAP +2 Stats Modifiers - Max Plus Attr. 1]
+800ABAB6 03E7
+
+[BULLET CAP +2 Stats Modifiers - Max Plus Attr. 2]
+800ABAB8 03E7
+
+[BULLET CAP +2 Stats Modifiers - Max Plus Attr. 3]
+800ABABA 03E7
+
+[BULLET CAP +3 Stats Modifiers - All Additional Effects]
+800ABADC 250A
+800ABADE 480F
+800ABAE0 0B0C
+800ABAE2 490A
+800ABAE4 0E0D
+300ABAE6 0014
+
+[BULLET CAP +3 Stats Modifiers - Max Base Attr. 1]
+300ABACF 00FF
+
+[BULLET CAP +3 Stats Modifiers - Max Base Attr. 2]
+300ABAD0 00FF
+
+[BULLET CAP +3 Stats Modifiers - Max Base Attr. 3]
+300ABAD1 00FF
+
+[BULLET CAP +3 Stats Modifiers - Max Plus Attr. 1]
+800ABAD6 03E7
+
+[BULLET CAP +3 Stats Modifiers - Max Plus Attr. 2]
+800ABAD8 03E7
+
+[BULLET CAP +3 Stats Modifiers - Max Plus Attr. 3]
+800ABADA 03E7
+
+[BULLET CAP +4 Stats Modifiers - All Additional Effects]
+800ABAFC 250A
+800ABAFE 480F
+800ABB00 0B0C
+800ABB02 490A
+800ABB04 0E0D
+300ABB06 0014
+
+[BULLET CAP +4 Stats Modifiers - Max Base Attr. 1]
+300ABAEF 00FF
+
+[BULLET CAP +4 Stats Modifiers - Max Base Attr. 2]
+300ABAF0 00FF
+
+[BULLET CAP +4 Stats Modifiers - Max Base Attr. 3]
+300ABAF1 00FF
+
+[BULLET CAP +4 Stats Modifiers - Max Plus Attr. 1]
+800ABAF6 03E7
+
+[BULLET CAP +4 Stats Modifiers - Max Plus Attr. 2]
+800ABAF8 03E7
+
+[BULLET CAP +4 Stats Modifiers - Max Plus Attr. 3]
+800ABAFA 03E7
+
+[BULLET CRATE Stats Modifiers - All Additional Effects]
+800AB93C 250A
+800AB93E 480F
+800AB940 0B0C
+800AB942 490A
+800AB944 0E0D
+300AB946 0014
+
+[BULLET CRATE Stats Modifiers - Max Base Attr. 1]
+300AB92F 00FF
+
+[BULLET CRATE Stats Modifiers - Max Base Attr. 2]
+300AB930 00FF
+
+[BULLET CRATE Stats Modifiers - Max Base Attr. 3]
+300AB931 00FF
+
+[BULLET CRATE Stats Modifiers - Max Plus Attr. 1]
+800AB936 03E7
+
+[BULLET CRATE Stats Modifiers - Max Plus Attr. 2]
+800AB938 03E7
+
+[BULLET CRATE Stats Modifiers - Max Plus Attr. 3]
+800AB93A 03E7
+
+[BULLETS +15 Stats Modifiers - All Additional Effects]
+800AB63C 250A
+800AB63E 480F
+800AB640 0B0C
+800AB642 490A
+800AB644 0E0D
+300AB646 0014
+
+[BULLETS +15 Stats Modifiers - Max Base Attr. 1]
+300AB62F 00FF
+
+[BULLETS +15 Stats Modifiers - Max Base Attr. 2]
+300AB630 00FF
+
+[BULLETS +15 Stats Modifiers - Max Base Attr. 3]
+300AB631 00FF
+
+[BULLETS +15 Stats Modifiers - Max Plus Attr. 1]
+800AB636 03E7
+
+[BULLETS +15 Stats Modifiers - Max Plus Attr. 2]
+800AB638 03E7
+
+[BULLETS +15 Stats Modifiers - Max Plus Attr. 3]
+800AB63A 03E7
+
+[BULLETS +30 Stats Modifiers - All Additional Effects]
+800AB65C 250A
+800AB65E 480F
+800AB660 0B0C
+800AB662 490A
+800AB664 0E0D
+300AB666 0014
+
+[BULLETS +30 Stats Modifiers - Max Base Attr. 1]
+300AB64F 00FF
+
+[BULLETS +30 Stats Modifiers - Max Base Attr. 2]
+300AB650 00FF
+
+[BULLETS +30 Stats Modifiers - Max Base Attr. 3]
+300AB651 00FF
+
+[BULLETS +30 Stats Modifiers - Max Plus Attr. 1]
+800AB656 03E7
+
+[BULLETS +30 Stats Modifiers - Max Plus Attr. 2]
+800AB658 03E7
+
+[BULLETS +30 Stats Modifiers - Max Plus Attr. 3]
+800AB65A 03E7
+
+[BULLETS +6 Stats Modifiers - All Additional Effects]
+800AB61C 250A
+800AB61E 480F
+800AB620 0B0C
+800AB622 490A
+800AB624 0E0D
+300AB626 0014
+
+[BULLETS +6 Stats Modifiers - Max Base Attr. 1]
+300AB60F 00FF
+
+[BULLETS +6 Stats Modifiers - Max Base Attr. 2]
+300AB610 00FF
+
+[BULLETS +6 Stats Modifiers - Max Base Attr. 3]
+300AB611 00FF
+
+[BULLETS +6 Stats Modifiers - Max Plus Attr. 1]
+800AB616 03E7
+
+[BULLETS +6 Stats Modifiers - Max Plus Attr. 2]
+800AB618 03E7
+
+[BULLETS +6 Stats Modifiers - Max Plus Attr. 3]
+800AB61A 03E7
+
+[CHRYSLER KEY 1 Stats Modifiers - All Additional Effects]
+800ABCFC 250A
+800ABCFE 480F
+800ABD00 0B0C
+800ABD02 490A
+800ABD04 0E0D
+300ABD06 0014
+
+[CHRYSLER KEY 1 Stats Modifiers - Max Base Attr. 1]
+300ABCEF 00FF
+
+[CHRYSLER KEY 1 Stats Modifiers - Max Base Attr. 2]
+300ABCF0 00FF
+
+[CHRYSLER KEY 1 Stats Modifiers - Max Base Attr. 3]
+300ABCF1 00FF
+
+[CHRYSLER KEY 1 Stats Modifiers - Max Plus Attr. 1]
+800ABCF6 03E7
+
+[CHRYSLER KEY 1 Stats Modifiers - Max Plus Attr. 2]
+800ABCF8 03E7
+
+[CHRYSLER KEY 1 Stats Modifiers - Max Plus Attr. 3]
+800ABCFA 03E7
+
+[CHRYSLER KEY 2 Stats Modifiers - All Additional Effects]
+800ABD1C 250A
+800ABD1E 480F
+800ABD20 0B0C
+800ABD22 490A
+800ABD24 0E0D
+300ABD26 0014
+
+[CHRYSLER KEY 2 Stats Modifiers - Max Base Attr. 1]
+300ABD0F 00FF
+
+[CHRYSLER KEY 2 Stats Modifiers - Max Base Attr. 2]
+300ABD10 00FF
+
+[CHRYSLER KEY 2 Stats Modifiers - Max Base Attr. 3]
+300ABD11 00FF
+
+[CHRYSLER KEY 2 Stats Modifiers - Max Plus Attr. 1]
+800ABD16 03E7
+
+[CHRYSLER KEY 2 Stats Modifiers - Max Plus Attr. 2]
+800ABD18 03E7
+
+[CHRYSLER KEY 2 Stats Modifiers - Max Plus Attr. 3]
+800ABD1A 03E7
+
+[CHRYSLER KEY 3 Stats Modifiers - All Additional Effects]
+800ABD3C 250A
+800ABD3E 480F
+800ABD40 0B0C
+800ABD42 490A
+800ABD44 0E0D
+300ABD46 0014
+
+[CHRYSLER KEY 3 Stats Modifiers - Max Base Attr. 1]
+300ABD2F 00FF
+
+[CHRYSLER KEY 3 Stats Modifiers - Max Base Attr. 2]
+300ABD30 00FF
+
+[CHRYSLER KEY 3 Stats Modifiers - Max Base Attr. 3]
+300ABD31 00FF
+
+[CHRYSLER KEY 3 Stats Modifiers - Max Plus Attr. 1]
+800ABD36 03E7
+
+[CHRYSLER KEY 3 Stats Modifiers - Max Plus Attr. 2]
+800ABD38 03E7
+
+[CHRYSLER KEY 3 Stats Modifiers - Max Plus Attr. 3]
+800ABD3A 03E7
+
+[CHRYSLER KEY 4 Stats Modifiers - All Additional Effects]
+800ABD5C 250A
+800ABD5E 480F
+800ABD60 0B0C
+800ABD62 490A
+800ABD64 0E0D
+300ABD66 0014
+
+[CHRYSLER KEY 4 Stats Modifiers - Max Base Attr. 1]
+300ABD4F 00FF
+
+[CHRYSLER KEY 4 Stats Modifiers - Max Base Attr. 2]
+300ABD50 00FF
+
+[CHRYSLER KEY 4 Stats Modifiers - Max Base Attr. 3]
+300ABD51 00FF
+
+[CHRYSLER KEY 4 Stats Modifiers - Max Plus Attr. 1]
+800ABD56 03E7
+
+[CHRYSLER KEY 4 Stats Modifiers - Max Plus Attr. 2]
+800ABD58 03E7
+
+[CHRYSLER KEY 4 Stats Modifiers - Max Plus Attr. 3]
+800ABD5A 03E7
+
+[CHRYSLER KEY 5 Stats Modifiers - All Additional Effects]
+800ABD7C 250A
+800ABD7E 480F
+800ABD80 0B0C
+800ABD82 490A
+800ABD84 0E0D
+300ABD86 0014
+
+[CHRYSLER KEY 5 Stats Modifiers - Max Base Attr. 1]
+300ABD6F 00FF
+
+[CHRYSLER KEY 5 Stats Modifiers - Max Base Attr. 2]
+300ABD70 00FF
+
+[CHRYSLER KEY 5 Stats Modifiers - Max Base Attr. 3]
+300ABD71 00FF
+
+[CHRYSLER KEY 5 Stats Modifiers - Max Plus Attr. 1]
+800ABD76 03E7
+
+[CHRYSLER KEY 5 Stats Modifiers - Max Plus Attr. 2]
+800ABD78 03E7
+
+[CHRYSLER KEY 5 Stats Modifiers - Max Plus Attr. 3]
+800ABD7A 03E7
+
+[CHRYSLER KEY 6 Stats Modifiers - All Additional Effects]
+800ABD9C 250A
+800ABD9E 480F
+800ABDA0 0B0C
+800ABDA2 490A
+800ABDA4 0E0D
+300ABDA6 0014
+
+[CHRYSLER KEY 6 Stats Modifiers - Max Base Attr. 1]
+300ABD8F 00FF
+
+[CHRYSLER KEY 6 Stats Modifiers - Max Base Attr. 2]
+300ABD90 00FF
+
+[CHRYSLER KEY 6 Stats Modifiers - Max Base Attr. 3]
+300ABD91 00FF
+
+[CHRYSLER KEY 6 Stats Modifiers - Max Plus Attr. 1]
+800ABD96 03E7
+
+[CHRYSLER KEY 6 Stats Modifiers - Max Plus Attr. 2]
+800ABD98 03E7
+
+[CHRYSLER KEY 6 Stats Modifiers - Max Plus Attr. 3]
+800ABD9A 03E7
+
+[CHRYSLER KEY 7 Stats Modifiers - All Additional Effects]
+800ABDBC 250A
+800ABDBE 480F
+800ABDC0 0B0C
+800ABDC2 490A
+800ABDC4 0E0D
+300ABDC6 0014
+
+[CHRYSLER KEY 7 Stats Modifiers - Max Base Attr. 1]
+300ABDAF 00FF
+
+[CHRYSLER KEY 7 Stats Modifiers - Max Base Attr. 2]
+300ABDB0 00FF
+
+[CHRYSLER KEY 7 Stats Modifiers - Max Base Attr. 3]
+300ABDB1 00FF
+
+[CHRYSLER KEY 7 Stats Modifiers - Max Plus Attr. 1]
+800ABDB6 03E7
+
+[CHRYSLER KEY 7 Stats Modifiers - Max Plus Attr. 2]
+800ABDB8 03E7
+
+[CHRYSLER KEY 7 Stats Modifiers - Max Plus Attr. 3]
+800ABDBA 03E7
+
+[CLUB 1 Stats Modifiers - All Additional Effects]
+800ABDDC 250A
+800ABDDE 480F
+800ABDE0 0B0C
+800ABDE2 490A
+800ABDE4 0E0D
+300ABDE6 0014
+
+[CLUB 1 Stats Modifiers - Max Base Attr. 1]
+300ABDCF 00FF
+
+[CLUB 1 Stats Modifiers - Max Base Attr. 2]
+300ABDD0 00FF
+
+[CLUB 1 Stats Modifiers - Max Base Attr. 3]
+300ABDD1 00FF
+
+[CLUB 1 Stats Modifiers - Max Plus Attr. 1]
+800ABDD6 03E7
+
+[CLUB 1 Stats Modifiers - Max Plus Attr. 2]
+800ABDD8 03E7
+
+[CLUB 1 Stats Modifiers - Max Plus Attr. 3]
+800ABDDA 03E7
+
+[CLUB 2 Stats Modifiers - All Additional Effects]
+800ABDFC 250A
+800ABDFE 480F
+800ABE00 0B0C
+800ABE02 490A
+800ABE04 0E0D
+300ABE06 0014
+
+[CLUB 2 Stats Modifiers - Max Base Attr. 1]
+300ABDEF 00FF
+
+[CLUB 2 Stats Modifiers - Max Base Attr. 2]
+300ABDF0 00FF
+
+[CLUB 2 Stats Modifiers - Max Base Attr. 3]
+300ABDF1 00FF
+
+[CLUB 2 Stats Modifiers - Max Plus Attr. 1]
+800ABDF6 03E7
+
+[CLUB 2 Stats Modifiers - Max Plus Attr. 2]
+800ABDF8 03E7
+
+[CLUB 2 Stats Modifiers - Max Plus Attr. 3]
+800ABDFA 03E7
+
+[CLUB 3 Stats Modifiers - All Additional Effects]
+800ABE1C 250A
+800ABE1E 480F
+800ABE20 0B0C
+800ABE22 490A
+800ABE24 0E0D
+300ABE26 0014
+
+[CLUB 3 Stats Modifiers - Max Base Attr. 1]
+300ABE0F 00FF
+
+[CLUB 3 Stats Modifiers - Max Base Attr. 2]
+300ABE10 00FF
+
+[CLUB 3 Stats Modifiers - Max Base Attr. 3]
+300ABE11 00FF
+
+[CLUB 3 Stats Modifiers - Max Plus Attr. 1]
+800ABE16 03E7
+
+[CLUB 3 Stats Modifiers - Max Plus Attr. 2]
+800ABE18 03E7
+
+[CLUB 3 Stats Modifiers - Max Plus Attr. 3]
+800ABE1A 03E7
+
+[CLUB 4 Stats Modifiers - All Additional Effects]
+800ABE3C 250A
+800ABE3E 480F
+800ABE40 0B0C
+800ABE42 490A
+800ABE44 0E0D
+300ABE46 0014
+
+[CLUB 4 Stats Modifiers - Max Base Attr. 1]
+300ABE2F 00FF
+
+[CLUB 4 Stats Modifiers - Max Base Attr. 2]
+300ABE30 00FF
+
+[CLUB 4 Stats Modifiers - Max Base Attr. 3]
+300ABE31 00FF
+
+[CLUB 4 Stats Modifiers - Max Plus Attr. 1]
+800ABE36 03E7
+
+[CLUB 4 Stats Modifiers - Max Plus Attr. 2]
+800ABE38 03E7
+
+[CLUB 4 Stats Modifiers - Max Plus Attr. 3]
+800ABE3A 03E7
+
+[CLUB 5 Stats Modifiers - All Additional Effects]
+800ABE5C 250A
+800ABE5E 480F
+800ABE60 0B0C
+800ABE62 490A
+800ABE64 0E0D
+300ABE66 0014
+
+[CLUB 5 Stats Modifiers - Max Base Attr. 1]
+300ABE4F 00FF
+
+[CLUB 5 Stats Modifiers - Max Base Attr. 2]
+300ABE50 00FF
+
+[CLUB 5 Stats Modifiers - Max Base Attr. 3]
+300ABE51 00FF
+
+[CLUB 5 Stats Modifiers - Max Plus Attr. 1]
+800ABE56 03E7
+
+[CLUB 5 Stats Modifiers - Max Plus Attr. 2]
+800ABE58 03E7
+
+[CLUB 5 Stats Modifiers - Max Plus Attr. 3]
+800ABE5A 03E7
+
+[CM ARMOR 2 Stats Modifiers - All Additional Effects]
+800ACEBC 250A
+800ACEBE 480F
+800ACEC0 0B0C
+800ACEC2 490A
+800ACEC4 0E0D
+300ACEC6 0014
+
+[CM ARMOR 2 Stats Modifiers - Max Base Attr. 1]
+300ACEAF 00FF
+
+[CM ARMOR 2 Stats Modifiers - Max Base Attr. 2]
+300ACEB0 00FF
+
+[CM ARMOR 2 Stats Modifiers - Max Base Attr. 3]
+300ACEB1 00FF
+
+[CM ARMOR 2 Stats Modifiers - Max Plus Attr. 1]
+800ACEB6 03E7
+
+[CM ARMOR 2 Stats Modifiers - Max Plus Attr. 2]
+800ACEB8 03E7
+
+[CM ARMOR 2 Stats Modifiers - Max Plus Attr. 3]
+800ACEBA 03E7
+
+[CM ARMOR 4 Stats Modifiers - All Additional Effects]
+800ACE9C 250A
+800ACE9E 480F
+800ACEA0 0B0C
+800ACEA2 490A
+800ACEA4 0E0D
+300ACEA6 0014
+
+[CM ARMOR 4 Stats Modifiers - Max Base Attr. 1]
+300ACE8F 00FF
+
+[CM ARMOR 4 Stats Modifiers - Max Base Attr. 2]
+300ACE90 00FF
+
+[CM ARMOR 4 Stats Modifiers - Max Base Attr. 3]
+300ACE91 00FF
+
+[CM ARMOR 4 Stats Modifiers - Max Plus Attr. 1]
+800ACE96 03E7
+
+[CM ARMOR 4 Stats Modifiers - Max Plus Attr. 2]
+800ACE98 03E7
+
+[CM ARMOR 4 Stats Modifiers - Max Plus Attr. 3]
+800ACE9A 03E7
+
+[CM JACKET Stats Modifiers - All Additional Effects]
+800ACE5C 250A
+800ACE5E 480F
+800ACE60 0B0C
+800ACE62 490A
+800ACE64 0E0D
+300ACE66 0014
+
+[CM JACKET Stats Modifiers - Max Base Attr. 1]
+300ACE4F 00FF
+
+[CM JACKET Stats Modifiers - Max Base Attr. 2]
+300ACE50 00FF
+
+[CM JACKET Stats Modifiers - Max Base Attr. 3]
+300ACE51 00FF
+
+[CM JACKET Stats Modifiers - Max Plus Attr. 1]
+800ACE56 03E7
+
+[CM JACKET Stats Modifiers - Max Plus Attr. 2]
+800ACE58 03E7
+
+[CM JACKET Stats Modifiers - Max Plus Attr. 3]
+800ACE5A 03E7
+
+[CM PROTECTOR Stats Modifiers - All Additional Effects]
+800ACE3C 250A
+800ACE3E 480F
+800ACE40 0B0C
+800ACE42 490A
+800ACE44 0E0D
+300ACE46 0014
+
+[CM PROTECTOR Stats Modifiers - Max Base Attr. 1]
+300ACE2F 00FF
+
+[CM PROTECTOR Stats Modifiers - Max Base Attr. 2]
+300ACE30 00FF
+
+[CM PROTECTOR Stats Modifiers - Max Base Attr. 3]
+300ACE31 00FF
+
+[CM PROTECTOR Stats Modifiers - Max Plus Attr. 1]
+800ACE36 03E7
+
+[CM PROTECTOR Stats Modifiers - Max Plus Attr. 2]
+800ACE38 03E7
+
+[CM PROTECTOR Stats Modifiers - Max Plus Attr. 3]
+800ACE3A 03E7
+
+[CM SUIT 1 Stats Modifiers - All Additional Effects]
+800ACE7C 250A
+800ACE7E 480F
+800ACE80 0B0C
+800ACE82 490A
+800ACE84 0E0D
+300ACE86 0014
+
+[CM SUIT 1 Stats Modifiers - Max Base Attr. 1]
+300ACE6F 00FF
+
+[CM SUIT 1 Stats Modifiers - Max Base Attr. 2]
+300ACE70 00FF
+
+[CM SUIT 1 Stats Modifiers - Max Base Attr. 3]
+300ACE71 00FF
+
+[CM SUIT 1 Stats Modifiers - Max Plus Attr. 1]
+800ACE76 03E7
+
+[CM SUIT 1 Stats Modifiers - Max Plus Attr. 2]
+800ACE78 03E7
+
+[CM SUIT 1 Stats Modifiers - Max Plus Attr. 3]
+800ACE7A 03E7
+
+[CM SUIT 2 Stats Modifiers - All Additional Effects]
+800ACEDC 250A
+800ACEDE 480F
+800ACEE0 0B0C
+800ACEE2 490A
+800ACEE4 0E0D
+300ACEE6 0014
+
+[CM SUIT 2 Stats Modifiers - Max Base Attr. 1]
+300ACECF 00FF
+
+[CM SUIT 2 Stats Modifiers - Max Base Attr. 2]
+300ACED0 00FF
+
+[CM SUIT 2 Stats Modifiers - Max Base Attr. 3]
+300ACED1 00FF
+
+[CM SUIT 2 Stats Modifiers - Max Plus Attr. 1]
+800ACED6 03E7
+
+[CM SUIT 2 Stats Modifiers - Max Plus Attr. 2]
+800ACED8 03E7
+
+[CM SUIT 2 Stats Modifiers - Max Plus Attr. 3]
+800ACEDA 03E7
+
+[CM VEST 1 Stats Modifiers - All Additional Effects]
+800ACDFC 250A
+800ACDFE 480F
+800ACE00 0B0C
+800ACE02 490A
+800ACE04 0E0D
+300ACE06 0014
+
+[CM VEST 1 Stats Modifiers - Max Base Attr. 1]
+300ACDEF 00FF
+
+[CM VEST 1 Stats Modifiers - Max Base Attr. 2]
+300ACDF0 00FF
+
+[CM VEST 1 Stats Modifiers - Max Base Attr. 3]
+300ACDF1 00FF
+
+[CM VEST 1 Stats Modifiers - Max Plus Attr. 1]
+800ACDF6 03E7
+
+[CM VEST 1 Stats Modifiers - Max Plus Attr. 2]
+800ACDF8 03E7
+
+[CM VEST 1 Stats Modifiers - Max Plus Attr. 3]
+800ACDFA 03E7
+
+[CM VEST 2 Stats Modifiers - All Additional Effects]
+800ACE1C 250A
+800ACE1E 480F
+800ACE20 0B0C
+800ACE22 490A
+800ACE24 0E0D
+300ACE26 0014
+
+[CM VEST 2 Stats Modifiers - Max Base Attr. 1]
+300ACE0F 00FF
+
+[CM VEST 2 Stats Modifiers - Max Base Attr. 2]
+300ACE10 00FF
+
+[CM VEST 2 Stats Modifiers - Max Base Attr. 3]
+300ACE11 00FF
+
+[CM VEST 2 Stats Modifiers - Max Plus Attr. 1]
+800ACE16 03E7
+
+[CM VEST 2 Stats Modifiers - Max Plus Attr. 2]
+800ACE18 03E7
+
+[CM VEST 2 Stats Modifiers - Max Plus Attr. 3]
+800ACE1A 03E7
+
+[CR ARMOR 1 Stats Modifiers - All Additional Effects]
+800ACCBC 250A
+800ACCBE 480F
+800ACCC0 0B0C
+800ACCC2 490A
+800ACCC4 0E0D
+300ACCC6 0014
+
+[CR ARMOR 1 Stats Modifiers - Max Base Attr. 1]
+300ACCAF 00FF
+
+[CR ARMOR 1 Stats Modifiers - Max Base Attr. 2]
+300ACCB0 00FF
+
+[CR ARMOR 1 Stats Modifiers - Max Base Attr. 3]
+300ACCB1 00FF
+
+[CR ARMOR 1 Stats Modifiers - Max Plus Attr. 1]
+800ACCB6 03E7
+
+[CR ARMOR 1 Stats Modifiers - Max Plus Attr. 2]
+800ACCB8 03E7
+
+[CR ARMOR 1 Stats Modifiers - Max Plus Attr. 3]
+800ACCBA 03E7
+
+[CR ARMOR 2 Stats Modifiers - All Additional Effects]
+800ACCDC 250A
+800ACCDE 480F
+800ACCE0 0B0C
+800ACCE2 490A
+800ACCE4 0E0D
+300ACCE6 0014
+
+[CR ARMOR 2 Stats Modifiers - Max Base Attr. 1]
+300ACCCF 00FF
+
+[CR ARMOR 2 Stats Modifiers - Max Base Attr. 2]
+300ACCD0 00FF
+
+[CR ARMOR 2 Stats Modifiers - Max Base Attr. 3]
+300ACCD1 00FF
+
+[CR ARMOR 2 Stats Modifiers - Max Plus Attr. 1]
+800ACCD6 03E7
+
+[CR ARMOR 2 Stats Modifiers - Max Plus Attr. 2]
+800ACCD8 03E7
+
+[CR ARMOR 2 Stats Modifiers - Max Plus Attr. 3]
+800ACCDA 03E7
+
+[CR EVADE +1 Stats Modifiers - All Additional Effects]
+800ABB9C 250A
+800ABB9E 480F
+800ABBA0 0B0C
+800ABBA2 490A
+800ABBA4 0E0D
+300ABBA6 0014
+
+[CR EVADE +1 Stats Modifiers - Max Base Attr. 1]
+300ABB8F 00FF
+
+[CR EVADE +1 Stats Modifiers - Max Base Attr. 2]
+300ABB90 00FF
+
+[CR EVADE +1 Stats Modifiers - Max Base Attr. 3]
+300ABB91 00FF
+
+[CR EVADE +1 Stats Modifiers - Max Plus Attr. 1]
+800ABB96 03E7
+
+[CR EVADE +1 Stats Modifiers - Max Plus Attr. 2]
+800ABB98 03E7
+
+[CR EVADE +1 Stats Modifiers - Max Plus Attr. 3]
+800ABB9A 03E7
+
+[CR EVADE +2 Stats Modifiers - All Additional Effects]
+800ABBBC 250A
+800ABBBE 480F
+800ABBC0 0B0C
+800ABBC2 490A
+800ABBC4 0E0D
+300ABBC6 0014
+
+[CR EVADE +2 Stats Modifiers - Max Base Attr. 1]
+300ABBAF 00FF
+
+[CR EVADE +2 Stats Modifiers - Max Base Attr. 2]
+300ABBB0 00FF
+
+[CR EVADE +2 Stats Modifiers - Max Base Attr. 3]
+300ABBB1 00FF
+
+[CR EVADE +2 Stats Modifiers - Max Plus Attr. 1]
+800ABBB6 03E7
+
+[CR EVADE +2 Stats Modifiers - Max Plus Attr. 2]
+800ABBB8 03E7
+
+[CR EVADE +2 Stats Modifiers - Max Plus Attr. 3]
+800ABBBA 03E7
+
+[CR EVADE +3 Stats Modifiers - All Additional Effects]
+800ABBDC 250A
+800ABBDE 480F
+800ABBE0 0B0C
+800ABBE2 490A
+800ABBE4 0E0D
+300ABBE6 0014
+
+[CR EVADE +3 Stats Modifiers - Max Base Attr. 1]
+300ABBCF 00FF
+
+[CR EVADE +3 Stats Modifiers - Max Base Attr. 2]
+300ABBD0 00FF
+
+[CR EVADE +3 Stats Modifiers - Max Base Attr. 3]
+300ABBD1 00FF
+
+[CR EVADE +3 Stats Modifiers - Max Plus Attr. 1]
+800ABBD6 03E7
+
+[CR EVADE +3 Stats Modifiers - Max Plus Attr. 2]
+800ABBD8 03E7
+
+[CR EVADE +3 Stats Modifiers - Max Plus Attr. 3]
+800ABBDA 03E7
+
+[CR EVADE +4 Stats Modifiers - All Additional Effects]
+800ABBFC 250A
+800ABBFE 480F
+800ABC00 0B0C
+800ABC02 490A
+800ABC04 0E0D
+300ABC06 0014
+
+[CR EVADE +4 Stats Modifiers - Max Base Attr. 1]
+300ABBEF 00FF
+
+[CR EVADE +4 Stats Modifiers - Max Base Attr. 2]
+300ABBF0 00FF
+
+[CR EVADE +4 Stats Modifiers - Max Base Attr. 3]
+300ABBF1 00FF
+
+[CR EVADE +4 Stats Modifiers - Max Plus Attr. 1]
+800ABBF6 03E7
+
+[CR EVADE +4 Stats Modifiers - Max Plus Attr. 2]
+800ABBF8 03E7
+
+[CR EVADE +4 Stats Modifiers - Max Plus Attr. 3]
+800ABBFA 03E7
+
+[CR JACKET Stats Modifiers - All Additional Effects]
+800ACC5C 250A
+800ACC5E 480F
+800ACC60 0B0C
+800ACC62 490A
+800ACC64 0E0D
+300ACC66 0014
+
+[CR JACKET Stats Modifiers - Max Base Attr. 1]
+300ACC4F 00FF
+
+[CR JACKET Stats Modifiers - Max Base Attr. 2]
+300ACC50 00FF
+
+[CR JACKET Stats Modifiers - Max Base Attr. 3]
+300ACC51 00FF
+
+[CR JACKET Stats Modifiers - Max Plus Attr. 1]
+800ACC56 03E7
+
+[CR JACKET Stats Modifiers - Max Plus Attr. 2]
+800ACC58 03E7
+
+[CR JACKET Stats Modifiers - Max Plus Attr. 3]
+800ACC5A 03E7
+
+[CR PROTECTOR Stats Modifiers - All Additional Effects]
+800ACC3C 250A
+800ACC3E 480F
+800ACC40 0B0C
+800ACC42 490A
+800ACC44 0E0D
+300ACC46 0014
+
+[CR PROTECTOR Stats Modifiers - Max Base Attr. 1]
+300ACC2F 00FF
+
+[CR PROTECTOR Stats Modifiers - Max Base Attr. 2]
+300ACC30 00FF
+
+[CR PROTECTOR Stats Modifiers - Max Base Attr. 3]
+300ACC31 00FF
+
+[CR PROTECTOR Stats Modifiers - Max Plus Attr. 1]
+800ACC36 03E7
+
+[CR PROTECTOR Stats Modifiers - Max Plus Attr. 2]
+800ACC38 03E7
+
+[CR PROTECTOR Stats Modifiers - Max Plus Attr. 3]
+800ACC3A 03E7
+
+[CR SUIT 1 Stats Modifiers - All Additional Effects]
+800ACC7C 250A
+800ACC7E 480F
+800ACC80 0B0C
+800ACC82 490A
+800ACC84 0E0D
+300ACC86 0014
+
+[CR SUIT 1 Stats Modifiers - Max Base Attr. 1]
+300ACC6F 00FF
+
+[CR SUIT 1 Stats Modifiers - Max Base Attr. 2]
+300ACC70 00FF
+
+[CR SUIT 1 Stats Modifiers - Max Base Attr. 3]
+300ACC71 00FF
+
+[CR SUIT 1 Stats Modifiers - Max Plus Attr. 1]
+800ACC76 03E7
+
+[CR SUIT 1 Stats Modifiers - Max Plus Attr. 2]
+800ACC78 03E7
+
+[CR SUIT 1 Stats Modifiers - Max Plus Attr. 3]
+800ACC7A 03E7
+
+[CR SUIT 2 Stats Modifiers - All Additional Effects]
+800ACC9C 250A
+800ACC9E 480F
+800ACCA0 0B0C
+800ACCA2 490A
+800ACCA4 0E0D
+300ACCA6 0014
+
+[CR SUIT 2 Stats Modifiers - Max Base Attr. 1]
+300ACC8F 00FF
+
+[CR SUIT 2 Stats Modifiers - Max Base Attr. 2]
+300ACC90 00FF
+
+[CR SUIT 2 Stats Modifiers - Max Base Attr. 3]
+300ACC91 00FF
+
+[CR SUIT 2 Stats Modifiers - Max Plus Attr. 1]
+800ACC96 03E7
+
+[CR SUIT 2 Stats Modifiers - Max Plus Attr. 2]
+800ACC98 03E7
+
+[CR SUIT 2 Stats Modifiers - Max Plus Attr. 3]
+800ACC9A 03E7
+
+[CR VEST 1 Stats Modifiers - All Additional Effects]
+800ACBFC 250A
+800ACBFE 480F
+800ACC00 0B0C
+800ACC02 490A
+800ACC04 0E0D
+300ACC06 0014
+
+[CR VEST 1 Stats Modifiers - Max Base Attr. 1]
+300ACBEF 00FF
+
+[CR VEST 1 Stats Modifiers - Max Base Attr. 2]
+300ACBF0 00FF
+
+[CR VEST 1 Stats Modifiers - Max Base Attr. 3]
+300ACBF1 00FF
+
+[CR VEST 1 Stats Modifiers - Max Plus Attr. 1]
+800ACBF6 03E7
+
+[CR VEST 1 Stats Modifiers - Max Plus Attr. 2]
+800ACBF8 03E7
+
+[CR VEST 1 Stats Modifiers - Max Plus Attr. 3]
+800ACBFA 03E7
+
+[CR VEST 2 Stats Modifiers - All Additional Effects]
+800ACC1C 250A
+800ACC1E 480F
+800ACC20 0B0C
+800ACC22 490A
+800ACC24 0E0D
+300ACC26 0014
+
+[CR VEST 2 Stats Modifiers - Max Base Attr. 1]
+300ACC0F 00FF
+
+[CR VEST 2 Stats Modifiers - Max Base Attr. 2]
+300ACC10 00FF
+
+[CR VEST 2 Stats Modifiers - Max Base Attr. 3]
+300ACC11 00FF
+
+[CR VEST 2 Stats Modifiers - Max Plus Attr. 1]
+800ACC16 03E7
+
+[CR VEST 2 Stats Modifiers - Max Plus Attr. 2]
+800ACC18 03E7
+
+[CR VEST 2 Stats Modifiers - Max Plus Attr. 3]
+800ACC1A 03E7
+
+[CURE-C Stats Modifiers - All Additional Effects]
+800AB7DC 250A
+800AB7DE 480F
+800AB7E0 0B0C
+800AB7E2 490A
+800AB7E4 0E0D
+300AB7E6 0014
+
+[CURE-C Stats Modifiers - Max Base Attr. 1]
+300AB7CF 00FF
+
+[CURE-C Stats Modifiers - Max Base Attr. 2]
+300AB7D0 00FF
+
+[CURE-C Stats Modifiers - Max Base Attr. 3]
+300AB7D1 00FF
+
+[CURE-C Stats Modifiers - Max Plus Attr. 1]
+800AB7D6 03E7
+
+[CURE-C Stats Modifiers - Max Plus Attr. 2]
+800AB7D8 03E7
+
+[CURE-C Stats Modifiers - Max Plus Attr. 3]
+800AB7DA 03E7
+
+[CURE-D Stats Modifiers - All Additional Effects]
+800AB7BC 250A
+800AB7BE 480F
+800AB7C0 0B0C
+800AB7C2 490A
+800AB7C4 0E0D
+300AB7C6 0014
+
+[CURE-D Stats Modifiers - Max Base Attr. 1]
+300AB7AF 00FF
+
+[CURE-D Stats Modifiers - Max Base Attr. 2]
+300AB7B0 00FF
+
+[CURE-D Stats Modifiers - Max Base Attr. 3]
+300AB7B1 00FF
+
+[CURE-D Stats Modifiers - Max Plus Attr. 1]
+800AB7B6 03E7
+
+[CURE-D Stats Modifiers - Max Plus Attr. 2]
+800AB7B8 03E7
+
+[CURE-D Stats Modifiers - Max Plus Attr. 3]
+800AB7BA 03E7
+
+[CURE-M Stats Modifiers - All Additional Effects]
+800AB7FC 250A
+800AB7FE 480F
+800AB800 0B0C
+800AB802 490A
+800AB804 0E0D
+300AB806 0014
+
+[CURE-M Stats Modifiers - Max Base Attr. 1]
+300AB7EF 00FF
+
+[CURE-M Stats Modifiers - Max Base Attr. 2]
+300AB7F0 00FF
+
+[CURE-M Stats Modifiers - Max Base Attr. 3]
+300AB7F1 00FF
+
+[CURE-M Stats Modifiers - Max Plus Attr. 1]
+800AB7F6 03E7
+
+[CURE-M Stats Modifiers - Max Plus Attr. 2]
+800AB7F8 03E7
+
+[CURE-M Stats Modifiers - Max Plus Attr. 3]
+800AB7FA 03E7
+
+[CURE-P Stats Modifiers - All Additional Effects]
+800AB79C 250A
+800AB79E 480F
+800AB7A0 0B0C
+800AB7A2 490A
+800AB7A4 0E0D
+300AB7A6 0014
+
+[CURE-P Stats Modifiers - Max Base Attr. 1]
+300AB78F 00FF
+
+[CURE-P Stats Modifiers - Max Base Attr. 2]
+300AB790 00FF
+
+[CURE-P Stats Modifiers - Max Base Attr. 3]
+300AB791 00FF
+
+[CURE-P Stats Modifiers - Max Plus Attr. 1]
+800AB796 03E7
+
+[CURE-P Stats Modifiers - Max Plus Attr. 2]
+800AB798 03E7
+
+[CURE-P Stats Modifiers - Max Plus Attr. 3]
+800AB79A 03E7
+
+[DE50AE7 Stats Modifiers - All Additional Effects]
+800AC2BC 250A
+800AC2BE 480F
+800AC2C0 0B0C
+800AC2C2 490A
+800AC2C4 0E0D
+300AC2C6 0014
+
+[DE50AE7 Stats Modifiers - Max Base Attr. 1]
+300AC2AF 00FF
+
+[DE50AE7 Stats Modifiers - Max Base Attr. 2]
+300AC2B0 00FF
+
+[DE50AE7 Stats Modifiers - Max Base Attr. 3]
+300AC2B1 00FF
+
+[DE50AE7 Stats Modifiers - Max Plus Attr. 1]
+800AC2B6 03E7
+
+[DE50AE7 Stats Modifiers - Max Plus Attr. 2]
+800AC2B8 03E7
+
+[DE50AE7 Stats Modifiers - Max Plus Attr. 3]
+800AC2BA 03E7
+
+[DEBUG SMG Stats Modifiers - All Additional Effects]
+800AC2DC 250A
+800AC2DE 480F
+800AC2E0 0B0C
+800AC2E2 490A
+800AC2E4 0E0D
+300AC2E6 0014
+
+[DEBUG SMG Stats Modifiers - Max Base Attr. 1]
+300AC2CF 00FF
+
+[DEBUG SMG Stats Modifiers - Max Base Attr. 2]
+300AC2D0 00FF
+
+[DEBUG SMG Stats Modifiers - Max Base Attr. 3]
+300AC2D1 00FF
+
+[DEBUG SMG Stats Modifiers - Max Plus Attr. 1]
+800AC2D6 03E7
+
+[DEBUG SMG Stats Modifiers - Max Plus Attr. 2]
+800AC2D8 03E7
+
+[DEBUG SMG Stats Modifiers - Max Plus Attr. 3]
+800AC2DA 03E7
+
+[DEFENSE +1 Stats Modifiers - All Additional Effects]
+800AB85C 250A
+800AB85E 480F
+800AB860 0B0C
+800AB862 490A
+800AB864 0E0D
+300AB866 0014
+
+[DEFENSE +1 Stats Modifiers - All Additional Effects (Alt)]
+800ABB1C 250A
+800ABB1E 480F
+800ABB20 0B0C
+800ABB22 490A
+800ABB24 0E0D
+300ABB26 0014
+
+[DEFENSE +1 Stats Modifiers - Max Base Attr. 1]
+300AB84F 00FF
+
+[DEFENSE +1 Stats Modifiers - Max Base Attr. 1 (Alt)]
+300ABB0F 00FF
+
+[DEFENSE +1 Stats Modifiers - Max Base Attr. 2]
+300AB850 00FF
+
+[DEFENSE +1 Stats Modifiers - Max Base Attr. 2 (Alt)]
+300ABB10 00FF
+
+[DEFENSE +1 Stats Modifiers - Max Base Attr. 3]
+300AB851 00FF
+
+[DEFENSE +1 Stats Modifiers - Max Base Attr. 3 (Alt)]
+300ABB11 00FF
+
+[DEFENSE +1 Stats Modifiers - Max Plus Attr. 1]
+800AB856 03E7
+
+[DEFENSE +1 Stats Modifiers - Max Plus Attr. 1 (Alt)]
+800ABB16 03E7
+
+[DEFENSE +1 Stats Modifiers - Max Plus Attr. 2]
+800AB858 03E7
+
+[DEFENSE +1 Stats Modifiers - Max Plus Attr. 2 (Alt)]
+800ABB18 03E7
+
+[DEFENSE +1 Stats Modifiers - Max Plus Attr. 3]
+800AB85A 03E7
+
+[DEFENSE +1 Stats Modifiers - Max Plus Attr. 3 (Alt)]
+800ABB1A 03E7
+
+[DEFENSE +2 Stats Modifiers - All Additional Effects]
+800ABB3C 250A
+800ABB3E 480F
+800ABB40 0B0C
+800ABB42 490A
+800ABB44 0E0D
+300ABB46 0014
+
+[DEFENSE +2 Stats Modifiers - Max Base Attr. 1]
+300ABB2F 00FF
+
+[DEFENSE +2 Stats Modifiers - Max Base Attr. 2]
+300ABB30 00FF
+
+[DEFENSE +2 Stats Modifiers - Max Base Attr. 3]
+300ABB31 00FF
+
+[DEFENSE +2 Stats Modifiers - Max Plus Attr. 1]
+800ABB36 03E7
+
+[DEFENSE +2 Stats Modifiers - Max Plus Attr. 2]
+800ABB38 03E7
+
+[DEFENSE +2 Stats Modifiers - Max Plus Attr. 3]
+800ABB3A 03E7
+
+[DEFENSE +3 Stats Modifiers - All Additional Effects]
+800ABB5C 250A
+800ABB5E 480F
+800ABB60 0B0C
+800ABB62 490A
+800ABB64 0E0D
+300ABB66 0014
+
+[DEFENSE +3 Stats Modifiers - Max Base Attr. 1]
+300ABB4F 00FF
+
+[DEFENSE +3 Stats Modifiers - Max Base Attr. 2]
+300ABB50 00FF
+
+[DEFENSE +3 Stats Modifiers - Max Base Attr. 3]
+300ABB51 00FF
+
+[DEFENSE +3 Stats Modifiers - Max Plus Attr. 1]
+800ABB56 03E7
+
+[DEFENSE +3 Stats Modifiers - Max Plus Attr. 2]
+800ABB58 03E7
+
+[DEFENSE +3 Stats Modifiers - Max Plus Attr. 3]
+800ABB5A 03E7
+
+[DEFENSE +4 Stats Modifiers - All Additional Effects]
+800ABB7C 250A
+800ABB7E 480F
+800ABB80 0B0C
+800ABB82 490A
+800ABB84 0E0D
+300ABB86 0014
+
+[DEFENSE +4 Stats Modifiers - Max Base Attr. 1]
+300ABB6F 00FF
+
+[DEFENSE +4 Stats Modifiers - Max Base Attr. 2]
+300ABB70 00FF
+
+[DEFENSE +4 Stats Modifiers - Max Base Attr. 3]
+300ABB71 00FF
+
+[DEFENSE +4 Stats Modifiers - Max Plus Attr. 1]
+800ABB76 03E7
+
+[DEFENSE +4 Stats Modifiers - Max Plus Attr. 2]
+800ABB78 03E7
+
+[DEFENSE +4 Stats Modifiers - Max Plus Attr. 3]
+800ABB7A 03E7
+
+[DNA BULLETS Stats Modifiers - All Additional Effects]
+800AB67C 250A
+800AB67E 480F
+800AB680 0B0C
+800AB682 490A
+800AB684 0E0D
+300AB686 0014
+
+[DNA BULLETS Stats Modifiers - Max Base Attr. 1]
+300AB66F 00FF
+
+[DNA BULLETS Stats Modifiers - Max Base Attr. 2]
+300AB670 00FF
+
+[DNA BULLETS Stats Modifiers - Max Base Attr. 3]
+300AB671 00FF
+
+[DNA BULLETS Stats Modifiers - Max Plus Attr. 1]
+800AB676 03E7
+
+[DNA BULLETS Stats Modifiers - Max Plus Attr. 2]
+800AB678 03E7
+
+[DNA BULLETS Stats Modifiers - Max Plus Attr. 3]
+800AB67A 03E7
+
+[DRESS Stats Modifiers - All Additional Effects]
+800AC89C 250A
+800AC89E 480F
+800AC8A0 0B0C
+800AC8A2 490A
+800AC8A4 0E0D
+300AC8A6 0014
+
+[DRESS Stats Modifiers - Max Base Attr. 1]
+300AC88F 00FF
+
+[DRESS Stats Modifiers - Max Base Attr. 2]
+300AC890 00FF
+
+[DRESS Stats Modifiers - Max Base Attr. 3]
+300AC891 00FF
+
+[DRESS Stats Modifiers - Max Plus Attr. 1]
+800AC896 03E7
+
+[DRESS Stats Modifiers - Max Plus Attr. 2]
+800AC898 03E7
+
+[DRESS Stats Modifiers - Max Plus Attr. 3]
+800AC89A 03E7
+
+[DUPER JUNK Stats Modifiers - All Additional Effects]
+800AB77C 250A
+800AB77E 480F
+800AB780 0B0C
+800AB782 490A
+800AB784 0E0D
+300AB786 0014
+
+[DUPER JUNK Stats Modifiers - Max Base Attr. 1]
+300AB76F 00FF
+
+[DUPER JUNK Stats Modifiers - Max Base Attr. 2]
+300AB770 00FF
+
+[DUPER JUNK Stats Modifiers - Max Base Attr. 3]
+300AB771 00FF
+
+[DUPER JUNK Stats Modifiers - Max Plus Attr. 1]
+800AB776 03E7
+
+[DUPER JUNK Stats Modifiers - Max Plus Attr. 2]
+800AB778 03E7
+
+[DUPER JUNK Stats Modifiers - Max Plus Attr. 3]
+800AB77A 03E7
+
+[EAGLE T CARD Stats Modifiers - All Additional Effects]
+800AD35C 250A
+800AD35E 480F
+800AD360 0B0C
+800AD362 490A
+800AD364 0E0D
+300AD366 0014
+
+[EAGLE T CARD Stats Modifiers - Max Base Attr. 1]
+300AD34F 00FF
+
+[EAGLE T CARD Stats Modifiers - Max Base Attr. 2]
+300AD350 00FF
+
+[EAGLE T CARD Stats Modifiers - Max Base Attr. 3]
+300AD351 00FF
+
+[EAGLE T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD356 03E7
+
+[EAGLE T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD358 03E7
+
+[EAGLE T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD35A 03E7
+
+[ELEVATOR KEY Stats Modifiers - All Additional Effects]
+800AD13C 250A
+800AD13E 480F
+800AD140 0B0C
+800AD142 490A
+800AD144 0E0D
+300AD146 0014
+
+[ELEVATOR KEY Stats Modifiers - Max Base Attr. 1]
+300AD12F 00FF
+
+[ELEVATOR KEY Stats Modifiers - Max Base Attr. 2]
+300AD130 00FF
+
+[ELEVATOR KEY Stats Modifiers - Max Base Attr. 3]
+300AD131 00FF
+
+[ELEVATOR KEY Stats Modifiers - Max Plus Attr. 1]
+800AD136 03E7
+
+[ELEVATOR KEY Stats Modifiers - Max Plus Attr. 2]
+800AD138 03E7
+
+[ELEVATOR KEY Stats Modifiers - Max Plus Attr. 3]
+800AD13A 03E7
+
+[FA-MAS Stats Modifiers - All Additional Effects]
+800AC61C 250A
+800AC61E 480F
+800AC620 0B0C
+800AC622 490A
+800AC624 0E0D
+300AC626 0014
+
+[FA-MAS Stats Modifiers - Max Base Attr. 1]
+300AC60F 00FF
+
+[FA-MAS Stats Modifiers - Max Base Attr. 2]
+300AC610 00FF
+
+[FA-MAS Stats Modifiers - Max Base Attr. 3]
+300AC611 00FF
+
+[FA-MAS Stats Modifiers - Max Plus Attr. 1]
+800AC616 03E7
+
+[FA-MAS Stats Modifiers - Max Plus Attr. 2]
+800AC618 03E7
+
+[FA-MAS Stats Modifiers - Max Plus Attr. 3]
+800AC61A 03E7
+
+[FULL CURE Stats Modifiers - All Additional Effects]
+800AB81C 250A
+800AB81E 480F
+800AB820 0B0C
+800AB822 490A
+800AB824 0E0D
+300AB826 0014
+
+[FULL CURE Stats Modifiers - Max Base Attr. 1]
+300AB80F 00FF
+
+[FULL CURE Stats Modifiers - Max Base Attr. 2]
+300AB810 00FF
+
+[FULL CURE Stats Modifiers - Max Base Attr. 3]
+300AB811 00FF
+
+[FULL CURE Stats Modifiers - Max Plus Attr. 1]
+800AB816 03E7
+
+[FULL CURE Stats Modifiers - Max Plus Attr. 2]
+800AB818 03E7
+
+[FULL CURE Stats Modifiers - Max Plus Attr. 3]
+800AB81A 03E7
+
+[FULL RECOVERY Stats Modifiers - All Additional Effects]
+800AB73C 250A
+800AB73E 480F
+800AB740 0B0C
+800AB742 490A
+800AB744 0E0D
+300AB746 0014
+
+[FULL RECOVERY Stats Modifiers - Max Base Attr. 1]
+300AB72F 00FF
+
+[FULL RECOVERY Stats Modifiers - Max Base Attr. 2]
+300AB730 00FF
+
+[FULL RECOVERY Stats Modifiers - Max Base Attr. 3]
+300AB731 00FF
+
+[FULL RECOVERY Stats Modifiers - Max Plus Attr. 1]
+800AB736 03E7
+
+[FULL RECOVERY Stats Modifiers - Max Plus Attr. 2]
+800AB738 03E7
+
+[FULL RECOVERY Stats Modifiers - Max Plus Attr. 3]
+800AB73A 03E7
+
+[FULL UZ Stats Modifiers - All Additional Effects]
+800AC4DC 250A
+800AC4DE 480F
+800AC4E0 0B0C
+800AC4E2 490A
+800AC4E4 0E0D
+300AC4E6 0014
+
+[FULL UZ Stats Modifiers - Max Base Attr. 1]
+300AC4CF 00FF
+
+[FULL UZ Stats Modifiers - Max Base Attr. 2]
+300AC4D0 00FF
+
+[FULL UZ Stats Modifiers - Max Base Attr. 3]
+300AC4D1 00FF
+
+[FULL UZ Stats Modifiers - Max Plus Attr. 1]
+800AC4D6 03E7
+
+[FULL UZ Stats Modifiers - Max Plus Attr. 2]
+800AC4D8 03E7
+
+[FULL UZ Stats Modifiers - Max Plus Attr. 3]
+800AC4DA 03E7
+
+[FUSE 1 Stats Modifiers - All Additional Effects]
+800ACFBC 250A
+800ACFBE 480F
+800ACFC0 0B0C
+800ACFC2 490A
+800ACFC4 0E0D
+300ACFC6 0014
+
+[FUSE 1 Stats Modifiers - Max Base Attr. 1]
+300ACFAF 00FF
+
+[FUSE 1 Stats Modifiers - Max Base Attr. 2]
+300ACFB0 00FF
+
+[FUSE 1 Stats Modifiers - Max Base Attr. 3]
+300ACFB1 00FF
+
+[FUSE 1 Stats Modifiers - Max Plus Attr. 1]
+800ACFB6 03E7
+
+[FUSE 1 Stats Modifiers - Max Plus Attr. 2]
+800ACFB8 03E7
+
+[FUSE 1 Stats Modifiers - Max Plus Attr. 3]
+800ACFBA 03E7
+
+[FUSE 2 Stats Modifiers - All Additional Effects]
+800ACFDC 250A
+800ACFDE 480F
+800ACFE0 0B0C
+800ACFE2 490A
+800ACFE4 0E0D
+300ACFE6 0014
+
+[FUSE 2 Stats Modifiers - Max Base Attr. 1]
+300ACFCF 00FF
+
+[FUSE 2 Stats Modifiers - Max Base Attr. 2]
+300ACFD0 00FF
+
+[FUSE 2 Stats Modifiers - Max Base Attr. 3]
+300ACFD1 00FF
+
+[FUSE 2 Stats Modifiers - Max Plus Attr. 1]
+800ACFD6 03E7
+
+[FUSE 2 Stats Modifiers - Max Plus Attr. 2]
+800ACFD8 03E7
+
+[FUSE 2 Stats Modifiers - Max Plus Attr. 3]
+800ACFDA 03E7
+
+[FUSE 3 Stats Modifiers - All Additional Effects]
+800ACFFC 250A
+800ACFFE 480F
+800AD000 0B0C
+800AD002 490A
+800AD004 0E0D
+300AD006 0014
+
+[FUSE 3 Stats Modifiers - Max Base Attr. 1]
+300ACFEF 00FF
+
+[FUSE 3 Stats Modifiers - Max Base Attr. 2]
+300ACFF0 00FF
+
+[FUSE 3 Stats Modifiers - Max Base Attr. 3]
+300ACFF1 00FF
+
+[FUSE 3 Stats Modifiers - Max Plus Attr. 1]
+800ACFF6 03E7
+
+[FUSE 3 Stats Modifiers - Max Plus Attr. 2]
+800ACFF8 03E7
+
+[FUSE 3 Stats Modifiers - Max Plus Attr. 3]
+800ACFFA 03E7
+
+[G19 Stats Modifiers - All Additional Effects]
+800AC13C 250A
+800AC13E 480F
+800AC140 0B0C
+800AC142 490A
+800AC144 0E0D
+300AC146 0014
+
+[G19 Stats Modifiers - Max Base Attr. 1]
+300AC12F 00FF
+
+[G19 Stats Modifiers - Max Base Attr. 2]
+300AC130 00FF
+
+[G19 Stats Modifiers - Max Base Attr. 3]
+300AC131 00FF
+
+[G19 Stats Modifiers - Max Plus Attr. 1]
+800AC136 03E7
+
+[G19 Stats Modifiers - Max Plus Attr. 2]
+800AC138 03E7
+
+[G19 Stats Modifiers - Max Plus Attr. 3]
+800AC13A 03E7
+
+[G20 Stats Modifiers - All Additional Effects]
+800AC19C 250A
+800AC19E 480F
+800AC1A0 0B0C
+800AC1A2 490A
+800AC1A4 0E0D
+300AC1A6 0014
+
+[G20 Stats Modifiers - Max Base Attr. 1]
+300AC18F 00FF
+
+[G20 Stats Modifiers - Max Base Attr. 2]
+300AC190 00FF
+
+[G20 Stats Modifiers - Max Base Attr. 3]
+300AC191 00FF
+
+[G20 Stats Modifiers - Max Plus Attr. 1]
+800AC196 03E7
+
+[G20 Stats Modifiers - Max Plus Attr. 2]
+800AC198 03E7
+
+[G20 Stats Modifiers - Max Plus Attr. 3]
+800AC19A 03E7
+
+[G22 Stats Modifiers - All Additional Effects]
+800AC17C 250A
+800AC17E 480F
+800AC180 0B0C
+800AC182 490A
+800AC184 0E0D
+300AC186 0014
+
+[G22 Stats Modifiers - Max Base Attr. 1]
+300AC16F 00FF
+
+[G22 Stats Modifiers - Max Base Attr. 2]
+300AC170 00FF
+
+[G22 Stats Modifiers - Max Base Attr. 3]
+300AC171 00FF
+
+[G22 Stats Modifiers - Max Plus Attr. 1]
+800AC176 03E7
+
+[G22 Stats Modifiers - Max Plus Attr. 2]
+800AC178 03E7
+
+[G22 Stats Modifiers - Max Plus Attr. 3]
+800AC17A 03E7
+
+[G23 Stats Modifiers - All Additional Effects]
+800AC15C 250A
+800AC15E 480F
+800AC160 0B0C
+800AC162 490A
+800AC164 0E0D
+300AC166 0014
+
+[G23 Stats Modifiers - Max Base Attr. 1]
+300AC14F 00FF
+
+[G23 Stats Modifiers - Max Base Attr. 2]
+300AC150 00FF
+
+[G23 Stats Modifiers - Max Base Attr. 3]
+300AC151 00FF
+
+[G23 Stats Modifiers - Max Plus Attr. 1]
+800AC156 03E7
+
+[G23 Stats Modifiers - Max Plus Attr. 2]
+800AC158 03E7
+
+[G23 Stats Modifiers - Max Plus Attr. 3]
+800AC15A 03E7
+
+[G3A3 Stats Modifiers - All Additional Effects]
+800AC59C 250A
+800AC59E 480F
+800AC5A0 0B0C
+800AC5A2 490A
+800AC5A4 0E0D
+300AC5A6 0014
+
+[G3A3 Stats Modifiers - Max Base Attr. 1]
+300AC58F 00FF
+
+[G3A3 Stats Modifiers - Max Base Attr. 2]
+300AC590 00FF
+
+[G3A3 Stats Modifiers - Max Base Attr. 3]
+300AC591 00FF
+
+[G3A3 Stats Modifiers - Max Plus Attr. 1]
+800AC596 03E7
+
+[G3A3 Stats Modifiers - Max Plus Attr. 2]
+800AC598 03E7
+
+[G3A3 Stats Modifiers - Max Plus Attr. 3]
+800AC59A 03E7
+
+[GATE Stats Modifiers - All Additional Effects]
+800AD15C 250A
+800AD15E 480F
+800AD160 0B0C
+800AD162 490A
+800AD164 0E0D
+300AD166 0014
+
+[GATE Stats Modifiers - Max Base Attr. 1]
+300AD14F 00FF
+
+[GATE Stats Modifiers - Max Base Attr. 2]
+300AD150 00FF
+
+[GATE Stats Modifiers - Max Base Attr. 3]
+300AD151 00FF
+
+[GATE Stats Modifiers - Max Plus Attr. 1]
+800AD156 03E7
+
+[GATE Stats Modifiers - Max Plus Attr. 2]
+800AD158 03E7
+
+[GATE Stats Modifiers - Max Plus Attr. 3]
+800AD15A 03E7
+
+[GREEN CARDKEY Stats Modifiers - All Additional Effects]
+800AD05C 250A
+800AD05E 480F
+800AD060 0B0C
+800AD062 490A
+800AD064 0E0D
+300AD066 0014
+
+[GREEN CARDKEY Stats Modifiers - Max Base Attr. 1]
+300AD04F 00FF
+
+[GREEN CARDKEY Stats Modifiers - Max Base Attr. 2]
+300AD050 00FF
+
+[GREEN CARDKEY Stats Modifiers - Max Base Attr. 3]
+300AD051 00FF
+
+[GREEN CARDKEY Stats Modifiers - Max Plus Attr. 1]
+800AD056 03E7
+
+[GREEN CARDKEY Stats Modifiers - Max Plus Attr. 2]
+800AD058 03E7
+
+[GREEN CARDKEY Stats Modifiers - Max Plus Attr. 3]
+800AD05A 03E7
+
+[GSP T CARD Stats Modifiers - All Additional Effects]
+800AD19C 250A
+800AD19E 480F
+800AD1A0 0B0C
+800AD1A2 490A
+800AD1A4 0E0D
+300AD1A6 0014
+
+[GSP T CARD Stats Modifiers - Max Base Attr. 1]
+300AD18F 00FF
+
+[GSP T CARD Stats Modifiers - Max Base Attr. 2]
+300AD190 00FF
+
+[GSP T CARD Stats Modifiers - Max Base Attr. 3]
+300AD191 00FF
+
+[GSP T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD196 03E7
+
+[GSP T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD198 03E7
+
+[GSP T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD19A 03E7
+
+[HANAYA Stats Modifiers - All Additional Effects]
+800ACF9C 250A
+800ACF9E 480F
+800ACFA0 0B0C
+800ACFA2 490A
+800ACFA4 0E0D
+300ACFA6 0014
+
+[HANAYA Stats Modifiers - Max Base Attr. 1]
+300ACF8F 00FF
+
+[HANAYA Stats Modifiers - Max Base Attr. 2]
+300ACF90 00FF
+
+[HANAYA Stats Modifiers - Max Base Attr. 3]
+300ACF91 00FF
+
+[HANAYA Stats Modifiers - Max Plus Attr. 1]
+800ACF96 03E7
+
+[HANAYA Stats Modifiers - Max Plus Attr. 2]
+800ACF98 03E7
+
+[HANAYA Stats Modifiers - Max Plus Attr. 3]
+800ACF9A 03E7
+
+[HK40 Stats Modifiers - All Additional Effects]
+800AC7DC 250A
+800AC7DE 480F
+800AC7E0 0B0C
+800AC7E2 490A
+800AC7E4 0E0D
+300AC7E6 0014
+
+[HK40 Stats Modifiers - Max Base Attr. 1]
+300AC7CF 00FF
+
+[HK40 Stats Modifiers - Max Base Attr. 2]
+300AC7D0 00FF
+
+[HK40 Stats Modifiers - Max Base Attr. 3]
+300AC7D1 00FF
+
+[HK40 Stats Modifiers - Max Plus Attr. 1]
+800AC7D6 03E7
+
+[HK40 Stats Modifiers - Max Plus Attr. 2]
+800AC7D8 03E7
+
+[HK40 Stats Modifiers - Max Plus Attr. 3]
+800AC7DA 03E7
+
+[ITEM 24 Stats Modifiers - All Additional Effects]
+800AB8FC 250A
+800AB8FE 480F
+800AB900 0B0C
+800AB902 490A
+800AB904 0E0D
+300AB906 0014
+
+[ITEM 24 Stats Modifiers - Max Base Attr. 1]
+300AB8EF 00FF
+
+[ITEM 24 Stats Modifiers - Max Base Attr. 2]
+300AB8F0 00FF
+
+[ITEM 24 Stats Modifiers - Max Base Attr. 3]
+300AB8F1 00FF
+
+[ITEM 24 Stats Modifiers - Max Plus Attr. 1]
+800AB8F6 03E7
+
+[ITEM 24 Stats Modifiers - Max Plus Attr. 2]
+800AB8F8 03E7
+
+[ITEM 24 Stats Modifiers - Max Plus Attr. 3]
+800AB8FA 03E7
+
+[ITEM 25 Stats Modifiers - All Additional Effects]
+800AB91C 250A
+800AB91E 480F
+800AB920 0B0C
+800AB922 490A
+800AB924 0E0D
+300AB926 0014
+
+[ITEM 25 Stats Modifiers - Max Base Attr. 1]
+300AB90F 00FF
+
+[ITEM 25 Stats Modifiers - Max Base Attr. 2]
+300AB910 00FF
+
+[ITEM 25 Stats Modifiers - Max Base Attr. 3]
+300AB911 00FF
+
+[ITEM 25 Stats Modifiers - Max Plus Attr. 1]
+800AB916 03E7
+
+[ITEM 25 Stats Modifiers - Max Plus Attr. 2]
+800AB918 03E7
+
+[ITEM 25 Stats Modifiers - Max Plus Attr. 3]
+800AB91A 03E7
+
+[JUNK Stats Modifiers - All Additional Effects]
+800AB87C 250A
+800AB87E 480F
+800AB880 0B0C
+800AB882 490A
+800AB884 0E0D
+300AB886 0014
+
+[JUNK Stats Modifiers - Max Base Attr. 1]
+300AB86F 00FF
+
+[JUNK Stats Modifiers - Max Base Attr. 2]
+300AB870 00FF
+
+[JUNK Stats Modifiers - Max Base Attr. 3]
+300AB871 00FF
+
+[JUNK Stats Modifiers - Max Plus Attr. 1]
+800AB876 03E7
+
+[JUNK Stats Modifiers - Max Plus Attr. 2]
+800AB878 03E7
+
+[JUNK Stats Modifiers - Max Plus Attr. 3]
+800AB87A 03E7
+
+[KASUL T CARD Stats Modifiers - All Additional Effects]
+800AD1FC 250A
+800AD1FE 480F
+800AD200 0B0C
+800AD202 490A
+800AD204 0E0D
+300AD206 0014
+
+[KASUL T CARD Stats Modifiers - Max Base Attr. 1]
+300AD1EF 00FF
+
+[KASUL T CARD Stats Modifiers - Max Base Attr. 2]
+300AD1F0 00FF
+
+[KASUL T CARD Stats Modifiers - Max Base Attr. 3]
+300AD1F1 00FF
+
+[KASUL T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD1F6 03E7
+
+[KASUL T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD1F8 03E7
+
+[KASUL T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD1FA 03E7
+
+[KLAMP KEY Stats Modifiers - All Additional Effects]
+800AD09C 250A
+800AD09E 480F
+800AD0A0 0B0C
+800AD0A2 490A
+800AD0A4 0E0D
+300AD0A6 0014
+
+[KLAMP KEY Stats Modifiers - Max Base Attr. 1]
+300AD08F 00FF
+
+[KLAMP KEY Stats Modifiers - Max Base Attr. 2]
+300AD090 00FF
+
+[KLAMP KEY Stats Modifiers - Max Base Attr. 3]
+300AD091 00FF
+
+[KLAMP KEY Stats Modifiers - Max Plus Attr. 1]
+800AD096 03E7
+
+[KLAMP KEY Stats Modifiers - Max Plus Attr. 2]
+800AD098 03E7
+
+[KLAMP KEY Stats Modifiers - Max Plus Attr. 3]
+800AD09A 03E7
+
+[KV ARMOR 1 Stats Modifiers - All Additional Effects]
+800AC9DC 250A
+800AC9DE 480F
+800AC9E0 0B0C
+800AC9E2 490A
+800AC9E4 0E0D
+300AC9E6 0014
+
+[KV ARMOR 1 Stats Modifiers - Max Base Attr. 1]
+300AC9CF 00FF
+
+[KV ARMOR 1 Stats Modifiers - Max Base Attr. 2]
+300AC9D0 00FF
+
+[KV ARMOR 1 Stats Modifiers - Max Base Attr. 3]
+300AC9D1 00FF
+
+[KV ARMOR 1 Stats Modifiers - Max Plus Attr. 1]
+800AC9D6 03E7
+
+[KV ARMOR 1 Stats Modifiers - Max Plus Attr. 2]
+800AC9D8 03E7
+
+[KV ARMOR 1 Stats Modifiers - Max Plus Attr. 3]
+800AC9DA 03E7
+
+[KV JACKET Stats Modifiers - All Additional Effects]
+800AC99C 250A
+800AC99E 480F
+800AC9A0 0B0C
+800AC9A2 490A
+800AC9A4 0E0D
+300AC9A6 0014
+
+[KV JACKET Stats Modifiers - Max Base Attr. 1]
+300AC98F 00FF
+
+[KV JACKET Stats Modifiers - Max Base Attr. 2]
+300AC990 00FF
+
+[KV JACKET Stats Modifiers - Max Base Attr. 3]
+300AC991 00FF
+
+[KV JACKET Stats Modifiers - Max Plus Attr. 1]
+800AC996 03E7
+
+[KV JACKET Stats Modifiers - Max Plus Attr. 2]
+800AC998 03E7
+
+[KV JACKET Stats Modifiers - Max Plus Attr. 3]
+800AC99A 03E7
+
+[KV PROTECTOR Stats Modifiers - All Additional Effects]
+800AC97C 250A
+800AC97E 480F
+800AC980 0B0C
+800AC982 490A
+800AC984 0E0D
+300AC986 0014
+
+[KV PROTECTOR Stats Modifiers - Max Base Attr. 1]
+300AC96F 00FF
+
+[KV PROTECTOR Stats Modifiers - Max Base Attr. 2]
+300AC970 00FF
+
+[KV PROTECTOR Stats Modifiers - Max Base Attr. 3]
+300AC971 00FF
+
+[KV PROTECTOR Stats Modifiers - Max Plus Attr. 1]
+800AC976 03E7
+
+[KV PROTECTOR Stats Modifiers - Max Plus Attr. 2]
+800AC978 03E7
+
+[KV PROTECTOR Stats Modifiers - Max Plus Attr. 3]
+800AC97A 03E7
+
+[KV SUIT 1 Stats Modifiers - All Additional Effects]
+800AC9BC 250A
+800AC9BE 480F
+800AC9C0 0B0C
+800AC9C2 490A
+800AC9C4 0E0D
+300AC9C6 0014
+
+[KV SUIT 1 Stats Modifiers - Max Base Attr. 1]
+300AC9AF 00FF
+
+[KV SUIT 1 Stats Modifiers - Max Base Attr. 2]
+300AC9B0 00FF
+
+[KV SUIT 1 Stats Modifiers - Max Base Attr. 3]
+300AC9B1 00FF
+
+[KV SUIT 1 Stats Modifiers - Max Plus Attr. 1]
+800AC9B6 03E7
+
+[KV SUIT 1 Stats Modifiers - Max Plus Attr. 2]
+800AC9B8 03E7
+
+[KV SUIT 1 Stats Modifiers - Max Plus Attr. 3]
+800AC9BA 03E7
+
+[KV VEST 1 Stats Modifiers - All Additional Effects]
+800AC95C 250A
+800AC95E 480F
+800AC960 0B0C
+800AC962 490A
+800AC964 0E0D
+300AC966 0014
+
+[KV VEST 1 Stats Modifiers - Max Base Attr. 1]
+300AC94F 00FF
+
+[KV VEST 1 Stats Modifiers - Max Base Attr. 2]
+300AC950 00FF
+
+[KV VEST 1 Stats Modifiers - Max Base Attr. 3]
+300AC951 00FF
+
+[KV VEST 1 Stats Modifiers - Max Plus Attr. 1]
+800AC956 03E7
+
+[KV VEST 1 Stats Modifiers - Max Plus Attr. 2]
+800AC958 03E7
+
+[KV VEST 1 Stats Modifiers - Max Plus Attr. 3]
+800AC95A 03E7
+
+[LAW-80 Stats Modifiers - All Additional Effects]
+800AC83C 250A
+800AC83E 480F
+800AC840 0B0C
+800AC842 490A
+800AC844 0E0D
+300AC846 0014
+
+[LAW-80 Stats Modifiers - Max Base Attr. 1]
+300AC82F 00FF
+
+[LAW-80 Stats Modifiers - Max Base Attr. 2]
+300AC830 00FF
+
+[LAW-80 Stats Modifiers - Max Base Attr. 3]
+300AC831 00FF
+
+[LAW-80 Stats Modifiers - Max Plus Attr. 1]
+800AC836 03E7
+
+[LAW-80 Stats Modifiers - Max Plus Attr. 2]
+800AC838 03E7
+
+[LAW-80 Stats Modifiers - Max Plus Attr. 3]
+800AC83A 03E7
+
+[LOCKER KEY Stats Modifiers - All Additional Effects]
+800AD0DC 250A
+800AD0DE 480F
+800AD0E0 0B0C
+800AD0E2 490A
+800AD0E4 0E0D
+300AD0E6 0014
+
+[LOCKER KEY Stats Modifiers - Max Base Attr. 1]
+300AD0CF 00FF
+
+[LOCKER KEY Stats Modifiers - Max Base Attr. 2]
+300AD0D0 00FF
+
+[LOCKER KEY Stats Modifiers - Max Base Attr. 3]
+300AD0D1 00FF
+
+[LOCKER KEY Stats Modifiers - Max Plus Attr. 1]
+800AD0D6 03E7
+
+[LOCKER KEY Stats Modifiers - Max Plus Attr. 2]
+800AD0D8 03E7
+
+[LOCKER KEY Stats Modifiers - Max Plus Attr. 3]
+800AD0DA 03E7
+
+[M1 T CARD Stats Modifiers - All Additional Effects]
+800AD23C 250A
+800AD23E 480F
+800AD240 0B0C
+800AD242 490A
+800AD244 0E0D
+300AD246 0014
+
+[M1 T CARD Stats Modifiers - Max Base Attr. 1]
+300AD22F 00FF
+
+[M1 T CARD Stats Modifiers - Max Base Attr. 2]
+300AD230 00FF
+
+[M1 T CARD Stats Modifiers - Max Base Attr. 3]
+300AD231 00FF
+
+[M1 T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD236 03E7
+
+[M1 T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD238 03E7
+
+[M1 T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD23A 03E7
+
+[M10 Stats Modifiers - All Additional Effects]
+800AC3FC 250A
+800AC3FE 480F
+800AC400 0B0C
+800AC402 490A
+800AC404 0E0D
+300AC406 0014
+
+[M10 Stats Modifiers - Max Base Attr. 1]
+300AC3EF 00FF
+
+[M10 Stats Modifiers - Max Base Attr. 2]
+300AC3F0 00FF
+
+[M10 Stats Modifiers - Max Base Attr. 3]
+300AC3F1 00FF
+
+[M10 Stats Modifiers - Max Plus Attr. 1]
+800AC3F6 03E7
+
+[M10 Stats Modifiers - Max Plus Attr. 2]
+800AC3F8 03E7
+
+[M10 Stats Modifiers - Max Plus Attr. 3]
+800AC3FA 03E7
+
+[M10B Stats Modifiers - All Additional Effects]
+800AC3BC 250A
+800AC3BE 480F
+800AC3C0 0B0C
+800AC3C2 490A
+800AC3C4 0E0D
+300AC3C6 0014
+
+[M10B Stats Modifiers - Max Base Attr. 1]
+300AC3AF 00FF
+
+[M10B Stats Modifiers - Max Base Attr. 2]
+300AC3B0 00FF
+
+[M10B Stats Modifiers - Max Base Attr. 3]
+300AC3B1 00FF
+
+[M10B Stats Modifiers - Max Plus Attr. 1]
+800AC3B6 03E7
+
+[M10B Stats Modifiers - Max Plus Attr. 2]
+800AC3B8 03E7
+
+[M10B Stats Modifiers - Max Plus Attr. 3]
+800AC3BA 03E7
+
+[M11 Stats Modifiers - All Additional Effects]
+800AC3DC 250A
+800AC3DE 480F
+800AC3E0 0B0C
+800AC3E2 490A
+800AC3E4 0E0D
+300AC3E6 0014
+
+[M11 Stats Modifiers - Max Base Attr. 1]
+300AC3CF 00FF
+
+[M11 Stats Modifiers - Max Base Attr. 2]
+300AC3D0 00FF
+
+[M11 Stats Modifiers - Max Base Attr. 3]
+300AC3D1 00FF
+
+[M11 Stats Modifiers - Max Plus Attr. 1]
+800AC3D6 03E7
+
+[M11 Stats Modifiers - Max Plus Attr. 2]
+800AC3D8 03E7
+
+[M11 Stats Modifiers - Max Plus Attr. 3]
+800AC3DA 03E7
+
+[M16A1 Stats Modifiers - All Additional Effects]
+800AC51C 250A
+800AC51E 480F
+800AC520 0B0C
+800AC522 490A
+800AC524 0E0D
+300AC526 0014
+
+[M16A1 Stats Modifiers - Max Base Attr. 1]
+300AC50F 00FF
+
+[M16A1 Stats Modifiers - Max Base Attr. 2]
+300AC510 00FF
+
+[M16A1 Stats Modifiers - Max Base Attr. 3]
+300AC511 00FF
+
+[M16A1 Stats Modifiers - Max Plus Attr. 1]
+800AC516 03E7
+
+[M16A1 Stats Modifiers - Max Plus Attr. 2]
+800AC518 03E7
+
+[M16A1 Stats Modifiers - Max Plus Attr. 3]
+800AC51A 03E7
+
+[M16A2 Stats Modifiers - All Additional Effects]
+800AC53C 250A
+800AC53E 480F
+800AC540 0B0C
+800AC542 490A
+800AC544 0E0D
+300AC546 0014
+
+[M16A2 Stats Modifiers - Max Base Attr. 1]
+300AC52F 00FF
+
+[M16A2 Stats Modifiers - Max Base Attr. 2]
+300AC530 00FF
+
+[M16A2 Stats Modifiers - Max Base Attr. 3]
+300AC531 00FF
+
+[M16A2 Stats Modifiers - Max Plus Attr. 1]
+800AC536 03E7
+
+[M16A2 Stats Modifiers - Max Plus Attr. 2]
+800AC538 03E7
+
+[M16A2 Stats Modifiers - Max Plus Attr. 3]
+800AC53A 03E7
+
+[M1911A1 Stats Modifiers - All Additional Effects]
+800ABFFC 250A
+800ABFFE 480F
+800AC000 0B0C
+800AC002 490A
+800AC004 0E0D
+300AC006 0014
+
+[M1911A1 Stats Modifiers - Max Base Attr. 1]
+300ABFEF 00FF
+
+[M1911A1 Stats Modifiers - Max Base Attr. 2]
+300ABFF0 00FF
+
+[M1911A1 Stats Modifiers - Max Base Attr. 3]
+300ABFF1 00FF
+
+[M1911A1 Stats Modifiers - Max Plus Attr. 1]
+800ABFF6 03E7
+
+[M1911A1 Stats Modifiers - Max Plus Attr. 2]
+800ABFF8 03E7
+
+[M1911A1 Stats Modifiers - Max Plus Attr. 3]
+800ABFFA 03E7
+
+[M1911A2 Stats Modifiers - All Additional Effects]
+800AC01C 250A
+800AC01E 480F
+800AC020 0B0C
+800AC022 490A
+800AC024 0E0D
+300AC026 0014
+
+[M1911A2 Stats Modifiers - Max Base Attr. 1]
+300AC00F 00FF
+
+[M1911A2 Stats Modifiers - Max Base Attr. 2]
+300AC010 00FF
+
+[M1911A2 Stats Modifiers - Max Base Attr. 3]
+300AC011 00FF
+
+[M1911A2 Stats Modifiers - Max Plus Attr. 1]
+800AC016 03E7
+
+[M1911A2 Stats Modifiers - Max Plus Attr. 2]
+800AC018 03E7
+
+[M1911A2 Stats Modifiers - Max Plus Attr. 3]
+800AC01A 03E7
+
+[M1911A3 Stats Modifiers - All Additional Effects]
+800AC03C 250A
+800AC03E 480F
+800AC040 0B0C
+800AC042 490A
+800AC044 0E0D
+300AC046 0014
+
+[M1911A3 Stats Modifiers - Max Base Attr. 1]
+300AC02F 00FF
+
+[M1911A3 Stats Modifiers - Max Base Attr. 2]
+300AC030 00FF
+
+[M1911A3 Stats Modifiers - Max Base Attr. 3]
+300AC031 00FF
+
+[M1911A3 Stats Modifiers - Max Plus Attr. 1]
+800AC036 03E7
+
+[M1911A3 Stats Modifiers - Max Plus Attr. 2]
+800AC038 03E7
+
+[M1911A3 Stats Modifiers - Max Plus Attr. 3]
+800AC03A 03E7
+
+[M1911A4 Stats Modifiers - All Additional Effects]
+800AC05C 250A
+800AC05E 480F
+800AC060 0B0C
+800AC062 490A
+800AC064 0E0D
+300AC066 0014
+
+[M1911A4 Stats Modifiers - Max Base Attr. 1]
+300AC04F 00FF
+
+[M1911A4 Stats Modifiers - Max Base Attr. 2]
+300AC050 00FF
+
+[M1911A4 Stats Modifiers - Max Base Attr. 3]
+300AC051 00FF
+
+[M1911A4 Stats Modifiers - Max Plus Attr. 1]
+800AC056 03E7
+
+[M1911A4 Stats Modifiers - Max Plus Attr. 2]
+800AC058 03E7
+
+[M1911A4 Stats Modifiers - Max Plus Attr. 3]
+800AC05A 03E7
+
+[M1911A5 Stats Modifiers - All Additional Effects]
+800AC07C 250A
+800AC07E 480F
+800AC080 0B0C
+800AC082 490A
+800AC084 0E0D
+300AC086 0014
+
+[M1911A5 Stats Modifiers - Max Base Attr. 1]
+300AC06F 00FF
+
+[M1911A5 Stats Modifiers - Max Base Attr. 2]
+300AC070 00FF
+
+[M1911A5 Stats Modifiers - Max Base Attr. 3]
+300AC071 00FF
+
+[M1911A5 Stats Modifiers - Max Plus Attr. 1]
+800AC076 03E7
+
+[M1911A5 Stats Modifiers - Max Plus Attr. 2]
+800AC078 03E7
+
+[M1911A5 Stats Modifiers - Max Plus Attr. 3]
+800AC07A 03E7
+
+[M203 Stats Modifiers - All Additional Effects]
+800AC65C 250A
+800AC65E 480F
+800AC660 0B0C
+800AC662 490A
+800AC664 0E0D
+300AC666 0014
+
+[M203 Stats Modifiers - Max Base Attr. 1]
+300AC64F 00FF
+
+[M203 Stats Modifiers - Max Base Attr. 2]
+300AC650 00FF
+
+[M203 Stats Modifiers - Max Base Attr. 3]
+300AC651 00FF
+
+[M203 Stats Modifiers - Max Plus Attr. 1]
+800AC656 03E7
+
+[M203 Stats Modifiers - Max Plus Attr. 2]
+800AC658 03E7
+
+[M203 Stats Modifiers - Max Plus Attr. 3]
+800AC65A 03E7
+
+[M203-2 Stats Modifiers - All Additional Effects]
+800AC67C 250A
+800AC67E 480F
+800AC680 0B0C
+800AC682 490A
+800AC684 0E0D
+300AC686 0014
+
+[M203-2 Stats Modifiers - Max Base Attr. 1]
+300AC66F 00FF
+
+[M203-2 Stats Modifiers - Max Base Attr. 2]
+300AC670 00FF
+
+[M203-2 Stats Modifiers - Max Base Attr. 3]
+300AC671 00FF
+
+[M203-2 Stats Modifiers - Max Plus Attr. 1]
+800AC676 03E7
+
+[M203-2 Stats Modifiers - Max Plus Attr. 2]
+800AC678 03E7
+
+[M203-2 Stats Modifiers - Max Plus Attr. 3]
+800AC67A 03E7
+
+[M203-3 Stats Modifiers - All Additional Effects]
+800AC69C 250A
+800AC69E 480F
+800AC6A0 0B0C
+800AC6A2 490A
+800AC6A4 0E0D
+300AC6A6 0014
+
+[M203-3 Stats Modifiers - Max Base Attr. 1]
+300AC68F 00FF
+
+[M203-3 Stats Modifiers - Max Base Attr. 2]
+300AC690 00FF
+
+[M203-3 Stats Modifiers - Max Base Attr. 3]
+300AC691 00FF
+
+[M203-3 Stats Modifiers - Max Plus Attr. 1]
+800AC696 03E7
+
+[M203-3 Stats Modifiers - Max Plus Attr. 2]
+800AC698 03E7
+
+[M203-3 Stats Modifiers - Max Plus Attr. 3]
+800AC69A 03E7
+
+[M203-4 Stats Modifiers - All Additional Effects]
+800AC6BC 250A
+800AC6BE 480F
+800AC6C0 0B0C
+800AC6C2 490A
+800AC6C4 0E0D
+300AC6C6 0014
+
+[M203-4 Stats Modifiers - Max Base Attr. 1]
+300AC6AF 00FF
+
+[M203-4 Stats Modifiers - Max Base Attr. 2]
+300AC6B0 00FF
+
+[M203-4 Stats Modifiers - Max Base Attr. 3]
+300AC6B1 00FF
+
+[M203-4 Stats Modifiers - Max Plus Attr. 1]
+800AC6B6 03E7
+
+[M203-4 Stats Modifiers - Max Plus Attr. 2]
+800AC6B8 03E7
+
+[M203-4 Stats Modifiers - Max Plus Attr. 3]
+800AC6BA 03E7
+
+[M203-5 Stats Modifiers - All Additional Effects]
+800AC6DC 250A
+800AC6DE 480F
+800AC6E0 0B0C
+800AC6E2 490A
+800AC6E4 0E0D
+300AC6E6 0014
+
+[M203-5 Stats Modifiers - Max Base Attr. 1]
+300AC6CF 00FF
+
+[M203-5 Stats Modifiers - Max Base Attr. 2]
+300AC6D0 00FF
+
+[M203-5 Stats Modifiers - Max Base Attr. 3]
+300AC6D1 00FF
+
+[M203-5 Stats Modifiers - Max Plus Attr. 1]
+800AC6D6 03E7
+
+[M203-5 Stats Modifiers - Max Plus Attr. 2]
+800AC6D8 03E7
+
+[M203-5 Stats Modifiers - Max Plus Attr. 3]
+800AC6DA 03E7
+
+[M203-6 Stats Modifiers - All Additional Effects]
+800AC6FC 250A
+800AC6FE 480F
+800AC700 0B0C
+800AC702 490A
+800AC704 0E0D
+300AC706 0014
+
+[M203-6 Stats Modifiers - Max Base Attr. 1]
+300AC6EF 00FF
+
+[M203-6 Stats Modifiers - Max Base Attr. 2]
+300AC6F0 00FF
+
+[M203-6 Stats Modifiers - Max Base Attr. 3]
+300AC6F1 00FF
+
+[M203-6 Stats Modifiers - Max Plus Attr. 1]
+800AC6F6 03E7
+
+[M203-6 Stats Modifiers - Max Plus Attr. 2]
+800AC6F8 03E7
+
+[M203-6 Stats Modifiers - Max Plus Attr. 3]
+800AC6FA 03E7
+
+[M29 T CARD Stats Modifiers - All Additional Effects]
+800AD2DC 250A
+800AD2DE 480F
+800AD2E0 0B0C
+800AD2E2 490A
+800AD2E4 0E0D
+300AD2E6 0014
+
+[M29 T CARD Stats Modifiers - Max Base Attr. 1]
+300AD2CF 00FF
+
+[M29 T CARD Stats Modifiers - Max Base Attr. 2]
+300AD2D0 00FF
+
+[M29 T CARD Stats Modifiers - Max Base Attr. 3]
+300AD2D1 00FF
+
+[M29 T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD2D6 03E7
+
+[M29 T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD2D8 03E7
+
+[M29 T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD2DA 03E7
+
+[M500 Stats Modifiers - All Additional Effects]
+800AC33C 250A
+800AC33E 480F
+800AC340 0B0C
+800AC342 490A
+800AC344 0E0D
+300AC346 0014
+
+[M500 Stats Modifiers - Max Base Attr. 1]
+300AC32F 00FF
+
+[M500 Stats Modifiers - Max Base Attr. 2]
+300AC330 00FF
+
+[M500 Stats Modifiers - Max Base Attr. 3]
+300AC331 00FF
+
+[M500 Stats Modifiers - Max Plus Attr. 1]
+800AC336 03E7
+
+[M500 Stats Modifiers - Max Plus Attr. 2]
+800AC338 03E7
+
+[M500 Stats Modifiers - Max Plus Attr. 3]
+800AC33A 03E7
+
+[M500-2 Stats Modifiers - All Additional Effects]
+800AC35C 250A
+800AC35E 480F
+800AC360 0B0C
+800AC362 490A
+800AC364 0E0D
+300AC366 0014
+
+[M500-2 Stats Modifiers - Max Base Attr. 1]
+300AC34F 00FF
+
+[M500-2 Stats Modifiers - Max Base Attr. 2]
+300AC350 00FF
+
+[M500-2 Stats Modifiers - Max Base Attr. 3]
+300AC351 00FF
+
+[M500-2 Stats Modifiers - Max Plus Attr. 1]
+800AC356 03E7
+
+[M500-2 Stats Modifiers - Max Plus Attr. 2]
+800AC358 03E7
+
+[M500-2 Stats Modifiers - Max Plus Attr. 3]
+800AC35A 03E7
+
+[M642 T CARD Stats Modifiers - All Additional Effects]
+800AD2BC 250A
+800AD2BE 480F
+800AD2C0 0B0C
+800AD2C2 490A
+800AD2C4 0E0D
+300AD2C6 0014
+
+[M642 T CARD Stats Modifiers - Max Base Attr. 1]
+300AD2AF 00FF
+
+[M642 T CARD Stats Modifiers - Max Base Attr. 2]
+300AD2B0 00FF
+
+[M642 T CARD Stats Modifiers - Max Base Attr. 3]
+300AD2B1 00FF
+
+[M642 T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD2B6 03E7
+
+[M642 T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD2B8 03E7
+
+[M642 T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD2BA 03E7
+
+[M712 Stats Modifiers - All Additional Effects]
+800AC1BC 250A
+800AC1BE 480F
+800AC1C0 0B0C
+800AC1C2 490A
+800AC1C4 0E0D
+300AC1C6 0014
+
+[M712 Stats Modifiers - Max Base Attr. 1]
+300AC1AF 00FF
+
+[M712 Stats Modifiers - Max Base Attr. 2]
+300AC1B0 00FF
+
+[M712 Stats Modifiers - Max Base Attr. 3]
+300AC1B1 00FF
+
+[M712 Stats Modifiers - Max Plus Attr. 1]
+800AC1B6 03E7
+
+[M712 Stats Modifiers - Max Plus Attr. 2]
+800AC1B8 03E7
+
+[M712 Stats Modifiers - Max Plus Attr. 3]
+800AC1BA 03E7
+
+[M73 T CARD Stats Modifiers - All Additional Effects]
+800AD2FC 250A
+800AD2FE 480F
+800AD300 0B0C
+800AD302 490A
+800AD304 0E0D
+300AD306 0014
+
+[M73 T CARD Stats Modifiers - Max Base Attr. 1]
+300AD2EF 00FF
+
+[M73 T CARD Stats Modifiers - Max Base Attr. 2]
+300AD2F0 00FF
+
+[M73 T CARD Stats Modifiers - Max Base Attr. 3]
+300AD2F1 00FF
+
+[M73 T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD2F6 03E7
+
+[M73 T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD2F8 03E7
+
+[M73 T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD2FA 03E7
+
+[M79 Stats Modifiers - All Additional Effects]
+800AC71C 250A
+800AC71E 480F
+800AC720 0B0C
+800AC722 490A
+800AC724 0E0D
+300AC726 0014
+
+[M79 Stats Modifiers - Max Base Attr. 1]
+300AC70F 00FF
+
+[M79 Stats Modifiers - Max Base Attr. 2]
+300AC710 00FF
+
+[M79 Stats Modifiers - Max Base Attr. 3]
+300AC711 00FF
+
+[M79 Stats Modifiers - Max Plus Attr. 1]
+800AC716 03E7
+
+[M79 Stats Modifiers - Max Plus Attr. 2]
+800AC718 03E7
+
+[M79 Stats Modifiers - Max Plus Attr. 3]
+800AC71A 03E7
+
+[M79-2 Stats Modifiers - All Additional Effects]
+800AC73C 250A
+800AC73E 480F
+800AC740 0B0C
+800AC742 490A
+800AC744 0E0D
+300AC746 0014
+
+[M79-2 Stats Modifiers - Max Base Attr. 1]
+300AC72F 00FF
+
+[M79-2 Stats Modifiers - Max Base Attr. 2]
+300AC730 00FF
+
+[M79-2 Stats Modifiers - Max Base Attr. 3]
+300AC731 00FF
+
+[M79-2 Stats Modifiers - Max Plus Attr. 1]
+800AC736 03E7
+
+[M79-2 Stats Modifiers - Max Plus Attr. 2]
+800AC738 03E7
+
+[M79-2 Stats Modifiers - Max Plus Attr. 3]
+800AC73A 03E7
+
+[M79-3 Stats Modifiers - All Additional Effects]
+800AC75C 250A
+800AC75E 480F
+800AC760 0B0C
+800AC762 490A
+800AC764 0E0D
+300AC766 0014
+
+[M79-3 Stats Modifiers - Max Base Attr. 1]
+300AC74F 00FF
+
+[M79-3 Stats Modifiers - Max Base Attr. 2]
+300AC750 00FF
+
+[M79-3 Stats Modifiers - Max Base Attr. 3]
+300AC751 00FF
+
+[M79-3 Stats Modifiers - Max Plus Attr. 1]
+800AC756 03E7
+
+[M79-3 Stats Modifiers - Max Plus Attr. 2]
+800AC758 03E7
+
+[M79-3 Stats Modifiers - Max Plus Attr. 3]
+800AC75A 03E7
+
+[M79-4 Stats Modifiers - All Additional Effects]
+800AC77C 250A
+800AC77E 480F
+800AC780 0B0C
+800AC782 490A
+800AC784 0E0D
+300AC786 0014
+
+[M79-4 Stats Modifiers - Max Base Attr. 1]
+300AC76F 00FF
+
+[M79-4 Stats Modifiers - Max Base Attr. 2]
+300AC770 00FF
+
+[M79-4 Stats Modifiers - Max Base Attr. 3]
+300AC771 00FF
+
+[M79-4 Stats Modifiers - Max Plus Attr. 1]
+800AC776 03E7
+
+[M79-4 Stats Modifiers - Max Plus Attr. 2]
+800AC778 03E7
+
+[M79-4 Stats Modifiers - Max Plus Attr. 3]
+800AC77A 03E7
+
+[M79-5 Stats Modifiers - All Additional Effects]
+800AC79C 250A
+800AC79E 480F
+800AC7A0 0B0C
+800AC7A2 490A
+800AC7A4 0E0D
+300AC7A6 0014
+
+[M79-5 Stats Modifiers - Max Base Attr. 1]
+300AC78F 00FF
+
+[M79-5 Stats Modifiers - Max Base Attr. 2]
+300AC790 00FF
+
+[M79-5 Stats Modifiers - Max Base Attr. 3]
+300AC791 00FF
+
+[M79-5 Stats Modifiers - Max Plus Attr. 1]
+800AC796 03E7
+
+[M79-5 Stats Modifiers - Max Plus Attr. 2]
+800AC798 03E7
+
+[M79-5 Stats Modifiers - Max Plus Attr. 3]
+800AC79A 03E7
+
+[M79-6 Stats Modifiers - All Additional Effects]
+800AC7BC 250A
+800AC7BE 480F
+800AC7C0 0B0C
+800AC7C2 490A
+800AC7C4 0E0D
+300AC7C6 0014
+
+[M79-6 Stats Modifiers - Max Base Attr. 1]
+300AC7AF 00FF
+
+[M79-6 Stats Modifiers - Max Base Attr. 2]
+300AC7B0 00FF
+
+[M79-6 Stats Modifiers - Max Base Attr. 3]
+300AC7B1 00FF
+
+[M79-6 Stats Modifiers - Max Plus Attr. 1]
+800AC7B6 03E7
+
+[M79-6 Stats Modifiers - Max Plus Attr. 2]
+800AC7B8 03E7
+
+[M79-6 Stats Modifiers - Max Plus Attr. 3]
+800AC7BA 03E7
+
+[M8000 Stats Modifiers - All Additional Effects]
+800ABEFC 250A
+800ABEFE 480F
+800ABF00 0B0C
+800ABF02 490A
+800ABF04 0E0D
+300ABF06 0014
+
+[M8000 Stats Modifiers - Max Base Attr. 1]
+300ABEEF 00FF
+
+[M8000 Stats Modifiers - Max Base Attr. 2]
+300ABEF0 00FF
+
+[M8000 Stats Modifiers - Max Base Attr. 3]
+300ABEF1 00FF
+
+[M8000 Stats Modifiers - Max Plus Attr. 1]
+800ABEF6 03E7
+
+[M8000 Stats Modifiers - Max Plus Attr. 2]
+800ABEF8 03E7
+
+[M8000 Stats Modifiers - Max Plus Attr. 3]
+800ABEFA 03E7
+
+[M84F Stats Modifiers - All Additional Effects]
+800ABE7C 250A
+800ABE7E 480F
+800ABE80 0B0C
+800ABE82 490A
+800ABE84 0E0D
+300ABE86 0014
+
+[M84F Stats Modifiers - Max Base Attr. 1]
+300ABE6F 00FF
+
+[M84F Stats Modifiers - Max Base Attr. 2]
+300ABE70 00FF
+
+[M84F Stats Modifiers - Max Base Attr. 3]
+300ABE71 00FF
+
+[M84F Stats Modifiers - Max Plus Attr. 1]
+800ABE76 03E7
+
+[M84F Stats Modifiers - Max Plus Attr. 2]
+800ABE78 03E7
+
+[M84F Stats Modifiers - Max Plus Attr. 3]
+800ABE7A 03E7
+
+[M870 Stats Modifiers - All Additional Effects]
+800AC2FC 250A
+800AC2FE 480F
+800AC300 0B0C
+800AC302 490A
+800AC304 0E0D
+300AC306 0014
+
+[M870 Stats Modifiers - Max Base Attr. 1]
+300AC2EF 00FF
+
+[M870 Stats Modifiers - Max Base Attr. 2]
+300AC2F0 00FF
+
+[M870 Stats Modifiers - Max Base Attr. 3]
+300AC2F1 00FF
+
+[M870 Stats Modifiers - Max Plus Attr. 1]
+800AC2F6 03E7
+
+[M870 Stats Modifiers - Max Plus Attr. 2]
+800AC2F8 03E7
+
+[M870 Stats Modifiers - Max Plus Attr. 3]
+800AC2FA 03E7
+
+[M870-2 Stats Modifiers - All Additional Effects]
+800AC31C 250A
+800AC31E 480F
+800AC320 0B0C
+800AC322 490A
+800AC324 0E0D
+300AC326 0014
+
+[M870-2 Stats Modifiers - Max Base Attr. 1]
+300AC30F 00FF
+
+[M870-2 Stats Modifiers - Max Base Attr. 2]
+300AC310 00FF
+
+[M870-2 Stats Modifiers - Max Base Attr. 3]
+300AC311 00FF
+
+[M870-2 Stats Modifiers - Max Plus Attr. 1]
+800AC316 03E7
+
+[M870-2 Stats Modifiers - Max Plus Attr. 2]
+800AC318 03E7
+
+[M870-2 Stats Modifiers - Max Plus Attr. 3]
+800AC31A 03E7
+
+[M9 Stats Modifiers - All Additional Effects]
+800ABE9C 250A
+800ABE9E 480F
+800ABEA0 0B0C
+800ABEA2 490A
+800ABEA4 0E0D
+300ABEA6 0014
+
+[M9 Stats Modifiers - Max Base Attr. 1]
+300ABE8F 00FF
+
+[M9 Stats Modifiers - Max Base Attr. 2]
+300ABE90 00FF
+
+[M9 Stats Modifiers - Max Base Attr. 3]
+300ABE91 00FF
+
+[M9 Stats Modifiers - Max Plus Attr. 1]
+800ABE96 03E7
+
+[M9 Stats Modifiers - Max Plus Attr. 2]
+800ABE98 03E7
+
+[M9 Stats Modifiers - Max Plus Attr. 3]
+800ABE9A 03E7
+
+[M9-2 Stats Modifiers - All Additional Effects]
+800ABEBC 250A
+800ABEBE 480F
+800ABEC0 0B0C
+800ABEC2 490A
+800ABEC4 0E0D
+300ABEC6 0014
+
+[M9-2 Stats Modifiers - Max Base Attr. 1]
+300ABEAF 00FF
+
+[M9-2 Stats Modifiers - Max Base Attr. 2]
+300ABEB0 00FF
+
+[M9-2 Stats Modifiers - Max Base Attr. 3]
+300ABEB1 00FF
+
+[M9-2 Stats Modifiers - Max Plus Attr. 1]
+800ABEB6 03E7
+
+[M9-2 Stats Modifiers - Max Plus Attr. 2]
+800ABEB8 03E7
+
+[M9-2 Stats Modifiers - Max Plus Attr. 3]
+800ABEBA 03E7
+
+[M9-3 Stats Modifiers - All Additional Effects]
+800ABEDC 250A
+800ABEDE 480F
+800ABEE0 0B0C
+800ABEE2 490A
+800ABEE4 0E0D
+300ABEE6 0014
+
+[M9-3 Stats Modifiers - Max Base Attr. 1]
+300ABECF 00FF
+
+[M9-3 Stats Modifiers - Max Base Attr. 2]
+300ABED0 00FF
+
+[M9-3 Stats Modifiers - Max Base Attr. 3]
+300ABED1 00FF
+
+[M9-3 Stats Modifiers - Max Plus Attr. 1]
+800ABED6 03E7
+
+[M9-3 Stats Modifiers - Max Plus Attr. 2]
+800ABED8 03E7
+
+[M9-3 Stats Modifiers - Max Plus Attr. 3]
+800ABEDA 03E7
+
+[M92F Stats Modifiers - All Additional Effects]
+800AC87C 250A
+800AC87E 480F
+800AC880 0B0C
+800AC882 490A
+800AC884 0E0D
+300AC886 0014
+
+[M92F Stats Modifiers - Max Base Attr. 1]
+300AC86F 00FF
+
+[M92F Stats Modifiers - Max Base Attr. 2]
+300AC870 00FF
+
+[M92F Stats Modifiers - Max Base Attr. 3]
+300AC871 00FF
+
+[M92F Stats Modifiers - Max Plus Attr. 1]
+800AC876 03E7
+
+[M92F Stats Modifiers - Max Plus Attr. 2]
+800AC878 03E7
+
+[M92F Stats Modifiers - Max Plus Attr. 3]
+800AC87A 03E7
+
+[M96 Stats Modifiers - All Additional Effects]
+800ABF1C 250A
+800ABF1E 480F
+800ABF20 0B0C
+800ABF22 490A
+800ABF24 0E0D
+300ABF26 0014
+
+[M96 Stats Modifiers - Max Base Attr. 1]
+300ABF0F 00FF
+
+[M96 Stats Modifiers - Max Base Attr. 2]
+300ABF10 00FF
+
+[M96 Stats Modifiers - Max Base Attr. 3]
+300ABF11 00FF
+
+[M96 Stats Modifiers - Max Plus Attr. 1]
+800ABF16 03E7
+
+[M96 Stats Modifiers - Max Plus Attr. 2]
+800ABF18 03E7
+
+[M96 Stats Modifiers - Max Plus Attr. 3]
+800ABF1A 03E7
+
+[M96R Stats Modifiers - All Additional Effects]
+800ABF3C 250A
+800ABF3E 480F
+800ABF40 0B0C
+800ABF42 490A
+800ABF44 0E0D
+300ABF46 0014
+
+[M96R Stats Modifiers - Max Base Attr. 1]
+300ABF2F 00FF
+
+[M96R Stats Modifiers - Max Base Attr. 2]
+300ABF30 00FF
+
+[M96R Stats Modifiers - Max Base Attr. 3]
+300ABF31 00FF
+
+[M96R Stats Modifiers - Max Plus Attr. 1]
+800ABF36 03E7
+
+[M96R Stats Modifiers - Max Plus Attr. 2]
+800ABF38 03E7
+
+[M96R Stats Modifiers - Max Plus Attr. 3]
+800ABF3A 03E7
+
+[MAEDA CRATE Stats Modifiers - All Additional Effects]
+800AB97C 250A
+800AB97E 480F
+800AB980 0B0C
+800AB982 490A
+800AB984 0E0D
+300AB986 0014
+
+[MAEDA CRATE Stats Modifiers - Max Base Attr. 1]
+300AB96F 00FF
+
+[MAEDA CRATE Stats Modifiers - Max Base Attr. 2]
+300AB970 00FF
+
+[MAEDA CRATE Stats Modifiers - Max Base Attr. 3]
+300AB971 00FF
+
+[MAEDA CRATE Stats Modifiers - Max Plus Attr. 1]
+800AB976 03E7
+
+[MAEDA CRATE Stats Modifiers - Max Plus Attr. 2]
+800AB978 03E7
+
+[MAEDA CRATE Stats Modifiers - Max Plus Attr. 3]
+800AB97A 03E7
+
+[MAEDA'S GUN Stats Modifiers - All Additional Effects]
+800AC21C 250A
+800AC21E 480F
+800AC220 0B0C
+800AC222 490A
+800AC224 0E0D
+300AC226 0014
+
+[MAEDA'S GUN Stats Modifiers - Max Base Attr. 1]
+300AC20F 00FF
+
+[MAEDA'S GUN Stats Modifiers - Max Base Attr. 2]
+300AC210 00FF
+
+[MAEDA'S GUN Stats Modifiers - Max Base Attr. 3]
+300AC211 00FF
+
+[MAEDA'S GUN Stats Modifiers - Max Plus Attr. 1]
+800AC216 03E7
+
+[MAEDA'S GUN Stats Modifiers - Max Plus Attr. 2]
+800AC218 03E7
+
+[MAEDA'S GUN Stats Modifiers - Max Plus Attr. 3]
+800AC21A 03E7
+
+[MAEDA'S GUN WITH BULLETS Stats Modifiers - All Additional Effects]
+800AC85C 250A
+800AC85E 480F
+800AC860 0B0C
+800AC862 490A
+800AC864 0E0D
+300AC866 0014
+
+[MAEDA'S GUN WITH BULLETS Stats Modifiers - Max Base Attr. 1]
+300AC84F 00FF
+
+[MAEDA'S GUN WITH BULLETS Stats Modifiers - Max Base Attr. 2]
+300AC850 00FF
+
+[MAEDA'S GUN WITH BULLETS Stats Modifiers - Max Base Attr. 3]
+300AC851 00FF
+
+[MAEDA'S GUN WITH BULLETS Stats Modifiers - Max Plus Attr. 1]
+800AC856 03E7
+
+[MAEDA'S GUN WITH BULLETS Stats Modifiers - Max Plus Attr. 2]
+800AC858 03E7
+
+[MAEDA'S GUN WITH BULLETS Stats Modifiers - Max Plus Attr. 3]
+800AC85A 03E7
+
+[MAG Stats Modifiers - All Additional Effects]
+800AC63C 250A
+800AC63E 480F
+800AC640 0B0C
+800AC642 490A
+800AC644 0E0D
+300AC646 0014
+
+[MAG Stats Modifiers - Max Base Attr. 1]
+300AC62F 00FF
+
+[MAG Stats Modifiers - Max Base Attr. 2]
+300AC630 00FF
+
+[MAG Stats Modifiers - Max Base Attr. 3]
+300AC631 00FF
+
+[MAG Stats Modifiers - Max Plus Attr. 1]
+800AC636 03E7
+
+[MAG Stats Modifiers - Max Plus Attr. 2]
+800AC638 03E7
+
+[MAG Stats Modifiers - Max Plus Attr. 3]
+800AC63A 03E7
+
+[MARK 23 Stats Modifiers - All Additional Effects]
+800AC11C 250A
+800AC11E 480F
+800AC120 0B0C
+800AC122 490A
+800AC124 0E0D
+300AC126 0014
+
+[MARK 23 Stats Modifiers - Max Base Attr. 1]
+300AC10F 00FF
+
+[MARK 23 Stats Modifiers - Max Base Attr. 2]
+300AC110 00FF
+
+[MARK 23 Stats Modifiers - Max Base Attr. 3]
+300AC111 00FF
+
+[MARK 23 Stats Modifiers - Max Plus Attr. 1]
+800AC116 03E7
+
+[MARK 23 Stats Modifiers - Max Plus Attr. 2]
+800AC118 03E7
+
+[MARK 23 Stats Modifiers - Max Plus Attr. 3]
+800AC11A 03E7
+
+[MAVERICK Stats Modifiers - All Additional Effects]
+800AC37C 250A
+800AC37E 480F
+800AC380 0B0C
+800AC382 490A
+800AC384 0E0D
+300AC386 0014
+
+[MAVERICK Stats Modifiers - Max Base Attr. 1]
+300AC36F 00FF
+
+[MAVERICK Stats Modifiers - Max Base Attr. 2]
+300AC370 00FF
+
+[MAVERICK Stats Modifiers - Max Base Attr. 3]
+300AC371 00FF
+
+[MAVERICK Stats Modifiers - Max Plus Attr. 1]
+800AC376 03E7
+
+[MAVERICK Stats Modifiers - Max Plus Attr. 2]
+800AC378 03E7
+
+[MAVERICK Stats Modifiers - Max Plus Attr. 3]
+800AC37A 03E7
+
+[MAYOKE Stats Modifiers - All Additional Effects]
+800ACF7C 250A
+800ACF7E 480F
+800ACF80 0B0C
+800ACF82 490A
+800ACF84 0E0D
+300ACF86 0014
+
+[MAYOKE Stats Modifiers - Max Base Attr. 1]
+300ACF6F 00FF
+
+[MAYOKE Stats Modifiers - Max Base Attr. 2]
+300ACF70 00FF
+
+[MAYOKE Stats Modifiers - Max Base Attr. 3]
+300ACF71 00FF
+
+[MAYOKE Stats Modifiers - Max Plus Attr. 1]
+800ACF76 03E7
+
+[MAYOKE Stats Modifiers - Max Plus Attr. 2]
+800ACF78 03E7
+
+[MAYOKE Stats Modifiers - Max Plus Attr. 3]
+800ACF7A 03E7
+
+[MEDAL Stats Modifiers - All Additional Effects]
+800AD11C 250A
+800AD11E 480F
+800AD120 0B0C
+800AD122 490A
+800AD124 0E0D
+300AD126 0014
+
+[MEDAL Stats Modifiers - Max Base Attr. 1]
+300AD10F 00FF
+
+[MEDAL Stats Modifiers - Max Base Attr. 2]
+300AD110 00FF
+
+[MEDAL Stats Modifiers - Max Base Attr. 3]
+300AD111 00FF
+
+[MEDAL Stats Modifiers - Max Plus Attr. 1]
+800AD116 03E7
+
+[MEDAL Stats Modifiers - Max Plus Attr. 2]
+800AD118 03E7
+
+[MEDAL Stats Modifiers - Max Plus Attr. 3]
+800AD11A 03E7
+
+[MEDICINE 1 Stats Modifiers - All Additional Effects]
+800AB6BC 250A
+800AB6BE 480F
+800AB6C0 0B0C
+800AB6C2 490A
+800AB6C4 0E0D
+300AB6C6 0014
+
+[MEDICINE 1 Stats Modifiers - Max Base Attr. 1]
+300AB6AF 00FF
+
+[MEDICINE 1 Stats Modifiers - Max Base Attr. 2]
+300AB6B0 00FF
+
+[MEDICINE 1 Stats Modifiers - Max Base Attr. 3]
+300AB6B1 00FF
+
+[MEDICINE 1 Stats Modifiers - Max Plus Attr. 1]
+800AB6B6 03E7
+
+[MEDICINE 1 Stats Modifiers - Max Plus Attr. 2]
+800AB6B8 03E7
+
+[MEDICINE 1 Stats Modifiers - Max Plus Attr. 3]
+800AB6BA 03E7
+
+[MEDICINE 2 Stats Modifiers - All Additional Effects]
+800AB6DC 250A
+800AB6DE 480F
+800AB6E0 0B0C
+800AB6E2 490A
+800AB6E4 0E0D
+300AB6E6 0014
+
+[MEDICINE 2 Stats Modifiers - Max Base Attr. 1]
+300AB6CF 00FF
+
+[MEDICINE 2 Stats Modifiers - Max Base Attr. 2]
+300AB6D0 00FF
+
+[MEDICINE 2 Stats Modifiers - Max Base Attr. 3]
+300AB6D1 00FF
+
+[MEDICINE 2 Stats Modifiers - Max Plus Attr. 1]
+800AB6D6 03E7
+
+[MEDICINE 2 Stats Modifiers - Max Plus Attr. 2]
+800AB6D8 03E7
+
+[MEDICINE 2 Stats Modifiers - Max Plus Attr. 3]
+800AB6DA 03E7
+
+[MEDICINE 3 Stats Modifiers - All Additional Effects]
+800AB6FC 250A
+800AB6FE 480F
+800AB700 0B0C
+800AB702 490A
+800AB704 0E0D
+300AB706 0014
+
+[MEDICINE 3 Stats Modifiers - Max Base Attr. 1]
+300AB6EF 00FF
+
+[MEDICINE 3 Stats Modifiers - Max Base Attr. 2]
+300AB6F0 00FF
+
+[MEDICINE 3 Stats Modifiers - Max Base Attr. 3]
+300AB6F1 00FF
+
+[MEDICINE 3 Stats Modifiers - Max Plus Attr. 1]
+800AB6F6 03E7
+
+[MEDICINE 3 Stats Modifiers - Max Plus Attr. 2]
+800AB6F8 03E7
+
+[MEDICINE 3 Stats Modifiers - Max Plus Attr. 3]
+800AB6FA 03E7
+
+[MEDICINE 4 Stats Modifiers - All Additional Effects]
+800AB71C 250A
+800AB71E 480F
+800AB720 0B0C
+800AB722 490A
+800AB724 0E0D
+300AB726 0014
+
+[MEDICINE 4 Stats Modifiers - Max Base Attr. 1]
+300AB70F 00FF
+
+[MEDICINE 4 Stats Modifiers - Max Base Attr. 2]
+300AB710 00FF
+
+[MEDICINE 4 Stats Modifiers - Max Base Attr. 3]
+300AB711 00FF
+
+[MEDICINE 4 Stats Modifiers - Max Plus Attr. 1]
+800AB716 03E7
+
+[MEDICINE 4 Stats Modifiers - Max Plus Attr. 2]
+800AB718 03E7
+
+[MEDICINE 4 Stats Modifiers - Max Plus Attr. 3]
+800AB71A 03E7
+
+[MICRO UZ Stats Modifiers - All Additional Effects]
+800AC49C 250A
+800AC49E 480F
+800AC4A0 0B0C
+800AC4A2 490A
+800AC4A4 0E0D
+300AC4A6 0014
+
+[MICRO UZ Stats Modifiers - Max Base Attr. 1]
+300AC48F 00FF
+
+[MICRO UZ Stats Modifiers - Max Base Attr. 2]
+300AC490 00FF
+
+[MICRO UZ Stats Modifiers - Max Base Attr. 3]
+300AC491 00FF
+
+[MICRO UZ Stats Modifiers - Max Plus Attr. 1]
+800AC496 03E7
+
+[MICRO UZ Stats Modifiers - Max Plus Attr. 2]
+800AC498 03E7
+
+[MICRO UZ Stats Modifiers - Max Plus Attr. 3]
+800AC49A 03E7
+
+[MINI UZ Stats Modifiers - All Additional Effects]
+800AC4BC 250A
+800AC4BE 480F
+800AC4C0 0B0C
+800AC4C2 490A
+800AC4C4 0E0D
+300AC4C6 0014
+
+[MINI UZ Stats Modifiers - Max Base Attr. 1]
+300AC4AF 00FF
+
+[MINI UZ Stats Modifiers - Max Base Attr. 2]
+300AC4B0 00FF
+
+[MINI UZ Stats Modifiers - Max Base Attr. 3]
+300AC4B1 00FF
+
+[MINI UZ Stats Modifiers - Max Plus Attr. 1]
+800AC4B6 03E7
+
+[MINI UZ Stats Modifiers - Max Plus Attr. 2]
+800AC4B8 03E7
+
+[MINI UZ Stats Modifiers - Max Plus Attr. 3]
+800AC4BA 03E7
+
+[MKS T CARD Stats Modifiers - All Additional Effects]
+800AD25C 250A
+800AD25E 480F
+800AD260 0B0C
+800AD262 490A
+800AD264 0E0D
+300AD266 0014
+
+[MKS T CARD Stats Modifiers - Max Base Attr. 1]
+300AD24F 00FF
+
+[MKS T CARD Stats Modifiers - Max Base Attr. 2]
+300AD250 00FF
+
+[MKS T CARD Stats Modifiers - Max Base Attr. 3]
+300AD251 00FF
+
+[MKS T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD256 03E7
+
+[MKS T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD258 03E7
+
+[MKS T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD25A 03E7
+
+[MOD PERMIT Stats Modifiers - All Additional Effects]
+800ABCDC 250A
+800ABCDE 480F
+800ABCE0 0B0C
+800ABCE2 490A
+800ABCE4 0E0D
+300ABCE6 0014
+
+[MOD PERMIT Stats Modifiers - Max Base Attr. 1]
+300ABCCF 00FF
+
+[MOD PERMIT Stats Modifiers - Max Base Attr. 2]
+300ABCD0 00FF
+
+[MOD PERMIT Stats Modifiers - Max Base Attr. 3]
+300ABCD1 00FF
+
+[MOD PERMIT Stats Modifiers - Max Plus Attr. 1]
+800ABCD6 03E7
+
+[MOD PERMIT Stats Modifiers - Max Plus Attr. 2]
+800ABCD8 03E7
+
+[MOD PERMIT Stats Modifiers - Max Plus Attr. 3]
+800ABCDA 03E7
+
+[MP44 T CARD Stats Modifiers - All Additional Effects]
+800AD27C 250A
+800AD27E 480F
+800AD280 0B0C
+800AD282 490A
+800AD284 0E0D
+300AD286 0014
+
+[MP44 T CARD Stats Modifiers - Max Base Attr. 1]
+300AD26F 00FF
+
+[MP44 T CARD Stats Modifiers - Max Base Attr. 2]
+300AD270 00FF
+
+[MP44 T CARD Stats Modifiers - Max Base Attr. 3]
+300AD271 00FF
+
+[MP44 T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD276 03E7
+
+[MP44 T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD278 03E7
+
+[MP44 T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD27A 03E7
+
+[MP5A5 Stats Modifiers - All Additional Effects]
+800AC45C 250A
+800AC45E 480F
+800AC460 0B0C
+800AC462 490A
+800AC464 0E0D
+300AC466 0014
+
+[MP5A5 Stats Modifiers - Max Base Attr. 1]
+300AC44F 00FF
+
+[MP5A5 Stats Modifiers - Max Base Attr. 2]
+300AC450 00FF
+
+[MP5A5 Stats Modifiers - Max Base Attr. 3]
+300AC451 00FF
+
+[MP5A5 Stats Modifiers - Max Plus Attr. 1]
+800AC456 03E7
+
+[MP5A5 Stats Modifiers - Max Plus Attr. 2]
+800AC458 03E7
+
+[MP5A5 Stats Modifiers - Max Plus Attr. 3]
+800AC45A 03E7
+
+[MP5K Stats Modifiers - All Additional Effects]
+800AC41C 250A
+800AC41E 480F
+800AC420 0B0C
+800AC422 490A
+800AC424 0E0D
+300AC426 0014
+
+[MP5K Stats Modifiers - Max Base Attr. 1]
+300AC40F 00FF
+
+[MP5K Stats Modifiers - Max Base Attr. 2]
+300AC410 00FF
+
+[MP5K Stats Modifiers - Max Base Attr. 3]
+300AC411 00FF
+
+[MP5K Stats Modifiers - Max Plus Attr. 1]
+800AC416 03E7
+
+[MP5K Stats Modifiers - Max Plus Attr. 2]
+800AC418 03E7
+
+[MP5K Stats Modifiers - Max Plus Attr. 3]
+800AC41A 03E7
+
+[MP5PDW Stats Modifiers - All Additional Effects]
+800AC43C 250A
+800AC43E 480F
+800AC440 0B0C
+800AC442 490A
+800AC444 0E0D
+300AC446 0014
+
+[MP5PDW Stats Modifiers - Max Base Attr. 1]
+300AC42F 00FF
+
+[MP5PDW Stats Modifiers - Max Base Attr. 2]
+300AC430 00FF
+
+[MP5PDW Stats Modifiers - Max Base Attr. 3]
+300AC431 00FF
+
+[MP5PDW Stats Modifiers - Max Plus Attr. 1]
+800AC436 03E7
+
+[MP5PDW Stats Modifiers - Max Plus Attr. 2]
+800AC438 03E7
+
+[MP5PDW Stats Modifiers - Max Plus Attr. 3]
+800AC43A 03E7
+
+[MP5SD6 Stats Modifiers - All Additional Effects]
+800AC47C 250A
+800AC47E 480F
+800AC480 0B0C
+800AC482 490A
+800AC484 0E0D
+300AC486 0014
+
+[MP5SD6 Stats Modifiers - Max Base Attr. 1]
+300AC46F 00FF
+
+[MP5SD6 Stats Modifiers - Max Base Attr. 2]
+300AC470 00FF
+
+[MP5SD6 Stats Modifiers - Max Base Attr. 3]
+300AC471 00FF
+
+[MP5SD6 Stats Modifiers - Max Plus Attr. 1]
+800AC476 03E7
+
+[MP5SD6 Stats Modifiers - Max Plus Attr. 2]
+800AC478 03E7
+
+[MP5SD6 Stats Modifiers - Max Plus Attr. 3]
+800AC47A 03E7
+
+[N ARMOR Stats Modifiers - All Additional Effects]
+800AC93C 250A
+800AC93E 480F
+800AC940 0B0C
+800AC942 490A
+800AC944 0E0D
+300AC946 0014
+
+[N ARMOR Stats Modifiers - Max Base Attr. 1]
+300AC92F 00FF
+
+[N ARMOR Stats Modifiers - Max Base Attr. 2]
+300AC930 00FF
+
+[N ARMOR Stats Modifiers - Max Base Attr. 3]
+300AC931 00FF
+
+[N ARMOR Stats Modifiers - Max Plus Attr. 1]
+800AC936 03E7
+
+[N ARMOR Stats Modifiers - Max Plus Attr. 2]
+800AC938 03E7
+
+[N ARMOR Stats Modifiers - Max Plus Attr. 3]
+800AC93A 03E7
+
+[N JACKET Stats Modifiers - All Additional Effects]
+800AC8FC 250A
+800AC8FE 480F
+800AC900 0B0C
+800AC902 490A
+800AC904 0E0D
+300AC906 0014
+
+[N JACKET Stats Modifiers - Max Base Attr. 1]
+300AC8EF 00FF
+
+[N JACKET Stats Modifiers - Max Base Attr. 2]
+300AC8F0 00FF
+
+[N JACKET Stats Modifiers - Max Base Attr. 3]
+300AC8F1 00FF
+
+[N JACKET Stats Modifiers - Max Plus Attr. 1]
+800AC8F6 03E7
+
+[N JACKET Stats Modifiers - Max Plus Attr. 2]
+800AC8F8 03E7
+
+[N JACKET Stats Modifiers - Max Plus Attr. 3]
+800AC8FA 03E7
+
+[N PROTECTOR Stats Modifiers - All Additional Effects]
+800AC8DC 250A
+800AC8DE 480F
+800AC8E0 0B0C
+800AC8E2 490A
+800AC8E4 0E0D
+300AC8E6 0014
+
+[N PROTECTOR Stats Modifiers - Max Base Attr. 1]
+300AC8CF 00FF
+
+[N PROTECTOR Stats Modifiers - Max Base Attr. 2]
+300AC8D0 00FF
+
+[N PROTECTOR Stats Modifiers - Max Base Attr. 3]
+300AC8D1 00FF
+
+[N PROTECTOR Stats Modifiers - Max Plus Attr. 1]
+800AC8D6 03E7
+
+[N PROTECTOR Stats Modifiers - Max Plus Attr. 2]
+800AC8D8 03E7
+
+[N PROTECTOR Stats Modifiers - Max Plus Attr. 3]
+800AC8DA 03E7
+
+[N SUIT Stats Modifiers - All Additional Effects]
+800AC91C 250A
+800AC91E 480F
+800AC920 0B0C
+800AC922 490A
+800AC924 0E0D
+300AC926 0014
+
+[N SUIT Stats Modifiers - Max Base Attr. 1]
+300AC90F 00FF
+
+[N SUIT Stats Modifiers - Max Base Attr. 2]
+300AC910 00FF
+
+[N SUIT Stats Modifiers - Max Base Attr. 3]
+300AC911 00FF
+
+[N SUIT Stats Modifiers - Max Plus Attr. 1]
+800AC916 03E7
+
+[N SUIT Stats Modifiers - Max Plus Attr. 2]
+800AC918 03E7
+
+[N SUIT Stats Modifiers - Max Plus Attr. 3]
+800AC91A 03E7
+
+[N VEST Stats Modifiers - All Additional Effects]
+800AC8BC 250A
+800AC8BE 480F
+800AC8C0 0B0C
+800AC8C2 490A
+800AC8C4 0E0D
+300AC8C6 0014
+
+[N VEST Stats Modifiers - Max Base Attr. 1]
+300AC8AF 00FF
+
+[N VEST Stats Modifiers - Max Base Attr. 2]
+300AC8B0 00FF
+
+[N VEST Stats Modifiers - Max Base Attr. 3]
+300AC8B1 00FF
+
+[N VEST Stats Modifiers - Max Plus Attr. 1]
+800AC8B6 03E7
+
+[N VEST Stats Modifiers - Max Plus Attr. 2]
+800AC8B8 03E7
+
+[N VEST Stats Modifiers - Max Plus Attr. 3]
+800AC8BA 03E7
+
+[NARITA Stats Modifiers - All Additional Effects]
+800ACF5C 250A
+800ACF5E 480F
+800ACF60 0B0C
+800ACF62 490A
+800ACF64 0E0D
+300ACF66 0014
+
+[NARITA Stats Modifiers - Max Base Attr. 1]
+300ACF4F 00FF
+
+[NARITA Stats Modifiers - Max Base Attr. 2]
+300ACF50 00FF
+
+[NARITA Stats Modifiers - Max Base Attr. 3]
+300ACF51 00FF
+
+[NARITA Stats Modifiers - Max Plus Attr. 1]
+800ACF56 03E7
+
+[NARITA Stats Modifiers - Max Plus Attr. 2]
+800ACF58 03E7
+
+[NARITA Stats Modifiers - Max Plus Attr. 3]
+800ACF5A 03E7
+
+[OFFENSE +1 Stats Modifiers - All Additional Effects]
+800AB99C 250A
+800AB99E 480F
+800AB9A0 0B0C
+800AB9A2 490A
+800AB9A4 0E0D
+300AB9A6 0014
+
+[OFFENSE +1 Stats Modifiers - Max Base Attr. 1]
+300AB98F 00FF
+
+[OFFENSE +1 Stats Modifiers - Max Base Attr. 2]
+300AB990 00FF
+
+[OFFENSE +1 Stats Modifiers - Max Base Attr. 3]
+300AB991 00FF
+
+[OFFENSE +1 Stats Modifiers - Max Plus Attr. 1]
+800AB996 03E7
+
+[OFFENSE +1 Stats Modifiers - Max Plus Attr. 2]
+800AB998 03E7
+
+[OFFENSE +1 Stats Modifiers - Max Plus Attr. 3]
+800AB99A 03E7
+
+[OFFENSE +2 Stats Modifiers - All Additional Effects]
+800AB9BC 250A
+800AB9BE 480F
+800AB9C0 0B0C
+800AB9C2 490A
+800AB9C4 0E0D
+300AB9C6 0014
+
+[OFFENSE +2 Stats Modifiers - Max Base Attr. 1]
+300AB9AF 00FF
+
+[OFFENSE +2 Stats Modifiers - Max Base Attr. 2]
+300AB9B0 00FF
+
+[OFFENSE +2 Stats Modifiers - Max Base Attr. 3]
+300AB9B1 00FF
+
+[OFFENSE +2 Stats Modifiers - Max Plus Attr. 1]
+800AB9B6 03E7
+
+[OFFENSE +2 Stats Modifiers - Max Plus Attr. 2]
+800AB9B8 03E7
+
+[OFFENSE +2 Stats Modifiers - Max Plus Attr. 3]
+800AB9BA 03E7
+
+[OFFENSE +3 Stats Modifiers - All Additional Effects]
+800AB9DC 250A
+800AB9DE 480F
+800AB9E0 0B0C
+800AB9E2 490A
+800AB9E4 0E0D
+300AB9E6 0014
+
+[OFFENSE +3 Stats Modifiers - Max Base Attr. 1]
+300AB9CF 00FF
+
+[OFFENSE +3 Stats Modifiers - Max Base Attr. 2]
+300AB9D0 00FF
+
+[OFFENSE +3 Stats Modifiers - Max Base Attr. 3]
+300AB9D1 00FF
+
+[OFFENSE +3 Stats Modifiers - Max Plus Attr. 1]
+800AB9D6 03E7
+
+[OFFENSE +3 Stats Modifiers - Max Plus Attr. 2]
+800AB9D8 03E7
+
+[OFFENSE +3 Stats Modifiers - Max Plus Attr. 3]
+800AB9DA 03E7
+
+[OFFENSE +4 Stats Modifiers - All Additional Effects]
+800AB9FC 250A
+800AB9FE 480F
+800ABA00 0B0C
+800ABA02 490A
+800ABA04 0E0D
+300ABA06 0014
+
+[OFFENSE +4 Stats Modifiers - Max Base Attr. 1]
+300AB9EF 00FF
+
+[OFFENSE +4 Stats Modifiers - Max Base Attr. 2]
+300AB9F0 00FF
+
+[OFFENSE +4 Stats Modifiers - Max Base Attr. 3]
+300AB9F1 00FF
+
+[OFFENSE +4 Stats Modifiers - Max Plus Attr. 1]
+800AB9F6 03E7
+
+[OFFENSE +4 Stats Modifiers - Max Plus Attr. 2]
+800AB9F8 03E7
+
+[OFFENSE +4 Stats Modifiers - Max Plus Attr. 3]
+800AB9FA 03E7
+
+[P220 Stats Modifiers - All Additional Effects]
+800ABF5C 250A
+800ABF5E 480F
+800ABF60 0B0C
+800ABF62 490A
+800ABF64 0E0D
+300ABF66 0014
+
+[P220 Stats Modifiers - Max Base Attr. 1]
+300ABF4F 00FF
+
+[P220 Stats Modifiers - Max Base Attr. 2]
+300ABF50 00FF
+
+[P220 Stats Modifiers - Max Base Attr. 3]
+300ABF51 00FF
+
+[P220 Stats Modifiers - Max Plus Attr. 1]
+800ABF56 03E7
+
+[P220 Stats Modifiers - Max Plus Attr. 2]
+800ABF58 03E7
+
+[P220 Stats Modifiers - Max Plus Attr. 3]
+800ABF5A 03E7
+
+[P220-2 Stats Modifiers - All Additional Effects]
+800ABF7C 250A
+800ABF7E 480F
+800ABF80 0B0C
+800ABF82 490A
+800ABF84 0E0D
+300ABF86 0014
+
+[P220-2 Stats Modifiers - Max Base Attr. 1]
+300ABF6F 00FF
+
+[P220-2 Stats Modifiers - Max Base Attr. 2]
+300ABF70 00FF
+
+[P220-2 Stats Modifiers - Max Base Attr. 3]
+300ABF71 00FF
+
+[P220-2 Stats Modifiers - Max Plus Attr. 1]
+800ABF76 03E7
+
+[P220-2 Stats Modifiers - Max Plus Attr. 2]
+800ABF78 03E7
+
+[P220-2 Stats Modifiers - Max Plus Attr. 3]
+800ABF7A 03E7
+
+[P226 Stats Modifiers - All Additional Effects]
+800ABFBC 250A
+800ABFBE 480F
+800ABFC0 0B0C
+800ABFC2 490A
+800ABFC4 0E0D
+300ABFC6 0014
+
+[P226 Stats Modifiers - Max Base Attr. 1]
+300ABFAF 00FF
+
+[P226 Stats Modifiers - Max Base Attr. 2]
+300ABFB0 00FF
+
+[P226 Stats Modifiers - Max Base Attr. 3]
+300ABFB1 00FF
+
+[P226 Stats Modifiers - Max Plus Attr. 1]
+800ABFB6 03E7
+
+[P226 Stats Modifiers - Max Plus Attr. 2]
+800ABFB8 03E7
+
+[P226 Stats Modifiers - Max Plus Attr. 3]
+800ABFBA 03E7
+
+[P228 Stats Modifiers - All Additional Effects]
+800ABF9C 250A
+800ABF9E 480F
+800ABFA0 0B0C
+800ABFA2 490A
+800ABFA4 0E0D
+300ABFA6 0014
+
+[P228 Stats Modifiers - Max Base Attr. 1]
+300ABF8F 00FF
+
+[P228 Stats Modifiers - Max Base Attr. 2]
+300ABF90 00FF
+
+[P228 Stats Modifiers - Max Base Attr. 3]
+300ABF91 00FF
+
+[P228 Stats Modifiers - Max Plus Attr. 1]
+800ABF96 03E7
+
+[P228 Stats Modifiers - Max Plus Attr. 2]
+800ABF98 03E7
+
+[P228 Stats Modifiers - Max Plus Attr. 3]
+800ABF9A 03E7
+
+[P229 Stats Modifiers - All Additional Effects]
+800ABFDC 250A
+800ABFDE 480F
+800ABFE0 0B0C
+800ABFE2 490A
+800ABFE4 0E0D
+300ABFE6 0014
+
+[P229 Stats Modifiers - Max Base Attr. 1]
+300ABFCF 00FF
+
+[P229 Stats Modifiers - Max Base Attr. 2]
+300ABFD0 00FF
+
+[P229 Stats Modifiers - Max Base Attr. 3]
+300ABFD1 00FF
+
+[P229 Stats Modifiers - Max Plus Attr. 1]
+800ABFD6 03E7
+
+[P229 Stats Modifiers - Max Plus Attr. 2]
+800ABFD8 03E7
+
+[P229 Stats Modifiers - Max Plus Attr. 3]
+800ABFDA 03E7
+
+[P38 T CARD Stats Modifiers - All Additional Effects]
+800AD1BC 250A
+800AD1BE 480F
+800AD1C0 0B0C
+800AD1C2 490A
+800AD1C4 0E0D
+300AD1C6 0014
+
+[P38 T CARD Stats Modifiers - Max Base Attr. 1]
+300AD1AF 00FF
+
+[P38 T CARD Stats Modifiers - Max Base Attr. 2]
+300AD1B0 00FF
+
+[P38 T CARD Stats Modifiers - Max Base Attr. 3]
+300AD1B1 00FF
+
+[P38 T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD1B6 03E7
+
+[P38 T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD1B8 03E7
+
+[P38 T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD1BA 03E7
+
+[P8 Stats Modifiers - All Additional Effects]
+800AC09C 250A
+800AC09E 480F
+800AC0A0 0B0C
+800AC0A2 490A
+800AC0A4 0E0D
+300AC0A6 0014
+
+[P8 Stats Modifiers - Max Base Attr. 1]
+300AC08F 00FF
+
+[P8 Stats Modifiers - Max Base Attr. 2]
+300AC090 00FF
+
+[P8 Stats Modifiers - Max Base Attr. 3]
+300AC091 00FF
+
+[P8 Stats Modifiers - Max Plus Attr. 1]
+800AC096 03E7
+
+[P8 Stats Modifiers - Max Plus Attr. 2]
+800AC098 03E7
+
+[P8 Stats Modifiers - Max Plus Attr. 3]
+800AC09A 03E7
+
+[P90 Stats Modifiers - All Additional Effects]
+800AC4FC 250A
+800AC4FE 480F
+800AC500 0B0C
+800AC502 490A
+800AC504 0E0D
+300AC506 0014
+
+[P90 Stats Modifiers - Max Base Attr. 1]
+300AC4EF 00FF
+
+[P90 Stats Modifiers - Max Base Attr. 2]
+300AC4F0 00FF
+
+[P90 Stats Modifiers - Max Base Attr. 3]
+300AC4F1 00FF
+
+[P90 Stats Modifiers - Max Plus Attr. 1]
+800AC4F6 03E7
+
+[P90 Stats Modifiers - Max Plus Attr. 2]
+800AC4F8 03E7
+
+[P90 Stats Modifiers - Max Plus Attr. 3]
+800AC4FA 03E7
+
+[PE +1 Stats Modifiers - All Additional Effects]
+800ABC1C 250A
+800ABC1E 480F
+800ABC20 0B0C
+800ABC22 490A
+800ABC24 0E0D
+300ABC26 0014
+
+[PE +1 Stats Modifiers - Max Base Attr. 1]
+300ABC0F 00FF
+
+[PE +1 Stats Modifiers - Max Base Attr. 2]
+300ABC10 00FF
+
+[PE +1 Stats Modifiers - Max Base Attr. 3]
+300ABC11 00FF
+
+[PE +1 Stats Modifiers - Max Plus Attr. 1]
+800ABC16 03E7
+
+[PE +1 Stats Modifiers - Max Plus Attr. 2]
+800ABC18 03E7
+
+[PE +1 Stats Modifiers - Max Plus Attr. 3]
+800ABC1A 03E7
+
+[PE +2 Stats Modifiers - All Additional Effects]
+800ABC3C 250A
+800ABC3E 480F
+800ABC40 0B0C
+800ABC42 490A
+800ABC44 0E0D
+300ABC46 0014
+
+[PE +2 Stats Modifiers - Max Base Attr. 1]
+300ABC2F 00FF
+
+[PE +2 Stats Modifiers - Max Base Attr. 2]
+300ABC30 00FF
+
+[PE +2 Stats Modifiers - Max Base Attr. 3]
+300ABC31 00FF
+
+[PE +2 Stats Modifiers - Max Plus Attr. 1]
+800ABC36 03E7
+
+[PE +2 Stats Modifiers - Max Plus Attr. 2]
+800ABC38 03E7
+
+[PE +2 Stats Modifiers - Max Plus Attr. 3]
+800ABC3A 03E7
+
+[PE +3 Stats Modifiers - All Additional Effects]
+800ABC5C 250A
+800ABC5E 480F
+800ABC60 0B0C
+800ABC62 490A
+800ABC64 0E0D
+300ABC66 0014
+
+[PE +3 Stats Modifiers - Max Base Attr. 1]
+300ABC4F 00FF
+
+[PE +3 Stats Modifiers - Max Base Attr. 2]
+300ABC50 00FF
+
+[PE +3 Stats Modifiers - Max Base Attr. 3]
+300ABC51 00FF
+
+[PE +3 Stats Modifiers - Max Plus Attr. 1]
+800ABC56 03E7
+
+[PE +3 Stats Modifiers - Max Plus Attr. 2]
+800ABC58 03E7
+
+[PE +3 Stats Modifiers - Max Plus Attr. 3]
+800ABC5A 03E7
+
+[PE +4 Stats Modifiers - All Additional Effects]
+800ABC7C 250A
+800ABC7E 480F
+800ABC80 0B0C
+800ABC82 490A
+800ABC84 0E0D
+300ABC86 0014
+
+[PE +4 Stats Modifiers - Max Base Attr. 1]
+300ABC6F 00FF
+
+[PE +4 Stats Modifiers - Max Base Attr. 2]
+300ABC70 00FF
+
+[PE +4 Stats Modifiers - Max Base Attr. 3]
+300ABC71 00FF
+
+[PE +4 Stats Modifiers - Max Plus Attr. 1]
+800ABC76 03E7
+
+[PE +4 Stats Modifiers - Max Plus Attr. 2]
+800ABC78 03E7
+
+[PE +4 Stats Modifiers - Max Plus Attr. 3]
+800ABC7A 03E7
+
+[PPK Stats Modifiers - All Additional Effects]
+800AC1DC 250A
+800AC1DE 480F
+800AC1E0 0B0C
+800AC1E2 490A
+800AC1E4 0E0D
+300AC1E6 0014
+
+[PPK Stats Modifiers - Max Base Attr. 1]
+300AC1CF 00FF
+
+[PPK Stats Modifiers - Max Base Attr. 2]
+300AC1D0 00FF
+
+[PPK Stats Modifiers - Max Base Attr. 3]
+300AC1D1 00FF
+
+[PPK Stats Modifiers - Max Plus Attr. 1]
+800AC1D6 03E7
+
+[PPK Stats Modifiers - Max Plus Attr. 2]
+800AC1D8 03E7
+
+[PPK Stats Modifiers - Max Plus Attr. 3]
+800AC1DA 03E7
+
+[PPKS T CARD Stats Modifiers - All Additional Effects]
+800AD21C 250A
+800AD21E 480F
+800AD220 0B0C
+800AD222 490A
+800AD224 0E0D
+300AD226 0014
+
+[PPKS T CARD Stats Modifiers - Max Base Attr. 1]
+300AD20F 00FF
+
+[PPKS T CARD Stats Modifiers - Max Base Attr. 2]
+300AD210 00FF
+
+[PPKS T CARD Stats Modifiers - Max Base Attr. 3]
+300AD211 00FF
+
+[PPKS T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD216 03E7
+
+[PPKS T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD218 03E7
+
+[PPKS T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD21A 03E7
+
+[PPSH41 Stats Modifiers - All Additional Effects]
+800AC23C 250A
+800AC23E 480F
+800AC240 0B0C
+800AC242 490A
+800AC244 0E0D
+300AC246 0014
+
+[PPSH41 Stats Modifiers - Max Base Attr. 1]
+300AC22F 00FF
+
+[PPSH41 Stats Modifiers - Max Base Attr. 2]
+300AC230 00FF
+
+[PPSH41 Stats Modifiers - Max Base Attr. 3]
+300AC231 00FF
+
+[PPSH41 Stats Modifiers - Max Plus Attr. 1]
+800AC236 03E7
+
+[PPSH41 Stats Modifiers - Max Plus Attr. 2]
+800AC238 03E7
+
+[PPSH41 Stats Modifiers - Max Plus Attr. 3]
+800AC23A 03E7
+
+[PSG-1 Stats Modifiers - All Additional Effects]
+800AC5FC 250A
+800AC5FE 480F
+800AC600 0B0C
+800AC602 490A
+800AC604 0E0D
+300AC606 0014
+
+[PSG-1 Stats Modifiers - Max Base Attr. 1]
+300AC5EF 00FF
+
+[PSG-1 Stats Modifiers - Max Base Attr. 2]
+300AC5F0 00FF
+
+[PSG-1 Stats Modifiers - Max Base Attr. 3]
+300AC5F1 00FF
+
+[PSG-1 Stats Modifiers - Max Plus Attr. 1]
+800AC5F6 03E7
+
+[PSG-1 Stats Modifiers - Max Plus Attr. 2]
+800AC5F8 03E7
+
+[PSG-1 Stats Modifiers - Max Plus Attr. 3]
+800AC5FA 03E7
+
+[PUMP KEY Stats Modifiers - All Additional Effects]
+800AD07C 250A
+800AD07E 480F
+800AD080 0B0C
+800AD082 490A
+800AD084 0E0D
+300AD086 0014
+
+[PUMP KEY Stats Modifiers - Max Base Attr. 1]
+300AD06F 00FF
+
+[PUMP KEY Stats Modifiers - Max Base Attr. 2]
+300AD070 00FF
+
+[PUMP KEY Stats Modifiers - Max Base Attr. 3]
+300AD071 00FF
+
+[PUMP KEY Stats Modifiers - Max Plus Attr. 1]
+800AD076 03E7
+
+[PUMP KEY Stats Modifiers - Max Plus Attr. 2]
+800AD078 03E7
+
+[PUMP KEY Stats Modifiers - Max Plus Attr. 3]
+800AD07A 03E7
+
+[RANGE +1 Stats Modifiers - All Additional Effects]
+800ABA1C 250A
+800ABA1E 480F
+800ABA20 0B0C
+800ABA22 490A
+800ABA24 0E0D
+300ABA26 0014
+
+[RANGE +1 Stats Modifiers - Max Base Attr. 1]
+300ABA0F 00FF
+
+[RANGE +1 Stats Modifiers - Max Base Attr. 2]
+300ABA10 00FF
+
+[RANGE +1 Stats Modifiers - Max Base Attr. 3]
+300ABA11 00FF
+
+[RANGE +1 Stats Modifiers - Max Plus Attr. 1]
+800ABA16 03E7
+
+[RANGE +1 Stats Modifiers - Max Plus Attr. 2]
+800ABA18 03E7
+
+[RANGE +1 Stats Modifiers - Max Plus Attr. 3]
+800ABA1A 03E7
+
+[RANGE +2 Stats Modifiers - All Additional Effects]
+800ABA3C 250A
+800ABA3E 480F
+800ABA40 0B0C
+800ABA42 490A
+800ABA44 0E0D
+300ABA46 0014
+
+[RANGE +2 Stats Modifiers - Max Base Attr. 1]
+300ABA2F 00FF
+
+[RANGE +2 Stats Modifiers - Max Base Attr. 2]
+300ABA30 00FF
+
+[RANGE +2 Stats Modifiers - Max Base Attr. 3]
+300ABA31 00FF
+
+[RANGE +2 Stats Modifiers - Max Plus Attr. 1]
+800ABA36 03E7
+
+[RANGE +2 Stats Modifiers - Max Plus Attr. 2]
+800ABA38 03E7
+
+[RANGE +2 Stats Modifiers - Max Plus Attr. 3]
+800ABA3A 03E7
+
+[RANGE +3 Stats Modifiers - All Additional Effects]
+800ABA5C 250A
+800ABA5E 480F
+800ABA60 0B0C
+800ABA62 490A
+800ABA64 0E0D
+300ABA66 0014
+
+[RANGE +3 Stats Modifiers - Max Base Attr. 1]
+300ABA4F 00FF
+
+[RANGE +3 Stats Modifiers - Max Base Attr. 2]
+300ABA50 00FF
+
+[RANGE +3 Stats Modifiers - Max Base Attr. 3]
+300ABA51 00FF
+
+[RANGE +3 Stats Modifiers - Max Plus Attr. 1]
+800ABA56 03E7
+
+[RANGE +3 Stats Modifiers - Max Plus Attr. 2]
+800ABA58 03E7
+
+[RANGE +3 Stats Modifiers - Max Plus Attr. 3]
+800ABA5A 03E7
+
+[RANGE +4 Stats Modifiers - All Additional Effects]
+800ABA7C 250A
+800ABA7E 480F
+800ABA80 0B0C
+800ABA82 490A
+800ABA84 0E0D
+300ABA86 0014
+
+[RANGE +4 Stats Modifiers - Max Base Attr. 1]
+300ABA6F 00FF
+
+[RANGE +4 Stats Modifiers - Max Base Attr. 2]
+300ABA70 00FF
+
+[RANGE +4 Stats Modifiers - Max Base Attr. 3]
+300ABA71 00FF
+
+[RANGE +4 Stats Modifiers - Max Plus Attr. 1]
+800ABA76 03E7
+
+[RANGE +4 Stats Modifiers - Max Plus Attr. 2]
+800ABA78 03E7
+
+[RANGE +4 Stats Modifiers - Max Plus Attr. 3]
+800ABA7A 03E7
+
+[REHEARSE KEY Stats Modifiers - All Additional Effects]
+800ACF1C 250A
+800ACF1E 480F
+800ACF20 0B0C
+800ACF22 490A
+800ACF24 0E0D
+300ACF26 0014
+
+[REHEARSE KEY Stats Modifiers - Max Base Attr. 1]
+300ACF0F 00FF
+
+[REHEARSE KEY Stats Modifiers - Max Base Attr. 2]
+300ACF10 00FF
+
+[REHEARSE KEY Stats Modifiers - Max Base Attr. 3]
+300ACF11 00FF
+
+[REHEARSE KEY Stats Modifiers - Max Plus Attr. 1]
+800ACF16 03E7
+
+[REHEARSE KEY Stats Modifiers - Max Plus Attr. 2]
+800ACF18 03E7
+
+[REHEARSE KEY Stats Modifiers - Max Plus Attr. 3]
+800ACF1A 03E7
+
+[REVIVE Stats Modifiers - All Additional Effects]
+800AB83C 250A
+800AB83E 480F
+800AB840 0B0C
+800AB842 490A
+800AB844 0E0D
+300AB846 0014
+
+[REVIVE Stats Modifiers - Max Base Attr. 1]
+300AB82F 00FF
+
+[REVIVE Stats Modifiers - Max Base Attr. 2]
+300AB830 00FF
+
+[REVIVE Stats Modifiers - Max Base Attr. 3]
+300AB831 00FF
+
+[REVIVE Stats Modifiers - Max Plus Attr. 1]
+800AB836 03E7
+
+[REVIVE Stats Modifiers - Max Plus Attr. 2]
+800AB838 03E7
+
+[REVIVE Stats Modifiers - Max Plus Attr. 3]
+800AB83A 03E7
+
+[ROCKET AMMO Stats Modifiers - All Additional Effects]
+800AB69C 250A
+800AB69E 480F
+800AB6A0 0B0C
+800AB6A2 490A
+800AB6A4 0E0D
+300AB6A6 0014
+
+[ROCKET AMMO Stats Modifiers - Max Base Attr. 1]
+300AB68F 00FF
+
+[ROCKET AMMO Stats Modifiers - Max Base Attr. 2]
+300AB690 00FF
+
+[ROCKET AMMO Stats Modifiers - Max Base Attr. 3]
+300AB691 00FF
+
+[ROCKET AMMO Stats Modifiers - Max Plus Attr. 1]
+800AB696 03E7
+
+[ROCKET AMMO Stats Modifiers - Max Plus Attr. 2]
+800AB698 03E7
+
+[ROCKET AMMO Stats Modifiers - Max Plus Attr. 3]
+800AB69A 03E7
+
+[ROCKET CRATE Stats Modifiers - All Additional Effects]
+800AB95C 250A
+800AB95E 480F
+800AB960 0B0C
+800AB962 490A
+800AB964 0E0D
+300AB966 0014
+
+[ROCKET CRATE Stats Modifiers - Max Base Attr. 1]
+300AB94F 00FF
+
+[ROCKET CRATE Stats Modifiers - Max Base Attr. 2]
+300AB950 00FF
+
+[ROCKET CRATE Stats Modifiers - Max Base Attr. 3]
+300AB951 00FF
+
+[ROCKET CRATE Stats Modifiers - Max Plus Attr. 1]
+800AB956 03E7
+
+[ROCKET CRATE Stats Modifiers - Max Plus Attr. 2]
+800AB958 03E7
+
+[ROCKET CRATE Stats Modifiers - Max Plus Attr. 3]
+800AB95A 03E7
+
+[S12 Stats Modifiers - All Additional Effects]
+800AC39C 250A
+800AC39E 480F
+800AC3A0 0B0C
+800AC3A2 490A
+800AC3A4 0E0D
+300AC3A6 0014
+
+[S12 Stats Modifiers - Max Base Attr. 1]
+300AC38F 00FF
+
+[S12 Stats Modifiers - Max Base Attr. 2]
+300AC390 00FF
+
+[S12 Stats Modifiers - Max Base Attr. 3]
+300AC391 00FF
+
+[S12 Stats Modifiers - Max Plus Attr. 1]
+800AC396 03E7
+
+[S12 Stats Modifiers - Max Plus Attr. 2]
+800AC398 03E7
+
+[S12 Stats Modifiers - Max Plus Attr. 3]
+800AC39A 03E7
+
+[SAR Stats Modifiers - All Additional Effects]
+800AC57C 250A
+800AC57E 480F
+800AC580 0B0C
+800AC582 490A
+800AC584 0E0D
+300AC586 0014
+
+[SAR Stats Modifiers - Max Base Attr. 1]
+300AC56F 00FF
+
+[SAR Stats Modifiers - Max Base Attr. 2]
+300AC570 00FF
+
+[SAR Stats Modifiers - Max Base Attr. 3]
+300AC571 00FF
+
+[SAR Stats Modifiers - Max Plus Attr. 1]
+800AC576 03E7
+
+[SAR Stats Modifiers - Max Plus Attr. 2]
+800AC578 03E7
+
+[SAR Stats Modifiers - Max Plus Attr. 3]
+800AC57A 03E7
+
+[SG550 Stats Modifiers - All Additional Effects]
+800AC55C 250A
+800AC55E 480F
+800AC560 0B0C
+800AC562 490A
+800AC564 0E0D
+300AC566 0014
+
+[SG550 Stats Modifiers - Max Base Attr. 1]
+300AC54F 00FF
+
+[SG550 Stats Modifiers - Max Base Attr. 2]
+300AC550 00FF
+
+[SG550 Stats Modifiers - Max Base Attr. 3]
+300AC551 00FF
+
+[SG550 Stats Modifiers - Max Plus Attr. 1]
+800AC556 03E7
+
+[SG550 Stats Modifiers - Max Plus Attr. 2]
+800AC558 03E7
+
+[SG550 Stats Modifiers - Max Plus Attr. 3]
+800AC55A 03E7
+
+[SP ARMOR 1 Stats Modifiers - All Additional Effects]
+800ACABC 250A
+800ACABE 480F
+800ACAC0 0B0C
+800ACAC2 490A
+800ACAC4 0E0D
+300ACAC6 0014
+
+[SP ARMOR 1 Stats Modifiers - Max Base Attr. 1]
+300ACAAF 00FF
+
+[SP ARMOR 1 Stats Modifiers - Max Base Attr. 2]
+300ACAB0 00FF
+
+[SP ARMOR 1 Stats Modifiers - Max Base Attr. 3]
+300ACAB1 00FF
+
+[SP ARMOR 1 Stats Modifiers - Max Plus Attr. 1]
+800ACAB6 03E7
+
+[SP ARMOR 1 Stats Modifiers - Max Plus Attr. 2]
+800ACAB8 03E7
+
+[SP ARMOR 1 Stats Modifiers - Max Plus Attr. 3]
+800ACABA 03E7
+
+[SP ARMOR 2 Stats Modifiers - All Additional Effects]
+800ACADC 250A
+800ACADE 480F
+800ACAE0 0B0C
+800ACAE2 490A
+800ACAE4 0E0D
+300ACAE6 0014
+
+[SP ARMOR 2 Stats Modifiers - Max Base Attr. 1]
+300ACACF 00FF
+
+[SP ARMOR 2 Stats Modifiers - Max Base Attr. 2]
+300ACAD0 00FF
+
+[SP ARMOR 2 Stats Modifiers - Max Base Attr. 3]
+300ACAD1 00FF
+
+[SP ARMOR 2 Stats Modifiers - Max Plus Attr. 1]
+800ACAD6 03E7
+
+[SP ARMOR 2 Stats Modifiers - Max Plus Attr. 2]
+800ACAD8 03E7
+
+[SP ARMOR 2 Stats Modifiers - Max Plus Attr. 3]
+800ACADA 03E7
+
+[SP JACKET Stats Modifiers - All Additional Effects]
+800ACA5C 250A
+800ACA5E 480F
+800ACA60 0B0C
+800ACA62 490A
+800ACA64 0E0D
+300ACA66 0014
+
+[SP JACKET Stats Modifiers - Max Base Attr. 1]
+300ACA4F 00FF
+
+[SP JACKET Stats Modifiers - Max Base Attr. 2]
+300ACA50 00FF
+
+[SP JACKET Stats Modifiers - Max Base Attr. 3]
+300ACA51 00FF
+
+[SP JACKET Stats Modifiers - Max Plus Attr. 1]
+800ACA56 03E7
+
+[SP JACKET Stats Modifiers - Max Plus Attr. 2]
+800ACA58 03E7
+
+[SP JACKET Stats Modifiers - Max Plus Attr. 3]
+800ACA5A 03E7
+
+[SP PROTECTOR Stats Modifiers - All Additional Effects]
+800ACA3C 250A
+800ACA3E 480F
+800ACA40 0B0C
+800ACA42 490A
+800ACA44 0E0D
+300ACA46 0014
+
+[SP PROTECTOR Stats Modifiers - Max Base Attr. 1]
+300ACA2F 00FF
+
+[SP PROTECTOR Stats Modifiers - Max Base Attr. 2]
+300ACA30 00FF
+
+[SP PROTECTOR Stats Modifiers - Max Base Attr. 3]
+300ACA31 00FF
+
+[SP PROTECTOR Stats Modifiers - Max Plus Attr. 1]
+800ACA36 03E7
+
+[SP PROTECTOR Stats Modifiers - Max Plus Attr. 2]
+800ACA38 03E7
+
+[SP PROTECTOR Stats Modifiers - Max Plus Attr. 3]
+800ACA3A 03E7
+
+[SP SUIT 1 Stats Modifiers - All Additional Effects]
+800ACA7C 250A
+800ACA7E 480F
+800ACA80 0B0C
+800ACA82 490A
+800ACA84 0E0D
+300ACA86 0014
+
+[SP SUIT 1 Stats Modifiers - Max Base Attr. 1]
+300ACA6F 00FF
+
+[SP SUIT 1 Stats Modifiers - Max Base Attr. 2]
+300ACA70 00FF
+
+[SP SUIT 1 Stats Modifiers - Max Base Attr. 3]
+300ACA71 00FF
+
+[SP SUIT 1 Stats Modifiers - Max Plus Attr. 1]
+800ACA76 03E7
+
+[SP SUIT 1 Stats Modifiers - Max Plus Attr. 2]
+800ACA78 03E7
+
+[SP SUIT 1 Stats Modifiers - Max Plus Attr. 3]
+800ACA7A 03E7
+
+[SP SUIT 2 Stats Modifiers - All Additional Effects]
+800ACA9C 250A
+800ACA9E 480F
+800ACAA0 0B0C
+800ACAA2 490A
+800ACAA4 0E0D
+300ACAA6 0014
+
+[SP SUIT 2 Stats Modifiers - Max Base Attr. 1]
+300ACA8F 00FF
+
+[SP SUIT 2 Stats Modifiers - Max Base Attr. 2]
+300ACA90 00FF
+
+[SP SUIT 2 Stats Modifiers - Max Base Attr. 3]
+300ACA91 00FF
+
+[SP SUIT 2 Stats Modifiers - Max Plus Attr. 1]
+800ACA96 03E7
+
+[SP SUIT 2 Stats Modifiers - Max Plus Attr. 2]
+800ACA98 03E7
+
+[SP SUIT 2 Stats Modifiers - Max Plus Attr. 3]
+800ACA9A 03E7
+
+[SP VEST 1 Stats Modifiers - All Additional Effects]
+800AC9FC 250A
+800AC9FE 480F
+800ACA00 0B0C
+800ACA02 490A
+800ACA04 0E0D
+300ACA06 0014
+
+[SP VEST 1 Stats Modifiers - Max Base Attr. 1]
+300AC9EF 00FF
+
+[SP VEST 1 Stats Modifiers - Max Base Attr. 2]
+300AC9F0 00FF
+
+[SP VEST 1 Stats Modifiers - Max Base Attr. 3]
+300AC9F1 00FF
+
+[SP VEST 1 Stats Modifiers - Max Plus Attr. 1]
+800AC9F6 03E7
+
+[SP VEST 1 Stats Modifiers - Max Plus Attr. 2]
+800AC9F8 03E7
+
+[SP VEST 1 Stats Modifiers - Max Plus Attr. 3]
+800AC9FA 03E7
+
+[SP VEST 2 Stats Modifiers - All Additional Effects]
+800ACA1C 250A
+800ACA1E 480F
+800ACA20 0B0C
+800ACA22 490A
+800ACA24 0E0D
+300ACA26 0014
+
+[SP VEST 2 Stats Modifiers - Max Base Attr. 1]
+300ACA0F 00FF
+
+[SP VEST 2 Stats Modifiers - Max Base Attr. 2]
+300ACA10 00FF
+
+[SP VEST 2 Stats Modifiers - Max Base Attr. 3]
+300ACA11 00FF
+
+[SP VEST 2 Stats Modifiers - Max Plus Attr. 1]
+800ACA16 03E7
+
+[SP VEST 2 Stats Modifiers - Max Plus Attr. 2]
+800ACA18 03E7
+
+[SP VEST 2 Stats Modifiers - Max Plus Attr. 3]
+800ACA1A 03E7
+
+[SP1C Stats Modifiers - All Additional Effects]
+800AC25C 250A
+800AC25E 480F
+800AC260 0B0C
+800AC262 490A
+800AC264 0E0D
+300AC266 0014
+
+[SP1C Stats Modifiers - Max Base Attr. 1]
+300AC24F 00FF
+
+[SP1C Stats Modifiers - Max Base Attr. 2]
+300AC250 00FF
+
+[SP1C Stats Modifiers - Max Base Attr. 3]
+300AC251 00FF
+
+[SP1C Stats Modifiers - Max Plus Attr. 1]
+800AC256 03E7
+
+[SP1C Stats Modifiers - Max Plus Attr. 2]
+800AC258 03E7
+
+[SP1C Stats Modifiers - Max Plus Attr. 3]
+800AC25A 03E7
+
+[STORAGE KEY Stats Modifiers - All Additional Effects]
+800AD0BC 250A
+800AD0BE 480F
+800AD0C0 0B0C
+800AD0C2 490A
+800AD0C4 0E0D
+300AD0C6 0014
+
+[STORAGE KEY Stats Modifiers - Max Base Attr. 1]
+300AD0AF 00FF
+
+[STORAGE KEY Stats Modifiers - Max Base Attr. 2]
+300AD0B0 00FF
+
+[STORAGE KEY Stats Modifiers - Max Base Attr. 3]
+300AD0B1 00FF
+
+[STORAGE KEY Stats Modifiers - Max Plus Attr. 1]
+800AD0B6 03E7
+
+[STORAGE KEY Stats Modifiers - Max Plus Attr. 2]
+800AD0B8 03E7
+
+[STORAGE KEY Stats Modifiers - Max Plus Attr. 3]
+800AD0BA 03E7
+
+[SUPER JUNK Stats Modifiers - All Additional Effects]
+800AB75C 250A
+800AB75E 480F
+800AB760 0B0C
+800AB762 490A
+800AB764 0E0D
+300AB766 0014
+
+[SUPER JUNK Stats Modifiers - Max Base Attr. 1]
+300AB74F 00FF
+
+[SUPER JUNK Stats Modifiers - Max Base Attr. 2]
+300AB750 00FF
+
+[SUPER JUNK Stats Modifiers - Max Base Attr. 3]
+300AB751 00FF
+
+[SUPER JUNK Stats Modifiers - Max Plus Attr. 1]
+800AB756 03E7
+
+[SUPER JUNK Stats Modifiers - Max Plus Attr. 2]
+800AB758 03E7
+
+[SUPER JUNK Stats Modifiers - Max Plus Attr. 3]
+800AB75A 03E7
+
+[SUPER TOOL KIT Stats Modifiers - All Additional Effects]
+800ABCBC 250A
+800ABCBE 480F
+800ABCC0 0B0C
+800ABCC2 490A
+800ABCC4 0E0D
+300ABCC6 0014
+
+[SUPER TOOL KIT Stats Modifiers - Max Base Attr. 1]
+300ABCAF 00FF
+
+[SUPER TOOL KIT Stats Modifiers - Max Base Attr. 2]
+300ABCB0 00FF
+
+[SUPER TOOL KIT Stats Modifiers - Max Base Attr. 3]
+300ABCB1 00FF
+
+[SUPER TOOL KIT Stats Modifiers - Max Plus Attr. 1]
+800ABCB6 03E7
+
+[SUPER TOOL KIT Stats Modifiers - Max Plus Attr. 2]
+800ABCB8 03E7
+
+[SUPER TOOL KIT Stats Modifiers - Max Plus Attr. 3]
+800ABCBA 03E7
+
+[SUPER TOOL Stats Modifiers - All Additional Effects]
+800AB8DC 250A
+800AB8DE 480F
+800AB8E0 0B0C
+800AB8E2 490A
+800AB8E4 0E0D
+300AB8E6 0014
+
+[SUPER TOOL Stats Modifiers - Max Base Attr. 1]
+300AB8CF 00FF
+
+[SUPER TOOL Stats Modifiers - Max Base Attr. 2]
+300AB8D0 00FF
+
+[SUPER TOOL Stats Modifiers - Max Base Attr. 3]
+300AB8D1 00FF
+
+[SUPER TOOL Stats Modifiers - Max Plus Attr. 1]
+800AB8D6 03E7
+
+[SUPER TOOL Stats Modifiers - Max Plus Attr. 2]
+800AB8D8 03E7
+
+[SUPER TOOL Stats Modifiers - Max Plus Attr. 3]
+800AB8DA 03E7
+
+[SV ARMOR 1 Stats Modifiers - All Additional Effects]
+800ACBBC 250A
+800ACBBE 480F
+800ACBC0 0B0C
+800ACBC2 490A
+800ACBC4 0E0D
+300ACBC6 0014
+
+[SV ARMOR 1 Stats Modifiers - Max Base Attr. 1]
+300ACBAF 00FF
+
+[SV ARMOR 1 Stats Modifiers - Max Base Attr. 2]
+300ACBB0 00FF
+
+[SV ARMOR 1 Stats Modifiers - Max Base Attr. 3]
+300ACBB1 00FF
+
+[SV ARMOR 1 Stats Modifiers - Max Plus Attr. 1]
+800ACBB6 03E7
+
+[SV ARMOR 1 Stats Modifiers - Max Plus Attr. 2]
+800ACBB8 03E7
+
+[SV ARMOR 1 Stats Modifiers - Max Plus Attr. 3]
+800ACBBA 03E7
+
+[SV ARMOR 2 Stats Modifiers - All Additional Effects]
+800ACBDC 250A
+800ACBDE 480F
+800ACBE0 0B0C
+800ACBE2 490A
+800ACBE4 0E0D
+300ACBE6 0014
+
+[SV ARMOR 2 Stats Modifiers - Max Base Attr. 1]
+300ACBCF 00FF
+
+[SV ARMOR 2 Stats Modifiers - Max Base Attr. 2]
+300ACBD0 00FF
+
+[SV ARMOR 2 Stats Modifiers - Max Base Attr. 3]
+300ACBD1 00FF
+
+[SV ARMOR 2 Stats Modifiers - Max Plus Attr. 1]
+800ACBD6 03E7
+
+[SV ARMOR 2 Stats Modifiers - Max Plus Attr. 2]
+800ACBD8 03E7
+
+[SV ARMOR 2 Stats Modifiers - Max Plus Attr. 3]
+800ACBDA 03E7
+
+[SV JACKET Stats Modifiers - All Additional Effects]
+800ACB5C 250A
+800ACB5E 480F
+800ACB60 0B0C
+800ACB62 490A
+800ACB64 0E0D
+300ACB66 0014
+
+[SV JACKET Stats Modifiers - Max Base Attr. 1]
+300ACB4F 00FF
+
+[SV JACKET Stats Modifiers - Max Base Attr. 2]
+300ACB50 00FF
+
+[SV JACKET Stats Modifiers - Max Base Attr. 3]
+300ACB51 00FF
+
+[SV JACKET Stats Modifiers - Max Plus Attr. 1]
+800ACB56 03E7
+
+[SV JACKET Stats Modifiers - Max Plus Attr. 2]
+800ACB58 03E7
+
+[SV JACKET Stats Modifiers - Max Plus Attr. 3]
+800ACB5A 03E7
+
+[SV PROTECTOR Stats Modifiers - All Additional Effects]
+800ACB3C 250A
+800ACB3E 480F
+800ACB40 0B0C
+800ACB42 490A
+800ACB44 0E0D
+300ACB46 0014
+
+[SV PROTECTOR Stats Modifiers - Max Base Attr. 1]
+300ACB2F 00FF
+
+[SV PROTECTOR Stats Modifiers - Max Base Attr. 2]
+300ACB30 00FF
+
+[SV PROTECTOR Stats Modifiers - Max Base Attr. 3]
+300ACB31 00FF
+
+[SV PROTECTOR Stats Modifiers - Max Plus Attr. 1]
+800ACB36 03E7
+
+[SV PROTECTOR Stats Modifiers - Max Plus Attr. 2]
+800ACB38 03E7
+
+[SV PROTECTOR Stats Modifiers - Max Plus Attr. 3]
+800ACB3A 03E7
+
+[SV SUIT 1 Stats Modifiers - All Additional Effects]
+800ACB7C 250A
+800ACB7E 480F
+800ACB80 0B0C
+800ACB82 490A
+800ACB84 0E0D
+300ACB86 0014
+
+[SV SUIT 1 Stats Modifiers - Max Base Attr. 1]
+300ACB6F 00FF
+
+[SV SUIT 1 Stats Modifiers - Max Base Attr. 2]
+300ACB70 00FF
+
+[SV SUIT 1 Stats Modifiers - Max Base Attr. 3]
+300ACB71 00FF
+
+[SV SUIT 1 Stats Modifiers - Max Plus Attr. 1]
+800ACB76 03E7
+
+[SV SUIT 1 Stats Modifiers - Max Plus Attr. 2]
+800ACB78 03E7
+
+[SV SUIT 1 Stats Modifiers - Max Plus Attr. 3]
+800ACB7A 03E7
+
+[SV SUIT 2 Stats Modifiers - All Additional Effects]
+800ACB9C 250A
+800ACB9E 480F
+800ACBA0 0B0C
+800ACBA2 490A
+800ACBA4 0E0D
+300ACBA6 0014
+
+[SV SUIT 2 Stats Modifiers - Max Base Attr. 1]
+300ACB8F 00FF
+
+[SV SUIT 2 Stats Modifiers - Max Base Attr. 2]
+300ACB90 00FF
+
+[SV SUIT 2 Stats Modifiers - Max Base Attr. 3]
+300ACB91 00FF
+
+[SV SUIT 2 Stats Modifiers - Max Plus Attr. 1]
+800ACB96 03E7
+
+[SV SUIT 2 Stats Modifiers - Max Plus Attr. 2]
+800ACB98 03E7
+
+[SV SUIT 2 Stats Modifiers - Max Plus Attr. 3]
+800ACB9A 03E7
+
+[SV VEST 1 Stats Modifiers - All Additional Effects]
+800ACAFC 250A
+800ACAFE 480F
+800ACB00 0B0C
+800ACB02 490A
+800ACB04 0E0D
+300ACB06 0014
+
+[SV VEST 1 Stats Modifiers - Max Base Attr. 1]
+300ACAEF 00FF
+
+[SV VEST 1 Stats Modifiers - Max Base Attr. 2]
+300ACAF0 00FF
+
+[SV VEST 1 Stats Modifiers - Max Base Attr. 3]
+300ACAF1 00FF
+
+[SV VEST 1 Stats Modifiers - Max Plus Attr. 1]
+800ACAF6 03E7
+
+[SV VEST 1 Stats Modifiers - Max Plus Attr. 2]
+800ACAF8 03E7
+
+[SV VEST 1 Stats Modifiers - Max Plus Attr. 3]
+800ACAFA 03E7
+
+[SV VEST 2 Stats Modifiers - All Additional Effects]
+800ACB1C 250A
+800ACB1E 480F
+800ACB20 0B0C
+800ACB22 490A
+800ACB24 0E0D
+300ACB26 0014
+
+[SV VEST 2 Stats Modifiers - Max Base Attr. 1]
+300ACB0F 00FF
+
+[SV VEST 2 Stats Modifiers - Max Base Attr. 2]
+300ACB10 00FF
+
+[SV VEST 2 Stats Modifiers - Max Base Attr. 3]
+300ACB11 00FF
+
+[SV VEST 2 Stats Modifiers - Max Plus Attr. 1]
+800ACB16 03E7
+
+[SV VEST 2 Stats Modifiers - Max Plus Attr. 2]
+800ACB18 03E7
+
+[SV VEST 2 Stats Modifiers - Max Plus Attr. 3]
+800ACB1A 03E7
+
+[THEATER KEY Stats Modifiers - All Additional Effects]
+800ACEFC 250A
+800ACEFE 480F
+800ACF00 0B0C
+800ACF02 490A
+800ACF04 0E0D
+300ACF06 0014
+
+[THEATER KEY Stats Modifiers - Max Base Attr. 1]
+300ACEEF 00FF
+
+[THEATER KEY Stats Modifiers - Max Base Attr. 2]
+300ACEF0 00FF
+
+[THEATER KEY Stats Modifiers - Max Base Attr. 3]
+300ACEF1 00FF
+
+[THEATER KEY Stats Modifiers - Max Plus Attr. 1]
+800ACEF6 03E7
+
+[THEATER KEY Stats Modifiers - Max Plus Attr. 2]
+800ACEF8 03E7
+
+[THEATER KEY Stats Modifiers - Max Plus Attr. 3]
+800ACEFA 03E7
+
+[TOOL KIT Stats Modifiers - All Additional Effects]
+800ABC9C 250A
+800ABC9E 480F
+800ABCA0 0B0C
+800ABCA2 490A
+800ABCA4 0E0D
+300ABCA6 0014
+
+[TOOL KIT Stats Modifiers - Max Base Attr. 1]
+300ABC8F 00FF
+
+[TOOL KIT Stats Modifiers - Max Base Attr. 2]
+300ABC90 00FF
+
+[TOOL KIT Stats Modifiers - Max Base Attr. 3]
+300ABC91 00FF
+
+[TOOL KIT Stats Modifiers - Max Plus Attr. 1]
+800ABC96 03E7
+
+[TOOL KIT Stats Modifiers - Max Plus Attr. 2]
+800ABC98 03E7
+
+[TOOL KIT Stats Modifiers - Max Plus Attr. 3]
+800ABC9A 03E7
+
+[TOOL Stats Modifiers - All Additional Effects]
+800AB8BC 250A
+800AB8BE 480F
+800AB8C0 0B0C
+800AB8C2 490A
+800AB8C4 0E0D
+300AB8C6 0014
+
+[TOOL Stats Modifiers - Max Base Attr. 1]
+300AB8AF 00FF
+
+[TOOL Stats Modifiers - Max Base Attr. 2]
+300AB8B0 00FF
+
+[TOOL Stats Modifiers - Max Base Attr. 3]
+300AB8B1 00FF
+
+[TOOL Stats Modifiers - Max Plus Attr. 1]
+800AB8B6 03E7
+
+[TOOL Stats Modifiers - Max Plus Attr. 2]
+800AB8B8 03E7
+
+[TOOL Stats Modifiers - Max Plus Attr. 3]
+800AB8BA 03E7
+
+[TRADING CARD Stats Modifiers - All Additional Effects]
+800AB89C 250A
+800AB89E 480F
+800AB8A0 0B0C
+800AB8A2 490A
+800AB8A4 0E0D
+300AB8A6 0014
+
+[TRADING CARD Stats Modifiers - Max Base Attr. 1]
+300AB88F 00FF
+
+[TRADING CARD Stats Modifiers - Max Base Attr. 2]
+300AB890 00FF
+
+[TRADING CARD Stats Modifiers - Max Base Attr. 3]
+300AB891 00FF
+
+[TRADING CARD Stats Modifiers - Max Plus Attr. 1]
+800AB896 03E7
+
+[TRADING CARD Stats Modifiers - Max Plus Attr. 2]
+800AB898 03E7
+
+[TRADING CARD Stats Modifiers - Max Plus Attr. 3]
+800AB89A 03E7
+
+[TYPE 3 T CARD Stats Modifiers - All Additional Effects]
+800AD33C 250A
+800AD33E 480F
+800AD340 0B0C
+800AD342 490A
+800AD344 0E0D
+300AD346 0014
+
+[TYPE 3 T CARD Stats Modifiers - Max Base Attr. 1]
+300AD32F 00FF
+
+[TYPE 3 T CARD Stats Modifiers - Max Base Attr. 2]
+300AD330 00FF
+
+[TYPE 3 T CARD Stats Modifiers - Max Base Attr. 3]
+300AD331 00FF
+
+[TYPE 3 T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD336 03E7
+
+[TYPE 3 T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD338 03E7
+
+[TYPE 3 T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD33A 03E7
+
+[TYPE 38 T CARD Stats Modifiers - All Additional Effects]
+800AD31C 250A
+800AD31E 480F
+800AD320 0B0C
+800AD322 490A
+800AD324 0E0D
+300AD326 0014
+
+[TYPE 38 T CARD Stats Modifiers - Max Base Attr. 1]
+300AD30F 00FF
+
+[TYPE 38 T CARD Stats Modifiers - Max Base Attr. 2]
+300AD310 00FF
+
+[TYPE 38 T CARD Stats Modifiers - Max Base Attr. 3]
+300AD311 00FF
+
+[TYPE 38 T CARD Stats Modifiers - Max Plus Attr. 1]
+800AD316 03E7
+
+[TYPE 38 T CARD Stats Modifiers - Max Plus Attr. 2]
+800AD318 03E7
+
+[TYPE 38 T CARD Stats Modifiers - Max Plus Attr. 3]
+800AD31A 03E7
+
+[TYPE 64 Stats Modifiers - All Additional Effects]
+800AC5BC 250A
+800AC5BE 480F
+800AC5C0 0B0C
+800AC5C2 490A
+800AC5C4 0E0D
+300AC5C6 0014
+
+[TYPE 64 Stats Modifiers - Max Base Attr. 1]
+300AC5AF 00FF
+
+[TYPE 64 Stats Modifiers - Max Base Attr. 2]
+300AC5B0 00FF
+
+[TYPE 64 Stats Modifiers - Max Base Attr. 3]
+300AC5B1 00FF
+
+[TYPE 64 Stats Modifiers - Max Plus Attr. 1]
+800AC5B6 03E7
+
+[TYPE 64 Stats Modifiers - Max Plus Attr. 2]
+800AC5B8 03E7
+
+[TYPE 64 Stats Modifiers - Max Plus Attr. 3]
+800AC5BA 03E7
+
+[USP Stats Modifiers - All Additional Effects]
+800AC0BC 250A
+800AC0BE 480F
+800AC0C0 0B0C
+800AC0C2 490A
+800AC0C4 0E0D
+300AC0C6 0014
+
+[USP Stats Modifiers - Max Base Attr. 1]
+300AC0AF 00FF
+
+[USP Stats Modifiers - Max Base Attr. 2]
+300AC0B0 00FF
+
+[USP Stats Modifiers - Max Base Attr. 3]
+300AC0B1 00FF
+
+[USP Stats Modifiers - Max Plus Attr. 1]
+800AC0B6 03E7
+
+[USP Stats Modifiers - Max Plus Attr. 2]
+800AC0B8 03E7
+
+[USP Stats Modifiers - Max Plus Attr. 3]
+800AC0BA 03E7
+
+[USP-2 Stats Modifiers - All Additional Effects]
+800AC0DC 250A
+800AC0DE 480F
+800AC0E0 0B0C
+800AC0E2 490A
+800AC0E4 0E0D
+300AC0E6 0014
+
+[USP-2 Stats Modifiers - Max Base Attr. 1]
+300AC0CF 00FF
+
+[USP-2 Stats Modifiers - Max Base Attr. 2]
+300AC0D0 00FF
+
+[USP-2 Stats Modifiers - Max Base Attr. 3]
+300AC0D1 00FF
+
+[USP-2 Stats Modifiers - Max Plus Attr. 1]
+800AC0D6 03E7
+
+[USP-2 Stats Modifiers - Max Plus Attr. 2]
+800AC0D8 03E7
+
+[USP-2 Stats Modifiers - Max Plus Attr. 3]
+800AC0DA 03E7
+
+[USP-3 Stats Modifiers - All Additional Effects]
+800AC0FC 250A
+800AC0FE 480F
+800AC100 0B0C
+800AC102 490A
+800AC104 0E0D
+300AC106 0014
+
+[USP-3 Stats Modifiers - Max Base Attr. 1]
+300AC0EF 00FF
+
+[USP-3 Stats Modifiers - Max Base Attr. 2]
+300AC0F0 00FF
+
+[USP-3 Stats Modifiers - Max Base Attr. 3]
+300AC0F1 00FF
+
+[USP-3 Stats Modifiers - Max Plus Attr. 1]
+800AC0F6 03E7
+
+[USP-3 Stats Modifiers - Max Plus Attr. 2]
+800AC0F8 03E7
+
+[USP-3 Stats Modifiers - Max Plus Attr. 3]
+800AC0FA 03E7
+
+[USP-TU Stats Modifiers - All Additional Effects]
+800AC27C 250A
+800AC27E 480F
+800AC280 0B0C
+800AC282 490A
+800AC284 0E0D
+300AC286 0014
+
+[USP-TU Stats Modifiers - Max Base Attr. 1]
+300AC26F 00FF
+
+[USP-TU Stats Modifiers - Max Base Attr. 2]
+300AC270 00FF
+
+[USP-TU Stats Modifiers - Max Base Attr. 3]
+300AC271 00FF
+
+[USP-TU Stats Modifiers - Max Plus Attr. 1]
+800AC276 03E7
+
+[USP-TU Stats Modifiers - Max Plus Attr. 2]
+800AC278 03E7
+
+[USP-TU Stats Modifiers - Max Plus Attr. 3]
+800AC27A 03E7
+
+[WAREHOUSE KEY Stats Modifiers - All Additional Effects]
+800AD17C 250A
+800AD17E 480F
+800AD180 0B0C
+800AD182 490A
+800AD184 0E0D
+300AD186 0014
+
+[WAREHOUSE KEY Stats Modifiers - Max Base Attr. 1]
+300AD16F 00FF
+
+[WAREHOUSE KEY Stats Modifiers - Max Base Attr. 2]
+300AD170 00FF
+
+[WAREHOUSE KEY Stats Modifiers - Max Base Attr. 3]
+300AD171 00FF
+
+[WAREHOUSE KEY Stats Modifiers - Max Plus Attr. 1]
+800AD176 03E7
+
+[WAREHOUSE KEY Stats Modifiers - Max Plus Attr. 2]
+800AD178 03E7
+
+[WAREHOUSE KEY Stats Modifiers - Max Plus Attr. 3]
+800AD17A 03E7
+
+[WEAPON MEMO Stats Modifiers - All Additional Effects]
+800AD0FC 250A
+800AD0FE 480F
+800AD100 0B0C
+800AD102 490A
+800AD104 0E0D
+300AD106 0014
+
+[WEAPON MEMO Stats Modifiers - Max Base Attr. 1]
+300AD0EF 00FF
+
+[WEAPON MEMO Stats Modifiers - Max Base Attr. 2]
+300AD0F0 00FF
+
+[WEAPON MEMO Stats Modifiers - Max Base Attr. 3]
+300AD0F1 00FF
+
+[WEAPON MEMO Stats Modifiers - Max Plus Attr. 1]
+800AD0F6 03E7
+
+[WEAPON MEMO Stats Modifiers - Max Plus Attr. 2]
+800AD0F8 03E7
+
+[WEAPON MEMO Stats Modifiers - Max Plus Attr. 3]
+800AD0FA 03E7
+
+[XM177E2 Stats Modifiers - All Additional Effects]
+800AC5DC 250A
+800AC5DE 480F
+800AC5E0 0B0C
+800AC5E2 490A
+800AC5E4 0E0D
+300AC5E6 0014
+
+[XM177E2 Stats Modifiers - Max Base Attr. 1]
+300AC5CF 00FF
+
+[XM177E2 Stats Modifiers - Max Base Attr. 2]
+300AC5D0 00FF
+
+[XM177E2 Stats Modifiers - Max Base Attr. 3]
+300AC5D1 00FF
+
+[XM177E2 Stats Modifiers - Max Plus Attr. 1]
+800AC5D6 03E7
+
+[XM177E2 Stats Modifiers - Max Plus Attr. 2]
+800AC5D8 03E7
+
+[XM177E2 Stats Modifiers - Max Plus Attr. 3]
+800AC5DA 03E7
+
+[ZOO KEY Stats Modifiers - All Additional Effects]
+800ACF3C 250A
+800ACF3E 480F
+800ACF40 0B0C
+800ACF42 490A
+800ACF44 0E0D
+300ACF46 0014
+
+[ZOO KEY Stats Modifiers - Max Base Attr. 1]
+300ACF2F 00FF
+
+[ZOO KEY Stats Modifiers - Max Base Attr. 2]
+300ACF30 00FF
+
+[ZOO KEY Stats Modifiers - Max Base Attr. 3]
+300ACF31 00FF
+
+[ZOO KEY Stats Modifiers - Max Plus Attr. 1]
+800ACF36 03E7
+
+[ZOO KEY Stats Modifiers - Max Plus Attr. 2]
+800ACF38 03E7
+
+[ZOO KEY Stats Modifiers - Max Plus Attr. 3]
+800ACF3A 03E7

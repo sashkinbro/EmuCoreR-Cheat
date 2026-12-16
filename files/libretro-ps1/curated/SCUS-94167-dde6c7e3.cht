@@ -1,0 +1,36 @@
+# Jet Moto 2 (SCUS-94167)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jet%20Moto%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Start On Lap 3 - Blade]
+8016DDD8 0003
+
+[Start On Lap 3 - Bomber]
+801749B0 0003
+
+[Start On Lap 3 - Enigma]
+80175918 0003
+
+[Start On Lap 3 - Gadget]
+80171B78 0003
+
+[Start On Lap 3 - Li'l Dave]
+8016BF08 0003
+
+[Start On Lap 3 - Steele]
+80172AE0 0003
+
+[Start On Lap 3 - Technician]
+8016ED40 0003
+
+[Start On Lap 3 - The Hun]
+80173A48 0003
+
+[Start On Lap 3 - Vampeera]
+80170C10 0003
+
+[Start On Lap 3 - Wild Ride]
+8016CE70 0003

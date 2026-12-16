@@ -1,0 +1,121 @@
+# Alien Resurrection (SLUS-00633)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alien%20Resurrection%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Brighter Screen]
+30092A94 00C0
+30092A98 00C0
+30092A9C 00C0
+
+[Can Look Straight Up And Down]
+8006099C FC17
+800609B0 FC17
+80060994 03E8
+800609A0 03E8
+
+[Cheat Menu Enabled]
+30096BE0 0001
+
+[Enable Research Menu]
+30096BDF 0001
+
+[Facehugger Disappears As Soon As It Facehugs You (ASM)]
+80060DF0 2400
+
+[Facehugger No Animation When Facehugged (ASM)]
+80060EBE 2400
+
+[Flashlight Energy Never Decreases (ASM)]
+800626F2 2400
+
+[Full Brightness]
+30092A94 00FF
+30092A98 00FF
+30092A9C 00FF
+
+[Getting Facehugged Causes Game Over (ASM)]
+80060E62 2400
+
+[Getting Facehugged Cutscene Ends Immediately (ASM)]
+80060E8A 2400
+
+[Getting Facehugged Cutscene Ends Sooner (ASM)]
+80060E5C 2400
+
+[Have Motion Tracker]
+3011BD06 0001
+
+[Hold R2 + Circle To Moon Jump]
+E00BDB93 00DD
+8010D520 8000
+E00BDB93 00DD
+8010D522 0000
+E00BDB93 00DD
+3010D649 0000
+E00BDB93 00D5
+8010D522 8000
+E00BDB93 00D5
+8010D522 0000
+E00BDB93 00D5
+3010D649 0000
+
+[Hold R2 + X To Moon Jump]
+E00BDB93 00BD
+8010D520 8000
+E00BDB93 00BD
+8010D522 0000
+E00BDB93 00BD
+3010D649 0001
+E00BDB93 00B5
+8010D522 8000
+E00BDB93 00B5
+8010D522 0000
+E00BDB93 00B5
+3010D649 0001
+
+[Infinite Ammo (All Weapons)]
+50000802 0000
+8011BCC4 0064
+
+[Infinite Ammo In Clip - All Weapons (ASM)]
+80062A92 2400
+
+[Infinite Chestburster Timer]
+8010D62A 0E10
+
+[Infinite Flashlight (Alt)]
+8011BCFC 04B2
+
+[Infinite Health (Alternate)]
+8010D620 7FFF
+
+[Infinite Oxygen (Underwater Levels)]
+8010D62C 0A8C
+
+[Play On Hidden 'Deadly' Difficulty]
+30096BC0 0003
+
+[Press R2 + Select To Teleport To Cutscene Room At Beginning Of Docking Bay Level]
+D00BDB92 FDFE
+8013C366 0000
+D00BDB92 FDFE
+8010D508 1000
+D00BDB92 FDFE
+8010D50A 008F
+D00BDB92 FDFE
+8010D50C 0F80
+D00BDB92 FDFE
+8010D50E 001B
+D00BDB92 FDFE
+8010D510 5000
+D00BDB92 FDFE
+8010D512 003D
+
+[Research Enabled]
+3009BBDF 0001
+
+[Screen Doesn't Fade To Black After Death]
+300A45D1 0010

@@ -1,0 +1,52 @@
+# Capcom vs. SNK - Millennium Fight 2000 Pro (SLPM-87053)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Capcom%20vs.%20SNK%20-%20Millennium%20Fight%202000%20Pro%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[(M) Mod-Chip Protection Bypass]
+C1000000 0000
+D0033C56 1040
+80033C56 1000
+
+[Inf. HP (P1)]
+8006D398 5000
+
+[Inf. HP (P2)]
+8006E358 5000
+
+[Inf. Match Time]
+8006CFD4 0063
+8006CFD6 003A
+
+[Inf. Purchase Points]
+D0085C00 0000
+80085BEE 270F
+
+[Max G-Points (P1)]
+8006D6AC 86A0
+8006D6AE 0001
+
+[Max G-Points (P2)]
+8006E66C 86A0
+8006E66E 0001
+
+[Max Power Gauge (P1)]
+8006D44C 9000
+
+[Max Power Gauge (P2)]
+8006E40C 9000
+
+[Mid-Air Moves (P1)]
+8006D3E4 0000
+
+[Mid-Air Moves (P2)]
+8006E3A4 0000
+
+[Unlock All Extras]
+3006F1A1 00FF
+3006F1A3 00FF
+8006F1A8 FFFF
+8006F1AA FFFF
+3006F1AC 0007

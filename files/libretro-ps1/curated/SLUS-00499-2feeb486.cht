@@ -1,0 +1,45 @@
+# C - The Contra Adventure (SLUS-00499)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/C%20-%20The%20Contra%20Adventure%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Invincibility (No Hit) {All Levels}]
+D010A75A 1040
+8010A75A 1000
+D010375A 1040
+8010375A 1000
+D01040EA 1040
+801040EA 1000
+D0105BF6 1040
+80105BF6 1000
+D00FC9FE 1040
+800FC9FE 1000
+D0115192 1051
+80115192 1000
+D012C976 1840
+8012C976 1000
+D0013F72 1040
+80013F72 1000
+D005A41E 1051
+8005A41E 1000
+D005A25A 1040
+8005A25A 1000
+
+[3D and Overhead Levels - Infinite Smart Bombs On Pick-Up]
+D00EB51A 0001
+800EB51A 0002
+
+[3D and Overhead Levels - Invincible]
+800B8100 0025
+
+[3D and Overhead Levels - Moon Jump]
+D00EBF38 0040
+800B80B4 B000
+
+[Side Scroll Levels - Invincible]
+80118AD4 0055
+
+[Side Scroll Levels - Moon Jump]
+800CC6FC 5080

@@ -1,0 +1,136 @@
+# Gran Turismo 2 (SCPS-10116, SCPS-45457, SCPS-91326)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gran%20Turismo%202%20%28Japan%2C%20Asia%29%20%28Disc%201%29%20%28Arcade%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Freeze Time]
+80046EB4 0000
+
+[Hold L3/LS for Low Gravity (ASM)]
+8004440A 1040
+D01C9BFA FFFD
+8004440A 2400
+D01C9BFA BFFD
+8004440A 2400
+
+[Low-Rider (ASM)]
+D00442D2 1440
+800442D2 2400
+
+[Max Speed (Up+X)]
+D01C9C0A BFEF
+800AA4EA 0040
+
+[Start On Lap 2 (Arcade Mode)]
+D00AA4AC 0000
+800AA4AC 0002
+
+[Start On Lap 2 (Simulation Mode)]
+D00AA4BC 0000
+800AA4BC 0002
+
+[All License - 1 Billion Dollars (Insert Dr. Evil Impersonation Here)]
+801D19C8 9680
+801D19CA 0098
+
+[All License - A]
+801CCAF8 0400
+801CCB9C 0400
+801CCC40 0400
+801CCCE4 0400
+801CCD88 0400
+801CCE2C 0400
+801CCED0 0400
+801CCF74 0400
+801CD018 0400
+801CD0BC 0400
+
+[All License - B]
+801CD160 0400
+801CD204 0400
+801CD2A8 0400
+801CD34C 0400
+801CD3F0 0400
+801CD494 0400
+801CD538 0400
+801CD5DC 0400
+801CD680 0400
+801CD724 0400
+
+[All License - I-A]
+801CB7C0 0400
+801CB864 0400
+801CB908 0400
+801CB9AC 0400
+801CBA50 0400
+801CBAF4 0400
+801CBB98 0400
+801CBC3C 0400
+801CBCE0 0400
+801CBD84 0400
+
+[All License - I-B]
+801CBE28 0400
+801CBECC 0400
+801CBF70 0400
+801CC014 0400
+801CC0B8 0400
+801CC15C 0400
+801CC200 0400
+801CC2A4 0400
+801CC348 0400
+801CC3EC 0400
+
+[All License - I-C]
+801CC490 0400
+801CC534 0400
+801CC5D8 0400
+801CC67C 0400
+801CC720 0400
+801CC7C4 0400
+801CC868 0400
+801CC90C 0400
+801CC9B0 0400
+801CCA54 0400
+
+[All License - Max PS]
+801C30AC 03E7
+801CDA50 03E7
+
+[All License - S]
+801CB158 0400
+801CB1FC 0400
+801CB2A0 0400
+801CB344 0400
+801CB3E8 0400
+801CB48C 0400
+801CB530 0400
+801CB5D4 0400
+801CB678 0400
+801CB71C 0400
+
+[All License - Stop Race Timer]
+8002F854 0000
+80046EB4 0000
+
+[Shorten The Races At Endurance Race - Start On Lap 37 - 100miles Race (Press Triangle + Select)]
+D01C9C0A EFFE
+800AA4BC 0025
+
+[Shorten The Races At Endurance Race - Start On Lap 47 - 200km Race (Press Square + Select)]
+D01C9C0A 7FFE
+800AA4BC 002E
+
+[Shorten The Races At Endurance Race - Start On Lap 57 - 300km Race (Press X + Select)]
+D01C9C0A BFFE
+800AA4BC 0039
+
+[Shorten The Races At Endurance Race - Start On Lap 87 - 200miles Race (Press O + Select)]
+D01C9C0A DFFE
+800AA4BC 0057
+
+[Shorten The Races At Endurance Race - Start On Lap 97 - 2hrs Race (Press O + Triangle)]
+D01C9C0A CFFF
+800AA4BC 0061

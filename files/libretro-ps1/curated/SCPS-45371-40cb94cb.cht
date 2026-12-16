@@ -1,0 +1,37 @@
+# Chocobo no Fushigi na Dungeon 2 (SCPS-45371, SLPS-01771)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Chocobo%20no%20Fushigi%20na%20Dungeon%202%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1 Fight Level Magic Up]
+8010336E 0000
+80103370 0000
+80103372 0000
+
+[1 Fight Level Up]
+80101A2E 0000
+
+[Alway's 100%]
+80103306 6464
+
+[Have Item Show Map]
+3010392B 0046
+3010392D 0003
+3010392F 0003
+
+[Infinite Money]
+80103300 967F
+80103302 0098
+
+[Max Chocobo & Partner HP]
+80101A10 03E7
+80101A2C 03E7
+80101B9C 03E7
+80101BB8 03E7
+
+[Max Status]
+80104946 0063
+80104948 0063
+8010494A 0063

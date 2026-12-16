@@ -1,0 +1,46 @@
+# Apocalypse (SLUS-00373)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Apocalypse%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[All Weapons / Infinite Ammo]
+300FF9A0 0001
+
+[Debug Mode]
+300FF9C4 0001
+
+[Hide Weapon & Health Meter]
+300FF9AC 0000
+
+[Infinite Energy]
+8005E2CC 0000
+8005E2CE 0000
+
+[Infinite Lives (Alt)]
+300FF9A8 0001
+
+[Infinite Smart Bombs (Alt)]
+8005D7B0 0009
+8005D7B2 2402
+8005D818 0009
+8005D81A 2402
+
+[Invincible]
+300FF9A4 0001
+
+[Level Select]
+300FF9C0 0001
+
+[Moon jump + no fall damage 'ASM']
+D006175E 1040
+8006175E 1000
+D005FB1E 1040
+8005FB1E 1000
+
+[Walk Through Walls L3/R3 On/Off]
+E00EC3F2 00FD
+8007BCCE 2400
+E00EC3F2 00FB
+8007BCCE 0C02

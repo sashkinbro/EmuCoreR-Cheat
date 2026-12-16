@@ -1,0 +1,22 @@
+# South Park - Chef's Luv Shack (SLUS-00997)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/South%20Park%20-%20Chef%27s%20Luv%20Shack%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 Max Score]
+801052C8 FFFF
+
+[P2 Max Score]
+801052CC FFFF
+
+[P3 Max Score]
+801052D0 FFFF
+
+[P4 Max Score]
+801052D4 FFFF
+
+[Player 1 has 999999 points]
+801052C8 423F
+801052CA 000F

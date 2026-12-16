@@ -1,0 +1,238 @@
+# SimTheme Park (SLUS-01069)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/SimTheme%20Park%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Start/Stop Date (Press L1+R2 To Start & L1+R1 To Stop)]
+D0109C36 F9FF
+80066E78 000C
+D0109C36 F9FF
+80066E7A AE04
+D0109C36 F3FF
+80066E7A 2400
+
+[Max/Infinite Money (Practice Park)]
+801D565C FFFF
+801D565E 0FFF
+
+[Halloween - Ghost World - Infinite/Max Cash]
+801D1944 FFFF
+801D1946 0FFF
+
+[Halloween - Ghost World - Park Is Open (Cheat Device 2.2 Or Higher Needed!)]
+D01ED9C6 0001
+111ED9C6 0001
+
+[Halloween - Ghost World - Quick Research - Features]
+D01D18FE 0000
+801D18FE FFFF
+
+[Halloween - Ghost World - Quick Research - Rides]
+D01D18AA 0000
+801D18AA FFFF
+
+[Halloween - Ghost World - Quick Research - Shops]
+D01D18C6 0000
+801D18C6 FFFF
+
+[Halloween - Ghost World - Quick Research - Sideshows]
+D01D18E2 0000
+801D18E2 FFFF
+
+[Halloween - Ghost World - Quick Research - Upgrades]
+D01D191A 0000
+801D191A FFFF
+
+[Halloween World - Realm of Terror - Infinite/Max Cash]
+801D19E0 FFFF
+801D19E2 0FFF
+
+[Halloween World - Realm of Terror - Park Is Open (Cheat Device 2.2 Or Higher Needed!)]
+D01ED9AA 0001
+111ED9AA 0001
+
+[Halloween World - Realm of Terror - Quick Research - Features]
+D01D199A 0000
+801D199A FFFF
+
+[Halloween World - Realm of Terror - Quick Research - Rides]
+D01D1946 0000
+801D1946 FFFF
+
+[Halloween World - Realm of Terror - Quick Research - Shops]
+D01D1962 0000
+801D1962 FFFF
+
+[Halloween World - Realm of Terror - Quick Research - Sideshows]
+D01D197E 0000
+801D197E FFFF
+
+[Halloween World - Realm of Terror - Quick Research - Upgrades]
+D01D19B6 0000
+801D19B6 FFFF
+
+[Lost Kingdom - Prehistoric World - Max/Infinite Money]
+801D56B8 FFFF
+801D56BA 0FFF
+
+[Lost Kingdom - Prehistoric World - Park Is Open (Cheat Device 2.2 Or Higher Needed!)]
+D01ED972 0001
+111ED972 0001
+
+[Lost Kingdom - Prehistoric World - Quick Research - Features]
+D01D5672 0000
+801D5672 00FF
+
+[Lost Kingdom - Prehistoric World - Quick Research - Rides]
+D01D561E 0000
+801D561E 00FF
+
+[Lost Kingdom - Prehistoric World - Quick Research - Shops]
+D01D563A 0000
+801D563A 00FF
+
+[Lost Kingdom - Prehistoric World - Quick Research - Sideshows]
+D01D5656 0000
+801D5656 00FF
+
+[Lost Kingdom - Prehistoric World - Quick Research - Upgrades]
+D01D568E 0000
+801D568E 00FF
+
+[Lost Kingdom - The Park Time Forgot - Infinite/Max Cash]
+801D5684 FFFF
+801D5686 0FFF
+
+[Lost Kingdom - The Park Time Forgot - Park Is Open (Cheat Device 2.2 Or Higher Needed!)]
+D01ED98E 0001
+111ED98E 0001
+
+[Lost Kingdom - The Park Time Forgot - Quick Research - Features]
+D01D563E 0000
+801D563E FFFF
+
+[Lost Kingdom - The Park Time Forgot - Quick Research - Rides]
+D01D55EA 0000
+801D55EA FFFF
+
+[Lost Kingdom - The Park Time Forgot - Quick Research - Shops]
+D01D5606 0000
+801D5606 FFFF
+
+[Lost Kingdom - The Park Time Forgot - Quick Research - Sideshows]
+D01D5622 0000
+801D5622 FFFF
+
+[Lost Kingdom - The Park Time Forgot - Quick Research - Upgrades]
+D01D565A 0000
+801D565A FFFF
+
+[Space Zone - Star Park - Infinite/Max Cash]
+801D2360 FFFF
+801D2362 0FFF
+
+[Space Zone - Star Park - Quick Research - Features]
+D01D231A 0000
+801D231A FFFF
+
+[Space Zone - Star Park - Quick Research - Rides]
+D01D22C6 0000
+801D22C6 FFFF
+
+[Space Zone - Star Park - Quick Research - Shops]
+D01D22E2 0000
+801D22E2 FFFF
+
+[Space Zone - Star Park - Quick Research - Sideshows]
+D01D22FE 0000
+801D22FE FFFF
+
+[Space Zone - Star Park - Quick Research - Upgrades]
+D01D2336 0000
+801D2336 FFFF
+
+[Space Zone - The Final Frontier - Infinite/Max Cash]
+801D2540 FFFF
+801D2542 0FFF
+
+[Space Zone - The Final Frontier - Park Is Open (Cheat Device 2.2 Or Higher Needed!)]
+D01EDA36 0001
+111EDA36 0001
+
+[Space Zone - The Final Frontier - Quick Research - Features]
+D01D24FA 0000
+801D24FA FFFF
+
+[Space Zone - The Final Frontier - Quick Research - Rides]
+D01D24A6 0000
+801D24A6 FFFF
+
+[Space Zone - The Final Frontier - Quick Research - Shops]
+D01D24C2 0000
+801D24C2 FFFF
+
+[Space Zone - The Final Frontier - Quick Research - Sideshows]
+D01D24DE 0000
+801D24DE FFFF
+
+[Space Zone - The Final Frontier - Quick Research - Upgrades]
+D01D2516 0000
+801D2516 FFFF
+
+[Wonder Land - Land of Dreams - Infinite/Max Cash]
+801D2C18 FFFF
+801D2C1A 0FFF
+
+[Wonder Land - Land of Dreams - Park Is Open (Cheat Device 2.2 Or Higher Needed!)]
+D01ED9E2 0001
+111ED9E2 0001
+
+[Wonder Land - Land of Dreams - Quick Research - Features]
+D01D2BD2 0000
+801D2BD2 FFFF
+
+[Wonder Land - Land of Dreams - Quick Research - Rides]
+D01D2B7E 0000
+801D2B7E FFFF
+
+[Wonder Land - Land of Dreams - Quick Research - Shops]
+D01D2B9A 0000
+801D2B9A FFFF
+
+[Wonder Land - Land of Dreams - Quick Research - Sideshows]
+D01D2BB6 0000
+801D2BB6 FFFF
+
+[Wonder Land - Land of Dreams - Quick Research - Upgrades]
+D01D2BEE 0000
+801D2BEE FFFF
+
+[Wonderland - Enchanted Island - Infinite/Max Cash]
+801D2C3C FFFF
+801D2C3E 0FFF
+
+[Wonderland - Enchanted Island - Park Is Open (Cheat Device 2.2 Or Higher Needed!)]
+D01ED9FE 0001
+111ED9FE 0001
+
+[Wonderland - Enchanted Island - Quick Research - Features]
+D01D2BF6 0000
+801D2BF6 FFFF
+
+[Wonderland - Enchanted Island - Quick Research - Rides]
+D01D2BA2 0000
+801D2BA2 FFFF
+
+[Wonderland - Enchanted Island - Quick Research - Shops]
+D01D2BBE 0000
+801D2BBE FFFF
+
+[Wonderland - Enchanted Island - Quick Research - Sideshows]
+D01D2BDA 0000
+801D2BDA FFFF
+
+[Wonderland - Enchanted Island - Quick Research - Upgrades]
+D01D2C12 0000
+801D2C12 FFFF

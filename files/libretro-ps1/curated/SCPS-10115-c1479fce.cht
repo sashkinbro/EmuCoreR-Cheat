@@ -1,0 +1,22 @@
+# Alundra 2 - Mashinka no Nazo (SCPS-10115)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Alundra%202%20-%20Mashinka%20no%20Nazo%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On)]
+D004E91A 1040
+8004E91A 1000
+
+[Max Ep]
+80063ED4 03E7
+80063ED6 03E7
+
+[Max Hp]
+80063ED0 03E7
+80063ED2 03E7
+
+[Max Money]
+80063EC4 423F
+80063EC6 000F

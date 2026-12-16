@@ -1,0 +1,48 @@
+# Warpath - Jurassic Park (SLUS-00976)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Warpath%20-%20Jurassic%20Park%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 can't win]
+300313A7 0001
+
+[P1 only needs 1 win (ROM-Version 2.2 or higher required)]
+E00313A7 0000
+300313A7 0001
+
+[P1 Quick Win (Alt)]
+8006144C 0003
+8006144E 1480
+8006145A 3C00
+
+[P1+P2 Infinite health]
+8006145A 3C00
+
+[P2 can't win]
+300313A8 0001
+
+[P2 only needs 1 win (ROM-Version 2.2 or higher required)]
+E00313A8 0000
+300313A8 0001
+
+[P2 Quick Win (Alt)]
+8006144C 0003
+8006144E 1880
+8006145A 3C00
+
+[Start on Final Stage (Alt)]
+800313B6 0008
+
+[Unlock all Extra Modes]
+3003143F 0001
+
+[PAL2NTSC]
+8001ECF2 3C00
+
+[Y-Screen adjusting with Select+Up/Select+Down (ROM-Version 2.2 or higher required)]
+E007DC49 0041
+2002697C 0001
+E007DC49 0011
+2102697C 0001

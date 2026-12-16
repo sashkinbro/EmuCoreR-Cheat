@@ -1,0 +1,17 @@
+# Jumping Flash! (SCPS-10022)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Jumping%20Flash%21%20%28Japan%29%20%28Europe-ban%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Lives]
+80106BD8 0003
+
+[Infinite Time]
+80103BA8 8C2C
+
+[Unlock All Extras]
+C1000000 0000
+300140E2 0024
+300140E9 0003

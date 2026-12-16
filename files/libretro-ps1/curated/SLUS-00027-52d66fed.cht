@@ -1,0 +1,125 @@
+# Blood Omen - Legacy of Kain (SLUS-00027)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Blood%20Omen%20-%20Legacy%20of%20Kain%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+['Inspire Hate' Spell Effect Always Active]
+300A8494 00FF
+
+['Light' Spell Effect Always Active]
+300A7D74 00FF
+
+['Repel' Spell Effect Always Active]
+300A7D0E 00FF
+50000301 0000
+301E251C 00FF
+
+[All Enemies Don't Attack (Press L1+O To Enable, L1+Square To Disable To Make Them Despawn)]
+E00A83C4 0024
+80036ECE 1000
+E00A83C4 0084
+80036ECE 1040
+
+[Enemies Invulnerable To Melee (Press L1+Triangle To Enable, L1+X To Disable)]
+E00A83C4 0014
+8002B5FA 2400
+E00A83C4 0044
+8002B5FA 1082
+
+[God Mode]
+80025250 2400
+80029A0A 2400
+80029C5C 2400
+80030A3A 1400
+8003D956 1000
+8003DA06 1000
+301CAB08 0000
+
+[Hardcore Mode (1 HP)]
+8003A0F6 2405
+
+[Immune To Rain]
+8003D956 1000
+80030A3A 1400
+
+[Immune To Snow]
+8003DA06 1000
+
+[Invisible Enemies]
+80021E4E 1000
+80021C8E 1000
+
+[Magic Refills Full Meter]
+80013F64 007F
+
+[Never Rainy/Snowy]
+8003D6B6 2400
+
+[No Energy Orbs In Mentalist Boss Fight]
+D004467E 1462
+8004467E 1000
+
+[No Push Back When Hit]
+301CAB08 0000
+
+[Refill Health Instead of Losing it]
+8001366C 0900
+8001366E 2402
+
+[Health Doesn't Decrease Over Time]
+8001366E 2400
+
+[Infinite Health Against Anything]
+8003A7E6 2400
+
+[Infinite Health To Melee Enemies]
+800307F6 2400
+
+[Infinite Health To Ranged Weapon Enemies]
+8004DA92 2400
+
+[Infinite Health to Spike Damage]
+80028B52 2400
+
+[Infinite Health to Water Damage]
+8002A3DE 2400
+
+[Enable Form Modifier Codes (Must be on With All Form Modifier Codes)]
+300A84CA 0001
+
+[Enable Item Modifier Codes (Must Be On With All Item Modifiers)]
+300A84C9 0001
+300E868A 0008
+
+[Enable Spell Modifier Codes (Must be on With All Spell Modifier Codes)]
+300A84C8 0001
+300E868C 000D
+
+[Enable Weapon/Armor Modifier Codes (Must Be On With All Weapon/Armor Modifier Codes)]
+300A84C9 0001
+300E868B 000A
+
+[Infinite Item Usage]
+800430A6 2400
+
+[Start A New Game For Level Select (GS 2.2 Or Higher Needed!)]
+D0011CA0 3130
+D01CAA86 06D0
+801CAA86 0608
+D0011CA0 3130
+D01CAA8A 08F0
+801CAA8A 0940
+
+[Stop Sundial At Night]
+800A7E6C 0930
+
+[View All Video's (Dark Diary)]
+300A7EBC 0001
+
+[Walk Thru Walls]
+80029A82 2400
+80029A92 2400
+80029A9A 2400
+80029AAA 2400

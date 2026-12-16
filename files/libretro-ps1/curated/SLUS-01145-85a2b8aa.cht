@@ -1,0 +1,21 @@
+# Looney Tunes Racing (SLUS-01145)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Looney%20Tunes%20Racing%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[CPU 1 Character Modifier]
+30098730 0000
+
+[CPU 2 Character Modifier]
+30098728 0000
+
+[CPU 3 Character Modifier]
+30098734 0000
+
+[CPU 4 Character Modifier]
+3009872C 0000
+
+[CPU 5 Character Modifier]
+30098724 0000

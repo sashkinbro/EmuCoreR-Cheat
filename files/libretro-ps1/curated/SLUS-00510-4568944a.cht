@@ -1,0 +1,21 @@
+# Vigilante 8 (SLUS-00510)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Vigilante%208%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alternate Weapons (Use These Codes If The Above Don't Work) - Infinite 99 Cannon]
+80116BD4 0063
+
+[Alternate Weapons (Use These Codes If The Above Don't Work) - Infinite 99 Heat Seeker]
+800A4FB4 0063
+
+[Alternate Weapons (Use These Codes If The Above Don't Work) - Infinite 99 Landmines]
+801ADA54 0063
+
+[Alternate Weapons (Use These Codes If The Above Don't Work) - Infinite 99 Missiles]
+8015510C 0063
+
+[Alternate Weapons (Use These Codes If The Above Don't Work) - Infinite 99 Tube Cannon]
+80153724 0063

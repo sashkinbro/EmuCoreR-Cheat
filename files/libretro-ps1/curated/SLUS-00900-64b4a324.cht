@@ -1,0 +1,3519 @@
+# Final Fantasy Anthology - Final Fantasy VI (SLUS-00900)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20Anthology%20-%20Final%20Fantasy%20VI%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Attack Gauge Always Maxed Out]
+80020020 0000
+
+[Enable Summons while the GemBox is equipped]
+D006F348 EFF7
+80025AB8 0000
+
+[Fix Version 2]
+D4000000 0000
+2102E04C 0001
+D002E04C 00E0
+3002E04C 00F0
+
+[Fix version 1]
+D4000000 0001
+3002E04C 00E0
+D4000000 0002
+3002E04C 00F0
+
+[Full bonus menu]
+801E5000 0001
+
+[Infinite Esper Summons]
+D002E02C 0003
+80021F2E 0000
+
+[No waiting to attack]
+80020022 FFFF
+80020024 FFFF
+
+[Press R2 In Battle To Prevent Enemies From Using Magic]
+D002E006 0010
+80021C10 0000
+D002E006 0010
+80021C12 0000
+D002E006 0010
+80021C14 0000
+D002E006 0010
+80021C16 0000
+D002E006 0010
+80021C18 0000
+D002E006 0010
+80021C1A 0000
+
+[Press R2 In Battle To Prevent Enemies From Using Normal Attacks]
+D002E006 0010
+80021B70 0000
+D002E006 0010
+80021B72 0000
+D002E006 0010
+80021B74 0000
+D002E006 0010
+80021B76 0000
+D002E006 0010
+80021B78 0000
+D002E006 0010
+80021B7A 0000
+
+[Press R2 In Battle To Set Enemies Health To Zero]
+D002E006 0010
+80021BFC 0000
+D002E006 0010
+80021BFE 0000
+D002E006 0010
+80021C00 0000
+D002E006 0010
+80021C02 0000
+D002E006 0010
+80021C04 0000
+D002E006 0010
+80021C06 0000
+
+[Restore World Map, Everywhere Else, Riding On A Chococbo/Airship,etc]
+D002E006 0010
+800C007C 30AC
+D002E006 0010
+800C0160 35AE
+D002E006 0010
+800C01F4 524A
+D002E006 0010
+800C00DE 0846
+D002E006 0010
+800C0180 3802
+
+[After-Battle - Max Experience After One Battle]
+30020F35 007F
+80020F36 9896
+
+[After-Battle - Max GP]
+80020F3E 967F
+80020F40 0098
+
+[After-Battle - Receive 100 Magic Points]
+D002E0F0 0800
+8002E0FA 6400
+
+[Character Codes - Gogo - Max Exp]
+3002F7CD 00FF
+8002F7CE FFFF
+
+[Character Codes - Gogo - Max HP]
+3002F7C5 000F
+8002F7C6 FF27
+8002F7C8 FFFF
+
+[Character Codes - Gogo - Max MP]
+3002F7C9 000F
+8002F7CA FFE7
+3002F7CC 00FF
+
+[Character Codes - Gogo - Max Mag.Pwr]
+3002F7D9 00FF
+
+[Character Codes - Gogo - Max Speed]
+3002F7D7 00FF
+
+[Character Codes - Gogo - Max Stamina]
+3002F7D8 00FF
+
+[Character Codes - Gogo - Max Vigor]
+3002F7D6 00FF
+
+[Character Codes - Kefka - Max Exp]
+8002F83C FFFF
+3002F83E 00FF
+
+[Character Codes - Kefka - Max HP]
+8002F834 270F
+8002F836 FFFF
+
+[Character Codes - Kefka - Max MP]
+8002F838 03E7
+8002F83A FFFF
+
+[Character Codes - Kefka - Max Mag.Pwr]
+3002F848 00FF
+
+[Character Codes - Kefka - Max Speed]
+3002F846 00FF
+
+[Character Codes - Kefka - Max Stamina]
+3002F847 00FF
+
+[Character Codes - Kefka - Max Vigor]
+3002F845 00FF
+
+[Character Codes - Umaro - Max Exp]
+8002F7F2 FFFF
+3002F7F4 00FF
+
+[Character Codes - Umaro - Max HP]
+8002F7EA 270F
+8002F7EC FFFF
+
+[Character Codes - Umaro - Max MP]
+8002F7EE 03E7
+8002F7F0 FFFF
+
+[Character Codes - Umaro - Max Mag.Pwr]
+3002F7FE 00FF
+
+[Character Codes - Umaro - Max Speed]
+3002F7FC 00FF
+
+[Character Codes - Umaro - Max Stamina]
+3002F7FD 00FF
+
+[Character Codes - Umaro - Max Vigor]
+3002F7FB 00FF
+
+[Character Codes - Wedge & Banon - Max Exp]
+3002F817 00FF
+8002F818 FFFF
+
+[Character Codes - Wedge & Banon - Max HP]
+3002F80F 000F
+8002F810 FF27
+8002F812 FFFF
+
+[Character Codes - Wedge & Banon - Max MP]
+3002F813 000F
+8002F814 FFE7
+3002F816 00FF
+
+[Character Codes - Wedge & Banon - Max Mag.Pwr]
+3002F823 00FF
+
+[Character Codes - Wedge & Banon - Max Speed]
+3002F821 00FF
+
+[Character Codes - Wedge & Banon - Max Stamina]
+3002F822 00FF
+
+[Character Codes - Wedge & Banon - Max Vigor]
+3002F820 00FF
+
+[In-Battle - Enemy 1 One-Hit Kill (')]
+D102416E 0000
+80021BFC 0000
+
+[In-Battle - Enemy 2 One-Hit Kill (')]
+D102416E 0000
+80021BFE 0000
+
+[In-Battle - Enemy 3 One-Hit Kill (')]
+D102416E 0000
+80021C00 0000
+
+[In-Battle - Enemy 4 One-Hit Kill (')]
+D102416E 0000
+80021C02 0000
+
+[In-Battle - Enemy 5 One-Hit Kill (')]
+D102416E 0000
+80021C04 0000
+
+[In-Battle - Enemy 6 One-Hit Kill (')]
+D102416E 0000
+80021C06 0000
+
+[In-Battle - Infinite HP (All Positions)]
+D0170AF8 C700
+80170AFC 0007
+D0170AF8 C700
+80170AFE 2E21
+D0170AF8 C700
+80170B04 004C
+D0170AF8 C700
+80170B06 1420
+
+[In-Battle - Infinite Morph Time (Terra)]
+80021F30 FFFF
+80024172 FFFF
+
+[In-Battle - Max Sword Tech Meter (Cheat Device 2.2 or Higher Needed)]
+E0025B52 0000
+30025B52 00FF
+
+[Locke Scenario - Boy Moved From Infront of Stairs]
+8002EB9E 0050
+8002EBA0 C000
+
+[Locke Scenario - Secret Door Open In Figaro]
+8002F300 BB18
+8002F302 0080
+8002FEBE 0002
+
+[Magic Activators - Character 1 - Antidote]
+3002FAA0 00FF
+
+[Magic Activators - Character 1 - Beserk]
+3002FA8F 00FF
+
+[Magic Activators - Character 1 - Bio]
+3002FA76 00FF
+
+[Magic Activators - Character 1 - Bolt]
+3002FA70 00FF
+
+[Magic Activators - Character 1 - Bolt 2]
+3002FA75 00FF
+
+[Magic Activators - Character 1 - Bolt 3]
+3002FA79 00FF
+
+[Magic Activators - Character 1 - Break]
+3002FA7A 00FF
+
+[Magic Activators - Character 1 - Cure]
+3002FA9B 00FF
+
+[Magic Activators - Character 1 - Cure 2]
+3002FA9C 00FF
+
+[Magic Activators - Character 1 - Cure 3]
+3002FA9D 00FF
+
+[Magic Activators - Character 1 - Demi]
+3002FA7E 00FF
+
+[Magic Activators - Character 1 - Dispel]
+3002FA9A 00FF
+
+[Magic Activators - Character 1 - Doom]
+3002FA7B 00FF
+
+[Magic Activators - Character 1 - Drain]
+3002FA72 00FF
+
+[Magic Activators - Character 1 - Fire]
+3002FA6E 00FF
+
+[Magic Activators - Character 1 - Fire 2]
+3002FA73 00FF
+
+[Magic Activators - Character 1 - Fire 3]
+3002FA77 00FF
+
+[Magic Activators - Character 1 - Flare]
+3002FA7D 00FF
+
+[Magic Activators - Character 1 - Float]
+3002FA90 00FF
+
+[Magic Activators - Character 1 - Haste]
+3002FA8D 00FF
+
+[Magic Activators - Character 1 - Haste2]
+3002FA95 00FF
+
+[Magic Activators - Character 1 - Ice]
+3002FA6F 00FF
+
+[Magic Activators - Character 1 - Ice 2]
+3002FA74 00FF
+
+[Magic Activators - Character 1 - Ice 3]
+3002FA78 00FF
+
+[Magic Activators - Character 1 - Imp]
+3002FA91 00FF
+
+[Magic Activators - Character 1 - Life]
+3002FA9E 00FF
+
+[Magic Activators - Character 1 - Life 2]
+3002FA9F 00FF
+
+[Magic Activators - Character 1 - Life 3]
+3002FAA3 00FF
+
+[Magic Activators - Character 1 - Max Exp]
+3002F611 00FF
+8002F612 FFFF
+
+[Magic Activators - Character 1 - Max HP]
+3002F609 000F
+8002F60A FF27
+8002F60C FFFF
+
+[Magic Activators - Character 1 - Max MP]
+3002F60D 0003
+8002F60E FFE7
+3002F610 00FF
+
+[Magic Activators - Character 1 - Max Mag.Pwr]
+3002F61D 00FF
+
+[Magic Activators - Character 1 - Max Speed]
+3002F61B 00FF
+
+[Magic Activators - Character 1 - Max Stamina]
+3002F61C 00FF
+
+[Magic Activators - Character 1 - Max Vigor]
+3002F61A 00FF
+
+[Magic Activators - Character 1 - Merton]
+3002FA85 00FF
+
+[Magic Activators - Character 1 - Meteor]
+3002FA81 00FF
+
+[Magic Activators - Character 1 - Muddle]
+3002FA8C 00FF
+
+[Magic Activators - Character 1 - Mute]
+3002FA89 00FF
+
+[Magic Activators - Character 1 - Osmose]
+3002FA97 00FF
+
+[Magic Activators - Character 1 - Pearl]
+3002FA7C 00FF
+
+[Magic Activators - Character 1 - Poison]
+3002FA71 00FF
+
+[Magic Activators - Character 1 - Quake]
+3002FA83 00FF
+
+[Magic Activators - Character 1 - Quartr]
+3002FA7F 00FF
+
+[Magic Activators - Character 1 - Quick]
+3002FA99 00FF
+
+[Magic Activators - Character 1 - Rasp]
+3002FA88 00FF
+
+[Magic Activators - Character 1 - Reflect]
+3002FA92 00FF
+
+[Magic Activators - Character 1 - Regen]
+3002FAA2 00FF
+
+[Magic Activators - Character 1 - Remedy]
+3002FAA1 00FF
+
+[Magic Activators - Character 1 - Safe]
+3002FA8A 00FF
+
+[Magic Activators - Character 1 - Scan]
+3002FA86 00FF
+
+[Magic Activators - Character 1 - Shell]
+3002FA93 00FF
+
+[Magic Activators - Character 1 - Sleep]
+3002FA8B 00FF
+
+[Magic Activators - Character 1 - Slow]
+3002FA87 00FF
+
+[Magic Activators - Character 1 - Slow2]
+3002FA96 00FF
+
+[Magic Activators - Character 1 - Stop]
+3002FA8E 00FF
+
+[Magic Activators - Character 1 - Ultima]
+3002FA82 00FF
+
+[Magic Activators - Character 1 - Vanish]
+3002FA94 00FF
+
+[Magic Activators - Character 1 - W Wind]
+3002FA84 00FF
+
+[Magic Activators - Character 1 - Warp]
+3002FA98 00FF
+
+[Magic Activators - Character 1 - X-Zone]
+3002FA80 00FF
+
+[Magic Activators - Character 2 - Antidote]
+3002FAD6 00FF
+
+[Magic Activators - Character 2 - Beserk]
+3002FAC5 00FF
+
+[Magic Activators - Character 2 - Bio]
+3002FAAC 00FF
+
+[Magic Activators - Character 2 - Bolt]
+3002FAA6 00FF
+
+[Magic Activators - Character 2 - Bolt 2]
+3002FAAB 00FF
+
+[Magic Activators - Character 2 - Bolt 3]
+3002FAAF 00FF
+
+[Magic Activators - Character 2 - Break]
+3002FAB0 00FF
+
+[Magic Activators - Character 2 - Cure]
+3002FAD1 00FF
+
+[Magic Activators - Character 2 - Cure 2]
+3002FAD2 00FF
+
+[Magic Activators - Character 2 - Cure 3]
+3002FAD3 00FF
+
+[Magic Activators - Character 2 - Demi]
+3002FAB4 00FF
+
+[Magic Activators - Character 2 - Dispel]
+3002FAD0 00FF
+
+[Magic Activators - Character 2 - Doom]
+3002FAB1 00FF
+
+[Magic Activators - Character 2 - Drain]
+3002FAA8 00FF
+
+[Magic Activators - Character 2 - Fire]
+3002FAA4 00FF
+
+[Magic Activators - Character 2 - Fire 2]
+3002FAA9 00FF
+
+[Magic Activators - Character 2 - Fire 3]
+3002FAAD 00FF
+
+[Magic Activators - Character 2 - Flare]
+3002FAB3 00FF
+
+[Magic Activators - Character 2 - Float]
+3002FAC6 00FF
+
+[Magic Activators - Character 2 - Haste]
+3002FAC3 00FF
+
+[Magic Activators - Character 2 - Haste2]
+3002FACB 00FF
+
+[Magic Activators - Character 2 - Ice]
+3002FAA5 00FF
+
+[Magic Activators - Character 2 - Ice 2]
+3002FAAA 00FF
+
+[Magic Activators - Character 2 - Ice 3]
+3002FAAE 00FF
+
+[Magic Activators - Character 2 - Imp]
+3002FAC7 00FF
+
+[Magic Activators - Character 2 - Life]
+3002FAD4 00FF
+
+[Magic Activators - Character 2 - Life 2]
+3002FAD5 00FF
+
+[Magic Activators - Character 2 - Life 3]
+3002FAD9 00FF
+
+[Magic Activators - Character 2 - Max Exp]
+8002F636 FFFF
+3002F638 00FF
+
+[Magic Activators - Character 2 - Max HP]
+8002F62E 270F
+8002F630 FFFF
+
+[Magic Activators - Character 2 - Max MP]
+8002F632 03E7
+8002F634 FFFF
+
+[Magic Activators - Character 2 - Max Mag.Pwr]
+3002F642 00FF
+
+[Magic Activators - Character 2 - Max Speed]
+3002F640 00FF
+
+[Magic Activators - Character 2 - Max Stamina]
+3002F641 00FF
+
+[Magic Activators - Character 2 - Max Vigor]
+3002F63F 00FF
+
+[Magic Activators - Character 2 - Merton]
+3002FABB 00FF
+
+[Magic Activators - Character 2 - Meteor]
+3002FAB7 00FF
+
+[Magic Activators - Character 2 - Muddle]
+3002FAC2 00FF
+
+[Magic Activators - Character 2 - Mute]
+3002FABF 00FF
+
+[Magic Activators - Character 2 - Osmose]
+3002FACD 00FF
+
+[Magic Activators - Character 2 - Pearl]
+3002FAB2 00FF
+
+[Magic Activators - Character 2 - Poison]
+3002FAA7 00FF
+
+[Magic Activators - Character 2 - Quake]
+3002FAB9 00FF
+
+[Magic Activators - Character 2 - Quartr]
+3002FAB5 00FF
+
+[Magic Activators - Character 2 - Quick]
+3002FACF 00FF
+
+[Magic Activators - Character 2 - Rasp]
+3002FABE 00FF
+
+[Magic Activators - Character 2 - Reflect]
+3002FAC8 00FF
+
+[Magic Activators - Character 2 - Regen]
+3002FAD8 00FF
+
+[Magic Activators - Character 2 - Remedy]
+3002FAD7 00FF
+
+[Magic Activators - Character 2 - Safe]
+3002FAC0 00FF
+
+[Magic Activators - Character 2 - Scan]
+3002FABC 00FF
+
+[Magic Activators - Character 2 - Shell]
+3002FAC9 00FF
+
+[Magic Activators - Character 2 - Sleep]
+3002FAC1 00FF
+
+[Magic Activators - Character 2 - Slow]
+3002FABD 00FF
+
+[Magic Activators - Character 2 - Slow2]
+3002FACC 00FF
+
+[Magic Activators - Character 2 - Stop]
+3002FAC4 00FF
+
+[Magic Activators - Character 2 - Ultima]
+3002FAB8 00FF
+
+[Magic Activators - Character 2 - Vanish]
+3002FACA 00FF
+
+[Magic Activators - Character 2 - W Wind]
+3002FABA 00FF
+
+[Magic Activators - Character 2 - Warp]
+3002FACE 00FF
+
+[Magic Activators - Character 2 - X-Zone]
+3002FAB6 00FF
+
+[Magic Activators - Character 3 - Antidote]
+3002FB0C 00FF
+
+[Magic Activators - Character 3 - Beserk]
+3002FAFB 00FF
+
+[Magic Activators - Character 3 - Bio]
+3002FAE2 00FF
+
+[Magic Activators - Character 3 - Bolt]
+3002FADC 00FF
+
+[Magic Activators - Character 3 - Bolt 2]
+3002FAE1 00FF
+
+[Magic Activators - Character 3 - Bolt 3]
+3002FAE5 00FF
+
+[Magic Activators - Character 3 - Break]
+3002FAE6 00FF
+
+[Magic Activators - Character 3 - Cure]
+3002FB07 00FF
+
+[Magic Activators - Character 3 - Cure 2]
+3002FB08 00FF
+
+[Magic Activators - Character 3 - Cure 3]
+3002FB09 00FF
+
+[Magic Activators - Character 3 - Demi]
+3002FAEA 00FF
+
+[Magic Activators - Character 3 - Dispel]
+3002FB06 00FF
+
+[Magic Activators - Character 3 - Doom]
+3002FAE7 00FF
+
+[Magic Activators - Character 3 - Drain]
+3002FADE 00FF
+
+[Magic Activators - Character 3 - Fire]
+3002FADA 00FF
+
+[Magic Activators - Character 3 - Fire 2]
+3002FADF 00FF
+
+[Magic Activators - Character 3 - Fire 3]
+3002FAE3 00FF
+
+[Magic Activators - Character 3 - Flare]
+3002FAE9 00FF
+
+[Magic Activators - Character 3 - Float]
+3002FAFC 00FF
+
+[Magic Activators - Character 3 - Haste]
+3002FAF9 00FF
+
+[Magic Activators - Character 3 - Haste2]
+3002FB01 00FF
+
+[Magic Activators - Character 3 - Ice]
+3002FADB 00FF
+
+[Magic Activators - Character 3 - Ice 2]
+3002FAE0 00FF
+
+[Magic Activators - Character 3 - Ice 3]
+3002FAE4 00FF
+
+[Magic Activators - Character 3 - Imp]
+3002FAFD 00FF
+
+[Magic Activators - Character 3 - Life]
+3002FB0A 00FF
+
+[Magic Activators - Character 3 - Life 2]
+3002FB0B 00FF
+
+[Magic Activators - Character 3 - Life 3]
+3002FB0F 00FF
+
+[Magic Activators - Character 3 - Max Exp]
+3002F65B 00FF
+8002F65C FFFF
+
+[Magic Activators - Character 3 - Max HP]
+3002F653 000F
+8002F654 FF27
+8002F656 FFFF
+
+[Magic Activators - Character 3 - Max MP]
+3002F657 000F
+8002F658 FFE7
+3002F65A 00FF
+
+[Magic Activators - Character 3 - Max Mag.Pwr]
+3002F667 00FF
+
+[Magic Activators - Character 3 - Max Speed]
+3002F665 00FF
+
+[Magic Activators - Character 3 - Max Stamina]
+3002F666 00FF
+
+[Magic Activators - Character 3 - Max Vigor]
+3002F664 00FF
+
+[Magic Activators - Character 3 - Merton]
+3002FAF1 00FF
+
+[Magic Activators - Character 3 - Meteor]
+3002FAED 00FF
+
+[Magic Activators - Character 3 - Muddle]
+3002FAF8 00FF
+
+[Magic Activators - Character 3 - Mute]
+3002FAF5 00FF
+
+[Magic Activators - Character 3 - Osmose]
+3002FB03 00FF
+
+[Magic Activators - Character 3 - Pearl]
+3002FAE8 00FF
+
+[Magic Activators - Character 3 - Poison]
+3002FADD 00FF
+
+[Magic Activators - Character 3 - Quake]
+3002FAEF 00FF
+
+[Magic Activators - Character 3 - Quartr]
+3002FAEB 00FF
+
+[Magic Activators - Character 3 - Quick]
+3002FB05 00FF
+
+[Magic Activators - Character 3 - Rasp]
+3002FAF4 00FF
+
+[Magic Activators - Character 3 - Reflect]
+3002FAFE 00FF
+
+[Magic Activators - Character 3 - Regen]
+3002FB0E 00FF
+
+[Magic Activators - Character 3 - Remedy]
+3002FB0D 00FF
+
+[Magic Activators - Character 3 - Safe]
+3002FAF6 00FF
+
+[Magic Activators - Character 3 - Scan]
+3002FAF2 00FF
+
+[Magic Activators - Character 3 - Shell]
+3002FAFF 00FF
+
+[Magic Activators - Character 3 - Sleep]
+3002FAF7 00FF
+
+[Magic Activators - Character 3 - Slow]
+3002FAF3 00FF
+
+[Magic Activators - Character 3 - Slow2]
+3002FB02 00FF
+
+[Magic Activators - Character 3 - Stop]
+3002FAFA 00FF
+
+[Magic Activators - Character 3 - Ultima]
+3002FAEE 00FF
+
+[Magic Activators - Character 3 - Vanish]
+3002FB00 00FF
+
+[Magic Activators - Character 3 - W Wind]
+3002FAF0 00FF
+
+[Magic Activators - Character 3 - Warp]
+3002FB04 00FF
+
+[Magic Activators - Character 3 - X-Zone]
+3002FAEC 00FF
+
+[Magic Activators - Character 4 - Antidote]
+3002FB42 00FF
+
+[Magic Activators - Character 4 - Beserk]
+3002FB31 00FF
+
+[Magic Activators - Character 4 - Bio]
+3002FB18 00FF
+
+[Magic Activators - Character 4 - Bolt]
+3002FB12 00FF
+
+[Magic Activators - Character 4 - Bolt 2]
+3002FB17 00FF
+
+[Magic Activators - Character 4 - Bolt 3]
+3002FB1B 00FF
+
+[Magic Activators - Character 4 - Break]
+3002FB1C 00FF
+
+[Magic Activators - Character 4 - Cure]
+3002FB3D 00FF
+
+[Magic Activators - Character 4 - Cure 2]
+3002FB3E 00FF
+
+[Magic Activators - Character 4 - Cure 3]
+3002FB3F 00FF
+
+[Magic Activators - Character 4 - Demi]
+3002FB20 00FF
+
+[Magic Activators - Character 4 - Dispel]
+3002FB3C 00FF
+
+[Magic Activators - Character 4 - Doom]
+3002FB1D 00FF
+
+[Magic Activators - Character 4 - Drain]
+3002FB14 00FF
+
+[Magic Activators - Character 4 - Fire]
+3002FB10 00FF
+
+[Magic Activators - Character 4 - Fire 2]
+3002FB15 00FF
+
+[Magic Activators - Character 4 - Fire 3]
+3002FB19 00FF
+
+[Magic Activators - Character 4 - Flare]
+3002FB1F 00FF
+
+[Magic Activators - Character 4 - Float]
+3002FB32 00FF
+
+[Magic Activators - Character 4 - Haste]
+3002FB2F 00FF
+
+[Magic Activators - Character 4 - Haste2]
+3002FB37 00FF
+
+[Magic Activators - Character 4 - Ice]
+3002FB11 00FF
+
+[Magic Activators - Character 4 - Ice 2]
+3002FB16 00FF
+
+[Magic Activators - Character 4 - Ice 3]
+3002FB1A 00FF
+
+[Magic Activators - Character 4 - Imp]
+3002FB33 00FF
+
+[Magic Activators - Character 4 - Life]
+3002FB40 00FF
+
+[Magic Activators - Character 4 - Life 2]
+3002FB41 00FF
+
+[Magic Activators - Character 4 - Life 3]
+3002FB45 00FF
+
+[Magic Activators - Character 4 - Max Exp]
+8002F680 FFFF
+3002F682 00FF
+
+[Magic Activators - Character 4 - Max HP]
+8002F678 270F
+8002F67A FFFF
+
+[Magic Activators - Character 4 - Max MP]
+8002F67C 03E7
+8002F67E FFFF
+
+[Magic Activators - Character 4 - Max Mag.Pwr]
+3002F68C 00FF
+
+[Magic Activators - Character 4 - Max Speed]
+3002F68A 00FF
+
+[Magic Activators - Character 4 - Max Stamina]
+3002F68B 00FF
+
+[Magic Activators - Character 4 - Max Vigor]
+3002F689 00FF
+
+[Magic Activators - Character 4 - Merton]
+3002FB27 00FF
+
+[Magic Activators - Character 4 - Meteor]
+3002FB23 00FF
+
+[Magic Activators - Character 4 - Muddle]
+3002FB2E 00FF
+
+[Magic Activators - Character 4 - Mute]
+3002FB2B 00FF
+
+[Magic Activators - Character 4 - Osmose]
+3002FB39 00FF
+
+[Magic Activators - Character 4 - Pearl]
+3002FB1E 00FF
+
+[Magic Activators - Character 4 - Poison]
+3002FB13 00FF
+
+[Magic Activators - Character 4 - Quake]
+3002FB25 00FF
+
+[Magic Activators - Character 4 - Quartr]
+3002FB21 00FF
+
+[Magic Activators - Character 4 - Quick]
+3002FB3B 00FF
+
+[Magic Activators - Character 4 - Rasp]
+3002FB2A 00FF
+
+[Magic Activators - Character 4 - Reflect]
+3002FB34 00FF
+
+[Magic Activators - Character 4 - Regen]
+3002FB44 00FF
+
+[Magic Activators - Character 4 - Remedy]
+3002FB43 00FF
+
+[Magic Activators - Character 4 - Safe]
+3002FB2C 00FF
+
+[Magic Activators - Character 4 - Scan]
+3002FB28 00FF
+
+[Magic Activators - Character 4 - Shell]
+3002FB35 00FF
+
+[Magic Activators - Character 4 - Sleep]
+3002FB2D 00FF
+
+[Magic Activators - Character 4 - Slow]
+3002FB29 00FF
+
+[Magic Activators - Character 4 - Slow2]
+3002FB38 00FF
+
+[Magic Activators - Character 4 - Stop]
+3002FB30 00FF
+
+[Magic Activators - Character 4 - Ultima]
+3002FB24 00FF
+
+[Magic Activators - Character 4 - Vanish]
+3002FB36 00FF
+
+[Magic Activators - Character 4 - W Wind]
+3002FB26 00FF
+
+[Magic Activators - Character 4 - Warp]
+3002FB3A 00FF
+
+[Magic Activators - Character 4 - X-Zone]
+3002FB22 00FF
+
+[Magic Activators - Character 5 - Antidote]
+3002FB78 00FF
+
+[Magic Activators - Character 5 - Beserk]
+3002FB67 00FF
+
+[Magic Activators - Character 5 - Bio]
+3002FB4E 00FF
+
+[Magic Activators - Character 5 - Bolt]
+3002FB48 00FF
+
+[Magic Activators - Character 5 - Bolt 2]
+3002FB4D 00FF
+
+[Magic Activators - Character 5 - Bolt 3]
+3002FB51 00FF
+
+[Magic Activators - Character 5 - Break]
+3002FB52 00FF
+
+[Magic Activators - Character 5 - Cure]
+3002FB73 00FF
+
+[Magic Activators - Character 5 - Cure 2]
+3002FB74 00FF
+
+[Magic Activators - Character 5 - Cure 3]
+3002FB75 00FF
+
+[Magic Activators - Character 5 - Demi]
+3002FB56 00FF
+
+[Magic Activators - Character 5 - Dispel]
+3002FB72 00FF
+
+[Magic Activators - Character 5 - Doom]
+3002FB53 00FF
+
+[Magic Activators - Character 5 - Drain]
+3002FB4A 00FF
+
+[Magic Activators - Character 5 - Fire]
+3002FB46 00FF
+
+[Magic Activators - Character 5 - Fire 2]
+3002FB4B 00FF
+
+[Magic Activators - Character 5 - Fire 3]
+3002FB4F 00FF
+
+[Magic Activators - Character 5 - Flare]
+3002FB55 00FF
+
+[Magic Activators - Character 5 - Float]
+3002FB68 00FF
+
+[Magic Activators - Character 5 - Haste]
+3002FB65 00FF
+
+[Magic Activators - Character 5 - Haste2]
+3002FB6D 00FF
+
+[Magic Activators - Character 5 - Ice]
+3002FB47 00FF
+
+[Magic Activators - Character 5 - Ice 2]
+3002FB4C 00FF
+
+[Magic Activators - Character 5 - Ice 3]
+3002FB50 00FF
+
+[Magic Activators - Character 5 - Imp]
+3002FB69 00FF
+
+[Magic Activators - Character 5 - Life]
+3002FB76 00FF
+
+[Magic Activators - Character 5 - Life 2]
+3002FB77 00FF
+
+[Magic Activators - Character 5 - Life 3]
+3002FB7B 00FF
+
+[Magic Activators - Character 5 - Max Exp]
+3002F6A5 00FF
+8002F6A6 FFFF
+
+[Magic Activators - Character 5 - Max HP]
+3002F69D 000F
+8002F69E FF27
+3002F6A0 00FF
+
+[Magic Activators - Character 5 - Max MP]
+3002F6A1 0003
+8002F6A2 FFE7
+3002F6A4 00FF
+
+[Magic Activators - Character 5 - Max Mag.Pwr]
+3002F6B1 00FF
+
+[Magic Activators - Character 5 - Max Speed]
+3002F6AF 00FF
+
+[Magic Activators - Character 5 - Max Stamina]
+3002F6B0 00FF
+
+[Magic Activators - Character 5 - Max Vigor]
+3002F6AE 00FF
+
+[Magic Activators - Character 5 - Merton]
+3002FB5D 00FF
+
+[Magic Activators - Character 5 - Meteor]
+3002FB59 00FF
+
+[Magic Activators - Character 5 - Muddle]
+3002FB64 00FF
+
+[Magic Activators - Character 5 - Mute]
+3002FB61 00FF
+
+[Magic Activators - Character 5 - Osmose]
+3002FB6F 00FF
+
+[Magic Activators - Character 5 - Pearl]
+3002FB54 00FF
+
+[Magic Activators - Character 5 - Poison]
+3002FB49 00FF
+
+[Magic Activators - Character 5 - Quake]
+3002FB5B 00FF
+
+[Magic Activators - Character 5 - Quartr]
+3002FB57 00FF
+
+[Magic Activators - Character 5 - Quick]
+3002FB71 00FF
+
+[Magic Activators - Character 5 - Rasp]
+3002FB60 00FF
+
+[Magic Activators - Character 5 - Reflect]
+3002FB6A 00FF
+
+[Magic Activators - Character 5 - Regen]
+3002FB7A 00FF
+
+[Magic Activators - Character 5 - Remedy]
+3002FB79 00FF
+
+[Magic Activators - Character 5 - Safe]
+3002FB62 00FF
+
+[Magic Activators - Character 5 - Scan]
+3002FB5E 00FF
+
+[Magic Activators - Character 5 - Shell]
+3002FB6B 00FF
+
+[Magic Activators - Character 5 - Sleep]
+3002FB63 00FF
+
+[Magic Activators - Character 5 - Slow]
+3002FB5F 00FF
+
+[Magic Activators - Character 5 - Slow2]
+3002FB6E 00FF
+
+[Magic Activators - Character 5 - Stop]
+3002FB66 00FF
+
+[Magic Activators - Character 5 - Ultima]
+3002FB5A 00FF
+
+[Magic Activators - Character 5 - Vanish]
+3002FB6C 00FF
+
+[Magic Activators - Character 5 - W Wind]
+3002FB5C 00FF
+
+[Magic Activators - Character 5 - Warp]
+3002FB70 00FF
+
+[Magic Activators - Character 5 - X-Zone]
+3002FB58 00FF
+
+[Magic Activators - Character 6 - Antidote]
+3002FBAE 00FF
+
+[Magic Activators - Character 6 - Beserk]
+3002FB9D 00FF
+
+[Magic Activators - Character 6 - Bio]
+3002FB84 00FF
+
+[Magic Activators - Character 6 - Bolt]
+3002FB7E 00FF
+
+[Magic Activators - Character 6 - Bolt 2]
+3002FB83 00FF
+
+[Magic Activators - Character 6 - Bolt 3]
+3002FB87 00FF
+
+[Magic Activators - Character 6 - Break]
+3002FB88 00FF
+
+[Magic Activators - Character 6 - Cure]
+3002FBA9 00FF
+
+[Magic Activators - Character 6 - Cure 2]
+3002FBAA 00FF
+
+[Magic Activators - Character 6 - Cure 3]
+3002FBAB 00FF
+
+[Magic Activators - Character 6 - Demi]
+3002FB8C 00FF
+
+[Magic Activators - Character 6 - Dispel]
+3002FBA8 00FF
+
+[Magic Activators - Character 6 - Doom]
+3002FB89 00FF
+
+[Magic Activators - Character 6 - Drain]
+3002FB80 00FF
+
+[Magic Activators - Character 6 - Fire]
+3002FB7C 00FF
+
+[Magic Activators - Character 6 - Fire 2]
+3002FB81 00FF
+
+[Magic Activators - Character 6 - Fire 3]
+3002FB85 00FF
+
+[Magic Activators - Character 6 - Flare]
+3002FB8B 00FF
+
+[Magic Activators - Character 6 - Float]
+3002FB9E 00FF
+
+[Magic Activators - Character 6 - Haste]
+3002FB9B 00FF
+
+[Magic Activators - Character 6 - Haste2]
+3002FBA3 00FF
+
+[Magic Activators - Character 6 - Ice]
+3002FB7D 00FF
+
+[Magic Activators - Character 6 - Ice 2]
+3002FB82 00FF
+
+[Magic Activators - Character 6 - Ice 3]
+3002FB86 00FF
+
+[Magic Activators - Character 6 - Imp]
+3002FB9F 00FF
+
+[Magic Activators - Character 6 - Life]
+3002FBAC 00FF
+
+[Magic Activators - Character 6 - Life 2]
+3002FBAD 00FF
+
+[Magic Activators - Character 6 - Life 3]
+3002FBB1 00FF
+
+[Magic Activators - Character 6 - Max Exp]
+8002F6CA FFFF
+3002F6CC 00FF
+
+[Magic Activators - Character 6 - Max HP]
+8002F6C2 270F
+8002F6C4 FFFF
+
+[Magic Activators - Character 6 - Max MP]
+8002F6C6 03E7
+8002F6C8 FFFF
+
+[Magic Activators - Character 6 - Max Mag.Pwr]
+3002F6D6 00FF
+
+[Magic Activators - Character 6 - Max Speed]
+3002F6D4 00FF
+
+[Magic Activators - Character 6 - Max Stamina]
+3002F6D5 00FF
+
+[Magic Activators - Character 6 - Max Vigor]
+3002F6D3 00FF
+
+[Magic Activators - Character 6 - Merton]
+3002FB93 00FF
+
+[Magic Activators - Character 6 - Meteor]
+3002FB8F 00FF
+
+[Magic Activators - Character 6 - Muddle]
+3002FB9A 00FF
+
+[Magic Activators - Character 6 - Mute]
+3002FB97 00FF
+
+[Magic Activators - Character 6 - Osmose]
+3002FBA5 00FF
+
+[Magic Activators - Character 6 - Pearl]
+3002FB8A 00FF
+
+[Magic Activators - Character 6 - Poison]
+3002FB7F 00FF
+
+[Magic Activators - Character 6 - Quake]
+3002FB91 00FF
+
+[Magic Activators - Character 6 - Quartr]
+3002FB8D 00FF
+
+[Magic Activators - Character 6 - Quick]
+3002FBA7 00FF
+
+[Magic Activators - Character 6 - Rasp]
+3002FB96 00FF
+
+[Magic Activators - Character 6 - Reflect]
+3002FBA0 00FF
+
+[Magic Activators - Character 6 - Regen]
+3002FBB0 00FF
+
+[Magic Activators - Character 6 - Remedy]
+3002FBAF 00FF
+
+[Magic Activators - Character 6 - Safe]
+3002FB98 00FF
+
+[Magic Activators - Character 6 - Scan]
+3002FB94 00FF
+
+[Magic Activators - Character 6 - Shell]
+3002FBA1 00FF
+
+[Magic Activators - Character 6 - Sleep]
+3002FB99 00FF
+
+[Magic Activators - Character 6 - Slow]
+3002FB95 00FF
+
+[Magic Activators - Character 6 - Slow2]
+3002FBA4 00FF
+
+[Magic Activators - Character 6 - Stop]
+3002FB9C 00FF
+
+[Magic Activators - Character 6 - Ultima]
+3002FB90 00FF
+
+[Magic Activators - Character 6 - Vanish]
+3002FBA2 00FF
+
+[Magic Activators - Character 6 - W Wind]
+3002FB92 00FF
+
+[Magic Activators - Character 6 - Warp]
+3002FBA6 00FF
+
+[Magic Activators - Character 6 - X-Zone]
+3002FB8E 00FF
+
+[Magic Activators - Character 7 - Antidote]
+3002FBE4 00FF
+
+[Magic Activators - Character 7 - Beserk]
+3002FBD3 00FF
+
+[Magic Activators - Character 7 - Bio]
+3002FBBA 00FF
+
+[Magic Activators - Character 7 - Bolt]
+3002FBB4 00FF
+
+[Magic Activators - Character 7 - Bolt 2]
+3002FBB9 00FF
+
+[Magic Activators - Character 7 - Bolt 3]
+3002FBBD 00FF
+
+[Magic Activators - Character 7 - Break]
+3002FBBE 00FF
+
+[Magic Activators - Character 7 - Cure]
+3002FBDF 00FF
+
+[Magic Activators - Character 7 - Cure 2]
+3002FBE0 00FF
+
+[Magic Activators - Character 7 - Cure 3]
+3002FBE1 00FF
+
+[Magic Activators - Character 7 - Demi]
+3002FBC2 00FF
+
+[Magic Activators - Character 7 - Dispel]
+3002FBDE 00FF
+
+[Magic Activators - Character 7 - Doom]
+3002FBBF 00FF
+
+[Magic Activators - Character 7 - Drain]
+3002FBB6 00FF
+
+[Magic Activators - Character 7 - Fire]
+3002FBB2 00FF
+
+[Magic Activators - Character 7 - Fire 2]
+3002FBB7 00FF
+
+[Magic Activators - Character 7 - Fire 3]
+3002FBBB 00FF
+
+[Magic Activators - Character 7 - Flare]
+3002FBC1 00FF
+
+[Magic Activators - Character 7 - Float]
+3002FBD4 00FF
+
+[Magic Activators - Character 7 - Haste]
+3002FBD1 00FF
+
+[Magic Activators - Character 7 - Haste2]
+3002FBD9 00FF
+
+[Magic Activators - Character 7 - Ice]
+3002FBB3 00FF
+
+[Magic Activators - Character 7 - Ice 2]
+3002FBB8 00FF
+
+[Magic Activators - Character 7 - Ice 3]
+3002FBBC 00FF
+
+[Magic Activators - Character 7 - Imp]
+3002FBD5 00FF
+
+[Magic Activators - Character 7 - Life]
+3002FBE2 00FF
+
+[Magic Activators - Character 7 - Life 2]
+3002FBE3 00FF
+
+[Magic Activators - Character 7 - Life 3]
+3002FBE7 00FF
+
+[Magic Activators - Character 7 - Max Exp]
+3002F6EF 00FF
+8002F6F0 FFFF
+
+[Magic Activators - Character 7 - Max HP]
+3002F6E7 000F
+8002F6E8 FF27
+8002F6EA FFFF
+
+[Magic Activators - Character 7 - Max MP]
+3002F6EB 000F
+8002F6EC FFE7
+3002F6EE 00FF
+
+[Magic Activators - Character 7 - Max Mag.Pwr]
+3002F6FB 00FF
+
+[Magic Activators - Character 7 - Max Speed]
+3002F6F9 00FF
+
+[Magic Activators - Character 7 - Max Stamina]
+3002F6FA 00FF
+
+[Magic Activators - Character 7 - Max Vigor]
+3002F6F8 00FF
+
+[Magic Activators - Character 7 - Merton]
+3002FBC9 00FF
+
+[Magic Activators - Character 7 - Meteor]
+3002FBC5 00FF
+
+[Magic Activators - Character 7 - Muddle]
+3002FBD0 00FF
+
+[Magic Activators - Character 7 - Mute]
+3002FBCD 00FF
+
+[Magic Activators - Character 7 - Osmose]
+3002FBDB 00FF
+
+[Magic Activators - Character 7 - Pearl]
+3002FBC0 00FF
+
+[Magic Activators - Character 7 - Poison]
+3002FBB5 00FF
+
+[Magic Activators - Character 7 - Quake]
+3002FBC7 00FF
+
+[Magic Activators - Character 7 - Quartr]
+3002FBC3 00FF
+
+[Magic Activators - Character 7 - Quick]
+3002FBDD 00FF
+
+[Magic Activators - Character 7 - Rasp]
+3002FBCC 00FF
+
+[Magic Activators - Character 7 - Reflect]
+3002FBD6 00FF
+
+[Magic Activators - Character 7 - Regen]
+3002FBE6 00FF
+
+[Magic Activators - Character 7 - Remedy]
+3002FBE5 00FF
+
+[Magic Activators - Character 7 - Safe]
+3002FBCE 00FF
+
+[Magic Activators - Character 7 - Scan]
+3002FBCA 00FF
+
+[Magic Activators - Character 7 - Shell]
+3002FBD7 00FF
+
+[Magic Activators - Character 7 - Sleep]
+3002FBCF 00FF
+
+[Magic Activators - Character 7 - Slow]
+3002FBCB 00FF
+
+[Magic Activators - Character 7 - Slow2]
+3002FBDA 00FF
+
+[Magic Activators - Character 7 - Stop]
+3002FBD2 00FF
+
+[Magic Activators - Character 7 - Ultima]
+3002FBC6 00FF
+
+[Magic Activators - Character 7 - Vanish]
+3002FBD8 00FF
+
+[Magic Activators - Character 7 - W Wind]
+3002FBC8 00FF
+
+[Magic Activators - Character 7 - Warp]
+3002FBDC 00FF
+
+[Magic Activators - Character 7 - X-Zone]
+3002FBC4 00FF
+
+[Magic Activators - Character 8 - Antidote]
+3002FC1A 00FF
+
+[Magic Activators - Character 8 - Beserk]
+3002FC09 00FF
+
+[Magic Activators - Character 8 - Bio]
+3002FBF0 00FF
+
+[Magic Activators - Character 8 - Bolt]
+3002FBEA 00FF
+
+[Magic Activators - Character 8 - Bolt 2]
+3002FBEF 00FF
+
+[Magic Activators - Character 8 - Bolt 3]
+3002FBF3 00FF
+
+[Magic Activators - Character 8 - Break]
+3002FBF4 00FF
+
+[Magic Activators - Character 8 - Cure]
+3002FC15 00FF
+
+[Magic Activators - Character 8 - Cure 2]
+3002FC16 00FF
+
+[Magic Activators - Character 8 - Cure 3]
+3002FC17 00FF
+
+[Magic Activators - Character 8 - Demi]
+3002FBF8 00FF
+
+[Magic Activators - Character 8 - Dispel]
+3002FC14 00FF
+
+[Magic Activators - Character 8 - Doom]
+3002FBF5 00FF
+
+[Magic Activators - Character 8 - Drain]
+3002FBEC 00FF
+
+[Magic Activators - Character 8 - Fire]
+3002FBE8 00FF
+
+[Magic Activators - Character 8 - Fire 2]
+3002FBED 00FF
+
+[Magic Activators - Character 8 - Fire 3]
+3002FBF1 00FF
+
+[Magic Activators - Character 8 - Flare]
+3002FBF7 00FF
+
+[Magic Activators - Character 8 - Float]
+3002FC0A 00FF
+
+[Magic Activators - Character 8 - Haste]
+3002FC07 00FF
+
+[Magic Activators - Character 8 - Haste2]
+3002FC0F 00FF
+
+[Magic Activators - Character 8 - Ice]
+3002FBE9 00FF
+
+[Magic Activators - Character 8 - Ice 2]
+3002FBEE 00FF
+
+[Magic Activators - Character 8 - Ice 3]
+3002FBF2 00FF
+
+[Magic Activators - Character 8 - Imp]
+3002FC0B 00FF
+
+[Magic Activators - Character 8 - Life]
+3002FC18 00FF
+
+[Magic Activators - Character 8 - Life 2]
+3002FC19 00FF
+
+[Magic Activators - Character 8 - Life 3]
+3002FC1D 00FF
+
+[Magic Activators - Character 8 - Max Exp]
+8002F714 FFFF
+3002F716 00FF
+
+[Magic Activators - Character 8 - Max HP]
+8002F70C 270F
+8002F70E FFFF
+
+[Magic Activators - Character 8 - Max MP]
+8002F710 03E7
+8002F712 FFFF
+
+[Magic Activators - Character 8 - Max Mag.Pwr]
+3002F720 00FF
+
+[Magic Activators - Character 8 - Max Speed]
+3002F71E 00FF
+
+[Magic Activators - Character 8 - Max Stamina]
+3002F71F 00FF
+
+[Magic Activators - Character 8 - Max Vigor]
+3002F71D 00FF
+
+[Magic Activators - Character 8 - Merton]
+3002FBFF 00FF
+
+[Magic Activators - Character 8 - Meteor]
+3002FBFB 00FF
+
+[Magic Activators - Character 8 - Muddle]
+3002FC06 00FF
+
+[Magic Activators - Character 8 - Mute]
+3002FC03 00FF
+
+[Magic Activators - Character 8 - Osmose]
+3002FC11 00FF
+
+[Magic Activators - Character 8 - Pearl]
+3002FBF6 00FF
+
+[Magic Activators - Character 8 - Poison]
+3002FBEB 00FF
+
+[Magic Activators - Character 8 - Quake]
+3002FBFD 00FF
+
+[Magic Activators - Character 8 - Quartr]
+3002FBF9 00FF
+
+[Magic Activators - Character 8 - Quick]
+3002FC13 00FF
+
+[Magic Activators - Character 8 - Rasp]
+3002FC02 00FF
+
+[Magic Activators - Character 8 - Reflect]
+3002FC0C 00FF
+
+[Magic Activators - Character 8 - Regen]
+3002FC1C 00FF
+
+[Magic Activators - Character 8 - Remedy]
+3002FC1B 00FF
+
+[Magic Activators - Character 8 - Safe]
+3002FC04 00FF
+
+[Magic Activators - Character 8 - Scan]
+3002FC00 00FF
+
+[Magic Activators - Character 8 - Shell]
+3002FC0D 00FF
+
+[Magic Activators - Character 8 - Sleep]
+3002FC05 00FF
+
+[Magic Activators - Character 8 - Slow]
+3002FC01 00FF
+
+[Magic Activators - Character 8 - Slow2]
+3002FC10 00FF
+
+[Magic Activators - Character 8 - Stop]
+3002FC08 00FF
+
+[Magic Activators - Character 8 - Ultima]
+3002FBFC 00FF
+
+[Magic Activators - Character 8 - Vanish]
+3002FC0E 00FF
+
+[Magic Activators - Character 8 - W Wind]
+3002FBFE 00FF
+
+[Magic Activators - Character 8 - Warp]
+3002FC12 00FF
+
+[Magic Activators - Character 8 - X-Zone]
+3002FBFA 00FF
+
+[Magic Activators - Character 9 - Antidote]
+3002FC50 00FF
+
+[Magic Activators - Character 9 - Beserk]
+3002FC3F 00FF
+
+[Magic Activators - Character 9 - Bio]
+3002FC26 00FF
+
+[Magic Activators - Character 9 - Bolt]
+3002FC20 00FF
+
+[Magic Activators - Character 9 - Bolt 2]
+3002FC25 00FF
+
+[Magic Activators - Character 9 - Bolt 3]
+3002FC29 00FF
+
+[Magic Activators - Character 9 - Break]
+3002FC2A 00FF
+
+[Magic Activators - Character 9 - Cure]
+3002FC4B 00FF
+
+[Magic Activators - Character 9 - Cure 2]
+3002FC4C 00FF
+
+[Magic Activators - Character 9 - Cure 3]
+3002FC4D 00FF
+
+[Magic Activators - Character 9 - Demi]
+3002FC2E 00FF
+
+[Magic Activators - Character 9 - Dispel]
+3002FC4A 00FF
+
+[Magic Activators - Character 9 - Doom]
+3002FC2B 00FF
+
+[Magic Activators - Character 9 - Drain]
+3002FC22 00FF
+
+[Magic Activators - Character 9 - Fire]
+3002FC1E 00FF
+
+[Magic Activators - Character 9 - Fire 2]
+3002FC23 00FF
+
+[Magic Activators - Character 9 - Fire 3]
+3002FC27 00FF
+
+[Magic Activators - Character 9 - Flare]
+3002FC2D 00FF
+
+[Magic Activators - Character 9 - Float]
+3002FC40 00FF
+
+[Magic Activators - Character 9 - Haste]
+3002FC3D 00FF
+
+[Magic Activators - Character 9 - Haste2]
+3002FC45 00FF
+
+[Magic Activators - Character 9 - Ice]
+3002FC1F 00FF
+
+[Magic Activators - Character 9 - Ice 2]
+3002FC24 00FF
+
+[Magic Activators - Character 9 - Ice 3]
+3002FC28 00FF
+
+[Magic Activators - Character 9 - Imp]
+3002FC41 00FF
+
+[Magic Activators - Character 9 - Life]
+3002FC4E 00FF
+
+[Magic Activators - Character 9 - Life 2]
+3002FC4F 00FF
+
+[Magic Activators - Character 9 - Life 3]
+3002FC53 00FF
+
+[Magic Activators - Character 9 - Max Exp]
+3002F739 00FF
+8002F73A FFFF
+
+[Magic Activators - Character 9 - Max HP]
+3002F731 000F
+8002F732 FF27
+8002F734 FFFF
+
+[Magic Activators - Character 9 - Max MP]
+3002F735 000F
+8002F736 FFE7
+3002F738 00FF
+
+[Magic Activators - Character 9 - Max Mag.Pwr]
+3002F745 00FF
+
+[Magic Activators - Character 9 - Max Speed]
+3002F743 00FF
+
+[Magic Activators - Character 9 - Max Stamina]
+3002F744 00FF
+
+[Magic Activators - Character 9 - Max Vigor]
+3002F742 00FF
+
+[Magic Activators - Character 9 - Merton]
+3002FC35 00FF
+
+[Magic Activators - Character 9 - Meteor]
+3002FC31 00FF
+
+[Magic Activators - Character 9 - Muddle]
+3002FC3C 00FF
+
+[Magic Activators - Character 9 - Mute]
+3002FC39 00FF
+
+[Magic Activators - Character 9 - Osmose]
+3002FC47 00FF
+
+[Magic Activators - Character 9 - Pearl]
+3002FC2C 00FF
+
+[Magic Activators - Character 9 - Poison]
+3002FC21 00FF
+
+[Magic Activators - Character 9 - Quake]
+3002FC33 00FF
+
+[Magic Activators - Character 9 - Quartr]
+3002FC2F 00FF
+
+[Magic Activators - Character 9 - Quick]
+3002FC49 00FF
+
+[Magic Activators - Character 9 - Rasp]
+3002FC38 00FF
+
+[Magic Activators - Character 9 - Reflect]
+3002FC42 00FF
+
+[Magic Activators - Character 9 - Regen]
+3002FC52 00FF
+
+[Magic Activators - Character 9 - Remedy]
+3002FC51 00FF
+
+[Magic Activators - Character 9 - Safe]
+3002FC3A 00FF
+
+[Magic Activators - Character 9 - Scan]
+3002FC36 00FF
+
+[Magic Activators - Character 9 - Shell]
+3002FC43 00FF
+
+[Magic Activators - Character 9 - Sleep]
+3002FC3B 00FF
+
+[Magic Activators - Character 9 - Slow]
+3002FC37 00FF
+
+[Magic Activators - Character 9 - Slow2]
+3002FC46 00FF
+
+[Magic Activators - Character 9 - Stop]
+3002FC3E 00FF
+
+[Magic Activators - Character 9 - Ultima]
+3002FC32 00FF
+
+[Magic Activators - Character 9 - Vanish]
+3002FC44 00FF
+
+[Magic Activators - Character 9 - W Wind]
+3002FC34 00FF
+
+[Magic Activators - Character 9 - Warp]
+3002FC48 00FF
+
+[Magic Activators - Character 9 - X-Zone]
+3002FC30 00FF
+
+[Magic Activators - Character 10 - Antidote]
+3002FC86 00FF
+
+[Magic Activators - Character 10 - Beserk]
+3002FC75 00FF
+
+[Magic Activators - Character 10 - Bio]
+3002FC5C 00FF
+
+[Magic Activators - Character 10 - Bolt]
+3002FC56 00FF
+
+[Magic Activators - Character 10 - Bolt 2]
+3002FC5B 00FF
+
+[Magic Activators - Character 10 - Bolt 3]
+3002FC5F 00FF
+
+[Magic Activators - Character 10 - Break]
+3002FC60 00FF
+
+[Magic Activators - Character 10 - Cure]
+3002FC81 00FF
+
+[Magic Activators - Character 10 - Cure 2]
+3002FC82 00FF
+
+[Magic Activators - Character 10 - Cure 3]
+3002FC83 00FF
+
+[Magic Activators - Character 10 - Demi]
+3002FC64 00FF
+
+[Magic Activators - Character 10 - Dispel]
+3002FC80 00FF
+
+[Magic Activators - Character 10 - Doom]
+3002FC61 00FF
+
+[Magic Activators - Character 10 - Drain]
+3002FC58 00FF
+
+[Magic Activators - Character 10 - Fire]
+3002FC54 00FF
+
+[Magic Activators - Character 10 - Fire 2]
+3002FC59 00FF
+
+[Magic Activators - Character 10 - Fire 3]
+3002FC5D 00FF
+
+[Magic Activators - Character 10 - Flare]
+3002FC63 00FF
+
+[Magic Activators - Character 10 - Float]
+3002FC76 00FF
+
+[Magic Activators - Character 10 - Haste]
+3002FC73 00FF
+
+[Magic Activators - Character 10 - Haste2]
+3002FC7B 00FF
+
+[Magic Activators - Character 10 - Ice]
+3002FC55 00FF
+
+[Magic Activators - Character 10 - Ice 2]
+3002FC5A 00FF
+
+[Magic Activators - Character 10 - Ice 3]
+3002FC5E 00FF
+
+[Magic Activators - Character 10 - Imp]
+3002FC77 00FF
+
+[Magic Activators - Character 10 - Life]
+3002FC84 00FF
+
+[Magic Activators - Character 10 - Life 2]
+3002FC85 00FF
+
+[Magic Activators - Character 10 - Life 3]
+3002FC89 00FF
+
+[Magic Activators - Character 10 - Max Exp]
+8002F75E FFFF
+3002F760 00FF
+
+[Magic Activators - Character 10 - Max HP]
+8002F756 270F
+8002F758 FFFF
+
+[Magic Activators - Character 10 - Max MP]
+8002F75A 03E7
+8002F75C FFFF
+
+[Magic Activators - Character 10 - Max Mag.Pwr]
+3002F76A 00FF
+
+[Magic Activators - Character 10 - Max Speed]
+3002F768 00FF
+
+[Magic Activators - Character 10 - Max Stamina]
+3002F769 00FF
+
+[Magic Activators - Character 10 - Max Vigor]
+3002F767 00FF
+
+[Magic Activators - Character 10 - Merton]
+3002FC6B 00FF
+
+[Magic Activators - Character 10 - Meteor]
+3002FC67 00FF
+
+[Magic Activators - Character 10 - Muddle]
+3002FC72 00FF
+
+[Magic Activators - Character 10 - Mute]
+3002FC6F 00FF
+
+[Magic Activators - Character 10 - Osmose]
+3002FC7D 00FF
+
+[Magic Activators - Character 10 - Pearl]
+3002FC62 00FF
+
+[Magic Activators - Character 10 - Poison]
+3002FC57 00FF
+
+[Magic Activators - Character 10 - Quake]
+3002FC69 00FF
+
+[Magic Activators - Character 10 - Quartr]
+3002FC65 00FF
+
+[Magic Activators - Character 10 - Quick]
+3002FC7F 00FF
+
+[Magic Activators - Character 10 - Rasp]
+3002FC6E 00FF
+
+[Magic Activators - Character 10 - Reflect]
+3002FC78 00FF
+
+[Magic Activators - Character 10 - Regen]
+3002FC88 00FF
+
+[Magic Activators - Character 10 - Remedy]
+3002FC87 00FF
+
+[Magic Activators - Character 10 - Safe]
+3002FC70 00FF
+
+[Magic Activators - Character 10 - Scan]
+3002FC6C 00FF
+
+[Magic Activators - Character 10 - Shell]
+3002FC79 00FF
+
+[Magic Activators - Character 10 - Sleep]
+3002FC71 00FF
+
+[Magic Activators - Character 10 - Slow]
+3002FC6D 00FF
+
+[Magic Activators - Character 10 - Slow2]
+3002FC7C 00FF
+
+[Magic Activators - Character 10 - Stop]
+3002FC74 00FF
+
+[Magic Activators - Character 10 - Ultima]
+3002FC68 00FF
+
+[Magic Activators - Character 10 - Vanish]
+3002FC7A 00FF
+
+[Magic Activators - Character 10 - W Wind]
+3002FC6A 00FF
+
+[Magic Activators - Character 10 - Warp]
+3002FC7E 00FF
+
+[Magic Activators - Character 10 - X-Zone]
+3002FC66 00FF
+
+[Magic Activators - Character 11 - Antidote]
+3002FCBC 00FF
+
+[Magic Activators - Character 11 - Beserk]
+3002FCAB 00FF
+
+[Magic Activators - Character 11 - Bio]
+3002FC92 00FF
+
+[Magic Activators - Character 11 - Bolt]
+3002FC8C 00FF
+
+[Magic Activators - Character 11 - Bolt 2]
+3002FC91 00FF
+
+[Magic Activators - Character 11 - Bolt 3]
+3002FC95 00FF
+
+[Magic Activators - Character 11 - Break]
+3002FC96 00FF
+
+[Magic Activators - Character 11 - Cure]
+3002FCB7 00FF
+
+[Magic Activators - Character 11 - Cure 2]
+3002FCB8 00FF
+
+[Magic Activators - Character 11 - Cure 3]
+3002FCB9 00FF
+
+[Magic Activators - Character 11 - Demi]
+3002FC9A 00FF
+
+[Magic Activators - Character 11 - Dispel]
+3002FCB6 00FF
+
+[Magic Activators - Character 11 - Doom]
+3002FC97 00FF
+
+[Magic Activators - Character 11 - Drain]
+3002FC8E 00FF
+
+[Magic Activators - Character 11 - Fire]
+3002FC8A 00FF
+
+[Magic Activators - Character 11 - Fire 2]
+3002FC8F 00FF
+
+[Magic Activators - Character 11 - Fire 3]
+3002FC93 00FF
+
+[Magic Activators - Character 11 - Flare]
+3002FC99 00FF
+
+[Magic Activators - Character 11 - Float]
+3002FCAC 00FF
+
+[Magic Activators - Character 11 - Haste]
+3002FCA9 00FF
+
+[Magic Activators - Character 11 - Haste2]
+3002FCB1 00FF
+
+[Magic Activators - Character 11 - Ice]
+3002FC8B 00FF
+
+[Magic Activators - Character 11 - Ice 2]
+3002FC90 00FF
+
+[Magic Activators - Character 11 - Ice 3]
+3002FC94 00FF
+
+[Magic Activators - Character 11 - Imp]
+3002FCAD 00FF
+
+[Magic Activators - Character 11 - Life]
+3002FCBA 00FF
+
+[Magic Activators - Character 11 - Life 2]
+3002FCBB 00FF
+
+[Magic Activators - Character 11 - Life 3]
+3002FCBF 00FF
+
+[Magic Activators - Character 11 - Max Exp]
+3002F783 00FF
+8002F784 FFFF
+
+[Magic Activators - Character 11 - Max HP]
+3002F77B 000F
+8002F77C FF27
+8002F77E FFFF
+
+[Magic Activators - Character 11 - Max MP]
+3002F77F 000F
+8002F780 FFE7
+3002F782 00FF
+
+[Magic Activators - Character 11 - Max Mag.Pwr]
+3002F78F 00FF
+
+[Magic Activators - Character 11 - Max Speed]
+3002F78D 00FF
+
+[Magic Activators - Character 11 - Max Stamina]
+3002F78E 00FF
+
+[Magic Activators - Character 11 - Max Vigor]
+3002F78C 00FF
+
+[Magic Activators - Character 11 - Merton]
+3002FCA1 00FF
+
+[Magic Activators - Character 11 - Meteor]
+3002FC9D 00FF
+
+[Magic Activators - Character 11 - Muddle]
+3002FCA8 00FF
+
+[Magic Activators - Character 11 - Mute]
+3002FCA5 00FF
+
+[Magic Activators - Character 11 - Osmose]
+3002FCB3 00FF
+
+[Magic Activators - Character 11 - Pearl]
+3002FC98 00FF
+
+[Magic Activators - Character 11 - Poison]
+3002FC8D 00FF
+
+[Magic Activators - Character 11 - Quake]
+3002FC9F 00FF
+
+[Magic Activators - Character 11 - Quartr]
+3002FC9B 00FF
+
+[Magic Activators - Character 11 - Quick]
+3002FCB5 00FF
+
+[Magic Activators - Character 11 - Rasp]
+3002FCA4 00FF
+
+[Magic Activators - Character 11 - Reflect]
+3002FCAE 00FF
+
+[Magic Activators - Character 11 - Regen]
+3002FCBE 00FF
+
+[Magic Activators - Character 11 - Remedy]
+3002FCBD 00FF
+
+[Magic Activators - Character 11 - Safe]
+3002FCA6 00FF
+
+[Magic Activators - Character 11 - Scan]
+3002FCA2 00FF
+
+[Magic Activators - Character 11 - Shell]
+3002FCAF 00FF
+
+[Magic Activators - Character 11 - Sleep]
+3002FCA7 00FF
+
+[Magic Activators - Character 11 - Slow]
+3002FCA3 00FF
+
+[Magic Activators - Character 11 - Slow2]
+3002FCB2 00FF
+
+[Magic Activators - Character 11 - Stop]
+3002FCAA 00FF
+
+[Magic Activators - Character 11 - Ultima]
+3002FC9E 00FF
+
+[Magic Activators - Character 11 - Vanish]
+3002FCB0 00FF
+
+[Magic Activators - Character 11 - W Wind]
+3002FCA0 00FF
+
+[Magic Activators - Character 11 - Warp]
+3002FCB4 00FF
+
+[Magic Activators - Character 11 - X-Zone]
+3002FC9C 00FF
+
+[Magic Activators - Character 12 - Antidote]
+3002FCF2 00FF
+
+[Magic Activators - Character 12 - Beserk]
+3002FCE1 00FF
+
+[Magic Activators - Character 12 - Bio]
+3002FCC8 00FF
+
+[Magic Activators - Character 12 - Bolt]
+3002FCC2 00FF
+
+[Magic Activators - Character 12 - Bolt 2]
+3002FCC7 00FF
+
+[Magic Activators - Character 12 - Bolt 3]
+3002FCCB 00FF
+
+[Magic Activators - Character 12 - Break]
+3002FCCC 00FF
+
+[Magic Activators - Character 12 - Cure]
+3002FCED 00FF
+
+[Magic Activators - Character 12 - Cure 2]
+3002FCEE 00FF
+
+[Magic Activators - Character 12 - Cure 3]
+3002FCEF 00FF
+
+[Magic Activators - Character 12 - Demi]
+3002FCD0 00FF
+
+[Magic Activators - Character 12 - Dispel]
+3002FCEC 00FF
+
+[Magic Activators - Character 12 - Doom]
+3002FCCD 00FF
+
+[Magic Activators - Character 12 - Drain]
+3002FCC4 00FF
+
+[Magic Activators - Character 12 - Fire]
+3002FCC0 00FF
+
+[Magic Activators - Character 12 - Fire 2]
+3002FCC5 00FF
+
+[Magic Activators - Character 12 - Fire 3]
+3002FCC9 00FF
+
+[Magic Activators - Character 12 - Flare]
+3002FCCF 00FF
+
+[Magic Activators - Character 12 - Float]
+3002FCE2 00FF
+
+[Magic Activators - Character 12 - Haste]
+3002FCDF 00FF
+
+[Magic Activators - Character 12 - Haste2]
+3002FCE7 00FF
+
+[Magic Activators - Character 12 - Ice]
+3002FCC1 00FF
+
+[Magic Activators - Character 12 - Ice 2]
+3002FCC6 00FF
+
+[Magic Activators - Character 12 - Ice 3]
+3002FCCA 00FF
+
+[Magic Activators - Character 12 - Imp]
+3002FCE3 00FF
+
+[Magic Activators - Character 12 - Life]
+3002FCF0 00FF
+
+[Magic Activators - Character 12 - Life 2]
+3002FCF1 00FF
+
+[Magic Activators - Character 12 - Life 3]
+3002FCF5 00FF
+
+[Magic Activators - Character 12 - Max Exp]
+8002F7A8 FFFF
+3002F7AA 00FF
+
+[Magic Activators - Character 12 - Max HP]
+8002F7A0 270F
+8002F7A2 FFFF
+
+[Magic Activators - Character 12 - Max MP]
+8002F7A4 03E7
+8002F7A6 FFFF
+
+[Magic Activators - Character 12 - Max Mag.Pwr]
+3002F7B4 00FF
+
+[Magic Activators - Character 12 - Max Speed]
+3002F7B2 00FF
+
+[Magic Activators - Character 12 - Max Stamina]
+3002F7B3 00FF
+
+[Magic Activators - Character 12 - Max Vigor]
+3002F7B1 00FF
+
+[Magic Activators - Character 12 - Merton]
+3002FCD7 00FF
+
+[Magic Activators - Character 12 - Meteor]
+3002FCD3 00FF
+
+[Magic Activators - Character 12 - Muddle]
+3002FCDE 00FF
+
+[Magic Activators - Character 12 - Mute]
+3002FCDB 00FF
+
+[Magic Activators - Character 12 - Osmose]
+3002FCE9 00FF
+
+[Magic Activators - Character 12 - Pearl]
+3002FCCE 00FF
+
+[Magic Activators - Character 12 - Poison]
+3002FCC3 00FF
+
+[Magic Activators - Character 12 - Quake]
+3002FCD5 00FF
+
+[Magic Activators - Character 12 - Quartr]
+3002FCD1 00FF
+
+[Magic Activators - Character 12 - Quick]
+3002FCEB 00FF
+
+[Magic Activators - Character 12 - Rasp]
+3002FCDA 00FF
+
+[Magic Activators - Character 12 - Reflect]
+3002FCE4 00FF
+
+[Magic Activators - Character 12 - Regen]
+3002FCF4 00FF
+
+[Magic Activators - Character 12 - Remedy]
+3002FCF3 00FF
+
+[Magic Activators - Character 12 - Safe]
+3002FCDC 00FF
+
+[Magic Activators - Character 12 - Scan]
+3002FCD8 00FF
+
+[Magic Activators - Character 12 - Shell]
+3002FCE5 00FF
+
+[Magic Activators - Character 12 - Sleep]
+3002FCDD 00FF
+
+[Magic Activators - Character 12 - Slow]
+3002FCD9 00FF
+
+[Magic Activators - Character 12 - Slow2]
+3002FCE8 00FF
+
+[Magic Activators - Character 12 - Stop]
+3002FCE0 00FF
+
+[Magic Activators - Character 12 - Ultima]
+3002FCD4 00FF
+
+[Magic Activators - Character 12 - Vanish]
+3002FCE6 00FF
+
+[Magic Activators - Character 12 - W Wind]
+3002FCD6 00FF
+
+[Magic Activators - Character 12 - Warp]
+3002FCEA 00FF
+
+[Magic Activators - Character 12 - X-Zone]
+3002FCD2 00FF
+
+[Magic Modifier - Infinite HP]
+D0021018 0001
+80020E78 270F
+D0021018 0001
+80021BF4 270F
+
+[Magic Modifier - Infinite MP]
+D0021018 0001
+80021C08 03E7
+
+[Magic Modifier - Character 1 - All Magic Costs 0 MP & Target Anyone]
+D0021018 0001
+50003704 0000
+80020090 0021
+
+[Magic Modifier - Character 1 - Infinite Health]
+D0021018 0001
+80020E7A 270F
+D0021018 0001
+80021BF6 270F
+
+[Magic Modifier - Character 1 - Infinite Magic]
+D0021018 0001
+80021C0A 03E7
+
+[Magic Modifier - Character 2 - All Magic Costs 0 MP & Target Anyone]
+D0021018 0001
+50003704 0000
+800201CC 0021
+
+[Magic Modifier - Character 2 - Infinite Health]
+D0021018 0001
+80020E7C 270F
+D0021018 0001
+80021BF8 270F
+
+[Magic Modifier - Character 2 - Infinite Magic]
+D0021018 0001
+80021C0C 03E7
+
+[Magic Modifier - Character 3 - All Magic Costs 0 MP & Target Anyone]
+D0021018 0001
+50003704 0000
+80020308 0021
+
+[Magic Modifier - Character 3 - Infinite Health]
+D0021018 0001
+80020E7E 270F
+D0021018 0001
+80021BFA 270F
+
+[Magic Modifier - Character 3 - Infinite Magic]
+D0021018 0001
+80021C0E 03E7
+
+[Magic Modifier - Character 4 - All Magic Costs 0 MP & Target Anyone]
+D0021018 0001
+50003704 0000
+80020444 0021
+
+[Max Item - Slot 1]
+3002F969 0063
+
+[Max Item - Slot 2]
+3002F96A 0063
+
+[Max Item - Slot 3]
+3002F96B 0063
+
+[Max Item - Slot 4]
+3002F96C 0063
+
+[Max Item - Slot 5]
+3002F96D 0063
+
+[Max Item - Slot 6]
+3002F96E 0063
+
+[Max Item - Slot 7]
+3002F96F 0063
+
+[Max Item - Slot 8]
+3002F970 0063
+
+[Max Item - Slot 9]
+3002F971 0063
+
+[Max Item - Slot 10]
+3002F972 0063
+
+[Max Item - Slot 11]
+3002F973 0063
+
+[Max Item - Slot 12]
+3002F974 0063
+
+[Max Item - Slot 13]
+3002F975 0063
+
+[Max Item - Slot 14]
+3002F976 0063
+
+[Max Item - Slot 15]
+3002F977 0063
+
+[Max Item - Slot 16]
+3002F978 0063
+
+[Max Item - Slot 17]
+3002F979 0063
+
+[Max Item - Slot 18]
+3002F97A 0063
+
+[Max Item - Slot 19]
+3002F97B 0063
+
+[Max Item - Slot 20]
+3002F97C 0063
+
+[Max Item - Slot 21]
+3002F97D 0063
+
+[Max Item - Slot 22]
+3002F97E 0063
+
+[Max Item - Slot 23]
+3002F97F 0063
+
+[Max Item - Slot 24]
+3002F980 0063
+
+[Max Item - Slot 25]
+3002F981 0063
+
+[Max Item - Slot 26]
+3002F982 0063
+
+[Max Item - Slot 27]
+3002F983 0063
+
+[Max Item - Slot 28]
+3002F984 0063
+
+[Max Item - Slot 29]
+3002F985 0063
+
+[Max Item - Slot 30]
+3002F986 0063
+
+[Max Item - Slot 31]
+3002F987 0063
+
+[Max Item - Slot 32]
+3002F988 0063
+
+[Max Item - Slot 33]
+3002F989 0063
+
+[Max Item - Slot 34]
+3002F98A 0063
+
+[Max Item - Slot 35]
+3002F98B 0063
+
+[Max Item - Slot 36]
+3002F98C 0063
+
+[Max Item - Slot 37]
+3002F98D 0063
+
+[Max Item - Slot 38]
+3002F98E 0063
+
+[Max Item - Slot 39]
+3002F98F 0063
+
+[Max Item - Slot 40]
+3002F990 0063
+
+[Max Item - Slot 41]
+3002F991 0063
+
+[Max Item - Slot 42]
+3002F992 0063
+
+[Max Item - Slot 43]
+3002F993 0063
+
+[Max Item - Slot 44]
+3002F994 0063
+
+[Max Item - Slot 45]
+3002F995 0063
+
+[Max Item - Slot 46]
+3002F996 0063
+
+[Max Item - Slot 47]
+3002F997 0063
+
+[Max Item - Slot 48]
+3002F998 0063
+
+[Max Item - Slot 49]
+3002F999 0063
+
+[Max Item - Slot 50]
+3002F99A 0063
+
+[Max Item - Slot 51]
+3002F99B 0063
+
+[Max Item - Slot 52]
+3002F99C 0063
+
+[Max Item - Slot 53]
+3002F99D 0063
+
+[Max Item - Slot 54]
+3002F99E 0063
+
+[Max Item - Slot 55]
+3002F99F 0063
+
+[Max Item - Slot 56]
+3002F9A0 0063
+
+[Max Item - Slot 57]
+3002F9A1 0063
+
+[Max Item - Slot 58]
+3002F9A2 0063
+
+[Max Item - Slot 59]
+3002F9A3 0063
+
+[Max Item - Slot 60]
+3002F9A4 0063
+
+[Max Item - Slot 61]
+3002F9A5 0063
+
+[Max Item - Slot 62]
+3002F9A6 0063
+
+[Max Item - Slot 63]
+3002F9A7 0063
+
+[Max Item - Slot 64]
+3002F9A8 0063
+
+[Max Item - Slot 65]
+3002F9A9 0063
+
+[Max Item - Slot 66]
+3002F9AA 0063
+
+[Max Item - Slot 67]
+3002F9AB 0063
+
+[Max Item - Slot 68]
+3002F9AC 0063
+
+[Max Item - Slot 69]
+3002F9AD 0063
+
+[Max Item - Slot 70]
+3002F9AE 0063
+
+[Max Item - Slot 71]
+3002F9AF 0063
+
+[Max Item - Slot 72]
+3002F9B0 0063
+
+[Max Item - Slot 73]
+3002F9B1 0063
+
+[Max Item - Slot 74]
+3002F9B2 0063
+
+[Max Item - Slot 75]
+3002F9B3 0063
+
+[Max Item - Slot 76]
+3002F9B4 0063
+
+[Max Item - Slot 77]
+3002F9B5 0063
+
+[Max Item - Slot 78]
+3002F9B6 0063
+
+[Max Item - Slot 79]
+3002F9B7 0063
+
+[Max Item - Slot 80]
+3002F9B8 0063
+
+[Max Item - Slot 81]
+3002F9B9 0063
+
+[Max Item - Slot 82]
+3002F9BA 0063
+
+[Max Item - Slot 83]
+3002F9BB 0063
+
+[Max Item - Slot 84]
+3002F9BC 0063
+
+[Max Item - Slot 85]
+3002F9BD 0063
+
+[Max Item - Slot 86]
+3002F9BE 0063
+
+[Max Item - Slot 87]
+3002F9BF 0063
+
+[Max Item - Slot 88]
+3002F9C0 0063
+
+[Max Item - Slot 89]
+3002F9C1 0063
+
+[Max Item - Slot 90]
+3002F9C2 0063
+
+[Max Item - Slot 91]
+3002F9C3 0063
+
+[Max Item - Slot 92]
+3002F9C4 0063
+
+[Max Item - Slot 93]
+3002F9C5 0063
+
+[Max Item - Slot 94]
+3002F9C6 0063
+
+[Max Item - Slot 95]
+3002F9C7 0063
+
+[Max Item - Slot 96]
+3002F9C8 0063
+
+[Max Item - Slot 97]
+3002F9C9 0063
+
+[Max Item - Slot 98]
+3002F9CA 0063
+
+[Max Item - Slot 99]
+3002F9CB 0063
+
+[Max Item - Slot 100]
+3002F9CC 0063
+
+[Max Item - Slot 101]
+3002F9CD 0063
+
+[Max Item - Slot 102]
+3002F9CE 0063
+
+[Max Item - Slot 103]
+3002F9CF 0063
+
+[Max Item - Slot 104]
+3002F9D0 0063
+
+[Max Item - Slot 105]
+3002F9D1 0063
+
+[Max Item - Slot 106]
+3002F9D2 0063
+
+[Max Item - Slot 107]
+3002F9D3 0063
+
+[Max Item - Slot 108]
+3002F9D4 0063
+
+[Max Item - Slot 109]
+3002F9D5 0063
+
+[Max Item - Slot 110]
+3002F9D6 0063
+
+[Max Item - Slot 111]
+3002F9D7 0063
+
+[Max Item - Slot 112]
+3002F9D8 0063
+
+[Max Item - Slot 113]
+3002F9D9 0063
+
+[Max Item - Slot 114]
+3002F9DA 0063
+
+[Max Item - Slot 115]
+3002F9DB 0063
+
+[Max Item - Slot 116]
+3002F9DC 0063
+
+[Max Item - Slot 117]
+3002F9DD 0063
+
+[Max Item - Slot 118]
+3002F9DE 0063
+
+[Max Item - Slot 119]
+3002F9DF 0063
+
+[Max Item - Slot 120]
+3002F9E0 0063
+
+[Max Item - Slot 121]
+3002F9E1 0063
+
+[Max Item - Slot 122]
+3002F9E2 0063
+
+[Max Item - Slot 123]
+3002F9E3 0063
+
+[Max Item - Slot 124]
+3002F9E4 0063
+
+[Max Item - Slot 125]
+3002F9E5 0063
+
+[Max Item - Slot 126]
+3002F9E6 0063
+
+[Max Item - Slot 127]
+3002F9E7 0063
+
+[Max Item - Slot 128]
+3002F9E8 0063
+
+[Max Item - Slot 129]
+3002F9E9 0063
+
+[Max Item - Slot 130]
+3002F9EA 0063
+
+[Max Item - Slot 131]
+3002F9EB 0063
+
+[Max Item - Slot 132]
+3002F9EC 0063
+
+[Max Item - Slot 133]
+3002F9ED 0063
+
+[Max Item - Slot 134]
+3002F9EE 0063
+
+[Max Item - Slot 135]
+3002F9EF 0063
+
+[Max Item - Slot 136]
+3002F9F0 0063
+
+[Max Item - Slot 137]
+3002F9F1 0063
+
+[Max Item - Slot 138]
+3002F9F2 0063
+
+[Max Item - Slot 139]
+3002F9F3 0063
+
+[Max Item - Slot 140]
+3002F9F4 0063
+
+[Max Item - Slot 141]
+3002F9F5 0063
+
+[Max Item - Slot 142]
+3002F9F6 0063
+
+[Max Item - Slot 143]
+3002F9F7 0063
+
+[Max Item - Slot 144]
+3002F9F8 0063
+
+[Max Item - Slot 145]
+3002F9F9 0063
+
+[Max Item - Slot 146]
+3002F9FA 0063
+
+[Max Item - Slot 147]
+3002F9FB 0063
+
+[Max Item - Slot 148]
+3002F9FC 0063
+
+[Max Item - Slot 149]
+3002F9FD 0063
+
+[Max Item - Slot 150]
+3002F9FE 0063
+
+[Max Item - Slot 151]
+3002F9FF 0063
+
+[Max Item - Slot 152]
+3002FA00 0063
+
+[Max Item - Slot 153]
+3002FA01 0063
+
+[Max Item - Slot 154]
+3002FA02 0063
+
+[Max Item - Slot 155]
+3002FA03 0063
+
+[Max Item - Slot 156]
+3002FA04 0063
+
+[Max Item - Slot 157]
+3002FA05 0063
+
+[Max Item - Slot 158]
+3002FA06 0063
+
+[Max Item - Slot 159]
+3002FA07 0063
+
+[Max Item - Slot 160]
+3002FA08 0063
+
+[Max Item - Slot 161]
+3002FA09 0063
+
+[Max Item - Slot 162]
+3002FA0A 0063
+
+[Max Item - Slot 163]
+3002FA0B 0063
+
+[Max Item - Slot 164]
+3002FA0C 0063
+
+[Max Item - Slot 165]
+3002FA0D 0063
+
+[Max Item - Slot 166]
+3002FA0E 0063
+
+[Max Item - Slot 167]
+3002FA0F 0063
+
+[Max Item - Slot 168]
+3002FA10 0063
+
+[Max Item - Slot 169]
+3002FA11 0063
+
+[Max Item - Slot 170]
+3002FA12 0063
+
+[Max Item - Slot 171]
+3002FA13 0063
+
+[Max Item - Slot 172]
+3002FA14 0063
+
+[Max Item - Slot 173]
+3002FA15 0063
+
+[Max Item - Slot 174]
+3002FA16 0063
+
+[Max Item - Slot 175]
+3002FA17 0063
+
+[Max Item - Slot 176]
+3002FA18 0063
+
+[Max Item - Slot 177]
+3002FA19 0063
+
+[Max Item - Slot 178]
+3002FA1A 0063
+
+[Max Item - Slot 179]
+3002FA1B 0063
+
+[Max Item - Slot 180]
+3002FA1C 0063
+
+[Max Item - Slot 181]
+3002FA1D 0063
+
+[Max Item - Slot 182]
+3002FA1E 0063
+
+[Max Item - Slot 183]
+3002FA1F 0063
+
+[Max Item - Slot 184]
+3002FA20 0063
+
+[Max Item - Slot 185]
+3002FA21 0063
+
+[Max Item - Slot 186]
+3002FA22 0063
+
+[Max Item - Slot 187]
+3002FA23 0063
+
+[Max Item - Slot 188]
+3002FA24 0063
+
+[Max Item - Slot 189]
+3002FA25 0063
+
+[Max Item - Slot 190]
+3002FA26 0063
+
+[Max Item - Slot 191]
+3002FA27 0063
+
+[Max Item - Slot 192]
+3002FA28 0063
+
+[Max Item - Slot 193]
+3002FA29 0063
+
+[Max Item - Slot 194]
+3002FA2A 0063
+
+[Max Item - Slot 195]
+3002FA2B 0063
+
+[Max Item - Slot 196]
+3002FA2C 0063
+
+[Max Item - Slot 197]
+3002FA2D 0063
+
+[Max Item - Slot 198]
+3002FA2E 0063
+
+[Max Item - Slot 199]
+3002FA2F 0063
+
+[Max Item - Slot 200]
+3002FA30 0063
+
+[Max Item - Slot 201]
+3002FA31 0063
+
+[Max Item - Slot 202]
+3002FA32 0063
+
+[Max Item - Slot 203]
+3002FA33 0063
+
+[Max Item - Slot 204]
+3002FA34 0063
+
+[Max Item - Slot 205]
+3002FA35 0063
+
+[Max Item - Slot 206]
+3002FA36 0063
+
+[Max Item - Slot 207]
+3002FA37 0063
+
+[Max Item - Slot 208]
+3002FA38 0063
+
+[Max Item - Slot 209]
+3002FA39 0063
+
+[Max Item - Slot 210]
+3002FA3A 0063
+
+[Max Item - Slot 211]
+3002FA3B 0063
+
+[Max Item - Slot 212]
+3002FA3C 0063
+
+[Max Item - Slot 213]
+3002FA3D 0063
+
+[Max Item - Slot 214]
+3002FA3E 0063
+
+[Max Item - Slot 215]
+3002FA3F 0063
+
+[Max Item - Slot 216]
+3002FA40 0063
+
+[Max Item - Slot 217]
+3002FA41 0063
+
+[Max Item - Slot 218]
+3002FA42 0063
+
+[Max Item - Slot 219]
+3002FA43 0063
+
+[Max Item - Slot 220]
+3002FA44 0063
+
+[Max Item - Slot 221]
+3002FA45 0063
+
+[Max Item - Slot 222]
+3002FA46 0063
+
+[Max Item - Slot 223]
+3002FA47 0063
+
+[Max Item - Slot 224]
+3002FA48 0063
+
+[Max Item - Slot 225]
+3002FA49 0063
+
+[Max Item - Slot 226]
+3002FA4A 0063
+
+[Max Item - Slot 227]
+3002FA4B 0063
+
+[Max Item - Slot 228]
+3002FA4C 0063
+
+[Max Item - Slot 229]
+3002FA4D 0063
+
+[Max Item - Slot 230]
+3002FA4E 0063
+
+[Max Item - Slot 231]
+3002FA4F 0063
+
+[Max Item - Slot 232]
+3002FA50 0063
+
+[Max Item - Slot 233]
+3002FA51 0063
+
+[Max Item - Slot 234]
+3002FA52 0063
+
+[Max Item - Slot 235]
+3002FA53 0063
+
+[Max Item - Slot 236]
+3002FA54 0063
+
+[Max Item - Slot 237]
+3002FA55 0063
+
+[Max Item - Slot 238]
+3002FA56 0063
+
+[Max Item - Slot 239]
+3002FA57 0063
+
+[Max Item - Slot 240]
+3002FA58 0063
+
+[Max Item - Slot 241]
+3002FA59 0063
+
+[Max Item - Slot 242]
+3002FA5A 0063
+
+[Max Item - Slot 243]
+3002FA5B 0063
+
+[Max Item - Slot 244]
+3002FA5C 0063
+
+[Max Item - Slot 245]
+3002FA5D 0063
+
+[Max Item - Slot 246]
+3002FA5E 0063
+
+[Max Item - Slot 247]
+3002FA5F 0063
+
+[Max Item - Slot 248]
+3002FA60 0063
+
+[Max Item - Slot 249]
+3002FA61 0063
+
+[Max Item - Slot 250]
+3002FA62 0063
+
+[Max Item - Slot 251]
+3002FA63 0063
+
+[Max Item - Slot 252]
+3002FA64 0063
+
+[Max Item - Slot 253]
+3002FA65 0063
+
+[Max Item - Slot 254]
+3002FA66 0063
+
+[Max Item - Slot 255]
+3002FA67 0063
+
+[Max Item - Slot 256]
+3002FA68 0063
+
+[Adds 4 Characters In Group]
+8002F850 C149
+8002F852 515A
+8002F854 4A59
+
+[Always Have Sprint Shoes (Cheat Device 2.2 or Higher Needed)]
+E102F1DF 0000
+3002F1DF 00FF
+
+[Have All Espers]
+8002FA68 FFFF
+8002FA6A FFFF
+3002FA6C 00FF
+
+[Infinite GP]
+8002F860 FFFF
+
+[Infinite Item Usage All Slots]
+8010B8E6 2400
+
+[Invisible Sprite Code (Field Only)]
+30030101 00FF
+
+[Max GP]
+8002F860 967F
+8002F862 0098
+
+[Max Steps]
+8002F866 967F
+3002F868 0098
+
+[No Steps]
+8002F866 0000
+
+[Time 00 Minutes]
+3002E21C 0000
+
+[Time 00 Seconds]
+3002E21D 0000
+
+[Time 00 hours]
+3002E21B 0000
+
+[More Misc. - Able to Use Airship]
+D002E006 0010
+8002F1FA 0001
+D002E006 0010
+8002F1FC 6302
+D002E006 0010
+8002F1FE 13F5
+
+[More Misc. - Already Talked to All People]
+8002FEC0 FFFF
+8002FEC2 FFFF
+8002FEC4 FFFF
+
+[More Misc. - Always In Cinematic Camera View]
+8002FED8 FFFF
+
+[More Misc. - Enable Airship]
+E003220C 0000
+3002FEB7 0006
+
+[More Misc. - Have All Rare Items]
+8002FEBA FFFF
+8002FEBC FFFF
+
+[More Misc. - Infinite Time to Talk to People]
+8002F188 C37A
+8002F18A 8C37
+
+[More Misc. - Walk Thru Walls (In Field)]
+D0114660 0068
+80114662 2400
+D01146A4 0057
+801146A6 2400
+D01146C8 0016
+801146CA 1000
+D01147C8 001C
+801147CA 1000
+D01147FC 000F
+801147FE 1000
+
+[More Misc. - Walk Thru Walls (World Map)]
+D00D37A8 0029
+800D37AA 2400
+D00D35AC 00A8
+800D35AE 2400
+D00D34AC 00E8
+800D34AE 2400
+D00D36A8 0069
+800D36AA 2400
+
+[Special Attack - Have All Blitzes]
+3002FD28 00FF
+
+[Special Attack - Have All Dances]
+3002FD4C 00FF
+
+[Special Attack - Have All Lores]
+3002FD29 00FF
+8002FD2A FFFF
+
+[Special Attack - Have All Rage Attacks]
+8002FD2C FFFF
+8002FD2E FFFF
+8002FD30 FFFF
+8002FD32 FFFF
+8002FD34 FFFF
+8002FD36 FFFF
+8002FD38 FFFF
+8002FD3A FFFF
+8002FD3C FFFF
+8002FD3E FFFF
+8002FD40 FFFF
+8002FD42 FFFF
+8002FD44 FFFF
+8002FD46 FFFF
+8002FD48 FFFF
+8002FD4A FFFF
+
+[Special Attack - Have All Rage Attacks (Cheat Device 2.2 or Higher Needed)]
+50001002 0000
+8002FD2C FFFF
+
+[Special Attack - Have All Sword Techniques]
+3002FCF7 00FF
+
+[Terra/Banon/Edgar Scenario - Bypass Room Traps in Narshe]
+8002EC36 0200
+
+[World of Light Areas - Near Albrook]
+8002FF62 CA89
+
+[World of Light Areas - Near Coliseum Owners House]
+8002FF62 0823
+
+[World of Light Areas - Near Cresent Cave]
+8002FF62 96D5
+
+[World of Light Areas - Near Doma Castle]
+8002FF62 539E
+
+[World of Light Areas - Near Esper Cave]
+8002FF62 C2A2
+
+[World of Light Areas - Near Figaro Castle]
+8002FF62 3A1E
+
+[World of Light Areas - Near House Where You Meet Shadow]
+8002FF62 24A5
+
+[World of Light Areas - Near Imperial Camp Site]
+8002FF62 45B5
+
+[World of Light Areas - Near Jidoor]
+8002FF62 851C
+
+[World of Light Areas - Near Maranda]
+8002FF62 E344
+
+[World of Light Areas - Near Mobliz]
+8002FF62 75DB
+
+[World of Light Areas - Near Narshe]
+8002FF62 2354
+
+[World of Light Areas - Near Nikeah]
+8002FF62 3C74
+
+[World of Light Areas - Near Opra House]
+8002FF62 9B2D
+
+[World of Light Areas - Near Returners Hideout]
+8002FF62 4268
+
+[World of Light Areas - Near Sabin's Master Home]
+8002FF62 6459
+
+[World of Light Areas - Near South Figaro]
+8002FF62 6D59
+
+[World of Light Areas - Near Thamasa]
+8002FF62 81F9
+
+[World of Light Areas - Near Tzen]
+8002FF62 9778
+
+[World of Light Areas - Near Vector]
+8002FF62 BD79
+
+[World of Light Areas - Near Zozo]
+8002FF62 5A16

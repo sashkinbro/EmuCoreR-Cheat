@@ -1,0 +1,21 @@
+# Tekken (SLUS-00006)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tekken%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit Anywhere Both Players]
+80048CCE 2400
+
+[Select All Extra Players]
+801273D0 FFFF
+801273D2 00FF
+
+[Sudden Death Mode P1]
+D0125180 0258
+801232DE 0001
+
+[Sudden Death Mode P2]
+D0125180 0258
+80124312 0001

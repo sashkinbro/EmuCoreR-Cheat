@@ -1,0 +1,21 @@
+# NHL 98 (SLUS-00519)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NHL%2098%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Away Team is Always Shorthanded 1]
+800FD366 003C
+
+[Away Team is Always Shorthanded 2]
+800FD36E 003C
+
+[Enables International Players to be released into the NHL Free Agent Pool]
+80130176 0001
+
+[Home Team is Always Shorthanded 1]
+800FD278 003C
+
+[Home Team is Always Shorthanded 2]
+800FD286 003C

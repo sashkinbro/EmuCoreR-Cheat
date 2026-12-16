@@ -1,0 +1,204 @@
+# Warzone 2100 (SLUS-00819)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Warzone%202100%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Campaign 1 Only - Able to Build 4 Kev's Super Weapon Tanks]
+3013506C 0003
+3013521C 0003
+301353CC 0003
+3013557C 0003
+
+[In-Game Cheat - All Tanks Blink]
+800DDABC 6E6E
+
+[In-Game Cheat - Cheat Activator]
+800DAA40 0001
+
+[In-Game Cheat - Instant Research]
+800DBB4C 0040
+
+[In-Game Cheat - Make Everything Visible On Radar]
+800D9764 0001
+
+[In-Game Cheat - Super Units All Campaigns]
+800DCB38 F000
+
+[In-Game Cheat - True Infinite Power]
+800DC7A0 0000
+
+[Unlock Structure - *BaBa Mortar Pit*]
+3019C9EC 0001
+
+[Unlock Structure - *Cooling Tower*]
+8019CA02 0101
+
+[Unlock Structure - *Nuclear Reactor*]
+8019CA10 0101
+
+[Unlock Structure - *Scavenger End Tower*]
+3019C9EA 0001
+
+[Unlock Structure - *Sys-NX-CBTower*]
+3019CA19 0001
+
+[Unlock Structure - *Uplink Centre*]
+3019CA1C 0001
+
+[Unlock Structure - Angel Missle Emplacement]
+3019CA05 0001
+
+[Unlock Structure - Bombard Pit]
+3019CA07 0001
+
+[Unlock Structure - Cannon Tower]
+3019C9F0 0001
+
+[Unlock Structure - CB Tower]
+3019CA18 0001
+
+[Unlock Structure - Command Relay Center]
+3019C9F1 0001
+
+[Unlock Structure - Cyborg Factory]
+8019C9F4 0101
+
+[Unlock Structure - Demolish Structure]
+3019C9E4 0001
+
+[Unlock Structure - Downed Transport]
+3019CA23 0001
+
+[Unlock Structure - Factory]
+3019C9F8 0001
+
+[Unlock Structure - Flamer Bunker]
+3019CA16 0001
+
+[Unlock Structure - Flamer Guard Tower]
+3019CA0D 0001
+
+[Unlock Structure - Flamer Hardpoint]
+3019CA21 0001
+
+[Unlock Structure - Hardcrete Wall]
+8019C9F6 0101
+
+[Unlock Structure - Heavy Cannon Hardpoint]
+3019CA20 0001
+
+[Unlock Structure - Heavy Machinegun Bunker]
+3019CA14 0001
+
+[Unlock Structure - Heavy Machinegun Guard Tower]
+3019CA0C 0001
+
+[Unlock Structure - Heavy Machinegun Hardpoint]
+3019CA1D 0001
+
+[Unlock Structure - Lancer Bunker]
+3019CA17 0001
+
+[Unlock Structure - Lancer Guard Tower]
+3019CA0E 0001
+
+[Unlock Structure - Lancer Hardpoint]
+3019CA22 0001
+
+[Unlock Structure - Light Cannon Bunker]
+3019CA15 0001
+
+[Unlock Structure - Light Cannon Hardpoint]
+3019CA1E 0001
+
+[Unlock Structure - Machinegun Bunker]
+3019CA12 0001
+
+[Unlock Structure - Machinegun Guard Tower]
+3019CA0A 0001
+
+[Unlock Structure - Medium Cannon Hardpoint]
+3019CA1F 0001
+
+[Unlock Structure - Mini-Pod Rocket Guard Tower]
+3019CA0F 0001
+
+[Unlock Structure - Mortar Pit]
+3019CA06 0001
+
+[Unlock Structure - MRL Emplacement]
+3019CA08 0001
+
+[Unlock Structure - New Paradigm Command Center]
+8019C9F2 0101
+
+[Unlock Structure - Oil Derrick]
+3019C9FE 0001
+
+[Unlock Structure - Power Generator]
+3019C9F9 0001
+
+[Unlock Structure - Repair Facility]
+8019C9FA 0101
+
+[Unlock Structure - Research Facility]
+3019C9FC 0001
+
+[Unlock Structure - Research Module]
+3019C9FD 0001
+
+[Unlock Structure - Ripple Rocket Battery]
+3019CA09 0001
+
+[Unlock Structure - Scavenger AT-Rocket Pit]
+3019C9EF 0001
+
+[Unlock Structure - Scavenger Bunker]
+3019C9E5 0001
+
+[Unlock Structure - Scavenger Factory]
+8019C9E6 0101
+
+[Unlock Structure - Scavenger Flame Tower]
+3019C9E8 0001
+
+[Unlock Structure - Scavenger Gun Tower]
+3019C9E9 0001
+
+[Unlock Structure - Scavenger Horizontal Wall]
+3019C9EB 0001
+
+[Unlock Structure - Scavenger Power Generator]
+3019C9ED 0001
+
+[Unlock Structure - Scavenger Rocket Pit]
+3019C9EE 0001
+
+[Unlock Structure - Sensor Tower]
+8019CA1A 0101
+
+[Unlock Structure - Tank Killer Emplacement]
+3019CA04 0001
+
+[Unlock Structure - Tank Traps]
+3019C9FF 0001
+
+[Unlock Structure - Twin Machinegun Bunker]
+3019CA13 0001
+
+[Unlock Structure - Twin Machinegun Guard Tower]
+3019CA0B 0001
+
+[Unlock Structure - VTOL Factory]
+3019CA00 0001
+
+[Unlock Structure - VTOL Rearming Pad]
+3019CA01 0001
+
+[Vehicle Design - Allows Sensor Tanks & Trucks Weapon Abilities]
+800DE258 0001
+
+[Vehicle Design - Use Trucks Turret]
+800DE248 0001

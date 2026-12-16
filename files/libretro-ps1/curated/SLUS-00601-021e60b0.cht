@@ -1,0 +1,156 @@
+# Skullmonkeys (SLUS-00601)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Skullmonkeys%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have Glidey Bird]
+3009B24B 0002
+
+[Have Glidey Bird And Halo]
+3009B24B 0003
+
+[Infinite Halo]
+3009B24B 0001
+
+[Infinite Halo's (Invincibility)]
+3009B247 0064
+
+[Infinite Homing Birds]
+3009B248 0009
+
+[Infinite Klones]
+3009B249 0009
+
+[Infinite Lives (Alt)]
+3009B245 0009
+
+[Infinite Phart Heads]
+3009B249 0064
+
+[Infinite Radiant Ball]
+3009B24A 0009
+
+[Infinite Super Willie's]
+8009B250 0064
+
+[Infinite Universal Enema's]
+3009B24A 0064
+
+[Press Triangle To Scroll Camera Right (Very Useful)]
+D009B1A8 0010
+8009DCF0 0170
+
+[First Section Only - Invincible]
+8019480C EE5C
+
+[First Section Only - Moon Jump Code (ASM)]
+D009B1A8 0040
+801947F4 2400
+
+[First Section Only - Start With Extra Points]
+D009B236 0000
+8009B236 0FFF
+
+[Invincibility - Level 10]
+801BCBFC EE5C
+
+[Invincibility - Level 11]
+80191B6C EE5C
+
+[Invincibility - Level 12]
+8017D04C EE5C
+
+[Invincibility - Level 13]
+80195E0C EE5C
+
+[Invincibility - Level 14]
+80196F8C EE5C
+
+[Invincibility - Level 15]
+801AB6EC EE5C
+
+[Invincibility - Level 17]
+8019811C EE5C
+
+[Invincibility - Level 18]
+8018496C EE5C
+
+[Invincibility - Level 2]
+801946BC EE5C
+
+[Invincibility - Level 3]
+801B1C0C EE5C
+
+[Invincibility - Level 4]
+801AA56C EE5C
+
+[Invincibility - Level 5]
+80187C1C EE5C
+
+[Invincibility - Level 6]
+801881EC EE5C
+
+[Invincibility - Level 7]
+8018F5BC EE5C
+
+[Invincibility - Level 8]
+8019C73C EE5C
+
+[Invincibility - Level 9]
+80186F9C EE5C
+
+[Invincibility - Level A]
+801B46AC EE5C
+
+[Moon Jump - Level 10:YNT Eggs]
+801BCBE4 2400
+
+[Moon Jump - Level 11:Monk Rushmore]
+80191B54 2400
+
+[Moon Jump - Level 12:The 1970's]
+8017D034 2400
+
+[Moon Jump - Level 13:Soar Head]
+80195DF4 2400
+
+[Moon Jump - Level 14:Shards]
+80196F74 2400
+
+[Moon Jump - Level 15:Castle de los Muertos]
+801AB6D4 2400
+
+[Moon Jump - Level 17:Worm Graveyard]
+80198104 2400
+
+[Moon Jump - Level 18:Evil Engine #9]
+80184954 2400
+
+[Moon Jump - Level 2:Monkey Shrines]
+801946A4 2400
+
+[Moon Jump - Level 3:Hard Boiler]
+801B1BF4 2400
+
+[Moon Jump - Level 4:Sno]
+801AA554 2400
+
+[Moon Jump - Level 5:SkullMonkey Brand Hot Dogs]
+80187C04 2400
+
+[Moon Jump - Level 6:Elevated Structure of Terror]
+801881D4 2400
+
+[Moon Jump - Level 7:YNT Death Garden]
+8018F5A4 2400
+
+[Moon Jump - Level 8:YNT Mines]
+8019C724 2400
+
+[Moon Jump - Level 9:YNT Weeds]
+80186F84 2400
+
+[Moon Jump - Level A:SkullMonkey Gate]
+801B4694 2400

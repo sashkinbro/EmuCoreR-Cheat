@@ -1,0 +1,42 @@
+# Tony Hawk's Pro Skater 4 (SLUS-01485)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tony%20Hawk%27s%20Pro%20Skater%204%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Stats Points - Andrew Reynolds]
+800BEB88 FF00
+
+[Infinite Stats Points - Bob Burnquist]
+800BEF88 FF00
+
+[Infinite Stats Points - Bucky Lasek]
+800BE888 FF00
+
+[Infinite Stats Points - Chad Muska]
+800BEA88 FF00
+
+[Infinite Stats Points - Elissa Steamer]
+800BED88 FF00
+
+[Infinite Stats Points - Eric Koston]
+800BE788 FF00
+
+[Infinite Stats Points - Geoff Rowley]
+800BEC88 FF00
+
+[Infinite Stats Points - Jamie Thomas]
+800BEE88 FF00
+
+[Infinite Stats Points - Kareem Campbell]
+800BE588 FF00
+
+[Infinite Stats Points - Rodney Mullen]
+800BE988 FF00
+
+[Infinite Stats Points - Rune Glifberg]
+800BE688 FF00
+
+[Infinite Stats Points - Steve Caballero]
+800BE488 FF00

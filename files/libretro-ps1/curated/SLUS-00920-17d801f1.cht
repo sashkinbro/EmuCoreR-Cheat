@@ -1,0 +1,126 @@
+# Fear Effect (SLUS-00920, SLUS-01056, SLUS-01057, SLUS-01058)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Fear%20Effect%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Shot Kills]
+30077810 0004
+
+[3x: Ammo at Pick-Up]
+30077810 0008
+
+[Infinite Ammo (&) No-Fear]
+30077810 0003
+
+[Infinite: Ammo]
+30077810 0001
+
+[IPS / Infinite: Ammo / No-Fear / 1-Shot Kills]
+30077810 0017
+
+[IPS / Instant Puzzle Solution]
+30077810 0010
+
+[IPS (&) Infinite: Ammo]
+30077810 0011
+
+[IPS (&) Infinite: Ammo (&) No-Fear]
+30077810 0013
+
+[IPS (&) No-Fear]
+30077810 0012
+
+[No-Fear / (Invincibilty)]
+30077810 0002
+
+[Deke - Have .90 Pistol]
+8008E018 0002
+8008E01A 6363
+
+[Deke - Have Assault Rifle]
+8008E024 0001
+8008E026 0063
+
+[Deke - Have MK V Assault Rifle]
+8008E030 0001
+8008E032 0063
+
+[Deke - Have Shot Pistol]
+8008E020 0002
+8008E022 6363
+
+[Deke - Have Shotgun]
+8008E02C 0001
+8008E02E 0063
+
+[Deke - Have SMG]
+8008E01C 0002
+8008E01E 6363
+
+[Hana - Have Assault Rifle]
+8008DF1C 0001
+8008DF1E 0063
+
+[Hana - Have Duel .90 Pistols]
+8008DF10 0002
+8008DF12 6363
+
+[Hana - Have HK V Assault Rifle]
+8008DF28 0001
+8008DF2A 0063
+
+[Hana - Have Shot Pistol]
+8008DF18 0002
+8008DF1A 6363
+
+[Hana - Have Shotgun]
+8008DF24 0001
+8008DF26 0063
+
+[Hana - Have SMG]
+8008DF14 0002
+8008DF16 6363
+
+[Hana - Infinite Ammo .90 Pistol]
+8008DF12 0063
+
+[Hana - Infinite Ammo Machine Pistol]
+8008DF16 0063
+
+[Royce - Have .90 Pistol]
+8008DF94 0002
+8008DF96 6363
+
+[Royce - Have Assault Rifle]
+8008DFA0 0001
+8008DFA2 0063
+
+[Royce - Have MK V Assault Rifle]
+8008DFAC 0001
+8008DFAE 0063
+
+[Royce - Have Shot Pistol]
+8008DF9C 0002
+8008DF9E 6363
+
+[Royce - Have Shotgun]
+8008DFA8 0001
+8008DFAA 0063
+
+[Royce - Have SMG]
+8008DF98 0002
+8008DF9A 6363
+
+[All Cheats On (Use Individually)]
+30077810 003F
+
+[Suicide Mode (Use Individually)]
+30077810 0020
+
+[Suicide Mode (&) 3x: Ammo (Use Individually)]
+30077810 0028
+
+[Suicide Mode (&) 3x: Ammo (&) IPS (Use Individually)]
+30077810 0038

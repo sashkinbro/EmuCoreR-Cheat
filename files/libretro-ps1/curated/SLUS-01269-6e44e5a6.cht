@@ -1,0 +1,24 @@
+# Knockout Kings 2001 (SLUS-01269)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Knockout%20Kings%202001%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Create A Boxer - Max Chin]
+300ED0D0 0064
+
+[Create A Boxer - Max Cuts]
+300ED0D6 0064
+
+[Create A Boxer - Max Heart]
+300ED0DE 0064
+
+[Create A Boxer - Max Power]
+300ED0E6 0064
+
+[Create A Boxer - Max Speed]
+300ED0DA 0064
+
+[Create A Boxer - Max Stamina]
+300ED0F4 0064

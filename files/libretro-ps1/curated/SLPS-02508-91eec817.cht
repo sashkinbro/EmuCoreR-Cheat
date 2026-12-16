@@ -1,0 +1,28 @@
+# Street Fighter EX2 Plus (SLPS-02508)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Street%20Fighter%20EX2%20Plus%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On)]
+D01BD48A 1040
+801BD48A 1000
+
+[All Hidden Characters]
+801F47B0 FFFF
+801F47B2 FFFF
+
+[Hit Anywhere (Both Players)]
+801419FA 2400
+
+[P1 No HP]
+801E9204 0000
+
+[P1 No Power Gauge]
+801217AC 0000
+801E9204 0000
+
+[P2 No Power Gauge]
+801EAA80 0000
+8012A554 0000

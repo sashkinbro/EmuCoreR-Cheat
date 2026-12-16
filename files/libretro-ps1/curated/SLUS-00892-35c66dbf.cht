@@ -1,0 +1,2823 @@
+# Final Fantasy VIII (SLUS-00892)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20VIII%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[99/99 HP for Boko (Pocketstaion mini game)]
+800786DA 9999
+
+['ff8 OverKill code']
+D01FFFBC 0001
+800EF374 0000
+D01FFFBC 0001
+800ED990 0200
+D01FFFBC 0001
+800ED1D8 0000
+D01FFFBC 0001
+800ED2A8 0000
+D01FFFBC 0001
+800ED378 0000
+
+[Always Get All Cards Played By Foe]
+301D4332 0001
+301D4352 0001
+301D4372 0001
+301D4392 0001
+
+[Always Win Card Game]
+801D30FC 0001
+
+[Automatic Win]
+C0082E3E 0001
+800ED448 0001
+800ED518 0001
+800ED5E8 0001
+800ED6B8 0001
+800ED788 0001
+800ED858 0001
+
+[Enable PocketStation Menu]
+800786D8 0001
+
+[Escape ANY Battle (Including Bosses)]
+80082C0A 0000
+
+[Infinite Time During Missions]
+8007804C 0528
+
+[Infinite Time for Zell's Limit]
+800DF1D6 2400
+
+[Invincable In Battle]
+80078892 270E
+80078A62 070F
+80078C32 270F
+
+[L1 for Speed boost (Ragnorak, Balamb, Cars)]
+D0082DEE 0004
+800C4D40 01FF
+
+[Press R1+X To Skip FMV]
+D01E8984 A0DC
+801E8992 14E0
+D01E8984 A0DC
+801E89AA 1440
+D01E8984 A0DC
+D00705E8 0048
+801E8992 2400
+D01E8984 A0DC
+D00705E8 0048
+
+[Ultra Fast Music]
+80073D92 FFFF
+
+[Walk Anywhere (World Map)]
+800D252A 0000
+800D2556 0000
+800D2582 0000
+800D25AE 0000
+800D25DA 0000
+
+[Abilities: Refinement/Modding - Forbid Med-RF: Status Guard -> Ribbon; 1/4]
+D01FA6DC 8F28
+301E8F57 0064
+
+[Abilities: Refinement/Modding - Tool Refine: Cursed Spikes -> Dark Matter 1/1 ratio]
+D01FA6DC 9178
+301E926E 0001
+
+[Abilities: Refinement/Modding - Tool Refine: GF(Siren) Can refine Dark Matter at level 01]
+D01FA6DC 9178
+301E926C 0001
+
+[Max EXP After-Battle]
+50000602 0000
+80078C94 FFFF
+
+[No EXP After-Battle]
+50000602 0000
+80078C94 0000
+
+[After-Battle - Skip Exp/Items Menu]
+80083928 0101
+
+[Any Item In Any Slot - Set 1 of 6]
+D01E7CCC 520C
+801E7CD0 2034
+D01E7CCC 520C
+801E7CD2 0C00
+D01E7CCC 520C
+801E7CD6 2400
+D01E7CCC 520C
+801E7CE2 2400
+800080D0 0010
+800080D2 9016
+800080D4 0001
+800080D6 3409
+
+[Any Item In Any Slot - Set 2 of 6]
+800080D8 001B
+800080DA 16C0
+800080DC B023
+800080DE 02C9
+800080E0 8020
+800080E2 3C0E
+800080E4 0003
+800080E6 328C
+800080E8 A694
+800080EA 85CE
+800080EC 8007
+800080EE 3C01
+
+[Any Item In Any Slot - Set 3 of 6]
+800080F0 7EBC
+800080F2 3421
+800080F4 7040
+800080F6 000E
+800080F8 0D21
+800080FA 002E
+800080FC 0002
+800080FE 1180
+80008100 0001
+80008102 328C
+80008104 0001
+80008106 2421
+
+[Any Item In Any Slot - Set 4 of 6]
+80008108 0000
+8000810A 9022
+8000810E 2400
+80008110 000A
+80008112 1580
+80008114 0002
+80008116 328C
+80008118 0003
+8000811A 1580
+8000811C 0002
+8000811E 328C
+80008120 0003
+
+[Any Item In Any Slot - Set 5 of 6]
+80008122 1580
+80008124 0008
+80008126 328C
+80008128 0002
+8000812A 1180
+8000812C 0004
+8000812E 328C
+80008130 0001
+80008132 2442
+80008134 0002
+80008136 1180
+8000813A 2400
+
+[Any Item In Any Slot - Set 6 of 6]
+8000813C FFFF
+8000813E 2442
+80008142 A022
+80008144 000A
+80008146 3416
+80008148 0010
+8000814A A016
+8000814C 0008
+8000814E 03E0
+80008150 8006
+80008152 3C01
+
+[Battle Camera Control - L1]
+D0082DEE 0004
+E2082DF0 0040
+100E3D88 0004
+D0082DEE 0004
+E3082DF0 00C0
+110E3D88 0004
+D0082DEE 0004
+E2082DF1 0040
+100E3D8A 0004
+D0082DEE 0004
+E3082DF1 00C0
+110E3D8A 0004
+
+[Battle Camera Control - L2]
+D0082DEE 0001
+E2082DF0 0040
+100E3D80 0004
+D0082DEE 0001
+E3082DF0 00C0
+110E3D80 0004
+D0082DEE 0001
+E2082DF1 0040
+100E3D82 0004
+D0082DEE 0001
+E3082DF1 00C0
+110E3D82 0004
+
+[Battle Camera Control - R2]
+D0082DEE 0002
+E2082DF0 0040
+100E3D84 0004
+D0082DEE 0002
+E3082DF0 00C0
+110E3D84 0004
+D0082DEE 0002
+E2082DF1 0040
+100E3D8C 0004
+D0082DEE 0002
+E3082DF1 00C0
+110E3D8C 0004
+
+[Call Shop-Shop Activator - 0 Escapes From Battle]
+8007805A 0000
+
+[Call Shop-Shop Activator - 10000000 Battles/Battles Won]
+80078054 9680
+80078056 0098
+
+[Call Shop-Shop Activator - Balamb Shop]
+80077CEC 0001
+
+[Call Shop-Shop Activator - Deling City Shop]
+80077D28 0001
+
+[Call Shop-Shop Activator - Dollet Shop]
+80077D00 0001
+
+[Call Shop-Shop Activator - Enable Switch Characters & Save Anywhere]
+300781A9 000F
+
+[Call Shop-Shop Activator - Esthar Book Store]
+80077E40 0001
+
+[Call Shop-Shop Activator - Esthar Pet Shop]
+80077E2C 0001
+
+[Call Shop-Shop Activator - FH Shop]
+80077D50 0001
+
+[Call Shop-Shop Activator - Infinite Gil Dream World]
+80077E88 FFFF
+
+[Call Shop-Shop Activator - Man From Garden]
+80077E18 0001
+
+[Call Shop-Shop Activator - Max Gil Dream World]
+80077E88 967F
+80077E8A 0098
+
+[Call Shop-Shop Activator - Open 4th Warp Gate (Ultimecia Castle)]
+30078249 001B
+
+[Call Shop-Shop Activator - Re-Enable Item/Magic/GF (Ultemecia Castle)]
+80077E5E 0002
+
+[Call Shop-Shop Activator - Recover Lunatic Pandora Mission Timer]
+8007804C 0385
+
+[Call Shop-Shop Activator - Timber Pet Shop]
+80077CD8 0001
+
+[Call Shop-Shop Activator - Timber Shop]
+80077D14 0001
+
+[Call Shop-Shop Activator - Trabia Shop]
+80077D64 0001
+
+[Call Shop-Shop Activator - Walked 10000000 Times]
+80082C14 9680
+80082C16 0098
+
+[Call Shop-Shop Activator - Winhill Shop]
+80077D3C 0001
+
+[Call Shop-Shop Activator - Character 1 - Esthar Shop]
+80077D78 0001
+
+[Call Shop-Shop Activator - Character 2 - Esthar Shop]
+80077E54 0001
+
+[Cards Won Modifier - Gain 255 AP After Every Battle]
+80078CE0 00FF
+
+[Cards Won Modifier - One Fight for One Level]
+80078C94 03E8
+80078C96 03E8
+80078C98 03E8
+80078C9A 0000
+80078C9C 0000
+80078C9E 0000
+
+[Character Codes - All Characters - Have All Characters Unlocked (ASM)]
+80036F2C FFFF
+80036F2E 2402
+
+[Character Codes - Edea - Enable Character]
+80077CC4 0001
+
+[Character Codes - Edea - Infinite HP]
+80077C30 270F
+
+[Character Codes - Edea - Max Experience]
+80077C34 E0FF
+80077C36 05F4
+
+[Character Codes - Edea - Max HP]
+80077C32 270F
+
+[Character Codes - Edea - Max Luck]
+30077C3F 00FF
+
+[Character Codes - Edea - Max Mag]
+30077C3C 00FF
+
+[Character Codes - Edea - Max Spd]
+30077C3E 00FF
+
+[Character Codes - Edea - Max Spr]
+30077C3D 00FF
+
+[Character Codes - Edea - Max Str]
+30077C3A 00FF
+
+[Character Codes - Edea - Max Vit]
+30077C3B 00FF
+
+[Character Codes - Irvine - Enable Character]
+800779CC 0001
+
+[Character Codes - Irvine - Infinite HP]
+80077938 270F
+
+[Character Codes - Irvine - Max Experience]
+8007793C E0FF
+8007793E 05F4
+
+[Character Codes - Irvine - Max HP]
+8007793A 270F
+
+[Character Codes - Irvine - Max Luck]
+30077947 00FF
+
+[Character Codes - Irvine - Max Mag]
+30077944 00FF
+
+[Character Codes - Irvine - Max Spd]
+30077946 00FF
+
+[Character Codes - Irvine - Max Spr]
+30077945 00FF
+
+[Character Codes - Irvine - Max Str]
+30077942 00FF
+
+[Character Codes - Irvine - Max Vit]
+30077943 00FF
+
+[Character Codes - Quistis - Enable Character]
+80077A64 0001
+
+[Character Codes - Quistis - Infinite HP]
+800779D0 270F
+
+[Character Codes - Quistis - Max Experience]
+800779D4 E0FF
+800779D6 05F5
+
+[Character Codes - Quistis - Max HP]
+800779D2 270F
+
+[Character Codes - Quistis - Max Luck]
+300779DF 00FF
+
+[Character Codes - Quistis - Max Mag]
+300779DC 00FF
+
+[Character Codes - Quistis - Max Spd]
+300779DE 00FF
+
+[Character Codes - Quistis - Max Spr]
+300779DD 00FF
+
+[Character Codes - Quistis - Max Str]
+300779DA 00FF
+
+[Character Codes - Quistis - Max Vit]
+300779DB 00FF
+
+[Character Codes - Rinoa - Enable Character]
+80077AFC 0001
+
+[Character Codes - Rinoa - Infinite HP]
+80077A68 270F
+
+[Character Codes - Rinoa - Max Experience]
+80077A6C E0FF
+80077A6E 05F4
+
+[Character Codes - Rinoa - Max HP]
+80077A6A 270F
+
+[Character Codes - Rinoa - Max Luck]
+30077A77 00FF
+
+[Character Codes - Rinoa - Max Mag]
+30077A74 00FF
+
+[Character Codes - Rinoa - Max Spd]
+30077A76 00FF
+
+[Character Codes - Rinoa - Max Spr]
+30077A75 00FF
+
+[Character Codes - Rinoa - Max Str]
+30077A72 00FF
+
+[Character Codes - Rinoa - Max Vit]
+30077A73 00FF
+
+[Character Codes - Seifer - Enable Character]
+80077C2C 0001
+
+[Character Codes - Seifer - Infinite HP]
+80077B98 270F
+
+[Character Codes - Seifer - Max Experience]
+80077B9C E0FF
+80077B9E 05F4
+
+[Character Codes - Seifer - Max HP]
+80077B9A 270F
+
+[Character Codes - Seifer - Max Luck]
+30077BA7 00FF
+
+[Character Codes - Seifer - Max Mag]
+30077BA4 00FF
+
+[Character Codes - Seifer - Max Spd]
+30077BA6 00FF
+
+[Character Codes - Seifer - Max Spr]
+30077BA5 00FF
+
+[Character Codes - Seifer - Max Str]
+30077BA2 00FF
+
+[Character Codes - Seifer - Max Vit]
+30077BA3 00FF
+
+[Character Codes - Selphie - Enable Character]
+80077B94 0001
+
+[Character Codes - Selphie - Infinite HP]
+80077B00 270F
+
+[Character Codes - Selphie - Max Experience]
+80077B04 E0FF
+80077B06 05F4
+
+[Character Codes - Selphie - Max HP]
+80077B02 270F
+
+[Character Codes - Selphie - Max Luck]
+30077B0F 00FF
+
+[Character Codes - Selphie - Max Mag]
+30077B0C 00FF
+
+[Character Codes - Selphie - Max Spd]
+30077B0E 00FF
+
+[Character Codes - Selphie - Max Spr]
+30077B0D 00FF
+
+[Character Codes - Selphie - Max Str]
+30077B0A 00FF
+
+[Character Codes - Selphie - Max Vit]
+30077B0B 00FF
+
+[Character Codes - Squall & Laguna - Enable Character]
+8007789C 0001
+
+[Character Codes - Squall & Laguna - Infinite HP]
+80077808 270F
+
+[Character Codes - Squall & Laguna - Max Experience]
+8007780C E0FF
+8007780E 05F5
+
+[Character Codes - Squall & Laguna - Max HP]
+8007780A 270F
+
+[Character Codes - Squall & Laguna - Max Luck]
+30077817 00FF
+
+[Character Codes - Squall & Laguna - Max Mag]
+30077814 00FF
+
+[Character Codes - Squall & Laguna - Max Spd]
+30077816 00FF
+
+[Character Codes - Squall & Laguna - Max Spr]
+30077815 00FF
+
+[Character Codes - Squall & Laguna - Max Str]
+30077812 00FF
+
+[Character Codes - Squall & Laguna - Max Vit]
+30077813 00FF
+
+[Character Codes - Zell - Enable Character]
+80077934 0001
+
+[Character Codes - Zell - Infinite HP]
+800778A0 270F
+
+[Character Codes - Zell - Max Experience]
+800778A4 E0FF
+800778A6 05F4
+
+[Character Codes - Zell - Max HP]
+800778A2 270F
+
+[Character Codes - Zell - Max Luck]
+300778AF 00FF
+
+[Character Codes - Zell - Max Mag]
+300778AC 00FF
+
+[Character Codes - Zell - Max Spd]
+300778AE 00FF
+
+[Character Codes - Zell - Max Spr]
+300778AD 00FF
+
+[Character Codes - Zell - Max Str]
+300778AA 00FF
+
+[Character Codes - Zell - Max Vit]
+300778AB 00FF
+
+[Character Position Modifier - Always Run]
+3007064C 0001
+
+[Character Position Modifier - Always Walk]
+3007064C 0000
+
+[Character Position Modifier - Infinite Fuel Over World]
+30077FFF 0064
+
+[Character Position Modifier - Infinite Health Mini Battle (Squall Garden Battle/Laguna Dragon Battle)]
+8007823A 0258
+8008377A 0258
+
+[Character Position Modifier - No Health Mini Battle (Enemy Garden Battle/Enemy Dragon Battle)]
+D00831E8 0100
+8007823C 0001
+D00831E8 0100
+8008378A 0001
+
+[Enemy Modifier - Enemies are less likely to miss attacks (ASM)]
+D005F146 0003
+800231B6 2400
+
+[Enemy Modifier - Level 0 Enemies (ASM)]
+D005F146 0003
+800A7174 0000
+D005F146 0003
+800A7176 3402
+
+[Enemy Modifier - Level 255 Enemies (ASM)]
+D005F146 0003
+800A7174 00FF
+D005F146 0003
+800A7176 3402
+
+[Enemy Modifier - Swap Ultima and Omega weapon]
+D0082C08 0162
+300F0442 0082
+D0082C08 01CE
+300F0442 006A
+
+[Enemy Modifier - T-Rex's get swapped for Ultima Weapons]
+D00F0442 0043
+300F0442 006A
+
+[GF Codes - (ALL GF's) - All GF Abilities cost 1 AP]
+50007308 0000
+3007CEEC 0001
+
+[GF Codes - (ALL GF's) - All GF's In Party Have Lvl Maxed]
+800216C0 00FF
+
+[GF Codes - Alexander - Max Exp]
+80078DB4 E0FF
+80078DB6 05F5
+
+[GF Codes - Bahamut - Max Exp]
+80078DCC E0FF
+80078DCE 05F5
+
+[GF Codes - Brothers - Max Exp]
+80078D6C E0FF
+80078D6E 05F5
+
+[GF Codes - Cactuar - Max Exp]
+80078DD8 E0FF
+80078DDA 05F5
+
+[GF Codes - Carbuncle - Max Exp]
+80078D84 E0FF
+80078D86 05F5
+
+[GF Codes - Cerberus - Max Exp]
+80078DA8 E0FF
+80078DAA 05F5
+
+[GF Codes - Diablos - Max Exp]
+80078D78 E0FF
+80078D7A 05F5
+
+[GF Codes - Doomtrain - Max Exp]
+80078DC0 E0FF
+80078DC2 05F5
+
+[GF Codes - Eden - Max Exp]
+80078DF0 E0FF
+80078DF2 05F5
+
+[GF Codes - Ifrit - Max Exp]
+80078D54 E0FF
+80078D56 05F5
+
+[GF Codes - Leviathan - Max Exp]
+80078D90 E0FF
+80078D92 05F5
+
+[GF Codes - Pandemona - Max Exp]
+80078D9C E0FF
+80078D9E 05F5
+
+[GF Codes - Quezacotl - Max Exp]
+80078D3C E0FF
+80078D3E 05F5
+
+[GF Codes - Shiva - Max Exp]
+80078D48 E0FF
+80078D4A 05F5
+
+[GF Codes - Siren - Max Exp]
+80078D60 E0FF
+80078D62 05F5
+
+[GF Codes - Tonberry - Max Exp]
+80078DE4 E0FF
+80078DE6 05F5
+
+[In-Battle - 1st Position Is Invincible]
+D00ED160 0000
+800ED160 0800
+D00ED164 0000
+800ED164 0800
+
+[In-Battle - 1st Position Max Abilities]
+800788B0 FFFF
+800788B2 FFFF
+
+[In-Battle - 1st Position Quick Attack]
+800788A4 2EE0
+
+[In-Battle - 1st Position Quick Summon GF]
+80078734 0000
+
+[In-Battle - 2nd Position Is Invincible]
+D00ED230 0000
+800ED230 0800
+D00ED234 0000
+800ED234 0800
+
+[In-Battle - 2nd Position Max Abilities]
+80078A80 FFFF
+80078A82 FFFF
+
+[In-Battle - 2nd Position Quick Attack]
+80078A74 2EE0
+
+[In-Battle - 2nd Position Quick Summon GF]
+80078904 0000
+
+[In-Battle - 3rd Position Is Invincible]
+D00ED300 0000
+800ED300 0800
+D00ED304 0000
+800ED304 0800
+
+[In-Battle - 3rd Position Max Abilities]
+80078C50 FFFF
+80078C52 FFFF
+
+[In-Battle - 3rd Position Quick Attack]
+80078C44 2EE0
+
+[In-Battle - 3rd Position Quick Summon GF]
+80078AD4 0000
+
+[In-Battle - 100% turn 'Card-able' enemies]
+D005F146 0003
+8009EDD2 2400
+
+[In-Battle - Always Summon Odin (Must Have Fought Odin)]
+80078048 D62A
+80078054 00DD
+800780DC B93C
+800780E0 22F5
+
+[In-Battle - Carding gives rare cards]
+D005F146 0003
+3009EDE0 00FF
+
+[In-Battle - Carding has 100% succes rate 'ASM code']
+D005F146 0003
+800A334A 1000
+D005F146 0003
+8009EE6A 1000
+
+[In-Battle - Death/Elemental/StatsMag (100% Hit) 'See info!']
+D005F146 0003
+300ED458 0001
+D005F146 0003
+300ED528 0001
+D005F146 0003
+300ED5F8 0001
+D005F146 0003
+300ED6C8 0001
+D005F146 0003
+300ED45E 0001
+D005F146 0003
+300ED52E 0001
+D005F146 0003
+300ED5FE 0001
+D005F146 0003
+300ED6CE 0001
+D005F146 0003
+300ED459 0001
+D005F146 0003
+300ED529 0001
+D005F146 0003
+300ED5F9 0001
+D005F146 0003
+300ED6C9 0001
+D005F146 0003
+300ED45A 0001
+D005F146 0003
+300ED52A 0001
+D005F146 0003
+300ED5FA 0001
+D005F146 0003
+300ED6CA 0001
+D005F146 0003
+300ED45C 0001
+D005F146 0003
+300ED5FC 0001
+D005F146 0003
+300ED6CC 0001
+D005F146 0003
+300ED52C 0001
+D005F146 0003
+300ED45B 0001
+D005F146 0003
+300ED52B 0001
+D005F146 0003
+300ED5FB 0001
+D005F146 0003
+300ED6CB 0001
+D005F146 0003
+300ED460 0001
+D005F146 0003
+300ED530 0001
+D005F146 0003
+300ED600 0001
+D005F146 0003
+300ED6D0 0001
+D005F146 0003
+300ED463 0001
+D005F146 0003
+300ED533 0001
+D005F146 0003
+300ED603 0001
+D005F146 0003
+300ED6D3 0001
+D005F146 0003
+300ED46E 0001
+D005F146 0003
+300ED53E 0001
+D005F146 0003
+300ED60E 0001
+D005F146 0003
+300ED6DE 0001
+D005F146 0003
+300ED45D 0001
+D005F146 0003
+300ED52D 0001
+D005F146 0003
+300ED5FD 0001
+D005F146 0003
+300ED6CD 0001
+D005F146 0003
+300ED462 0001
+D005F146 0003
+300ED532 0001
+D005F146 0003
+300ED602 0001
+D005F146 0003
+300ED6D2 0001
+D005F146 0003
+300ED46A 0001
+D005F146 0003
+300ED53A 0001
+D005F146 0003
+300ED60A 0001
+D005F146 0003
+300ED6DA 0001
+D005F146 0003
+300ED46C 0001
+D005F146 0003
+300ED60C 0001
+D005F146 0003
+300ED53C 0001
+D005F146 0003
+300ED6DC 0001
+D005F146 0003
+300ED46D 0001
+D005F146 0003
+300ED53D 0001
+D005F146 0003
+300ED60D 0001
+D005F146 0003
+300ED6DD 0001
+
+[In-Battle - Draws don't fail]
+D005F146 0003
+800A34AE 2400
+
+[In-Battle - Infinite Item Usage]
+800DA19A 2400
+800DA196 2400
+
+[Infinite item usage in-battle (ASM)]
+D00DA17C 1823
+800DA17E 2400
+
+[In-Battle - Instant GF boost to 250]
+D0082DEE 0180
+80103568 00FA
+
+[In-Battle - Max Crisis Limit Break Activator (ASM)]
+D005F146 0003
+800A22D0 0004
+D005F146 0003
+800A22D2 3404
+
+[In-Battle - No more waiting to use commands during battle animations]
+D005F146 0003
+800ED148 0000
+
+[In-Battle - One Hit Kills (ASM)]
+D00A8106 AE22
+800A8106 2400
+
+[In-Battle - Remove all enemy immunities (ASM code) 'See info!']
+800A815A 2400
+
+[In-Battle - Selphie can be scanned without movement lock 'ASM, see info']
+D005F146 0003
+801A7826 2400
+D005F146 0003
+801A7876 2400
+
+[In-Battle - Use any ability on anything or anyone (ASM)]
+D005F146 0003
+800DB816 2400
+
+[In-Battle Summon - Always Summon Odin (ASM)]
+D005F146 0003
+800ADFBC 0007
+D005F146 0003
+800ADFBE 3405
+800A815A 2400
+
+[In-Battle Summon - Always Summon Odin By Holding R3 'ASM code,see info']
+E0082DEF 0004
+800ADFBC 0007
+E0082DEF 0004
+800ADFBE 3405
+E0082DEF 0004
+300ED470 0001
+E0082DEF 0004
+300ED540 0001
+E0082DEF 0004
+300ED610 0001
+E0082DEF 0004
+300ED6E0 0001
+
+[In-Battle Summon - Break GF Boost limit to 999 (ASM)]
+800DFB80 03E7
+800DFB82 3402
+800DFB8C 03E8
+800DFB8E 2C42
+800DFB94 03E7
+800DFB96 3402
+
+[In-Battle Summon - Zantetsuken (100% Hit)]
+D005F146 0003
+300ED470 0001
+D005F146 0003
+300ED540 0001
+D005F146 0003
+300ED610 0001
+D005F146 0003
+300ED6E0 0001
+
+[Level 1 Monster Cards - Bite Bug]
+3007865A 00FF
+
+[Level 1 Monster Cards - Blobra]
+3007865C 00FF
+
+[Level 1 Monster Cards - Blood Soul]
+30078660 00FF
+
+[Level 1 Monster Cards - Caterchipillar]
+30078661 00FF
+
+[Level 1 Monster Cards - Cockatrice]
+30078662 00FF
+
+[Level 1 Monster Cards - Fastitocalon-F]
+3007865F 00FF
+
+[Level 1 Monster Cards - Funguar]
+30078659 00FF
+
+[Level 1 Monster Cards - Gayla]
+3007865D 00FF
+
+[Level 1 Monster Cards - Geezard]
+30078658 00FF
+
+[Level 1 Monster Cards - Gesper]
+3007865E 00FF
+
+[Level 1 Monster Cards - Red Bat]
+3007865B 00FF
+
+[Level 10 Player Cards - Edea]
+300786C3 00F0
+
+[Level 10 Player Cards - Irvine]
+300786C0 00F0
+
+[Level 10 Player Cards - Kiros]
+300786BC 00F0
+
+[Level 10 Player Cards - Laguna]
+300786BD 00F0
+
+[Level 10 Player Cards - Quistis]
+300786BF 00F0
+
+[Level 10 Player Cards - Rinoa]
+300786C2 00F0
+
+[Level 10 Player Cards - Seifer]
+300786C4 00F0
+
+[Level 10 Player Cards - Selphie]
+300786BE 00F0
+
+[Level 10 Player Cards - Squall]
+300786C5 00F0
+
+[Level 10 Player Cards - Ward]
+300786BB 00F0
+
+[Level 10 Player Cards - Zell]
+300786C1 00F0
+
+[Level 2 Monster Cards - Anacondaur]
+30078669 00FF
+
+[Level 2 Monster Cards - Belhelmel]
+30078667 00FF
+
+[Level 2 Monster Cards - Buel]
+30078664 00FF
+
+[Level 2 Monster Cards - Creeps]
+3007866A 00FF
+
+[Level 2 Monster Cards - Glacial Eye]
+30078666 00FF
+
+[Level 2 Monster Cards - Grand Mantis]
+3007866D 00FF
+
+[Level 2 Monster Cards - Grat]
+30078663 00FF
+
+[Level 2 Monster Cards - Grendel]
+3007866B 00FF
+
+[Level 2 Monster Cards - Jelleye]
+3007866C 00FF
+
+[Level 2 Monster Cards - Mesmerize]
+30078665 00FF
+
+[Level 2 Monster Cards - Thrustaevis]
+30078668 00FF
+
+[Level 3 Monster Cards - Abyss Worm]
+30078678 00FF
+
+[Level 3 Monster Cards - Armadodo]
+3007866F 00FF
+
+[Level 3 Monster Cards - Cactuar]
+30078676 00FF
+
+[Level 3 Monster Cards - Death Claw]
+30078675 00FF
+
+[Level 3 Monster Cards - Fastitocalon]
+30078671 00FF
+
+[Level 3 Monster Cards - Forbidden]
+3007866E 00FF
+
+[Level 3 Monster Cards - Ochu]
+30078673 00FF
+
+[Level 3 Monster Cards - SAM08G]
+30078674 00FF
+
+[Level 3 Monster Cards - Snow Lion]
+30078672 00FF
+
+[Level 3 Monster Cards - Tonberry]
+30078677 00FF
+
+[Level 3 Monster Cards - Tri-Face]
+30078670 00FF
+
+[Level 4 Monster Cards - Adamantoise]
+30078682 00FF
+
+[Level 4 Monster Cards - Blitz]
+3007867D 00FF
+
+[Level 4 Monster Cards - Blue Dragon]
+30078681 00FF
+
+[Level 4 Monster Cards - Bomb]
+3007867C 00FF
+
+[Level 4 Monster Cards - Hexadragon]
+30078683 00FF
+
+[Level 4 Monster Cards - Imp]
+30078680 00FF
+
+[Level 4 Monster Cards - T-Rexaur]
+3007867B 00FF
+
+[Level 4 Monster Cards - Torama]
+3007867F 00FF
+
+[Level 4 Monster Cards - Turtapod]
+30078679 00FF
+
+[Level 4 Monster Cards - Vysage]
+3007867A 00FF
+
+[Level 4 Monster Cards - Wendigo]
+3007867E 00FF
+
+[Level 5 Monster Cards - Behemoth]
+30078685 00FF
+
+[Level 5 Monster Cards - Chimera]
+30078686 00FF
+
+[Level 5 Monster Cards - Elastoid]
+30078688 00FF
+
+[Level 5 Monster Cards - Elnoyle]
+3007868C 00FF
+
+[Level 5 Monster Cards - GIM47N]
+30078689 00FF
+
+[Level 5 Monster Cards - Iron Giant]
+30078684 00FF
+
+[Level 5 Monster Cards - Malboro]
+3007868A 00FF
+
+[Level 5 Monster Cards - PuPu]
+30078687 00FF
+
+[Level 5 Monster Cards - Ruby Dragon]
+3007868B 00FF
+
+[Level 5 Monster Cards - Tonberry King]
+3007868D 00FF
+
+[Level 5 Monster Cards - Wedge, Biggs]
+3007868E 00FF
+
+[Level 6 Boss Cards - Abadon]
+30078695 00FF
+
+[Level 6 Boss Cards - Elvoret]
+30078690 00FF
+
+[Level 6 Boss Cards - Fujin, Raijin]
+3007868F 00FF
+
+[Level 6 Boss Cards - Gerogero]
+30078693 00FF
+
+[Level 6 Boss Cards - Granaldo]
+30078692 00FF
+
+[Level 6 Boss Cards - Iguion]
+30078694 00FF
+
+[Level 6 Boss Cards - Krysta]
+30078699 00FF
+
+[Level 6 Boss Cards - Oilboyle]
+30078697 00FF
+
+[Level 6 Boss Cards - Shumi Tribe]
+30078698 00FF
+
+[Level 6 Boss Cards - Trauma]
+30078696 00FF
+
+[Level 6 Boss Cards - X-ATM092]
+30078691 00FF
+
+[Level 7 Boss Cards - BGH251F2]
+300786A1 00FF
+
+[Level 7 Boss Cards - Catoblepas]
+300786A3 00FF
+
+[Level 7 Boss Cards - Gargantua]
+3007869D 00FF
+
+[Level 7 Boss Cards - Jumbo Cactuar]
+3007869B 00FF
+
+[Level 7 Boss Cards - Mobile Type 8]
+3007869E 00FF
+
+[Level 7 Boss Cards - Propagator]
+3007869A 00FF
+
+[Level 7 Boss Cards - Red Giant]
+300786A2 00FF
+
+[Level 7 Boss Cards - Sphinxara]
+3007869F 00FF
+
+[Level 7 Boss Cards - Tiamat]
+300786A0 00FF
+
+[Level 7 Boss Cards - Tri-Point]
+3007869C 00FF
+
+[Level 7 Boss Cards - Ultima Weapon]
+300786A4 00FF
+
+[Level 8 GF Cards - Angelo]
+300786A6 00F0
+
+[Level 8 GF Cards - Chicobo]
+300786A9 00F0
+
+[Level 8 GF Cards - Gilgamesh]
+300786A7 00F0
+
+[Level 8 GF Cards - Ifrit]
+300786AC 00F0
+
+[Level 8 GF Cards - Minimog]
+300786A8 00F0
+
+[Level 8 GF Cards - Minotaur]
+300786AF 00F0
+
+[Level 8 GF Cards - Quezacotl]
+300786AA 00F0
+
+[Level 8 GF Cards - Sacred]
+300786AE 00F0
+
+[Level 8 GF Cards - Shiva]
+300786AB 00F0
+
+[Level 8 GF Cards - Siren]
+300786AD 00F0
+
+[Level 9 GF Cards - Alexander]
+300786B6 00F0
+
+[Level 9 GF Cards - Bahamut]
+300786B8 00F0
+
+[Level 9 GF Cards - Carbuncle]
+300786B0 00F0
+
+[Level 9 GF Cards - Cerberus]
+300786B5 00F0
+
+[Level 9 GF Cards - Diablos]
+300786B1 00F0
+
+[Level 9 GF Cards - Doomtrain]
+300786B9 00F0
+
+[Level 9 GF Cards - Eden]
+300786BA 00F0
+
+[Level 9 GF Cards - Leviathan]
+300786B2 00F0
+
+[Level 9 GF Cards - Odin]
+300786B3 00F0
+
+[Level 9 GF Cards - Pandemona]
+300786B4 00F0
+
+[Level 9 GF Cards - Phoenix]
+300786B7 00F0
+
+[Max Compatibility - Character 1 - Alexander]
+8007788C 03E8
+
+[Max Compatibility - Character 1 - All GFs Equipped]
+80077860 FFFF
+
+[Max Compatibility - Character 1 - Bahamut]
+80077890 03E8
+
+[Max Compatibility - Character 1 - Brothers]
+80077880 03E8
+
+[Max Compatibility - Character 1 - Cactuar]
+80077892 03E8
+
+[Max Compatibility - Character 1 - Carbuncle]
+80077884 03E8
+
+[Max Compatibility - Character 1 - Cerberus]
+8007788A 03E8
+
+[Max Compatibility - Character 1 - Diablos]
+80077882 03E8
+
+[Max Compatibility - Character 1 - Doomtrain]
+8007788E 03E8
+
+[Max Compatibility - Character 1 - Eden]
+80077896 03E8
+
+[Max Compatibility - Character 1 - Have All Specials]
+80077E8E FFFF
+
+[Max Compatibility - Character 1 - Ifrit]
+8007787C 03E8
+
+[Max Compatibility - Character 1 - Leviathan]
+80077886 03E8
+
+[Max Compatibility - Character 1 - Pandemona]
+80077888 03E8
+
+[Max Compatibility - Character 1 - Quezacotl]
+80077878 03E8
+
+[Max Compatibility - Character 1 - Shiva]
+8007787A 03E8
+
+[Max Compatibility - Character 1 - Siren]
+8007787E 03E8
+
+[Max Compatibility - Character 1 - Tonberry]
+80077894 03E8
+
+[Max Compatibility - Character 2 - Alexander]
+80077924 03E8
+
+[Max Compatibility - Character 2 - All GFs Equipped]
+800778F8 FFFF
+
+[Max Compatibility - Character 2 - Bahamut]
+80077928 03E8
+
+[Max Compatibility - Character 2 - Brothers]
+80077918 03E8
+
+[Max Compatibility - Character 2 - Cactuar]
+8007792A 03E8
+
+[Max Compatibility - Character 2 - Carbuncle]
+8007791C 03E8
+
+[Max Compatibility - Character 2 - Cerberus]
+80077922 03E8
+
+[Max Compatibility - Character 2 - Diablos]
+8007791A 03E8
+
+[Max Compatibility - Character 2 - Doomtrain]
+80077926 03E8
+
+[Max Compatibility - Character 2 - Eden]
+8007792E 03E8
+
+[Max Compatibility - Character 2 - Have All Specials]
+80077E90 FFFF
+
+[Max Compatibility - Character 2 - Ifrit]
+80077914 03E8
+
+[Max Compatibility - Character 2 - Leviathan]
+8007791E 03E8
+
+[Max Compatibility - Character 2 - Pandemona]
+80077920 03E8
+
+[Max Compatibility - Character 2 - Quezacotl]
+80077910 03E8
+
+[Max Compatibility - Character 2 - Shiva]
+80077912 03E8
+
+[Max Compatibility - Character 2 - Siren]
+80077916 03E8
+
+[Max Compatibility - Character 2 - Tonberry]
+8007792C 03E8
+
+[Max Compatibility - Character 3 - Alexander]
+800779BC 03E8
+
+[Max Compatibility - Character 3 - All GFs Equipped]
+80077990 FFFF
+
+[Max Compatibility - Character 3 - Bahamut]
+800779C0 03E8
+
+[Max Compatibility - Character 3 - Brothers]
+800779B0 03E8
+
+[Max Compatibility - Character 3 - Cactuar]
+800779C2 03E8
+
+[Max Compatibility - Character 3 - Carbuncle]
+800779B4 03E8
+
+[Max Compatibility - Character 3 - Cerberus]
+800779BA 03E8
+
+[Max Compatibility - Character 3 - Diablos]
+800779B2 03E8
+
+[Max Compatibility - Character 3 - Doomtrain]
+800779BE 03E8
+
+[Max Compatibility - Character 3 - Eden]
+800779C6 03E8
+
+[Max Compatibility - Character 3 - Have All Specials]
+80077E92 FFFF
+
+[Max Compatibility - Character 3 - Ifrit]
+800779AC 03E8
+
+[Max Compatibility - Character 3 - Leviathan]
+800779B6 03E8
+
+[Max Compatibility - Character 3 - Pandemona]
+800779B8 03E8
+
+[Max Compatibility - Character 3 - Quezacotl]
+800779A8 03E8
+
+[Max Compatibility - Character 3 - Shiva]
+800779AA 03E8
+
+[Max Compatibility - Character 3 - Siren]
+800779AE 03E8
+
+[Max Compatibility - Character 3 - Tonberry]
+800779C4 03E8
+
+[Max Compatibility - Character 4 - Alexander]
+80077A54 03E8
+
+[Max Compatibility - Character 4 - All GFs Equipped]
+80077A28 FFFF
+
+[Max Compatibility - Character 4 - Bahamut]
+80077A58 03E8
+
+[Max Compatibility - Character 4 - Brothers]
+80077A48 03E8
+
+[Max Compatibility - Character 4 - Cactuar]
+80077A5A 03E8
+
+[Max Compatibility - Character 4 - Carbuncle]
+80077A4C 03E8
+
+[Max Compatibility - Character 4 - Cerberus]
+80077A52 03E8
+
+[Max Compatibility - Character 4 - Diablos]
+80077A4A 03E8
+
+[Max Compatibility - Character 4 - Doomtrain]
+80077A56 03E8
+
+[Max Compatibility - Character 4 - Eden]
+80077A5E 03E8
+
+[Max Compatibility - Character 4 - Ifrit]
+80077A44 03E8
+
+[Max Compatibility - Character 4 - Leviathan]
+80077A4E 03E8
+
+[Max Compatibility - Character 4 - Pandemona]
+80077A50 03E8
+
+[Max Compatibility - Character 4 - Quezacotl]
+80077A40 03E8
+
+[Max Compatibility - Character 4 - Shiva]
+80077A42 03E8
+
+[Max Compatibility - Character 4 - Siren]
+80077A46 03E8
+
+[Max Compatibility - Character 4 - Tonberry]
+80077A5C 03E8
+
+[Max Compatibility - Character 5 - Alexander]
+80077AEC 03E8
+
+[Max Compatibility - Character 5 - All GFs Equipped]
+80077AA0 FFFF
+
+[Max Compatibility - Character 5 - Bahamut]
+80077AF0 03E8
+
+[Max Compatibility - Character 5 - Brothers]
+80077AE0 03E8
+
+[Max Compatibility - Character 5 - Cactuar]
+80077AF2 03E8
+
+[Max Compatibility - Character 5 - Carbuncle]
+80077AE4 03E8
+
+[Max Compatibility - Character 5 - Cerberus]
+80077AEA 03E8
+
+[Max Compatibility - Character 5 - Diablos]
+80077AE2 03E8
+
+[Max Compatibility - Character 5 - Doomtrain]
+80077AEE 03E8
+
+[Max Compatibility - Character 5 - Eden]
+80077AF6 03E8
+
+[Max Compatibility - Character 5 - Ifrit]
+80077ADC 03E8
+
+[Max Compatibility - Character 5 - Leviathan]
+80077AE6 03E8
+
+[Max Compatibility - Character 5 - Pandemona]
+80077AE8 03E8
+
+[Max Compatibility - Character 5 - Quezacotl]
+80077AD8 03E8
+
+[Max Compatibility - Character 5 - Shiva]
+80077ADA 03E8
+
+[Max Compatibility - Character 5 - Siren]
+80077ADE 03E8
+
+[Max Compatibility - Character 5 - Tonberry]
+80077AF4 03E8
+
+[Max Compatibility - Character 6 - Alexander]
+80077B84 03E8
+
+[Max Compatibility - Character 6 - All GFs Equipped]
+80077B58 FFFF
+
+[Max Compatibility - Character 6 - Bahamut]
+80077B88 03E8
+
+[Max Compatibility - Character 6 - Brothers]
+80077B78 03E8
+
+[Max Compatibility - Character 6 - Cactuar]
+80077B8A 03E8
+
+[Max Compatibility - Character 6 - Carbuncle]
+80077B7C 03E8
+
+[Max Compatibility - Character 6 - Cerberus]
+80077B82 03E8
+
+[Max Compatibility - Character 6 - Diablos]
+80077B7A 03E8
+
+[Max Compatibility - Character 6 - Doomtrain]
+80077B86 03E8
+
+[Max Compatibility - Character 6 - Eden]
+80077B8E 03E8
+
+[Max Compatibility - Character 6 - Ifrit]
+80077B74 03E8
+
+[Max Compatibility - Character 6 - Leviathan]
+80077B7E 03E8
+
+[Max Compatibility - Character 6 - Pandemona]
+80077B80 03E8
+
+[Max Compatibility - Character 6 - Quezacotl]
+80077B70 03E8
+
+[Max Compatibility - Character 6 - Shiva]
+80077B72 03E8
+
+[Max Compatibility - Character 6 - Siren]
+80077B76 03E8
+
+[Max Compatibility - Character 6 - Tonberry]
+80077B8C 03E8
+
+[Max Compatibility - Character 7 - Alexander]
+80077C1C 03E8
+
+[Max Compatibility - Character 7 - All GFs Equipped]
+80077BF0 FFFF
+
+[Max Compatibility - Character 7 - Bahamut]
+80077C20 03E8
+
+[Max Compatibility - Character 7 - Brothers]
+80077C10 03E8
+
+[Max Compatibility - Character 7 - Cactuar]
+80077C22 03E8
+
+[Max Compatibility - Character 7 - Carbuncle]
+80077C14 03E8
+
+[Max Compatibility - Character 7 - Cerberus]
+80077C1A 03E8
+
+[Max Compatibility - Character 7 - Diablos]
+80077C12 03E8
+
+[Max Compatibility - Character 7 - Doomtrain]
+80077C1E 03E8
+
+[Max Compatibility - Character 7 - Eden]
+80077C26 03E8
+
+[Max Compatibility - Character 7 - Ifrit]
+80077C0C 03E8
+
+[Max Compatibility - Character 7 - Leviathan]
+80077C16 03E8
+
+[Max Compatibility - Character 7 - Pandemona]
+80077C18 03E8
+
+[Max Compatibility - Character 7 - Quezacotl]
+80077C08 03E8
+
+[Max Compatibility - Character 7 - Shiva]
+80077C0A 03E8
+
+[Max Compatibility - Character 7 - Siren]
+80077C0E 03E8
+
+[Max Compatibility - Character 7 - Tonberry]
+80077C24 03E8
+
+[Max Compatibility - Character 8 - Alexander]
+80077CB4 03E8
+
+[Max Compatibility - Character 8 - All GFs Equipped]
+80077C88 FFFF
+
+[Max Compatibility - Character 8 - Bahamut]
+80077CB8 03E8
+
+[Max Compatibility - Character 8 - Brothers]
+80077CA8 03E8
+
+[Max Compatibility - Character 8 - Cactuar]
+80077CBA 03E8
+
+[Max Compatibility - Character 8 - Carbuncle]
+80077CAC 03E8
+
+[Max Compatibility - Character 8 - Cerberus]
+80077CB2 03E8
+
+[Max Compatibility - Character 8 - Diablos]
+80077CAA 03E8
+
+[Max Compatibility - Character 8 - Doomtrain]
+80077CB6 03E8
+
+[Max Compatibility - Character 8 - Eden]
+80077CBE 03E8
+
+[Max Compatibility - Character 8 - Ifrit]
+80077CA4 03E8
+
+[Max Compatibility - Character 8 - Leviathan]
+80077CAE 03E8
+
+[Max Compatibility - Character 8 - Pandemona]
+80077CB0 03E8
+
+[Max Compatibility - Character 8 - Quezacotl]
+80077CA0 03E8
+
+[Max Compatibility - Character 8 - Shiva]
+80077CA2 03E8
+
+[Max Compatibility - Character 8 - Siren]
+80077CA6 03E8
+
+[Max Compatibility - Character 8 - Tonberry]
+80077CBC 03E8
+
+[Max Item - Slot 1]
+30077EBD 0063
+
+[Max Item - Slot 2]
+30077EBF 0063
+
+[Max Item - Slot 3]
+30077EC1 0063
+
+[Max Item - Slot 4]
+30077EC3 0063
+
+[Max Item - Slot 5]
+30077EC5 0063
+
+[Max Item - Slot 6]
+30077EC7 0063
+
+[Max Item - Slot 7]
+30077EC9 0063
+
+[Max Item - Slot 8]
+30077ECB 0063
+
+[Max Item - Slot 9]
+30077ECD 0063
+
+[Max Item - Slot 10]
+30077ECF 0063
+
+[Max Item - Slot 11]
+30077ED1 0063
+
+[Max Item - Slot 12]
+30077ED3 0063
+
+[Max Item - Slot 13]
+30077ED5 0063
+
+[Max Item - Slot 14]
+30077ED7 0063
+
+[Max Item - Slot 15]
+30077ED9 0063
+
+[Max Item - Slot 16]
+30077EDB 0063
+
+[Max Item - Slot 17]
+30077EDD 0063
+
+[Max Item - Slot 18]
+30077EDF 0063
+
+[Max Item - Slot 19]
+30077EE1 0063
+
+[Max Item - Slot 20]
+30077EE3 0063
+
+[Max Item - Slot 21]
+30077EE5 0063
+
+[Max Item - Slot 22]
+30077EE7 0063
+
+[Max Item - Slot 23]
+30077EE9 0063
+
+[Max Item - Slot 24]
+30077EEB 0063
+
+[Max Item - Slot 25]
+30077EED 0063
+
+[Max Item - Slot 26]
+30077EEF 0063
+
+[Max Item - Slot 27]
+30077EF1 0063
+
+[Max Item - Slot 28]
+30077EF3 0063
+
+[Max Item - Slot 29]
+30077EF5 0063
+
+[Max Item - Slot 30]
+30077EF7 0063
+
+[Max Item - Slot 31]
+30077EF9 0063
+
+[Max Item - Slot 32]
+30077EFB 0063
+
+[Max Item - Slot 33]
+30077EFD 0063
+
+[Max Item - Slot 34]
+30077EFF 0063
+
+[Max Item - Slot 35]
+30077F01 0063
+
+[Max Item - Slot 36]
+30077F03 0063
+
+[Max Item - Slot 37]
+30077F05 0063
+
+[Max Item - Slot 38]
+30077F07 0063
+
+[Max Item - Slot 39]
+30077F09 0063
+
+[Max Item - Slot 40]
+30077F0B 0063
+
+[Max Item - Slot 41]
+30077F0D 0063
+
+[Max Item - Slot 42]
+30077F0F 0063
+
+[Max Item - Slot 43]
+30077F11 0063
+
+[Max Item - Slot 44]
+30077F13 0063
+
+[Max Item - Slot 45]
+30077F15 0063
+
+[Max Item - Slot 46]
+30077F17 0063
+
+[Max Item - Slot 47]
+30077F19 0063
+
+[Max Item - Slot 48]
+30077F1B 0063
+
+[Max Item - Slot 49]
+30077F1D 0063
+
+[Max Item - Slot 50]
+30077F1F 0063
+
+[Max Item - Slot 51]
+30077F21 0063
+
+[Max Item - Slot 52]
+30077F23 0063
+
+[Max Item - Slot 53]
+30077F25 0063
+
+[Max Item - Slot 54]
+30077F27 0063
+
+[Max Item - Slot 55]
+30077F29 0063
+
+[Max Item - Slot 56]
+30077F2B 0063
+
+[Max Item - Slot 57]
+30077F2D 0063
+
+[Max Item - Slot 58]
+30077F2F 0063
+
+[Max Item - Slot 59]
+30077F31 0063
+
+[Max Item - Slot 60]
+30077F33 0063
+
+[Max Item - Slot 61]
+30077F35 0063
+
+[Max Item - Slot 62]
+30077F37 0063
+
+[Max Item - Slot 63]
+30077F39 0063
+
+[Max Item - Slot 64]
+30077F3B 0063
+
+[Max Item - Slot 65]
+30077F3D 0063
+
+[Max Item - Slot 66]
+30077F3F 0063
+
+[Max Item - Slot 67]
+30077F41 0063
+
+[Max Item - Slot 68]
+30077F43 0063
+
+[Max Item - Slot 69]
+30077F45 0063
+
+[Max Item - Slot 70]
+30077F47 0063
+
+[Max Item - Slot 71]
+30077F49 0063
+
+[Max Item - Slot 72]
+30077F4B 0063
+
+[Max Item - Slot 73]
+30077F4D 0063
+
+[Max Item - Slot 74]
+30077F4F 0063
+
+[Max Item - Slot 75]
+30077F51 0063
+
+[Max Item - Slot 76]
+30077F53 0063
+
+[Max Item - Slot 77]
+30077F55 0063
+
+[Max Item - Slot 78]
+30077F57 0063
+
+[Max Item - Slot 79]
+30077F59 0063
+
+[Max Item - Slot 80]
+30077F5B 0063
+
+[Max Item - Slot 81]
+30077F5D 0063
+
+[Max Item - Slot 82]
+30077F5F 0063
+
+[Max Item - Slot 83]
+30077F61 0063
+
+[Max Item - Slot 84]
+30077F63 0063
+
+[Max Item - Slot 85]
+30077F65 0063
+
+[Max Item - Slot 86]
+30077F67 0063
+
+[Max Item - Slot 87]
+30077F69 0063
+
+[Max Item - Slot 88]
+30077F6B 0063
+
+[Max Item - Slot 89]
+30077F6D 0063
+
+[Max Item - Slot 90]
+30077F6F 0063
+
+[Max Item - Slot 91]
+30077F71 0063
+
+[Max Item - Slot 92]
+30077F73 0063
+
+[Max Item - Slot 93]
+30077F75 0063
+
+[Max Item - Slot 94]
+30077F77 0063
+
+[Max Item - Slot 95]
+30077F79 0063
+
+[Max Item - Slot 96]
+30077F7B 0063
+
+[Max Item - Slot 97]
+30077F7D 0063
+
+[Max Item - Slot 98]
+30077F7F 0063
+
+[Max Item - Slot 99]
+30077F81 0063
+
+[Max Item - Slot 100]
+30077F83 0063
+
+[Max Item - Slot 101]
+30077F85 0063
+
+[Max Item - Slot 102]
+30077F87 0063
+
+[Max Item - Slot 103]
+30077F89 0063
+
+[Max Item - Slot 104]
+30077F8B 0063
+
+[Max Item - Slot 105]
+30077F8D 0063
+
+[Max Item - Slot 106]
+30077F8F 0063
+
+[Max Item - Slot 107]
+30077F91 0063
+
+[Max Item - Slot 108]
+30077F93 0063
+
+[Max Item - Slot 109]
+30077F95 0063
+
+[Max Item - Slot 110]
+30077F97 0063
+
+[Max Item - Slot 111]
+30077F99 0063
+
+[Max Item - Slot 112]
+30077F9B 0063
+
+[Max Item - Slot 113]
+30077F9D 0063
+
+[Max Item - Slot 114]
+30077F9F 0063
+
+[Max Item - Slot 115]
+30077FA1 0063
+
+[Max Item - Slot 116]
+30077FA3 0063
+
+[Max Item - Slot 117]
+30077FA5 0063
+
+[Max Item - Slot 118]
+30077FA7 0063
+
+[Max Item - Slot 119]
+30077FA9 0063
+
+[Max Item - Slot 120]
+30077FAB 0063
+
+[Max Item - Slot 121]
+30077FAD 0063
+
+[Max Item - Slot 122]
+30077FAF 0063
+
+[Max Item - Slot 123]
+30077FB1 0063
+
+[Max Item - Slot 124]
+30077FB3 0063
+
+[Max Item - Slot 125]
+30077FB5 0063
+
+[Max Item - Slot 126]
+30077FB7 0063
+
+[Max Item - Slot 127]
+30077FB9 0063
+
+[Max Item - Slot 128]
+30077FBB 0063
+
+[Max Item - Slot 129]
+30077FBD 0063
+
+[Max Item - Slot 130]
+30077FBF 0063
+
+[Max Item - Slot 131]
+30077FC1 0063
+
+[Max Item - Slot 132]
+30077FC3 0063
+
+[Max Item - Slot 133]
+30077FC5 0063
+
+[Max Item - Slot 134]
+30077FC7 0063
+
+[Max Item - Slot 135]
+30077FC9 0063
+
+[Max Item - Slot 136]
+30077FCB 0063
+
+[Max Item - Slot 137]
+30077FCD 0063
+
+[Max Item - Slot 138]
+30077FCF 0063
+
+[Max Item - Slot 139]
+30077FD1 0063
+
+[Max Item - Slot 140]
+30077FD3 0063
+
+[Max Item - Slot 141]
+30077FD5 0063
+
+[Max Item - Slot 142]
+30077FD7 0063
+
+[Max Item - Slot 143]
+30077FD9 0063
+
+[Max Item - Slot 144]
+30077FDB 0063
+
+[Max Item - Slot 145]
+30077FDD 0063
+
+[Max Item - Slot 146]
+30077FDF 0063
+
+[Max Item - Slot 147]
+30077FE1 0063
+
+[Max Item - Slot 148]
+30077FE3 0063
+
+[Max Item - Slot 149]
+30077FE5 0063
+
+[Max Item - Slot 150]
+30077FE7 0063
+
+[Max Item - Slot 151]
+30077FE9 0063
+
+[Max Item - Slot 152]
+30077FEB 0063
+
+[Max Item - Slot 153]
+30077FED 0063
+
+[Max Item - Slot 154]
+30077FEF 0063
+
+[Max Item - Slot 155]
+30077FF1 0063
+
+[Max Item - Slot 156]
+30077FF3 0063
+
+[Max Item - Slot 157]
+30077FF5 0063
+
+[Max Item - Slot 158]
+30077FF7 0063
+
+[Max Item - Slot 159]
+30077FF9 0063
+
+[Max Item - Slot 160]
+30077FFB 0063
+
+[Max Item - Slot 161]
+30077FFD 0063
+
+[Max Item - Slot 162]
+30077FFF 0063
+
+[Max Item - Slot 163]
+30078001 0063
+
+[Max Item - Slot 164]
+30078003 0063
+
+[Max Item - Slot 165]
+30078005 0063
+
+[Max Item - Slot 166]
+30078007 0063
+
+[Max Item - Slot 167]
+30078009 0063
+
+[Max Item - Slot 168]
+3007800B 0063
+
+[Max Item - Slot 169]
+3007800D 0063
+
+[Max Item - Slot 170]
+3007800F 0063
+
+[Max Item - Slot 171]
+30078011 0063
+
+[Max Item - Slot 172]
+30078013 0063
+
+[Max Item - Slot 173]
+30078015 0063
+
+[Max Item - Slot 174]
+30078017 0063
+
+[Max Item - Slot 175]
+30078019 0063
+
+[Max Item - Slot 176]
+3007801B 0063
+
+[Max Item - Slot 177]
+3007801D 0063
+
+[Max Item - Slot 178]
+3007801F 0063
+
+[Max Item - Slot 179]
+30078021 0063
+
+[Max Item - Slot 180]
+30078023 0063
+
+[Max Item - Slot 181]
+30078025 0063
+
+[Max Item - Slot 182]
+30078027 0063
+
+[Max Item - Slot 183]
+30078029 0063
+
+[Max Item - Slot 184]
+3007802B 0063
+
+[Max Item - Slot 185]
+3007802D 0063
+
+[Max Item - Slot 186]
+3007802F 0063
+
+[Max Item - Slot 187]
+30078031 0063
+
+[Max Item - Slot 188]
+30078033 0063
+
+[Max Item - Slot 189]
+30078035 0063
+
+[Max Item - Slot 190]
+30078037 0063
+
+[Max Item - Slot 191]
+30078039 0063
+
+[Max Item - Slot 192]
+3007803B 0063
+
+[Max Item - Slot 193]
+3007803D 0063
+
+[Max Item - Slot 194]
+3007803F 0063
+
+[Max Item - Slot 195]
+30078041 0063
+
+[Max Item - Slot 196]
+30078043 0063
+
+[Max Item - Slot 197]
+30078045 0063
+
+[Max Item - Slot 198]
+30078047 0063
+
+[Max Items Won - Slot 1]
+30078D01 0064
+
+[Max Items Won - Slot 2]
+30078D03 0064
+
+[Max Items Won - Slot 3]
+30078D05 0064
+
+[Max Items Won - Slot 4]
+30078D07 0064
+
+[Max Items Won - Slot 5]
+30078D09 0064
+
+[Max Items Won - Slot 6]
+30078D0B 0064
+
+[Max Items Won - Slot 7]
+30078D0D 0064
+
+[Max Items Won - Slot 8]
+30078D0F 0064
+
+[Max Items Won - Slot 9]
+30078D11 0064
+
+[Max Items Won - Slot 10]
+30078D13 0064
+
+[Max Items Won - Slot 11]
+30078D15 0064
+
+[Max Items Won - Slot 12]
+30078D17 0064
+
+[Max Items Won - Slot 13]
+30078D19 0064
+
+[Max Items Won - Slot 14]
+30078D1B 0064
+
+[Max Items Won - Slot 15]
+30078D1D 0064
+
+[Max Items Won - Slot 16]
+30078D1F 0064
+
+[Max Items Won - Slot 17]
+30078D21 0064
+
+[Max Items Won - Slot 18]
+30078D23 0064
+
+[Max Items Won - Slot 19]
+30078D25 0064
+
+[Max Items Won - Slot 20]
+30078D27 0064
+
+[Max Items Won - Slot 21]
+30078D29 0064
+
+[Max Items Won - Slot 22]
+30078D2B 0064
+
+[Max Items Won - Slot 23]
+30078D2D 0064
+
+[Max Items Won - Slot 24]
+30078D2F 0064
+
+[Debug Mode Code (Press Select+L1+L2+R1+R2)]
+D00705E8 010F
+800704A8 0001
+D00705E8 010F
+800704AA 0049
+
+[Have All Items Maxed (Cheat Device 2.2 or Higher Needed!)]
+5000C602 0001
+80077EBC 6401
+
+[Have All SeeD Tests Completed]
+300780AB 001E
+
+[Infinite Gil]
+80077E84 FFFF
+
+[Infinite HP In Battle]
+D005F146 0003
+800ED170 FFFF
+D005F146 0003
+800ED240 FFFF
+D005F146 0003
+800ED310 FFFF
+
+[Infinite Item Usage]
+D01E459E A0A3
+801E459E 2400
+D01E45AA A0A0
+801E45AA 2400
+
+[Infinite Refining Items From Cards]
+D002397A A082
+8002397A 2400
+D002398A A051
+8002398A 2400
+
+[Infinite Refining of Elemental Magics & Ammo]
+D01E6142 A080
+801E6142 2400
+D01E614A A0E3
+801E614A 2400
+
+[Infinite Refining of Mid Level Magics]
+D01F768E A127
+801F768E 2400
+
+[Infinite Time (Most Places) 1]
+8007804C 0259
+
+[Infinite Time (Most Places) 2]
+D00831E8 0108
+800117C6 AC62
+D00831E8 0104
+800117C6 2400
+
+[Level 100 All GF's]
+3007752B 0064
+3007767F 0064
+30077707 0064
+300774E7 0064
+3007774B 0064
+3007756F 0064
+3007763B 0064
+300776C3 0064
+300777D3 0064
+3007745F 0064
+300775B3 0064
+300773D7 0064
+300775F7 0064
+3007741B 0064
+300774A3 0064
+3007778F 0064
+
+[Max Gil]
+80077E84 967F
+80077E86 0098
+
+[Night Time Mode (World Map)]
+80102D38 0002
+
+[No Fading When Walking Thru Doors (Field only)]
+80070478 0000
+8007047A 0000
+80070498 0000
+8007049A 0000
+
+[Play As Ultimitecia]
+30077810 0089
+
+[Play Time 0:00]
+80078048 0000
+
+[Press L1 to Levitate]
+D00831E8 0001
+8009E306 AEC2
+D00831E8 0004
+8009E306 2400
+D00831E8 0001
+8009D9F6 AE22
+D00831E8 0004
+8009D9F6 2400
+D002C930 01E3
+8002C934 1D80
+D002C930 01E3
+8002C936 0C00
+80007600 01F8
+80007602 9469
+80007604 8009
+80007606 3C01
+80007608 0004
+8000760A 3129
+8000760C 0006
+8000760E 1120
+80007610 1D90
+80007612 8C29
+80007614 1F80
+80007616 3C0D
+80007618 4000
+8000761A 2529
+8000761C 1D90
+8000761E AC29
+80007620 01F8
+80007622 0009
+80007624 0078
+80007626 ADA9
+80007628 0008
+8000762A 03E0
+8000762E 2400
+
+[Save Anywhere]
+D01FA27A 0000
+801FA27A 0100
+
+[Save Anywhere Code]
+800911B6 0001
+
+[SeeD Level A]
+800780E8 0FFF
+
+[Skip Dialogs By Holding X (aka X Turbo Code)]
+80027878 4675
+8002787A 0801
+8002787C 0000
+8002787E 0000
+800519D4 0002
+800519D6 A649
+800519D8 8008
+800519DA 3C09
+800519DC 2DEC
+800519DE 2529
+800519E0 0003
+800519E2 1132
+800519E4 0000
+800519E6 0000
+800519E8 0012
+800519EA A643
+800519EC 9E20
+800519EE 0800
+800519F0 0002
+800519F2 9649
+800519F4 8007
+800519F6 3C09
+800519F8 992C
+800519FA 2529
+800519FC 0000
+800519FE AD2A
+80051A00 0040
+80051A02 240A
+80051A04 0002
+80051A06 9649
+80051A08 0005
+80051A0A 112A
+80051A0C 8007
+80051A0E 3C09
+80051A10 992C
+80051A12 2529
+80051A14 0000
+80051A16 8D2A
+80051A18 9E20
+80051A1A 0800
+80051A1C 0002
+80051A1E 9649
+80051A20 992C
+80051A22 2529
+80051A24 0000
+80051A26 8D2A
+80051A28 0002
+80051A2A 9649
+80051A2C 9E20
+80051A2E 0800
+80051A30 0002
+80051A32 A640
+
+[Skip Squaresoft Intro]
+D0011F00 63F5
+80011F02 2400
+
+[Switch Characters (Press Up & Circle)]
+D00831E8 1020
+800704AA 0001
+
+[Walk Thru Walls]
+D00831E8 0008
+8009DE04 0010
+D00831E8 0008
+8009DE06 1000
+D00831E8 0002
+8009DE04 0027
+D00831E8 0002
+8009DE06 1440
+
+[Near 4th Warp Gate - Latitude]
+800785F4 BF1D
+800785F6 0000
+
+[Near 4th Warp Gate - Longitude]
+800785F0 8BDD
+800785F2 0000
+
+[Near Balamb Garden - Latitude]
+800785F4 8CF8
+800785F6 FFFF
+
+[Near Balamb Garden - Longitude]
+800785F0 58B7
+800785F2 0000
+
+[Near Tears' Point - Always Win Card Game]
+D00704A8 0008
+801D30FC EB01
+D00704A8 0008
+801D3C86 5B02
+
+[Near Tears' Point - Character 1 - Latitude]
+800781E0 0108
+800781E2 0004
+
+[Near Tears' Point - Character 1 - Longitude]
+800781D8 0FA5
+800781DC 0000
+
+[Near Tears' Point - Character 2 - Latitude]
+800785F4 5C39
+800785F6 0000
+
+[Near Tears' Point - Character 2 - Longitude]
+800785F0 4D7C
+800785F2 0001
+
+[Other Card - Angelo: 'A' Power left/right sides(Card Game)]
+D0039420 1EDE
+80182A56 0A0A
+
+[Other Card - Geezard: 'A' Power all sides(Card Game)]
+D0039420 1EDE
+50000401 0000
+301827E4 000A
+
+[Other Card - Quistis: 'A' Power left/right sides(Card Game)]
+D0039420 1EDE
+80182B1E 0A0A
+
+[1st Position Limit Break]
+30078741 0004
+D00ED222 0000
+800ED222 0004
+
+[2nd Position Limit Break]
+30078911 0004
+D00ED2F2 0000
+800ED2F2 0004
+
+[3rd Position Limit Break]
+30078AE1 0004
+D00ED3C2 0000
+800ED3C2 0004
+
+[Advanced Limit Break Activator]
+8007605A 0001
+
+[Alert/Move Find/Rare Item Activated]
+80078DF8 0013
+
+[All items maxed (New version)]
+5000C602 0001
+30077EBC 0001
+00000000 0000
+5000C602 0000
+30077EBD 0064
+
+[Enemy Position 1 Can't Attack]
+800ED3DC 0000
+
+[Enemy Position 1 No Health]
+800ED3E0 0000
+
+[Enemy Position 1 Paralyzed & Sleeping]
+800ED3D0 000F
+800ED3D4 000F
+
+[Enemy Position 1 Quick Attack]
+800ED3DC 2EE0
+
+[Enemy Position 2 Can't Attack]
+800ED4AC 0000
+
+[Enemy Position 2 No Health]
+800ED4B0 0000
+
+[Enemy Position 2 Paralyzed & Sleeping]
+800ED4A0 000F
+800ED4A4 000F
+
+[Enemy Position 2 Quick Attack]
+800ED4AC 2EE0
+
+[Extra Items]
+801E4594 0001
+
+[Extra Magic]
+800AF480 0001
+
+[Infinite Ammo For Irvine's Limit Break]
+800E145A 2400
+
+[Infinite Time For Irvine's Limit Break]
+800E12E2 2400
+
+[Infinite Time For Zell's Limit Break]
+800DE1D6 2400
+
+[Max Stats (All Characters)]
+D00231B6 1060
+800231B6 1000
+D00231CE 1440
+800231CC 0001
+
+[Most Timers Count Backwards]
+80011AEC 0001
+
+[Skip pre-battle animations (ASM)]
+8002402C 0000
+
+[Speed up game 'Hold Square' (ASM)]
+E0082DEE 0080
+800427EE 1043
+E0082DEE 0000
+800427EE 1443
+
+[Zell's Limit Break Timer Always Rises]
+800DE1D0 0001
+
+[Re-Enable Battle Command Menus (Ultimecia Castle) - 1st Position Menu 1]
+30078745 0000
+
+[Re-Enable Battle Command Menus (Ultimecia Castle) - 1st Position Menu 2]
+30078749 0000
+
+[Re-Enable Battle Command Menus (Ultimecia Castle) - 1st Position Menu 3]
+3007874D 0000
+
+[Re-Enable Battle Command Menus (Ultimecia Castle) - 2nd Position Menu 1]
+30078915 0000
+
+[Re-Enable Battle Command Menus (Ultimecia Castle) - 2nd Position Menu 2]
+30078919 0000
+
+[Re-Enable Battle Command Menus (Ultimecia Castle) - 2nd Position Menu 3]
+3007891D 0000
+
+[Re-Enable Battle Command Menus (Ultimecia Castle) - 3rd Position Menu 1]
+30078AE5 0000
+
+[Re-Enable Battle Command Menus (Ultimecia Castle) - 3rd Position Menu 2]
+30078AE9 0000
+
+[Re-Enable Battle Command Menus (Ultimecia Castle) - 3rd Position Menu 3]
+30078AED 0000
+
+[Re-Enable Battle Command Menus (Ultimecia Castle) - Auto Attack]
+D00A5370 0006
+800A5370 0064
+D00A5372 1040
+800A5372 2404
+
+[Enable Seed Tests]
+80083756 0001
+
+[Failing seed tests is impossible (ASM)]
+D01E62FA 1462
+801E62FA 2400
+
+[Instantly Get Seed Salary 'Hold L1+R1' (ASM)]
+E0082DEE 000C
+800BD80C 0320
+E0082DEE 000C
+800BD80E 3410
+E0082DEE 000C
+800C4AEC 0320
+E0082DEE 000C
+800C4AEE 3410
+E1082DEE 000C
+800BD80C 8021
+E1082DEE 000C
+800BD80E 0080
+E1082DEE 000C
+800C4AEC 8021
+E1082DEE 000C
+800C4AEE 0080
+D005F146 0003
+800BD80C 8821
+D005F146 0003
+800BD80E 0080
+D005F146 0003
+800C4AEC 0001
+D005F146 0003
+800C4AEE 2402
+
+[Special Ability - Everyone can do Angelo attacks (Hold L3 and press X)]
+E0082DEF 0002
+30078ADE 0013
+E0082DEF 0002
+3007890E 0013
+E0082DEF 0002
+3007873E 0013
+E1082DEF 0002
+30078ADE 0001
+E1082DEF 0002
+3007890E 0001
+E1082DEF 0002
+3007873E 0001
+
+[Special Ability - Murder Enemy (Hold L3 and press X)]
+E0082DEF 0002
+8007F008 7351
+E0082DEF 0002
+8007F00A 6270
+E0082DEF 0002
+8007F00C 7063
+E0082DEF 0002
+3007F00E 0000
+E1082DEF 0002
+8007F008 735F
+E1082DEF 0002
+8007F00A 726C
+E1082DEF 0002
+8007F00C 636A
+E1082DEF 0002
+3007F00E 0072
+E0082DEF 0002
+30078ADE 00F6
+E0082DEF 0002
+3007890E 00F6
+E0082DEF 0002
+3007873E 00F6
+E1082DEF 0002
+30078ADE 0001
+E1082DEF 0002
+3007890E 0001
+E1082DEF 0002
+3007873E 0001
+
+[Special Ability - Pulse Ammo Refines Into Apocalypse Magic]
+E01E911E 0005
+301E911F 0014
+
+[Squall's Limit Break Modifiers - (Limit Break Modifier Enabler 'Must be on, see info')]
+D005F146 0003
+800A3DD0 0004
+D005F146 0003
+800A3DD2 3404

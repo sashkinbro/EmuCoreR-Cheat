@@ -1,0 +1,96 @@
+# Ganbare Goemon - Ooedo Daikaiten (SLPM-86774, SLPM-86940, SLPM-87197)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Ganbare%20Goemon%20-%20Ooedo%20Daikaiten%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Ammo takes on character model (ASM)]
+D00841B2 0C02
+800841B2 2400
+
+[Have Best Armor (P1)]
+800468C4 0906
+
+[Have Best Armor (P2)]
+800530EC 0906
+
+[Have Best Helmet (P1)]
+800468C2 0909
+
+[Have Best Helmet (P2)]
+800530EA 0909
+
+[Have Best Riceball (P1)]
+800468C0 0103
+
+[Have Best Riceball (P2)]
+800530E8 0103
+
+[Impact Stages: Press L1+L2 for Max $ (P1)]
+E004687B 00FA
+800A9CAA 03E7
+
+[Impact Stages: Press L1+L2 for Max $ (P2)]
+E004689F 00FA
+800A9CAA 03E7
+
+[Impact Stages: Press L1+R1 for Max Power (P1)]
+E004687B 00F3
+800A9CF4 00C8
+
+[Impact Stages: Press L1+R1 for Max Power (P2)]
+E004689F 00F3
+800A9CF4 00C8
+
+[Impact Stages: Press L2+R2 for Low Boss HP (P1)]
+E004687B 00FC
+800A9CB0 0001
+
+[Impact Stages: Press L2+R2 for Low Boss HP (P2)]
+E004689F 00FC
+800A9CB0 0001
+
+[Impact Stages: Press R1+R2 for Max HP (P1)]
+E004687B 00F5
+800A9CAC 03E7
+
+[Impact Stages: Press R1+R2 for Max HP (P2)]
+E004689F 00F5
+800A9CAC 03E7
+
+[Inf. $ (P1)]
+800468C6 270F
+
+[Inf. $ (P2)]
+800530EE 270F
+
+[Infinite Health]
+80118310 0351
+
+[Max Money]
+801182E4 270F
+
+[Maxed-Out Weapon (P1)]
+300468C8 0002
+
+[Maxed-Out Weapon (P2)]
+300530F0 0002
+
+[Moon Jump (ASM)]
+D00865DA 1440
+800865DA 1000
+
+[Moon Jumps (P1)]
+E004687B 00BF
+80063B2C FFD8
+
+[Moon Jumps (P2)]
+E004689F 00BF
+80063BD4 FFD8
+
+[Unlimited Energy]
+800AA45E 2000
+
+[Unlimited Money]
+800AA484 0064

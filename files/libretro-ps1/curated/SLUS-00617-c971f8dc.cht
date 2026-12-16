@@ -1,0 +1,133 @@
+# NFL Blitz (SLUS-00617)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NFL%20Blitz%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Cannot Be Tackled]
+80023C94 1D80
+80023C96 0C00
+80007600 801A
+80007602 3C02
+80007604 FA0C
+80007606 8442
+80007608 1027
+8000760A 0040
+8000760C 0040
+8000760E 3042
+80007610 0002
+80007612 1040
+80007614 069C
+80007616 8E22
+80007618 1021
+8000761A 0200
+8000761C 0008
+8000761E 03E0
+
+[Away Team Score Modifier - Away Team Infinite Turbo]
+8017206A 0064
+
+[Away Team Score Modifier - Away Team No Turbo]
+8017206A 0000
+
+[Away Team Score Modifier - Blitz Code Selection Time Code]
+D019FA0C FF7E
+80099640 0120
+D019FA0C FF7D
+80099640 0068
+
+[Away Team Score Modifier - Both Players Big Head Mode (Selected)]
+80099C14 0003
+
+[Away Team Score Modifier - Both Players Big Head Mode (Team)]
+80099B94 0003
+
+[Away Team Score Modifier - Both Players Infinite Turbo (In-Game Cheat)]
+80099C04 0003
+
+[Away Team Score Modifier - Both Players Invisible]
+80099C20 0003
+
+[Away Team Score Modifier - Both Players Late Hits]
+80099C18 0003
+
+[Away Team Score Modifier - Both Players No Play Selection]
+80099C2C 0003
+
+[Away Team Score Modifier - Both Players Tiny Team]
+80099B9C 0003
+
+[Away Team Score Modifier - Home Team Always Has Ball]
+8016FCE8 0001
+80171F64 0001
+80171F6C 0001
+
+[Away Team Score Modifier - Home Team Infinite Turbo]
+8017204A 0064
+
+[Away Team Score Modifier - Home Team No Turbo]
+8017204A 0000
+
+[Away Team Score Modifier - Night Time Game]
+80099C28 0001
+
+[Away Team Score Modifier - P1 Big Head Mode (Selected)]
+80099C14 0001
+
+[Away Team Score Modifier - P1 Big Head Mode (Team)]
+80099B94 0001
+
+[Away Team Score Modifier - P1 Infinite Turbo (In-Game Cheat)]
+80099C04 0001
+
+[Away Team Score Modifier - P1 Invisible]
+80099C20 0001
+
+[Away Team Score Modifier - P1 Late Hits]
+80099C18 0001
+
+[Away Team Score Modifier - P1 No Play Selection]
+80099C2C 0001
+
+[Away Team Score Modifier - P1 Tiny Team]
+80099B9C 0001
+
+[Away Team Score Modifier - P2 Big Head Mode (Selected)]
+80099C14 0002
+
+[Away Team Score Modifier - P2 Big Head Mode (Team)]
+80099B94 0002
+
+[Away Team Score Modifier - P2 Infinite Turbo (In-Game Cheat)]
+80099C04 0002
+
+[Away Team Score Modifier - P2 Invisible]
+80099C20 0002
+
+[Away Team Score Modifier - P2 Late Hits]
+80099C18 0002
+
+[Away Team Score Modifier - P2 No Play Selection]
+80099C2C 0002
+
+[Away Team Score Modifier - P2 Tiny Team]
+80099B9C 0002
+
+[Away Team Score Modifier - Rainy Game]
+80099BA8 0001
+
+[Away Team Score Modifier - Tournament Mode]
+80099BD4 0001
+
+[Away Team Score Modifier - Uniform Swap Away Team]
+80171F5C 0000
+
+[Away Team Score Modifier - Uniform Swap Home Team]
+80171F5C 0001
+
+[Game Scoring Rules - Always First Down]
+80171F80 0001
+
+[Game Scoring Rules - Always Fourth Down]
+80171F80 0004

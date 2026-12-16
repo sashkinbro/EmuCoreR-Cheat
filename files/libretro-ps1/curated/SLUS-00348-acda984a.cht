@@ -1,0 +1,148 @@
+# Hexen (SLUS-00348)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Hexen%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[30 FPS Hack]
+300C8854 0002
+
+[30 FPS Hack (Alternate) (ASM)]
+8008AA08 0000
+8008AA0A 0000
+E00C8854 0003
+300C8854 0002
+
+[60 FPS Hack (Incomplete, Frame Pacing Code Needed)]
+300C8854 0001
+
+[Boots Of Speed Always On]
+800E7D98 02A2
+
+[Enable Cheats Menu]
+300C7A8C 0001
+
+[God Mode]
+300E7DD0 0002
+
+[Have All Weapons]
+50000404 0000
+300E7DB0 0001
+
+[Icon Of The Defender Always On]
+800E7D80 0450
+
+[Infinite Health (Alt 2)]
+800E7C6C 03E7
+8015D7AC 03E7
+
+[Infinite Items (All Slots)]
+50001C08 0000
+300E7C84 0014
+
+[Infinite Time On Continue Screen]
+300C88DC 000A
+
+[Max Armor Class]
+300E7C72 000A
+300E7C76 0014
+300E7C7A 000F
+300E7C7E 001E
+
+[Rapid Fire]
+300E7E58 0001
+
+[Split Second Red Screen When Damaged]
+300E7E30 0000
+300C86CC 0000
+
+[Torch Always On]
+800E7D88 0708
+
+[Wings Of Wrath Always On]
+800E7D8C 0384
+
+[10th Slot - Infinite Item]
+800E80D0 0003
+
+[11th Slot - Infinite Item]
+800E80D8 0003
+
+[12th Slot - Infinite Item]
+800E80E0 0003
+
+[13th Slot - Infinite Item]
+800E80E8 0003
+
+[14th Slot - Infinite Item]
+800E80F0 0003
+
+[15th Slot - Infinite Item]
+800E80F8 0003
+
+[16th Slot - Infinite Item]
+800E8100 0003
+
+[17th Slot - Infinite Item]
+800E8108 0003
+
+[18th Slot - Infinite Item]
+800E8110 0003
+
+[19th Slot - Infinite Item]
+800E8118 0003
+
+[1st Slot - Infinite Item]
+800E8088 0003
+
+[20th Slot - Infinite Item]
+800E8120 0003
+
+[21st Slot - Infinite Item]
+800E8128 0003
+
+[22nd Slot - Infinite Item]
+800E8130 0003
+
+[23rd Slot - Infinite Item]
+800E8138 0003
+
+[24th Slot - Infinite Item]
+800E8140 0003
+
+[25th Slot - Infinite Item]
+800E8148 0003
+
+[26th Slot - Infinite Item]
+800E8150 0003
+
+[27th Slot - Infinite Item]
+800E8158 0003
+
+[28th Slot - Infinite Item]
+800E8160 0003
+
+[2nd Slot - Infinite Item]
+800E8090 0003
+
+[3rd Slot - Infinite Item]
+800E8098 0003
+
+[4th Slot - Infinite Item]
+800E80A0 0003
+
+[5th Slot - Infinite Item]
+800E80A8 0003
+
+[6th Slot - Infinite Item]
+800E80B0 0003
+
+[7th Slot - Infinite Item]
+800E80B8 0003
+
+[8th Slot - Infinite Item]
+800E80C0 0003
+
+[9th Slot - Infinite Item]
+800E80C8 0003

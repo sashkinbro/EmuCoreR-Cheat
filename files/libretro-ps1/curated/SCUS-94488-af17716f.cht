@@ -1,0 +1,20 @@
+# Gran Turismo 2 (SCUS-94488)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gran%20Turismo%202%20%28USA%29%20%28Simulation%20Mode%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Widescreen 16-9]
+D0010000 FFE8
+8007B2FC 0156
+D0010000 FFD0
+8007B2FC 03DE
+D0010000 FFE0
+8007B2FC 01AC
+8007B2FE 3402
+
+[Low-Rider (ASM)]
+D00442F2 1440
+800442F2 2400

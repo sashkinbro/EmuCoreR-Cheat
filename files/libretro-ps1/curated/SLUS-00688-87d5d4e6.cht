@@ -1,0 +1,83 @@
+# NCAA Football 99 (SLUS-00688)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NCAA%20Football%2099%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Character Creation - Away Team Always Have Ball]
+8007E99C 0000
+8007E99E 0001
+
+[Character Creation - Home Always Score 10 Pts. Except Safety]
+D007E99E 0000
+800C4AA8 000A
+D007E99E 0000
+800C4AAA 2442
+D007E99E 0001
+800C4AA8 1021
+D007E99E 0001
+800C4AAA 0043
+
+[Character Creation - Home Team Always Have Ball]
+8007E99C 0001
+8007E99E 0000
+
+[Character Creation - Infinite Creation Points]
+801E2104 29A7
+
+[Character Creation - Infinite Creation Points Code 2]
+D0000014 0000
+8009D7E6 2400
+D0000014 0000
+8009D7EA 2400
+D0000014 0000
+8009D7EE 2400
+D0000014 0000
+8009D7F2 2400
+
+[Character Creation - Max Agility]
+301E214E 0064
+
+[Character Creation - Max Aware]
+301E2150 0064
+
+[Character Creation - Max Speed]
+301E214F 0064
+
+[Character Creation - Max Thw Acc]
+301E2152 0064
+
+[Character Creation - Max Thw Pwr]
+301E2151 0064
+
+[Character Creation - P1 Press L1+Select For 1st Down]
+D008B472 0104
+8007EE12 0001
+
+[Character Creation - P1 Press R1+Select For 4th Down]
+D008B472 0108
+8007EE12 0004
+
+[Character Creation - P2 Press L1+Select For 1st Down]
+D008B476 0104
+8007EE12 0001
+
+[Character Creation - P2 Press R1+Select For 4th Down]
+D008B476 0108
+8007EE12 0004
+
+[Character Creation - Unlock Limit Agility]
+301E2153 00FF
+
+[Character Creation - Unlock Limit Aware]
+301E2155 00FF
+
+[Character Creation - Unlock Limit Speed]
+301E2154 00FF
+
+[Character Creation - Unlock Limit Thw Acc]
+301E2157 00FF
+
+[Character Creation - Unlock Limit Thw Pwr]
+301E2156 00FF

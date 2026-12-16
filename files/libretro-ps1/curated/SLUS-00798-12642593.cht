@@ -1,0 +1,125 @@
+# G-Police - Weapons of Justice (SLUS-00798)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/G-Police%20-%20Weapons%20of%20Justice%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Database - All 30 Missions Open & All Difficulties Open]
+300402A4 001F
+300402A5 001F
+300402A6 001F
+
+[Database - All 30 Missions Open Easy & Normal Difficulty]
+300402A4 001F
+300402A5 001F
+300402A6 0000
+
+[Database - All 30 Missions Open Easy Difficulty]
+300402A4 001F
+300402A5 0000
+300402A6 0000
+
+[Database - Artwork 1 Open & Not Viewed]
+80040274 0000
+80040276 0000
+80040278 FFFF
+8004027A FFFF
+
+[Database - Artwork 1 Open & Viewed]
+80040274 FFFF
+80040276 FFFF
+80040278 FFFF
+8004027A FFFF
+
+[Database - Artwork 2 Open & Not Viewed]
+8004027C 0000
+8004027E 0000
+80040280 FFFF
+80040282 FFFF
+
+[Database - Artwork 2 Open & Viewed]
+8004027C FFFF
+8004027E FFFF
+80040280 FFFF
+80040282 FFFF
+
+[Database - Artwork 3 Open & Not Viewed]
+80040284 0000
+80040286 0000
+80040288 FFFF
+8004028A FFFF
+
+[Database - Artwork 3 Open & Viewed]
+80040284 FFFF
+80040286 FFFF
+80040288 FFFF
+8004028A FFFF
+
+[Database - Artwork 4 Open & Not Viewed]
+8004028C 0000
+8004028E 0000
+80040290 FFFF
+80040292 FFFF
+
+[Database - Artwork 4 Open & Viewed]
+8004028C FFFF
+8004028E FFFF
+80040290 FFFF
+80040292 FFFF
+
+[Database - Artwork 5 Open & Not Viewed]
+80040294 0000
+80040296 0000
+80040298 FFFF
+8004029A FFFF
+
+[Database - Artwork 5 Open & Viewed]
+80040294 FFFF
+80040296 FFFF
+80040298 FFFF
+8004029A FFFF
+
+[Database - Missions Open & Not Played]
+8004026C 0000
+8004026E 0000
+80040270 FFFF
+80040272 FFFF
+
+[Database - Missions Open & Played]
+8004026C FFFF
+8004026E FFFF
+80040270 FFFF
+80040272 FFFF
+
+[Database - Movies Open & Not Played]
+8004025C 0000
+8004025E 0000
+80040260 FFFF
+80040262 FFFF
+
+[Database - Movies Open & Played]
+8004025C FFFF
+8004025E FFFF
+80040260 FFFF
+80040262 FFFF
+
+[Database - Music Open & Not Played]
+80040264 0000
+80040266 0000
+80040268 FFFF
+8004026A FFFF
+
+[Database - Music Open & Played]
+80040264 FFFF
+80040266 FFFF
+80040268 FFFF
+8004026A FFFF
+
+[Level 16 - Infinite Ammo]
+80121EBE 2400
+8012248E 2400
+
+[Level 16 - Infinite Shields]
+801209F6 2400
+801216AA 2400

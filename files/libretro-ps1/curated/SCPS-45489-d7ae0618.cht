@@ -1,0 +1,52 @@
+# King of Fighters '99, The (SCPS-45489, SLPM-86462, SLPM-86784)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/King%20of%20Fighters%20%2799%2C%20The%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit Anywhere - Both Players (ASM)]
+8002772A 2400
+
+[Hit Anywhere P1]
+80027700 1D80
+80027702 0C00
+80007600 102B
+80007602 0085
+80007604 0002
+80007606 1040
+80007608 0024
+8000760A AFAB
+8000760C 0024
+8000760E 23FF
+80007610 0008
+80007612 03E0
+
+[Infinite Health (Both Players)]
+800455AE 2400
+
+[P1 Empty Special Bar]
+800B9130 0000
+
+[P1 Infinite Strikes]
+800B921C 0003
+
+[P1 No Health]
+D00B9174 0065
+800B9174 0000
+
+[P1 No Strikes]
+800B921C 0000
+
+[P2 Infinite Strikes]
+800B93F4 0003
+
+[P2 No Health]
+D00B934C 0065
+800B934C 0000
+
+[P2 No Strikes]
+800B93F4 0000
+
+[Use Krizalid]
+8008DB6E 0702

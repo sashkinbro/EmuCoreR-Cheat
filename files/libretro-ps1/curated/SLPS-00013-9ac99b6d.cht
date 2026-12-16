@@ -1,0 +1,51 @@
+# Raiden Project (SLPS-00013, SLPS-91002, SLPS-91144)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Raiden%20Project%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Raiden IP1 Infinite Bombs]
+3012CA8E 0003
+
+[Raiden IP1 Infinite Lives]
+3012CA80 0003
+
+[Raiden IP2 Infinite Bombs]
+3012CABE 0003
+
+[Raiden IP2 Infinite Lives]
+3012CAB0 0003
+
+[Raiden II - P1 Max Homing Missiles]
+800EEA1E 0004
+
+[Raiden II - P1 Max Laser Shot]
+800EEA16 0008
+
+[Raiden II - P1 Max Nuke Missiles]
+800EEA1C 0004
+
+[Raiden II - P1 Max Plasma Shot]
+800EEA18 0008
+
+[Raiden II - P1 Max Vulcan Shot]
+800EEA14 0008
+
+[Raiden II - P2 Infinite Thunder Bombs]
+800EEA64 0202
+
+[Raiden II - P2 Max Homing Missiles]
+800EEA5E 0004
+
+[Raiden II - P2 Max Laser Shot]
+800EEA56 0008
+
+[Raiden II - P2 Max Nuke Missiles]
+800EEA5C 0004
+
+[Raiden II - P2 Max Plasma Shot]
+800EEA58 0008
+
+[Raiden II - P2 Max Vulcan Shot]
+800EEA54 0008

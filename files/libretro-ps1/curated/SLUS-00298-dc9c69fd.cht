@@ -1,0 +1,57 @@
+# Herc's Adventures (SLUS-00298)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Herc%27s%20Adventures%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Keys P1]
+800C4B3A 0009
+
+[Infinite Pandora's Box P1]
+800C4B30 000A
+
+[P1 Infinite Bombs]
+800C4AFE 03E7
+
+[P1 Infinite Garbage]
+800C4B02 03E7
+
+[P1 Infinite Icey Breath]
+800C4AFC 03E7
+
+[P1 Infinite Lightning]
+800C4AF0 03E7
+
+[P1 Infinite Pepper Breath]
+800C4B00 03E7
+
+[P1 Infinite Power]
+800C4AE4 0028
+
+[P1 Infinite Spears]
+800C4AF6 03E7
+
+[Infinite Keys P2]
+800C4BA4 0001
+
+[P2 Infinite Bombs]
+800C4B68 03E7
+
+[P2 Infinite Garbage]
+800C4B6C 03E7
+
+[P2 Infinite Icy Breath]
+800C4B66 03E7
+
+[P2 Infinite Lightning]
+800C4B5A 03E7
+
+[P2 Infinite Pepper Breath]
+800C4B6A 03E7
+
+[P2 Infinite Power]
+800C4B4E 0032
+
+[P2 Infinite Spears]
+800C4B60 03E7

@@ -1,0 +1,71 @@
+# Biohazard - Gun Survivor (SLPM-86749, SLPS-02553)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Biohazard%20-%20Gun%20Survivor%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Code (Must Be On)]
+D0017962 1040
+80017962 1000
+
+[All Weapons And Ammo With Infinite Bullets (Must Use With Max Weapons Slot Code)]
+800AF9B6 8000
+800AF9C0 0001
+800AF9C2 000F
+800AF9C6 8000
+800AF9C8 0002
+800AF9CA 000F
+800AF9CE 8000
+800AF9D0 0003
+800AF9D2 0006
+800AF9D6 8000
+800AF9D8 0004
+800AF9DA 0008
+800AF9DC 000B
+800AF9DE 8000
+800AF9E0 000B
+800AF9E2 8000
+800AF9E8 0005
+800AF9EA 0006
+800AF9EC 000C
+800AF9EE 8000
+800AF9F0 0006
+800AF9F2 0006
+800AF9F4 000C
+800AF9F6 8000
+800AF9F8 000C
+800AF9FA 8000
+800AFA00 0008
+800AFA02 0001
+D00AFA04 0000
+800AFA04 000F
+800AFA06 8000
+800AFA08 000F
+800AFA0A 8000
+800AFA10 000E
+800AFA12 8000
+800AFA18 000D
+800AFA1A 8000
+800AFA20 0007
+800AFA22 0001
+800AFA24 0010
+800AFA26 8000
+800AFA28 0010
+800AFA2A 8000
+
+[Infinite Bullets (All Weapons)]
+D00704A6 2462
+800704A4 0000
+
+[Infinite Health]
+800A8974 00C8
+
+[Max Slot For Use Items]
+800A8BD0 0032
+
+[Max Weapons Slot]
+800A8A70 0032
+
+[Status Is Always Fine]
+800A8736 0000

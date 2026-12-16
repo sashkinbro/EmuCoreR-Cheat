@@ -1,0 +1,22 @@
+# Mortal Kombat Trilogy (SLPS-00791)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%20Trilogy%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Button Fatalities ON]
+800326B8 0001
+
+[Combos Disabled]
+800326DE 0000
+800326E0 0000
+
+[Easy Mode]
+80032500 0000
+
+[Max Aggressor Gauge (P1)]
+800326FA 00CC
+
+[Max Aggressor Gauge (P2)]
+800326FC 00CC

@@ -1,0 +1,99 @@
+# Gex 3 - Deep Cover Gecko (SLUS-00806)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gex%203%20-%20Deep%20Cover%20Gecko%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Have All Coin - Clueless In Seattle]
+800AA62A 000E
+
+[Have All Coin - Clueless In Seattle (Alt)]
+300AA5D0 0004
+
+[Have All Coin - Cut Cheese Island]
+800AA632 000E
+
+[Have All Coin - Funky Town]
+800AA65C 000E
+
+[Have All Coin - Holy Moses!]
+800AA62C 000E
+
+[Have All Coin - Lake Flaccid]
+800AA658 000E
+
+[Have All Coin - Mission Control]
+800AA656 000E
+
+[Have All Coin - My Three Goons]
+800AA63A 000E
+
+[Have All Coin - Red Riding In The Hood]
+800AA636 000E
+
+[Have All Coin - Slappy Vally]
+800AA65A 000E
+
+[Have All Coin - SuperZeroes]
+800AA63C 000E
+
+[Have All Coin - The Organ Trail]
+800AA630 000E
+
+[Have All Coin - Totally Scrooged]
+800AA628 000E
+
+[Have All Coin - Unsolved Mythstories]
+800AA634 000E
+
+[Have All Coin - War Is Heck]
+800AA62E 000E
+
+[Have All Coin - When Sushi Goes Bad]
+800AA638 000E
+
+[Have All Remote - Clueless In Seattle]
+300AA5AD 00FF
+
+[Have All Remote - Cut Cheese Island]
+300AA5B1 00FF
+
+[Have All Remote - Funky Town]
+300AA5C6 0002
+
+[Have All Remote - Holy Moses!]
+300AA5AE 00FF
+
+[Have All Remote - Lake Flaccid]
+300AA5C4 0002
+
+[Have All Remote - Mission Control]
+300AA5C3 0002
+
+[Have All Remote - My Three Goons]
+300AA5B5 00FF
+
+[Have All Remote - Red Riding In The Hood]
+300AA5B3 00FF
+
+[Have All Remote - Slappy Vally]
+300AA5C5 0002
+
+[Have All Remote - SuperZeroes]
+300AA5B6 00FF
+
+[Have All Remote - The Organ Trail]
+300AA5B0 00FF
+
+[Have All Remote - Totally Scrooged]
+300AA5AC 00FF
+
+[Have All Remote - Unsolved Mythstories]
+300AA5B2 00FF
+
+[Have All Remote - War Is Heck]
+300AA5AF 00FF
+
+[Have All Remote - When Sushi Goes Bad]
+300AA5B4 00FF

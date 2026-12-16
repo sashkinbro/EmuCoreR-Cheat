@@ -1,0 +1,28 @@
+# Nickelodeon Rugrats - Search for Reptar (SLUS-00650)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Nickelodeon%20Rugrats%20-%20Search%20for%20Reptar%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always First Shot in Golf]
+800E2CFE 0000
+800E2D00 0000
+800E2D02 0000
+800E2D04 0000
+800E2D06 0000
+
+[Infinite Battery Energy]
+300EDC29 0078
+
+[Infinite Health]
+800E2CEC 00FF
+
+[Infinite Time]
+800C4430 C503
+
+[Infinite Tries Circus Angelicus Race]
+300C569B 0003
+
+[No Food to Eat/Drink Keep Away Games]
+800C4BD6 0000

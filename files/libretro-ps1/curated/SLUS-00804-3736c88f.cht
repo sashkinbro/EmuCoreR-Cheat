@@ -1,0 +1,25 @@
+# No One Can Stop Mr. Domino (SLUS-00804)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/No%20One%20Can%20Stop%20Mr.%20Domino%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Debug Info (Select + Up: On; Select + Down: Off)]
+D00B76FC 1100
+3006EA9A 0001
+D00B76FC 4100
+3006EA9A 0000
+
+[Disable Life Count]
+300B0C4C 0001
+
+[Disable Pause Text (Select + Left: On; Select + Right: Off)]
+D00B76FC 8100
+3006EA58 0001
+D00B76FC 2100
+3006EA58 0000
+
+[P1 Toggle (LIFE CNT & PAUSE options)]
+80019110 7638
+80019154 7638

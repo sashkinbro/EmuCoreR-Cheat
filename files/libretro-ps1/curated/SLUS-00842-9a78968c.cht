@@ -1,0 +1,329 @@
+# Driver - You Are the Wheelman (SLUS-00842)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Driver%20-%20You%20Are%20the%20Wheelman%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Car Park Test - Have 180 Degree Complete]
+301E38E3 003C
+
+[Car Park Test - Have 360 Degree Complete]
+301E38E4 003C
+
+[Car Park Test - Have Brake Test Complete]
+301E38E7 003C
+
+[Car Park Test - Have Burnout Complete]
+301E38E0 003C
+
+[Car Park Test - Have Handbrake Complete]
+301E38E1 003C
+
+[Car Park Test - Have Lap Complete]
+301E38E8 003C
+
+[Car Park Test - Have Reverse 180 Degree Complete]
+301E38E5 003C
+
+[Car Park Test - Have Slalom Complete]
+301E38E2 003C
+
+[Car Park Test - Have Speed Complete]
+301E38E6 003C
+
+[Car Park Test - Infinite Time]
+801E45B8 0000
+
+[Car Park Test - Instantly Finish Car Park Mission]
+D01E161C 8821
+801E1620 003C
+D01E161C 8821
+801E1622 3402
+
+[Car Park Test - No Damage]
+801E38F8 0000
+
+[Misc. - All Tracks Beat]
+301E38E0 003C
+301E38E1 003C
+301E38E2 003C
+
+[Misc. - Always Night]
+800977A8 FFFF
+
+[Misc. - Always Snowing]
+80096AA8 FF00
+80097424 1B5F
+
+[Misc. - Antipodean Cheat Off]
+8009D8EC 0000
+
+[Misc. - Burn'en Rubber]
+8009B1A8 FFFF
+
+[Misc. - Cross Town Checkpoint - Only Need 1 Checkpoint]
+D00C6FD4 0000
+800C6FD4 0004
+
+[Misc. - Dirt Track - Start On Last Lap]
+D00C6FE8 0000
+800C6FE8 0002
+
+[Misc. - Drive through cars 'ASM Code']
+D001C516 1040
+8001C516 1000
+
+[Misc. - Drive through walls 'ASM Code']
+D0040112 1080
+80040112 1000
+
+[Misc. - Drive Thru Walls]
+80096798 00F0
+
+[Misc. - Drive Under Cars (Hold X + R1)]
+D00A8018 0048
+8009B170 FFFF
+
+[Misc. - Enable All Tracks]
+800967E0 0004
+
+[Misc. - Enable Antipodean Cheat]
+800868A4 FFFE
+800868A6 FFFF
+
+[Misc. - Enable Invincibility Cheat]
+80086754 FFFE
+80086756 FFFF
+
+[Misc. - Enable Mini Cars Cheat]
+800867FC FFFE
+800867FE FFFF
+
+[Misc. - Enable No Police/Immunity Cheat]
+8008678C FFFE
+8008678E FFFF
+
+[Misc. - Enable Rear Wheel Steering Cheat]
+800867C4 FFFE
+800867C6 FFFF
+
+[Misc. - Enable Stilts Cheat]
+80086834 FFFE
+80086836 FFFF
+
+[Misc. - Enable View Credits Cheat]
+8008671C FFFE
+8008671E FFFF
+
+[Misc. - Falling Cars]
+8009CCB0 FFFF
+
+[Misc. - Have All Flags]
+800C6FD4 0064
+
+[Misc. - Immunity Cheat Off]
+80096820 0000
+
+[Misc. - Immunity Cheat On]
+80096820 0001
+
+[Misc. - Invincibility Cheat Off]
+8009681C 0000
+
+[Misc. - Invincibility Cheat On]
+8009681C 0001
+
+[Misc. - Low Felony Meter]
+80097708 0000
+
+[Misc. - Low Gravity Mode]
+8009D8E8 0001
+
+[Misc. - Marble]
+80086F34 000F
+
+[Misc. - Minis Cheat Off]
+8009D8E0 0000
+
+[Misc. - Mostly No Pedestrians]
+80096460 0000
+800967A2 0000
+
+[Misc. - Nitro Boost & Low Gravity]
+8009B196 0000
+
+[Misc. - No Cops In Survival Mode]
+80097764 FFFF
+
+[Misc. - No Other Cars On Road]
+800967A8 0000
+800967AC 0000
+
+[Misc. - No Surface Damage]
+8009B1B2 0000
+8009B1C0 0000
+8009B1C2 0000
+8009B1C4 0000
+8009B1D0 0000
+8009B1D2 0000
+8009B1D4 0000
+8009B1D6 0000
+8009B1B8 0000
+8009B1BA 0000
+8009B1BC 0000
+8009B1C8 0000
+8009B1CA 0000
+8009B1CC 0000
+
+[Misc. - Press L1 Button To Levitate All Cars]
+8001C00C C000
+8001C00E 0C07
+801F0000 0009
+801F0002 3C01
+801F0004 70F4
+801F0006 8421
+801F000A 2400
+801F000C 0004
+801F000E 3021
+801F0010 0002
+801F0012 1020
+801F0016 2400
+801F0018 007F
+801F001A 2442
+801F001C 0008
+801F001E 03E0
+801F0022 2400
+
+[Misc. - Rear Wheel Cheat Off]
+8009D8DC 0000
+
+[Misc. - Reverse Nitro Boost (Hold X + L2)]
+D00A8018 0041
+8009B196 FFFF
+
+[Misc. - Secret City]
+80096808 0081
+
+[Misc. - Smok'en]
+8009B1BC FFFF
+
+[Misc. - Stilts Cheat Off]
+8009D8E4 0000
+
+[Misc. - Stop Traffic]
+8001BFC8 B0A4
+8001BFCA 3421
+8001BFDC 0014
+8001BFDE 1429
+800400CC 0009
+800400CE 3C01
+800400D8 B0A4
+800400DA 3421
+8004010A 1432
+
+[Misc. - Sweeper]
+D00970F4 0083
+8009B19C FFFF
+
+[Misc. - Ultimate Levitation Code]
+8001C00C C000
+8001C00E 0C07
+801F0000 0009
+801F0002 3C01
+801F0004 70F4
+801F0006 8421
+801F0008 000C
+801F000A 2404
+801F000C 000C
+801F000E 3021
+801F0010 000B
+801F0012 1024
+801F0014 0008
+801F0016 3024
+801F0018 000A
+801F001A 1020
+801F001E 2400
+801F0020 0005
+801F0022 1480
+801F0026 2400
+801F0028 0005
+801F002A 1133
+801F002E 2400
+801F0030 0004
+801F0032 1080
+801F0036 2400
+801F0038 0002
+801F003A 1133
+801F003E 2400
+801F0040 007F
+801F0042 2442
+801F0044 0008
+801F0046 03E0
+801F004A 2400
+
+[Misc. - Unlock All 4 Cities]
+800967E0 0004
+800967F8 0046
+80096814 0001
+
+[Misc. - White Angels]
+8009B1B0 FFFF
+
+[Move Wheels Forward To Back - All Cars Are Invisible]
+8008A8F4 F00D
+
+[Move Wheels Forward To Back - All Cars Are Really Big]
+8008A8F4 FF0D
+
+[Move Wheels Forward To Back - Always Raining]
+80096AA8 0044
+80097424 1B5F
+
+[Move Wheels Forward To Back - Drunk Mode (Only Works In 1st-Person View)]
+800AF7A8 F005
+8009D8EC 0001
+
+[Move Wheels Forward To Back - Neon Shadows]
+80096958 0000
+
+[Move Wheels Forward To Back - Never Lose Hubcaps (Cheat Device 2.2 Or Higher Needed!)]
+50000404 0000
+800B700C 0001
+
+[Move Wheels Forward To Back - Random Car Hopper]
+8009C6AA FFFF
+
+[Move Wheels Forward To Back - Super Fast Cops]
+80097708 7FFE
+
+[Move Wheels Forward To Back - Tornado Mode (Combination Of Above Modifier Codes)]
+8009AFA8 2BBA
+8009AFB0 F2AA
+8009AFB8 4DA7
+8009AFC0 D1EE
+8009B010 2BBA
+8009B018 F2AA
+8009B020 4DA7
+8009B028 D1EE
+8009B070 2BBA
+8009B078 F2AA
+8009B080 4DA7
+8009B088 D1EE
+
+[Move Wheels Forward To Back - Trees Are Bigscreen TV's - Miami]
+80086F30 0116
+
+[Move Wheels Forward To Back - Trees Are Bigscreen TV's - San Francisco]
+80086F32 0102
+
+[Move Wheels Forward To Back - Wide Tires (Combination Of Above Modifier Codes)]
+8009AF44 01C0
+8009AF4C 01C0
+8009AF54 FE32
+8009AF5C FE32
+8009AF48 02F6
+8009AF50 FD0E
+8009AF58 02F6
+8009AF60 FD0E

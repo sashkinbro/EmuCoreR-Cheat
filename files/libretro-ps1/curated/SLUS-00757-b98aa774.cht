@@ -1,0 +1,364 @@
+# Quake II (SLUS-00757)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Quake%20II%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1-Hit Kills (ASM)]
+8006296E 2400
+
+[60 FPS Hack (Use Overclock)]
+D00895D2 0C02
+800895D2 2400
+
+[BFG10k No Recoil Rapid Fire Fix]
+8004B790 FFFF
+
+[BFG10k Rapid Fire Fix]
+D00CBFE0 0002
+300CBFE4 0005
+D00CC5E0 0002
+300CC5E4 0005
+
+[Disable Screen Flashing When Taking Damage (ASM)]
+80078488 0000
+8007848A 0000
+
+[Disable Vertical Auto-Aiming (ASM)]
+8003A150 0000
+8003A152 0000
+8003A184 0000
+8003A186 0000
+
+[FPS unlocker (Disables cap completely)]
+D0089556 0481
+80089556 2400
+
+[Health Never Decreases (ASM)]
+800583F0 0000
+800583F2 0000
+
+[Hold L3 To Crouch]
+E00C7DD0 0002
+110CBD8E 0028
+D20CBD8E 0190
+800CBD8E 0190
+
+[Hold R2 To Moon Jump]
+D00C7DD0 0200
+800CBD7A 0000
+D00C7DD0 0200
+800CBD86 FFC0
+
+[Infinite Ammo (BFG10K) (ASM)]
+8004B78C 0000
+8004B78E 0000
+
+[Infinite Ammo (Chaingun) (ASM)]
+8004CB14 0000
+8004CB16 0000
+
+[Infinite Ammo (Grenade Launcher) (ASM)]
+8004CE88 0000
+8004CE8A 0000
+
+[Infinite Ammo (Grenade) (ASM)]
+8004A7C8 0000
+8004A7CA 0000
+
+[Infinite Ammo (Hyperblaster) (ASM)]
+8004D2C0 0000
+8004D2C2 0000
+
+[Infinite Ammo (Machine Gun) (ASM)]
+8004C7B8 0000
+8004C7BA 0000
+
+[Infinite Ammo (Railgun) (ASM)]
+8004D5A4 0000
+8004D5A6 0000
+
+[Infinite Ammo (Rocket Launcher) (ASM)]
+8004D0A8 0000
+8004D0AA 0000
+
+[Infinite Ammo (Shotgun) (ASM)]
+8004C238 0000
+8004C23A 0000
+
+[Infinite Ammo (Super Shotgun) (ASM)]
+8004C4F8 0000
+8004C4FA 0000
+
+[INFINITE AMMO ALL WEAPONS]
+50000602 0000
+300C7F3C 00FF
+
+[Infinite Armor]
+800C7F1E 03E7
+
+[Infinite Health (Alternate)]
+800CBDA0 4EE7
+
+[Infinite Lives (Resupplies)]
+300B35CD 0063
+
+[Press R3 To Center View]
+E00C7DD0 0004
+800CBD7E 0000
+
+[Rapid Fire]
+D00CBFE0 0001
+300CBFE0 0002
+D00CC5E0 0001
+300CC5E0 0002
+D00C7F36 0006
+300C7F36 0007
+
+[Rapid Fire (ASM)]
+D004F8FA 1440
+8004F8FA 2400
+
+[Have - BFG10K (Press L2 & R2)]
+D00C7B60 0300
+300C7CC6 000B
+
+[Have - BFG10K (Press L2 & R2) (Alt)]
+D00C7B72 0300
+300C7DA6 000B
+
+[Have - BFG10K (Press L2 & R2) (Alt 2)]
+D00C7B84 0300
+300C7E86 000B
+
+[Have - BFG10K (Press L2 & R2) (Alt 3)]
+D00C7B96 0300
+300C7DA6 000B
+
+[Have - Chain Gun (Press L2 & Up)]
+D00C7B60 0110
+300C7CC6 0005
+
+[Have - Chain Gun (Press L2 & Up) (Alt)]
+D00C7B72 0110
+300C7DA6 0005
+
+[Have - Chain Gun (Press L2 & Up) (Alt 2)]
+D00C7B84 0110
+300C7E86 0005
+
+[Have - Chain Gun (Press L2 & Up) (Alt 3)]
+D00C7B96 0110
+300C7DA6 0005
+
+[Have - Grenade (Press L2 & Down)]
+D00C7B60 0140
+300C7CC6 0006
+
+[Have - Grenade (Press L2 & Down) (Alt)]
+D00C7B72 0140
+300C7DA6 0006
+
+[Have - Grenade (Press L2 & Down) (Alt 2)]
+D00C7B84 0140
+300C7E86 0006
+
+[Have - Grenade (Press L2 & Down) (Alt 3)]
+D00C7B96 0140
+300C7DA6 0006
+
+[Have - Grenade Launcher (Press R2 & Left)]
+D00C7B60 0280
+300C7CC6 0007
+
+[Have - Grenade Launcher (Press R2 & Left) (Alt)]
+D00C7B72 0280
+300C7DA6 0007
+
+[Have - Grenade Launcher (Press R2 & Left) (Alt 2)]
+D00C7B84 0280
+300C7E86 0007
+
+[Have - Grenade Launcher (Press R2 & Left) (Alt 3)]
+D00C7B96 0280
+300C7DA6 0007
+
+[Have - Hyper Blaster (Press R2 & Up)]
+D00C7B60 0210
+300C7CC6 0009
+
+[Have - Hyper Blaster (Press R2 & Up) (Alt)]
+D00C7B72 0210
+300C7DA6 0009
+
+[Have - Hyper Blaster (Press R2 & Up) (Alt 2)]
+D00C7B84 0210
+300C7E86 0009
+
+[Have - Hyper Blaster (Press R2 & Up) (Alt 3)]
+D00C7B96 0210
+300C7DA6 0009
+
+[Have - Machine Gun (Press L2 & Right)]
+D00C7B60 0120
+300C7CC6 0004
+
+[Have - Machine Gun (Press L2 & Right) (Alt)]
+D00C7B72 0120
+300C7DA6 0004
+
+[Have - Machine Gun (Press L2 & Right) (Alt 2)]
+D00C7B84 0120
+300C7E86 0004
+
+[Have - Machine Gun (Press L2 & Right) (Alt 3)]
+D00C7B96 0120
+300C7DA6 0004
+
+[Have - Rail Gun (Press R2 & Down)]
+D00C7B60 0240
+300C7CC6 000A
+
+[Have - Rail Gun (Press R2 & Down) (Alt)]
+D00C7B72 0240
+300C7DA6 000A
+
+[Have - Rail Gun (Press R2 & Down) (Alt 2)]
+D00C7B84 0240
+300C7E86 000A
+
+[Have - Rail Gun (Press R2 & Down) (Alt 3)]
+D00C7B96 0240
+300C7DA6 000A
+
+[Have - Rocket Launcher (Press R2 & Right)]
+D00C7B60 0220
+300C7CC6 0008
+
+[Have - Rocket Launcher (Press R2 & Right) (Alt)]
+D00C7B72 0220
+300C7DA6 0008
+
+[Have - Rocket Launcher (Press R2 & Right) (Alt 2)]
+D00C7B84 0220
+300C7E86 0008
+
+[Have - Rocket Launcher (Press R2 & Right) (Alt 3)]
+D00C7B96 0220
+300C7DA6 0008
+
+[Have - Super Shotgun (Press L2 & Left)]
+D00C7B60 0180
+300C7CC6 0003
+
+[Have - Super Shotgun (Press L2 & Left) (Alt)]
+D00C7B72 0180
+300C7DA6 0003
+
+[Have - Super Shotgun (Press L2 & Left) (Alt 2)]
+D00C7B84 0180
+300C7E86 0003
+
+[Have - Super Shotgun (Press L2 & Left) (Alt 3)]
+D00C7B96 0180
+300C7DA6 0003
+
+[Multi-Player Weapon Codes (Use Only One At A Time!) - BlasterRifle / (Press R3) / (P1)]
+D00C7DD0 0004
+800C7F36 0004
+D00C7F32 0004
+800C7F32 0001
+
+[Multi-Player Weapon Codes (Use Only One At A Time!) - BlasterRifle / (Press R3) / (P2)]
+D00C7E18 0004
+800C8016 0004
+D00C8012 0004
+800C8012 0001
+
+[Multi-Player Weapon Codes (Use Only One At A Time!) - GrenadeRifle / (Press R3) / (P1)]
+D00C7DD0 0004
+800C7F36 0004
+D00C7F32 0004
+800C7F32 0007
+800C7F40 4B00
+
+[Multi-Player Weapon Codes (Use Only One At A Time!) - GrenadeRifle / (Press R3) / (P2)]
+D00C7E18 0004
+800C8016 0004
+D00C8012 0004
+800C8012 0007
+800C8020 4B00
+
+[Multi-Player Weapon Codes (Use Only One At A Time!) - RailRifle / (Press R3) / (P1)]
+D00C7DD0 0004
+800C7F36 0004
+D00C7F32 0004
+800C7F32 000A
+800C7F46 4B00
+
+[Multi-Player Weapon Codes (Use Only One At A Time!) - RailRifle / (Press R3) / (P2)]
+D00C7E18 0004
+800C8016 0004
+D00C8012 0004
+800C8012 000A
+800C8026 4B00
+
+[Multi-Player Weapon Codes (Use Only One At A Time!) - RocketRifle / (Press R3) / (P1)]
+D00C7DD0 0004
+800C7F36 0004
+D00C7F32 0004
+800C7F32 0008
+800C7F42 4B00
+
+[Multi-Player Weapon Codes (Use Only One At A Time!) - RocketRifle / (Press R3) / (P2)]
+D00C7E18 0004
+800C8016 0004
+D00C8012 0004
+800C8012 0008
+800C8022 4B00
+
+[Multi-Player Weapon Codes (Use Only One At A Time!) - ShotgunRifle / (Press R3) / (P1)]
+D00C7DD0 0004
+800C7F36 0004
+D00C7F32 0004
+800C7F32 0002
+800C7F3C 4B00
+
+[Multi-Player Weapon Codes (Use Only One At A Time!) - ShotgunRifle / (Press R3) / (P2)]
+D00C7E18 0004
+800C8016 0004
+D00C8012 0004
+800C8012 0002
+800C801C 4B00
+
+[P1 - Infinite health]
+300CBB30 00FF
+
+[P1 - Moon Jump (Press Up & X)]
+D00EA092 7FEF
+300CBB17 00FF
+
+[P2 - Infinite health]
+300CC130 00FF
+
+[P2 - Moon Jump]
+D00C7BA8 0200
+800CC116 FFCC
+D00C7BA8 0000
+800CC116 0026
+
+[P3 - Infinite health]
+300CC730 00FF
+
+[P4 - Infinite health]
+300CCD30 00FF
+
+[Player 1 - Have All Multiplayer Options]
+800B35CC 0303
+
+[Invisibility P1 (Multiplayer Only)]
+800B352A 0005
+
+[P1 Deadman]
+800CBDA6 00C8

@@ -1,0 +1,29 @@
+# Spider-Man (SLPM-86739, SLPM-87163)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Spider-Man%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite HP]
+800706B8 0064
+800706BA 3402
+800706C0 00DE
+800706C2 A682
+
+[Infinite Web]
+8005101E 1400
+80051054 0000
+
+[Invincible]
+800BD364 0001
+
+[One-Hit Kills]
+80046234 1820
+80046236 0000
+
+[Unlock All Extras]
+50002201 0000
+300ADEA1 0001
+50000A02 0000
+800ADECC FFFF

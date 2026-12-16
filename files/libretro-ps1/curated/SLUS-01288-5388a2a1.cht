@@ -1,0 +1,62 @@
+# Bowling (SLUS-01288)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bowling%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Always Role A 300 Game]
+801A2B1C 012C
+
+[Infinite Balls In Quest Mode]
+301A2B28 0005
+
+[Unlock The Big Ball]
+3016C4CC 0001
+
+[Unlock The Psychic Ball]
+3016C4CB 0001
+
+[Always Strike Scored - 10th Frame]
+801A2500 000A
+801A2502 0000
+801A2504 000A
+801A2506 0000
+801A2508 000A
+801A250A 0000
+
+[Always Strike Scored - 1st Frame]
+801A24DC 000A
+801A24DE 0000
+
+[Always Strike Scored - 2nd Frame]
+801A24E0 000A
+801A24E2 0000
+
+[Always Strike Scored - 3rd Frame]
+801A24E4 000A
+801A24E6 0000
+
+[Always Strike Scored - 4th Frame]
+801A24E8 000A
+801A24EA 0000
+
+[Always Strike Scored - 5th Frame]
+801A24EC 000A
+801A24EE 0000
+
+[Always Strike Scored - 6th Frame]
+801A24F0 000A
+801A24F2 0000
+
+[Always Strike Scored - 7th Frame]
+801A24F4 000A
+801A24F6 0000
+
+[Always Strike Scored - 8th Frame]
+801A24F8 000A
+801A24FA 0000
+
+[Always Strike Scored - 9th Frame]
+801A24FC 000A
+801A24FE 0000

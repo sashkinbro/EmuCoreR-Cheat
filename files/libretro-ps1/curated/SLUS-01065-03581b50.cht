@@ -1,0 +1,997 @@
+# Rampage - Through Time (SLUS-01065)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rampage%20-%20Through%20Time%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Alien - Black Hole - Timeover]
+80095E2C 0000
+
+[Alien - Black Hole - P1 Max Score]
+80093002 0063
+
+[Alien - Black Hole - P1 No Score]
+80093002 0000
+
+[Alien - Black Hole - P2 Max Score]
+80093036 0063
+
+[Alien - Black Hole - P2 No Score]
+80093036 0000
+
+[Alien - Black Hole - P3 Max Score]
+8009306A 0063
+
+[Alien - Black Hole - P3 No Score]
+8009306A 0000
+
+[Alien - Black Hole - Time Over Quick]
+800930A4 0000
+
+[Atlantis - Scuba Fight - P1 No Score]
+80092598 0000
+
+[Atlantis - Scuba Fight - P1 Quick Win]
+80092598 0019
+
+[Atlantis - Scuba Fight - P2 No Score]
+800925AC 0000
+
+[Atlantis - Scuba Fight - P2 Quick Win]
+800925AC 0019
+
+[Atlantis - Scuba Fight - P3 No Score]
+800925C0 0000
+
+[Atlantis - Scuba Fight - P3 Quick Win]
+800925C0 0019
+
+[Boris - Infinite Health (Alt)]
+D00AA348 BFFF
+801F9D0A 0044
+
+[Boris - Infinite Health (Alt 2)]
+D00AA350 BFFF
+801F9D0A 0044
+
+[Boris - Infinite Health (Alt 3)]
+D00AA33E BFFF
+801F9D0A 0044
+
+[Boris - Infinite Health (Alt 4)]
+D00AA360 BFFF
+801F9D0A 0044
+
+[Boris - Infinite Health (Alt 5)]
+D00AA340 BFFF
+801F9D0A 0044
+
+[Boris - Infinite Special (Alt)]
+D00AA348 DFFF
+801F9D16 0044
+
+[Boris - Infinite Special (Alt 2)]
+D00AA350 DFFF
+801F9D16 0044
+
+[Boris - Infinite Special (Alt 3)]
+D00AA33E DFFF
+801F9D16 0044
+
+[Boris - Infinite Special (Alt 4)]
+D00AA360 DFFF
+801F9D16 0044
+
+[Boris - Infinite Special (Alt 5)]
+D00AA340 DFFF
+801F9D16 0044
+
+[China - Chinese Dragons - P1 No Score]
+80092B08 0000
+
+[China - Chinese Dragons - P1 Quick Win]
+80092B08 000A
+
+[China - Chinese Dragons - P2 No Score]
+8009301C 0000
+
+[China - Chinese Dragons - P2 Quick Win]
+8009301C 000A
+
+[China - Chinese Dragons - P3 No Score]
+80093530 0000
+
+[China - Chinese Dragons - P3 Quick Win]
+80093530 000A
+
+[Colonial - Colonial Boats - P1 No Score]
+80092D60 0000
+
+[Colonial - Colonial Boats - P1 Quick Win]
+80092D60 0019
+
+[Colonial - Colonial Boats - P2 No Score]
+80092D80 0000
+
+[Colonial - Colonial Boats - P2 Quick Win]
+80092D80 0019
+
+[Colonial - Colonial Boats - P3 No Score]
+80092DA0 0000
+
+[Colonial - Colonial Boats - P3 Quick Win]
+80092DA0 0019
+
+[Curtis - Infinite Health (Alt)]
+D00AA348 BFFF
+801F9B86 0044
+
+[Curtis - Infinite Health (Alt 2)]
+D00AA350 BFFF
+801F9B86 0044
+
+[Curtis - Infinite Health (Alt 3)]
+D00AA33E BFFF
+801F9B86 0044
+
+[Curtis - Infinite Health (Alt 4)]
+D00AA360 BFFF
+801F9B86 0044
+
+[Curtis - Infinite Health (Alt 5)]
+D00AA340 BFFF
+801F9B86 0044
+
+[Curtis - Infinite Special (Alt)]
+D00AA348 DFFF
+801F9B92 0044
+
+[Curtis - Infinite Special (Alt 2)]
+D00AA350 DFFF
+801F9B92 0044
+
+[Curtis - Infinite Special (Alt 3)]
+D00AA33E DFFF
+801F9B92 0044
+
+[Curtis - Infinite Special (Alt 4)]
+D00AA360 DFFF
+801F9B92 0044
+
+[Curtis - Infinite Special (Alt 5)]
+D00AA340 DFFF
+801F9B92 0044
+
+[Dickins - Street Battle - P1 No Score]
+800928AE 0000
+
+[Dickins - Street Battle - P1 Quick Win]
+800928AE 000F
+
+[Dickins - Street Battle - P2 No Score]
+800928C6 0000
+
+[Dickins - Street Battle - P2 Quick Win]
+800928C6 000F
+
+[Dickins - Street Battle - P3 No Score]
+800928DE 0000
+
+[Dickins - Street Battle - P3 Quick Win]
+800928DE 000F
+
+[Egypt - Egyptian Stones - P1 No Score]
+8009437E 0000
+
+[Egypt - Egyptian Stones - P1 Quick Win]
+8009437E 0032
+
+[Egypt - Egyptian Stones - P2 No Score]
+800943AA 0000
+
+[Egypt - Egyptian Stones - P2 Quick Win]
+800943AA 0032
+
+[Egypt - Egyptian Stones - P3 No Score]
+800943D6 0000
+
+[Egypt - Egyptian Stones - P3 Quick Win]
+800943D6 0032
+
+[Eskimo - Ice Smash - P1 No Score]
+80092D7E 0000
+
+[Eskimo - Ice Smash - P1 Quick Win]
+80092D7E 000A
+
+[Eskimo - Ice Smash - P2 No Score]
+80092DAA 0000
+
+[Eskimo - Ice Smash - P2 Quick Win]
+80092DAA 000A
+
+[Eskimo - Ice Smash - P3 No Score]
+80092DD6 0000
+
+[Eskimo - Ice Smash - P3 Quick Win]
+80092DD6 000A
+
+[Gangster - Gangster Fight - P1 No Score]
+80093086 0000
+
+[Gangster - Gangster Fight - P1 Quick Win]
+80093086 000A
+
+[Gangster - Gangster Fight - P2 No Score]
+8009309E 0000
+
+[Gangster - Gangster Fight - P2 Quick Win]
+8009309E 000A
+
+[Gangster - Gangster Fight - P3 No Score]
+800930B6 0000
+
+[Gangster - Gangster Fight - P3 Quick Win]
+800930B6 000A
+
+[George - Infinite Health (Alt)]
+D00AA348 BFFF
+801FA012 0044
+
+[George - Infinite Health (Alt 2)]
+D00AA350 BFFF
+801FA012 0044
+
+[George - Infinite Health (Alt 3)]
+D00AA33E BFFF
+801FA012 0044
+
+[George - Infinite Health (Alt 4)]
+D00AA360 BFFF
+801FA012 0044
+
+[George - Infinite Health (Alt 5)]
+D00AA340 BFFF
+801FA012 0044
+
+[George - Infinite Special (Alt)]
+D00AA348 DFFF
+801FA01E 0044
+
+[George - Infinite Special (Alt 2)]
+D00AA350 DFFF
+801FA01E 0044
+
+[George - Infinite Special (Alt 3)]
+D00AA33E DFFF
+801FA01E 0044
+
+[George - Infinite Special (Alt 4)]
+D00AA360 DFFF
+801FA01E 0044
+
+[George - Infinite Special (Alt 5)]
+D00AA340 DFFF
+801FA01E 0044
+
+[Greece - Arkopolis - P1 Max Score]
+800924B8 07FF
+
+[Greece - Arkopolis - P1 No Score]
+800924B8 0000
+
+[Greece - Arkopolis - P2 Max Score]
+800924DC 07FF
+
+[Greece - Arkopolis - P2 No Score]
+800924DC 0000
+
+[Greece - Arkopolis - P3 Max Score]
+80092500 07FF
+
+[Greece - Arkopolis - P3 No Score]
+80092500 0000
+
+[Harley - Infinite Health (Alt)]
+D00AA348 DFFF
+801FA622 0044
+
+[Harley - Infinite Health (Alt 2)]
+D00AA350 DFFF
+801FA622 0044
+
+[Harley - Infinite Health (Alt 3)]
+D00AA33E DFFF
+801FA622 0044
+
+[Harley - Infinite Health (Alt 4)]
+D00AA360 DFFF
+801FA622 0044
+
+[Harley - Infinite Health (Alt 5)]
+D00AA340 DFFF
+801FA622 0044
+
+[Harley - Infinite Special (Alt)]
+D00AA348 DFFF
+801FA62E 0044
+
+[Harley - Infinite Special (Alt 2)]
+D00AA350 DFFF
+801FA62E 0044
+
+[Harley - Infinite Special (Alt 3)]
+D00AA33E DFFF
+801FA62E 0044
+
+[Harley - Infinite Special (Alt 4)]
+D00AA360 DFFF
+801FA62E 0044
+
+[Harley - Infinite Special (Alt 5)]
+D00AA340 DFFF
+801FA62E 0044
+
+[Lizzie - Infinite Health (Alt)]
+D00AA348 BFFF
+801FA196 0044
+
+[Lizzie - Infinite Health (Alt 2)]
+D00AA350 BFFF
+801FA196 0044
+
+[Lizzie - Infinite Health (Alt 3)]
+D00AA33E BFFF
+801FA196 0044
+
+[Lizzie - Infinite Health (Alt 4)]
+D00AA360 BFFF
+801FA196 0044
+
+[Lizzie - Infinite Health (Alt 5)]
+D00AA340 BFFF
+801FA196 0044
+
+[Lizzie - Infinite Special (Alt)]
+D00AA348 DFFF
+801FA1A2 0044
+
+[Lizzie - Infinite Special (Alt 2)]
+D00AA350 DFFF
+801FA1A2 0044
+
+[Lizzie - Infinite Special (Alt 3)]
+D00AA33E DFFF
+801FA1A2 0044
+
+[Lizzie - Infinite Special (Alt 4)]
+D00AA360 DFFF
+801FA1A2 0044
+
+[Lizzie - Infinite Special (Alt 5)]
+D00AA340 DFFF
+801FA1A2 0044
+
+[PAL2NTSC]
+800725DC 0000
+
+[Y - Fix]
+8004ED70 0000
+
+[Multi Tap - Player 2 - Have 9 stars]
+301FB3A2 0009
+
+[Multi Tap - Player 2 - Have no stars]
+301FB3A2 0000
+
+[Multi Tap - Player 3 - Have 9 stars]
+301FB3A4 0009
+
+[Multi Tap - Player 3 - Have no stars]
+301FB3A4 0000
+
+[Myukus - Infinite Health (Alt)]
+D00AA348 BFFF
+801FA49E 0044
+
+[Myukus - Infinite Health (Alt 2)]
+D00AA350 BFFF
+801FA49E 0044
+
+[Myukus - Infinite Health (Alt 3)]
+D00AA33E BFFF
+801FA49E 0044
+
+[Myukus - Infinite Health (Alt 4)]
+D00AA360 BFFF
+801FA49E 0044
+
+[Myukus - Infinite Health (Alt 5)]
+D00AA340 BFFF
+801FA49E 0044
+
+[Myukus - Infinite Special (Alt)]
+D00AA348 DFFF
+801FA4AA 0044
+
+[Myukus - Infinite Special (Alt 2)]
+D00AA350 DFFF
+801FA4AA 0044
+
+[Myukus - Infinite Special (Alt 3)]
+D00AA33E DFFF
+801FA4AA 0044
+
+[Myukus - Infinite Special (Alt 4)]
+D00AA360 DFFF
+801FA4AA 0044
+
+[Myukus - Infinite Special (Alt 5)]
+D00AA340 DFFF
+801FA4AA 0044
+
+[Neo Japan - Space Skirmish - P1 Instant Win]
+80092CC2 0032
+
+[Neo Japan - Space Skirmish - P1 Never Scores]
+80092CC2 0000
+
+[Neo Japan - Space Skirmish - P2 Instant Win]
+80092CFE 0032
+
+[Neo Japan - Space Skirmish - P2 Never Scores]
+80092CFE 0000
+
+[Neo Japan - Space Skirmish - P3 Instant Win]
+80092D3A 0032
+
+[Neo Japan - Space Skirmish - P3 Never Scores]
+80092D3A 0000
+
+[Normal Pad - Player 1 - Have 9 stars]
+301FB3A0 0009
+
+[Normal Pad - Player 1 - Have no stars]
+301FB3A0 0000
+
+[Oldwest - Shootout - P1 Instant Win]
+80092A10 0046
+
+[Oldwest - Shootout - P1 Never Reload]
+80092A12 0006
+
+[Oldwest - Shootout - P1 Never Scores]
+80092A10 0000
+
+[Oldwest - Shootout - P2 Instant Win]
+80092A40 0046
+
+[Oldwest - Shootout - P2 Never Reload]
+80092A42 0006
+
+[Oldwest - Shootout - P2 Never Scores]
+80092A40 0000
+
+[Oldwest - Shootout - P3 Instant Win]
+80092A70 0046
+
+[Oldwest - Shootout - P3 Never Reload]
+80092A72 0006
+
+[Oldwest - Shootout - P3 Never Scores]
+80092A70 0000
+
+[P1 - Less time (Press R1 & R2)]
+D00AA33E F5FF
+800970CA 0000
+
+[P1 - Less time (Press R1 & R2) (Alt)]
+D00AA340 F5FF
+800970CA 0000
+
+[P1 - Less time (Press R1 & R2) (Alt 2)]
+D00AA33E F5FF
+800979EA 0000
+
+[P1 - Less time (Press R1 & R2) (Alt 3)]
+D00AA340 F5FF
+800979EA 0000
+
+[P1 - Max score]
+30095D8A 0063
+
+[P1 - Max score (Alt)]
+80095238 270F
+
+[P1 - More time (Press L1 & L2)]
+D00AA33E FAFF
+800970CA 1111
+
+[P1 - More time (Press L1 & L2) (Alt)]
+D00AA340 FAFF
+800970CA 1111
+
+[P1 - More time (Press L1 & L2) (Alt 2)]
+D00AA33E FAFF
+800979EA 1111
+
+[P1 - More time (Press L1 & L2) (Alt 3)]
+D00AA340 FAFF
+800979EA 1111
+
+[P1 - Never reload]
+D009576A 0005
+3009576A 0006
+
+[P1 - Never scores]
+30095D8A 0000
+
+[P1 - Never scores (Alt)]
+300958B8 0000
+
+[P1 - Never scores (Alt 2)]
+30095DD6 0000
+
+[P1 - Never scores (Alt 3)]
+30095A72 0000
+
+[P1 - Never scores (Alt 4)]
+30095768 0000
+
+[P1 - Never scores (Alt 5)]
+300960F0 0000
+
+[P1 - Never scores (Alt 6)]
+300655FE 0000
+
+[P1 - Never scores (Alt 7)]
+30059ADE 0000
+
+[P1 - Never scores (Alt 8)]
+300962B0 0000
+
+[P1 - Never scores (Alt 9)]
+300970DE 0000
+
+[P1 - Never scores (Alt 10)]
+300952F0 0000
+
+[P1 - Never scores (Alt 11)]
+30095238 0000
+
+[P1 - Never scores (Alt 12)]
+30095AC8 0000
+
+[P1 - Never scores (Alt 13)]
+30095968 0000
+
+[P1 - Quick win]
+300958B8 000A
+
+[P1 - Quick win (Alt)]
+30095DD6 000A
+
+[P1 - Quick win (Alt 2)]
+30095A72 0032
+
+[P1 - Quick win (Alt 3)]
+30095768 0046
+
+[P1 - Quick win (Alt 4)]
+300960F0 000A
+
+[P1 - Quick win (Alt 5)]
+300655FE 000F
+
+[P1 - Quick win (Alt 6)]
+30059ADE 000A
+
+[P1 - Quick win (Alt 7)]
+300962B0 000F
+
+[P1 - Quick win (Alt 8)]
+300970DE 0032
+
+[P1 - Quick win (Alt 9)]
+300952F0 0019
+
+[P1 - Quick win (Alt 10)]
+30095AC8 0019
+
+[P1 - Quick win (Alt 11)]
+30095968 0028
+
+[P2 - Less time (Press R1 & R2)]
+D00AA360 F5FF
+800970CA 0000
+
+[P2 - Less time (Press R1 & R2) (Alt)]
+D00AA348 F5FF
+800970CA 0000
+
+[P2 - Less time (Press R1 & R2) (Alt 2)]
+D00AA360 F5FF
+800979EA 0000
+
+[P2 - Less time (Press R1 & R2) (Alt 3)]
+D00AA348 F5FF
+800979EA 0000
+
+[P2 - Max score]
+30095DBE 0063
+
+[P2 - Max score (Alt)]
+8009525C 270F
+
+[P2 - More time (Press L1 & L2)]
+D00AA360 FAFF
+800970CA 1111
+
+[P2 - More time (Press L1 & L2) (Alt)]
+D00AA348 FAFF
+800970CA 1111
+
+[P2 - More time (Press L1 & L2) (Alt 2)]
+D00AA360 FAFF
+800979EA 1111
+
+[P2 - More time (Press L1 & L2) (Alt 3)]
+D00AA348 FAFF
+800979EA 1111
+
+[P2 - Never reload]
+D009579A 0005
+3009579A 0006
+
+[P2 - Never scores]
+30095DBE 0000
+
+[P2 - Never scores (Alt)]
+30095DCC 0000
+
+[P2 - Never scores (Alt 2)]
+30095DEE 0000
+
+[P2 - Never scores (Alt 3)]
+30095AAE 0000
+
+[P2 - Never scores (Alt 4)]
+30095798 0000
+
+[P2 - Never scores (Alt 5)]
+30096608 0000
+
+[P2 - Never scores (Alt 6)]
+30065616 0000
+
+[P2 - Never scores (Alt 7)]
+30059B0A 0000
+
+[P2 - Never scores (Alt 8)]
+30059B36 0000
+
+[P2 - Never scores (Alt 9)]
+300962D0 0000
+
+[P2 - Never scores (Alt 10)]
+3009710A 0000
+
+[P2 - Never scores (Alt 11)]
+30095304 0000
+
+[P2 - Never scores (Alt 12)]
+3009525C 0000
+
+[P2 - Never scores (Alt 13)]
+30095AE8 0000
+
+[P2 - Never scores (Alt 14)]
+30095978 0000
+
+[P2 - P3 Quick win]
+30059B36 000A
+
+[P2 - Quick win]
+30095DCC 000A
+
+[P2 - Quick win (Alt)]
+30095DEE 000A
+
+[P2 - Quick win (Alt 2)]
+30095AAE 0032
+
+[P2 - Quick win (Alt 3)]
+30095798 0046
+
+[P2 - Quick win (Alt 4)]
+30096608 000A
+
+[P2 - Quick win (Alt 5)]
+30065616 000F
+
+[P2 - Quick win (Alt 6)]
+30059B0A 000A
+
+[P2 - Quick win (Alt 7)]
+300962D0 000F
+
+[P2 - Quick win (Alt 8)]
+3009710A 0032
+
+[P2 - Quick win (Alt 9)]
+30095304 0019
+
+[P2 - Quick win (Alt 10)]
+30095AE8 0019
+
+[P2 - Quick win (Alt 11)]
+30095978 0028
+
+[P3 - Less time (Press R1 & R2)]
+D00AA350 F5FF
+800970CA 0000
+
+[P3 - Less time (Press R1 & R2) (Alt)]
+D00AA350 F5FF
+800979EA 0000
+
+[P3 - Max score]
+30095DF2 0063
+
+[P3 - Max score (Alt)]
+80095280 270F
+
+[P3 - More time (Press L1 & L2)]
+D00AA350 FAFF
+800970CA 1111
+
+[P3 - More time (Press L1 & L2) (Alt)]
+D00AA350 FAFF
+800979EA 1111
+
+[P3 - Never reload]
+D00957CA 0005
+300957CA 0006
+
+[P3 - Never scores]
+30095DF2 0000
+
+[P3 - Never scores (Alt)]
+300962E0 0000
+
+[P3 - Never scores (Alt 2)]
+30095E06 0000
+
+[P3 - Never scores (Alt 3)]
+30095AEA 0000
+
+[P3 - Never scores (Alt 4)]
+300957C8 0000
+
+[P3 - Never scores (Alt 5)]
+30096B20 0000
+
+[P3 - Never scores (Alt 6)]
+3006562E 0000
+
+[P3 - Never scores (Alt 7)]
+300962F0 0000
+
+[P3 - Never scores (Alt 8)]
+30097136 0000
+
+[P3 - Never scores (Alt 9)]
+30095318 0000
+
+[P3 - Never scores (Alt 10)]
+30095280 0000
+
+[P3 - Never scores (Alt 11)]
+30095B08 0000
+
+[P3 - Never scores (Alt 12)]
+30095988 0000
+
+[P3 - Quick win]
+300962E0 000A
+
+[P3 - Quick win (Alt)]
+30095E06 000A
+
+[P3 - Quick win (Alt 2)]
+30095AEA 0032
+
+[P3 - Quick win (Alt 3)]
+300957C8 0046
+
+[P3 - Quick win (Alt 4)]
+30096B20 000A
+
+[P3 - Quick win (Alt 5)]
+3006562E 000F
+
+[P3 - Quick win (Alt 6)]
+300962F0 000F
+
+[P3 - Quick win (Alt 7)]
+30097136 0032
+
+[P3 - Quick win (Alt 8)]
+30095318 0019
+
+[P3 - Quick win (Alt 9)]
+30095B08 0019
+
+[P3 - Quick win (Alt 10)]
+30095988 0028
+
+[Pirates - Pirate Treasure - P1 No Score]
+80093548 0000
+
+[Pirates - Pirate Treasure - P1 Quick Win]
+80093548 000F
+
+[Pirates - Pirate Treasure - P2 No Score]
+80093568 0000
+
+[Pirates - Pirate Treasure - P2 Quick Win]
+80093568 000F
+
+[Pirates - Pirate Treasure - P3 No Score]
+80093588 0000
+
+[Pirates - Pirate Treasure - P3 Quick Win]
+80093588 000F
+
+[Ralph - Infinite Health (Alt)]
+D00AA348 BFFF
+801FA31A 0044
+
+[Ralph - Infinite Health (Alt 2)]
+D00AA350 BFFF
+801FA31A 0044
+
+[Ralph - Infinite Health (Alt 3)]
+D00AA33E BFFF
+801FA31A 0044
+
+[Ralph - Infinite Health (Alt 4)]
+D00AA360 BFFF
+801FA31A 0044
+
+[Ralph - Infinite Health (Alt 5)]
+D00AA340 BFFF
+801FA31A 0044
+
+[Ralph - Infinite Special (Alt)]
+D00AA348 DFFF
+801FA326 0044
+
+[Ralph - Infinite Special (Alt 2)]
+D00AA350 DFFF
+801FA326 0044
+
+[Ralph - Infinite Special (Alt 3)]
+D00AA33E DFFF
+801FA326 0044
+
+[Ralph - Infinite Special (Alt 4)]
+D00AA360 DFFF
+801FA326 0044
+
+[Ralph - Infinite Special (Alt 5)]
+D00AA340 DFFF
+801FA326 0044
+
+[Renaissance - Il Snako - P1 No Score]
+80093310 0000
+
+[Renaissance - Il Snako - P1 Quick Win]
+80093310 000A
+
+[Renaissance - Il Snako - P2 No Score]
+80093828 0000
+
+[Renaissance - Il Snako - P2 Quick Win]
+80093828 000A
+
+[Renaissance - Il Snako - P3 No Score]
+80093D40 0000
+
+[Renaissance - Il Snako - P3 Quick Win]
+80093D40 000A
+
+[Ruby - Infinite Health (Alt)]
+D00AA348 BFFF
+801F9E8E 0044
+
+[Ruby - Infinite Health (Alt 2)]
+D00AA350 BFFF
+801F9E8E 0044
+
+[Ruby - Infinite Health (Alt 3)]
+D00AA33E BFFF
+801F9E8E 0044
+
+[Ruby - Infinite Health (Alt 4)]
+D00AA360 BFFF
+801F9E8E 0044
+
+[Ruby - Infinite Health (Alt 5)]
+D00AA340 BFFF
+801F9E8E 0044
+
+[Ruby - Infinite Special (Alt)]
+D00AA348 DFFF
+801F9E9A 0044
+
+[Ruby - Infinite Special (Alt 2)]
+D00AA350 DFFF
+801F9E9A 0044
+
+[Ruby - Infinite Special (Alt 3)]
+D00AA33E DFFF
+801F9E9A 0044
+
+[Ruby - Infinite Special (Alt 4)]
+D00AA360 DFFF
+801F9E9A 0044
+
+[Ruby - Infinite Special (Alt 5)]
+D00AA340 DFFF
+801F9E9A 0044
+
+[War Zone - Air Aces - P1 Mayan - Mayan Masks P1 Lots/No Time (L1 = Lots & R1 = None)]
+D006F852 0004
+80094C52 0D0D
+D006F852 0008
+80094C52 0000
+
+[War Zone - Air Aces - P1 No Score]
+80092BF0 0000
+
+[War Zone - Air Aces - P1 Persia - Rug O Rama P1 Lots/No Time (L1 = Lots & R1 = None)]
+D006F852 0004
+80094342 102B
+D006F852 0008
+80094342 0000
+
+[War Zone - Air Aces - P1 Quick Win]
+80092BF0 0028
+
+[War Zone - Air Aces - P2 Mayan - Mayan Masks P1 Lots/No Time (L1 = Lots & R1 = None)]
+D00AEB3E 0004
+80094C52 0D0D
+D00AEB3E 0008
+80094C52 0000
+
+[War Zone - Air Aces - P2 No Score]
+80092C00 0000
+
+[War Zone - Air Aces - P2 Persia - Rug O Rama P1 Lots/No Time (L1 = Lots & R1 = None)]
+D00AEB3E 0004
+80094342 102B
+D00AEB3E 0008
+80094342 0000
+
+[War Zone - Air Aces - P2 Quick Win]
+80092C00 0028
+
+[War Zone - Air Aces - P3 Mayan - Mayan Masks P1 Lots/No Time (L1 = Lots & R1 = None)]
+D00AEB40 0004
+80094C52 0D0D
+D00AEB40 0008
+80094C52 0000
+
+[War Zone - Air Aces - P3 No Score]
+80092C10 0000
+
+[War Zone - Air Aces - P3 Persia - Rug O Rama P1 Lots/No Time (L1 = Lots & R1 = None)]
+D00AEB40 0004
+80094342 102B
+D00AEB40 0008
+80094342 0000
+
+[War Zone - Air Aces - P3 Quick Win]
+80092C10 0028

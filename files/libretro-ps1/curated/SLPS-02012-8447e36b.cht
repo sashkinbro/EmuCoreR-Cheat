@@ -1,0 +1,16 @@
+# Tiger Woods 99 PGA Tour Golf (SLPS-02012)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tiger%20Woods%2099%20PGA%20Tour%20Golf%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[No Wind]
+800B7978 0000
+800B9A82 0001
+800A8FE4 0001
+
+[P1 Always Hit Under Par]
+800A7C24 0001
+80079E58 0001
+80079CDC 0001

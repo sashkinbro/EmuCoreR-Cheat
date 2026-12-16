@@ -1,0 +1,45 @@
+# Primal Rage (SLUS-00126)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Primal%20Rage%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Extra Fatality Time]
+8009A624 01A4
+
+[Hit Anywhere Player 1]
+8001C47A 2400
+
+[P1 Auto Health Refill]
+300A7DEB 0077
+
+[P2 Auto Health Refill]
+300A7E7F 0077
+
+[P2 Invincible]
+300A7E99 0003
+
+[P2 Needs 1 Round to Win]
+D00A7EA3 0000
+300A7EA3 0002
+
+[Skip Movies]
+D00F3140 8014
+80012104 0008
+D00F3140 8014
+80012106 03E0
+D00F3140 8014
+8001210A 2400
+
+[Skip Probe Movie]
+D0010BB8 4841
+80010BBA 2400
+
+[Skip Story Movie]
+D0010BD8 4841
+80010BDA 2400
+
+[Skip Time Warner Interactive Movie]
+D0010B98 4841
+80010B9A 2400

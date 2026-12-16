@@ -1,0 +1,28 @@
+# Harry Potter and the Sorcerer's Stone (SLUS-01415)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Harry%20Potter%20and%20the%20Sorcerer%27s%20Stone%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Total Time = 00:00]
+80082970 0000
+80082972 0000
+
+[Walk Through Walls + Climb Any Wall 'L1+R1/L2+R2' (Gameshark)]
+E0078D75 000C
+800442AA 1000
+E0078D75 000C
+800432C6 1000
+E0078D75 000C
+8004323A 1000
+E0078D75 0003
+800442AA 1000
+E0078D75 0000
+800442AA 1220
+E0078D75 0000
+800432C6 1462
+E0078D75 0000
+8004323A 1040
+E0078D75 0000
+800442AA 1220

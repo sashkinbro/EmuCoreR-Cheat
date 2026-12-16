@@ -1,0 +1,94 @@
+# F1 World Grand Prix - 1999 Season (SLUS-01036)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/F1%20World%20Grand%20Prix%20-%201999%20Season%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Team Arrows - Start On Last Lap - Driver 1]
+D00AC892 0100
+800AC892 0504
+
+[Team Arrows - Start On Last Lap - Driver 2]
+D00AC9E2 0100
+800AC9E2 0504
+
+[Team B.A.R. Supertec - Start On Last Lap - Driver 1]
+D00AD312 0100
+800AD312 0504
+
+[Team B.A.R. Supertec - Start On Last Lap - Driver 2]
+D00AD462 0100
+800AD462 0504
+
+[Team Benetton Playlife - Start On Last Lap - Driver 1]
+D00AC352 0100
+800AC352 0504
+
+[Team Benetton Playlife - Start On Last Lap - Driver 2]
+D00AC4A2 0100
+800AC4A2 0504
+
+[Team Ferrari - Start On Last Lap - Driver 1]
+D00ABB72 0100
+800ABB72 0504
+
+[Team Ferrari - Start On Last Lap - Driver 2]
+D00ABCC2 0100
+800ABCC2 0504
+
+[Team Jordan Mugen-Honda - Start On Last Lap - Driver 1]
+D00AC0B2 0100
+800AC0B2 0504
+
+[Team Jordan Mugen-Honda - Start On Last Lap - Driver 2]
+D00AC202 0100
+800AC202 0504
+
+[Team McLaren Mercedes - Start On Last Lap - Driver 1]
+D00AB8D2 0100
+800AB8D2 0504
+
+[Team McLaren Mercedes - Start On Last Lap - Driver 2]
+D00ABA22 0100
+800ABA22 0504
+
+[Team Minardi Ford - Start On Last Lap - Driver 1]
+D00AD072 0100
+800AD072 0504
+
+[Team Minardi Ford - Start On Last Lap - Driver 2]
+D00AD1C2 0100
+800AD1C2 0504
+
+[Team Prost Peugeot - Start On Last Lap - Driver 1]
+D00ACDD2 0100
+800ACDD2 0504
+
+[Team Prost Peugeot - Start On Last Lap - Driver 2]
+D00ACF22 0100
+800ACF22 0504
+
+[Team Sauber Petronas - Start On Last Lap - Driver 1]
+D00AC5F2 0100
+800AC5F2 0504
+
+[Team Sauber Petronas - Start On Last Lap - Driver 2]
+D00AC742 0100
+800AC742 0504
+
+[Team Stewart Ford - Start On Last Lap - Driver 1]
+D00ACB32 0100
+800ACB32 0504
+
+[Team Stewart Ford - Start On Last Lap - Driver 2]
+D00ACC82 0100
+800ACC82 0504
+
+[Team Williams Supertec - Start On Last Lap - Driver 1]
+D00ABE12 0100
+800ABE12 0504
+
+[Team Williams Supertec - Start On Last Lap - Driver 2]
+D00ABF62 0100
+800ABF62 0504

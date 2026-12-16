@@ -1,0 +1,91 @@
+# Final Fantasy VII (SLPS-00700)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Final%20Fantasy%20VII%20%28Japan%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[After Battle Obtain HIGH EXP]
+800D5990 FF00
+800D5992 7EFF
+
+[Body Heat Always Stays At 31 Degrees]
+80074DC4 2000
+
+[Have Best Weapon (Cloud)]
+8009B462 C68F
+
+[Have Highest Limit Attack (All Characters)]
+8009AFFA 0FFF
+8009B102 0FFF
+8009B186 0FFF
+8009AEF2 0FFF
+8009B07E 0FFF
+8009B28E 0FFF
+8009AF76 0FFF
+8009B20A 0FFF
+8009B312 0FFF
+
+[Have Learning Enemy Specials Materia]
+3009B6A8 002C
+
+[Have Master Command Materia]
+3009B6AC 0030
+
+[Have Master Magic Materia]
+3009B710 0049
+
+[Have Master Summon (Monster) Materia]
+3009B754 005A
+
+[Infinite Cash]
+800D16A0 967F
+800D16A2 0098
+
+[Infinite Cure100HP]
+8009B378 9000
+
+[Infinite MP - Hero]
+800F84A0 03E7
+
+[Infinite MP - Tifa]
+800F8570 03E7
+
+[Level Up Everything (???)]
+C01B178A 1440
+801B178A 0000
+C01B1882 1440
+801B1882 0000
+C01B1696 1440
+801B1696 0000
+D01B169C 0064
+801B169C 00FF
+
+[Limit Speeds Up - Aerith Gainsborough]
+800F6168 00FF
+
+[Limit Speeds Up - Hero]
+800F6134 00FF
+
+[Limit Speeds Up - Tifa]
+800F619C 00FF
+
+[Play As Aerith - 3rd Position]
+801D3330 3313
+
+[Speeds The Movement Up During The Game]
+80050270 7D41
+
+[Start With Gold Chocobo]
+800E54B4 0004
+
+[Time Stops At 10:00]
+8009BA00 0258
+
+[Time Stops On Menu]
+8009B9FC 0000
+800988FA 0000
+
+[Use Sephiros As A Friend (For Disk One Only)]
+8009B374 0200
+8009B376 000A

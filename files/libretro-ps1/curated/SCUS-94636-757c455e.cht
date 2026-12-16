@@ -1,0 +1,59 @@
+# Disney's Atlantis - The Lost Empire (SCUS-94636)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Disney%27s%20Atlantis%20-%20The%20Lost%20Empire%20%28USA%2C%20Canada%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Air]
+80096768 0063
+8009677E 0063
+
+[Unlock Movie - Aktirak Flight]
+30098F67 00FF
+
+[Unlock Movie - All Movies]
+80098F3E FFFF
+80098F5C FFFF
+80098F5E FFFF
+80098F60 FFFF
+80098F62 FFFF
+80098F64 FFFF
+80098F66 FFFF
+80098F68 FFFF
+
+[Unlock Movie - Cove]
+30098F5F 00FF
+
+[Unlock Movie - Fire Trial]
+30098F61 00FF
+
+[Unlock Movie - Ice Trial]
+30098F60 00FF
+
+[Unlock Movie - Inner Atlantis]
+30098F64 00FF
+
+[Unlock Movie - Leviathan Attack]
+30098F5E 00FF
+
+[Unlock Movie - Outer Atlantis]
+30098F63 00FF
+
+[Unlock Movie - Save Kida]
+30098F68 00FF
+
+[Unlock Movie - Secret Swim]
+30098F65 00FF
+
+[Unlock Movie - Treachery]
+30098F66 00FF
+
+[Unlock Movie - Truck Escape]
+30098F62 00FF
+
+[Unlock Movie - Ulysses]
+30098F5D 00FF
+
+[Unlock Movie - Whitmore's Mansion]
+30098F5C 00FF

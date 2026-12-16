@@ -1,0 +1,100 @@
+# Dino Crisis (SLUS-00922)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dino%20Crisis%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Hit Anywhere]
+800505EE 2400
+80050602 2400
+80050666 2400
+8004634A 2400
+
+[Stereoscopy 3D?]
+800911B2 2400
+
+[Transform Size Of Dinosaur's Anytime]
+D00B1418 0001
+D30B7D40 0200
+110B7D40 0010
+D00B1418 0004
+D20B7D40 3000
+100B7D40 0010
+D00B1418 0001
+D30B7D44 0200
+110B7D44 0010
+D00B1418 0004
+D20B7D44 3000
+100B7D44 0010
+D00B1418 0001
+D30B7D48 0200
+110B7D48 0010
+D00B1418 0004
+D20B7D48 3000
+100B7D48 0010
+
+[Max Supplies Modifier Codes (Regina) - Clear Time is 0:00:00]
+800C14C4 0000
+800C14C6 0000
+
+[Max Supplies Modifier Codes (Regina) - Enable Costume Change]
+D00C1CF4 0001
+800C1CF4 000F
+D00C7C42 0003
+800C7C42 0503
+
+[Max Supplies Modifier Codes (Regina) - View First Ending (Press Select)]
+D00B1418 0100
+800B7A48 000A
+D00B1418 0100
+300B7A5B 0000
+
+[Max Supplies Modifier Codes (Regina) - View Second Ending (Press Select)]
+D00B1418 0100
+800B7A48 000A
+D00B1418 0100
+300B7A5B 0001
+
+[Max Supplies Modifier Codes (Regina) - View Third Ending (Press Select)]
+D00B1418 0100
+800B7A48 000A
+D00B1418 0100
+300B7A5B 0002
+
+[Turbo Shooting & No Reload]
+D00B949A 0102
+800B949A 0101
+300B96A0 0063
+300B96A2 0063
+300B96A4 0063
+
+[Perfect Rapid Fire - Best Sound Modification for Shotguns]
+D017A6B0 0010
+8017A6B0 001A
+
+[Perfect Rapid Fire - GG Custom do Not Reload Complement For The Rapid Fire]
+D017A726 2442
+3017A726 0000
+
+[Perfect Rapid Fire - GG Custom Rapid Fire]
+D0164190 0022
+30164190 0002
+
+[Perfect Rapid Fire - Hand Guns do Not Reload Complement For The Rapid Fire]
+D017A6AA 0045
+3017A6AA 0040
+
+[Perfect Rapid Fire - HG Custom+Sight Rapid Fire Bullets 9mm/40S&W]
+D016177C 001A
+3016177C 0002
+D016482C 001E
+3016482C 0002
+
+[Perfect Rapid Fire - SG Custom+Stock Rapid Fire]
+D0164394 001E
+30164394 0002
+
+[Perfect Rapid Fire - Shotguns do Not Reload Complement For The Rapid Fire]
+D017A792 0045
+3017A792 0040

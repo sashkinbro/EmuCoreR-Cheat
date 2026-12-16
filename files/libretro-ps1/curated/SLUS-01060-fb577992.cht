@@ -1,0 +1,58 @@
+# JoJo's Bizarre Adventure (SLUS-01060)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/JoJo%27s%20Bizarre%20Adventure%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[P1 - Infinite health]
+D00CDEBC 0090
+800CDEBA 0090
+
+[P1 - Infinite stand]
+D00CD3D4 0050
+800CD3D2 0050
+
+[P1 - Infinite super combo gauge]
+300D08A1 0068
+
+[P1 - Max super combo level]
+300D08A2 0009
+
+[P1 - No stand]
+D00CD3D4 0050
+800CD3D2 0000
+
+[P1 - Starts with 1 round won]
+D00D08A2 0001
+300D08A3 0001
+
+[P1 - Sudden Death]
+D00CDEBA 0090
+800CDEBA 0001
+
+[P2 - Infinite health]
+D00CE24C 0090
+800CE24A 0090
+
+[P2 - Infinite stand]
+D00CD764 0050
+800CD762 0050
+
+[P2 - Infinite super combo gauge]
+300D08E5 0068
+
+[P2 - Max super combo level]
+300D08E6 0009
+
+[P2 - No stand]
+D00CD764 0050
+800CD762 0000
+
+[P2 - Starts with 1 round won]
+D00D08E6 0001
+300D08E7 0001
+
+[P2 - Sudden Death]
+D00CE24A 0090
+800CE24A 0001

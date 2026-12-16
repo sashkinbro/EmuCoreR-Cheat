@@ -1,0 +1,31 @@
+# Smurf Racer! (SLUS-01359)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Smurf%20Racer%21%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Enable Level 4]
+30094467 0004
+300F5772 0004
+301A4378 0004
+
+[Open Circuits In The Stage]
+3009446B 0003
+
+[Open Next Stage]
+301B73DA 0003
+
+[Replace Intro With Ending Movie]
+800108AC 0F24
+
+[Skip AM2 Screen]
+80012A02 2400
+80012A0E 2400
+
+[Skip Infogrames Screen]
+800129DA 2400
+800129E6 2400
+
+[Skip Movies]
+800108BA 2400

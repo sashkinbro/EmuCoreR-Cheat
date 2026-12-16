@@ -1,0 +1,194 @@
+# Mortal Kombat II (SLPS-00444)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Mortal%20Kombat%20II%20%28Japan%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Auto Block Attacks (Both Players)]
+800453E2 1440
+
+[Blocking Disabled (Both Players)]
+80045406 1440
+
+[Can Do Fatalities From Anywhere]
+80044EA8 0000
+80044EAA 2402
+80044E9E 2400
+8002543C 0000
+8002545E 2402
+80025344 0000
+800292E8 0000
+80044E5A 2402
+80028ADC 0000
+80028BAC 0000
+800282DC 0000
+80025D40 0000
+800296C6 2402
+
+[Hide Energy Bars]
+800B6008 0000
+
+[Hit Anywhere (Both Players)]
+800453BA 1440
+
+[Infinite Life P2]
+800C9EBC 00A1
+
+[Johnny Cage Can Ball Breaker Anyone]
+800268FA 2400
+8002691A 1040
+
+[P2 Can Use Secret/Boss Characters]
+C00B5858 0013
+8002CAEE 2400
+8002CAFE 2400
+8002CB0E 2400
+8002CB1E 2400
+8002CB2E 2400
+
+[Restore Kintaro's Punch And Kick]
+80062438 004D
+
+[Screws w/ sound effects]
+800BA570 000E
+
+[Show Collision boxes]
+800B5A18 0001
+
+[Throwing Disabled]
+800B5ED0 0001
+
+[Walk Through Stage Boundaries]
+8002EE1E 1000
+8002EE4A 1000
+80046532 1000
+80046582 1000
+
+[Battle Plan - Easy Story Mode]
+300B5A90 0001
+
+[Battle Plan - Start On Shao Kahn]
+D00B5C70 0000
+300B5C70 000E
+
+[Finish 'Him/Her' - Baraka (Fatality 1; press HP)]
+80026E7E 1440
+
+[Finish 'Him/Her' - Baraka (Fatality 2; press LP)]
+80026F72 1440
+
+[Finish 'Him/Her' - Can Do 'Dead Pool' Fatality On Any Zone]
+80024F8E 2400
+
+[Finish 'Him/Her' - Constant Acid Enabled]
+300B5AF0 0001
+
+[Finish 'Him/Her' - Do 'Dead Pool' Fatality Anyitme]
+80024FA2 2400
+
+[Finish 'Him/Her' - Do 'The Pit II' & 'The Tomb' Fatalities Anytime]
+300B5918 0001
+
+[Finish 'Him/Her' - Do Babalities Anytime]
+300B5B60 0001
+
+[Finish 'Him/Her' - Do Fatalities Anytime]
+300B5E20 0001
+
+[Finish 'Him/Her' - Do Friendships Anytime]
+300B60C0 0001
+
+[Finish 'Him/Her' - Easy 'The Pit II' Fatality]
+D00B5A78 0006
+300B6060 0001
+
+[Finish 'Him/Her' - Easy 'The Tomb' Fatality]
+D00B5A78 0001
+300B58D8 0001
+
+[Finish 'Him/Her' - Easy Babalities]
+8005ECD6 1440
+
+[Finish 'Him/Her' - Easy Friendships]
+8005E0EA 1440
+
+[Finish 'Him/Her' - Extra Fatality Time]
+300B5808 0001
+
+[Finish 'Him/Her' - Infinite Fatality Time (Alternate)]
+8002CCEA 2400
+
+[Finish 'Him/Her' - Jax (Fatality 1; press LP)]
+80025D32 2400
+80025D7A 1440
+
+[Finish 'Him/Her' - Jax (Fatality 2; hold LP and release)]
+8002682E 1440
+
+[Finish 'Him/Her' - Johnny Cage (Fatality 1; press LP)]
+80026A92 1440
+80026AA6 2400
+
+[Finish 'Him/Her' - Johnny Cage (Fatality 2; press Up)]
+80026DA2 1440
+
+[Finish 'Him/Her' - Kitana (Fatality 1; press HK)]
+800277FE 2400
+8002781A 1440
+
+[Finish 'Him/Her' - Kitana (Fatality 2; hold LK and release)]
+8002790E 1440
+
+[Finish 'Him/Her' - Kung Lao (Fatality 1; press LK)]
+80025322 1440
+80025336 2400
+
+[Finish 'Him/Her' - Kung Lao (Fatality 2; hold LP and release)]
+80025442 2400
+80025462 1440
+
+[Finish 'Him/Her' - Liu Kang (Fatality 1; press HK)]
+80025A66 1440
+
+[Finish 'Him/Her' - Liu Kang (Fatality 2; press Down)]
+80025BC6 1440
+
+[Finish 'Him/Her' - Mileena (Fatality 1; press LP)]
+8002905A 1440
+
+[Finish 'Him/Her' - Reptile (Fatality 1; press LP)]
+800292BE 1440
+80029302 2400
+
+[Finish 'Him/Her' - Reptile (Fatality 2; press HK)]
+80029432 1440
+8002944E 2400
+
+[Finish 'Him/Her' - Scorpion (Fatality 1 (Toasty Version); press HP)]
+80029672 1440
+
+[Finish 'Him/Her' - Scorpion (Fatality 1; press HP)]
+800296B2 1440
+800296CA 2400
+
+[Finish 'Him/Her' - Scorpion (Fatality 2; hold HP and release)]
+8002993E 1440
+
+[Finish 'Him/Her' - Shang Tsung (Fatality 2; press LK)]
+80027D72 1440
+80027D86 2400
+
+[Finish 'Him/Her' - Sub-Zero (Fatality 1 - Part 1; press HK)]
+80028ACE 1440
+80028AF6 2400
+
+[Finish 'Him/Her' - Sub-Zero (Fatality 1 - Part 2; press HP)]
+800289C2 1440
+
+[Finish 'Him/Her' - Sub-Zero (Fatality 2; hold LP and release)]
+80028BB2 2400
+80028BD2 1440
+
+[Kombat Zone - Access Smoke From Any Zone]
+8005105E 2400

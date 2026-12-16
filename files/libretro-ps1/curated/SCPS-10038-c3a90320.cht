@@ -1,0 +1,32 @@
+# Gensei Kyokou Seirei Kidoudan - Elemental Gearbolt (SCPS-10038, SCPS-45181)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Gensei%20Kyokou%20Seirei%20Kidoudan%20-%20Elemental%20Gearbolt%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[999 Combo Player 1]
+80072254 03E7
+
+[999 Combo Player 2]
+80072256 03E7
+
+[999 Hit Player 1]
+80072390 03E7
+
+[999 Hit Player 2]
+80072392 03E7
+
+[Max Berserk (P1)]
+80094B9C 0400
+
+[Max Berserk (P2)]
+80094BD8 0400
+
+[Max Score (P1)]
+80094B90 E0FF
+80094B92 05F5
+
+[Max Score (P2)]
+80094BCC E0FF
+80094BCE 05F5

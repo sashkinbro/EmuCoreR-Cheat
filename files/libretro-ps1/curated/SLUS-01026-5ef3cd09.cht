@@ -1,0 +1,3727 @@
+# Dave Mirra Freestyle BMX (SLUS-01026)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dave%20Mirra%20Freestyle%20BMX%20%28USA%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Amish Boy - Unlock movie]
+300B6734 0063
+
+[Amish Boy - Acclaim Max Games-Dirt-Have Medal]
+300B6C38 0003
+
+[Amish Boy - Acclaim Max Games-Street-Have Medal]
+300B6C39 0003
+
+[Amish Boy - Acclaim Max Games-Vert-Have Medal]
+300B6C3A 0003
+
+[Amish Boy - Pro Tour-Eastwood-Have Medal]
+300B6C36 0003
+
+[Amish Boy - Pro Tour-San Jose-Have Medal]
+300B6C37 0003
+
+[Amish Boy - Pro Tour-Sleepy's Ditch-Have Medal]
+300B6C35 0003
+
+[Chad Kagy - Pro Tour-Eastwood-Have Medal]
+300B651A 0003
+
+[Chad Kagy - Pro Tour-San Jose-Have Medal]
+300B651B 0003
+
+[Chad Kagy - Pro Tour-Sleepy's Ditch-Have Medal]
+300B6519 0003
+
+[Dave Mirra - Unlock all bikes]
+300B5C0E 0004
+
+[Dave Mirra - Unlock all levels]
+300B5C0C 000C
+
+[Dave Mirra - Unlock all styles]
+300B5C0D 0005
+
+[Dave Mirra - Unlock movie]
+300B5C08 00FF
+
+[Dave Mirra - Pro Tour-Eastwood-Have Medal]
+300B610A 0003
+
+[Dave Mirra - Pro Tour-San Jose-Have Medal]
+300B610B 0003
+
+[Dave Mirra - Pro Tour-Sleepy's Ditch-Have Medal]
+300B6109 0003
+
+[Dave Mirra Levels Completed Codes - All Characters Unlocked (Cheat Device 2.2 Or Higher Needed!)]
+800B6016 0C03
+
+[Dave Mirra Levels Completed Codes - All Cheats Unlocked (Cheat Device 2.2 Or Higher Needed!)]
+300B6010 00FF
+
+[Dave Mirra Levels Completed Codes - Backyard Pools Complete (Cheat Device 2.2 Or Higher Needed!)]
+800B606E 0402
+50001202 0000
+800B6070 FFFF
+
+[Dave Mirra Levels Completed Codes - Greenville Park Complete (Cheat Device 2.2 Or Higher Needed!)]
+800B6046 0202
+800B6048 BF04
+50001202 0000
+800B604A FFFF
+
+[Dave Mirra Levels Completed Codes - Lot 8 Complete (Cheat Device 2.2 Or Higher Needed!)]
+800B60BC 0402
+50001202 0000
+800B60BE FFFF
+
+[Dave Mirra Levels Completed Codes - Start/Stop Time In Proquest (Press L1+L2 - Start, R1+R2 - Stop) (Cheat Device 2.2 Or Higher Needed!)]
+D00AB710 0005
+800D2172 AE03
+D00AB710 000A
+800D2172 2400
+
+[Dave Mirra Levels Completed Codes - Titanic Complete (Cheat Device 2.2 Or Higher Needed!)]
+800B60E0 0202
+800B60E2 BF04
+50001202 0000
+800B60E4 FFFF
+
+[Dave Mirra Levels Completed Codes - Unlock Amish Boy Movie (Cheat Device 2.2 Or Higher Needed!)]
+300B6B44 00FF
+
+[Dave Mirra Levels Completed Codes - Unlock Dave Mirra Movie (Cheat Device 2.2 Or Higher Needed!)]
+300B6018 00FF
+
+[Dave Mirra Levels Completed Codes - Unlock Ryan Nyquist Movie (Cheat Device 2.2 Or Higher Needed!)]
+300B611C 00FF
+
+[Dave Mirra Levels Completed Codes - Vail Trails Complete (Cheat Device 2.2 Or Higher Needed!)]
+800B6020 0402
+50001202 0000
+800B6022 FFFF
+
+[Dave Mirra Levels Completed Codes - Woodward Trails Complete (Cheat Device 2.2 Or Higher Needed!)]
+800B6094 0202
+800B6096 BF04
+50001202 0000
+800B6098 FFFF
+
+[Drive Through Objects - Off (Press Select & Right)]
+D00AB45E FFDE
+800308B6 0C00
+
+[Drive Through Objects - On (Press Select & Left)]
+D00AB45E FF7E
+800308B6 3400
+
+[Drive Through Walls - Off (Press Select & Right)]
+D00AB45E FFDE
+8002FE1A 1060
+
+[Drive Through Walls - On (Press Select & Left)]
+D00AB45E FF7E
+8002FE1A 1000
+
+[Joey Garcia - Acclaim Max Games-Dirt-Have Medal]
+300B6A30 0003
+
+[Joey Garcia - Acclaim Max Games-Street-Have Medal]
+300B6A31 0003
+
+[Joey Garcia - Acclaim Max Games-Vert-Have Medal]
+300B6A32 0003
+
+[Joey Garcia - Pro Tour-Eastwood-Have Medal]
+300B6A2E 0003
+
+[Joey Garcia - Pro Tour-San Jose-Have Medal]
+300B6A2F 0003
+
+[Joey Garcia - Pro Tour-Sleepy's Ditch-Have Medal]
+300B6A2D 0003
+
+[Kenan Harkin - Pro Tour-Eastwood-Have Medal]
+300B6722 0003
+
+[Kenan Harkin - Pro Tour-San Jose-Have Medal]
+300B6723 0003
+
+[Kenan Harkin - Pro Tour-Sleepy's Ditch-Have Medal]
+300B6721 0003
+
+[Leigh Ramsdell - Acclaim Max Games-Dirt-Have Medal]
+300B692C 0003
+
+[Leigh Ramsdell - Acclaim Max Games-Street-Have Medal]
+300B692D 0003
+
+[Leigh Ramsdell - Acclaim Max Games-Vert-Have Medal]
+300B692E 0003
+
+[Leigh Ramsdell - Pro Tour-Eastwood-Have Medal]
+300B692A 0003
+
+[Leigh Ramsdell - Pro Tour-San Jose-Have Medal]
+300B692B 0003
+
+[Leigh Ramsdell - Pro Tour-Sleepy's Ditch-Have Medal]
+300B6929 0003
+
+[Mike Laird - Unlock all bikes]
+300B5F1A 0004
+
+[Mike Laird - Unlock all levels]
+300B5F18 000C
+
+[Mike Laird - Unlock all styles]
+300B5F19 0005
+
+[Mike Laird - Pro Tour-Eastwood-Have Medal]
+300B6416 0003
+
+[Mike Laird - Pro Tour-San Jose-Have Medal]
+300B6417 0003
+
+[Mike Laird - Pro Tour-Sleepy's Ditch-Have Medal]
+300B6415 0003
+
+[All Characters Unlocked]
+300B5C07 000C
+
+[All Cheats Unlocked]
+300B5C00 00FF
+
+[Each Trick Is Worth 10.000 points]
+D00D5FFE 0043
+800D5FFC 2710
+D00D5FFE 0043
+800D5FFE 2442
+
+[Get High Ratings At Medal-Tracks (Press Select)]
+D00BB2BA FFFE
+8008AA50 0C02
+
+[Hyper Mode]
+8003E164 0001
+8003E166 2404
+8003E172 2800
+
+[Max Points After Any Jump (Press Select & L1 & L2)]
+D00AB45E FAFE
+800D5FF4 2000
+D00AB45E FAFE
+800D5FF6 0C00
+D00AB45E FAFE
+800D5FFA 2800
+80008000 0008
+80008002 8E83
+80008004 0001
+80008006 2405
+80008008 7FFF
+8000800A 2402
+8000800C 0008
+8000800E 03E0
+
+[Moon Jump (Press X):]
+D00AB45E BFFF
+8008AD9A FFF3
+
+[Move Screen Up / Down (Press Select & Up / Down Pad 2) (ROM-Version 2.2 or higher required)]
+5000022C 0000
+8005795C 0000
+D00AB482 FFEE
+11057980 0001
+D00AB482 FFBE
+10057980 0001
+
+[Skip FMV Intro's]
+D0034FA4 5C3F
+80034FA6 2400
+
+[Y-Fix]
+D0057980 0010
+80057980 0000
+D0057B2C 0010
+80057B2E 2400
+D01629F0 0010
+801629F0 0000
+
+[Y-Fix FMVs]
+D01629F0 0010
+801629F0 0000
+
+[Ryan Nyquist - Unlock all bikes]
+300B5D12 0004
+
+[Ryan Nyquist - Unlock all levels]
+300B5D10 000C
+
+[Ryan Nyquist - Unlock all styles]
+300B5D11 0005
+
+[Ryan Nyquist - Unlock movie]
+300B5D0C 0063
+
+[Slim Jim - Acclaim Max Games-Dirt-Have Medal]
+300B6B34 0003
+
+[Slim Jim - Acclaim Max Games-Street-Have Medal]
+300B6B35 0003
+
+[Slim Jim - Acclaim Max Games-Vert-Have Medal]
+300B6B36 0003
+
+[Slim Jim - Pro Tour-Eastwood-Have Medal]
+300B6B32 0003
+
+[Slim Jim - Pro Tour-San Jose-Have Medal]
+300B6B33 0003
+
+[Slim Jim - Pro Tour-Sleepy's Ditch-Have Medal]
+300B6B31 0003
+
+[Timer - Default (Press R1 & R2)]
+D00BB2BA F5FF
+800D1D70 0008
+D00BB2BA F5FF
+800D1D72 AE03
+D00BB2BA F5FF
+800D1D64 FFFF
+
+[Timer - Increases (Press L1 & R1)]
+D00BB2BA F3FF
+800D1D64 0001
+
+[Troy McMurray - Unlock all bikes]
+300B5E16 0004
+
+[Troy McMurray - Unlock all levels]
+300B5E14 000C
+
+[Troy McMurray - Unlock all styles]
+300B5E15 0005
+
+[Acclaim Max Games - Rider 01 - Have Medal - Dirt]
+300B5CFC 0003
+
+[Acclaim Max Games - Rider 01 - Have Medal - Street]
+300B5CFD 0003
+
+[Acclaim Max Games - Rider 01 - Have Medal - Vert]
+300B5CFE 0003
+
+[Acclaim Max Games - Rider 02 - Have Medal - Dirt]
+300B5E00 0003
+
+[Acclaim Max Games - Rider 02 - Have Medal - Street]
+300B5E01 0003
+
+[Acclaim Max Games - Rider 02 - Have Medal - Vert]
+300B5E02 0003
+
+[Acclaim Max Games - Rider 03 - Have Medal - Dirt]
+300B5F04 0003
+
+[Acclaim Max Games - Rider 03 - Have Medal - Street]
+300B5F05 0003
+
+[Acclaim Max Games - Rider 03 - Have Medal - Vert]
+300B5F06 0003
+
+[Acclaim Max Games - Rider 04 - Have Medal - Dirt]
+300B6008 0003
+
+[Acclaim Max Games - Rider 04 - Have Medal - Street]
+300B6009 0003
+
+[Acclaim Max Games - Rider 04 - Have Medal - Vert]
+300B600A 0003
+
+[Acclaim Max Games - Rider 05 - Have Medal - Dirt]
+300B610C 0003
+
+[Acclaim Max Games - Rider 05 - Have Medal - Street]
+300B610D 0003
+
+[Acclaim Max Games - Rider 05 - Have Medal - Vert]
+300B610E 0003
+
+[Acclaim Max Games - Rider 06 - Have Medal - Dirt]
+300B6210 0003
+
+[Acclaim Max Games - Rider 06 - Have Medal - Street]
+300B6211 0003
+
+[Acclaim Max Games - Rider 06 - Have Medal - Vert]
+300B6212 0003
+
+[Acclaim Max Games - Rider 07 - Have Medal - Dirt]
+300B6314 0003
+
+[Acclaim Max Games - Rider 07 - Have Medal - Street]
+300B6315 0003
+
+[Acclaim Max Games - Rider 07 - Have Medal - Vert]
+300B6316 0003
+
+[Acclaim Max Games - Rider 08 - Have Medal - Dirt]
+300B6418 0003
+
+[Acclaim Max Games - Rider 08 - Have Medal - Street]
+300B6419 0003
+
+[Acclaim Max Games - Rider 08 - Have Medal - Vert]
+300B641A 0003
+
+[Acclaim Max Games - Rider 09 - Have Medal - Dirt]
+300B651C 0003
+
+[Acclaim Max Games - Rider 09 - Have Medal - Street]
+300B651D 0003
+
+[Acclaim Max Games - Rider 09 - Have Medal - Vert]
+300B651E 0003
+
+[Acclaim Max Games - Rider 10 - Have Medal - Dirt]
+300B6620 0003
+
+[Acclaim Max Games - Rider 10 - Have Medal - Street]
+300B6621 0003
+
+[Acclaim Max Games - Rider 10 - Have Medal - Vert]
+300B6622 0003
+
+[Acclaim Max Games - Rider 11 - Have Medal - Dirt]
+300B6724 0003
+
+[Acclaim Max Games - Rider 11 - Have Medal - Street]
+300B6725 0003
+
+[Acclaim Max Games - Rider 11 - Have Medal - Vert]
+300B6726 0003
+
+[Acclaim Max Games - Rider 12 - Have Medal - Dirt]
+300B6828 0003
+
+[Acclaim Max Games - Rider 12 - Have Medal - Street]
+300B6829 0003
+
+[Acclaim Max Games - Rider 12 - Have Medal - Vert]
+300B682A 0003
+
+[Amateur - Rider 01 - Level 1 - 1st challenge completed]
+300B5C12 0084
+
+[Amateur - Rider 01 - Level 1 - 2nd challenge completed]
+300B5C15 0084
+
+[Amateur - Rider 01 - Level 1 - 3rd challenge completed]
+300B5C18 0084
+
+[Amateur - Rider 01 - Level 1 - 4th challenge completed]
+300B5C1B 0084
+
+[Amateur - Rider 01 - Level 1 - Whole challenge completed]
+300B5C10 0001
+
+[Amateur - Rider 01 - Level 2 - 1st challenge completed]
+300B5C39 0084
+
+[Amateur - Rider 01 - Level 2 - 2nd challenge completed]
+300B5C3C 0084
+
+[Amateur - Rider 01 - Level 2 - 3rd challenge completed]
+300B5C3F 0084
+
+[Amateur - Rider 01 - Level 2 - 4th challenge completed]
+300B5C42 0084
+
+[Amateur - Rider 01 - Level 2 - Whole challenge completed]
+300B5C37 0001
+
+[Amateur - Rider 01 - Level 3 - 1st challenge completed]
+300B5C60 0084
+
+[Amateur - Rider 01 - Level 3 - 2nd challenge completed]
+300B5C63 0084
+
+[Amateur - Rider 01 - Level 3 - 3rd challenge completed]
+300B5C66 0084
+
+[Amateur - Rider 01 - Level 3 - 4th challenge completed]
+300B5C69 0084
+
+[Amateur - Rider 01 - Level 3 - Whole challenge completed]
+300B5C5E 0001
+
+[Amateur - Rider 01 - Level 4 - 1st challenge completed]
+300B5C87 0084
+
+[Amateur - Rider 01 - Level 4 - 2nd challenge completed]
+300B5C8A 0084
+
+[Amateur - Rider 01 - Level 4 - 3rd challenge completed]
+300B5C8D 0084
+
+[Amateur - Rider 01 - Level 4 - 4th challenge completed]
+300B5C90 0084
+
+[Amateur - Rider 01 - Level 4 - Whole challenge completed]
+300B5C85 0001
+
+[Amateur - Rider 01 - Level 5 - 1st challenge completed]
+300B5CAE 0084
+
+[Amateur - Rider 01 - Level 5 - 2nd challenge completed]
+300B5CB1 0084
+
+[Amateur - Rider 01 - Level 5 - 3rd challenge completed]
+300B5CB4 0084
+
+[Amateur - Rider 01 - Level 5 - 4th challenge completed]
+300B5CB7 0084
+
+[Amateur - Rider 01 - Level 5 - Whole challenge completed]
+300B5CAC 0001
+
+[Amateur - Rider 01 - Level 6 - 1st challenge completed]
+300B5CD5 0084
+
+[Amateur - Rider 01 - Level 6 - 2nd challenge completed]
+300B5CD8 0084
+
+[Amateur - Rider 01 - Level 6 - 3rd challenge completed]
+300B5CDB 0084
+
+[Amateur - Rider 01 - Level 6 - 4th challenge completed]
+300B5CDE 0084
+
+[Amateur - Rider 01 - Level 6 - Whole challenge completed]
+300B5CD3 0001
+
+[Amateur - Rider 02 - Level 1 - 1st challenge completed]
+300B5D16 0084
+
+[Amateur - Rider 02 - Level 1 - 2nd challenge completed]
+300B5D19 0084
+
+[Amateur - Rider 02 - Level 1 - 3rd challenge completed]
+300B5D1C 0084
+
+[Amateur - Rider 02 - Level 1 - 4th challenge completed]
+300B5D1F 0084
+
+[Amateur - Rider 02 - Level 1 - Whole challenge completed]
+300B5D14 0001
+
+[Amateur - Rider 02 - Level 2 - 1st challenge completed]
+300B5D3D 0084
+
+[Amateur - Rider 02 - Level 2 - 2nd challenge completed]
+300B5D40 0084
+
+[Amateur - Rider 02 - Level 2 - 3rd challenge completed]
+300B5D43 0084
+
+[Amateur - Rider 02 - Level 2 - 4th challenge completed]
+300B5D46 0084
+
+[Amateur - Rider 02 - Level 2 - Whole challenge completed]
+300B5D3B 0001
+
+[Amateur - Rider 02 - Level 3 - 1st challenge completed]
+300B5D64 0084
+
+[Amateur - Rider 02 - Level 3 - 2nd challenge completed]
+300B5D67 0084
+
+[Amateur - Rider 02 - Level 3 - 3rd challenge completed]
+300B5D6A 0084
+
+[Amateur - Rider 02 - Level 3 - 4th challenge completed]
+300B5D6D 0084
+
+[Amateur - Rider 02 - Level 3 - Whole challenge completed]
+300B5D62 0001
+
+[Amateur - Rider 02 - Level 4 - 1st challenge completed]
+300B5D8B 0084
+
+[Amateur - Rider 02 - Level 4 - 2nd challenge completed]
+300B5D8E 0084
+
+[Amateur - Rider 02 - Level 4 - 3rd challenge completed]
+300B5D91 0084
+
+[Amateur - Rider 02 - Level 4 - 4th challenge completed]
+300B5D94 0084
+
+[Amateur - Rider 02 - Level 4 - Whole challenge completed]
+300B5D89 0001
+
+[Amateur - Rider 02 - Level 5 - 1st challenge completed]
+300B5DB2 0084
+
+[Amateur - Rider 02 - Level 5 - 2nd challenge completed]
+300B5DB5 0084
+
+[Amateur - Rider 02 - Level 5 - 3rd challenge completed]
+300B5DB8 0084
+
+[Amateur - Rider 02 - Level 5 - 4th challenge completed]
+300B5DBB 0084
+
+[Amateur - Rider 02 - Level 5 - Whole challenge completed]
+300B5DB0 0001
+
+[Amateur - Rider 02 - Level 6 - 1st challenge completed]
+300B5DD9 0084
+
+[Amateur - Rider 02 - Level 6 - 2nd challenge completed]
+300B5DDC 0084
+
+[Amateur - Rider 02 - Level 6 - 3rd challenge completed]
+300B5DDF 0084
+
+[Amateur - Rider 02 - Level 6 - 4th challenge completed]
+300B5DE2 0084
+
+[Amateur - Rider 02 - Level 6 - Whole challenge completed]
+300B5DD7 0001
+
+[Amateur - Rider 03 - Level 1 - 1st challenge completed]
+300B5E1A 0084
+
+[Amateur - Rider 03 - Level 1 - 2nd challenge completed]
+300B5E1D 0084
+
+[Amateur - Rider 03 - Level 1 - 3rd challenge completed]
+300B5E20 0084
+
+[Amateur - Rider 03 - Level 1 - 4th challenge completed]
+300B5E23 0084
+
+[Amateur - Rider 03 - Level 1 - Whole challenge completed]
+300B5E18 0001
+
+[Amateur - Rider 03 - Level 2 - 1st challenge completed]
+300B5E41 0084
+
+[Amateur - Rider 03 - Level 2 - 2nd challenge completed]
+300B5E44 0084
+
+[Amateur - Rider 03 - Level 2 - 3rd challenge completed]
+300B5E47 0084
+
+[Amateur - Rider 03 - Level 2 - 4th challenge completed]
+300B5E4A 0084
+
+[Amateur - Rider 03 - Level 2 - Whole challenge completed]
+300B5E3F 0001
+
+[Amateur - Rider 03 - Level 3 - 1st challenge completed]
+300B5E68 0084
+
+[Amateur - Rider 03 - Level 3 - 2nd challenge completed]
+300B5E6B 0084
+
+[Amateur - Rider 03 - Level 3 - 3rd challenge completed]
+300B5E6E 0084
+
+[Amateur - Rider 03 - Level 3 - 4th challenge completed]
+300B5E71 0084
+
+[Amateur - Rider 03 - Level 3 - Whole challenge completed]
+300B5E66 0001
+
+[Amateur - Rider 03 - Level 4 - 1st challenge completed]
+300B5E8F 0084
+
+[Amateur - Rider 03 - Level 4 - 2nd challenge completed]
+300B5E92 0084
+
+[Amateur - Rider 03 - Level 4 - 3rd challenge completed]
+300B5E95 0084
+
+[Amateur - Rider 03 - Level 4 - 4th challenge completed]
+300B5E98 0084
+
+[Amateur - Rider 03 - Level 4 - Whole challenge completed]
+300B5E8D 0001
+
+[Amateur - Rider 03 - Level 5 - 1st challenge completed]
+300B5EB6 0084
+
+[Amateur - Rider 03 - Level 5 - 2nd challenge completed]
+300B5EB9 0084
+
+[Amateur - Rider 03 - Level 5 - 3rd challenge completed]
+300B5EBC 0084
+
+[Amateur - Rider 03 - Level 5 - 4th challenge completed]
+300B5EBF 0084
+
+[Amateur - Rider 03 - Level 5 - Whole challenge completed]
+300B5EB4 0001
+
+[Amateur - Rider 03 - Level 6 - 1st challenge completed]
+300B5EDD 0084
+
+[Amateur - Rider 03 - Level 6 - 2nd challenge completed]
+300B5EE0 0084
+
+[Amateur - Rider 03 - Level 6 - 3rd challenge completed]
+300B5EE3 0084
+
+[Amateur - Rider 03 - Level 6 - 4th challenge completed]
+300B5EE6 0084
+
+[Amateur - Rider 03 - Level 6 - Whole challenge completed]
+300B5EDB 0001
+
+[Amateur - Rider 04 - Level 1 - 1st challenge completed]
+300B5F1E 0084
+
+[Amateur - Rider 04 - Level 1 - 2nd challenge completed]
+300B5F21 0084
+
+[Amateur - Rider 04 - Level 1 - 3rd challenge completed]
+300B5F24 0084
+
+[Amateur - Rider 04 - Level 1 - 4th challenge completed]
+300B5F27 0084
+
+[Amateur - Rider 04 - Level 1 - Whole challenge completed]
+300B5F1C 0001
+
+[Amateur - Rider 04 - Level 2 - 1st challenge completed]
+300B5F45 0084
+
+[Amateur - Rider 04 - Level 2 - 2nd challenge completed]
+300B5F48 0084
+
+[Amateur - Rider 04 - Level 2 - 3rd challenge completed]
+300B5F4B 0084
+
+[Amateur - Rider 04 - Level 2 - 4th challenge completed]
+300B5F4E 0084
+
+[Amateur - Rider 04 - Level 2 - Whole challenge completed]
+300B5F43 0001
+
+[Amateur - Rider 04 - Level 3 - 1st challenge completed]
+300B5F6C 0084
+
+[Amateur - Rider 04 - Level 3 - 2nd challenge completed]
+300B5F6F 0084
+
+[Amateur - Rider 04 - Level 3 - 3rd challenge completed]
+300B5F72 0084
+
+[Amateur - Rider 04 - Level 3 - 4th challenge completed]
+300B5F75 0084
+
+[Amateur - Rider 04 - Level 3 - Whole challenge completed]
+300B5F6A 0001
+
+[Amateur - Rider 04 - Level 4 - 1st challenge completed]
+300B5F93 0084
+
+[Amateur - Rider 04 - Level 4 - 2nd challenge completed]
+300B5F96 0084
+
+[Amateur - Rider 04 - Level 4 - 3rd challenge completed]
+300B5F99 0084
+
+[Amateur - Rider 04 - Level 4 - 4th challenge completed]
+300B5F9C 0084
+
+[Amateur - Rider 04 - Level 4 - Whole challenge completed]
+300B5F91 0001
+
+[Amateur - Rider 04 - Level 5 - 1st challenge completed]
+300B5FBA 0084
+
+[Amateur - Rider 04 - Level 5 - 2nd challenge completed]
+300B5FBD 0084
+
+[Amateur - Rider 04 - Level 5 - 3rd challenge completed]
+300B5FC0 0084
+
+[Amateur - Rider 04 - Level 5 - 4th challenge completed]
+300B5FC3 0084
+
+[Amateur - Rider 04 - Level 5 - Whole challenge completed]
+300B5FB8 0001
+
+[Amateur - Rider 04 - Level 6 - 1st challenge completed]
+300B5FE1 0084
+
+[Amateur - Rider 04 - Level 6 - 2nd challenge completed]
+300B5FE4 0084
+
+[Amateur - Rider 04 - Level 6 - 3rd challenge completed]
+300B5FE7 0084
+
+[Amateur - Rider 04 - Level 6 - 4th challenge completed]
+300B5FEA 0084
+
+[Amateur - Rider 04 - Level 6 - Whole challenge completed]
+300B5FDF 0001
+
+[Amateur - Rider 05 - Level 1 - 1st challenge completed]
+300B6022 0084
+
+[Amateur - Rider 05 - Level 1 - 2nd challenge completed]
+300B6025 0084
+
+[Amateur - Rider 05 - Level 1 - 3rd challenge completed]
+300B6028 0084
+
+[Amateur - Rider 05 - Level 1 - 4th challenge completed]
+300B602B 0084
+
+[Amateur - Rider 05 - Level 1 - Whole challenge completed]
+300B6020 0001
+
+[Amateur - Rider 05 - Level 2 - 1st challenge completed]
+300B6049 0084
+
+[Amateur - Rider 05 - Level 2 - 2nd challenge completed]
+300B604C 0084
+
+[Amateur - Rider 05 - Level 2 - 3rd challenge completed]
+300B604F 0084
+
+[Amateur - Rider 05 - Level 2 - 4th challenge completed]
+300B6052 0084
+
+[Amateur - Rider 05 - Level 2 - Whole challenge completed]
+300B6047 0001
+
+[Amateur - Rider 05 - Level 3 - 1st challenge completed]
+300B6070 0084
+
+[Amateur - Rider 05 - Level 3 - 2nd challenge completed]
+300B6073 0084
+
+[Amateur - Rider 05 - Level 3 - 3rd challenge completed]
+300B6076 0084
+
+[Amateur - Rider 05 - Level 3 - 4th challenge completed]
+300B6079 0084
+
+[Amateur - Rider 05 - Level 3 - Whole challenge completed]
+300B606E 0001
+
+[Amateur - Rider 05 - Level 4 - 1st challenge completed]
+300B6097 0084
+
+[Amateur - Rider 05 - Level 4 - 2nd challenge completed]
+300B609A 0084
+
+[Amateur - Rider 05 - Level 4 - 3rd challenge completed]
+300B609D 0084
+
+[Amateur - Rider 05 - Level 4 - 4th challenge completed]
+300B60A0 0084
+
+[Amateur - Rider 05 - Level 4 - Whole challenge completed]
+300B6095 0001
+
+[Amateur - Rider 05 - Level 5 - 1st challenge completed]
+300B60BE 0084
+
+[Amateur - Rider 05 - Level 5 - 2nd challenge completed]
+300B60C1 0084
+
+[Amateur - Rider 05 - Level 5 - 3rd challenge completed]
+300B60C4 0084
+
+[Amateur - Rider 05 - Level 5 - 4th challenge completed]
+300B60C7 0084
+
+[Amateur - Rider 05 - Level 5 - Whole challenge completed]
+300B60BC 0001
+
+[Amateur - Rider 05 - Level 6 - 1st challenge completed]
+300B60E5 0084
+
+[Amateur - Rider 05 - Level 6 - 2nd challenge completed]
+300B60E8 0084
+
+[Amateur - Rider 05 - Level 6 - 3rd challenge completed]
+300B60EB 0084
+
+[Amateur - Rider 05 - Level 6 - 4th challenge completed]
+300B60EE 0084
+
+[Amateur - Rider 05 - Level 6 - Whole challenge completed]
+300B60E3 0001
+
+[Amateur - Rider 06 - Level 1 - 1st challenge completed]
+300B6126 0084
+
+[Amateur - Rider 06 - Level 1 - 2nd challenge completed]
+300B6129 0084
+
+[Amateur - Rider 06 - Level 1 - 3rd challenge completed]
+300B612C 0084
+
+[Amateur - Rider 06 - Level 1 - 4th challenge completed]
+300B612F 0084
+
+[Amateur - Rider 06 - Level 1 - Whole challenge completed]
+300B6124 0001
+
+[Amateur - Rider 06 - Level 2 - 1st challenge completed]
+300B614D 0084
+
+[Amateur - Rider 06 - Level 2 - 2nd challenge completed]
+300B6150 0084
+
+[Amateur - Rider 06 - Level 2 - 3rd challenge completed]
+300B6153 0084
+
+[Amateur - Rider 06 - Level 2 - 4th challenge completed]
+300B6156 0084
+
+[Amateur - Rider 06 - Level 2 - Whole challenge completed]
+300B614B 0001
+
+[Amateur - Rider 06 - Level 3 - 1st challenge completed]
+300B6174 0084
+
+[Amateur - Rider 06 - Level 3 - 2nd challenge completed]
+300B6177 0084
+
+[Amateur - Rider 06 - Level 3 - 3rd challenge completed]
+300B617A 0084
+
+[Amateur - Rider 06 - Level 3 - 4th challenge completed]
+300B617D 0084
+
+[Amateur - Rider 06 - Level 3 - Whole challenge completed]
+300B6172 0001
+
+[Amateur - Rider 06 - Level 4 - 1st challenge completed]
+300B619B 0084
+
+[Amateur - Rider 06 - Level 4 - 2nd challenge completed]
+300B619E 0084
+
+[Amateur - Rider 06 - Level 4 - 3rd challenge completed]
+300B61A1 0084
+
+[Amateur - Rider 06 - Level 4 - 4th challenge completed]
+300B61A4 0084
+
+[Amateur - Rider 06 - Level 4 - Whole challenge completed]
+300B6199 0001
+
+[Amateur - Rider 06 - Level 5 - 1st challenge completed]
+300B61C2 0084
+
+[Amateur - Rider 06 - Level 5 - 2nd challenge completed]
+300B61C5 0084
+
+[Amateur - Rider 06 - Level 5 - 3rd challenge completed]
+300B61C8 0084
+
+[Amateur - Rider 06 - Level 5 - 4th challenge completed]
+300B61CB 0084
+
+[Amateur - Rider 06 - Level 5 - Whole challenge completed]
+300B61C0 0001
+
+[Amateur - Rider 06 - Level 6 - 1st challenge completed]
+300B61E9 0084
+
+[Amateur - Rider 06 - Level 6 - 2nd challenge completed]
+300B61EC 0084
+
+[Amateur - Rider 06 - Level 6 - 3rd challenge completed]
+300B61EF 0084
+
+[Amateur - Rider 06 - Level 6 - 4th challenge completed]
+300B61F2 0084
+
+[Amateur - Rider 06 - Level 6 - Whole challenge completed]
+300B61E7 0001
+
+[Amateur - Rider 07 - Level 1 - 1st challenge completed]
+300B622A 0084
+
+[Amateur - Rider 07 - Level 1 - 2nd challenge completed]
+300B622D 0084
+
+[Amateur - Rider 07 - Level 1 - 3rd challenge completed]
+300B6230 0084
+
+[Amateur - Rider 07 - Level 1 - 4th challenge completed]
+300B6233 0084
+
+[Amateur - Rider 07 - Level 1 - Whole challenge completed]
+300B6228 0001
+
+[Amateur - Rider 07 - Level 2 - 1st challenge completed]
+300B6251 0084
+
+[Amateur - Rider 07 - Level 2 - 2nd challenge completed]
+300B6254 0084
+
+[Amateur - Rider 07 - Level 2 - 3rd challenge completed]
+300B6257 0084
+
+[Amateur - Rider 07 - Level 2 - 4th challenge completed]
+300B625A 0084
+
+[Amateur - Rider 07 - Level 2 - Whole challenge completed]
+300B624F 0001
+
+[Amateur - Rider 07 - Level 3 - 1st challenge completed]
+300B6278 0084
+
+[Amateur - Rider 07 - Level 3 - 2nd challenge completed]
+300B627B 0084
+
+[Amateur - Rider 07 - Level 3 - 3rd challenge completed]
+300B627E 0084
+
+[Amateur - Rider 07 - Level 3 - 4th challenge completed]
+300B6281 0084
+
+[Amateur - Rider 07 - Level 3 - Whole challenge completed]
+300B6276 0001
+
+[Amateur - Rider 07 - Level 4 - 1st challenge completed]
+300B629F 0084
+
+[Amateur - Rider 07 - Level 4 - 2nd challenge completed]
+300B62A2 0084
+
+[Amateur - Rider 07 - Level 4 - 3rd challenge completed]
+300B62A5 0084
+
+[Amateur - Rider 07 - Level 4 - 4th challenge completed]
+300B62A8 0084
+
+[Amateur - Rider 07 - Level 4 - Whole challenge completed]
+300B629D 0001
+
+[Amateur - Rider 07 - Level 5 - 1st challenge completed]
+300B62C6 0084
+
+[Amateur - Rider 07 - Level 5 - 2nd challenge completed]
+300B62C9 0084
+
+[Amateur - Rider 07 - Level 5 - 3rd challenge completed]
+300B62CC 0084
+
+[Amateur - Rider 07 - Level 5 - 4th challenge completed]
+300B62CF 0084
+
+[Amateur - Rider 07 - Level 5 - Whole challenge completed]
+300B62C4 0001
+
+[Amateur - Rider 07 - Level 6 - 1st challenge completed]
+300B62ED 0084
+
+[Amateur - Rider 07 - Level 6 - 2nd challenge completed]
+300B62F0 0084
+
+[Amateur - Rider 07 - Level 6 - 3rd challenge completed]
+300B62F3 0084
+
+[Amateur - Rider 07 - Level 6 - 4th challenge completed]
+300B62F6 0084
+
+[Amateur - Rider 07 - Level 6 - Whole challenge completed]
+300B62EB 0001
+
+[Amateur - Rider 08 - Level 1 - 1st challenge completed]
+300B632E 0084
+
+[Amateur - Rider 08 - Level 1 - 2nd challenge completed]
+300B6331 0084
+
+[Amateur - Rider 08 - Level 1 - 3rd challenge completed]
+300B6334 0084
+
+[Amateur - Rider 08 - Level 1 - 4th challenge completed]
+300B6337 0084
+
+[Amateur - Rider 08 - Level 1 - Whole challenge completed]
+300B632C 0001
+
+[Amateur - Rider 08 - Level 2 - 1st challenge completed]
+300B6355 0084
+
+[Amateur - Rider 08 - Level 2 - 2nd challenge completed]
+300B6358 0084
+
+[Amateur - Rider 08 - Level 2 - 3rd challenge completed]
+300B635B 0084
+
+[Amateur - Rider 08 - Level 2 - 4th challenge completed]
+300B635E 0084
+
+[Amateur - Rider 08 - Level 2 - Whole challenge completed]
+300B6353 0001
+
+[Amateur - Rider 08 - Level 3 - 1st challenge completed]
+300B637C 0084
+
+[Amateur - Rider 08 - Level 3 - 2nd challenge completed]
+300B637F 0084
+
+[Amateur - Rider 08 - Level 3 - 3rd challenge completed]
+300B6382 0084
+
+[Amateur - Rider 08 - Level 3 - 4th challenge completed]
+300B6385 0084
+
+[Amateur - Rider 08 - Level 3 - Whole challenge completed]
+300B637A 0001
+
+[Amateur - Rider 08 - Level 4 - 1st challenge completed]
+300B63A3 0084
+
+[Amateur - Rider 08 - Level 4 - 2nd challenge completed]
+300B63A6 0084
+
+[Amateur - Rider 08 - Level 4 - 3rd challenge completed]
+300B63A9 0084
+
+[Amateur - Rider 08 - Level 4 - 4th challenge completed]
+300B63AC 0084
+
+[Amateur - Rider 08 - Level 4 - Whole challenge completed]
+300B63A1 0001
+
+[Amateur - Rider 08 - Level 5 - 1st challenge completed]
+300B63CA 0084
+
+[Amateur - Rider 08 - Level 5 - 2nd challenge completed]
+300B63CD 0084
+
+[Amateur - Rider 08 - Level 5 - 3rd challenge completed]
+300B63D0 0084
+
+[Amateur - Rider 08 - Level 5 - 4th challenge completed]
+300B63D3 0084
+
+[Amateur - Rider 08 - Level 5 - Whole challenge completed]
+300B63C8 0001
+
+[Amateur - Rider 08 - Level 6 - 1st challenge completed]
+300B63F1 0084
+
+[Amateur - Rider 08 - Level 6 - 2nd challenge completed]
+300B63F4 0084
+
+[Amateur - Rider 08 - Level 6 - 3rd challenge completed]
+300B63F7 0084
+
+[Amateur - Rider 08 - Level 6 - 4th challenge completed]
+300B63FA 0084
+
+[Amateur - Rider 08 - Level 6 - Whole challenge completed]
+300B63EF 0001
+
+[Amateur - Rider 09 - Level 1 - 1st challenge completed]
+300B6432 0084
+
+[Amateur - Rider 09 - Level 1 - 2nd challenge completed]
+300B6435 0084
+
+[Amateur - Rider 09 - Level 1 - 3rd challenge completed]
+300B6438 0084
+
+[Amateur - Rider 09 - Level 1 - 4th challenge completed]
+300B643B 0084
+
+[Amateur - Rider 09 - Level 1 - Whole challenge completed]
+300B6430 0001
+
+[Amateur - Rider 09 - Level 2 - 1st challenge completed]
+300B6459 0084
+
+[Amateur - Rider 09 - Level 2 - 2nd challenge completed]
+300B645C 0084
+
+[Amateur - Rider 09 - Level 2 - 3rd challenge completed]
+300B645F 0084
+
+[Amateur - Rider 09 - Level 2 - 4th challenge completed]
+300B6462 0084
+
+[Amateur - Rider 09 - Level 2 - Whole challenge completed]
+300B6457 0001
+
+[Amateur - Rider 09 - Level 3 - 1st challenge completed]
+300B6480 0084
+
+[Amateur - Rider 09 - Level 3 - 2nd challenge completed]
+300B6483 0084
+
+[Amateur - Rider 09 - Level 3 - 3rd challenge completed]
+300B6486 0084
+
+[Amateur - Rider 09 - Level 3 - 4th challenge completed]
+300B6489 0084
+
+[Amateur - Rider 09 - Level 3 - Whole challenge completed]
+300B647E 0001
+
+[Amateur - Rider 09 - Level 4 - 1st challenge completed]
+300B64A7 0084
+
+[Amateur - Rider 09 - Level 4 - 2nd challenge completed]
+300B64AA 0084
+
+[Amateur - Rider 09 - Level 4 - 3rd challenge completed]
+300B64AD 0084
+
+[Amateur - Rider 09 - Level 4 - 4th challenge completed]
+300B64B0 0084
+
+[Amateur - Rider 09 - Level 4 - Whole challenge completed]
+300B64A5 0001
+
+[Amateur - Rider 09 - Level 5 - 1st challenge completed]
+300B64CE 0084
+
+[Amateur - Rider 09 - Level 5 - 2nd challenge completed]
+300B64D1 0084
+
+[Amateur - Rider 09 - Level 5 - 3rd challenge completed]
+300B64D4 0084
+
+[Amateur - Rider 09 - Level 5 - 4th challenge completed]
+300B64D7 0084
+
+[Amateur - Rider 09 - Level 5 - Whole challenge completed]
+300B64CC 0001
+
+[Amateur - Rider 09 - Level 6 - 1st challenge completed]
+300B64F5 0084
+
+[Amateur - Rider 09 - Level 6 - 2nd challenge completed]
+300B64F8 0084
+
+[Amateur - Rider 09 - Level 6 - 3rd challenge completed]
+300B64FB 0084
+
+[Amateur - Rider 09 - Level 6 - 4th challenge completed]
+300B64FE 0084
+
+[Amateur - Rider 09 - Level 6 - Whole challenge completed]
+300B64F3 0001
+
+[Amateur - Rider 10 - Level 1 - 1st challenge completed]
+300B6536 0084
+
+[Amateur - Rider 10 - Level 1 - 2nd challenge completed]
+300B6539 0084
+
+[Amateur - Rider 10 - Level 1 - 3rd challenge completed]
+300B653C 0084
+
+[Amateur - Rider 10 - Level 1 - 4th challenge completed]
+300B653F 0084
+
+[Amateur - Rider 10 - Level 1 - Whole challenge completed]
+300B6534 0001
+
+[Amateur - Rider 10 - Level 2 - 1st challenge completed]
+300B655D 0084
+
+[Amateur - Rider 10 - Level 2 - 2nd challenge completed]
+300B6560 0084
+
+[Amateur - Rider 10 - Level 2 - 3rd challenge completed]
+300B6563 0084
+
+[Amateur - Rider 10 - Level 2 - 4th challenge completed]
+300B6566 0084
+
+[Amateur - Rider 10 - Level 2 - Whole challenge completed]
+300B655B 0001
+
+[Amateur - Rider 10 - Level 3 - 1st challenge completed]
+300B6584 0084
+
+[Amateur - Rider 10 - Level 3 - 2nd challenge completed]
+300B6587 0084
+
+[Amateur - Rider 10 - Level 3 - 3rd challenge completed]
+300B658A 0084
+
+[Amateur - Rider 10 - Level 3 - 4th challenge completed]
+300B658D 0084
+
+[Amateur - Rider 10 - Level 3 - Whole challenge completed]
+300B6582 0001
+
+[Amateur - Rider 10 - Level 4 - 1st challenge completed]
+300B65AB 0084
+
+[Amateur - Rider 10 - Level 4 - 2nd challenge completed]
+300B65AE 0084
+
+[Amateur - Rider 10 - Level 4 - 3rd challenge completed]
+300B65B1 0084
+
+[Amateur - Rider 10 - Level 4 - 4th challenge completed]
+300B65B4 0084
+
+[Amateur - Rider 10 - Level 4 - Whole challenge completed]
+300B65A9 0001
+
+[Amateur - Rider 10 - Level 5 - 1st challenge completed]
+300B65D2 0084
+
+[Amateur - Rider 10 - Level 5 - 2nd challenge completed]
+300B65D5 0084
+
+[Amateur - Rider 10 - Level 5 - 3rd challenge completed]
+300B65D8 0084
+
+[Amateur - Rider 10 - Level 5 - 4th challenge completed]
+300B65DB 0084
+
+[Amateur - Rider 10 - Level 5 - Whole challenge completed]
+300B65D0 0001
+
+[Amateur - Rider 10 - Level 6 - 1st challenge completed]
+300B65F9 0084
+
+[Amateur - Rider 10 - Level 6 - 2nd challenge completed]
+300B65FC 0084
+
+[Amateur - Rider 10 - Level 6 - 3rd challenge completed]
+300B65FF 0084
+
+[Amateur - Rider 10 - Level 6 - 4th challenge completed]
+300B6602 0084
+
+[Amateur - Rider 10 - Level 6 - Whole challenge completed]
+300B65F7 0001
+
+[Amateur - Rider 11 - Level 1 - 1st challenge completed]
+300B663A 0084
+
+[Amateur - Rider 11 - Level 1 - 2nd challenge completed]
+300B663D 0084
+
+[Amateur - Rider 11 - Level 1 - 3rd challenge completed]
+300B6640 0084
+
+[Amateur - Rider 11 - Level 1 - 4th challenge completed]
+300B6643 0084
+
+[Amateur - Rider 11 - Level 1 - Whole challenge completed]
+300B6638 0001
+
+[Amateur - Rider 11 - Level 2 - 1st challenge completed]
+300B6661 0084
+
+[Amateur - Rider 11 - Level 2 - 2nd challenge completed]
+300B6664 0084
+
+[Amateur - Rider 11 - Level 2 - 3rd challenge completed]
+300B6667 0084
+
+[Amateur - Rider 11 - Level 2 - 4th challenge completed]
+300B666A 0084
+
+[Amateur - Rider 11 - Level 2 - Whole challenge completed]
+300B665F 0001
+
+[Amateur - Rider 11 - Level 3 - 1st challenge completed]
+300B6688 0084
+
+[Amateur - Rider 11 - Level 3 - 2nd challenge completed]
+300B668B 0084
+
+[Amateur - Rider 11 - Level 3 - 3rd challenge completed]
+300B668E 0084
+
+[Amateur - Rider 11 - Level 3 - 4th challenge completed]
+300B6691 0084
+
+[Amateur - Rider 11 - Level 3 - Whole challenge completed]
+300B6686 0001
+
+[Amateur - Rider 11 - Level 4 - 1st challenge completed]
+300B66AF 0084
+
+[Amateur - Rider 11 - Level 4 - 2nd challenge completed]
+300B66B2 0084
+
+[Amateur - Rider 11 - Level 4 - 3rd challenge completed]
+300B66B5 0084
+
+[Amateur - Rider 11 - Level 4 - 4th challenge completed]
+300B66B8 0084
+
+[Amateur - Rider 11 - Level 4 - Whole challenge completed]
+300B66AD 0001
+
+[Amateur - Rider 11 - Level 5 - 1st challenge completed]
+300B66D6 0084
+
+[Amateur - Rider 11 - Level 5 - 2nd challenge completed]
+300B66D9 0084
+
+[Amateur - Rider 11 - Level 5 - 3rd challenge completed]
+300B66DC 0084
+
+[Amateur - Rider 11 - Level 5 - 4th challenge completed]
+300B66DF 0084
+
+[Amateur - Rider 11 - Level 5 - Whole challenge completed]
+300B66D4 0001
+
+[Amateur - Rider 11 - Level 6 - 1st challenge completed]
+300B66FD 0084
+
+[Amateur - Rider 11 - Level 6 - 2nd challenge completed]
+300B6700 0084
+
+[Amateur - Rider 11 - Level 6 - 3rd challenge completed]
+300B6703 0084
+
+[Amateur - Rider 11 - Level 6 - 4th challenge completed]
+300B6706 0084
+
+[Amateur - Rider 11 - Level 6 - Whole challenge completed]
+300B66FB 0001
+
+[Amateur - Rider 12 - Level 1 - 1st challenge completed]
+300B673E 0084
+
+[Amateur - Rider 12 - Level 1 - 2nd challenge completed]
+300B6741 0084
+
+[Amateur - Rider 12 - Level 1 - 3rd challenge completed]
+300B6744 0084
+
+[Amateur - Rider 12 - Level 1 - 4th challenge completed]
+300B6747 0084
+
+[Amateur - Rider 12 - Level 1 - Whole challenge completed]
+300B673C 0001
+
+[Amateur - Rider 12 - Level 2 - 1st challenge completed]
+300B6765 0084
+
+[Amateur - Rider 12 - Level 2 - 2nd challenge completed]
+300B6768 0084
+
+[Amateur - Rider 12 - Level 2 - 3rd challenge completed]
+300B676B 0084
+
+[Amateur - Rider 12 - Level 2 - 4th challenge completed]
+300B676E 0084
+
+[Amateur - Rider 12 - Level 2 - Whole challenge completed]
+300B6763 0001
+
+[Amateur - Rider 12 - Level 3 - 1st challenge completed]
+300B678C 0084
+
+[Amateur - Rider 12 - Level 3 - 2nd challenge completed]
+300B678F 0084
+
+[Amateur - Rider 12 - Level 3 - 3rd challenge completed]
+300B6792 0084
+
+[Amateur - Rider 12 - Level 3 - 4th challenge completed]
+300B6795 0084
+
+[Amateur - Rider 12 - Level 3 - Whole challenge completed]
+300B678A 0001
+
+[Amateur - Rider 12 - Level 4 - 1st challenge completed]
+300B67B3 0084
+
+[Amateur - Rider 12 - Level 4 - 2nd challenge completed]
+300B67B6 0084
+
+[Amateur - Rider 12 - Level 4 - 3rd challenge completed]
+300B67B9 0084
+
+[Amateur - Rider 12 - Level 4 - 4th challenge completed]
+300B67BC 0084
+
+[Amateur - Rider 12 - Level 4 - Whole challenge completed]
+300B67B1 0001
+
+[Amateur - Rider 12 - Level 5 - 1st challenge completed]
+300B67DA 0084
+
+[Amateur - Rider 12 - Level 5 - 2nd challenge completed]
+300B67DD 0084
+
+[Amateur - Rider 12 - Level 5 - 3rd challenge completed]
+300B67E0 0084
+
+[Amateur - Rider 12 - Level 5 - 4th challenge completed]
+300B67E3 0084
+
+[Amateur - Rider 12 - Level 5 - Whole challenge completed]
+300B67D8 0001
+
+[Amateur - Rider 12 - Level 6 - 1st challenge completed]
+300B6801 0084
+
+[Amateur - Rider 12 - Level 6 - 2nd challenge completed]
+300B6804 0084
+
+[Amateur - Rider 12 - Level 6 - 3rd challenge completed]
+300B6807 0084
+
+[Amateur - Rider 12 - Level 6 - 4th challenge completed]
+300B680A 0084
+
+[Amateur - Rider 12 - Level 6 - Whole challenge completed]
+300B67FF 0001
+
+[Hardcore - Rider 01 - Level 1 - 1st challenge completed]
+300B5C2A 0084
+
+[Hardcore - Rider 01 - Level 1 - 2nd challenge completed]
+300B5C2D 0084
+
+[Hardcore - Rider 01 - Level 1 - 3rd challenge completed]
+300B5C30 0084
+
+[Hardcore - Rider 01 - Level 1 - 4th challenge completed]
+300B5C33 0084
+
+[Hardcore - Rider 01 - Level 1 - Whole challenge completed]
+300B5C11 0004
+
+[Hardcore - Rider 01 - Level 2 - 1st challenge completed]
+300B5C51 0084
+
+[Hardcore - Rider 01 - Level 2 - 2nd challenge completed]
+300B5C54 0084
+
+[Hardcore - Rider 01 - Level 2 - 3rd challenge completed]
+300B5C57 0084
+
+[Hardcore - Rider 01 - Level 2 - 4th challenge completed]
+300B5C5A 0084
+
+[Hardcore - Rider 01 - Level 2 - Whole challenge completed]
+300B5C38 0004
+
+[Hardcore - Rider 01 - Level 3 - 1st challenge completed]
+300B5C78 0084
+
+[Hardcore - Rider 01 - Level 3 - 2nd challenge completed]
+300B5C7B 0084
+
+[Hardcore - Rider 01 - Level 3 - 3rd challenge completed]
+300B5C7E 0084
+
+[Hardcore - Rider 01 - Level 3 - 4th challenge completed]
+300B5C81 0084
+
+[Hardcore - Rider 01 - Level 3 - Whole challenge completed]
+300B5C5F 0004
+
+[Hardcore - Rider 01 - Level 4 - 1st challenge completed]
+300B5C9F 0084
+
+[Hardcore - Rider 01 - Level 4 - 2nd challenge completed]
+300B5CA2 0084
+
+[Hardcore - Rider 01 - Level 4 - 3rd challenge completed]
+300B5CA5 0084
+
+[Hardcore - Rider 01 - Level 4 - 4th challenge completed]
+300B5CA8 0084
+
+[Hardcore - Rider 01 - Level 4 - Whole challenge completed]
+300B5C86 0004
+
+[Hardcore - Rider 01 - Level 5 - 1st challenge completed]
+300B5CC6 0084
+
+[Hardcore - Rider 01 - Level 5 - 2nd challenge completed]
+300B5CC9 0084
+
+[Hardcore - Rider 01 - Level 5 - 3rd challenge completed]
+300B5CCC 0084
+
+[Hardcore - Rider 01 - Level 5 - 4th challenge completed]
+300B5CCF 0084
+
+[Hardcore - Rider 01 - Level 5 - Whole challenge completed]
+300B5CAD 0004
+
+[Hardcore - Rider 01 - Level 6 - 1st challenge completed]
+300B5CED 0084
+
+[Hardcore - Rider 01 - Level 6 - 2nd challenge completed]
+300B5CF0 0084
+
+[Hardcore - Rider 01 - Level 6 - 3rd challenge completed]
+300B5CF3 0084
+
+[Hardcore - Rider 01 - Level 6 - 4th challenge completed]
+300B5CF6 0084
+
+[Hardcore - Rider 01 - Level 6 - Whole challenge completed]
+300B5CD4 0004
+
+[Hardcore - Rider 02 - Level 1 - 1st challenge completed]
+300B5D2E 0084
+
+[Hardcore - Rider 02 - Level 1 - 2nd challenge completed]
+300B5D31 0084
+
+[Hardcore - Rider 02 - Level 1 - 3rd challenge completed]
+300B5D34 0084
+
+[Hardcore - Rider 02 - Level 1 - 4th challenge completed]
+300B5D37 0084
+
+[Hardcore - Rider 02 - Level 1 - Whole challenge completed]
+300B5D15 0004
+
+[Hardcore - Rider 02 - Level 2 - 1st challenge completed]
+300B5D55 0084
+
+[Hardcore - Rider 02 - Level 2 - 2nd challenge completed]
+300B5D58 0084
+
+[Hardcore - Rider 02 - Level 2 - 3rd challenge completed]
+300B5D5B 0084
+
+[Hardcore - Rider 02 - Level 2 - 4th challenge completed]
+300B5D5E 0084
+
+[Hardcore - Rider 02 - Level 2 - Whole challenge completed]
+300B5D3C 0004
+
+[Hardcore - Rider 02 - Level 3 - 1st challenge completed]
+300B5D7C 0084
+
+[Hardcore - Rider 02 - Level 3 - 2nd challenge completed]
+300B5D7F 0084
+
+[Hardcore - Rider 02 - Level 3 - 3rd challenge completed]
+300B5D82 0084
+
+[Hardcore - Rider 02 - Level 3 - 4th challenge completed]
+300B5D85 0084
+
+[Hardcore - Rider 02 - Level 3 - Whole challenge completed]
+300B5D63 0004
+
+[Hardcore - Rider 02 - Level 4 - 1st challenge completed]
+300B5DA3 0084
+
+[Hardcore - Rider 02 - Level 4 - 2nd challenge completed]
+300B5DA6 0084
+
+[Hardcore - Rider 02 - Level 4 - 3rd challenge completed]
+300B5DA9 0084
+
+[Hardcore - Rider 02 - Level 4 - 4th challenge completed]
+300B5DAC 0084
+
+[Hardcore - Rider 02 - Level 4 - Whole challenge completed]
+300B5D8A 0004
+
+[Hardcore - Rider 02 - Level 5 - 1st challenge completed]
+300B5DCA 0084
+
+[Hardcore - Rider 02 - Level 5 - 2nd challenge completed]
+300B5DCD 0084
+
+[Hardcore - Rider 02 - Level 5 - 3rd challenge completed]
+300B5DD0 0084
+
+[Hardcore - Rider 02 - Level 5 - 4th challenge completed]
+300B5DD3 0084
+
+[Hardcore - Rider 02 - Level 5 - Whole challenge completed]
+300B5DB1 0004
+
+[Hardcore - Rider 02 - Level 6 - 1st challenge completed]
+300B5DF1 0084
+
+[Hardcore - Rider 02 - Level 6 - 2nd challenge completed]
+300B5DF4 0084
+
+[Hardcore - Rider 02 - Level 6 - 3rd challenge completed]
+300B5DF7 0084
+
+[Hardcore - Rider 02 - Level 6 - 4th challenge completed]
+300B5DFA 0084
+
+[Hardcore - Rider 02 - Level 6 - Whole challenge completed]
+300B5DD8 0004
+
+[Hardcore - Rider 03 - Level 1 - 1st challenge completed]
+300B5E32 0084
+
+[Hardcore - Rider 03 - Level 1 - 2nd challenge completed]
+300B5E35 0084
+
+[Hardcore - Rider 03 - Level 1 - 3rd challenge completed]
+300B5E38 0084
+
+[Hardcore - Rider 03 - Level 1 - 4th challenge completed]
+300B5E3B 0084
+
+[Hardcore - Rider 03 - Level 1 - Whole challenge completed]
+300B5E19 0004
+
+[Hardcore - Rider 03 - Level 2 - 1st challenge completed]
+300B5E59 0084
+
+[Hardcore - Rider 03 - Level 2 - 2nd challenge completed]
+300B5E5C 0084
+
+[Hardcore - Rider 03 - Level 2 - 3rd challenge completed]
+300B5E5F 0084
+
+[Hardcore - Rider 03 - Level 2 - 4th challenge completed]
+300B5E62 0084
+
+[Hardcore - Rider 03 - Level 2 - Whole challenge completed]
+300B5E40 0004
+
+[Hardcore - Rider 03 - Level 3 - 1st challenge completed]
+300B5E80 0084
+
+[Hardcore - Rider 03 - Level 3 - 2nd challenge completed]
+300B5E83 0084
+
+[Hardcore - Rider 03 - Level 3 - 3rd challenge completed]
+300B5E86 0084
+
+[Hardcore - Rider 03 - Level 3 - 4th challenge completed]
+300B5E89 0084
+
+[Hardcore - Rider 03 - Level 3 - Whole challenge completed]
+300B5E67 0004
+
+[Hardcore - Rider 03 - Level 4 - 1st challenge completed]
+300B5EA7 0084
+
+[Hardcore - Rider 03 - Level 4 - 2nd challenge completed]
+300B5EAA 0084
+
+[Hardcore - Rider 03 - Level 4 - 3rd challenge completed]
+300B5EAD 0084
+
+[Hardcore - Rider 03 - Level 4 - 4th challenge completed]
+300B5EB0 0084
+
+[Hardcore - Rider 03 - Level 4 - Whole challenge completed]
+300B5E8E 0004
+
+[Hardcore - Rider 03 - Level 5 - 1st challenge completed]
+300B5ECE 0084
+
+[Hardcore - Rider 03 - Level 5 - 2nd challenge completed]
+300B5ED1 0084
+
+[Hardcore - Rider 03 - Level 5 - 3rd challenge completed]
+300B5ED4 0084
+
+[Hardcore - Rider 03 - Level 5 - 4th challenge completed]
+300B5ED7 0084
+
+[Hardcore - Rider 03 - Level 5 - Whole challenge completed]
+300B5EB5 0004
+
+[Hardcore - Rider 03 - Level 6 - 1st challenge completed]
+300B5EF5 0084
+
+[Hardcore - Rider 03 - Level 6 - 2nd challenge completed]
+300B5EF8 0084
+
+[Hardcore - Rider 03 - Level 6 - 3rd challenge completed]
+300B5EFB 0084
+
+[Hardcore - Rider 03 - Level 6 - 4th challenge completed]
+300B5EFE 0084
+
+[Hardcore - Rider 03 - Level 6 - Whole challenge completed]
+300B5EDC 0004
+
+[Hardcore - Rider 04 - Level 1 - 1st challenge completed]
+300B5F36 0084
+
+[Hardcore - Rider 04 - Level 1 - 2nd challenge completed]
+300B5F39 0084
+
+[Hardcore - Rider 04 - Level 1 - 3rd challenge completed]
+300B5F3C 0084
+
+[Hardcore - Rider 04 - Level 1 - 4th challenge completed]
+300B5F3F 0084
+
+[Hardcore - Rider 04 - Level 1 - Whole challenge completed]
+300B5F1D 0004
+
+[Hardcore - Rider 04 - Level 2 - 1st challenge completed]
+300B5F5D 0084
+
+[Hardcore - Rider 04 - Level 2 - 2nd challenge completed]
+300B5F60 0084
+
+[Hardcore - Rider 04 - Level 2 - 3rd challenge completed]
+300B5F63 0084
+
+[Hardcore - Rider 04 - Level 2 - 4th challenge completed]
+300B5F66 0084
+
+[Hardcore - Rider 04 - Level 2 - Whole challenge completed]
+300B5F44 0004
+
+[Hardcore - Rider 04 - Level 3 - 1st challenge completed]
+300B5F84 0084
+
+[Hardcore - Rider 04 - Level 3 - 2nd challenge completed]
+300B5F87 0084
+
+[Hardcore - Rider 04 - Level 3 - 3rd challenge completed]
+300B5F8A 0084
+
+[Hardcore - Rider 04 - Level 3 - 4th challenge completed]
+300B5F8D 0084
+
+[Hardcore - Rider 04 - Level 3 - Whole challenge completed]
+300B5F6B 0004
+
+[Hardcore - Rider 04 - Level 4 - 1st challenge completed]
+300B5FAB 0084
+
+[Hardcore - Rider 04 - Level 4 - 2nd challenge completed]
+300B5FAE 0084
+
+[Hardcore - Rider 04 - Level 4 - 3rd challenge completed]
+300B5FB1 0084
+
+[Hardcore - Rider 04 - Level 4 - 4th challenge completed]
+300B5FB4 0084
+
+[Hardcore - Rider 04 - Level 4 - Whole challenge completed]
+300B5F92 0004
+
+[Hardcore - Rider 04 - Level 5 - 1st challenge completed]
+300B5FD2 0084
+
+[Hardcore - Rider 04 - Level 5 - 2nd challenge completed]
+300B5FD5 0084
+
+[Hardcore - Rider 04 - Level 5 - 3rd challenge completed]
+300B5FD8 0084
+
+[Hardcore - Rider 04 - Level 5 - 4th challenge completed]
+300B5FDB 0084
+
+[Hardcore - Rider 04 - Level 5 - Whole challenge completed]
+300B5FB9 0004
+
+[Hardcore - Rider 04 - Level 6 - 1st challenge completed]
+300B5FF9 0084
+
+[Hardcore - Rider 04 - Level 6 - 2nd challenge completed]
+300B5FFC 0084
+
+[Hardcore - Rider 04 - Level 6 - 3rd challenge completed]
+300B5FFF 0084
+
+[Hardcore - Rider 04 - Level 6 - 4th challenge completed]
+300B6002 0084
+
+[Hardcore - Rider 04 - Level 6 - Whole challenge completed]
+300B5FE0 0004
+
+[Hardcore - Rider 05 - Level 1 - 1st challenge completed]
+300B603A 0084
+
+[Hardcore - Rider 05 - Level 1 - 2nd challenge completed]
+300B603D 0084
+
+[Hardcore - Rider 05 - Level 1 - 3rd challenge completed]
+300B6040 0084
+
+[Hardcore - Rider 05 - Level 1 - 4th challenge completed]
+300B6043 0084
+
+[Hardcore - Rider 05 - Level 1 - Whole challenge completed]
+300B6021 0004
+
+[Hardcore - Rider 05 - Level 2 - 1st challenge completed]
+300B6061 0084
+
+[Hardcore - Rider 05 - Level 2 - 2nd challenge completed]
+300B6064 0084
+
+[Hardcore - Rider 05 - Level 2 - 3rd challenge completed]
+300B6067 0084
+
+[Hardcore - Rider 05 - Level 2 - 4th challenge completed]
+300B606A 0084
+
+[Hardcore - Rider 05 - Level 2 - Whole challenge completed]
+300B6048 0004
+
+[Hardcore - Rider 05 - Level 3 - 1st challenge completed]
+300B6088 0084
+
+[Hardcore - Rider 05 - Level 3 - 2nd challenge completed]
+300B608B 0084
+
+[Hardcore - Rider 05 - Level 3 - 3rd challenge completed]
+300B608E 0084
+
+[Hardcore - Rider 05 - Level 3 - 4th challenge completed]
+300B6091 0084
+
+[Hardcore - Rider 05 - Level 3 - Whole challenge completed]
+300B606F 0004
+
+[Hardcore - Rider 05 - Level 4 - 1st challenge completed]
+300B60AF 0084
+
+[Hardcore - Rider 05 - Level 4 - 2nd challenge completed]
+300B60B2 0084
+
+[Hardcore - Rider 05 - Level 4 - 3rd challenge completed]
+300B60B5 0084
+
+[Hardcore - Rider 05 - Level 4 - 4th challenge completed]
+300B60B8 0084
+
+[Hardcore - Rider 05 - Level 4 - Whole challenge completed]
+300B6096 0004
+
+[Hardcore - Rider 05 - Level 5 - 1st challenge completed]
+300B60D6 0084
+
+[Hardcore - Rider 05 - Level 5 - 2nd challenge completed]
+300B60D9 0084
+
+[Hardcore - Rider 05 - Level 5 - 3rd challenge completed]
+300B60DC 0084
+
+[Hardcore - Rider 05 - Level 5 - 4th challenge completed]
+300B60DF 0084
+
+[Hardcore - Rider 05 - Level 5 - Whole challenge completed]
+300B60BD 0004
+
+[Hardcore - Rider 05 - Level 6 - 1st challenge completed]
+300B60FD 0084
+
+[Hardcore - Rider 05 - Level 6 - 2nd challenge completed]
+300B6100 0084
+
+[Hardcore - Rider 05 - Level 6 - 3rd challenge completed]
+300B6103 0084
+
+[Hardcore - Rider 05 - Level 6 - 4th challenge completed]
+300B6106 0084
+
+[Hardcore - Rider 05 - Level 6 - Whole challenge completed]
+300B60E4 0004
+
+[Hardcore - Rider 06 - Level 1 - 1st challenge completed]
+300B613E 0084
+
+[Hardcore - Rider 06 - Level 1 - 2nd challenge completed]
+300B6141 0084
+
+[Hardcore - Rider 06 - Level 1 - 3rd challenge completed]
+300B6144 0084
+
+[Hardcore - Rider 06 - Level 1 - 4th challenge completed]
+300B6147 0084
+
+[Hardcore - Rider 06 - Level 1 - Whole challenge completed]
+300B6125 0004
+
+[Hardcore - Rider 06 - Level 2 - 1st challenge completed]
+300B6165 0084
+
+[Hardcore - Rider 06 - Level 2 - 2nd challenge completed]
+300B6168 0084
+
+[Hardcore - Rider 06 - Level 2 - 3rd challenge completed]
+300B616B 0084
+
+[Hardcore - Rider 06 - Level 2 - 4th challenge completed]
+300B616E 0084
+
+[Hardcore - Rider 06 - Level 2 - Whole challenge completed]
+300B614C 0004
+
+[Hardcore - Rider 06 - Level 3 - 1st challenge completed]
+300B618C 0084
+
+[Hardcore - Rider 06 - Level 3 - 2nd challenge completed]
+300B618F 0084
+
+[Hardcore - Rider 06 - Level 3 - 3rd challenge completed]
+300B6192 0084
+
+[Hardcore - Rider 06 - Level 3 - 4th challenge completed]
+300B6195 0084
+
+[Hardcore - Rider 06 - Level 3 - Whole challenge completed]
+300B6173 0004
+
+[Hardcore - Rider 06 - Level 4 - 1st challenge completed]
+300B61B3 0084
+
+[Hardcore - Rider 06 - Level 4 - 2nd challenge completed]
+300B61B6 0084
+
+[Hardcore - Rider 06 - Level 4 - 3rd challenge completed]
+300B61B9 0084
+
+[Hardcore - Rider 06 - Level 4 - 4th challenge completed]
+300B61BC 0084
+
+[Hardcore - Rider 06 - Level 4 - Whole challenge completed]
+300B619A 0004
+
+[Hardcore - Rider 06 - Level 5 - 1st challenge completed]
+300B61DA 0084
+
+[Hardcore - Rider 06 - Level 5 - 2nd challenge completed]
+300B61DD 0084
+
+[Hardcore - Rider 06 - Level 5 - 3rd challenge completed]
+300B61E0 0084
+
+[Hardcore - Rider 06 - Level 5 - 4th challenge completed]
+300B61E3 0084
+
+[Hardcore - Rider 06 - Level 5 - Whole challenge completed]
+300B61C1 0004
+
+[Hardcore - Rider 06 - Level 6 - 1st challenge completed]
+300B6201 0084
+
+[Hardcore - Rider 06 - Level 6 - 2nd challenge completed]
+300B6204 0084
+
+[Hardcore - Rider 06 - Level 6 - 3rd challenge completed]
+300B6207 0084
+
+[Hardcore - Rider 06 - Level 6 - 4th challenge completed]
+300B620A 0084
+
+[Hardcore - Rider 06 - Level 6 - Whole challenge completed]
+300B61E8 0004
+
+[Hardcore - Rider 07 - Level 1 - 1st challenge completed]
+300B6242 0084
+
+[Hardcore - Rider 07 - Level 1 - 2nd challenge completed]
+300B6245 0084
+
+[Hardcore - Rider 07 - Level 1 - 3rd challenge completed]
+300B6248 0084
+
+[Hardcore - Rider 07 - Level 1 - 4th challenge completed]
+300B624B 0084
+
+[Hardcore - Rider 07 - Level 1 - Whole challenge completed]
+300B6229 0004
+
+[Hardcore - Rider 07 - Level 2 - 1st challenge completed]
+300B6269 0084
+
+[Hardcore - Rider 07 - Level 2 - 2nd challenge completed]
+300B626C 0084
+
+[Hardcore - Rider 07 - Level 2 - 3rd challenge completed]
+300B626F 0084
+
+[Hardcore - Rider 07 - Level 2 - 4th challenge completed]
+300B6272 0084
+
+[Hardcore - Rider 07 - Level 2 - Whole challenge completed]
+300B6250 0004
+
+[Hardcore - Rider 07 - Level 3 - 1st challenge completed]
+300B6290 0084
+
+[Hardcore - Rider 07 - Level 3 - 2nd challenge completed]
+300B6293 0084
+
+[Hardcore - Rider 07 - Level 3 - 3rd challenge completed]
+300B6296 0084
+
+[Hardcore - Rider 07 - Level 3 - 4th challenge completed]
+300B6299 0084
+
+[Hardcore - Rider 07 - Level 3 - Whole challenge completed]
+300B6277 0004
+
+[Hardcore - Rider 07 - Level 4 - 1st challenge completed]
+300B62B7 0084
+
+[Hardcore - Rider 07 - Level 4 - 2nd challenge completed]
+300B62BA 0084
+
+[Hardcore - Rider 07 - Level 4 - 3rd challenge completed]
+300B62BD 0084
+
+[Hardcore - Rider 07 - Level 4 - 4th challenge completed]
+300B62C0 0084
+
+[Hardcore - Rider 07 - Level 4 - Whole challenge completed]
+300B629E 0004
+
+[Hardcore - Rider 07 - Level 5 - 1st challenge completed]
+300B62DE 0084
+
+[Hardcore - Rider 07 - Level 5 - 2nd challenge completed]
+300B62E1 0084
+
+[Hardcore - Rider 07 - Level 5 - 3rd challenge completed]
+300B62E4 0084
+
+[Hardcore - Rider 07 - Level 5 - 4th challenge completed]
+300B62E7 0084
+
+[Hardcore - Rider 07 - Level 5 - Whole challenge completed]
+300B62C5 0004
+
+[Hardcore - Rider 07 - Level 6 - 1st challenge completed]
+300B6305 0084
+
+[Hardcore - Rider 07 - Level 6 - 2nd challenge completed]
+300B6308 0084
+
+[Hardcore - Rider 07 - Level 6 - 3rd challenge completed]
+300B630B 0084
+
+[Hardcore - Rider 07 - Level 6 - 4th challenge completed]
+300B630E 0084
+
+[Hardcore - Rider 07 - Level 6 - Whole challenge completed]
+300B62EC 0004
+
+[Hardcore - Rider 08 - Level 1 - 1st challenge completed]
+300B6346 0084
+
+[Hardcore - Rider 08 - Level 1 - 2nd challenge completed]
+300B6349 0084
+
+[Hardcore - Rider 08 - Level 1 - 3rd challenge completed]
+300B634C 0084
+
+[Hardcore - Rider 08 - Level 1 - 4th challenge completed]
+300B634F 0084
+
+[Hardcore - Rider 08 - Level 1 - Whole challenge completed]
+300B632D 0004
+
+[Hardcore - Rider 08 - Level 2 - 1st challenge completed]
+300B636D 0084
+
+[Hardcore - Rider 08 - Level 2 - 2nd challenge completed]
+300B6370 0084
+
+[Hardcore - Rider 08 - Level 2 - 3rd challenge completed]
+300B6373 0084
+
+[Hardcore - Rider 08 - Level 2 - 4th challenge completed]
+300B6376 0084
+
+[Hardcore - Rider 08 - Level 2 - Whole challenge completed]
+300B6354 0004
+
+[Hardcore - Rider 08 - Level 3 - 1st challenge completed]
+300B6394 0084
+
+[Hardcore - Rider 08 - Level 3 - 2nd challenge completed]
+300B6397 0084
+
+[Hardcore - Rider 08 - Level 3 - 3rd challenge completed]
+300B639A 0084
+
+[Hardcore - Rider 08 - Level 3 - 4th challenge completed]
+300B639D 0084
+
+[Hardcore - Rider 08 - Level 3 - Whole challenge completed]
+300B637B 0004
+
+[Hardcore - Rider 08 - Level 4 - 1st challenge completed]
+300B63BB 0084
+
+[Hardcore - Rider 08 - Level 4 - 2nd challenge completed]
+300B63BE 0084
+
+[Hardcore - Rider 08 - Level 4 - 3rd challenge completed]
+300B63C1 0084
+
+[Hardcore - Rider 08 - Level 4 - 4th challenge completed]
+300B63C4 0084
+
+[Hardcore - Rider 08 - Level 4 - Whole challenge completed]
+300B63A2 0004
+
+[Hardcore - Rider 08 - Level 5 - 1st challenge completed]
+300B63E2 0084
+
+[Hardcore - Rider 08 - Level 5 - 2nd challenge completed]
+300B63E5 0084
+
+[Hardcore - Rider 08 - Level 5 - 3rd challenge completed]
+300B63E8 0084
+
+[Hardcore - Rider 08 - Level 5 - 4th challenge completed]
+300B63EB 0084
+
+[Hardcore - Rider 08 - Level 5 - Whole challenge completed]
+300B63C9 0004
+
+[Hardcore - Rider 08 - Level 6 - 1st challenge completed]
+300B6409 0084
+
+[Hardcore - Rider 08 - Level 6 - 2nd challenge completed]
+300B640C 0084
+
+[Hardcore - Rider 08 - Level 6 - 3rd challenge completed]
+300B640F 0084
+
+[Hardcore - Rider 08 - Level 6 - 4th challenge completed]
+300B6412 0084
+
+[Hardcore - Rider 08 - Level 6 - Whole challenge completed]
+300B63F0 0004
+
+[Hardcore - Rider 09 - Level 1 - 1st challenge completed]
+300B644A 0084
+
+[Hardcore - Rider 09 - Level 1 - 2nd challenge completed]
+300B644D 0084
+
+[Hardcore - Rider 09 - Level 1 - 3rd challenge completed]
+300B6450 0084
+
+[Hardcore - Rider 09 - Level 1 - 4th challenge completed]
+300B6453 0084
+
+[Hardcore - Rider 09 - Level 1 - Whole challenge completed]
+300B6431 0004
+
+[Hardcore - Rider 09 - Level 2 - 1st challenge completed]
+300B6471 0084
+
+[Hardcore - Rider 09 - Level 2 - 2nd challenge completed]
+300B6474 0084
+
+[Hardcore - Rider 09 - Level 2 - 3rd challenge completed]
+300B6477 0084
+
+[Hardcore - Rider 09 - Level 2 - 4th challenge completed]
+300B647A 0084
+
+[Hardcore - Rider 09 - Level 2 - Whole challenge completed]
+300B6458 0004
+
+[Hardcore - Rider 09 - Level 3 - 1st challenge completed]
+300B6498 0084
+
+[Hardcore - Rider 09 - Level 3 - 2nd challenge completed]
+300B649B 0084
+
+[Hardcore - Rider 09 - Level 3 - 3rd challenge completed]
+300B649E 0084
+
+[Hardcore - Rider 09 - Level 3 - 4th challenge completed]
+300B64A1 0084
+
+[Hardcore - Rider 09 - Level 3 - Whole challenge completed]
+300B647F 0004
+
+[Hardcore - Rider 09 - Level 4 - 1st challenge completed]
+300B64BF 0084
+
+[Hardcore - Rider 09 - Level 4 - 2nd challenge completed]
+300B64C2 0084
+
+[Hardcore - Rider 09 - Level 4 - 3rd challenge completed]
+300B64C5 0084
+
+[Hardcore - Rider 09 - Level 4 - 4th challenge completed]
+300B64C8 0084
+
+[Hardcore - Rider 09 - Level 4 - Whole challenge completed]
+300B64A6 0004
+
+[Hardcore - Rider 09 - Level 5 - 1st challenge completed]
+300B64E6 0084
+
+[Hardcore - Rider 09 - Level 5 - 2nd challenge completed]
+300B64E9 0084
+
+[Hardcore - Rider 09 - Level 5 - 3rd challenge completed]
+300B64EC 0084
+
+[Hardcore - Rider 09 - Level 5 - 4th challenge completed]
+300B64EF 0084
+
+[Hardcore - Rider 09 - Level 5 - Whole challenge completed]
+300B64CD 0004
+
+[Hardcore - Rider 09 - Level 6 - 1st challenge completed]
+300B650D 0084
+
+[Hardcore - Rider 09 - Level 6 - 2nd challenge completed]
+300B6510 0084
+
+[Hardcore - Rider 09 - Level 6 - 3rd challenge completed]
+300B6513 0084
+
+[Hardcore - Rider 09 - Level 6 - 4th challenge completed]
+300B6516 0084
+
+[Hardcore - Rider 09 - Level 6 - Whole challenge completed]
+300B64F4 0004
+
+[Hardcore - Rider 10 - Level 1 - 1st challenge completed]
+300B654E 0084
+
+[Hardcore - Rider 10 - Level 1 - 2nd challenge completed]
+300B6551 0084
+
+[Hardcore - Rider 10 - Level 1 - 3rd challenge completed]
+300B6554 0084
+
+[Hardcore - Rider 10 - Level 1 - 4th challenge completed]
+300B6557 0084
+
+[Hardcore - Rider 10 - Level 1 - Whole challenge completed]
+300B6535 0004
+
+[Hardcore - Rider 10 - Level 2 - 1st challenge completed]
+300B6575 0084
+
+[Hardcore - Rider 10 - Level 2 - 2nd challenge completed]
+300B6578 0084
+
+[Hardcore - Rider 10 - Level 2 - 3rd challenge completed]
+300B657B 0084
+
+[Hardcore - Rider 10 - Level 2 - 4th challenge completed]
+300B657E 0084
+
+[Hardcore - Rider 10 - Level 2 - Whole challenge completed]
+300B655C 0004
+
+[Hardcore - Rider 10 - Level 3 - 1st challenge completed]
+300B659C 0084
+
+[Hardcore - Rider 10 - Level 3 - 2nd challenge completed]
+300B659F 0084
+
+[Hardcore - Rider 10 - Level 3 - 3rd challenge completed]
+300B65A2 0084
+
+[Hardcore - Rider 10 - Level 3 - 4th challenge completed]
+300B65A5 0084
+
+[Hardcore - Rider 10 - Level 3 - Whole challenge completed]
+300B6583 0004
+
+[Hardcore - Rider 10 - Level 4 - 1st challenge completed]
+300B65C3 0084
+
+[Hardcore - Rider 10 - Level 4 - 2nd challenge completed]
+300B65C6 0084
+
+[Hardcore - Rider 10 - Level 4 - 3rd challenge completed]
+300B65C9 0084
+
+[Hardcore - Rider 10 - Level 4 - 4th challenge completed]
+300B65CC 0084
+
+[Hardcore - Rider 10 - Level 4 - Whole challenge completed]
+300B65AA 0004
+
+[Hardcore - Rider 10 - Level 5 - 1st challenge completed]
+300B65EA 0084
+
+[Hardcore - Rider 10 - Level 5 - 2nd challenge completed]
+300B65ED 0084
+
+[Hardcore - Rider 10 - Level 5 - 3rd challenge completed]
+300B65F0 0084
+
+[Hardcore - Rider 10 - Level 5 - 4th challenge completed]
+300B65F3 0084
+
+[Hardcore - Rider 10 - Level 5 - Whole challenge completed]
+300B65D1 0004
+
+[Hardcore - Rider 10 - Level 6 - 1st challenge completed]
+300B6611 0084
+
+[Hardcore - Rider 10 - Level 6 - 2nd challenge completed]
+300B6614 0084
+
+[Hardcore - Rider 10 - Level 6 - 3rd challenge completed]
+300B6617 0084
+
+[Hardcore - Rider 10 - Level 6 - 4th challenge completed]
+300B661A 0084
+
+[Hardcore - Rider 10 - Level 6 - Whole challenge completed]
+300B65F8 0004
+
+[Hardcore - Rider 11 - Level 1 - 1st challenge completed]
+300B6652 0084
+
+[Hardcore - Rider 11 - Level 1 - 2nd challenge completed]
+300B6655 0084
+
+[Hardcore - Rider 11 - Level 1 - 3rd challenge completed]
+300B6658 0084
+
+[Hardcore - Rider 11 - Level 1 - 4th challenge completed]
+300B665B 0084
+
+[Hardcore - Rider 11 - Level 1 - Whole challenge completed]
+300B6639 0004
+
+[Hardcore - Rider 11 - Level 2 - 1st challenge completed]
+300B6679 0084
+
+[Hardcore - Rider 11 - Level 2 - 2nd challenge completed]
+300B667C 0084
+
+[Hardcore - Rider 11 - Level 2 - 3rd challenge completed]
+300B667F 0084
+
+[Hardcore - Rider 11 - Level 2 - 4th challenge completed]
+300B6682 0084
+
+[Hardcore - Rider 11 - Level 2 - Whole challenge completed]
+300B6660 0004
+
+[Hardcore - Rider 11 - Level 3 - 1st challenge completed]
+300B66A0 0084
+
+[Hardcore - Rider 11 - Level 3 - 2nd challenge completed]
+300B66A3 0084
+
+[Hardcore - Rider 11 - Level 3 - 3rd challenge completed]
+300B66A6 0084
+
+[Hardcore - Rider 11 - Level 3 - 4th challenge completed]
+300B66A9 0084
+
+[Hardcore - Rider 11 - Level 3 - Whole challenge completed]
+300B6687 0004
+
+[Hardcore - Rider 11 - Level 4 - 1st challenge completed]
+300B66C7 0084
+
+[Hardcore - Rider 11 - Level 4 - 2nd challenge completed]
+300B66CA 0084
+
+[Hardcore - Rider 11 - Level 4 - 3rd challenge completed]
+300B66CD 0084
+
+[Hardcore - Rider 11 - Level 4 - 4th challenge completed]
+300B66D0 0084
+
+[Hardcore - Rider 11 - Level 4 - Whole challenge completed]
+300B66AE 0004
+
+[Hardcore - Rider 11 - Level 5 - 1st challenge completed]
+300B66EE 0084
+
+[Hardcore - Rider 11 - Level 5 - 2nd challenge completed]
+300B66F1 0084
+
+[Hardcore - Rider 11 - Level 5 - 3rd challenge completed]
+300B66F4 0084
+
+[Hardcore - Rider 11 - Level 5 - 4th challenge completed]
+300B66F7 0084
+
+[Hardcore - Rider 11 - Level 5 - Whole challenge completed]
+300B66D5 0004
+
+[Hardcore - Rider 11 - Level 6 - 1st challenge completed]
+300B6715 0084
+
+[Hardcore - Rider 11 - Level 6 - 2nd challenge completed]
+300B6718 0084
+
+[Hardcore - Rider 11 - Level 6 - 3rd challenge completed]
+300B671B 0084
+
+[Hardcore - Rider 11 - Level 6 - 4th challenge completed]
+300B671E 0084
+
+[Hardcore - Rider 11 - Level 6 - Whole challenge completed]
+300B66FC 0004
+
+[Hardcore - Rider 12 - Level 1 - 1st challenge completed]
+300B6756 0084
+
+[Hardcore - Rider 12 - Level 1 - 2nd challenge completed]
+300B6759 0084
+
+[Hardcore - Rider 12 - Level 1 - 3rd challenge completed]
+300B675C 0084
+
+[Hardcore - Rider 12 - Level 1 - 4th challenge completed]
+300B675F 0084
+
+[Hardcore - Rider 12 - Level 1 - Whole challenge completed]
+300B673D 0004
+
+[Hardcore - Rider 12 - Level 2 - 1st challenge completed]
+300B677D 0084
+
+[Hardcore - Rider 12 - Level 2 - 2nd challenge completed]
+300B6780 0084
+
+[Hardcore - Rider 12 - Level 2 - 3rd challenge completed]
+300B6783 0084
+
+[Hardcore - Rider 12 - Level 2 - 4th challenge completed]
+300B6786 0084
+
+[Hardcore - Rider 12 - Level 2 - Whole challenge completed]
+300B6764 0004
+
+[Hardcore - Rider 12 - Level 3 - 1st challenge completed]
+300B67A4 0084
+
+[Hardcore - Rider 12 - Level 3 - 2nd challenge completed]
+300B67A7 0084
+
+[Hardcore - Rider 12 - Level 3 - 3rd challenge completed]
+300B67AA 0084
+
+[Hardcore - Rider 12 - Level 3 - 4th challenge completed]
+300B67AD 0084
+
+[Hardcore - Rider 12 - Level 3 - Whole challenge completed]
+300B678B 0004
+
+[Hardcore - Rider 12 - Level 4 - 1st challenge completed]
+300B67CB 0084
+
+[Hardcore - Rider 12 - Level 4 - 2nd challenge completed]
+300B67CE 0084
+
+[Hardcore - Rider 12 - Level 4 - 3rd challenge completed]
+300B67D1 0084
+
+[Hardcore - Rider 12 - Level 4 - 4th challenge completed]
+300B67D4 0084
+
+[Hardcore - Rider 12 - Level 4 - Whole challenge completed]
+300B67B2 0004
+
+[Hardcore - Rider 12 - Level 5 - 1st challenge completed]
+300B67F2 0084
+
+[Hardcore - Rider 12 - Level 5 - 2nd challenge completed]
+300B67F5 0084
+
+[Hardcore - Rider 12 - Level 5 - 3rd challenge completed]
+300B67F8 0084
+
+[Hardcore - Rider 12 - Level 5 - 4th challenge completed]
+300B67FB 0084
+
+[Hardcore - Rider 12 - Level 5 - Whole challenge completed]
+300B67D9 0004
+
+[Hardcore - Rider 12 - Level 6 - 1st challenge completed]
+300B6819 0084
+
+[Hardcore - Rider 12 - Level 6 - 2nd challenge completed]
+300B681C 0084
+
+[Hardcore - Rider 12 - Level 6 - 3rd challenge completed]
+300B681F 0084
+
+[Hardcore - Rider 12 - Level 6 - 4th challenge completed]
+300B6822 0084
+
+[Hardcore - Rider 12 - Level 6 - Whole challenge completed]
+300B6800 0004
+
+[Pro - Rider 01 - Level 1 - 1st challenge completed]
+300B5C1E 0084
+
+[Pro - Rider 01 - Level 1 - 2nd challenge completed]
+300B5C21 0084
+
+[Pro - Rider 01 - Level 1 - 3rd challenge completed]
+300B5C24 0084
+
+[Pro - Rider 01 - Level 1 - 4th challenge completed]
+300B5C27 0084
+
+[Pro - Rider 01 - Level 1 - Whole challenge completed]
+300B5C10 0002
+
+[Pro - Rider 01 - Level 2 - 1st challenge completed]
+300B5C45 0084
+
+[Pro - Rider 01 - Level 2 - 2nd challenge completed]
+300B5C48 0084
+
+[Pro - Rider 01 - Level 2 - 3rd challenge completed]
+300B5C4B 0084
+
+[Pro - Rider 01 - Level 2 - 4th challenge completed]
+300B5C4E 0084
+
+[Pro - Rider 01 - Level 2 - Whole challenge completed]
+300B5C37 0002
+
+[Pro - Rider 01 - Level 3 - 1st challenge completed]
+300B5C6C 0084
+
+[Pro - Rider 01 - Level 3 - 2nd challenge completed]
+300B5C6F 0084
+
+[Pro - Rider 01 - Level 3 - 3rd challenge completed]
+300B5C72 0084
+
+[Pro - Rider 01 - Level 3 - 4th challenge completed]
+300B5C75 0084
+
+[Pro - Rider 01 - Level 3 - Whole challenge completed]
+300B5C5E 0002
+
+[Pro - Rider 01 - Level 4 - 1st challenge completed]
+300B5C93 0084
+
+[Pro - Rider 01 - Level 4 - 2nd challenge completed]
+300B5C96 0084
+
+[Pro - Rider 01 - Level 4 - 3rd challenge completed]
+300B5C99 0084
+
+[Pro - Rider 01 - Level 4 - 4th challenge completed]
+300B5C9C 0084
+
+[Pro - Rider 01 - Level 4 - Whole challenge completed]
+300B5C85 0002
+
+[Pro - Rider 01 - Level 5 - 1st challenge completed]
+300B5CBA 0084
+
+[Pro - Rider 01 - Level 5 - 2nd challenge completed]
+300B5CBD 0084
+
+[Pro - Rider 01 - Level 5 - 3rd challenge completed]
+300B5CC0 0084
+
+[Pro - Rider 01 - Level 5 - 4th challenge completed]
+300B5CC3 0084
+
+[Pro - Rider 01 - Level 5 - Whole challenge completed]
+300B5CAC 0002
+
+[Pro - Rider 01 - Level 6 - 1st challenge completed]
+300B5CE1 0084
+
+[Pro - Rider 01 - Level 6 - 2nd challenge completed]
+300B5CE4 0084
+
+[Pro - Rider 01 - Level 6 - 3rd challenge completed]
+300B5CE7 0084
+
+[Pro - Rider 01 - Level 6 - 4th challenge completed]
+300B5CEA 0084
+
+[Pro - Rider 01 - Level 6 - Whole challenge completed]
+300B5CD3 0002
+
+[Pro - Rider 02 - Level 1 - 1st challenge completed]
+300B5D22 0084
+
+[Pro - Rider 02 - Level 1 - 2nd challenge completed]
+300B5D25 0084
+
+[Pro - Rider 02 - Level 1 - 3rd challenge completed]
+300B5D28 0084
+
+[Pro - Rider 02 - Level 1 - 4th challenge completed]
+300B5D2B 0084
+
+[Pro - Rider 02 - Level 1 - Whole challenge completed]
+300B5D14 0002
+
+[Pro - Rider 02 - Level 2 - 1st challenge completed]
+300B5D49 0084
+
+[Pro - Rider 02 - Level 2 - 2nd challenge completed]
+300B5D4C 0084
+
+[Pro - Rider 02 - Level 2 - 3rd challenge completed]
+300B5D4F 0084
+
+[Pro - Rider 02 - Level 2 - 4th challenge completed]
+300B5D52 0084
+
+[Pro - Rider 02 - Level 2 - Whole challenge completed]
+300B5D3B 0002
+
+[Pro - Rider 02 - Level 3 - 1st challenge completed]
+300B5D70 0084
+
+[Pro - Rider 02 - Level 3 - 2nd challenge completed]
+300B5D73 0084
+
+[Pro - Rider 02 - Level 3 - 3rd challenge completed]
+300B5D76 0084
+
+[Pro - Rider 02 - Level 3 - 4th challenge completed]
+300B5D79 0084
+
+[Pro - Rider 02 - Level 3 - Whole challenge completed]
+300B5D62 0002
+
+[Pro - Rider 02 - Level 4 - 1st challenge completed]
+300B5D97 0084
+
+[Pro - Rider 02 - Level 4 - 2nd challenge completed]
+300B5D9A 0084
+
+[Pro - Rider 02 - Level 4 - 3rd challenge completed]
+300B5D9D 0084
+
+[Pro - Rider 02 - Level 4 - 4th challenge completed]
+300B5DA0 0084
+
+[Pro - Rider 02 - Level 4 - Whole challenge completed]
+300B5D89 0002
+
+[Pro - Rider 02 - Level 5 - 1st challenge completed]
+300B5DBE 0084
+
+[Pro - Rider 02 - Level 5 - 2nd challenge completed]
+300B5DC1 0084
+
+[Pro - Rider 02 - Level 5 - 3rd challenge completed]
+300B5DC4 0084
+
+[Pro - Rider 02 - Level 5 - 4th challenge completed]
+300B5DC7 0084
+
+[Pro - Rider 02 - Level 5 - Whole challenge completed]
+300B5DB0 0002
+
+[Pro - Rider 02 - Level 6 - 1st challenge completed]
+300B5DE5 0084
+
+[Pro - Rider 02 - Level 6 - 2nd challenge completed]
+300B5DE8 0084
+
+[Pro - Rider 02 - Level 6 - 3rd challenge completed]
+300B5DEB 0084
+
+[Pro - Rider 02 - Level 6 - 4th challenge completed]
+300B5DEE 0084
+
+[Pro - Rider 02 - Level 6 - Whole challenge completed]
+300B5DD7 0002
+
+[Pro - Rider 03 - Level 1 - 1st challenge completed]
+300B5E26 0084
+
+[Pro - Rider 03 - Level 1 - 2nd challenge completed]
+300B5E29 0084
+
+[Pro - Rider 03 - Level 1 - 3rd challenge completed]
+300B5E2C 0084
+
+[Pro - Rider 03 - Level 1 - 4th challenge completed]
+300B5E2F 0084
+
+[Pro - Rider 03 - Level 1 - Whole challenge completed]
+300B5E18 0002
+
+[Pro - Rider 03 - Level 2 - 1st challenge completed]
+300B5E4D 0084
+
+[Pro - Rider 03 - Level 2 - 2nd challenge completed]
+300B5E50 0084
+
+[Pro - Rider 03 - Level 2 - 3rd challenge completed]
+300B5E53 0084
+
+[Pro - Rider 03 - Level 2 - 4th challenge completed]
+300B5E56 0084
+
+[Pro - Rider 03 - Level 2 - Whole challenge completed]
+300B5E3F 0002
+
+[Pro - Rider 03 - Level 3 - 1st challenge completed]
+300B5E74 0084
+
+[Pro - Rider 03 - Level 3 - 2nd challenge completed]
+300B5E77 0084
+
+[Pro - Rider 03 - Level 3 - 3rd challenge completed]
+300B5E7A 0084
+
+[Pro - Rider 03 - Level 3 - 4th challenge completed]
+300B5E7D 0084
+
+[Pro - Rider 03 - Level 3 - Whole challenge completed]
+300B5E66 0002
+
+[Pro - Rider 03 - Level 4 - 1st challenge completed]
+300B5E9B 0084
+
+[Pro - Rider 03 - Level 4 - 2nd challenge completed]
+300B5E9E 0084
+
+[Pro - Rider 03 - Level 4 - 3rd challenge completed]
+300B5EA1 0084
+
+[Pro - Rider 03 - Level 4 - 4th challenge completed]
+300B5EA4 0084
+
+[Pro - Rider 03 - Level 4 - Whole challenge completed]
+300B5E8D 0002
+
+[Pro - Rider 03 - Level 5 - 1st challenge completed]
+300B5EC2 0084
+
+[Pro - Rider 03 - Level 5 - 2nd challenge completed]
+300B5EC5 0084
+
+[Pro - Rider 03 - Level 5 - 3rd challenge completed]
+300B5EC8 0084
+
+[Pro - Rider 03 - Level 5 - 4th challenge completed]
+300B5ECB 0084
+
+[Pro - Rider 03 - Level 5 - Whole challenge completed]
+300B5EB4 0002
+
+[Pro - Rider 03 - Level 6 - 1st challenge completed]
+300B5EE9 0084
+
+[Pro - Rider 03 - Level 6 - 2nd challenge completed]
+300B5EEC 0084
+
+[Pro - Rider 03 - Level 6 - 3rd challenge completed]
+300B5EEF 0084
+
+[Pro - Rider 03 - Level 6 - 4th challenge completed]
+300B5EF2 0084
+
+[Pro - Rider 03 - Level 6 - Whole challenge completed]
+300B5EDB 0002
+
+[Pro - Rider 04 - Level 1 - 1st challenge completed]
+300B5F2A 0084
+
+[Pro - Rider 04 - Level 1 - 2nd challenge completed]
+300B5F2D 0084
+
+[Pro - Rider 04 - Level 1 - 3rd challenge completed]
+300B5F30 0084
+
+[Pro - Rider 04 - Level 1 - 4th challenge completed]
+300B5F33 0084
+
+[Pro - Rider 04 - Level 1 - Whole challenge completed]
+300B5F1C 0002
+
+[Pro - Rider 04 - Level 2 - 1st challenge completed]
+300B5F51 0084
+
+[Pro - Rider 04 - Level 2 - 2nd challenge completed]
+300B5F54 0084
+
+[Pro - Rider 04 - Level 2 - 3rd challenge completed]
+300B5F57 0084
+
+[Pro - Rider 04 - Level 2 - 4th challenge completed]
+300B5F5A 0084
+
+[Pro - Rider 04 - Level 2 - Whole challenge completed]
+300B5F43 0002
+
+[Pro - Rider 04 - Level 3 - 1st challenge completed]
+300B5F78 0084
+
+[Pro - Rider 04 - Level 3 - 2nd challenge completed]
+300B5F7B 0084
+
+[Pro - Rider 04 - Level 3 - 3rd challenge completed]
+300B5F7E 0084
+
+[Pro - Rider 04 - Level 3 - 4th challenge completed]
+300B5F81 0084
+
+[Pro - Rider 04 - Level 3 - Whole challenge completed]
+300B5F6A 0002
+
+[Pro - Rider 04 - Level 4 - 1st challenge completed]
+300B5F9F 0084
+
+[Pro - Rider 04 - Level 4 - 2nd challenge completed]
+300B5FA2 0084
+
+[Pro - Rider 04 - Level 4 - 3rd challenge completed]
+300B5FA5 0084
+
+[Pro - Rider 04 - Level 4 - 4th challenge completed]
+300B5FA8 0084
+
+[Pro - Rider 04 - Level 4 - Whole challenge completed]
+300B5F91 0002
+
+[Pro - Rider 04 - Level 5 - 1st challenge completed]
+300B5FC6 0084
+
+[Pro - Rider 04 - Level 5 - 2nd challenge completed]
+300B5FC9 0084
+
+[Pro - Rider 04 - Level 5 - 3rd challenge completed]
+300B5FCC 0084
+
+[Pro - Rider 04 - Level 5 - 4th challenge completed]
+300B5FCF 0084
+
+[Pro - Rider 04 - Level 5 - Whole challenge completed]
+300B5FB8 0002
+
+[Pro - Rider 04 - Level 6 - 1st challenge completed]
+300B5FED 0084
+
+[Pro - Rider 04 - Level 6 - 2nd challenge completed]
+300B5FF0 0084
+
+[Pro - Rider 04 - Level 6 - 3rd challenge completed]
+300B5FF3 0084
+
+[Pro - Rider 04 - Level 6 - 4th challenge completed]
+300B5FF6 0084
+
+[Pro - Rider 04 - Level 6 - Whole challenge completed]
+300B5FDF 0002
+
+[Pro - Rider 05 - Level 1 - 1st challenge completed]
+300B602E 0084
+
+[Pro - Rider 05 - Level 1 - 2nd challenge completed]
+300B6031 0084
+
+[Pro - Rider 05 - Level 1 - 3rd challenge completed]
+300B6034 0084
+
+[Pro - Rider 05 - Level 1 - 4th challenge completed]
+300B6037 0084
+
+[Pro - Rider 05 - Level 1 - Whole challenge completed]
+300B6020 0002
+
+[Pro - Rider 05 - Level 2 - 1st challenge completed]
+300B6055 0084
+
+[Pro - Rider 05 - Level 2 - 2nd challenge completed]
+300B6058 0084
+
+[Pro - Rider 05 - Level 2 - 3rd challenge completed]
+300B605B 0084
+
+[Pro - Rider 05 - Level 2 - 4th challenge completed]
+300B605E 0084
+
+[Pro - Rider 05 - Level 2 - Whole challenge completed]
+300B6047 0002
+
+[Pro - Rider 05 - Level 3 - 1st challenge completed]
+300B607C 0084
+
+[Pro - Rider 05 - Level 3 - 2nd challenge completed]
+300B607F 0084
+
+[Pro - Rider 05 - Level 3 - 3rd challenge completed]
+300B6082 0084
+
+[Pro - Rider 05 - Level 3 - 4th challenge completed]
+300B6085 0084
+
+[Pro - Rider 05 - Level 3 - Whole challenge completed]
+300B606E 0002
+
+[Pro - Rider 05 - Level 4 - 1st challenge completed]
+300B60A3 0084
+
+[Pro - Rider 05 - Level 4 - 2nd challenge completed]
+300B60A6 0084
+
+[Pro - Rider 05 - Level 4 - 3rd challenge completed]
+300B60A9 0084
+
+[Pro - Rider 05 - Level 4 - 4th challenge completed]
+300B60AC 0084
+
+[Pro - Rider 05 - Level 4 - Whole challenge completed]
+300B6095 0002
+
+[Pro - Rider 05 - Level 5 - 1st challenge completed]
+300B60CA 0084
+
+[Pro - Rider 05 - Level 5 - 2nd challenge completed]
+300B60CD 0084
+
+[Pro - Rider 05 - Level 5 - 3rd challenge completed]
+300B60D0 0084
+
+[Pro - Rider 05 - Level 5 - 4th challenge completed]
+300B60D3 0084
+
+[Pro - Rider 05 - Level 5 - Whole challenge completed]
+300B60BC 0002
+
+[Pro - Rider 05 - Level 6 - 1st challenge completed]
+300B60F1 0084
+
+[Pro - Rider 05 - Level 6 - 2nd challenge completed]
+300B60F4 0084
+
+[Pro - Rider 05 - Level 6 - 3rd challenge completed]
+300B60F7 0084
+
+[Pro - Rider 05 - Level 6 - 4th challenge completed]
+300B60FA 0084
+
+[Pro - Rider 05 - Level 6 - Whole challenge completed]
+300B60E3 0002
+
+[Pro - Rider 06 - Level 1 - 1st challenge completed]
+300B6132 0084
+
+[Pro - Rider 06 - Level 1 - 2nd challenge completed]
+300B6135 0084
+
+[Pro - Rider 06 - Level 1 - 3rd challenge completed]
+300B6138 0084
+
+[Pro - Rider 06 - Level 1 - 4th challenge completed]
+300B613B 0084
+
+[Pro - Rider 06 - Level 1 - Whole challenge completed]
+300B6124 0002
+
+[Pro - Rider 06 - Level 2 - 1st challenge completed]
+300B6159 0084
+
+[Pro - Rider 06 - Level 2 - 2nd challenge completed]
+300B615C 0084
+
+[Pro - Rider 06 - Level 2 - 3rd challenge completed]
+300B615F 0084
+
+[Pro - Rider 06 - Level 2 - 4th challenge completed]
+300B6162 0084
+
+[Pro - Rider 06 - Level 2 - Whole challenge completed]
+300B614B 0002
+
+[Pro - Rider 06 - Level 3 - 1st challenge completed]
+300B6180 0084
+
+[Pro - Rider 06 - Level 3 - 2nd challenge completed]
+300B6183 0084
+
+[Pro - Rider 06 - Level 3 - 3rd challenge completed]
+300B6186 0084
+
+[Pro - Rider 06 - Level 3 - 4th challenge completed]
+300B6189 0084
+
+[Pro - Rider 06 - Level 3 - Whole challenge completed]
+300B6172 0002
+
+[Pro - Rider 06 - Level 4 - 1st challenge completed]
+300B61A7 0084
+
+[Pro - Rider 06 - Level 4 - 2nd challenge completed]
+300B61AA 0084
+
+[Pro - Rider 06 - Level 4 - 3rd challenge completed]
+300B61AD 0084
+
+[Pro - Rider 06 - Level 4 - 4th challenge completed]
+300B61B0 0084
+
+[Pro - Rider 06 - Level 4 - Whole challenge completed]
+300B6199 0002
+
+[Pro - Rider 06 - Level 5 - 1st challenge completed]
+300B61CE 0084
+
+[Pro - Rider 06 - Level 5 - 2nd challenge completed]
+300B61D1 0084
+
+[Pro - Rider 06 - Level 5 - 3rd challenge completed]
+300B61D4 0084
+
+[Pro - Rider 06 - Level 5 - 4th challenge completed]
+300B61D7 0084
+
+[Pro - Rider 06 - Level 5 - Whole challenge completed]
+300B61C0 0002
+
+[Pro - Rider 06 - Level 6 - 1st challenge completed]
+300B61F5 0084
+
+[Pro - Rider 06 - Level 6 - 2nd challenge completed]
+300B61F8 0084
+
+[Pro - Rider 06 - Level 6 - 3rd challenge completed]
+300B61FB 0084
+
+[Pro - Rider 06 - Level 6 - 4th challenge completed]
+300B61FE 0084
+
+[Pro - Rider 06 - Level 6 - Whole challenge completed]
+300B61E7 0002
+
+[Pro - Rider 07 - Level 1 - 1st challenge completed]
+300B6236 0084
+
+[Pro - Rider 07 - Level 1 - 2nd challenge completed]
+300B6239 0084
+
+[Pro - Rider 07 - Level 1 - 3rd challenge completed]
+300B623C 0084
+
+[Pro - Rider 07 - Level 1 - 4th challenge completed]
+300B623F 0084
+
+[Pro - Rider 07 - Level 1 - Whole challenge completed]
+300B6228 0002
+
+[Pro - Rider 07 - Level 2 - 1st challenge completed]
+300B625D 0084
+
+[Pro - Rider 07 - Level 2 - 2nd challenge completed]
+300B6260 0084
+
+[Pro - Rider 07 - Level 2 - 3rd challenge completed]
+300B6263 0084
+
+[Pro - Rider 07 - Level 2 - 4th challenge completed]
+300B6266 0084
+
+[Pro - Rider 07 - Level 2 - Whole challenge completed]
+300B624F 0002
+
+[Pro - Rider 07 - Level 3 - 1st challenge completed]
+300B6284 0084
+
+[Pro - Rider 07 - Level 3 - 2nd challenge completed]
+300B6287 0084
+
+[Pro - Rider 07 - Level 3 - 3rd challenge completed]
+300B628A 0084
+
+[Pro - Rider 07 - Level 3 - 4th challenge completed]
+300B628D 0084
+
+[Pro - Rider 07 - Level 3 - Whole challenge completed]
+300B6276 0002
+
+[Pro - Rider 07 - Level 4 - 1st challenge completed]
+300B62AB 0084
+
+[Pro - Rider 07 - Level 4 - 2nd challenge completed]
+300B62AE 0084
+
+[Pro - Rider 07 - Level 4 - 3rd challenge completed]
+300B62B1 0084
+
+[Pro - Rider 07 - Level 4 - 4th challenge completed]
+300B62B4 0084
+
+[Pro - Rider 07 - Level 4 - Whole challenge completed]
+300B629D 0002
+
+[Pro - Rider 07 - Level 5 - 1st challenge completed]
+300B62D2 0084
+
+[Pro - Rider 07 - Level 5 - 2nd challenge completed]
+300B62D5 0084
+
+[Pro - Rider 07 - Level 5 - 3rd challenge completed]
+300B62D8 0084
+
+[Pro - Rider 07 - Level 5 - 4th challenge completed]
+300B62DB 0084
+
+[Pro - Rider 07 - Level 5 - Whole challenge completed]
+300B62C4 0002
+
+[Pro - Rider 07 - Level 6 - 1st challenge completed]
+300B62F9 0084
+
+[Pro - Rider 07 - Level 6 - 2nd challenge completed]
+300B62FC 0084
+
+[Pro - Rider 07 - Level 6 - 3rd challenge completed]
+300B62FF 0084
+
+[Pro - Rider 07 - Level 6 - 4th challenge completed]
+300B6302 0084
+
+[Pro - Rider 07 - Level 6 - Whole challenge completed]
+300B62EB 0002
+
+[Pro - Rider 08 - Level 1 - 1st challenge completed]
+300B633A 0084
+
+[Pro - Rider 08 - Level 1 - 2nd challenge completed]
+300B633D 0084
+
+[Pro - Rider 08 - Level 1 - 3rd challenge completed]
+300B6340 0084
+
+[Pro - Rider 08 - Level 1 - 4th challenge completed]
+300B6343 0084
+
+[Pro - Rider 08 - Level 1 - Whole challenge completed]
+300B632C 0002
+
+[Pro - Rider 08 - Level 2 - 1st challenge completed]
+300B6361 0084
+
+[Pro - Rider 08 - Level 2 - 2nd challenge completed]
+300B6364 0084
+
+[Pro - Rider 08 - Level 2 - 3rd challenge completed]
+300B6367 0084
+
+[Pro - Rider 08 - Level 2 - 4th challenge completed]
+300B636A 0084
+
+[Pro - Rider 08 - Level 2 - Whole challenge completed]
+300B6353 0002
+
+[Pro - Rider 08 - Level 3 - 1st challenge completed]
+300B6388 0084
+
+[Pro - Rider 08 - Level 3 - 2nd challenge completed]
+300B638B 0084
+
+[Pro - Rider 08 - Level 3 - 3rd challenge completed]
+300B638E 0084
+
+[Pro - Rider 08 - Level 3 - 4th challenge completed]
+300B6391 0084
+
+[Pro - Rider 08 - Level 3 - Whole challenge completed]
+300B637A 0002
+
+[Pro - Rider 08 - Level 4 - 1st challenge completed]
+300B63AF 0084
+
+[Pro - Rider 08 - Level 4 - 2nd challenge completed]
+300B63B2 0084
+
+[Pro - Rider 08 - Level 4 - 3rd challenge completed]
+300B63B5 0084
+
+[Pro - Rider 08 - Level 4 - 4th challenge completed]
+300B63B8 0084
+
+[Pro - Rider 08 - Level 4 - Whole challenge completed]
+300B63A1 0002
+
+[Pro - Rider 08 - Level 5 - 1st challenge completed]
+300B63D6 0084
+
+[Pro - Rider 08 - Level 5 - 2nd challenge completed]
+300B63D9 0084
+
+[Pro - Rider 08 - Level 5 - 3rd challenge completed]
+300B63DC 0084
+
+[Pro - Rider 08 - Level 5 - 4th challenge completed]
+300B63DF 0084
+
+[Pro - Rider 08 - Level 5 - Whole challenge completed]
+300B63C8 0002
+
+[Pro - Rider 08 - Level 6 - 1st challenge completed]
+300B63FD 0084
+
+[Pro - Rider 08 - Level 6 - 2nd challenge completed]
+300B6400 0084
+
+[Pro - Rider 08 - Level 6 - 3rd challenge completed]
+300B6403 0084
+
+[Pro - Rider 08 - Level 6 - 4th challenge completed]
+300B6406 0084
+
+[Pro - Rider 08 - Level 6 - Whole challenge completed]
+300B63EF 0002
+
+[Pro - Rider 09 - Level 1 - 1st challenge completed]
+300B643E 0084
+
+[Pro - Rider 09 - Level 1 - 2nd challenge completed]
+300B6441 0084
+
+[Pro - Rider 09 - Level 1 - 3rd challenge completed]
+300B6444 0084
+
+[Pro - Rider 09 - Level 1 - 4th challenge completed]
+300B6447 0084
+
+[Pro - Rider 09 - Level 1 - Whole challenge completed]
+300B6430 0002
+
+[Pro - Rider 09 - Level 2 - 1st challenge completed]
+300B6465 0084
+
+[Pro - Rider 09 - Level 2 - 2nd challenge completed]
+300B6468 0084
+
+[Pro - Rider 09 - Level 2 - 3rd challenge completed]
+300B646B 0084
+
+[Pro - Rider 09 - Level 2 - 4th challenge completed]
+300B646E 0084
+
+[Pro - Rider 09 - Level 2 - Whole challenge completed]
+300B6457 0002
+
+[Pro - Rider 09 - Level 3 - 1st challenge completed]
+300B648C 0084
+
+[Pro - Rider 09 - Level 3 - 2nd challenge completed]
+300B648F 0084
+
+[Pro - Rider 09 - Level 3 - 3rd challenge completed]
+300B6492 0084
+
+[Pro - Rider 09 - Level 3 - 4th challenge completed]
+300B6495 0084
+
+[Pro - Rider 09 - Level 3 - Whole challenge completed]
+300B647E 0002
+
+[Pro - Rider 09 - Level 4 - 1st challenge completed]
+300B64B3 0084
+
+[Pro - Rider 09 - Level 4 - 2nd challenge completed]
+300B64B6 0084
+
+[Pro - Rider 09 - Level 4 - 3rd challenge completed]
+300B64B9 0084
+
+[Pro - Rider 09 - Level 4 - 4th challenge completed]
+300B64BC 0084
+
+[Pro - Rider 09 - Level 4 - Whole challenge completed]
+300B64A5 0002
+
+[Pro - Rider 09 - Level 5 - 1st challenge completed]
+300B64DA 0084
+
+[Pro - Rider 09 - Level 5 - 2nd challenge completed]
+300B64DD 0084
+
+[Pro - Rider 09 - Level 5 - 3rd challenge completed]
+300B64E0 0084
+
+[Pro - Rider 09 - Level 5 - 4th challenge completed]
+300B64E3 0084
+
+[Pro - Rider 09 - Level 5 - Whole challenge completed]
+300B64CC 0002
+
+[Pro - Rider 09 - Level 6 - 1st challenge completed]
+300B6501 0084
+
+[Pro - Rider 09 - Level 6 - 2nd challenge completed]
+300B6504 0084
+
+[Pro - Rider 09 - Level 6 - 3rd challenge completed]
+300B6507 0084
+
+[Pro - Rider 09 - Level 6 - 4th challenge completed]
+300B650A 0084
+
+[Pro - Rider 09 - Level 6 - Whole challenge completed]
+300B64F3 0002
+
+[Pro - Rider 10 - Level 1 - 1st challenge completed]
+300B6542 0084
+
+[Pro - Rider 10 - Level 1 - 2nd challenge completed]
+300B6545 0084
+
+[Pro - Rider 10 - Level 1 - 3rd challenge completed]
+300B6548 0084
+
+[Pro - Rider 10 - Level 1 - 4th challenge completed]
+300B654B 0084
+
+[Pro - Rider 10 - Level 1 - Whole challenge completed]
+300B6534 0002
+
+[Pro - Rider 10 - Level 2 - 1st challenge completed]
+300B6569 0084
+
+[Pro - Rider 10 - Level 2 - 2nd challenge completed]
+300B656C 0084
+
+[Pro - Rider 10 - Level 2 - 3rd challenge completed]
+300B656F 0084
+
+[Pro - Rider 10 - Level 2 - 4th challenge completed]
+300B6572 0084
+
+[Pro - Rider 10 - Level 2 - Whole challenge completed]
+300B655B 0002
+
+[Pro - Rider 10 - Level 3 - 1st challenge completed]
+300B6590 0084
+
+[Pro - Rider 10 - Level 3 - 2nd challenge completed]
+300B6593 0084
+
+[Pro - Rider 10 - Level 3 - 3rd challenge completed]
+300B6596 0084
+
+[Pro - Rider 10 - Level 3 - 4th challenge completed]
+300B6599 0084
+
+[Pro - Rider 10 - Level 3 - Whole challenge completed]
+300B6582 0002
+
+[Pro - Rider 10 - Level 4 - 1st challenge completed]
+300B65B7 0084
+
+[Pro - Rider 10 - Level 4 - 2nd challenge completed]
+300B65BA 0084
+
+[Pro - Rider 10 - Level 4 - 3rd challenge completed]
+300B65BD 0084
+
+[Pro - Rider 10 - Level 4 - 4th challenge completed]
+300B65C0 0084
+
+[Pro - Rider 10 - Level 4 - Whole challenge completed]
+300B65A9 0002
+
+[Pro - Rider 10 - Level 5 - 1st challenge completed]
+300B65DE 0084
+
+[Pro - Rider 10 - Level 5 - 2nd challenge completed]
+300B65E1 0084
+
+[Pro - Rider 10 - Level 5 - 3rd challenge completed]
+300B65E4 0084
+
+[Pro - Rider 10 - Level 5 - 4th challenge completed]
+300B65E7 0084
+
+[Pro - Rider 10 - Level 5 - Whole challenge completed]
+300B65D0 0002
+
+[Pro - Rider 10 - Level 6 - 1st challenge completed]
+300B6605 0084
+
+[Pro - Rider 10 - Level 6 - 2nd challenge completed]
+300B6608 0084
+
+[Pro - Rider 10 - Level 6 - 3rd challenge completed]
+300B660B 0084
+
+[Pro - Rider 10 - Level 6 - 4th challenge completed]
+300B660E 0084
+
+[Pro - Rider 10 - Level 6 - Whole challenge completed]
+300B65F7 0002
+
+[Pro - Rider 11 - Level 1 - 1st challenge completed]
+300B6646 0084
+
+[Pro - Rider 11 - Level 1 - 2nd challenge completed]
+300B6649 0084
+
+[Pro - Rider 11 - Level 1 - 3rd challenge completed]
+300B664C 0084
+
+[Pro - Rider 11 - Level 1 - 4th challenge completed]
+300B664F 0084
+
+[Pro - Rider 11 - Level 1 - Whole challenge completed]
+300B6638 0002
+
+[Pro - Rider 11 - Level 2 - 1st challenge completed]
+300B666D 0084
+
+[Pro - Rider 11 - Level 2 - 2nd challenge completed]
+300B6670 0084
+
+[Pro - Rider 11 - Level 2 - 3rd challenge completed]
+300B6673 0084
+
+[Pro - Rider 11 - Level 2 - 4th challenge completed]
+300B6676 0084
+
+[Pro - Rider 11 - Level 2 - Whole challenge completed]
+300B665F 0002
+
+[Pro - Rider 11 - Level 3 - 1st challenge completed]
+300B6694 0084
+
+[Pro - Rider 11 - Level 3 - 2nd challenge completed]
+300B6697 0084
+
+[Pro - Rider 11 - Level 3 - 3rd challenge completed]
+300B669A 0084
+
+[Pro - Rider 11 - Level 3 - 4th challenge completed]
+300B669D 0084
+
+[Pro - Rider 11 - Level 3 - Whole challenge completed]
+300B6686 0002
+
+[Pro - Rider 11 - Level 4 - 1st challenge completed]
+300B66BB 0084
+
+[Pro - Rider 11 - Level 4 - 2nd challenge completed]
+300B66BE 0084
+
+[Pro - Rider 11 - Level 4 - 3rd challenge completed]
+300B66C1 0084
+
+[Pro - Rider 11 - Level 4 - 4th challenge completed]
+300B66C4 0084
+
+[Pro - Rider 11 - Level 4 - Whole challenge completed]
+300B66AD 0002
+
+[Pro - Rider 11 - Level 5 - 1st challenge completed]
+300B66E2 0084
+
+[Pro - Rider 11 - Level 5 - 2nd challenge completed]
+300B66E5 0084
+
+[Pro - Rider 11 - Level 5 - 3rd challenge completed]
+300B66E8 0084
+
+[Pro - Rider 11 - Level 5 - 4th challenge completed]
+300B66EB 0084
+
+[Pro - Rider 11 - Level 5 - Whole challenge completed]
+300B66D4 0002
+
+[Pro - Rider 11 - Level 6 - 1st challenge completed]
+300B6709 0084
+
+[Pro - Rider 11 - Level 6 - 2nd challenge completed]
+300B670C 0084
+
+[Pro - Rider 11 - Level 6 - 3rd challenge completed]
+300B670F 0084
+
+[Pro - Rider 11 - Level 6 - 4th challenge completed]
+300B6712 0084
+
+[Pro - Rider 11 - Level 6 - Whole challenge completed]
+300B66FB 0002
+
+[Pro - Rider 12 - Level 1 - 1st challenge completed]
+300B674A 0084
+
+[Pro - Rider 12 - Level 1 - 2nd challenge completed]
+300B674D 0084
+
+[Pro - Rider 12 - Level 1 - 3rd challenge completed]
+300B6750 0084
+
+[Pro - Rider 12 - Level 1 - 4th challenge completed]
+300B6753 0084
+
+[Pro - Rider 12 - Level 1 - Whole challenge completed]
+300B673C 0002
+
+[Pro - Rider 12 - Level 2 - 1st challenge completed]
+300B6771 0084
+
+[Pro - Rider 12 - Level 2 - 2nd challenge completed]
+300B6774 0084
+
+[Pro - Rider 12 - Level 2 - 3rd challenge completed]
+300B6777 0084
+
+[Pro - Rider 12 - Level 2 - 4th challenge completed]
+300B677A 0084
+
+[Pro - Rider 12 - Level 2 - Whole challenge completed]
+300B6763 0002
+
+[Pro - Rider 12 - Level 3 - 1st challenge completed]
+300B6798 0084
+
+[Pro - Rider 12 - Level 3 - 2nd challenge completed]
+300B679B 0084
+
+[Pro - Rider 12 - Level 3 - 3rd challenge completed]
+300B679E 0084
+
+[Pro - Rider 12 - Level 3 - 4th challenge completed]
+300B67A1 0084
+
+[Pro - Rider 12 - Level 3 - Whole challenge completed]
+300B678A 0002
+
+[Pro - Rider 12 - Level 4 - 1st challenge completed]
+300B67BF 0084
+
+[Pro - Rider 12 - Level 4 - 2nd challenge completed]
+300B67C2 0084
+
+[Pro - Rider 12 - Level 4 - 3rd challenge completed]
+300B67C5 0084
+
+[Pro - Rider 12 - Level 4 - 4th challenge completed]
+300B67C8 0084
+
+[Pro - Rider 12 - Level 4 - Whole challenge completed]
+300B67B1 0002
+
+[Pro - Rider 12 - Level 5 - 1st challenge completed]
+300B67E6 0084
+
+[Pro - Rider 12 - Level 5 - 2nd challenge completed]
+300B67E9 0084
+
+[Pro - Rider 12 - Level 5 - 3rd challenge completed]
+300B67EC 0084
+
+[Pro - Rider 12 - Level 5 - 4th challenge completed]
+300B67EF 0084
+
+[Pro - Rider 12 - Level 5 - Whole challenge completed]
+300B67D8 0002
+
+[Pro - Rider 12 - Level 6 - 1st challenge completed]
+300B680D 0084
+
+[Pro - Rider 12 - Level 6 - 2nd challenge completed]
+300B6810 0084
+
+[Pro - Rider 12 - Level 6 - 3rd challenge completed]
+300B6813 0084
+
+[Pro - Rider 12 - Level 6 - 4th challenge completed]
+300B6816 0084
+
+[Pro - Rider 12 - Level 6 - Whole challenge completed]
+300B67FF 0002
+
+[Pro Tour - Rider 01 - Have Medal - Eastwood]
+300B5CFA 0003
+
+[Pro Tour - Rider 01 - Have Medal - San Jose]
+300B5CFB 0003
+
+[Pro Tour - Rider 01 - Have Medal - Sleepy's Ditch]
+300B5CF9 0003
+
+[Pro Tour - Rider 02 - Have Medal - Eastwood]
+300B5DFE 0003
+
+[Pro Tour - Rider 02 - Have Medal - San Jose]
+300B5DFF 0003
+
+[Pro Tour - Rider 02 - Have Medal - Sleepy's Ditch]
+300B5DFD 0003
+
+[Pro Tour - Rider 03 - Have Medal - Eastwood]
+300B5F02 0003
+
+[Pro Tour - Rider 03 - Have Medal - San Jose]
+300B5F03 0003
+
+[Pro Tour - Rider 03 - Have Medal - Sleepy's Ditch]
+300B5F01 0003
+
+[Pro Tour - Rider 04 - Have Medal - Eastwood]
+300B6006 0003
+
+[Pro Tour - Rider 04 - Have Medal - San Jose]
+300B6007 0003
+
+[Pro Tour - Rider 04 - Have Medal - Sleepy's Ditch]
+300B6005 0003
+
+[Pro Tour - Rider 06 - Have Medal - Eastwood]
+300B620E 0003
+
+[Pro Tour - Rider 06 - Have Medal - San Jose]
+300B620F 0003
+
+[Pro Tour - Rider 06 - Have Medal - Sleepy's Ditch]
+300B620D 0003
+
+[Pro Tour - Rider 07 - Have Medal - Eastwood]
+300B6312 0003
+
+[Pro Tour - Rider 07 - Have Medal - San Jose]
+300B6313 0003
+
+[Pro Tour - Rider 07 - Have Medal - Sleepy's Ditch]
+300B6311 0003
+
+[Pro Tour - Rider 10 - Have Medal - Eastwood]
+300B661E 0003
+
+[Pro Tour - Rider 10 - Have Medal - San Jose]
+300B661F 0003
+
+[Pro Tour - Rider 10 - Have Medal - Sleepy's Ditch]
+300B661D 0003
+
+[Pro Tour - Rider 12 - Have Medal - Eastwood]
+300B6826 0003
+
+[Pro Tour - Rider 12 - Have Medal - San Jose]
+300B6827 0003
+
+[Pro Tour - Rider 12 - Have Medal - Sleepy's Ditch]
+300B6825 0003

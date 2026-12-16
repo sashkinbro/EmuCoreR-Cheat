@@ -1,0 +1,27 @@
+# Dragon Valor (SLPS-02190)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Dragon%20Valor%20%28Japan%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[1st Dragon No Health]
+8008A5FE 0000
+
+[Can't Be Hit (Invincible)]
+D0089A34 FFFF
+80089A34 0000
+D0089BF4 FFFF
+80089BF4 0000
+
+[Invisible (Press Square + Up)]
+D00A2316 8010
+800899BC 00C1
+
+[Jump Higher]
+D00A2316 4000
+800899BC 00EC
+
+[Max Val]
+800A2180 270F
+800A2182 0000

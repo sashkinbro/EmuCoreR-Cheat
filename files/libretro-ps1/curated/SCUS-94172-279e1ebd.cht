@@ -1,0 +1,27 @@
+# NCAA GameBreaker 98 (SCUS-94172)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NCAA%20GameBreaker%2098%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Infinite Time-Outs P1]
+800B174A 0004
+
+[Infinite Time To Choose Play]
+800B1832 0016
+
+[Infinite Time-Outs P2]
+800B1748 0004
+
+[No Time-Outs P1]
+800B174A 0000
+
+[No Time-Outs P2]
+800B1748 0000
+
+[Always 1st Down]
+800B183E 0001
+
+[Always 4th Down]
+800B183E 0004

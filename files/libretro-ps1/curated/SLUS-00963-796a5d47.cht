@@ -1,0 +1,50 @@
+# WCW Mayhem (SLUS-00963)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/WCW%20Mayhem%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Player on left has full Momentum meter]
+800F9D1A 0000
+800F9D1C 0000
+
+[Player on right has full Momentum meter]
+800F9D1A 00FF
+800F9D1C 00FF
+
+[Create Wrestler - Max Aerial]
+D009F738 0002
+80193184 0009
+
+[Create Wrestler - Max Brawling]
+D009F738 0002
+8019AA74 0009
+
+[Create Wrestler - Max Dirtiness]
+D009F738 0002
+8019D2C4 0009
+
+[Create Wrestler - Max Impact]
+D009F738 0002
+8018B894 0009
+
+[Create Wrestler - Max Mat Ability]
+D009F738 0002
+801959D4 0009
+
+[Create Wrestler - Max Quickness]
+D009F738 0002
+80190934 0009
+
+[Create Wrestler - Max Speed]
+D009F738 0002
+8018E0E4 0009
+
+[Create Wrestler - Max Strength]
+D009F738 0002
+80186824 0009
+
+[Create Wrestler - Max Submission]
+D009F738 0002
+80198224 0009

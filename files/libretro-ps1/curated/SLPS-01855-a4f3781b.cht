@@ -1,0 +1,62 @@
+# Armored Core - Master of Arena (SLPS-01855, SLPS-91188)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Armored%20Core%20-%20Master%20of%20Arena%20%28Japan%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Bullet 1000]
+8004549E 03E8
+800454A0 03E8
+800454DC 03E8
+800454DE 03E8
+8004551A 03E8
+8004551C 03E8
+
+[Credit Max]
+8003EA98 E0FF
+8003EA9A 05F5
+
+[Target 1 Max Missiles Locked On]
+D004529A 0001
+3004529A 0007
+
+[Target 2 Max Missiles Locked On]
+D00452CA 0001
+300452CA 0007
+
+[Target 3 Max Missiles Locked On]
+D00452FA 0001
+300452FA 0007
+
+[FCS Effects - Back Weapons Widest Lock on]
+8004552A 03E8
+8004552C 03E8
+80045568 03E8
+8004556A 03E8
+
+[FCS Effects - Hand Weapon (Widest Lock on)]
+800454EC 03E8
+800454EE 03E8
+
+[FCS Effects - Have the Build Overweight Ability]
+3003EB2A 0001
+
+[FCS Effects - Human Plus Activator (Max Level)]
+3003EB28 000F
+
+[FCS Effects - Max Range Back weapons]
+80045522 7FFF
+80045524 7FFF
+8004555E 7FFF
+80045560 7FFF
+
+[FCS Effects - Missle Locks Max / All Weapons Autofire]
+800454F2 0006
+80045530 0106
+8004556E 0106
+
+[FCS Effects - Superfast Lockon]
+800454E8 00FF
+80045528 00FF
+80045564 00FF

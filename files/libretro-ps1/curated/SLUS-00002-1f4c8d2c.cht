@@ -1,0 +1,79 @@
+# NBA Jam - Tournament Edition (SLUS-00002)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/NBA%20Jam%20-%20Tournament%20Edition%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Dunk From Anywhere]
+80030160 00F0
+80030162 1000
+
+[Enable Kita (unused character)]
+D01EE324 AE38
+801EE324 B248
+
+[Enable Sprite Boy (unused character)]
+D01EE324 AE38
+801EE324 B318
+
+[Enable Wright (unused character)]
+D01EE324 AE38
+801EE324 AE6C
+
+[Never Miss A Shot]
+800400CC 1D80
+800400CE 0C00
+80007600 8008
+80007602 3C01
+80007604 CF04
+80007606 8422
+80007608 0004
+8000760A 3042
+8000760C 0004
+8000760E 1040
+80007610 0000
+80007612 0000
+80007614 0001
+80007616 3406
+80007618 D068
+8000761A A026
+8000761C 0000
+8000761E 3406
+80007620 0008
+80007622 03E0
+
+[Press Select+Start For In-Game Reset]
+80018DC4 0900
+
+[Team Ladder Matchup - P1 Championship Game]
+801F3680 0000
+801F3682 0000
+
+[Team Ladder Matchup - P1 NBA Jam Champion]
+801F3680 0001
+801F3682 0000
+
+[Team Ladder Matchup - P2 Championship Game]
+801F3684 0000
+801F3686 0000
+
+[Team Ladder Matchup - P2 NBA Jam Champion]
+801F3684 0001
+801F3686 0000
+
+[Team Ladder Matchup - P3 Championship Game]
+801F3688 0000
+801F368A 0000
+
+[Team Ladder Matchup - P3 NBA Jam Champion]
+801F3688 0001
+801F368A 0000
+
+[Team Ladder Matchup - P4 Championship Game]
+801F368C 0000
+801F368E 0000
+
+[Team Ladder Matchup - P4 NBA Jam Champion]
+801F368C 0001
+801F368E 0000

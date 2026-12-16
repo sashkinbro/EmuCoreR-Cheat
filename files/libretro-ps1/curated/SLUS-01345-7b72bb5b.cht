@@ -1,0 +1,17 @@
+# Triple Play Baseball (SLUS-01345)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Triple%20Play%20Baseball%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Big League Challenge - 1 Out And You Are Out (GS 2.2 Or Higher Needed!)]
+E00600E4 0000
+300600E4 0002
+
+[Big League Challenge - 2 Outs And You Are Out (GS 2.2 Or Higher Needed!)]
+E00600E4 0000
+300600E4 0001
+
+[Big League Challenge - Infinite Outs]
+300600E4 0000

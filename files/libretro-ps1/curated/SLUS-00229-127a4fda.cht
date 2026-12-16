@@ -1,0 +1,193 @@
+# Tokyo Highway Battle (SLUS-00229)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Tokyo%20Highway%20Battle%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[9.999.999 points]
+8006630C 96DF
+3006630C 0098
+
+[Able to start immediately]
+D006AC84 CEA0
+8006AC86 2400
+
+[Advanced breaks]
+D0073148 CC58
+8007314C 0000
+D0073148 CC58
+8007314E 3410
+
+[All parts at Speedshop]
+50000A02 0000
+800662DA FFFF
+
+[Better cars available (Press L1 & L2 & R1 & R2)]
+D0007572 F0FF
+3017D2A4 000B
+
+[Drive through walls]
+D007231C 0005
+8007231E 1000
+D0074328 0014
+8007432A 1000
+
+[Hyper-Acceleration]
+800BD3F8 0000
+
+[Infinite Lap Time (Alt)]
+D0077594 0007
+80077596 1000
+D00775C4 0015
+800775C6 1000
+D0077648 0002
+8007764A 2400
+D00776B4 003E
+800776B6 2400
+D00776DC 0062
+800776DE 2400
+
+[Infinite Money (Alt)]
+8006630C FFFF
+
+[Infinite time]
+80066380 0000
+
+[Laptime 0.00.00 & always first]
+30066378 0000
+
+[Music : off]
+30066355 0000
+
+[Nitrous boost (Press Triangle)]
+D0066708 0010
+800BCFEA 000F
+
+[NTSC-Mode]
+80011200 0000
+80011202 0000
+
+[Only 1 lap to go]
+D0066230 0202
+30066374 0001
+D0066230 0300
+30066374 0002
+D0066230 0301
+30066374 0002
+
+[PAL2NTSC]
+8004A250 0000
+
+[Skip BPS & Jaleco logos]
+D006BBF4 001C
+8006BBF6 2400
+D006BC10 001C
+8006BC12 2400
+
+[Start at lap 2]
+D0066374 0000
+80066374 0101
+
+[Start at lap 3]
+D0066374 0000
+80066374 0202
+
+[Stop CPU drivers]
+D007577C B8BF
+8007577E 2400
+
+[Stop lap & total time]
+D0076724 637C
+8007672A AC80
+
+[Y-Fix]
+8003F724 0000
+
+[Y-Fix 2]
+8003F7A0 0000
+8003F7A2 0000
+
+[Drive Car - No.10 (Press L2 & Up Pad 2)]
+D000759A FEEF
+3017D2A4 0009
+
+[Drive Car - No.11 (Press L2 & Down Pad 2)]
+D000759A FEBF
+3017D2A4 000A
+
+[Drive Car - No.12 (Press R1 & Left Pad 2)]
+D000759A F77F
+3017D2A4 000B
+
+[Drive Car - No.13 (Press R1 & Right Pad 2)]
+D000759A F7DF
+3017D2A4 000C
+
+[Drive Car - No.14 (Press R1 & Up Pad 2)]
+D000759A F7EF
+3017D2A4 000D
+
+[Drive Car - No.15 (Press R1 & Down Pad 2)]
+D000759A F7BF
+3017D2A4 000E
+
+[Drive Car - No.16 (Press R2 & Left Pad 2)]
+D000759A FD7F
+3017D2A4 000F
+
+[Drive Car - No.17 (Press R2 & Right Pad 2)]
+D000759A FDDF
+3017D2A4 0010
+
+[Drive Car - No.18 (Press R2 & Up Pad 2)]
+D000759A FDEF
+3017D2A4 0011
+
+[Drive Car - No.19 (Press R2 & Down Pad 2)]
+D000759A FDBF
+3017D2A4 0012
+
+[Drive Car - No.20 (Press Square & Left Pad 2)]
+D000759A 7F7F
+3017D2A4 0013
+
+[Drive Car - No.21 (Press Square & Right Pad 2)]
+D000759A 7FDF
+3017D2A4 0014
+
+[Drive Car - No.22 (Press Square & Up Pad 2)]
+D000759A 7FEF
+3017D2A4 0015
+
+[Drive Car - No.23 (Press Square & Down Pad 2)]
+D000759A 7FBF
+3017D2A4 0016
+
+[Drive Car - No.24 (Press Circle & Left Pad 2)]
+D000759A DF7F
+3017D2A4 0017
+
+[Drive Car - No.4 (Press L1 & Left Pad 2)]
+D000759A FB7F
+3017D2A4 0003
+
+[Drive Car - No.5 (Press L1 & Right Pad 2)]
+D000759A FBDF
+3017D2A4 0004
+
+[Drive Car - No.6 (Press L1 & Up Pad 2)]
+D000759A FBEF
+3017D2A4 0005
+
+[Drive Car - No.7 (Press L1 & Down Pad 2)]
+D000759A FBBF
+3017D2A4 0006
+
+[Drive Car - No.8 (Press L2 & Left Pad 2)]
+D000759A FE7F
+3017D2A4 0007
+
+[Drive Car - No.9 (Press L2 & Right Pad 2)]
+D000759A FEDF
+3017D2A4 0008

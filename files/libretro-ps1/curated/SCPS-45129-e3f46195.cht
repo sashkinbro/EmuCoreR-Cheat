@@ -1,0 +1,33 @@
+# Bloody Roar - Hyper Beast Duel (SCPS-45129, SLPS-01070, SLPS-91157)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bloody%20Roar%20-%20Hyper%20Beast%20Duel%20%28Japan%2C%20Asia%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Fake Maximum Beast P1]
+801B2D8C 3BFF
+
+[Fake Maximum Beast P2]
+801B2DDA 3BFF
+
+[Open Bonus Options & Art Gallery]
+801B57B0 FFFF
+
+[Slow Motion]
+801A1408 6308
+
+[Quick Select - P1 Infinite Health, Beast, And Rave]
+301B5798 0003
+
+[Quick Select - P1 Infinite Health, Beast, Rave, And Big Arm Mode]
+301B5798 0013
+
+[Quick Select - P2 Can't Move]
+801E6E3A 0197
+
+[Quick Select - P2 Infinite Health, Beast, And Rave]
+301B5799 0003
+
+[Quick Select - P2 Infinite Health, Beast, Rave, And Big Arm Mode]
+301B5799 0013

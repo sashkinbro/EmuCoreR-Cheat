@@ -1,0 +1,57 @@
+# BattleTanx - Global Assault (SLUS-01044)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/BattleTanx%20-%20Global%20Assault%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Bigger Guns]
+300AED52 0005
+
+[Enable Back Fire Cheat]
+300AED59 0005
+
+[Enable All Tanks Cheat]
+300AED4B 0005
+
+[Enable All Weapons Cheat]
+300AED49 0005
+
+[Enable Armored Buddies Cheat]
+300AED57 0005
+
+[Enable Fast Tanks Cheat]
+300AED50 0005
+
+[Enable Free Amo Cheat]
+300AED4A 0005
+
+[Enable Infinite Health Cheat]
+300AED48 0005
+
+[Enable Lazer Guns Cheat]
+300AED54 0005
+
+[Enable Level Select]
+300A60D8 0005
+
+[Enable Lots of Tank Bucks Cheat]
+300AED4C 0005
+
+[Enable Random Stars Cheat]
+300AED55 0005
+
+[Enable Rapid Fire Cheat]
+300AED53 0005
+
+[Enable Stronger Buddies Cheat]
+300AED58 0005
+
+[Enable Thick Armor Cheat]
+300AED51 0005
+
+[Enable Thing Armor Cheat]
+300AED56 0005
+
+[Unlock Shredder Tank]
+300AED4F 0005

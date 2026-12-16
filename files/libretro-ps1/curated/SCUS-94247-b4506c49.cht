@@ -1,0 +1,24 @@
+# Rally Cross 2 (SCUS-94247)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Rally%20Cross%202%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[In Race Camera Modifier]
+D00605F0 0044
+30059BA0 0000
+D00605F0 0041
+30059BA0 0001
+D00605F0 0048
+30059BA0 0002
+D00605F0 0042
+30059BA0 0003
+D00605F0 0045
+30059BA0 0004
+D00605F0 004A
+30059BA0 0007
+D00605F0 004C
+30059BA0 0005
+D00605F0 0043
+30059BA0 0006

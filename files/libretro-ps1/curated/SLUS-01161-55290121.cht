@@ -1,0 +1,211 @@
+# Driver 2 (SLUS-01161)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Driver%202%20%28USA%29%20%28Disc%201%29%20%28Rev%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+# The source lists these codes for the Rev 1 disc.
+
+[Car Damage Always 0 (Your Car)]
+8005B84A A622
+
+[Chicago - Mission Select / 'Caine's Compound' / (No.07)]
+300AA6A0 0007
+
+[Chicago - Mission Select / 'Chase The Intruder' / (No.06)]
+300AA6A0 0006
+
+[Chicago - Mission Select / 'Chase The Witness' / (No.02)]
+300AA6A0 0002
+
+[Chicago - Mission Select / 'Escape To The Safe House' / (No.05)]
+300AA6A0 0005
+
+[Mission Select / 'Leaving Chicago' / (No.08)]
+300AA6A0 0009
+
+[Chicago - Mission Select / 'Surveillance Tip Off' / (No.01)]
+300AA6A0 0001
+
+[Chicago - Mission Select / 'Tailing The Drop' / (No.04)]
+300AA6A0 0004
+
+[Chicago - Mission Select / 'Train Pursuit' / (No.03)]
+300AA6A0 0003
+
+[Disc 1: Chicago - Turbo Boost / 'Caine's Compound' / (Mission No.07) (Press L1+X)]
+D00D9382 BBFF
+800D18A0 3A98
+D00D9382 BBFF
+800D1B3C 3A98
+
+[Disc 1: Chicago - Turbo Boost / 'Chase The Intruder' / (Mission No.06) (Press L1+X)]
+D00D9382 BBFF
+800D1B3C 3A98
+D00D9382 BBFF
+800D1DD8 3A98
+
+[Disc 1: Chicago - Turbo Boost / 'Chase The witness' / (Mission No.02) (Press L1+X)]
+D00D9382 BBFF
+800D1604 3A98
+
+[Disc 1: Chicago - Turbo-Boost / 'Surveillance Tip Off' / (Mission No.01) (Press L1+X)]
+D00D9382 BBFF
+800D1B3C 3A98
+
+[Disc 1: Havana - Turbo Boost / 'Find The Clue' / (Mission No.12) (Press L1+X)]
+D00D9382 BBFF
+800D2074 3A98
+
+[Disc 1: Havana - Turbo Boost / 'Pursue Jericho' / (Mission No.17) (Press L1+X)]
+D00D9382 BBFF
+800D1B3C 3A98
+D00D9382 BBFF
+800D1DD8 3A98
+D00D9382 BBFF
+800D2074 3A98
+D00D9382 BBFF
+800D25AC 3A98
+
+[Disc 2: Las Vegas - Turbo Boost / 'Bank job' / (Mission No.23) (Press L1+X)]
+D00D9382 BBFF
+800D1604 3A98
+D00D9382 BBFF
+800D1B3C 3A98
+
+[Disc 2: Las Vegas - Turbo Boost / 'Car bomb getaway' / (Mission No.22) (Press L1+X)]
+D00D9382 BBFF
+800D2074 3A98
+D00D9382 BBFF
+800D2310 3A98
+D00D9382 BBFF
+800D3554 3A98
+
+[Disc 2: Las Vegas - Turbo Boost / 'Destroy the yard' / (Mission No.28) (Press L1+X)]
+D00D9382 BBFF
+800D2074 3A98
+D00D9382 BBFF
+800D25AC 3A98
+D00D9382 BBFF
+800D2AE4 3A98
+D00D9382 BBFF
+800D32B8 3A98
+
+[Disc 2: Las Vegas - Turbo Boost / 'Steal the keys' / (Mission No.26) (Press L1+X)]
+D00D9382 BBFF
+800D18A0 3A98
+
+[Disc 2: Rio - Turbo Boost / 'Bus Crush' / (Mission No.29) (Press L1+X)]
+D00D9382 BBFF
+800D1B3C 3A98
+D00D9382 BBFF
+800D2074 3A98
+D00D9382 BBFF
+800D25AC 3A98
+D00D9382 BBFF
+800D3A8C 3A98
+
+[Disc 2: Rio - Turbo Boost / 'Caine's Cash' / (Mission No.31) (Press L1+X)]
+D00D9382 BBFF
+800D1604 3A98
+D00D9382 BBFF
+800D1DD8 3A98
+
+[Disc 2: Rio - Turbo Boost / 'Lenny Escaping' / (Mission No.36) (Press L1+X)]
+D00D9382 BBFF
+800D1B3C 3A98
+D00D9382 BBFF
+800D3A8C 3A98
+
+[Disc 2: Rio - Turbo Boost / 'Steal The Cop Car' / (Mission No.30) (Press L1+X)]
+D00D9382 BBFF
+800D1604 3A98
+D00D9382 BBFF
+800D3A8C 3A98
+
+[Havana - Mission Select / 'Escape The Brazilians' / (No.18)]
+300AA6A0 0014
+
+[Havana - Mission Select / 'Escape To The Ferry' / (No.13)]
+300AA6A0 000F
+
+[Havana - Mission Select / 'Find The Clue' / (No.12)]
+300AA6A0 000E
+
+[Havana - Mission Select / 'Follow Up The Lead' / (No.09)]
+300AA6A0 000A
+
+[Havana - Mission Select / 'Hijack The Truck' / (No.10)]
+300AA6A0 000B
+
+[Havana - Mission Select / 'Pursue Jericho' / (No.17)]
+300AA6A0 0013
+
+[Havana - Mission Select / 'Stop The Truck' / (No.11)]
+300AA6A0 000D
+
+[Havana - Mission Select / 'Tail Jericho' / (No.16)]
+300AA6A0 0012
+
+[Havana - Mission Select / 'To The Docks' / (No.14)]
+300AA6A0 0010
+
+[Havana - Misson Select / 'Back To Jones' / (No.15)]
+300AA6A0 0011
+
+[Las Vegas - Mission Select / 'Bank Job' / (No.23)]
+300AA6A0 0019
+
+[Las Vegas - Mission Select / 'Beat The Train' / (No.20)]
+300AA6A0 0016
+
+[Las Vegas - Mission Select / 'C4 Deal' / (No.27)]
+300AA6A0 001D
+
+[Las Vegas - Mission Select / 'Car Bomb Getaway' / (No.22)]
+300AA6A0 0018
+
+[Las Vegas - Mission Select / 'Car Bomb' / (No.21)]
+300AA6A0 0017
+
+[Las Vegas - Mission Select / 'Casino Getaway' / (No.19)]
+300AA6A0 0015
+
+[Las Vegas - Mission Select / 'Destroy The Yard' / (No.28)]
+300AA6A0 001E
+
+[Las Vegas - Mission Select / 'Stake Out' / (No.25)]
+300AA6A0 001B
+
+[Las Vegas - Mission Select / 'Steal The Ambulance' / (No.24)]
+300AA6A0 001A
+
+[Las Vegas - Mission Select / 'Steal The Keys' / (No.26)]
+300AA6A0 001C
+
+[Rio - Mission Select / 'Boat Jump' / (No.33)]
+300AA6A0 0023
+
+[Rio - Mission Select / 'Bus Crush' / (No.29)]
+300AA6A0 001F
+
+[Rio - Mission Select / 'Caine's Cash' / (No.31)]
+300AA6A0 0021
+
+[Rio - Mission Select / 'Chase The Gun Man' / (No.35)]
+300AA6A0 0026
+
+[Rio - Mission Select / 'Jones In Trouble' / (No.34)]
+300AA6A0 0025
+
+[Rio - Mission Select / 'Lenny Escaping' / (No.36)]
+300AA6A0 0027
+
+[Rio - Mission Select / 'Lenny Gets Caught' / (No.37)]
+300AA6A0 0028
+
+[Rio - Mission Select / 'Save Jones' / (No.32)]
+300AA6A0 0022
+
+[Rio - Mission Select / 'Steal The Cop Car' / (No.30)]
+300AA6A0 0020

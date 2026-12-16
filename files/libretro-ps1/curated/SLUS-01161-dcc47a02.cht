@@ -1,0 +1,281 @@
+# Driver 2 (SLUS-01161)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Driver%202%20%28USA%29%20%28Disc%201%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Able To Get In Cop Cars]
+D0071E54 2021
+80071E5A 2400
+
+[Able To Leave Any Car While Being Chased (Including Cop Cars)]
+D005589C 000A
+8005589E 1000
+
+[Always No Felony]
+D004C270 92B0
+8004C27A A4A0
+D004C888 92B0
+8004C892 A4A0
+
+[Disco Car]
+D00D9881 0000
+100D14F0 0001
+E00D14F0 0006
+300D14F0 0000
+
+[Display Debug Coordinates]
+800AA758 0001
+
+[Enable all cities in cutscenes menu, and take a ride]
+800AA0F8 0001
+
+[Game is always paused]
+800AA194 0001
+800AA3BC 0001
+800AA518 0001
+800AA51C 0001
+
+[Infinite Health]
+D001CDA8 0009
+8001CDAA 1043
+
+[Infinite Health & Other Cars Die In 1-Hit]
+D001CDA8 0009
+8001CDAA 1043
+D001CDBC 0003
+8001CDBE 1000
+
+[Infinite Time]
+800D77B4 A8C8
+800D77B6 0112
+800DA490 A8C8
+800DA492 0112
+
+[L1+Left: Vehicle Collision Off (Everything)/Tanner Collision Off (Walls/Objects) L1+Right: Vehicle Collision On (Everything)/Tanner Collsion On (Walls/Objects)]
+D00D9382 FB7F
+300AA68B 0001
+D00D9382 FBDF
+300AA68B 0000
+
+[L1+R1 Flip Car]
+D00E5D9A F3FF
+800D0F4A 0100
+
+[L2+R2 Levitate]
+D00E5D9A FCFF
+800D0F42 0003
+
+[Never lose hubcaps]
+800C8FC8 0001
+800C8FCC 0001
+800C8FD0 0001
+800C8FD8 0001
+
+[Never Lose Hubcaps (Alt)]
+800C9508 0001
+800C950C 0001
+800C9510 0001
+800C9514 0001
+
+[Player 1 Car Color Modifier]
+D00D9382 FEEF
+800D14F0 0000
+D00D9382 FE7F
+800D14F0 0001
+D00D9382 FEBF
+800D14F0 0002
+D00D9382 FEDF
+800D14F0 0003
+D00D9382 F3FF
+800D14F0 0004
+D00D9382 FCFF
+800D14F0 0005
+
+[Player 2 Car Color Modifier]
+D00D93A4 FEEF
+800D178C 0000
+D00D93A4 FE7F
+800D178C 0001
+D00D93A4 FEBF
+800D178C 0002
+D00D93A4 FEDF
+800D178C 0003
+D00D93A4 F3FF
+800D178C 0004
+D00D93A4 FCFF
+800D178C 0005
+
+[Press L1+R1+L2+R2 To Instantly Complete Mission]
+D00AA674 000F
+800AA194 0001
+D00AA674 000F
+800AAA6C 0004
+
+[Press R1+Left For HUD/Map Off; R1+Right For HUD/Map On]
+D00D9382 F77F
+800AA2E0 0001
+D00D9382 F7DF
+800AA2E0 0000
+
+[Press R1+Up For Traffic Off; R1+Down For Traffic On]
+D00D9382 F7EF
+800AACA0 0000
+D00D9382 F7BF
+800AACA0 000E
+
+[Press R1+X For Moonjump (Player 1)]
+D00D9382 B7FF
+800D1488 FF00
+
+[Press R1+X For Moonjump (Player 2)]
+D00D93A4 B7FF
+800D1724 FF00
+
+[Press Triangle For Slow Motion (Outside of Vehicle)]
+8007187A 0000
+
+[Skip All BS Intro Screens/FMVs]
+D005B170 1289
+8005B160 0006
+D005B170 1289
+8005B162 1000
+
+[Stop Traffic]
+D0053D88 5A1F
+80053D8A 2400
+
+[Unlock All Cities]
+D01C1308 F809
+801C130C 0000
+
+[Walk Thru Walls]
+D00639FC 0028
+800639FE 1000
+D006F244 0003
+8006F246 1000
+D001D868 0249
+8001D86A 1000
+
+[X+L1 East Turbo]
+D00E5D9A BBFF
+800D0F3E 001E
+
+[X+L2 West Turbo]
+D00E5D9A BEFF
+800D0F3E FFE1
+
+[X+R1 North Turbo]
+D00E5D9A B7FF
+800D0F46 001E
+
+[X+R2 South Turbo]
+D00E5D9A BDFF
+800D0F46 FFE1
+
+[Driving Games-Quick Chase & Survival - Allow Selection Of Rio]
+D01C81C0 0300
+801C81C0 0103
+
+[Driving Games-Quick Chase & Survival - Allow Selection Of Vegas]
+D01C8184 0300
+801C8184 0103
+
+[Driving Games-Quick Getaway, Gate Racing, Trailblazer & Checkpoint - Allow Selection Of Rio]
+D01C7DF8 0300
+801C7DF8 0103
+
+[Driving Games-Quick Getaway, Gate Racing, Trailblazer & Checkpoint - Allow Selection Of Vegas]
+D01C7DBC 0300
+801C7DBC 0103
+
+[Multi-Player Cops 'n' Robbers, Checkpoint & Capture The Flag - Allow Selection Of Rio]
+D01C8EFC 0300
+801C8EFC 0103
+
+[Multi-Player Cops 'n' Robbers, Checkpoint & Capture The Flag - Allow Selection Of Vegas]
+D01C8EC0 0300
+801C8EC0 0103
+
+[Multi-Player Cops 'n' Robbers, Checkpoint & Capture The Flag - Clean Screen (Full Screen)]
+800AAB00 0000
+
+[Multi-Player Cops 'n' Robbers, Checkpoint & Capture The Flag - Hydraulics (Starting Car Only)]
+800D0F24 0256
+
+[Multi-Player Cops 'n' Robbers, Checkpoint & Capture The Flag - Immunity Cheat Enabled]
+800AA1C4 0001
+
+[Multi-Player Cops 'n' Robbers, Checkpoint & Capture The Flag - Invincibility Cheat Enabled]
+800AA1C0 0001
+
+[Multi-Player Cops 'n' Robbers, Checkpoint & Capture The Flag - Never Lose Hubcaps]
+50000404 0000
+800C8FC8 0001
+
+[Multi-Player Cops 'n' Robbers, Checkpoint & Capture The Flag - Ultimate Levitation Code]
+D0056894 1903
+8005689C 1D80
+D0056894 1903
+8005689E 0C00
+80007600 FFFF
+80007602 2403
+80007604 000B
+80007606 3C01
+80007608 A674
+8000760A 8C21
+8000760C 0004
+8000760E 8CC2
+80007610 000C
+80007612 3021
+80007614 000C
+80007616 2404
+80007618 000D
+8000761A 1020
+8000761E 2400
+80007620 0007
+80007622 1024
+80007624 0008
+80007626 3024
+80007628 0003
+8000762A 1480
+8000762C 5026
+8000762E 0069
+80007630 0007
+80007632 1540
+80007634 0001
+80007636 340A
+80007638 0005
+8000763A 1140
+8000763E 2400
+80007640 0002
+80007642 1069
+80007644 0300
+80007646 2442
+80007648 0300
+8000764A 2442
+8000764C 0004
+8000764E ACC2
+80007650 0008
+80007652 03E0
+80007656 2400
+
+[Multi-Player Cops 'n' Robbers, Checkpoint & Capture The Flag - Yellow Burn Out Smoke]
+800BF5BC 00FF
+
+[Multi-Player Take A Ride - Allow Selection Of Rio]
+D01CAD3C 0300
+801CAD3C 0103
+
+[Multi-Player Take A Ride - Allow Selection Of Vegas]
+D01CAD00 0300
+801CAD00 0103
+
+[Take A Ride - Allow Selection Of Rio]
+D01C6ED8 0300
+801C6ED8 0103
+
+[Take A Ride - Allow Selection Of Vegas]
+D01C6E9C 0300
+801C6E9C 0103

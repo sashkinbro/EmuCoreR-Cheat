@@ -1,0 +1,37 @@
+# C-12 - Final Resistance (SCUS-94666)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/C-12%20-%20Final%20Resistance%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[One Hit Kills]
+80032AA6 1000
+
+[Pick Up Weapons on Sight]
+800994BA 1400
+
+[Walk through Walls/Obstacles]
+8002D16E 1000
+8002D13E 1000
+
+[Gun Modifications - AG 35/Infinite Ammo/255 Grenades]
+800F38EC 03E7
+800F38EE 00FF
+800F38FC 0001
+800F38FE FFFF
+
+[Gun Modifications - Ion Cannon/Infinite Ammo/255]
+800F38F4 00FF
+800F3938 0001
+800F393A FFFF
+
+[Gun Modifications - RV-40 Rocket Launcher/Infinite Ammo/255 Rockets]
+800F38F0 00FF
+800F3940 0001
+800F3942 FFFF
+
+[Gun Modifications - XK-50/Infinite Ammo/255]
+800F38F2 00FF
+800F393C 0001
+800F393E FFFF

@@ -1,0 +1,159 @@
+# Crime Killer (SLUS-00576)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Crime%20Killer%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[206,656 minutes of playtime in 2p mode]
+800D6B38 0005
+
+[Cult Moves - Infinite Ammo]
+801A053C 00FF
+
+[Cult Moves - Infinite Shields]
+801A0540 00FF
+
+[Cult Moves - More Time]
+8019F702 0000
+8019F704 0000
+
+[Family - Infinite Ammo]
+801A8EFC 00FF
+
+[Family - Infinite Shields]
+801A8F00 00FF
+
+[Family - More Time]
+801A80DC 0000
+801A80E0 0000
+
+[Freeway Racers - Infinite Ammo]
+801555EC 00FF
+
+[Freeway Racers - Infinite Shields]
+801555F0 00FF
+
+[Freeway Racers - More Time]
+8015486E 0000
+80154870 0000
+
+[Hitting The Streets - Infinite Ammo]
+8015AB0C 00FF
+
+[Hitting The Streets - Infinite Shields]
+8015AB10 00FF
+
+[Hitting The Streets - More Time]
+80159D62 0000
+80159D64 0000
+
+[M.E. - Infinite Ammo]
+801AC064 00FF
+
+[M.E. - Infinite Shields]
+801AC068 00FF
+
+[M.E. - More Time]
+801AB1F6 0000
+801AB1F8 0000
+
+[Police Hijack - Infinite Ammo]
+8019DAEC 00FF
+
+[Police Hijack - Infinite Shields]
+8019DAF0 00FF
+
+[Police Hijack - More Time]
+8019CCFE 0000
+8019CD00 0000
+
+[Rapid Response - Infinite Ammo]
+8019CE4C 00FF
+
+[Rapid Response - Infinite Shields]
+8019CE50 00FF
+
+[Rapid Response - More Time]
+8019C06A 0000
+8019C06C 0000
+
+[Revelation - Infinite Ammo]
+801A4E2C 00FF
+
+[Revelation - Infinite Shields]
+801A4E30 00FF
+
+[Revelation - More Time]
+801A3FC6 0000
+801A3FC8 0000
+
+[Static - Infinite Ammo]
+801A7A3C 00FF
+
+[Static - Infinite Shields]
+801A7A40 00FF
+
+[Static - More Time]
+801A6B8A 0000
+801A6B8C 0000
+
+[Suburbia - Infinite Ammo]
+8017C284 00FF
+
+[Suburbia - Infinite Shields]
+8017C288 00FF
+
+[Suburbia - More Time]
+8017B4D2 0000
+8017B4D4 0000
+
+[The Break In - Infinite Ammo]
+801AA784 00FF
+
+[The Break In - Infinite Shields]
+801AA788 00FF
+
+[The Break In - More Time]
+801A991A 0000
+801A991C 0000
+
+[The Deadline - Infinite Ammo]
+801A2E04 00FF
+
+[The Deadline - Infinite Shields]
+801A2E08 00FF
+
+[The Deadline - More Time]
+801A2062 0000
+801A2064 0000
+
+[The Kidnap - Infinite Ammo]
+801ABED4 00FF
+
+[The Kidnap - Infinite Shields]
+801ABED8 00FF
+
+[The Kidnap - More Time]
+801AB0AA 0000
+801AB0AC 0000
+
+[The Rescue - Infinite Ammo]
+8019A33C 00FF
+
+[The Rescue - Infinite Shields]
+8019A340 00FF
+
+[The Rescue - More Time]
+801994EE 0000
+801994F0 0000
+
+[Use of Force - Infinite Ammo]
+801A14BC 00FF
+
+[Use of Force - Infinite Shields]
+801A14C0 00FF
+
+[Use of Force - More Time]
+801A06E6 0000
+801A06E8 0000

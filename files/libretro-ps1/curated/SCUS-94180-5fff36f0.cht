@@ -1,0 +1,33 @@
+# Bushido Blade (SCUS-94180)
+# Source: https://github.com/libretro/libretro-database/blob/106034e10c8962575bd5522023f14ac5d5db412f/cht/Sony%20-%20PlayStation/Bushido%20Blade%20%28USA%29%20%28GameShark%29.cht
+# Authors: libretro-database contributors, GameHacking.org code contributors
+# License: CC-BY-SA-4.0; see LICENSES/CC-BY-SA-4.0.txt.
+# Adaptation: retain complete novel blocks; omit incomplete, unsupported and already cataloged blocks.
+# Code addresses, values and line order are unchanged.
+
+[Automatic Win]
+8013D636 0001
+8013D524 0005
+
+[Hold L2 Heart Attack Button]
+D013D1D8 0001
+8013D524 0005
+
+[P1 Never Dies]
+8004D534 0078
+8004D536 0C00
+8004D538 102A
+8004D53A 0131
+800001E0 0002
+800001E2 1440
+800001E6 2400
+800001E8 35B7
+800001EA 0801
+800001EE 2400
+800001F0 0008
+800001F2 03E0
+800001F4 006E
+800001F6 8622
+
+[Stop Continue Timer]
+800A10BC 0116

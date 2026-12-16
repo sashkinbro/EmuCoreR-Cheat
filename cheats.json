@@ -3961,7 +3961,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Infinite Ammo P1, Always Healthy P1, Infinite Lives P1",
+      "description": "Infinite Ammo P1, Always Healthy P1, Infinite Lives P1. Source list: Area 51 (USA) (GameShark).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Area%2051%20%28USA%29%20%28GameShark%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Area%2051%20%28USA%29%20%28GameShark%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -4001,7 +4001,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Infinite Ammo P1, Always Healthy P1, Infinite Lives P1",
+      "description": "Infinite Ammo P1, Always Healthy P1, Infinite Lives P1. Source list: Area 51 (World) (GameShark).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Area%2051%20%28World%29%20%28GameShark%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Area%2051%20%28World%29%20%28GameShark%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -14002,7 +14002,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Widescreen 16-9",
+      "description": "Widescreen 16-9. Source list: Colin McRae Rally 2.0 (Europe).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Colin%20McRae%20Rally%202.0%20%28Europe%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Colin%20McRae%20Rally%202.0%20%28Europe%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -14019,7 +14019,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Widescreen 16-9",
+      "description": "Widescreen 16-9. Source list: Colin McRae Rally 2.0 (USA).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Colin%20McRae%20Rally%202.0%20%28USA%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Colin%20McRae%20Rally%202.0%20%28USA%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -22958,7 +22958,7 @@
       "authors": [
         "DuckStation CHTDB contributors / original code authors"
       ],
-      "description": "Car Park Test\\No Damage, Car Park Test\\Infinite Time, Car Park Test\\Have Burnout Complete",
+      "description": "Car Park Test\\No Damage, Car Park Test\\Infinite Time, Car Park Test\\Have Burnout Complete. For the standard release of this serial.",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00842.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00842.cht",
       "sourceName": "DuckStation Community Cheat Database",
@@ -22974,7 +22974,7 @@
       "authors": [
         "DuckStation CHTDB contributors / original code authors"
       ],
-      "description": "Car Park Test\\No Damage, Car Park Test\\Infinite Time, Car Park Test\\Have Burnout Complete",
+      "description": "Car Park Test\\No Damage, Car Park Test\\Infinite Time, Car Park Test\\Have Burnout Complete. For the disc revision DuckStation identifies by hash D6FC4D94075D2BCE.",
       "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00842_D6FC4D94075D2BCE.cht",
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLUS-00842_D6FC4D94075D2BCE.cht",
       "sourceName": "DuckStation Community Cheat Database",
@@ -32278,7 +32278,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "60 FPS",
+      "description": "60 FPS. For NTSC-U 1.0 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo/60%20FPS/NTSC-U%201.0.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo/60%20FPS/NTSC-U%201.0.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32294,7 +32294,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "60 FPS",
+      "description": "60 FPS. For NTSC-U 1.1 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo/60%20FPS/NTSC-U%201.1.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo/60%20FPS/NTSC-U%201.1.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32441,7 +32441,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "16:9 Widescreen",
+      "description": "16:9 Widescreen. For NTSC-U 1.1 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/16x9%20Widescreen/NTSC-U%201.1.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/16x9%20Widescreen/NTSC-U%201.1.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32458,7 +32458,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "16:9 Widescreen",
+      "description": "16:9 Widescreen. For NTSC-U 1.2 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/16x9%20Widescreen/NTSC-U%201.2.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/16x9%20Widescreen/NTSC-U%201.2.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32475,7 +32475,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "21:9 Widescreen",
+      "description": "21:9 Widescreen. For NTSC-U 1.1 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/21x9%20Widescreen/NTSC-U%201.1.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/21x9%20Widescreen/NTSC-U%201.1.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32492,7 +32492,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "21:9 Widescreen",
+      "description": "21:9 Widescreen. For NTSC-U 1.2 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/21x9%20Widescreen/NTSC-U%201.2.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/21x9%20Widescreen/NTSC-U%201.2.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32509,7 +32509,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "60 FPS",
+      "description": "60 FPS. For NTSC-U 1.1 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/60%20FPS/NTSC-U%201.1.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/60%20FPS/NTSC-U%201.1.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32526,7 +32526,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "60 FPS",
+      "description": "60 FPS. For NTSC-U 1.2 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/60%20FPS/NTSC-U%201.2.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/60%20FPS/NTSC-U%201.2.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32560,7 +32560,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "R3 to switch BGM in race",
+      "description": "R3 to switch BGM in race. For NTSC-U 1.1 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/BGM%20switch/NTSC-U%201.1.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/BGM%20switch/NTSC-U%201.1.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32577,7 +32577,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "R3 to switch BGM in race",
+      "description": "R3 to switch BGM in race. For NTSC-U 1.2 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/BGM%20switch/NTSC-U%201.2.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/BGM%20switch/NTSC-U%201.2.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32594,7 +32594,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "Fixed Apricot Hill and added AR Mini to Event Generator",
+      "description": "Fixed Apricot Hill and added AR Mini to Event Generator. For NTSC-U 1.1 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/Fixed%20event%20generator/NTSC-U%201.1.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/Fixed%20event%20generator/NTSC-U%201.1.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32611,7 +32611,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "Fixed Apricot Hill and added AR Mini to Event Generator",
+      "description": "Fixed Apricot Hill and added AR Mini to Event Generator. For NTSC-U 1.2 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/Fixed%20event%20generator/NTSC-U%201.2.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/Fixed%20event%20generator/NTSC-U%201.2.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32645,7 +32645,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "Slightly higher draw distance",
+      "description": "Slightly higher draw distance. For NTSC-U 1.1 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/Higher%20draw%20distance/NTSC-U%201.1.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/Higher%20draw%20distance/NTSC-U%201.1.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32662,7 +32662,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "Slightly higher draw distance",
+      "description": "Slightly higher draw distance. For NTSC-U 1.2 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/Higher%20draw%20distance/NTSC-U%201.2.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/Higher%20draw%20distance/NTSC-U%201.2.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32679,7 +32679,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "L3 to toggle Mirror (tap) and HUD (hold)",
+      "description": "L3 to toggle Mirror (tap) and HUD (hold). For NTSC-U 1.1 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/HUD%20toggle/NTSC-U%201.1.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/HUD%20toggle/NTSC-U%201.1.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32696,7 +32696,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "L3 to toggle Mirror (tap) and HUD (hold)",
+      "description": "L3 to toggle Mirror (tap) and HUD (hold). For NTSC-U 1.2 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/HUD%20toggle/NTSC-U%201.2.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/HUD%20toggle/NTSC-U%201.2.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32713,7 +32713,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "Metric units",
+      "description": "Metric units. For NTSC-U 1.1 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/Metric%20units/NTSC-U%201.1.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/Metric%20units/NTSC-U%201.1.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32730,7 +32730,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "Metric units",
+      "description": "Metric units. For NTSC-U 1.2 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/Metric%20units/NTSC-U%201.2.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/Metric%20units/NTSC-U%201.2.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32764,7 +32764,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "True Endurance tweak",
+      "description": "True Endurance tweak. For NTSC-U 1.1 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/True%20Endurance/NTSC-U%201.1.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/True%20Endurance/NTSC-U%201.1.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32781,7 +32781,7 @@
       "authors": [
         "CookiePLMonster and the credited code authors"
       ],
-      "description": "True Endurance tweak",
+      "description": "True Endurance tweak. For NTSC-U 1.2 only.",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/cookieplmonster-ps1/PS1/Gran%20Turismo%202/True%20Endurance/NTSC-U%201.2.cht",
       "sourceUrl": "https://github.com/CookiePLMonster/Console-Cheat-Codes/blob/f55aa8db8e6c79a2af6a9dd216b46635fc7324b5/PS1/Gran%20Turismo%202/True%20Endurance/NTSC-U%201.2.cht",
       "sourceName": "CookiePLMonster Console Cheat Codes",
@@ -32795,7 +32795,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Widescreen 16-9",
+      "description": "Widescreen 16-9. Source list: Gran Turismo 2 USA (v1.0).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Gran%20Turismo%202%20USA%20%28v1.0%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Gran%20Turismo%202%20USA%20%28v1.0%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -32809,7 +32809,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Widescreen 16-9",
+      "description": "Widescreen 16-9. Source list: Gran Turismo 2 USA (v1.1).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Gran%20Turismo%202%20USA%20%28v1.1%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Gran%20Turismo%202%20USA%20%28v1.1%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -32823,7 +32823,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Widescreen 16-9",
+      "description": "Widescreen 16-9. Source list: Gran Turismo 2 USA (v1.2).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Gran%20Turismo%202%20USA%20%28v1.2%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Gran%20Turismo%202%20USA%20%28v1.2%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -83493,7 +83493,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Press L1+L2+R1+R2 To Make All Activated Enemies Disappear",
+      "description": "Press L1+L2+R1+R2 To Make All Activated Enemies Disappear. Source list: Tomb Raider III - Adventures of Lara Croft (World) (GameShark).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20%28World%29%20%28GameShark%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20%28World%29%20%28GameShark%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -83517,7 +83517,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Press L1+L2+R1+R2 To Make All Activated Enemies Disappear",
+      "description": "Press L1+L2+R1+R2 To Make All Activated Enemies Disappear. Source list: Tomb Raider III - Adventures of Lara Croft (World) (GameShark) (diff).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20%28World%29%20%28GameShark%29%20%28diff%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Tomb%20Raider%20III%20-%20Adventures%20of%20Lara%20Croft%20%28World%29%20%28GameShark%29%20%28diff%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -86750,7 +86750,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Technique 1 Learned, Technique 2 Learned, Technique 3 Learned",
+      "description": "Technique 1 Learned, Technique 2 Learned, Technique 3 Learned. Source list: Vandal Hearts II (USA, Europe) (GameShark) (diff).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Vandal%20Hearts%20II%20%28USA%2C%20Europe%29%20%28GameShark%29%20%28diff%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Vandal%20Hearts%20II%20%28USA%2C%20Europe%29%20%28GameShark%29%20%28diff%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -86769,7 +86769,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Technique 1 Learned, Technique 2 Learned, Technique 3 Learned",
+      "description": "Technique 1 Learned, Technique 2 Learned, Technique 3 Learned. Source list: Vandal Hearts II (USA, Europe) (GameShark) (diff2).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Vandal%20Hearts%20II%20%28USA%2C%20Europe%29%20%28GameShark%29%20%28diff2%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Vandal%20Hearts%20II%20%28USA%2C%20Europe%29%20%28GameShark%29%20%28diff2%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
@@ -86788,7 +86788,7 @@
       "authors": [
         "libretro-database contributors"
       ],
-      "description": "Technique 1 Learned, Technique 2 Learned, Technique 3 Learned",
+      "description": "Technique 1 Learned, Technique 2 Learned, Technique 3 Learned. Source list: Vandal Hearts II (USA, Europe) (GameShark) (diff3).",
       "downloadUrl": "https://raw.githubusercontent.com/sashkinbro/EmuCoreR-Cheat/main/files/libretro-ps1/cht/Sony%20-%20PlayStation/Vandal%20Hearts%20II%20%28USA%2C%20Europe%29%20%28GameShark%29%20%28diff3%29.cht",
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Vandal%20Hearts%20II%20%28USA%2C%20Europe%29%20%28GameShark%29%20%28diff3%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",

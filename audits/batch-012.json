@@ -1,0 +1,1878 @@
+{
+  "batchId": "batch-012",
+  "verifiedAt": "2026-12-16T19:13:46Z",
+  "entries": [
+    {
+      "kind": "external",
+      "path": "cheats/SCES-01998.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 162,
+      "sha256": "9C98719B16CE44CEE3EC5FF5FAB045D022909E57FD5A1642868242EFEBE5573E",
+      "serials": [
+        "SCES-01998"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Tiny Toon Adventures - Buster and the Beanstalk",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-01998.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Tiny Toon Adventures - Buster and the Beanstalk (Scandinavia) (No,Da))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-02151.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 378,
+      "sha256": "9B81E8F6845F716DE965CC35998BDC9E2C985A6C20EBFBF633C4645352AE8FD4",
+      "serials": [
+        "SCES-02151"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Cold Blood",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-02151.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Cold Blood (Germany) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-02178.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 407,
+      "sha256": "78662A0CE0746040D5782C7BE0ED8F77D3CE4A537A7FD57F7307F4F55FE6BF07",
+      "serials": [
+        "SCES-02178"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Magische Tetris Uitdaging",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-02178.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Magische Tetris Uitdaging (Netherlands))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-02814.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 5264,
+      "sha256": "571E3B2F648AD58ABE6FFDFF8D64DAB5278FC7F27B58AAE46C87F41A0B42AA09",
+      "serials": [
+        "SCES-02814"
+      ],
+      "blockCount": 48,
+      "titleOverride": "Chase the Express",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-02814.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Chase the Express (Germany) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-03424.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 134,
+      "sha256": "A9DC3BF0E3D7EE210D42F4D2473636D55EB0350FED4469DE1AAE28D865711768",
+      "serials": [
+        "SCES-03424"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Formula One 2001",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03424.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Formula One 2001 (Europe) (Es,It))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-03761.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 584,
+      "sha256": "FC61DA9FD4B63ABEC12F6DA6136CD87610DB58F5B7A15498B2876218EBB84911",
+      "serials": [
+        "SCES-03761"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Disney-Pixar Monsters en Co. - Schrik Eiland",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03761.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Disney-Pixar Monsters en Co. - Schrik Eiland (Netherlands))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-03762.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 573,
+      "sha256": "6FA37A8731F6E62B378F22585F598D7B4D739EB63DCCE1B46D57E96FC07D9252",
+      "serials": [
+        "SCES-03762"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Disney-Pixar Monsterit Oy - Saeikkysaari",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03762.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Disney-Pixar Monsterit Oy - Saikkysaari (Finland))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-03763.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 589,
+      "sha256": "1EBFC7EE8AEF963BC1BD400601AE97228998B042609FB6E3AA65BD2CD1C7FD80",
+      "serials": [
+        "SCES-03763"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Disney-Pixar Monstres & Cie - L'ile de l'Epouvante",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03763.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Disney-Pixar Monstres & Cie - L'ile de l'Epouvante (France))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-03764.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 571,
+      "sha256": "A370981343005FFC73D1309DAD240E003655B5FA304729F73DF8E2EC2AD84EAB",
+      "serials": [
+        "SCES-03764"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Disney-Pixar Die Monster AG - Schreckens-Insel",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03764.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Disney-Pixar Die Monster AG - Schreckens-Insel (Germany))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-03765.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 574,
+      "sha256": "06EECB7F938F15FF43D8D14B9A6FC116129E81930B67162B940B38BC55738B90",
+      "serials": [
+        "SCES-03765"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Disney-Pixar Monsters & Co. - L'Isola dello Spavento",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03765.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Disney-Pixar Monsters & Co. - L'Isola dello Spavento (Italy))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-03766.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 579,
+      "sha256": "ABCBD0A4E19D11C1AE3C52A0655E73D547759B499C7CF61866F4F7FD34C67F25",
+      "serials": [
+        "SCES-03766"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Disney-Pixar Monsterbedriften - Skrekkoya",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03766.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Disney-Pixar Monsterbedriften - Skrekkoya (Norway))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCES-03768.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 630,
+      "sha256": "72C86DEEAE9FF8F27AAFEA10CAFD6B99813FDCD408D60D858D10B1929221E11A",
+      "serials": [
+        "SCES-03768"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Disney-Pixar Monsters, Inc. - Skraemmaroen",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03768.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Disney-Pixar Monsters, Inc. - Skrammaron (Sweden))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCPS-10005.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 162,
+      "sha256": "B7A5CD0BDD48ED945DC169CC0C1E6223C25C90046166CC9E4BEBCAAFD855AF0C",
+      "serials": [
+        "SCPS-10005"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Shanghai - Banri no Choujou",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-10005.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Shanghai - Banri no Choujou (Japan) (Gentei Box))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCPS-10036.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 592,
+      "sha256": "F82FB200D2891FF002A993F9DDE8CF3A8FE10FE27C7DEC8426DC82A0B91B5352",
+      "serials": [
+        "SCPS-10036"
+      ],
+      "blockCount": 5,
+      "titleOverride": "Ganbare Morikawa-kun 2-gou",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-10036.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Ganbare Morikawa-kun 2-gou (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCPS-10085.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 367,
+      "sha256": "60CA8CA0B97C2A49737C03C7C6F6D868EDAD59E87FB1070D6127598CE97C0E88",
+      "serials": [
+        "SCPS-10085"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Spyro the Dragon",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-10085.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Spyro the Dragon (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SCPS-18009.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1098,
+      "sha256": "F936AF2F812F9A3025F3ABCC89628D701A84EE3D5BAAA6F2BDE40079365A4BF8",
+      "serials": [
+        "SCPS-18009"
+      ],
+      "blockCount": 7,
+      "titleOverride": "Tomoyasu Hotei - Stolen Song",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-18009.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Tomoyasu Hotei - Stolen Song (Japan) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00138.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 304,
+      "sha256": "07788B0E35BEBA7BB8F3A72D3CE46A15C32E7781E74FEECEE6AE8400A514765A",
+      "serials": [
+        "SLES-00138"
+      ],
+      "blockCount": 3,
+      "titleOverride": "World Cup Golf - Professional Edition",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00138.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (World Cup Golf - Professional Edition (France))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00451.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 341,
+      "sha256": "5F6EEF98DD65D81A4531E002D67F13F2F5E418DEE79ADBCC2EA2C6056862ECED",
+      "serials": [
+        "SLES-00451"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Lomax",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00451.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Lomax (Europe) (En,Fr,De,Es,It))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00519.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 961,
+      "sha256": "EE01FD403A7BF8BC425CC982B60F4680B5EDAE947BC80CCD7D24AD8098CD4C7F",
+      "serials": [
+        "SLES-00519"
+      ],
+      "blockCount": 12,
+      "titleOverride": "Raven Project, The",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00519.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Raven Project, The (Germany) (En,Fr,De) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00529.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 136,
+      "sha256": "106EF13833A2363CB94E78E4FF530B88888633B06C34CB20AD1AFEFCD4DFCA34",
+      "serials": [
+        "SLES-00529"
+      ],
+      "blockCount": 1,
+      "titleOverride": "NBA Jam Extreme",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00529.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (NBA Jam Extreme (Europe))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00614.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 158,
+      "sha256": "452031AA81D8557B0BCCF01701CAC6E35959A35ACF158125651B1A6269F7D7D6",
+      "serials": [
+        "SLES-00614"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Lifeforce Tenka",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00614.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Lifeforce Tenka (France))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00719.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1036,
+      "sha256": "456CF372F365638DE6C7D4423F919369E7ECA9072EDB161BFC55CFA75112E8BC",
+      "serials": [
+        "SLES-00719"
+      ],
+      "blockCount": 11,
+      "titleOverride": "Tomb Raider II - Starring Lara Croft",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00719.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Tomb Raider II - Starring Lara Croft (France))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00757.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 773,
+      "sha256": "0E2F4A26F702CB5E46B951E19181CF2B13EDA99AB06DFA703CFC320B2D84DF11",
+      "serials": [
+        "SLES-00757"
+      ],
+      "blockCount": 10,
+      "titleOverride": "Ninja - L'Ombre des Tenebres",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00757.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Ninja - L'Ombre des Tenebres (France))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00812.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 394,
+      "sha256": "ED3DB8AA5A77BE6F6C92A1B4A4710C745DEF90506504B2709BCAA6D7970CC6F3",
+      "serials": [
+        "SLES-00812"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Xenocracy - The Ultimate Solar War",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00812.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Xenocracy - The Ultimate Solar War (France))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00969.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 591,
+      "sha256": "D7FD3B5BE92A6AEA7D8FD6235C687EBEA8B78406EAE60D292C8F61D39AAE6DDB",
+      "serials": [
+        "SLES-00969"
+      ],
+      "blockCount": 5,
+      "titleOverride": "Resident Evil - Director's Cut",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00969.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Resident Evil - Director's Cut (Europe))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00970.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 425,
+      "sha256": "E90BD82BF60FDABCC36D5A2E2728195C3647E95ECB74280112345511935692B8",
+      "serials": [
+        "SLES-00970"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Resident Evil - Director's Cut",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00970.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Resident Evil - Director's Cut (France))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-00971.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 2377,
+      "sha256": "B666207C807C67059D70708F42E185161582A6270D17810924FB93107F0DFA82",
+      "serials": [
+        "SLES-00971"
+      ],
+      "blockCount": 18,
+      "titleOverride": "Resident Evil - Director's Cut",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00971.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Resident Evil - Director's Cut (Germany))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-01789.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 5971,
+      "sha256": "1906F1FB51D2894B195E0B21D501CB420DE925D2CC8FC3C1D6C195BD029EAFAB",
+      "serials": [
+        "SLES-01789"
+      ],
+      "blockCount": 59,
+      "titleOverride": "Need for Speed - Road Challenge",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-01789.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Need for Speed - Road Challenge (Europe) (Fr,De))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-02700.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 3816,
+      "sha256": "99BC6C0314C99A8C48D90109CBAB8BDAE36FDA6E26349D0585C82A65B2CDF64E",
+      "serials": [
+        "SLES-02700"
+      ],
+      "blockCount": 36,
+      "titleOverride": "Need for Speed - Porsche 2000",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-02700.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Need for Speed - Porsche 2000 (Europe) (Fr,Es,It))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-03335.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 473,
+      "sha256": "CC2389B49B257D804FB9B256B616F13EEDE64CC71006B5F50F485CB1AB8BB220",
+      "serials": [
+        "SLES-03335"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Tomb Raider Chronicles - La Leggenda di Lara Croft",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-03335.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Tomb Raider Chronicles - La Leggenda di Lara Croft (Italy))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLES-03951.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 220,
+      "sha256": "625A6268EA26BB5E711F475686A4122E085EDBA3AC58873FF3B99A05A572C7EA",
+      "serials": [
+        "SLES-03951"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Yu-Gi-Oh! Forbidden Memories",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-03951.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Yu-Gi-Oh! Forbidden Memories (Spain))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00065.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1089,
+      "sha256": "149753EC419071DDB3986CC7CD5DA008D189E32FFA5D4C1420A622C11530DCCD",
+      "serials": [
+        "SLPS-00065"
+      ],
+      "blockCount": 11,
+      "titleOverride": "Tokimeki Memorial - Forever with You",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00065.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Tokimeki Memorial - Forever with You (Japan) (Rev 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00210.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1562,
+      "sha256": "8CAFB23FB8E34DE4CDB331D295E7BF40A3EB84C8B7DA240AFF39FF46FF2BA974",
+      "serials": [
+        "SLPS-00210"
+      ],
+      "blockCount": 17,
+      "titleOverride": "Namco Museum Vol. 2",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00210.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Namco Museum Vol. 2 (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00316.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 136,
+      "sha256": "E7B409550F04D5A1787EADD1F53CE0803737F44988673C7AB0241A6D654DE6EE",
+      "serials": [
+        "SLPS-00316"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Noel - Not Digital",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00316.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Noel - Not Digital (Japan) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00344.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 240,
+      "sha256": "53BD60E8EE5EE15E30AD9CEC3A08C42941A98A1E6B973A0E58C982A24821BE53",
+      "serials": [
+        "SLPS-00344"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Idol Promotion - Suzuki Yumie",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00344.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Idol Promotion - Suzuki Yumie (Japan) (Yumie Island))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00370.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 295,
+      "sha256": "6C2F53DFEABF5C6AE3532BAFC2D902A98684FA5D928135FE6ED0F6287126E3D3",
+      "serials": [
+        "SLPS-00370"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Dungeon Creator",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00370.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Dungeon Creator (Japan) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00554.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 267,
+      "sha256": "5DA3DF6478AEA2D29C4EDD89607887CB94116A1BFDAF1DAEE2A6A777DA2D8AD0",
+      "serials": [
+        "SLPS-00554"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Super Robot Shooting",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00554.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Super Robot Shooting (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00582.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1184,
+      "sha256": "D814113E42907505BA1CFAFC0DCA95C7F4888E8FF115EE1442AB1832F04F7574",
+      "serials": [
+        "SLPS-00582"
+      ],
+      "blockCount": 15,
+      "titleOverride": "Beltlogger 9",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00582.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Beltlogger 9 (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00666.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 421,
+      "sha256": "68D454B57F1030187DBDF290AE26DE2813BFCDF91D523E8BEE5279A19353152C",
+      "serials": [
+        "SLPS-00666"
+      ],
+      "blockCount": 5,
+      "titleOverride": "Time Crisis",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00666.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Time Crisis (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00691.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 357,
+      "sha256": "8D1995206AE3A50A1F8CC833BC644A60428F16369AB62089C87682937F632568",
+      "serials": [
+        "SLPS-00691"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Doukyuusei 2",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00691.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Doukyuusei 2 (Japan, Asia))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00739.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 467,
+      "sha256": "222E5B2B3B47ABAEF82C7F358285FECB949E1BE181D977B4D7B49B0CFB42683F",
+      "serials": [
+        "SLPS-00739"
+      ],
+      "blockCount": 5,
+      "titleOverride": "Saber Marionette J - Battle Sabers",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00739.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Saber Marionette J - Battle Sabers (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00930.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 784,
+      "sha256": "73B759A2D6BABE0F6D82385A3D154A42F5739527CFD85E73600120FECEEBA070",
+      "serials": [
+        "SLPS-00930"
+      ],
+      "blockCount": 8,
+      "titleOverride": "GunBullet",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00930.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (GunBullet (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00982.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 416,
+      "sha256": "8DF1DBD65AECE5784962583544D6A3CEAAD4C6373B5D180B7BFFF5B8669BDD30",
+      "serials": [
+        "SLPS-00982"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Soukou Kihei Votoms Gaiden - Ao no Kishi Berserga Monogatari",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00982.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Soukou Kihei Votoms Gaiden - Ao no Kishi Berserga Monogatari (Japan, Asia))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00998.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 961,
+      "sha256": "CA683B50BBE42A8449781FCF0790C22E9ECA2F274FD2CE3CFF0DC721B745876A",
+      "serials": [
+        "SLPS-00998"
+      ],
+      "blockCount": 9,
+      "titleOverride": "Bio Hazard - Director's Cut",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00998.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Bio Hazard - Director's Cut (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-00999.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 962,
+      "sha256": "C6D3AEBE6D0C742E68FCA75AC4083A54C01A1E7BE10D78FAC4143F004643319F",
+      "serials": [
+        "SLPS-00999"
+      ],
+      "blockCount": 9,
+      "titleOverride": "Biohazard 2",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00999.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Biohazard 2 (Japan) (Trial Edition))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01015.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 136,
+      "sha256": "9218411FD76F9E6CDE4968280F090CF3008A6AF5AA2877601F9E1B9B264F75AB",
+      "serials": [
+        "SLPS-01015"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Tenkuu no Escaflowne",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01015.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Tenkuu no Escaflowne (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01050.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1794,
+      "sha256": "6F77C3B51BCAACAC0A7918E9DF435E187D1810E6F230785718B6C9D63A966A7B",
+      "serials": [
+        "SLPS-01050"
+      ],
+      "blockCount": 20,
+      "titleOverride": "Namco Museum Encore",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01050.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Namco Museum Encore (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01056.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 648,
+      "sha256": "ED6B087268D5DD33553AADB2BD82F08A770E2FADEEDA4DCB9A2329175B3B58BB",
+      "serials": [
+        "SLPS-01056"
+      ],
+      "blockCount": 6,
+      "titleOverride": "Spectral Force",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01056.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Spectral Force (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01116.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 372,
+      "sha256": "817FD99EF3AFD40C16F200F3CBE504DDE6C8EF1214968DEF8F2F465753A56706",
+      "serials": [
+        "SLPS-01116"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Photo Genic",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01116.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Photo Genic (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01276.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1101,
+      "sha256": "DF9C05DA7698C20FF38EC044629E05B28A012776C58BA47FC3CF0C44887A647C",
+      "serials": [
+        "SLPS-01276"
+      ],
+      "blockCount": 9,
+      "titleOverride": "Misa no Mahou Monogatari",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01276.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Misa no Mahou Monogatari (Japan) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01331.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 228,
+      "sha256": "2D1384863B4ED431F1DE3CFC91CF4D8D936CAD278D9CF24D157B51F7A4D4DF53",
+      "serials": [
+        "SLPS-01331"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Soukou Kihei Votoms - Woodo Kummen",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01331.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Soukou Kihei Votoms - Woodo Kummen (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01448.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 2323,
+      "sha256": "EA5AA5A4DFA58D699BD5D41CE53AE9A6ABFCDD2C5712AFF45125F980A03A3612",
+      "serials": [
+        "SLPS-01448"
+      ],
+      "blockCount": 26,
+      "titleOverride": "BackGuiner - Yomigaeru Yuushatachi - Service Disc",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01448.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (BackGuiner - Yomigaeru Yuushatachi - Service Disc (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01510.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 2207,
+      "sha256": "2A8FA665FD67D27DBF587AD84A1889D1FD4811E280382F9160BB3E77FC76FE84",
+      "serials": [
+        "SLPS-01510"
+      ],
+      "blockCount": 22,
+      "titleOverride": "Biohazard 2 - Dual Shock Ver.",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01510.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Biohazard 2 - Dual Shock Ver. (Japan) (Disc 1) (Leon-hen))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01512.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 978,
+      "sha256": "59AC8A8EE9D95333269ACB9A7EDA5188B3B63392B6D2C333455A49BE724F6F08",
+      "serials": [
+        "SLPS-01512"
+      ],
+      "blockCount": 9,
+      "titleOverride": "Bio Hazard - Director's Cut - Dual Shock Ver.",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01512.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Bio Hazard - Director's Cut - Dual Shock Ver. (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01513.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 955,
+      "sha256": "A44A059A79EE1AF916C644A6A742EF395064672BEABA0379BA14C55F0EF0FA55",
+      "serials": [
+        "SLPS-01513"
+      ],
+      "blockCount": 9,
+      "titleOverride": "Bio Hazard - Director's Cut - Dual Shock Ver. Complete Disc",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01513.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Bio Hazard - Director's Cut - Dual Shock Ver. Complete Disc (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01561.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 740,
+      "sha256": "C6A0964BF5517A0B9A42452F6628B76B2AC01FB6E0C4C691A9E008CD86A1F792",
+      "serials": [
+        "SLPS-01561"
+      ],
+      "blockCount": 6,
+      "titleOverride": "SD Gundam - GGeneration",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01561.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (SD Gundam - GGeneration (Premium Disc) (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01741.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 175,
+      "sha256": "82724363D1C0C6B65C9D7D5331C35094AF7CF59463562DB48B9B59CF62258222",
+      "serials": [
+        "SLPS-01741"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Hissatsu Pachinko Station 3 - Genshijin ga Ippai",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01741.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Hissatsu Pachinko Station 3 - Genshijin ga Ippai (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01802.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1845,
+      "sha256": "F69CC1BF9E1B8A5E50780C7BF54F2DB558E344E5A84302AFF78A9D8253E3C08C",
+      "serials": [
+        "SLPS-01802"
+      ],
+      "blockCount": 12,
+      "titleOverride": "America Oudan Ultra Quiz",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01802.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (America Oudan Ultra Quiz (Japan) (Fukkokuban))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01804.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 376,
+      "sha256": "4E906604D15C54C602DC07AF6B397FC8B5DEA1453E9050D3D86EDF335EF81B99",
+      "serials": [
+        "SLPS-01804"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Patlabor - The Game - Taikenban Ver. 1.0",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01804.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Patlabor - The Game - Taikenban Ver. 1.0 (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01825.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 166,
+      "sha256": "C64AF0F4F722F43AB2E216DBE6C72196510F90A1D5A77D333A7845CF887251D7",
+      "serials": [
+        "SLPS-01825"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Kaitou Ranma Miyabi",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01825.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Kaitou Ranma Miyabi (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01864.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 273,
+      "sha256": "0E05C08817D5EDB9CA0007FCC426FEE075C4A5FB2C4601B7C6BBA47CD0CCB831",
+      "serials": [
+        "SLPS-01864"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Cyber Daisenryaku - Shutsugeki! Haruka-tai",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01864.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Cyber Daisenryaku - Shutsugeki! Haruka-tai (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-01931.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 565,
+      "sha256": "D139ACE84B129A41337DC0D5FE8E4B0B1CDCD8FB4AA26730C6113B0ADD4AAA94",
+      "serials": [
+        "SLPS-01931"
+      ],
+      "blockCount": 5,
+      "titleOverride": "Fishing Freaks - BassRise",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01931.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Fishing Freaks - BassRise (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02047.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 186,
+      "sha256": "45A9CB52E141192FA76AD20D75557B9BDCF8C6C6A9720484F6363A63A8F0B71F",
+      "serials": [
+        "SLPS-02047"
+      ],
+      "blockCount": 2,
+      "titleOverride": "R",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02047.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (R (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02202.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1154,
+      "sha256": "3CF8D03373B7D154CD1E78560BA10522D60927B83FD2278E5492F5145669A34A",
+      "serials": [
+        "SLPS-02202"
+      ],
+      "blockCount": 13,
+      "titleOverride": "Kidou Senshi Gundam - Gihren no Yabou - Zeon no Keifu - Kimitsu Eizou Disc Tokubetsu-hen",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02202.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Kidou Senshi Gundam - Gihren no Yabou - Zeon no Keifu - Kimitsu Eizou Disc Tokubetsu-hen (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02204.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 2264,
+      "sha256": "3F3600882F7DB240A3AB135F9108704AAB8F9EBF0A61CFB4FF5918D03BE02C63",
+      "serials": [
+        "SLPS-02204"
+      ],
+      "blockCount": 19,
+      "titleOverride": "L no Kisetsu - A Piece of Memories",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02204.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (L no Kisetsu - A Piece of Memories (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02244.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1785,
+      "sha256": "E6699AD1CB552E70C284D1F9B1645CC97CF74520A4924D3532D516C3CDBECC46",
+      "serials": [
+        "SLPS-02244"
+      ],
+      "blockCount": 17,
+      "titleOverride": "Zipangu-jima - Unmei wa Saikoro ga Kimeru!",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02244.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Zipangu-jima - Unmei wa Saikoro ga Kimeru! (Japan) (Demo 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02307.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 170,
+      "sha256": "65E93C2931D7AEB2BA38D363E1F900B5D023B99081456DBDE0BC867F68F77565",
+      "serials": [
+        "SLPS-02307"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Fun! Fun! Pingu - Youkoso! Nankyoku e",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02307.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Fun! Fun! Pingu - Youkoso! Nankyoku e (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02408.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 208,
+      "sha256": "8AB3AD813F815D719B079F96B3FE5FBD5E49E6FC77F19CA7D20F33083647F72F",
+      "serials": [
+        "SLPS-02408"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Hissatsu Pachinko Station 7 - CR Chumy House XL & CR Battle Hero V & Fine Play",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02408.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Hissatsu Pachinko Station 7 - CR Chumy House XL & CR Battle Hero V & Fine Play (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02453.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 635,
+      "sha256": "5BF71B371ADC778531E212843ABB1C436A45E3AD0F52C44AF2165E32A3321742",
+      "serials": [
+        "SLPS-02453"
+      ],
+      "blockCount": 7,
+      "titleOverride": "Simple 1500 Series Vol. 17 - The Bike Race",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02453.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Simple 1500 Series Vol. 17 - The Bike Race (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02457.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 352,
+      "sha256": "AF7F63C7D911568747BB1ADFCDCA33DE6513320B841E67A95B6F3F195B262034",
+      "serials": [
+        "SLPS-02457"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Battle Bonby 2 - Sukkiri Momoaji",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02457.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Battle Bonby 2 - Sukkiri Momoaji (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02513.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 919,
+      "sha256": "F9B53F18B8AF203B4C4FAB133C6C138E5538F10B50DCB916DAAFC43BB5078238",
+      "serials": [
+        "SLPS-02513"
+      ],
+      "blockCount": 10,
+      "titleOverride": "Gundress Data-shuu",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02513.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Gundress Data-shuu (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02756.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 508,
+      "sha256": "007CF65953C947CB15F06E6525045135765181DFE0DC796468775D40A89716BD",
+      "serials": [
+        "SLPS-02756"
+      ],
+      "blockCount": 5,
+      "titleOverride": "Simple 1500 Series Vol. 30 - The Basket - 1 on 1 Plus",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02756.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Simple 1500 Series Vol. 30 - The Basket - 1 on 1 Plus (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-02822.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 209,
+      "sha256": "4F1CA5603BBE61C018A4C1F9E86533C68862C2176DBAACDC4CB7B64E96FBB0AA",
+      "serials": [
+        "SLPS-02822"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Happy Salvage - Otakara Disc",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02822.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Happy Salvage - Otakara Disc (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03016.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 198,
+      "sha256": "E384D8C0AC24E67D17B98C989330F16DF492F961DA27625DE0864EF62074D54D",
+      "serials": [
+        "SLPS-03016"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Tantei Jinguuji Saburou - Mikan no Report",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03016.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Tantei Jinguuji Saburou - Mikan no Report (Japan) (Fukyuuban))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03036.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 156,
+      "sha256": "B960F5CACA426143A7E31C0031CDC0531258829E76D768ACE7F966809DFF1C3F",
+      "serials": [
+        "SLPS-03036"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Simple 1500 Series Vol. 45 - The Block Kuzushi 2",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03036.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Simple 1500 Series Vol. 45 - The Block Kuzushi 2 (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03050.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1329,
+      "sha256": "B5DC149233A434258097AAE0D625157E5AE34DC67887BCAF73D58A123836C651",
+      "serials": [
+        "SLPS-03050"
+      ],
+      "blockCount": 14,
+      "titleOverride": "Tales of Eternia",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03050.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Tales of Eternia (Japan) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03077.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 188,
+      "sha256": "F231DE6A9ED2DDE729B944387FB42B8712E51B7A376A5AF0AF8066EE82B85FCD",
+      "serials": [
+        "SLPS-03077"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Hissatsu Pachinko Station 4 - Hero-tachi no Chousen",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03077.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Hissatsu Pachinko Station 4 - Hero-tachi no Chousen (Japan) (Rev 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03148.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1776,
+      "sha256": "3C71475D3A21BD1168131AA7F13350F84DF698363C114A3270948FD542C3E146",
+      "serials": [
+        "SLPS-03148"
+      ],
+      "blockCount": 18,
+      "titleOverride": "Super Robot Taisen Alpha Gaiden",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03148.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Super Robot Taisen Alpha Gaiden (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03156.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1252,
+      "sha256": "E1A32ACDDA8A683857548A6AC8075FB062ACD0339CCF28868DFA2EDDE6F61064",
+      "serials": [
+        "SLPS-03156"
+      ],
+      "blockCount": 13,
+      "titleOverride": "Sister Princess",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03156.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Sister Princess (Japan) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03238.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1211,
+      "sha256": "68AE5596D2BBE3EE3FE7E78E81EBE135A4E76EF5120158EF4F02E8ADF0014821",
+      "serials": [
+        "SLPS-03238"
+      ],
+      "blockCount": 12,
+      "titleOverride": "Summon Night 2",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03238.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Summon Night 2 (Japan) (Disc 2))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03252.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1852,
+      "sha256": "E9171559A3E2C6C725FB99509A233A6646F2A292864A8BFCF5E6794577215DB4",
+      "serials": [
+        "SLPS-03252"
+      ],
+      "blockCount": 22,
+      "titleOverride": "From TV Animation One Piece - Tobidase Kaizokudan!",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03252.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (From TV Animation One Piece - Tobidase Kaizokudan! (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03291.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 718,
+      "sha256": "55C85DD43593619D34EE0D4E2C160B9A2EF2DF214AB151ABD46CBAAF8328F4B7",
+      "serials": [
+        "SLPS-03291"
+      ],
+      "blockCount": 6,
+      "titleOverride": "Memories Off 2nd",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03291.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Memories Off 2nd (Japan) (Disc 3) (Making Disc) (Shokai Genteiban))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03302.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 166,
+      "sha256": "0AA88F1FCF04825A3FBDA82018B31DCB481AB9DED5E22FAF97B8E444A5167626",
+      "serials": [
+        "SLPS-03302"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Kids Station - Barbapapa",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03302.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Kids Station - Barbapapa (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03374.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 963,
+      "sha256": "582B03EA7BEE24F3BDDC427795411DADAFE8D9740B023CDCE0443431CFC85F78",
+      "serials": [
+        "SLPS-03374"
+      ],
+      "blockCount": 10,
+      "titleOverride": "Inuyasha",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03374.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Inuyasha (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03376.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 410,
+      "sha256": "5868B36A81011ED00CB1C81D13F55BCBD44C9CCF5D31636DC137E27ACEBFFB3C",
+      "serials": [
+        "SLPS-03376"
+      ],
+      "blockCount": 4,
+      "titleOverride": "Tales of Fandom Vol. 1 - Mint Version",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03376.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Tales of Fandom Vol. 1 - Mint Version (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03403.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 340,
+      "sha256": "CCC9F60D91F31C53F944A1CFB419DAAF185F0D96BEABC7732BA139AE3AE0958B",
+      "serials": [
+        "SLPS-03403"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Kids Station - Kamen Rider Heroes",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03403.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Kids Station - Kamen Rider Heroes (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03472.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 215,
+      "sha256": "4BCCACE4570E095A1F523EC90EF41FA097F0208399DDD491E6BEDE369C3DAF23",
+      "serials": [
+        "SLPS-03472"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Simple Character 2000 Series Vol. 13 - Shin Kidou Senki Gundam W - The Battle",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03472.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Simple Character 2000 Series Vol. 13 - Shin Kidou Senki Gundam W - The Battle (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03504.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 374,
+      "sha256": "783F28D63F2B13E78FB3E81318191A50808CF4B6230EDA6D42227F2BB81172C6",
+      "serials": [
+        "SLPS-03504"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Inuyasha - Sengoku Otogi Gassen",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03504.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Inuyasha - Sengoku Otogi Gassen (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03523.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1219,
+      "sha256": "CC02468BBAB081460B13FDEBAA96B4425C86057902E69CDF168C66C4FFE29D8E",
+      "serials": [
+        "SLPS-03523"
+      ],
+      "blockCount": 13,
+      "titleOverride": "Sister Princess 2",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03523.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Sister Princess 2 (Japan) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-03538.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 125,
+      "sha256": "86FDE137BC7FE575956578ACD448524F6D25DF10AC384987811E48DEDF5C90E8",
+      "serials": [
+        "SLPS-03538"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Marl Jong!!",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03538.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Marl Jong!! (Japan))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-91007.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 309,
+      "sha256": "B0BB6C79DC1C888FDCAA1EB3E36284778EA5AFA14D984A20D5A280AF5C9CF333",
+      "serials": [
+        "SLPS-91007"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Boxer's Road",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91007.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Boxer's Road (Japan) (Rev 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-91019.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 167,
+      "sha256": "E32280F2D249F5D647016363C7C7C09B4B0CF49DBF357374F1C1F972D2DD79C7",
+      "serials": [
+        "SLPS-91019"
+      ],
+      "blockCount": 1,
+      "titleOverride": "A Ressha de Ikou 4 - Evolution Global",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91019.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (A Ressha de Ikou 4 - Evolution Global (Japan) (En,Ja,Fr,De) (PlayStation the Best))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-91079.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1291,
+      "sha256": "40E8FA829E722BCDEE2F0A95C2B9824E8447D2A583083DA50FF7A2774BA249CE",
+      "serials": [
+        "SLPS-91079"
+      ],
+      "blockCount": 14,
+      "titleOverride": "Dragon Ball - Final Bout",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91079.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Dragon Ball - Final Bout (Japan) (Rev 1))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLPS-91093.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 287,
+      "sha256": "531DCBED228EB9B77D23BF46B335D56A9587353E86A6BF27EE140C3205EF4799",
+      "serials": [
+        "SLPS-91093"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Rockman - Battle & Chase",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91093.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Rockman - Battle & Chase (Japan) (PlayStation the Best for Family))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00157.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 1272,
+      "sha256": "AA8C48B8FE1325D2A5936D0568C16BA83F85A4CB4091F60B28C52D55DF1F8349",
+      "serials": [
+        "SLUS-00157"
+      ],
+      "blockCount": 8,
+      "titleOverride": "Hi-Octane - The Track Fights Back!",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-00157.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Hi-Octane - The Track Fights Back! (USA) (En,Fr,De,Es))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-00650.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 320,
+      "sha256": "D9DAF28447343923215AD1CD03A767C38F85EFA6ADA07EA42E0C7C1C57EC75F2",
+      "serials": [
+        "SLUS-00650"
+      ],
+      "blockCount": 3,
+      "titleOverride": "Nickelodeon Rugrats - Search for Reptar",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-00650.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Nickelodeon Rugrats - Search for Reptar (USA))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01129.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 3009,
+      "sha256": "00BADD592CD8CE3177D37F9077C045AA3C2DB3634A9DD46DBD3B82C949CC2461",
+      "serials": [
+        "SLUS-01129"
+      ],
+      "blockCount": 36,
+      "titleOverride": "FoxKids.com - Micro Maniacs Racing",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-01129.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (FoxKids.com - Micro Maniacs Racing (USA))."
+    },
+    {
+      "kind": "external",
+      "path": "cheats/SLUS-01568.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 449,
+      "sha256": "D8336B9BD091B934DD06C9945F52C64D175610636F1C32A887DDB090CCC46BA9",
+      "serials": [
+        "SLUS-01568"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Ballerburg - Castle Chaos",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-01568.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Ballerburg - Castle Chaos (USA))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-00657.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 349,
+      "sha256": "B9621BA0682500EE04B99DE12610B244C8E218DBD01617199F0D952D0A0FD631",
+      "serials": [
+        "SCES-00657"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Time Crisis",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-00657.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has; supersedes chtdb-patches-sces-00657-cht. Serial verified in the redump DAT (Time Crisis (Europe) (En,Fr,De))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-00886.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 195,
+      "sha256": "9EE47CE5F0769D0518ABC21869647FCE1CBB63A7BB1940DFA0731531F98874CD",
+      "serials": [
+        "SCES-00886"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Point Blank",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-00886.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Point Blank (Europe) (En,Fr,De))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-02180.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 226,
+      "sha256": "63BCF2B3B386E7831EE64FBDB41EE77B7E08FA252FE95F6522314A2541FA05F5",
+      "serials": [
+        "SCES-02180"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Point Blank 2",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02180.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Point Blank 2 (Europe, Australia) (En,Fr,De,Es,It))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-02543.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 246,
+      "sha256": "34B7492D834B0257545B9B6B9BA7E27DD10272011728796BDF39BD322814E7AC",
+      "serials": [
+        "SCES-02543"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Ghoul Panic",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02543.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Ghoul Panic (Europe) (En,Fr,De,Es,It))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-02776.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 240,
+      "sha256": "BD698D962AA35CC9967F0AF590F0D12482ECAD7C34336F002543429DC9C56787",
+      "serials": [
+        "SCES-02776"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Time Crisis - Project Titan",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02776.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Time Crisis - Project Titan (Europe) (En,Fr,De,Es,It))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-02816.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 271,
+      "sha256": "E7725DE9C07C1EFCC75217B5A01D5DD4F37276587C4260A064D5ED8FE17ED701",
+      "serials": [
+        "SCES-02816"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Chase the Express - El Expreso de la Muerte",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02816.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Chase the Express - El Expreso de la Muerte (Spain) (Disc 1))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-03383.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 226,
+      "sha256": "3254BD3209929CEDFC68B79C8077519E0A984AA3F188D4CAC20FEAFAB1FD9583",
+      "serials": [
+        "SCES-03383"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Point Blank 3",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-03383.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Point Blank 3 (Europe, Australia) (En,Fr,De,Es,It))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCES-03541.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 201,
+      "sha256": "47717553DDC0155DE99604312676D90C1C41D690DC7C506404698DE4109487E8",
+      "serials": [
+        "SCES-03541"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Disney Atlantis: El Imperio Perdido",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-03541.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Disney Atlantis - El Imperio Perdido (Spain))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SCPS-10038.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 485,
+      "sha256": "EED6492ECDA9511F88E85401534F6042E6ABCFE2EFFC226545FBD9C58A89B1E9",
+      "serials": [
+        "SCPS-10038"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Gensei Kyokou Seirei Kidoudan - Elemental Gearbolt",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCPS-10038.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Gensei Kyokou Seirei Kidoudan - Elemental Gearbolt (Japan, Asia))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-01091.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 229,
+      "sha256": "CF7E01691A2B9F5F6F58BF534113081FFDC7F5E6333244F09F16E0D5FFEC0AB3",
+      "serials": [
+        "SLES-01091"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Skullmonkeys",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-01091.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Skullmonkeys (France))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-01092.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 230,
+      "sha256": "6FAC8AB09C2248CCC50CEF17C528D04B09E26637A5BD9C5EF7C232580846A0CA",
+      "serials": [
+        "SLES-01092"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Skullmonkeys",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-01092.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Skullmonkeys (Germany))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-10644.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 240,
+      "sha256": "554F141F86B7E3B98F00B0038879AC5EB1C1E4F142EF92C7B44DEA98A4C3B6F7",
+      "serials": [
+        "SLES-10644"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Star Wars - Rebel Assault II - The Hidden Empire",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-10644.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Star Wars - Rebel Assault II - The Hidden Empire (Spain) (Disc 2))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-10864.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 279,
+      "sha256": "D30466434BE314DA7AD07BB297D1E15AE9D2DF8D736F34AD24D0CB8999A5B2B3",
+      "serials": [
+        "SLES-10864"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Colony Wars",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-10864.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Colony Wars (Spain) (Disc 2))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLES-11505.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 216,
+      "sha256": "B9470642A6C6F8049F67FD6C44CD5A22FD0B0FD6EE434B0346EFD74265D10121",
+      "serials": [
+        "SLES-11505"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Oddworld - Abe's Exoddus",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-11505.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Oddworld - Abe's Exoddus (Spain) (Disc 2))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLUS-00481.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 210,
+      "sha256": "426908EC1846A2CCB6C518B4499B428A62D8D3B334EA6B354057E54A98A22E40",
+      "serials": [
+        "SLUS-00481"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Point Blank",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-00481.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Point Blank (USA))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLUS-00654.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 554,
+      "sha256": "9409DA0BD70D1D750A1378D370D5F2B38617F87ADE6C37B78C5AB5D3F974B789",
+      "serials": [
+        "SLUS-00654"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Elemental Gearbolt",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-00654.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Elemental Gearbolt (USA))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLUS-00796.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 212,
+      "sha256": "5CFF2EC35EF042EF886289B3C3FC9D93477BB6F20D30B40BAE2F0A57A2CF9D1E",
+      "serials": [
+        "SLUS-00796"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Point Blank 2",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-00796.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Point Blank 2 (USA))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLUS-01336.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 224,
+      "sha256": "617C955347B3DE1EEFDE2CBC24D80F6D6185905ED5B36C269130FA0C6714D4BA",
+      "serials": [
+        "SLUS-01336"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Time Crisis - Project Titan",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-01336.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Time Crisis - Project Titan (USA))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLUS-01354.cht",
+      "source": "duckstation/chtdb",
+      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
+      "sizeBytes": 212,
+      "sha256": "0D09C937D6F9FC1C20091B2F47EC3C6C8B0AAA75C04BB0C30A121DEFA7CF0A6A",
+      "serials": [
+        "SLUS-01354"
+      ],
+      "blockCount": 1,
+      "titleOverride": "Point Blank 3",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-01354.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Point Blank 3 (USA))."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:34:47Z",
+  "generatedAt": "2026-12-16T19:13:46Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -709,6 +709,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 22
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-91019-cht",
+      "title": "A Ressha de Ikou 4 - Evolution Global",
+      "serials": [
+        "SLPS-91019"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Max Money. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91019.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91019.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slps-00125-cht",
@@ -2944,6 +2960,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 4
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-01802-cht",
+      "title": "America Oudan Ultra Quiz",
+      "serials": [
+        "SLPS-01802"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Time recovery SELECT + L2 button, Time 0 SELECT + R2 button, The Kachinuke a dome 1 answers right in Press SELECT + D-Pad Up button. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01802.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01802.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 12
     },
     {
       "id": "chtdb-cheats-slps-00241-cht",
@@ -5924,6 +5956,22 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-01448-cht",
+      "title": "BackGuiner - Yomigaeru Yuushatachi - Service Disc",
+      "serials": [
+        "SLPS-01448"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite HP First character, Infinite HP Second character, Infinite HP Third character. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01448.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01448.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 26
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-backstreet-billiards-usa-gameshark-cht",
       "title": "Backstreet Billiards",
       "serials": [
@@ -6183,6 +6231,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-04017.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 2
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slus-01568-cht",
+      "title": "Ballerburg - Castle Chaos",
+      "serials": [
+        "SLUS-01568"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Player Who Goes First Has 9,999,999 Gold, Player Who Goes Second Has 9,999,999 Gold. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-01568.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-01568.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 2
     },
     {
@@ -7010,6 +7074,22 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-02457-cht",
+      "title": "Battle Bonby 2 - Sukkiri Momoaji",
+      "serials": [
+        "SLPS-02457"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Infinite money 999999, Money 0 2P, Money 0 3P. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02457.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02457.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-slps-00968-cht",
       "title": "Battle Formation",
       "serials": [
@@ -7368,6 +7448,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 11
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-00582-cht",
+      "title": "Beltlogger 9",
+      "serials": [
+        "SLPS-00582"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Health, Infinite Ammos, Infinite Items. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00582.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00582.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 15
     },
     {
       "id": "chtdb-cheats-slps-00581-cht",
@@ -7761,6 +7857,54 @@
       "blockCount": 9
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-00998-cht",
+      "title": "Bio Hazard - Director's Cut",
+      "serials": [
+        "SLPS-00998"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Energie Infinite, Time 00/Save 00, Ammo Infinite. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00998.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00998.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 9
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-01512-cht",
+      "title": "Bio Hazard - Director's Cut - Dual Shock Ver.",
+      "serials": [
+        "SLPS-01512"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Energie Infinite, Time 00/Save 00, Ammo Infinite. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01512.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01512.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 9
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-01513-cht",
+      "title": "Bio Hazard - Director's Cut - Dual Shock Ver. Complete Disc",
+      "serials": [
+        "SLPS-01513"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite HP, Time 00/Save 00, Ammo Infinite. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01513.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01513.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 9
+    },
+    {
       "id": "chtdb-cheats-slps-02553-cht",
       "title": "Biohazard - Gun Survivor",
       "serials": [
@@ -7777,6 +7921,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-00999-cht",
+      "title": "Biohazard 2",
+      "serials": [
+        "SLPS-00999"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Energie Infinite, Time 00/Save 00, Ammo Infinite. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00999.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00999.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 9
+    },
+    {
       "id": "chtdb-cheats-slps-01222-cht",
       "title": "Biohazard 2",
       "serials": [
@@ -7790,6 +7950,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01222.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 22
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-01510-cht",
+      "title": "Biohazard 2 - Dual Shock Ver.",
+      "serials": [
+        "SLPS-01510"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite HP Leon Kennedy, Ending Game, Extreme Battle Mode / Unlock 3 Level and Chris & Ada charactere. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01510.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01510.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 22
     },
     {
@@ -9589,6 +9765,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 9
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-91007-cht",
+      "title": "Boxer's Road",
+      "serials": [
+        "SLPS-91007"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Life Max, Endurance Max, Punch Speed Max. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91007.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91007.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 3
     },
     {
       "id": "chtdb-cheats-slps-00033-cht",
@@ -12710,6 +12902,22 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-2927a622-cheats-sces-02814-cht",
+      "title": "Chase the Express",
+      "serials": [
+        "SCES-02814"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Zeit 0.00.05, Unendlich Gesundheit, Unendlich Munition & GegenstäNde. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-02814.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-02814.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 48
+    },
+    {
       "id": "chtdb-cheats-sces-02812-cht",
       "title": "Chase the Express",
       "serials": [
@@ -12740,6 +12948,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 9
+    },
+    {
+      "id": "chtdb-2927a622-patches-sces-02816-cht",
+      "title": "Chase the Express - El Expreso de la Muerte",
+      "serials": [
+        "SCES-02816"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02816.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02816.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sces-02816-cht",
@@ -13877,6 +14101,22 @@
       "blockCount": 17
     },
     {
+      "id": "chtdb-2927a622-cheats-sces-02151-cht",
+      "title": "Cold Blood",
+      "serials": [
+        "SCES-02151"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Unendlich Munition MP, Unendlich Gesundheit, Unendlich Medizin. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-02151.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-02151.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-slps-01938-cht",
       "title": "Colin McRae - The Rally",
       "serials": [
@@ -14076,6 +14316,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 7
+    },
+    {
+      "id": "chtdb-2927a622-patches-sles-10864-cht",
+      "title": "Colony Wars",
+      "serials": [
+        "SLES-10864"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-10864.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-10864.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sles-00860-cht",
@@ -16447,6 +16703,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-01864-cht",
+      "title": "Cyber Daisenryaku - Shutsugeki! Haruka-tai",
+      "serials": [
+        "SLPS-01864"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite HP First Unit (Tank) In battle, Infinite HP Second Unit (Plane) In battle. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01864.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01864.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slps-01048-cht",
@@ -19928,6 +20200,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-2927a622-patches-sces-03541-cht",
+      "title": "Disney Atlantis: El Imperio Perdido",
+      "serials": [
+        "SCES-03541"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-03541.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-03541.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-sces-03541-cht",
       "title": "Disney Atlantis: El Imperio Perdido",
       "serials": [
@@ -21171,6 +21459,86 @@
       "blockCount": 12
     },
     {
+      "id": "chtdb-2927a622-cheats-sces-03764-cht",
+      "title": "Disney-Pixar Die Monster AG - Schreckens-Insel",
+      "serials": [
+        "SCES-03764"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Movie theater Fully Open, All Medals. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03764.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03764.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sces-03766-cht",
+      "title": "Disney-Pixar Monsterbedriften - Skrekkoya",
+      "serials": [
+        "SCES-03766"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Movie theater Fully Open, All Medals. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03766.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03766.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sces-03762-cht",
+      "title": "Disney-Pixar Monsterit Oy - Saeikkysaari",
+      "serials": [
+        "SCES-03762"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Movie theater Fully Open, All Medals. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03762.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03762.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sces-03765-cht",
+      "title": "Disney-Pixar Monsters & Co. - L'Isola dello Spavento",
+      "serials": [
+        "SCES-03765"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Movie theater Fully Open, All Medals. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03765.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03765.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sces-03761-cht",
+      "title": "Disney-Pixar Monsters en Co. - Schrik Eiland",
+      "serials": [
+        "SCES-03761"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Movie theater Fully Open, All Medals. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03761.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03761.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-sces-03759-cht",
       "title": "Disney-Pixar Monsters, Inc. - Scare Island",
       "serials": [
@@ -21217,6 +21585,38 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 9
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sces-03768-cht",
+      "title": "Disney-Pixar Monsters, Inc. - Skraemmaroen",
+      "serials": [
+        "SCES-03768"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Movie theater Fully Open, All Medals. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03768.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03768.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sces-03763-cht",
+      "title": "Disney-Pixar Monstres & Cie - L'ile de l'Epouvante",
+      "serials": [
+        "SCES-03763"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Movie theater Fully Open, All Medals. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03763.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03763.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-sces-03767-cht",
@@ -22137,6 +22537,22 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-00691-cht",
+      "title": "Doukyuusei 2",
+      "serials": [
+        "SLPS-00691"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Money, All Gallery Unlocked, All Menu Select possible. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00691.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00691.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 3
+    },
+    {
       "id": "chtdb-cheats-slps-00690-cht",
       "title": "Doukyuusei 2",
       "serials": [
@@ -22264,6 +22680,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-91079-cht",
+      "title": "Dragon Ball - Final Bout",
+      "serials": [
+        "SLPS-91079"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Infinite Energy, P1 Infinite Power, P1 No Power Bar. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91079.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91079.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 14
     },
     {
       "id": "chtdb-cheats-sles-00964-cht",
@@ -23556,6 +23988,22 @@
       "blockCount": 22
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-00370-cht",
+      "title": "Dungeon Creator",
+      "serials": [
+        "SLPS-00370"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Energy, Infinite MP, Have 99999 money. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00370.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00370.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 3
+    },
+    {
       "id": "chtdb-cheats-slps-00349-cht",
       "title": "Dungeon Creator",
       "serials": [
@@ -24444,6 +24892,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 19
+    },
+    {
+      "id": "chtdb-2927a622-patches-slus-00654-cht",
+      "title": "Elemental Gearbolt",
+      "serials": [
+        "SLUS-00654"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-00654.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-00654.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slus-00654-cht",
@@ -28496,6 +28960,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-01931-cht",
+      "title": "Fishing Freaks - BassRise",
+      "serials": [
+        "SLPS-01931"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "All Lure, All Stages, Fish Length 999.9 cm Can be Caught. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01931.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01931.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 5
+    },
+    {
       "id": "chtdb-cheats-slps-01930-cht",
       "title": "Fishing Freaks - BassRise",
       "serials": [
@@ -29118,6 +29598,22 @@
       "blockCount": 5
     },
     {
+      "id": "chtdb-2927a622-cheats-sces-03424-cht",
+      "title": "Formula One 2001",
+      "serials": [
+        "SCES-03424"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have 999999 points. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03424.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-03424.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-sces-03404-cht",
       "title": "Formula One 2001",
       "serials": [
@@ -29433,6 +29929,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slus-01129-cht",
+      "title": "FoxKids.com - Micro Maniacs Racing",
+      "serials": [
+        "SLUS-01129"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, All Levels Unlocked, All Secret Options Unlocked. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-01129.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-01129.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 36
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-frank-thomas-big-hurt-baseball-world-gameshark-cht",
@@ -29797,6 +30309,22 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-03252-cht",
+      "title": "From TV Animation One Piece - Tobidase Kaizokudan!",
+      "serials": [
+        "SLPS-03252"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have 999999999 money, Fame MAX, Pirate level MAX. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03252.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03252.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 22
+    },
+    {
       "id": "chtdb-cheats-slps-03251-cht",
       "title": "From TV Animation One Piece - Tobidase Kaizokudan!",
       "serials": [
@@ -29857,6 +30385,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 8
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-02307-cht",
+      "title": "Fun! Fun! Pingu - Youkoso! Nankyoku e",
+      "serials": [
+        "SLPS-02307"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lure For The Fishing Mini Game. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02307.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02307.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slps-02306-cht",
@@ -31018,6 +31562,22 @@
       "blockCount": 17
     },
     {
+      "id": "chtdb-2927a622-cheats-scps-10036-cht",
+      "title": "Ganbare Morikawa-kun 2-gou",
+      "serials": [
+        "SCPS-10036"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Max All Status, Infinite Money, Select Widescreen Aspect Ratio\\16-9. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-10036.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-10036.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 5
+    },
+    {
       "id": "chtdb-cheats-scps-10033-cht",
       "title": "Ganbare Morikawa-kun 2-gou",
       "serials": [
@@ -31397,6 +31957,22 @@
       "blockCount": 9
     },
     {
+      "id": "chtdb-2927a622-patches-scps-10038-cht",
+      "title": "Gensei Kyokou Seirei Kidoudan - Elemental Gearbolt",
+      "serials": [
+        "SCPS-10038"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCPS-10038.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCPS-10038.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-scps-10038-cht",
       "title": "Gensei Kyokou Seirei Kidoudan - Elemental Gearbolt",
       "serials": [
@@ -31766,6 +32342,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 16
+    },
+    {
+      "id": "chtdb-2927a622-patches-sces-02543-cht",
+      "title": "Ghoul Panic",
+      "serials": [
+        "SCES-02543"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02543.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02543.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-ghoul-panic-europe-game-buster-cht",
@@ -33955,6 +34547,22 @@
       "blockCount": 6
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-00930-cht",
+      "title": "GunBullet",
+      "serials": [
+        "SLPS-00930"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Arcade Mode\\P1 Infinite Bullets, Arcade Mode\\P2 Infinite Bullets, Arcade Mode\\P1 Infinite Lives. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00930.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00930.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 8
+    },
+    {
       "id": "chtdb-cheats-slps-00929-cht",
       "title": "GunBullet",
       "serials": [
@@ -34117,6 +34725,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02512.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 10
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-02513-cht",
+      "title": "Gundress Data-shuu",
+      "serials": [
+        "SLPS-02513"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Energy Alissa, Infinite Energy Kay, Infinite Energy Marcia. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02513.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02513.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 10
     },
     {
@@ -34475,6 +35099,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02821.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 2
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-02822-cht",
+      "title": "Happy Salvage - Otakara Disc",
+      "serials": [
+        "SLPS-02822"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Air, Infinite Money. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02822.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02822.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 2
     },
     {
@@ -35544,6 +36184,22 @@
       "blockCount": 8
     },
     {
+      "id": "chtdb-2927a622-cheats-slus-00157-cht",
+      "title": "Hi-Octane - The Track Fights Back!",
+      "serials": [
+        "SLUS-00157"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Shield, Infinite Fuel, Infinite Ammo. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-00157.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-00157.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 8
+    },
+    {
       "id": "chtdb-cheats-sles-03602-cht",
       "title": "Hidden & Dangerous",
       "serials": [
@@ -35736,6 +36392,22 @@
       "blockCount": 10
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-01741-cht",
+      "title": "Hissatsu Pachinko Station 3 - Genshijin ga Ippai",
+      "serials": [
+        "SLPS-01741"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have 9999999 Cr in story mode. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01741.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01741.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slps-01702-cht",
       "title": "Hissatsu Pachinko Station 3 - Genshijin ga Ippai",
       "serials": [
@@ -35749,6 +36421,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-01702.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-03077-cht",
+      "title": "Hissatsu Pachinko Station 4 - Hero-tachi no Chousen",
+      "serials": [
+        "SLPS-03077"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have 999999 credits in story mode. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03077.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03077.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 1
     },
     {
@@ -35797,6 +36485,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-02144.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-02408-cht",
+      "title": "Hissatsu Pachinko Station 7 - CR Chumy House XL & CR Battle Hero V & Fine Play",
+      "serials": [
+        "SLPS-02408"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have 99999 credits in story mode. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02408.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02408.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 1
     },
     {
@@ -36946,6 +37650,22 @@
       "blockCount": 10
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-00344-cht",
+      "title": "Idol Promotion - Suzuki Yumie",
+      "serials": [
+        "SLPS-00344"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Money (9999999), Infinite Fans. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00344.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00344.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-slps-00343-cht",
       "title": "Idol Promotion - Suzuki Yumie",
       "serials": [
@@ -37716,6 +38436,22 @@
       "blockCount": 13
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-03374-cht",
+      "title": "Inuyasha",
+      "serials": [
+        "SLPS-03374"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite & Max Health Inuyasha 998, Infinite Magic Inuyasha 999, Infinite HP Inuyasha in battle. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03374.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03374.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 10
+    },
+    {
       "id": "chtdb-cheats-slps-03361-cht",
       "title": "Inuyasha",
       "serials": [
@@ -37762,6 +38498,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 10
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-03504-cht",
+      "title": "Inuyasha - Sengoku Otogi Gassen",
+      "serials": [
+        "SLPS-03504"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Infinite HP, Unlock Extras. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03504.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03504.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slps-03503-cht",
@@ -40097,6 +40849,22 @@
       "blockCount": 12
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-01825-cht",
+      "title": "Kaitou Ranma Miyabi",
+      "serials": [
+        "SLPS-01825"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Money (9999). chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01825.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01825.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slps-01824-cht",
       "title": "Kaitou Ranma Miyabi",
       "serials": [
@@ -40548,6 +41316,22 @@
       "blockCount": 18
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-02202-cht",
+      "title": "Kidou Senshi Gundam - Gihren no Yabou - Zeon no Keifu - Kimitsu Eizou Disc Tokubetsu-hen",
+      "serials": [
+        "SLPS-02202"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Money, Ship 1 Codes\\Now Hp 65535, Ship 1 Codes\\Max Hp 65535. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02202.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02202.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 13
+    },
+    {
       "id": "chtdb-cheats-slps-02820-cht",
       "title": "Kidou Senshi Gundam - Gihren no Yabou - Zeon no Keifu - Kouryaku Shireisho",
       "serials": [
@@ -40562,6 +41346,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 9
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-03302-cht",
+      "title": "Kids Station - Barbapapa",
+      "serials": [
+        "SLPS-03302"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Hearts apple minigame (yellow charcter). chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03302.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03302.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slps-03301-cht",
@@ -40594,6 +41394,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 6
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-03403-cht",
+      "title": "Kids Station - Kamen Rider Heroes",
+      "serials": [
+        "SLPS-03403"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives Destroy Objects, Infinite Health, Infinite Lives obstacle race. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03403.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03403.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 3
     },
     {
       "id": "chtdb-cheats-slps-03402-cht",
@@ -42647,6 +43463,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-02204-cht",
+      "title": "L no Kisetsu - A Piece of Memories",
+      "serials": [
+        "SLPS-02204"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "All options to choose from, 100% CG achievement rate, 100% root achievement rate. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02204.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02204.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 19
+    },
+    {
       "id": "chtdb-cheats-slps-02203-cht",
       "title": "L no Kisetsu - A Piece of Memories",
       "serials": [
@@ -43690,6 +44522,22 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-2927a622-cheats-sles-00614-cht",
+      "title": "Lifeforce Tenka",
+      "serials": [
+        "SLES-00614"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Widescreen 16-9. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00614.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00614.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-sles-00613-cht",
       "title": "Lifeforce Tenka",
       "serials": [
@@ -44063,6 +44911,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sles-00451-cht",
+      "title": "Lomax",
+      "serials": [
+        "SLES-00451"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Money, Infinite Bridgebuilder, Infinite Grabhelmet. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00451.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00451.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slps-00987-cht",
@@ -45417,6 +46281,22 @@
       "blockCount": 5
     },
     {
+      "id": "chtdb-2927a622-cheats-sces-02178-cht",
+      "title": "Magische Tetris Uitdaging",
+      "serials": [
+        "SCES-02178"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Max Score, P2 Max Score, Press L2 For P1 Max Gauge. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-02178.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-02178.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-slps-02995-cht",
       "title": "Mahjong de Asobo",
       "serials": [
@@ -45735,6 +46615,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-03538-cht",
+      "title": "Marl Jong!!",
+      "serials": [
+        "SLPS-03538"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Ic (60000). chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03538.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03538.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slps-03537-cht",
@@ -47864,6 +48760,22 @@
       "blockCount": 16
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-03291-cht",
+      "title": "Memories Off 2nd",
+      "serials": [
+        "SLPS-03291"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "SPECIAL fully open, Shortcut fully open, Album fully open. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03291.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03291.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 6
+    },
+    {
       "id": "chtdb-cheats-slps-03289-cht",
       "title": "Memories Off 2nd",
       "serials": [
@@ -49140,6 +50052,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 4
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-01276-cht",
+      "title": "Misa no Mahou Monogatari",
+      "serials": [
+        "SLPS-01276"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "All stats 999 (except the first one that is fatigue), Infinite HP in combat, Infinite MP in combat. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01276.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01276.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 9
     },
     {
       "id": "chtdb-cheats-slps-01274-cht",
@@ -52493,6 +53421,22 @@
       "blockCount": 11
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-01050-cht",
+      "title": "Namco Museum Encore",
+      "serials": [
+        "SLPS-01050"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Rolling Thunder Infinite Time, Rolling Thunder P1 Infinite Lives, Rolling Thunder P2 Infinite Lives. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01050.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01050.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 20
+    },
+    {
       "id": "chtdb-cheats-slps-00765-cht",
       "title": "Namco Museum Encore",
       "serials": [
@@ -52555,6 +53499,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 22
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-00210-cht",
+      "title": "Namco Museum Vol. 2",
+      "serials": [
+        "SLPS-00210"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Dragon Buster Infinite Credits, Dragon Buster P1 Infinite Fireballs, Dragon Buster P1 Infinite Vitality. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00210.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00210.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 17
     },
     {
       "id": "chtdb-cheats-sces-00267-cht",
@@ -53512,6 +54472,22 @@
       "blockCount": 13
     },
     {
+      "id": "chtdb-2927a622-cheats-sles-00529-cht",
+      "title": "NBA Jam Extreme",
+      "serials": [
+        "SLES-00529"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Other Team Gets No Points. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00529.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00529.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-nba-jam-extreme-world-gameshark-cht",
       "title": "NBA Jam Extreme",
       "serials": [
@@ -54321,6 +55297,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-2927a622-cheats-sles-02700-cht",
+      "title": "Need for Speed - Porsche 2000",
+      "serials": [
+        "SLES-02700"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Stopwatch 00.00.00, Timer frozen (Time trials), Always good grip. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-02700.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-02700.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 36
+    },
+    {
       "id": "chtdb-cheats-sles-02689-cht",
       "title": "Need for Speed - Porsche 2000",
       "serials": [
@@ -54383,6 +55375,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 7
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sles-01789-cht",
+      "title": "Need for Speed - Road Challenge",
+      "serials": [
+        "SLES-01789"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "99999999 Credits, Infinite Time In Pursuit Mode Change view to activate, Turbo Acceleration Mode. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-01789.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-01789.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 59
     },
     {
       "id": "chtdb-cheats-sles-01788-cht",
@@ -55772,6 +56780,22 @@
       "blockCount": 18
     },
     {
+      "id": "chtdb-2927a622-cheats-slus-00650-cht",
+      "title": "Nickelodeon Rugrats - Search for Reptar",
+      "serials": [
+        "SLUS-00650"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Health, Infinite Time, Infinite Battery Energy. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-00650.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLUS-00650.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 3
+    },
+    {
       "id": "chtdb-cheats-sles-02912-cht",
       "title": "Nickelodeon Rugrats - Studio Tour",
       "serials": [
@@ -56298,6 +57322,22 @@
       "blockCount": 13
     },
     {
+      "id": "chtdb-2927a622-cheats-sles-00757-cht",
+      "title": "Ninja - L'Ombre des Tenebres",
+      "serials": [
+        "SLES-00757"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Health, Infinite Money, Infinite Lives. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00757.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00757.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 10
+    },
+    {
       "id": "chtdb-cheats-sles-00756-cht",
       "title": "Ninja - Shadow of Darkness",
       "serials": [
@@ -56666,6 +57706,22 @@
       "blockCount": 9
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-00316-cht",
+      "title": "Noel - Not Digital",
+      "serials": [
+        "SLPS-00316"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Account Maximum. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00316.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00316.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slps-00304-cht",
       "title": "Noel - Not Digital",
       "serials": [
@@ -56983,6 +58039,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-2927a622-patches-sles-11505-cht",
+      "title": "Oddworld - Abe's Exoddus",
+      "serials": [
+        "SLES-11505"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-11505.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-11505.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sles-01503-cht",
@@ -59384,6 +60456,22 @@
       "blockCount": 7
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-01804-cht",
+      "title": "Patlabor - The Game - Taikenban Ver. 1.0",
+      "serials": [
+        "SLPS-01804"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Katsumi Infinite HP In Battle, Kiddy Infinite HP In Battle, Nami Infinite HP In Battle. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01804.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01804.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 3
+    },
+    {
       "id": "chtdb-cheats-slus-01539-cht",
       "title": "Patriotic Pinball",
       "serials": [
@@ -59975,6 +61063,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-01116-cht",
+      "title": "Photo Genic",
+      "serials": [
+        "SLPS-01116"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite TP, Infinite Money, Max Sensitive Ability. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01116.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01116.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-slps-01092-cht",
       "title": "Photo Genic",
       "serials": [
@@ -60564,6 +61668,38 @@
       "blockCount": 4
     },
     {
+      "id": "chtdb-2927a622-patches-sces-00886-cht",
+      "title": "Point Blank",
+      "serials": [
+        "SCES-00886"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-00886.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-00886.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-patches-slus-00481-cht",
+      "title": "Point Blank",
+      "serials": [
+        "SLUS-00481"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-00481.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-00481.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-sces-00886-cht",
       "title": "Point Blank",
       "serials": [
@@ -60613,6 +61749,38 @@
       "blockCount": 2
     },
     {
+      "id": "chtdb-2927a622-patches-sces-02180-cht",
+      "title": "Point Blank 2",
+      "serials": [
+        "SCES-02180"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02180.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02180.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-patches-slus-00796-cht",
+      "title": "Point Blank 2",
+      "serials": [
+        "SLUS-00796"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-00796.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-00796.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-sces-02180-cht",
       "title": "Point Blank 2",
       "serials": [
@@ -60643,6 +61811,38 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 8
+    },
+    {
+      "id": "chtdb-2927a622-patches-sces-03383-cht",
+      "title": "Point Blank 3",
+      "serials": [
+        "SCES-03383"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-03383.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-03383.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-patches-slus-01354-cht",
+      "title": "Point Blank 3",
+      "serials": [
+        "SLUS-01354"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-01354.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-01354.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sces-03383-cht",
@@ -62918,6 +64118,22 @@
       "blockCount": 5
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-02047-cht",
+      "title": "R",
+      "serials": [
+        "SLPS-02047"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Have All 5 Group Members, Max Score. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02047.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02047.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-slps-02045-cht",
       "title": "R",
       "serials": [
@@ -64072,6 +65288,22 @@
       "sourceUrl": "https://github.com/libretro/libretro-database/blob/ff28a5e5bca21f7ae2001602d2e0585cf66c9b5c/cht/Sony%20-%20PlayStation/Rat%20Attack%21%20%28USA%2C%20Europe%29%20%28GameShark%29.cht",
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
+      "blockCount": 12
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sles-00519-cht",
+      "title": "Raven Project, The",
+      "serials": [
+        "SLES-00519"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Shield, Infinite Power, Infinite Fuel. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00519.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00519.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 12
     },
     {
@@ -65581,6 +66813,54 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 24
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sles-00969-cht",
+      "title": "Resident Evil - Director's Cut",
+      "serials": [
+        "SLES-00969"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Health, L1 + X Button For Save Anywhere (Maybe needs 1 Ink Ribbon), Infinite Ammo Gun. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00969.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00969.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 5
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sles-00970-cht",
+      "title": "Resident Evil - Director's Cut",
+      "serials": [
+        "SLES-00970"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Health, Have All Files, Infinite Ammo gun. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00970.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00970.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sles-00971-cht",
+      "title": "Resident Evil - Director's Cut",
+      "serials": [
+        "SLES-00971"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Chris & Jill Infinite Health, Chris & Jill Save anywhere (Press L1 & Select Pad 2), Rebecca Infinite Health. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00971.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00971.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 18
     },
     {
       "id": "chtdb-cheats-slus-00551-cht",
@@ -67512,6 +68792,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-91093-cht",
+      "title": "Rockman - Battle & Chase",
+      "serials": [
+        "SLPS-91093"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Maximum Speed, Infinite Time, No Lap. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91093.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-91093.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 3
+    },
+    {
       "id": "chtdb-cheats-slps-00764-cht",
       "title": "Rockman - Battle & Chase",
       "serials": [
@@ -68508,6 +69804,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-00739-cht",
+      "title": "Saber Marionette J - Battle Sabers",
+      "serials": [
+        "SLPS-00739"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Infinite Energy, P2 Infinite Energy, P1 Full Power Bar. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00739.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00739.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 5
+    },
+    {
       "id": "chtdb-cheats-slps-00738-cht",
       "title": "Saber Marionette J - Battle Sabers",
       "serials": [
@@ -69364,6 +70676,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-01561-cht",
+      "title": "SD Gundam - GGeneration",
+      "serials": [
+        "SLPS-01561"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Money, Ship 1 Infinite HP & EN, All MS Infinite HP & EN From Ship 1. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01561.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01561.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 6
+    },
+    {
       "id": "chtdb-cheats-slps-01560-cht",
       "title": "SD Gundam - GGeneration",
       "serials": [
@@ -70147,6 +71475,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 6
+    },
+    {
+      "id": "chtdb-2927a622-cheats-scps-10005-cht",
+      "title": "Shanghai - Banri no Choujou",
+      "serials": [
+        "SCPS-10005"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Helps in Arcade Mode. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-10005.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-10005.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-scps-10004-cht",
@@ -71636,6 +72980,22 @@
       "blockCount": 3
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-02453-cht",
+      "title": "Simple 1500 Series Vol. 17 - The Bike Race",
+      "serials": [
+        "SLPS-02453"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Max Coin, Always 1st Place, Start In Last Lap. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02453.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02453.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 7
+    },
+    {
       "id": "chtdb-cheats-slps-02303-cht",
       "title": "Simple 1500 Series Vol. 17 - The Bike Race",
       "serials": [
@@ -71698,6 +73058,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-02756-cht",
+      "title": "Simple 1500 Series Vol. 30 - The Basket - 1 on 1 Plus",
+      "serials": [
+        "SLPS-02756"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Easy Scores, P2 Scores Nothing, Freeze Timer At 60.0 (Switch Off code As Necessary). chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02756.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02756.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 5
     },
     {
       "id": "chtdb-cheats-slps-02908-cht",
@@ -71793,6 +73169,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-03009.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-03036-cht",
+      "title": "Simple 1500 Series Vol. 45 - The Block Kuzushi 2",
+      "serials": [
+        "SLPS-03036"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Balls. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03036.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03036.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 1
     },
     {
@@ -72052,6 +73444,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-03472-cht",
+      "title": "Simple Character 2000 Series Vol. 13 - Shin Kidou Senki Gundam W - The Battle",
+      "serials": [
+        "SLPS-03472"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Infinite Energy. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03472.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03472.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
       "id": "chtdb-cheats-slps-03473-cht",
       "title": "Simple Character 2000 Series Vol. 14 - Nante Tantei Idol - The Jigsaw Puzzle",
       "serials": [
@@ -72165,6 +73573,22 @@
       "blockCount": 1
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-03156-cht",
+      "title": "Sister Princess",
+      "serials": [
+        "SLPS-03156"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "All characters clear (clear data of the least one person is required to choose the bonus mode), Degree of kindred Max Karen, Degree of kindred Max Spike. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03156.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03156.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 13
+    },
+    {
       "id": "chtdb-cheats-slps-03154-cht",
       "title": "Sister Princess",
       "serials": [
@@ -72178,6 +73602,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-03154.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 13
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-03523-cht",
+      "title": "Sister Princess 2",
+      "serials": [
+        "SLPS-03523"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "All Galleries + 01h, Degree of kindred Max Karen, Degree of kindred Max Spike. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03523.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03523.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 13
     },
     {
@@ -72261,6 +73701,38 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-2927a622-patches-sles-01091-cht",
+      "title": "Skullmonkeys",
+      "serials": [
+        "SLES-01091"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-01091.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-01091.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-patches-sles-01092-cht",
+      "title": "Skullmonkeys",
+      "serials": [
+        "SLES-01092"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-01092.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-01092.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sles-01090-cht",
@@ -73343,6 +74815,22 @@
       "blockCount": 9
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-01331-cht",
+      "title": "Soukou Kihei Votoms - Woodo Kummen",
+      "serials": [
+        "SLPS-01331"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Ammo Machine Gun, Infinite Arm Punch. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01331.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01331.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-slps-01330-cht",
       "title": "Soukou Kihei Votoms - Woodo Kummen",
       "serials": [
@@ -73357,6 +74845,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-00982-cht",
+      "title": "Soukou Kihei Votoms Gaiden - Ao no Kishi Berserga Monogatari",
+      "serials": [
+        "SLPS-00982"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "P1 Infinite HP, P2 Infinite Energy, Money MAX. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00982.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00982.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
     },
     {
       "id": "chtdb-cheats-slps-00981-cht",
@@ -74505,6 +76009,22 @@
       "blockCount": 13
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-01056-cht",
+      "title": "Spectral Force",
+      "serials": [
+        "SLPS-01056"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Fund\\Dark Kingdom, Infinite Fund\\Holy Kingdom, Infinite Fund\\Green Kingdom. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01056.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01056.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 6
+    },
+    {
       "id": "chtdb-cheats-slps-00969-cht",
       "title": "Spectral Force",
       "serials": [
@@ -75442,6 +76962,22 @@
       "blockCount": 67
     },
     {
+      "id": "chtdb-2927a622-cheats-scps-10085-cht",
+      "title": "Spyro the Dragon",
+      "serials": [
+        "SCPS-10085"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Timer, Invincibility, Hundred percent. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-10085.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-10085.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-sces-01438-cht",
       "title": "Spyro the Dragon",
       "serials": [
@@ -76358,6 +77894,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 20
+    },
+    {
+      "id": "chtdb-2927a622-patches-sles-10644-cht",
+      "title": "Star Wars - Rebel Assault II - The Hidden Empire",
+      "serials": [
+        "SLES-10644"
+      ],
+      "authors": [
+        "PeterDelta"
+      ],
+      "description": "NTSC Mode. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-10644.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLES-10644.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sles-00584-cht",
@@ -78264,6 +79816,22 @@
       "blockCount": 14
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-03238-cht",
+      "title": "Summon Night 2",
+      "serials": [
+        "SLPS-03238"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Energy Character 1, Infinite Energy Character 2, Infinite Energy character 3. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03238.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03238.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 12
+    },
+    {
       "id": "chtdb-cheats-slps-03237-cht",
       "title": "Summon Night 2",
       "serials": [
@@ -78604,6 +80172,22 @@
       "blockCount": 6
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-00554-cht",
+      "title": "Super Robot Shooting",
+      "serials": [
+        "SLPS-00554"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Bomb, Infinite HP, Infinite Extra. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00554.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00554.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 3
+    },
+    {
       "id": "chtdb-cheats-slps-00553-cht",
       "title": "Super Robot Shooting",
       "serials": [
@@ -78666,6 +80250,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 23
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-03148-cht",
+      "title": "Super Robot Taisen Alpha Gaiden",
+      "serials": [
+        "SLPS-03148"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Money, After 1 Battle, Level Max, Infinite En. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03148.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03148.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 18
     },
     {
       "id": "chtdb-cheats-slps-03147-cht",
@@ -79792,6 +81392,22 @@
       "blockCount": 27
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-03050-cht",
+      "title": "Tales of Eternia",
+      "serials": [
+        "SLPS-03050"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Max HP - Rid, LV Max Rid, Max HP - Farah. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03050.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03050.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 14
+    },
+    {
       "id": "chtdb-cheats-slps-03045-cht",
       "title": "Tales of Eternia",
       "serials": [
@@ -79821,6 +81437,22 @@
       "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLPS-03375.cht",
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
+      "blockCount": 4
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-03376-cht",
+      "title": "Tales of Fandom Vol. 1 - Mint Version",
+      "serials": [
+        "SLPS-03376"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "All Gallery/All Modes/All Characteres, Timer Stop, State Normality. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03376.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03376.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
       "blockCount": 4
     },
     {
@@ -79918,6 +81550,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-03016-cht",
+      "title": "Tantei Jinguuji Saburou - Mikan no Report",
+      "serials": [
+        "SLPS-03016"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "100 sheets bar chip. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03016.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-03016.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slps-00544-cht",
@@ -80671,6 +82319,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-01015-cht",
+      "title": "Tenkuu no Escaflowne",
+      "serials": [
+        "SLPS-01015"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite HP in battle. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01015.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-01015.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-slps-01014-cht",
@@ -82123,6 +83787,39 @@
       "blockCount": 8
     },
     {
+      "id": "chtdb-2927a622-cheats-slps-00666-cht",
+      "title": "Time Crisis",
+      "serials": [
+        "SLPS-00666"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Continues, Stop Countdown Timer, Infinite Bullets. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00666.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00666.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 5
+    },
+    {
+      "id": "chtdb-2927a622-patches-sces-00657-cht",
+      "title": "Time Crisis",
+      "serials": [
+        "SCES-00657"
+      ],
+      "authors": [
+        "PeterDelta",
+        "Bratwurstmensch"
+      ],
+      "description": "NTSC Mode, No Gun Flash. Newer copy of the chtdb patches file at 2927a622; replaces the older pinned copy.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-00657.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-00657.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-sces-00657-cht",
       "title": "Time Crisis",
       "serials": [
@@ -82171,22 +83868,6 @@
       "blockCount": 7
     },
     {
-      "id": "chtdb-patches-sces-00657-cht",
-      "title": "Time Crisis",
-      "serials": [
-        "SCES-00657"
-      ],
-      "authors": [
-        "PeterDelta"
-      ],
-      "description": "NTSC Mode",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-00657.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-00657.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-time-crisis-world-gameshark-cht",
       "title": "Time Crisis",
       "serials": [
@@ -82205,6 +83886,38 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 26
+    },
+    {
+      "id": "chtdb-2927a622-patches-sces-02776-cht",
+      "title": "Time Crisis - Project Titan",
+      "serials": [
+        "SCES-02776"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02776.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SCES-02776.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
+    },
+    {
+      "id": "chtdb-2927a622-patches-slus-01336-cht",
+      "title": "Time Crisis - Project Titan",
+      "serials": [
+        "SLUS-01336"
+      ],
+      "authors": [
+        "Bratwurstmensch"
+      ],
+      "description": "No Gun Flash. chtdb patches file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-01336.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/patches/SLUS-01336.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sces-02776-cht",
@@ -82373,6 +84086,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 3
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sces-01998-cht",
+      "title": "Tiny Toon Adventures - Buster and the Beanstalk",
+      "serials": [
+        "SCES-01998"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Health. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-01998.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCES-01998.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "chtdb-cheats-sces-01997-cht",
@@ -82745,6 +84474,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 28
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-00065-cht",
+      "title": "Tokimeki Memorial - Forever with You",
+      "serials": [
+        "SLPS-00065"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Main character Physical condition 999, Main character Humanities 999, Main character Science 999. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00065.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-00065.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 11
     },
     {
       "id": "chtdb-cheats-slps-00064-cht",
@@ -83365,6 +85110,38 @@
       "blockCount": 19
     },
     {
+      "id": "chtdb-2927a622-cheats-sles-03335-cht",
+      "title": "Tomb Raider Chronicles - La Leggenda di Lara Croft",
+      "serials": [
+        "SLES-03335"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Select Cutscene! (Press Select & L1), All levels Don't select the last three levels, they don't exist. (Press Select & L2), Special features unlocked. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-03335.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-03335.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 3
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sles-00719-cht",
+      "title": "Tomb Raider II - Starring Lara Croft",
+      "serials": [
+        "SLES-00719"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Level Completed (Presss L2 & R2 & Start), Infinite Oxygen, Infinite Small & large medi-pack. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00719.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00719.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 11
+    },
+    {
       "id": "chtdb-cheats-sles-00718-cht",
       "title": "Tomb Raider II - Starring Lara Croft",
       "serials": [
@@ -83765,6 +85542,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 11
+    },
+    {
+      "id": "chtdb-2927a622-cheats-scps-18009-cht",
+      "title": "Tomoyasu Hotei - Stolen Song",
+      "serials": [
+        "SCPS-18009"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Practice All, Challenge Mode BATTLE OF GUITARISTS Score 999, (I always win) wins score of 0 RIFF1. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-18009.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SCPS-18009.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 7
     },
     {
       "id": "chtdb-cheats-scps-18007-cht",
@@ -89901,6 +91694,22 @@
       "blockCount": 5
     },
     {
+      "id": "chtdb-2927a622-cheats-sles-00138-cht",
+      "title": "World Cup Golf - Professional Edition",
+      "serials": [
+        "SLES-00138"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Lives, Infinite Lock-On Laser Energy, Infinite Shield. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00138.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00138.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 3
+    },
+    {
       "id": "libretro-ps1-cht-sony-playstation-world-cup-golf-professional-edition-usa-europe-gameshark-cht",
       "title": "World Cup Golf - Professional Edition",
       "serials": [
@@ -91505,6 +93314,22 @@
       "blockCount": 26
     },
     {
+      "id": "chtdb-2927a622-cheats-sles-00812-cht",
+      "title": "Xenocracy - The Ultimate Solar War",
+      "serials": [
+        "SLES-00812"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite Le550, Infinite Leurre Passive, Infinite Armac. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00812.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-00812.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 4
+    },
+    {
       "id": "chtdb-cheats-sles-00811-cht",
       "title": "Xenocracy - The Ultimate Solar War",
       "serials": [
@@ -91960,6 +93785,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 8
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sles-03951-cht",
+      "title": "Yu-Gi-Oh! Forbidden Memories",
+      "serials": [
+        "SLES-03951"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Infinite LP Player, Opponent has no energy. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-03951.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-03951.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-sles-03949-cht",
@@ -92599,6 +94440,22 @@
       "sourceName": "DuckStation Community Cheat Database",
       "license": "See upstream source terms",
       "blockCount": 2
+    },
+    {
+      "id": "chtdb-2927a622-cheats-slps-02244-cht",
+      "title": "Zipangu-jima - Unmei wa Saikoro ga Kimeru!",
+      "serials": [
+        "SLPS-02244"
+      ],
+      "authors": [
+        "DuckStation CHTDB contributors / original code authors"
+      ],
+      "description": "Pilot Energy, Max Money, The Reputation Of The Current 100%. chtdb cheats file at 2927a622; the first pack for this serial.",
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02244.cht",
+      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLPS-02244.cht",
+      "sourceName": "DuckStation Community Cheat Database",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 17
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-zoboomafoo-leapin-lemurs-usa-gameshark-cht",

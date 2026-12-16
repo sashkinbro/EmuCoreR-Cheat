@@ -1,0 +1,21 @@
+{
+  "withdrawnAt": "2026-12-16",
+  "reason": "Superseded by batch-012: a newer pinned copy of the same chtdb file (same path, same serial) contains every code of the withdrawn copy.",
+  "entries": [
+    {
+      "id": "chtdb-patches-sces-00657-cht",
+      "title": "Time Crisis",
+      "serials": [
+        "SCES-00657"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-00657.cht",
+      "keptInstead": [
+        {
+          "serial": "SCES-00657",
+          "id": "chtdb-2927a622-patches-sces-00657-cht",
+          "relation": "superseded"
+        }
+      ]
+    }
+  ]
+}

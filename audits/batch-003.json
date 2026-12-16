@@ -239,20 +239,6 @@
       "blockCount": 1,
       "titleOverride": "Tekken 3",
       "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-01237.cht"
-    },
-    {
-      "kind": "external",
-      "path": "patches/SCES-00657.cht",
-      "source": "duckstation/chtdb",
-      "revision": "f6613303fe124214b298339b98a49adefbd11faa",
-      "sizeBytes": 195,
-      "sha256": "95C04DAEC520745DD83DC50F4241427029E889C766647FB236A11FA7C3E89C62",
-      "serials": [
-        "SCES-00657"
-      ],
-      "blockCount": 1,
-      "titleOverride": "Time Crisis",
-      "serialEvidenceUrl": "https://github.com/duckstation/chtdb/blob/f6613303fe124214b298339b98a49adefbd11faa/patches/SCES-00657.cht"
     }
   ]
 }

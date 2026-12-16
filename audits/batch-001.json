@@ -38193,18 +38193,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-03414.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 144,
-      "sha256": "1DE8ED098B6B2F37558093AD3A629581B71453DDE8CE279A13AFA06E82C579C0",
-      "serials": [
-        "SLES-03414"
-      ],
-      "blockCount": 1
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLES-03415.cht",
       "source": "duckstation/chtdb",
       "revision": "aa70de735d791639a210faa52ee974de61a10347",
@@ -39294,18 +39282,6 @@
         "SLES-03946"
       ],
       "blockCount": 4
-    },
-    {
-      "kind": "external",
-      "path": "cheats/SLES-03949.cht",
-      "source": "duckstation/chtdb",
-      "revision": "aa70de735d791639a210faa52ee974de61a10347",
-      "sizeBytes": 223,
-      "sha256": "B05D81D389F0DC7161DAD7A2E9CCBD0A4AB6478305D8F5E3CA669BA194228B4F",
-      "serials": [
-        "SLES-03949"
-      ],
-      "blockCount": 2
     },
     {
       "kind": "external",

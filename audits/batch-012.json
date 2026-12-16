@@ -484,22 +484,6 @@
     },
     {
       "kind": "external",
-      "path": "cheats/SLES-03951.cht",
-      "source": "duckstation/chtdb",
-      "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",
-      "sizeBytes": 220,
-      "sha256": "625A6268EA26BB5E711F475686A4122E085EDBA3AC58873FF3B99A05A572C7EA",
-      "serials": [
-        "SLES-03951"
-      ],
-      "blockCount": 2,
-      "titleOverride": "Yu-Gi-Oh! Forbidden Memories",
-      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
-      "codeEvidenceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-03951.cht",
-      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Yu-Gi-Oh! Forbidden Memories (Spain))."
-    },
-    {
-      "kind": "external",
       "path": "cheats/SLPS-00065.cht",
       "source": "duckstation/chtdb",
       "revision": "2927a622d03bbdbe9a677271462c29023c26cb95",

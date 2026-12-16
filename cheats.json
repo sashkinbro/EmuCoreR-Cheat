@@ -5958,22 +5958,6 @@
       "blockCount": 1
     },
     {
-      "id": "chtdb-cheats-sles-03414-cht",
-      "title": "Army Men - Lock 'n' Load",
-      "serials": [
-        "SLES-03414"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite Health Mission 1",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03414.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03414.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 1
-    },
-    {
       "id": "libretro-ps1-cht-sony-playstation-army-men-lock-n-load-europe-game-buster-cht",
       "title": "Army Men - Lock 'n' Load",
       "serials": [
@@ -117694,38 +117678,6 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 8
-    },
-    {
-      "id": "chtdb-2927a622-cheats-sles-03951-cht",
-      "title": "Yu-Gi-Oh! Forbidden Memories",
-      "serials": [
-        "SLES-03951"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "Infinite LP Player, Opponent has no energy. chtdb cheats file at 2927a622; every block adds codes the other packs for this serial lack.",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-03951.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-03951.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "Cheat data copyright the original authors; link-only",
-      "blockCount": 2
-    },
-    {
-      "id": "chtdb-cheats-sles-03949-cht",
-      "title": "Yu-Gi-Oh! Forbidden Memories",
-      "serials": [
-        "SLES-03949"
-      ],
-      "authors": [
-        "DuckStation CHTDB contributors / original code authors"
-      ],
-      "description": "P1 9999 Lebenspunkte, P2 keine Lebenspunkte",
-      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03949.cht",
-      "sourceUrl": "https://github.com/duckstation/chtdb/blob/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03949.cht",
-      "sourceName": "DuckStation Community Cheat Database",
-      "license": "See upstream source terms",
-      "blockCount": 2
     },
     {
       "id": "chtdb-cheats-slus-01411-cht",

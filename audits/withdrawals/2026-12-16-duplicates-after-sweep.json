@@ -1,0 +1,51 @@
+{
+  "withdrawnAt": "2026-12-16",
+  "reason": "Duplicate audit after batches 012-015 (same rule as 2026-12-16-duplicates.json): every active code line of each withdrawn pack is contained in a larger libretro complement pack for its only serial, whose retained blocks combine these codes with new ones. Code lines normalised for whitespace, separators and case; compared as sets.",
+  "entries": [
+    {
+      "id": "chtdb-cheats-sles-03414-cht",
+      "title": "Army Men - Lock 'n' Load",
+      "serials": [
+        "SLES-03414"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03414.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-03414",
+          "id": "libretro-ps1-novel-sles-03414-4ee304b8",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-2927a622-cheats-sles-03951-cht",
+      "title": "Yu-Gi-Oh! Forbidden Memories",
+      "serials": [
+        "SLES-03951"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/2927a622d03bbdbe9a677271462c29023c26cb95/cheats/SLES-03951.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-03951",
+          "id": "libretro-ps1-novel-sles-03951-e8f3dccf",
+          "relation": "subset"
+        }
+      ]
+    },
+    {
+      "id": "chtdb-cheats-sles-03949-cht",
+      "title": "Yu-Gi-Oh! Forbidden Memories",
+      "serials": [
+        "SLES-03949"
+      ],
+      "downloadUrl": "https://raw.githubusercontent.com/duckstation/chtdb/aa70de735d791639a210faa52ee974de61a10347/cheats/SLES-03949.cht",
+      "keptInstead": [
+        {
+          "serial": "SLES-03949",
+          "id": "libretro-ps1-novel-sles-03949-1f43f14e",
+          "relation": "subset"
+        }
+      ]
+    }
+  ]
+}

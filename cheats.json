@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:13:46Z",
+  "generatedAt": "2026-12-16T19:17:25Z",
   "entries": [
     {
       "id": "chtdb-cheats-slps-01169-cht",
@@ -43067,6 +43067,25 @@
       "blockCount": 5
     },
     {
+      "id": "chtdb-fork-jsekellick-f3fd0600-cheats-scps-45014-cht",
+      "title": "Kowloon's Gate - Kowloon Fuusuiden",
+      "serials": [
+        "SCPS-45014",
+        "SCPS-45015",
+        "SCPS-45016",
+        "SCPS-45017"
+      ],
+      "authors": [
+        "Jared_S"
+      ],
+      "description": "Infinite Money, Unlimited HP. Unmerged cheats file from JSekellick's chtdb fork (f3fd0600); the first pack for these discs.",
+      "downloadUrl": "https://raw.githubusercontent.com/JSekellick/chtdb/f3fd06007fe882c6491a008b17298da4a85d8296/cheats/SCPS-45014.cht",
+      "sourceUrl": "https://github.com/JSekellick/chtdb/blob/f3fd06007fe882c6491a008b17298da4a85d8296/cheats/SCPS-45014.cht",
+      "sourceName": "DuckStation CHTDB fork by JSekellick",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 2
+    },
+    {
       "id": "chtdb-cheats-scus-94303-cht",
       "title": "Krazy Ivan",
       "serials": [
@@ -54269,6 +54288,22 @@
       "sourceName": "libretro PlayStation 1 Cheats",
       "license": "CC-BY-SA-4.0",
       "blockCount": 21
+    },
+    {
+      "id": "chtdb-fork-cor094-2ab99d63-patches-slus-00329-cht",
+      "title": "NBA Hangtime",
+      "serials": [
+        "SLUS-00329"
+      ],
+      "authors": [
+        "cor094"
+      ],
+      "description": "Skip \"Select Player and Press Start. Unmerged patches file from cor094's chtdb fork (2ab99d63); every block adds codes the other packs for this serial lack.",
+      "downloadUrl": "https://raw.githubusercontent.com/cor094/chtdb/2ab99d63efebe2c4aeb42f246ff29dba2668796a/patches/SLUS-00329.cht",
+      "sourceUrl": "https://github.com/cor094/chtdb/blob/2ab99d63efebe2c4aeb42f246ff29dba2668796a/patches/SLUS-00329.cht",
+      "sourceName": "DuckStation CHTDB fork by cor094",
+      "license": "Cheat data copyright the original authors; link-only",
+      "blockCount": 1
     },
     {
       "id": "libretro-ps1-cht-sony-playstation-nba-hangtime-usa-gameshark-cht",

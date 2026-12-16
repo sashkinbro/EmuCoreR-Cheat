@@ -1,0 +1,41 @@
+{
+  "batchId": "batch-013",
+  "verifiedAt": "2026-12-16T19:17:25Z",
+  "entries": [
+    {
+      "kind": "external",
+      "path": "cheats/SCPS-45014.cht",
+      "source": "JSekellick/chtdb",
+      "revision": "f3fd06007fe882c6491a008b17298da4a85d8296",
+      "sizeBytes": 194,
+      "sha256": "F743A97FD29C8E664BFA574D584279E490DFCFBCE23D05E317C7C7A9ECC09ACB",
+      "serials": [
+        "SCPS-45014",
+        "SCPS-45015",
+        "SCPS-45016",
+        "SCPS-45017"
+      ],
+      "blockCount": 2,
+      "titleOverride": "Kowloon's Gate - Kowloon Fuusuiden",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/JSekellick/chtdb/blob/f3fd06007fe882c6491a008b17298da4a85d8296/cheats/SCPS-45014.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (Kowloon's Gate - Kowloon Fuusuiden (Japan, Asia) (Disc 1) (Byakko) (Shokai Genteiban)). Identical file cheats/SCPS-45015.cht lists SCPS-45015 (Kowloon's Gate - Kowloon Fuusuiden (Japan, Asia) (Disc 2) (Genbu) (Shokai Genteiban)). Identical file cheats/SCPS-45016.cht lists SCPS-45016 (Kowloon's Gate - Kowloon Fuusuiden (Japan, Asia) (Disc 3) (Suzaku) (Shokai Genteiban)). Identical file cheats/SCPS-45017.cht lists SCPS-45017 (Kowloon's Gate - Kowloon Fuusuiden (Japan, Asia) (Disc 4) (Seiryuu) (Shokai Genteiban))."
+    },
+    {
+      "kind": "external",
+      "path": "patches/SLUS-00329.cht",
+      "source": "cor094/chtdb",
+      "revision": "2ab99d63efebe2c4aeb42f246ff29dba2668796a",
+      "sizeBytes": 456,
+      "sha256": "9CD7A27B54E5A1044BD2C5B825E89640254809B0BDABD09E2893A03489780412",
+      "serials": [
+        "SLUS-00329"
+      ],
+      "blockCount": 1,
+      "titleOverride": "NBA Hangtime",
+      "serialEvidenceUrl": "https://github.com/libretro/libretro-database/blob/cfa993720857619c41e117863462e857fa3db9a9/metadat/redump/Sony%20-%20PlayStation.dat",
+      "codeEvidenceUrl": "https://github.com/cor094/chtdb/blob/2ab99d63efebe2c4aeb42f246ff29dba2668796a/patches/SLUS-00329.cht",
+      "codeEvidenceNotes": "Whole unchanged upstream file. Strict checks: every line parsed by the catalog parser, only core-supported GameShark instructions with in-RAM addresses, no setting overrides; every block adds codes no other catalog pack for this serial has. Serial verified in the redump DAT (NBA Hangtime (USA))."
+    }
+  ]
+}

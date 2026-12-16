@@ -84,11 +84,36 @@ BATCHES: dict[str, dict[str, object]] = {
     "batch-013": {
         "description": "unmerged contributions in forks of duckstation/chtdb",
         "files": [
-            # (source id, repository, pinned commit, path, contributor)
+            # (source id, repository, pinned branch-tip commit, path, contributor).
+            # Every cheats/ or patches/ file changed on a fork branch (all 45 forks of
+            # duckstation/chtdb were checked) that upstream has not merged: files whose
+            # path upstream later changed in a commit by the same contributor (merged
+            # pull requests, newer versions) are left out, and only each contributor's
+            # latest version of a path is listed.
+            ("chtdb-fork-jsekellick", "JSekellick/chtdb", "f3fd06007fe882c6491a008b17298da4a85d8296", "cheats/SCPS-45014.cht", "Jared_S"),
+            ("chtdb-fork-jsekellick", "JSekellick/chtdb", "f3fd06007fe882c6491a008b17298da4a85d8296", "cheats/SCPS-45015.cht", "Jared_S"),
+            ("chtdb-fork-jsekellick", "JSekellick/chtdb", "f3fd06007fe882c6491a008b17298da4a85d8296", "cheats/SCPS-45016.cht", "Jared_S"),
+            ("chtdb-fork-jsekellick", "JSekellick/chtdb", "f3fd06007fe882c6491a008b17298da4a85d8296", "cheats/SCPS-45017.cht", "Jared_S"),
+            ("chtdb-fork-sapelain", "Sapelain/chtdb", "61fe114f3987414eb789b4bf705591f55b178f8f", "cheats/SLES-01734.cht", "Sapelain"),
+            ("chtdb-fork-icelancers", "IceLancerS/chtdb", "0f7f64c68da156415c797fb4a9209c6cfccad642", "cheats/SLUS-00662.cht", "IceLancerS"),
+            ("chtdb-fork-blackbird88", "Blackbird88/chtdb", "2301e58139a8e0d55711ca8b9a2802d1ad5504a2", "patches/SCES-02380.cht", "Blackbird88"),
+            ("chtdb-fork-blackbird88", "Blackbird88/chtdb", "2301e58139a8e0d55711ca8b9a2802d1ad5504a2", "patches/SCES-12380.cht", "Blackbird88"),
+            ("chtdb-fork-blackbird88", "Blackbird88/chtdb", "2301e58139a8e0d55711ca8b9a2802d1ad5504a2", "patches/SCPS-10116.cht", "Blackbird88"),
+            ("chtdb-fork-blackbird88", "Blackbird88/chtdb", "2301e58139a8e0d55711ca8b9a2802d1ad5504a2", "patches/SCPS-10117_15C9C27ADCC5392D.cht", "Blackbird88"),
+            ("chtdb-fork-blackbird88", "Blackbird88/chtdb", "2301e58139a8e0d55711ca8b9a2802d1ad5504a2", "patches/SCPS-10117_AF43A0F5B7E3BA22.cht", "Blackbird88"),
+            ("chtdb-fork-mandude", "ManDude/chtdb", "f997ca321665a9e435df30e3402facf6e8c61c02", "patches/SCUS-94154.cht", "Alex"),
+            ("chtdb-fork-blackbird88", "Blackbird88/chtdb", "2301e58139a8e0d55711ca8b9a2802d1ad5504a2", "patches/SCUS-94455_B421447B10306C8B.cht", "Blackbird88"),
+            ("chtdb-fork-blackbird88", "Blackbird88/chtdb", "2301e58139a8e0d55711ca8b9a2802d1ad5504a2", "patches/SCUS-94488_6C4C043E1B0B34C6.cht", "Blackbird88"),
+            ("chtdb-fork-blackbird88", "Blackbird88/chtdb", "2301e58139a8e0d55711ca8b9a2802d1ad5504a2", "patches/SCUS-94488_8B7E10FBEC3A5767.cht", "Blackbird88"),
+            ("chtdb-fork-cor094", "cor094/chtdb", "2ab99d63efebe2c4aeb42f246ff29dba2668796a", "patches/SLUS-00329.cht", "cor094"),
+            ("chtdb-fork-wawwefix", "WawWeFix/chtdb", "284fc734a12d39d750cdc05e1b2b01e4c5e999b5", "patches/SLUS-00684.cht", "WawWeFix"),
         ],
     },
 }
-FORK_SOURCE_NAMES: dict[str, str] = {}
+FORK_SOURCE_NAMES: dict[str, str] = {
+    source_id: f"DuckStation CHTDB fork by {repository.split('/')[0]}"
+    for source_id, repository, *_ in BATCHES["batch-013"]["files"]
+}
 
 
 def norm(code: str) -> str:
@@ -202,6 +227,7 @@ def main() -> None:
     withdrawn: list[dict[str, object]] = []
     withdrawn_ids: set[str] = set()
     skipped: dict[str, int] = defaultdict(int)
+    batch_by_digest: dict[str, tuple[dict[str, object], dict[str, object]]] = {}
     for source_id, repository, revision, path, contributor, body in candidates:
         name = path.rsplit("/", 1)[-1]
         match = NAME_RE.fullmatch(name)
@@ -228,6 +254,17 @@ def main() -> None:
             skipped[key] += 1
             continue
         digest = hashlib.sha256(body).hexdigest().upper()
+        if digest in batch_by_digest:
+            entry, record = batch_by_digest[digest]
+            if serial not in entry["serials"] and not by_serial.get(serial):
+                # Identical file for another disc or release of the same game.
+                entry["serials"].append(serial)
+                entry["description"] = str(entry["description"]).replace("for this serial", "for these discs")
+                record["serials"].append(serial)
+                record["codeEvidenceNotes"] += f" Identical file {path} lists {serial} ({dat[serial]})."
+                by_serial[serial].append(entry)
+                print(f"    + {serial} {path} (identical file)")
+                continue
         if digest in known_hashes:
             skipped["same bytes already linked"] += 1
             continue
@@ -276,8 +313,10 @@ def main() -> None:
             origin = f"chtdb {kind} file at {short}; every block adds codes the other packs for this serial lack."
         else:
             origin = f"chtdb {kind} file at {short}; the first pack for this serial."
-        if source_id != "chtdb":
-            origin = origin.replace("chtdb", f"{FORK_SOURCE_NAMES.get(source_id, source_id)}", 1)
+        if source_id in FORK_SOURCE_NAMES:
+            owner = repository.split("/")[0]
+            origin = origin.replace(f"chtdb {kind} file at {short}",
+                                    f"Unmerged {kind} file from {owner}'s chtdb fork ({short})", 1)
         if disc_hash:
             origin += f" For the disc revision DuckStation identifies by hash {disc_hash}."
         description = f"{', '.join(labels[:3])}. {origin}"
@@ -317,6 +356,7 @@ def main() -> None:
             ),
         })
         known_hashes.add(digest)
+        batch_by_digest[digest] = (new_entry, records[-1])
         for old in supersede:
             withdrawn_ids.add(str(old["id"]))
             withdrawn.append({

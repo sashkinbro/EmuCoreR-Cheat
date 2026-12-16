@@ -49,6 +49,20 @@
       "author": "ScottAdkin",
       "url": "https://github.com/scottadkin/Syphon-Filter-NTSC-Cheats",
       "notes": "No explicit redistribution license was found. Not mirrored: the reviewed complete file is linked through its immutable pinned upstream raw URL; source size, SHA-256, exact serial, and block count are recorded in the audit."
+    },
+    {
+      "id": "chtdb-fork-jsekellick",
+      "name": "DuckStation CHTDB fork by JSekellick",
+      "author": "Jared_S (JSekellick)",
+      "url": "https://github.com/JSekellick/chtdb",
+      "notes": "Fork of duckstation/chtdb with an unmerged Kowloon's Gate cheat file for all four discs (SCPS-45014 to SCPS-45017). Cheat data copyright remains with its author; no redistribution license. Not mirrored: the pinned commit f3fd06007fe882c6491a008b17298da4a85d8296 is linked and its size and SHA-256 are recorded in audits/batch-013.json."
+    },
+    {
+      "id": "chtdb-fork-cor094",
+      "name": "DuckStation CHTDB fork by cor094",
+      "author": "cor094",
+      "url": "https://github.com/cor094/chtdb",
+      "notes": "Fork of duckstation/chtdb with an unmerged NBA Hangtime (SLUS-00329) arcade-style player-select skip patch. Cheat data copyright remains with its author; no redistribution license. Not mirrored: the pinned commit 2ab99d63efebe2c4aeb42f246ff29dba2668796a is linked and recorded in audits/batch-013.json."
     }
   ]
 }
